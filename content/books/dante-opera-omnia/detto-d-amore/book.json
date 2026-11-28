@@ -18,13 +18,19 @@
   },
   "composed": "13th century",
   "languages": [
-    "it"
+    "it",
+    "pt-BR"
   ],
   "work": "dante/detto-d-amore",
   "editions": {
     "it": {
       "editor": "Luigi Di Benedetto (?), in Poemetti allegorico-didattici del secolo XIII (Bari: Laterza, 1941), transcribed on it.wikisource",
       "year": 1941
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "it",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "detto",
       "title": {
-        "it": "Il Detto d’Amore"
+        "it": "Il Detto d’Amore",
+        "pt-BR": "O Detto d’Amore"
       }
     }
   ]
