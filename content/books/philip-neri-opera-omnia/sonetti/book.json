@@ -19,7 +19,8 @@
   "composed": "c. 1535-1595",
   "languages": [
     "it",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "philip-neri/sonetti",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "H. I. D. Ryder (in Bacci, Life of St Philip Neri, ed. F. I. Antrobus)",
       "year": 1902
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "it",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,20 +61,23 @@
       "id": "s1",
       "title": {
         "it": "Sonetto I. Se l’anima ha da Dio l’esser perfetto",
-        "en-US": "Sonnet I. The soul derives from God her being high"
+        "en-US": "Sonnet I. The soul derives from God her being high",
+        "pt-BR": "Soneto I. Se a alma recebe de Deus o ser perfeito"
       }
     },
     {
       "id": "s2",
       "title": {
         "it": "Sonetto II. Amo, e non posso non amarvi",
-        "en-US": "Sonnet II. I love, and loving must love ceaselessly"
+        "en-US": "Sonnet II. I love, and loving must love ceaselessly",
+        "pt-BR": "Soneto II. Amo, e não posso não vos amar"
       }
     },
     {
       "id": "s3",
       "title": {
-        "it": "Sonetto III. Chi non v’ha, Bernardino, amato ed ama"
+        "it": "Sonetto III. Chi non v’ha, Bernardino, amato ed ama",
+        "pt-BR": "Soneto III. Quem não vos amou, Bernardino, e não vos ama"
       }
     }
   ]
