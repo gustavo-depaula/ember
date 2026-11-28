@@ -19,7 +19,8 @@
   "composed": "1893–1897",
   "languages": [
     "fr-FR",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "therese-of-lisieux/prieres-1898",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "T. N. Taylor",
       "year": 1912
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,49 +61,56 @@
       "id": "p-offrande",
       "title": {
         "fr-FR": "Acte d’offrande à l’Amour miséricordieux",
-        "en-US": "Act of Oblation as a Victim of Divine Love"
+        "en-US": "Act of Oblation as a Victim of Divine Love",
+        "pt-BR": "Ato de Oferenda ao Amor Misericordioso"
       }
     },
     {
       "id": "p-sainte-face-consecration",
       "title": {
         "fr-FR": "Consécration à la sainte Face",
-        "en-US": "Act of Consecration to the Holy Face"
+        "en-US": "Act of Consecration to the Holy Face",
+        "pt-BR": "Consagração à Santa Face"
       }
     },
     {
       "id": "p-prieres",
       "title": {
         "fr-FR": "Prières",
-        "en-US": "Various Prayers"
+        "en-US": "Various Prayers",
+        "pt-BR": "Orações"
       }
     },
     {
       "id": "p-enfant-jesus",
       "title": {
         "fr-FR": "Prière à l’Enfant Jésus",
-        "en-US": "Prayer to the Holy Child"
+        "en-US": "Prayer to the Holy Child",
+        "pt-BR": "Oração ao Menino Jesus"
       }
     },
     {
       "id": "p-sainte-face",
       "title": {
         "fr-FR": "Prière à la sainte Face",
-        "en-US": "Prayer to the Holy Face"
+        "en-US": "Prayer to the Holy Face",
+        "pt-BR": "Oração à Santa Face"
       }
     },
     {
       "id": "p-jeanne-darc",
       "title": {
         "fr-FR": "Prière inspirée par une image de Jeanne d’Arc",
-        "en-US": "Prayer Inspired by a Statue of Joan of Arc"
+        "en-US": "Prayer Inspired by a Statue of Joan of Arc",
+        "pt-BR": "Oração inspirada por uma imagem de Joana d’Arc"
       }
     },
     {
       "id": "p-humilite",
       "title": {
         "fr-FR": "Prière pour obtenir l’humilité",
-        "en-US": "Prayer to Obtain Humility"
+        "en-US": "Prayer to Obtain Humility",
+        "pt-BR": "Oração para obter a humildade"
       }
     }
   ]
