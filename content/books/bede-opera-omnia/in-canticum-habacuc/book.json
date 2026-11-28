@@ -18,13 +18,19 @@
   },
   "composed": "c. 716-731",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bede/in-canticum-habacuc",
   "editions": {
     "la": {
       "editor": "Migne, Patrologia Latina 91-93 (1862-1863), after Giles (1843-44)",
       "year": 1862
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -45,7 +51,8 @@
       "id": "u01",
       "title": {
         "la": "Expositio",
-        "en-US": "Exposition"
+        "en-US": "Exposition",
+        "pt-BR": "Exposição"
       }
     }
   ]
