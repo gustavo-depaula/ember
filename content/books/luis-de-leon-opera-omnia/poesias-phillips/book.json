@@ -13,13 +13,19 @@
   },
   "composed": "1883",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "luis-de-leon/poesias",
   "editions": {
     "en-US": {
       "translator": "Henry Phillips Jr.",
       "year": 1883
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -40,31 +46,36 @@
     {
       "id": "ascension",
       "title": {
-        "en-US": "The Ascension"
+        "en-US": "The Ascension",
+        "pt-BR": "A Ascensão"
       }
     },
     {
       "id": "noche-serena",
       "title": {
-        "en-US": "Noche serena"
+        "en-US": "Noche serena",
+        "pt-BR": "Noche serena"
       }
     },
     {
       "id": "cuando-sera",
       "title": {
-        "en-US": "Cuándo será"
+        "en-US": "Cuándo será",
+        "pt-BR": "Cuándo será"
       }
     },
     {
       "id": "vida-descansada",
       "title": {
-        "en-US": "Vida descansada"
+        "en-US": "Vida descansada",
+        "pt-BR": "Vida descansada"
       }
     },
     {
       "id": "ode-to-avarice",
       "title": {
-        "en-US": "Ode to Avarice"
+        "en-US": "Ode to Avarice",
+        "pt-BR": "Ode à avareza"
       }
     }
   ]
