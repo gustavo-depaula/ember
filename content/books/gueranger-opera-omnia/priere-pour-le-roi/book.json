@@ -18,13 +18,19 @@
   },
   "composed": "1830",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "gueranger/priere-pour-le-roi",
   "editions": {
     "fr-FR": {
       "editor": "Mémorial catholique (Paris)",
       "year": 1830
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,13 +47,15 @@
     {
       "id": "01",
       "title": {
-        "fr-FR": "Premier article (24 octobre 1830)"
+        "fr-FR": "Premier article (24 octobre 1830)",
+        "pt-BR": "Primeiro artigo (24 de outubro de 1830)"
       }
     },
     {
       "id": "02",
       "title": {
-        "fr-FR": "Deuxième article (28 octobre 1830)"
+        "fr-FR": "Deuxième article (28 octobre 1830)",
+        "pt-BR": "Segundo artigo (28 de outubro de 1830)"
       }
     }
   ]
