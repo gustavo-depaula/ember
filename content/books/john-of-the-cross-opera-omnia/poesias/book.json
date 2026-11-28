@@ -13,17 +13,23 @@
   "description": {
     "es-ES": "Las poesías de San Juan de la Cruz según la edición del P. Silverio de Santa Teresa: la Noche oscura, el Cántico espiritual, la Llama de amor viva, las coplas, los romances sobre el Evangelio In principio erat Verbum, el Super flumina Babylonis, las glosas y los cantares breves, con las variantes de los manuscritos en notas.",
     "en-US": "The poems of St. John of the Cross in the edition of P. Silverio de Santa Teresa: the Dark Night, the Spiritual Canticle, the Living Flame of Love, the coplas, the romances on the Gospel In principio erat Verbum, the Super flumina Babylonis, the glosses and the short songs, with the manuscript variants in notes.",
-    "pt-BR": "As poesias de São João da Cruz segundo a edição do P. Silvério de Santa Teresa: a Noite escura, o Cântico espiritual, a Chama viva de amor, as coplas, os romances sobre o Evangelho In principio erat Verbum, o Super flumina Babylonis, as glosas e as cantigas breves."
+    "pt-BR": "As poesias de São João da Cruz segundo a edição do P. Silvério de Santa Teresa: a Noite escura, o Cântico espiritual, a Chama viva de amor, as coplas, os romances sobre o Evangelho In principio erat Verbum, o Super flumina Babylonis, as glosas e os cantares breves, com as variantes dos manuscritos em notas."
   },
   "composed": "1568–1591",
   "languages": [
-    "es-ES"
+    "es-ES",
+    "pt-BR"
   ],
   "work": "john-of-the-cross/poesias",
   "editions": {
     "es-ES": {
       "editor": "P. Silverio de Santa Teresa",
       "year": 1931
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "es-ES",
+      "year": 2026
     }
   },
   "sources": [
@@ -40,133 +46,155 @@
     {
       "id": "poesia-1",
       "title": {
-        "es-ES": "Poesía I. Noche oscura"
+        "es-ES": "Poesía I. Noche oscura",
+        "pt-BR": "Poesia I. Noite escura"
       }
     },
     {
       "id": "poesia-2",
       "title": {
-        "es-ES": "Poesía II. Cántico espiritual"
+        "es-ES": "Poesía II. Cántico espiritual",
+        "pt-BR": "Poesia II. Cântico espiritual"
       }
     },
     {
       "id": "poesia-3",
       "title": {
-        "es-ES": "Poesía III. Llama de amor viva"
+        "es-ES": "Poesía III. Llama de amor viva",
+        "pt-BR": "Poesia III. Chama viva de amor"
       }
     },
     {
       "id": "poesia-4",
       "title": {
-        "es-ES": "Poesía IV. Coplas sobre un éxtasis de alta contemplación"
+        "es-ES": "Poesía IV. Coplas sobre un éxtasis de alta contemplación",
+        "pt-BR": "Poesia IV. Coplas sobre um êxtase de alta contemplação"
       }
     },
     {
       "id": "poesia-5",
       "title": {
-        "es-ES": "Poesía V. Coplas del alma que pena por ver a Dios"
+        "es-ES": "Poesía V. Coplas del alma que pena por ver a Dios",
+        "pt-BR": "Poesia V. Coplas da alma que pena por ver a Deus"
       }
     },
     {
       "id": "poesia-6",
       "title": {
-        "es-ES": "Poesía VI. Otras del mismo a lo divino"
+        "es-ES": "Poesía VI. Otras del mismo a lo divino",
+        "pt-BR": "Poesia VI. Outras do mesmo ao divino"
       }
     },
     {
       "id": "poesia-7",
       "title": {
-        "es-ES": "Poesía VII. Otras canciones a lo divino de Cristo y el alma"
+        "es-ES": "Poesía VII. Otras canciones a lo divino de Cristo y el alma",
+        "pt-BR": "Poesia VII. Outras canções ao divino de Cristo e a alma"
       }
     },
     {
       "id": "poesia-8",
       "title": {
-        "es-ES": "Poesía VIII. Cantar del alma que se huelga de conocer a Dios por fe"
+        "es-ES": "Poesía VIII. Cantar del alma que se huelga de conocer a Dios por fe",
+        "pt-BR": "Poesia VIII. Cantar da alma que se alegra de conhecer a Deus pela fé"
       }
     },
     {
       "id": "poesia-9",
       "title": {
-        "es-ES": "Poesía IX. Romance 1 sobre el Evangelio In principio erat Verbum"
+        "es-ES": "Poesía IX. Romance 1 sobre el Evangelio In principio erat Verbum",
+        "pt-BR": "Poesia IX. Romance 1 sobre o Evangelho In principio erat Verbum"
       }
     },
     {
       "id": "poesia-10",
       "title": {
-        "es-ES": "Poesía X. Romance 2 sobre el Evangelio In principio erat Verbum"
+        "es-ES": "Poesía X. Romance 2 sobre el Evangelio In principio erat Verbum",
+        "pt-BR": "Poesia X. Romance 2 sobre o Evangelho In principio erat Verbum"
       }
     },
     {
       "id": "poesia-11",
       "title": {
-        "es-ES": "Poesía XI. Romance 3 sobre el Evangelio In principio erat Verbum"
+        "es-ES": "Poesía XI. Romance 3 sobre el Evangelio In principio erat Verbum",
+        "pt-BR": "Poesia XI. Romance 3 sobre o Evangelho In principio erat Verbum"
       }
     },
     {
       "id": "poesia-12",
       "title": {
-        "es-ES": "Poesía XII. Romance 4 sobre el Evangelio In principio erat Verbum"
+        "es-ES": "Poesía XII. Romance 4 sobre el Evangelio In principio erat Verbum",
+        "pt-BR": "Poesia XII. Romance 4 sobre o Evangelho In principio erat Verbum"
       }
     },
     {
       "id": "poesia-13",
       "title": {
-        "es-ES": "Poesía XIII. Romance 5 sobre el Evangelio In principio erat Verbum"
+        "es-ES": "Poesía XIII. Romance 5 sobre el Evangelio In principio erat Verbum",
+        "pt-BR": "Poesia XIII. Romance 5 sobre o Evangelho In principio erat Verbum"
       }
     },
     {
       "id": "poesia-14",
       "title": {
-        "es-ES": "Poesía XIV. Romance 6 sobre el Evangelio In principio erat Verbum"
+        "es-ES": "Poesía XIV. Romance 6 sobre el Evangelio In principio erat Verbum",
+        "pt-BR": "Poesia XIV. Romance 6 sobre o Evangelho In principio erat Verbum"
       }
     },
     {
       "id": "poesia-15",
       "title": {
-        "es-ES": "Poesía XV. Romance 7 sobre el Evangelio In principio erat Verbum"
+        "es-ES": "Poesía XV. Romance 7 sobre el Evangelio In principio erat Verbum",
+        "pt-BR": "Poesia XV. Romance 7 sobre o Evangelho In principio erat Verbum"
       }
     },
     {
       "id": "poesia-16",
       "title": {
-        "es-ES": "Poesía XVI. Romance 8 sobre el Evangelio In principio erat Verbum"
+        "es-ES": "Poesía XVI. Romance 8 sobre el Evangelio In principio erat Verbum",
+        "pt-BR": "Poesia XVI. Romance 8 sobre o Evangelho In principio erat Verbum"
       }
     },
     {
       "id": "poesia-17",
       "title": {
-        "es-ES": "Poesía XVII. Romance 9 sobre el Evangelio In principio erat Verbum"
+        "es-ES": "Poesía XVII. Romance 9 sobre el Evangelio In principio erat Verbum",
+        "pt-BR": "Poesia XVII. Romance 9 sobre o Evangelho In principio erat Verbum"
       }
     },
     {
       "id": "poesia-18",
       "title": {
-        "es-ES": "Poesía XVIII. Super flumina Babylonis"
+        "es-ES": "Poesía XVIII. Super flumina Babylonis",
+        "pt-BR": "Poesia XVIII. Super flumina Babylonis"
       }
     },
     {
       "id": "poesia-19",
       "title": {
-        "es-ES": "Poesía XIX. Glosa a lo divino (Sin arrimo y con arrimo)"
+        "es-ES": "Poesía XIX. Glosa a lo divino (Sin arrimo y con arrimo)",
+        "pt-BR": "Poesia XIX. Glosa ao divino (Sem arrimo e com arrimo)"
       }
     },
     {
       "id": "poesia-20",
       "title": {
-        "es-ES": "Poesía XX. Glosa a lo divino (Por toda la hermosura)"
+        "es-ES": "Poesía XX. Glosa a lo divino (Por toda la hermosura)",
+        "pt-BR": "Poesia XX. Glosa ao divino (Por toda a formosura)"
       }
     },
     {
       "id": "poesia-21",
       "title": {
-        "es-ES": "Poesía XXI. Del Verbo divino"
+        "es-ES": "Poesía XXI. Del Verbo divino",
+        "pt-BR": "Poesia XXI. Do Verbo divino"
       }
     },
     {
       "id": "poesia-22",
       "title": {
-        "es-ES": "Poesía XXII. Suma de la perfección"
+        "es-ES": "Poesía XXII. Suma de la perfección",
+        "pt-BR": "Poesia XXII. Suma da perfeição"
       }
     }
   ]
