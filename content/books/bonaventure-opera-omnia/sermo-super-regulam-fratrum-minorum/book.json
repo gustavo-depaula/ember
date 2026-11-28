@@ -18,13 +18,19 @@
   },
   "composed": "13th century",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/sermo-super-regulam-fratrum-minorum",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1898
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "text",
       "title": {
-        "la": "Sermo super Regulam Fratrum Minorum"
+        "la": "Sermo super Regulam Fratrum Minorum",
+        "pt-BR": "Sermão sobre a Regra dos Frades Menores"
       }
     }
   ]
