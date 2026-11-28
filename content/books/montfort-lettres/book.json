@@ -14,17 +14,23 @@
   "description": {
     "fr-FR": "Huit lettres de saint Louis-Marie (à son directeur M. Léchassier et à sa sœur Louise, religieuse du Saint-Sacrement), et son Testament de 1716, telles que les cite Pauvert dans sa Vie du vénérable L.-M. Grignion de Montfort (1875).",
     "en-US": "Eight letters of St. Louis-Marie (to his director M. Léchassier and to his sister Louise, a Blessed Sacrament nun) and his Testament of 1716, as quoted in Pauvert’s Life of the Venerable L.-M. Grignion de Montfort (1875).",
-    "pt-BR": "Oito cartas de são Luís Maria (a seu diretor M. Léchassier e à sua irmã Luísa, religiosa do Santíssimo Sacramento) e seu Testamento de 1716, tais como as cita Pauvert na Vida do venerável L.-M. Grignion de Montfort (1875)."
+    "pt-BR": "Oito cartas de são Luís Maria (a seu diretor, o Sr. Léchassier, e à sua irmã Luísa, religiosa do Santíssimo Sacramento) e seu Testamento de 1716, tais como as cita Pauvert na Vida do venerável L.-M. Grignion de Montfort (1875)."
   },
   "composed": "1700–1716",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "montfort/lettres",
   "editions": {
     "fr-FR": {
       "editor": "Charles Pauvert",
       "year": 1875
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,13 +47,15 @@
     {
       "id": "lettres-choisies",
       "title": {
-        "fr-FR": "Lettres citées dans la Vie de Pauvert"
+        "fr-FR": "Lettres citées dans la Vie de Pauvert",
+        "pt-BR": "Cartas citadas na Vida de Pauvert"
       }
     },
     {
       "id": "testament",
       "title": {
-        "fr-FR": "Testament (27 avril 1716)"
+        "fr-FR": "Testament (27 avril 1716)",
+        "pt-BR": "Testamento (27 de abril de 1716)"
       }
     }
   ]
