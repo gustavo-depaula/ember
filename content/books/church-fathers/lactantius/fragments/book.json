@@ -2,13 +2,16 @@
   "id": "lactantius-fragments",
   "cover": "quarter",
   "name": {
-    "en-US": "Fragments of Lactantius"
+    "en-US": "Fragments of Lactantius",
+    "pt-BR": "Fragmentos de Lactâncio"
   },
   "author": {
-    "en-US": "Lactantius"
+    "en-US": "Lactantius",
+    "pt-BR": "Lactâncio"
   },
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "sources": [
     {
@@ -21,11 +24,19 @@
     {
       "id": "ch001",
       "title": {
-        "en-US": "Fragments of Lactantius"
+        "en-US": "Fragments of Lactantius",
+        "pt-BR": "Fragmentos de Lactâncio"
       }
     }
   ],
   "arrived": {
     "en-US": "2026-06-04"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
+    }
   }
 }
