@@ -24,7 +24,8 @@
     }
   ],
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "toc": [
     {
@@ -56,7 +57,7 @@
           "title": {
             "la": "Laus Dei",
             "en-US": "Laus Dei",
-            "pt-BR": "Laus Dei"
+            "pt-BR": "Louvor de Deus"
           }
         }
       ]
@@ -190,7 +191,7 @@
           "title": {
             "la": "Laus Dei",
             "en-US": "Laus Dei",
-            "pt-BR": "Laus Dei"
+            "pt-BR": "Louvor de Deus"
           }
         }
       ]
@@ -270,7 +271,7 @@
           "title": {
             "la": "Laus Dei",
             "en-US": "Laus Dei",
-            "pt-BR": "Laus Dei"
+            "pt-BR": "Louvor de Deus"
           }
         }
       ]
@@ -350,7 +351,7 @@
           "title": {
             "la": "Laus Dei",
             "en-US": "Laus Dei",
-            "pt-BR": "Laus Dei"
+            "pt-BR": "Louvor de Deus"
           }
         }
       ]
@@ -430,7 +431,7 @@
           "title": {
             "la": "Laus Dei",
             "en-US": "Laus Dei",
-            "pt-BR": "Laus Dei"
+            "pt-BR": "Louvor de Deus"
           }
         },
         {
@@ -438,7 +439,7 @@
           "title": {
             "la": "Laus Dei",
             "en-US": "Laus Dei",
-            "pt-BR": "Laus Dei"
+            "pt-BR": "Louvor de Deus"
           }
         }
       ]
@@ -518,7 +519,7 @@
           "title": {
             "la": "Laus atque confessio Dei",
             "en-US": "Laus atque confessio Dei",
-            "pt-BR": "Laus atque confessio Dei"
+            "pt-BR": "Louvor e confissão de Deus"
           }
         },
         {
@@ -526,7 +527,7 @@
           "title": {
             "la": "Laus Dei",
             "en-US": "Laus Dei",
-            "pt-BR": "Laus Dei"
+            "pt-BR": "Louvor de Deus"
           }
         }
       ]
@@ -534,5 +535,12 @@
   ],
   "arrived": {
     "la": "2026-10-21"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
+    }
   }
 }
