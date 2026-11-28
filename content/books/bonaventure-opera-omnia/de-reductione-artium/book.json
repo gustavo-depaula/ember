@@ -19,7 +19,8 @@
   "composed": "c. 1255",
   "languages": [
     "la",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bonaventure/de-reductione-artium",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "Sister Emma Thérèse Healy",
       "year": 1940
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,7 +61,8 @@
       "id": "textus",
       "title": {
         "la": "De reductione artium ad theologiam",
-        "en-US": "On the Reduction of the Arts to Theology"
+        "en-US": "On the Reduction of the Arts to Theology",
+        "pt-BR": "Sobre a redução das artes à teologia"
       }
     }
   ]
