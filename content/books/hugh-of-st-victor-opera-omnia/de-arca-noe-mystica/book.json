@@ -18,13 +18,19 @@
   },
   "composed": "c. 1130",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "hugh/de-arca-noe-mystica",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 176)",
       "year": 1854
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,91 +47,106 @@
     {
       "id": "c001",
       "title": {
-        "la": "Caput I. De arcae igitur descriptione ut supra."
+        "la": "Caput I. De arcae igitur descriptione ut supra.",
+        "pt-BR": "Capítulo I. Da descrição da arca, como acima."
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "Caput II. De columnae in arcae medio erectae significatione mystica, de tignorum super eam erectione, de mansionibus inter quadraturas tignis infixas designatis, de columnae supradictae positione, et de omnium horum mysterio."
+        "la": "Caput II. De columnae in arcae medio erectae significatione mystica, de tignorum super eam erectione, de mansionibus inter quadraturas tignis infixas designatis, de columnae supradictae positione, et de omnium horum mysterio.",
+        "pt-BR": "Capítulo II. Do significado místico da coluna erguida no meio da arca, da elevação das vigas sobre ela, das moradas marcadas entre os quadros fixados às vigas, da posição da referida coluna e do mistério de todas estas coisas."
       }
     },
     {
       "id": "c003",
       "title": {
-        "la": "Caput III. De zona quae per medium fundum secundum longitudinem a fine usque ad finem arcae porrigitur, quomodo Ecclesiam figuret."
+        "la": "Caput III. De zona quae per medium fundum secundum longitudinem a fine usque ad finem arcae porrigitur, quomodo Ecclesiam figuret.",
+        "pt-BR": "Capítulo III. Da faixa que se estende pelo meio do fundo, no sentido do comprimento, de uma ponta à outra da arca, e de como figura a Igreja."
       }
     },
     {
       "id": "c004",
       "title": {
-        "la": "Caput IV. De quadratura in fronte arcae designante quatuor mundi partes per litteras nominis Adam scriptionem nominum suorum inchoantes, et de patriarcharum stemmatibus per nominum ipsorum descriptionem ab Adam usque ad Christum; et deinde de Novi Testamenti principibus, et subsecutis sanctis secundum dispositionem et divisionem arcae, et secundum mundi aetates."
+        "la": "Caput IV. De quadratura in fronte arcae designante quatuor mundi partes per litteras nominis Adam scriptionem nominum suorum inchoantes, et de patriarcharum stemmatibus per nominum ipsorum descriptionem ab Adam usque ad Christum; et deinde de Novi Testamenti principibus, et subsecutis sanctis secundum dispositionem et divisionem arcae, et secundum mundi aetates.",
+        "pt-BR": "Capítulo IV. Do quadro na fronte da arca que designa as quatro partes do mundo pelas letras do nome de Adão, que iniciam a escrita dos nomes delas; e das linhagens dos patriarcas, pela descrição de seus nomes, de Adão até Cristo; e depois dos príncipes do Novo Testamento e dos santos que os seguiram, segundo a disposição e divisão da arca e segundo as idades do mundo."
       }
     },
     {
       "id": "c005",
       "title": {
-        "la": "Caput V. Iterum de trina arcae divisione secundum longitudinem, qua significantur homines legis naturalis, scriptae et gratiae."
+        "la": "Caput V. Iterum de trina arcae divisione secundum longitudinem, qua significantur homines legis naturalis, scriptae et gratiae.",
+        "pt-BR": "Capítulo V. De novo, da tríplice divisão da arca no sentido do comprimento, pela qual se significam os homens da lei natural, da lei escrita e da graça."
       }
     },
     {
       "id": "c006",
       "title": {
-        "la": "Caput VI. De trina arcae secundum latitudinem divisione, qua supradicti homines significantur, et de trabibus ibidem positis."
+        "la": "Caput VI. De trina arcae secundum latitudinem divisione, qua supradicti homines significantur, et de trabibus ibidem positis.",
+        "pt-BR": "Capítulo VI. Da tríplice divisão da arca no sentido da largura, pela qual se significam os referidos homens, e das vigas ali postas."
       }
     },
     {
       "id": "c007",
       "title": {
-        "la": "Caput VII. De inscriptionibus trium mansionum arcae, et de distinctione ejusdem, quae secundum altitudinem est, et de duodecim scalis, quibus ad easdem ascenditur."
+        "la": "Caput VII. De inscriptionibus trium mansionum arcae, et de distinctione ejusdem, quae secundum altitudinem est, et de duodecim scalis, quibus ad easdem ascenditur.",
+        "pt-BR": "Capítulo VII. Das inscrições das três moradas da arca, da sua distinção segundo a altura e das doze escadas pelas quais se sobe a elas."
       }
     },
     {
       "id": "c008",
       "title": {
-        "la": "Caput VIII. De supradictis scalis moralis repetitio."
+        "la": "Caput VIII. De supradictis scalis moralis repetitio.",
+        "pt-BR": "Capítulo VIII. Repetição moral sobre as referidas escadas."
       }
     },
     {
       "id": "c009",
       "title": {
-        "la": "Caput IX. Ascensiones ad virtutes a frigore orientis."
+        "la": "Caput IX. Ascensiones ad virtutes a frigore orientis.",
+        "pt-BR": "Capítulo IX. Subidas às virtudes a partir do frio do oriente."
       }
     },
     {
       "id": "c010",
       "title": {
-        "la": "Caput X. Ascensiones a calore et frigore orientis."
+        "la": "Caput X. Ascensiones a calore et frigore orientis.",
+        "pt-BR": "Capítulo X. Subidas a partir do calor e do frio do oriente."
       }
     },
     {
       "id": "c011",
       "title": {
-        "la": "Caput XI. De ostio arcae."
+        "la": "Caput XI. De ostio arcae.",
+        "pt-BR": "Capítulo XI. Da porta da arca."
       }
     },
     {
       "id": "c012",
       "title": {
-        "la": "Caput XII. Exeundi per cogitationem modi quatuor."
+        "la": "Caput XII. Exeundi per cogitationem modi quatuor.",
+        "pt-BR": "Capítulo XII. Os quatro modos de sair pelo pensamento."
       }
     },
     {
       "id": "c013",
       "title": {
-        "la": "Caput XIII. De sex mansiunculis arcae ad litteram."
+        "la": "Caput XIII. De sex mansiunculis arcae ad litteram.",
+        "pt-BR": "Capítulo XIII. Dos seis compartimentos da arca, segundo a letra."
       }
     },
     {
       "id": "c014",
       "title": {
-        "la": "Caput XIV. De mansionibus quadraginta duobus."
+        "la": "Caput XIV. De mansionibus quadraginta duobus.",
+        "pt-BR": "Capítulo XIV. Das quarenta e duas estações."
       }
     },
     {
       "id": "c015",
       "title": {
-        "la": "Caput XV. De proprietate quatuor temporum anni, et conclusione operis."
+        "la": "Caput XV. De proprietate quatuor temporum anni, et conclusione operis.",
+        "pt-BR": "Capítulo XV. Da propriedade dos quatro tempos do ano e da conclusão da obra."
       }
     }
   ]
