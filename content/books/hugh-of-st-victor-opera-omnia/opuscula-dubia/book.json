@@ -18,13 +18,19 @@
   },
   "composed": "12th century",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "hugh/opuscula-dubia",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 40)",
       "year": 1841
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -57,31 +63,36 @@
     {
       "id": "g01",
       "title": {
-        "la": "De septem vitiis et septem donis"
+        "la": "De septem vitiis et septem donis",
+        "pt-BR": "Dos sete vícios e dos sete dons"
       },
       "children": [
         {
           "id": "c001",
           "title": {
-            "la": "De VII vitis et VII donis"
+            "la": "De VII vitis et VII donis",
+            "pt-BR": "Dos sete vícios e dos sete dons"
           }
         },
         {
           "id": "c002",
           "title": {
-            "la": "Castigationes et variae lectiones in eumdem tractatum."
+            "la": "Castigationes et variae lectiones in eumdem tractatum.",
+            "pt-BR": "Correções e variantes de leitura do mesmo tratado."
           }
         },
         {
           "id": "c003",
           "title": {
-            "la": "De donis spiritus sancti. In illud lucae: Si enim vos cum sitis mali, (Luc. XI, 13), etc."
+            "la": "De donis spiritus sancti. In illud lucae: Si enim vos cum sitis mali, (Luc. XI, 13), etc.",
+            "pt-BR": "Dos dons do Espírito Santo. Sobre aquele passo de Lucas: Se, pois, vós, sendo maus, (Lucas 11:13), etc."
           }
         },
         {
           "id": "c004",
           "title": {
-            "la": "Castigationes et variae lectiones in eumdem tractatum."
+            "la": "Castigationes et variae lectiones in eumdem tractatum.",
+            "pt-BR": "Correções e variantes de leitura do mesmo tratado."
           }
         }
       ]
@@ -89,49 +100,57 @@
     {
       "id": "g02",
       "title": {
-        "la": "De substantia dilectionis"
+        "la": "De substantia dilectionis",
+        "pt-BR": "Da substância do amor"
       },
       "children": [
         {
           "id": "c005",
           "title": {
-            "la": "Caput primum. Amoris duo rivi, charitas et cupiditas. Inde omne bonum vel malum. Amor motus est unus et multiplex."
+            "la": "Caput primum. Amoris duo rivi, charitas et cupiditas. Inde omne bonum vel malum. Amor motus est unus et multiplex.",
+            "pt-BR": "Capítulo I. Os dois regatos do amor: a caridade e a cupidez. Daí todo bem ou mal. O amor é um movimento uno e múltiplo."
           }
         },
         {
           "id": "c006",
           "title": {
-            "la": "Caput II. Amor quid sit. Malum quid."
+            "la": "Caput II. Amor quid sit. Malum quid.",
+            "pt-BR": "Capítulo II. O que é o amor. O que é o mal."
           }
         },
         {
           "id": "c007",
           "title": {
-            "la": "Caput III. Beatitudinis capaces ex Dei gratia. Per amorem fiunt participes."
+            "la": "Caput III. Beatitudinis capaces ex Dei gratia. Per amorem fiunt participes.",
+            "pt-BR": "Capítulo III. Capazes da bem-aventurança por graça de Deus. Tornam-se participantes pelo amor."
           }
         },
         {
           "id": "c008",
           "title": {
-            "la": "Caput IV. De gemino charitatis funiculo."
+            "la": "Caput IV. De gemino charitatis funiculo.",
+            "pt-BR": "Capítulo IV. Do duplo cordão da caridade."
           }
         },
         {
           "id": "c009",
           "title": {
-            "la": "Caput V. Ordinata charitas: Respectu Dei, respectu proximi, respectu mundi."
+            "la": "Caput V. Ordinata charitas: Respectu Dei, respectu proximi, respectu mundi.",
+            "pt-BR": "Capítulo V. A caridade ordenada: em relação a Deus, em relação ao próximo, em relação ao mundo."
           }
         },
         {
           "id": "c010",
           "title": {
-            "la": "Caput VI. Amor nunquam vacat. Cordis vera requies. An hic perfecta."
+            "la": "Caput VI. Amor nunquam vacat. Cordis vera requies. An hic perfecta.",
+            "pt-BR": "Capítulo VI. O amor nunca está ocioso. O verdadeiro repouso do coração. Se é perfeito aqui."
           }
         },
         {
           "id": "c011",
           "title": {
-            "la": "Caput VII. Quomodo comparanda. Fides navis in hujus mundi fluctibus. Unde aedificanda."
+            "la": "Caput VII. Quomodo comparanda. Fides navis in hujus mundi fluctibus. Unde aedificanda.",
+            "pt-BR": "Capítulo VII. Como se há de adquirir. A fé, barca entre as ondas deste mundo. Com que se há de construir."
           }
         }
       ]
@@ -139,85 +158,99 @@
     {
       "id": "g03",
       "title": {
-        "la": "De modo dicendi et meditandi"
+        "la": "De modo dicendi et meditandi",
+        "pt-BR": "Do modo de falar e de meditar"
       },
       "children": [
         {
           "id": "c012",
           "title": {
-            "la": "Admonitio"
+            "la": "Admonitio",
+            "pt-BR": "Advertência"
           }
         },
         {
           "id": "c013",
           "title": {
-            "la": "Sectio 1"
+            "la": "Sectio 1",
+            "pt-BR": "Seção 1"
           }
         },
         {
           "id": "c014",
           "title": {
-            "la": "Sectio 2"
+            "la": "Sectio 2",
+            "pt-BR": "Seção 2"
           }
         },
         {
           "id": "c015",
           "title": {
-            "la": "Sectio 3"
+            "la": "Sectio 3",
+            "pt-BR": "Seção 3"
           }
         },
         {
           "id": "c016",
           "title": {
-            "la": "Sectio 4"
+            "la": "Sectio 4",
+            "pt-BR": "Seção 4"
           }
         },
         {
           "id": "c017",
           "title": {
-            "la": "Sectio 5"
+            "la": "Sectio 5",
+            "pt-BR": "Seção 5"
           }
         },
         {
           "id": "c018",
           "title": {
-            "la": "Sectio 6"
+            "la": "Sectio 6",
+            "pt-BR": "Seção 6"
           }
         },
         {
           "id": "c019",
           "title": {
-            "la": "Sectio 7"
+            "la": "Sectio 7",
+            "pt-BR": "Seção 7"
           }
         },
         {
           "id": "c020",
           "title": {
-            "la": "Sectio 8"
+            "la": "Sectio 8",
+            "pt-BR": "Seção 8"
           }
         },
         {
           "id": "c021",
           "title": {
-            "la": "Sectio 9"
+            "la": "Sectio 9",
+            "pt-BR": "Seção 9"
           }
         },
         {
           "id": "c022",
           "title": {
-            "la": "Sectio 10"
+            "la": "Sectio 10",
+            "pt-BR": "Seção 10"
           }
         },
         {
           "id": "c023",
           "title": {
-            "la": "Sectio 11"
+            "la": "Sectio 11",
+            "pt-BR": "Seção 11"
           }
         },
         {
           "id": "c024",
           "title": {
-            "la": "Sectio 12"
+            "la": "Sectio 12",
+            "pt-BR": "Seção 12"
           }
         }
       ]
