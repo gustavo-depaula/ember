@@ -15,13 +15,19 @@
   },
   "composed": 1925,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "chesterton/superstitions-of-the-sceptic",
   "editions": {
     "en-US": {
       "editor": "W. Heffer & Sons",
       "year": 1925
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,19 +44,22 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "The Superstitions of the Sceptic"
+        "en-US": "The Superstitions of the Sceptic",
+        "pt-BR": "As Superstições do Cético"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "The Correspondence between the Author and Mr. G. G. Coulton"
+        "en-US": "The Correspondence between the Author and Mr. G. G. Coulton",
+        "pt-BR": "A Correspondência entre o Autor e o sr. G. G. Coulton"
       }
     }
   ]
