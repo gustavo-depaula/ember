@@ -18,13 +18,19 @@
   },
   "composed": "1875",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "gueranger/louange-divine",
   "editions": {
     "fr-FR": {
       "editor": "Moines de Solesmes (Imprimerie Saint-Pierre)",
       "year": 1875
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,25 +47,29 @@
     {
       "id": "preface",
       "title": {
-        "fr-FR": "Préface"
+        "fr-FR": "Préface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "i",
       "title": {
-        "fr-FR": "I"
+        "fr-FR": "I",
+        "pt-BR": "I"
       }
     },
     {
       "id": "ii",
       "title": {
-        "fr-FR": "II"
+        "fr-FR": "II",
+        "pt-BR": "II"
       }
     },
     {
       "id": "iii",
       "title": {
-        "fr-FR": "III"
+        "fr-FR": "III",
+        "pt-BR": "III"
       }
     }
   ]
