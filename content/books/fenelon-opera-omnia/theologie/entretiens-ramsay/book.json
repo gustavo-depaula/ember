@@ -18,13 +18,19 @@
   },
   "composed": "1710",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/entretiens-ramsay",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "entretiens",
       "title": {
-        "fr-FR": "Entretiens de Fénelon et de M. de Ramsai sur la vérité de la religion"
+        "fr-FR": "Entretiens de Fénelon et de M. de Ramsai sur la vérité de la religion",
+        "pt-BR": "Conversas de Fénelon e do Sr. de Ramsay sobre a verdade da religião"
       }
     }
   ]
