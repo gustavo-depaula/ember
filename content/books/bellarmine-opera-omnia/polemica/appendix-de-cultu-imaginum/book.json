@@ -18,13 +18,19 @@
   },
   "composed": "1608",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/appendix-de-cultu-imaginum",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,42 +48,48 @@
       "id": "c01",
       "title": {
         "la": "Caput I",
-        "en-US": "Caput I"
+        "en-US": "Caput I",
+        "pt-BR": "Capítulo I"
       }
     },
     {
       "id": "c02",
       "title": {
         "la": "Caput II",
-        "en-US": "Caput II"
+        "en-US": "Caput II",
+        "pt-BR": "Capítulo II"
       }
     },
     {
       "id": "c03",
       "title": {
         "la": "Caput III",
-        "en-US": "Caput III"
+        "en-US": "Caput III",
+        "pt-BR": "Capítulo III"
       }
     },
     {
       "id": "c04",
       "title": {
         "la": "Caput IV",
-        "en-US": "Caput IV"
+        "en-US": "Caput IV",
+        "pt-BR": "Capítulo IV"
       }
     },
     {
       "id": "c05",
       "title": {
         "la": "Caput V. Sequitur pars tertia, id est, Epistola Eugenii Papee ad Michaelem, et Theophilum ejus filium imperatores, (quam epistolam",
-        "en-US": "Caput V. Sequitur pars tertia, id est, Epistola Eugenii Papee ad Michaelem, et Theophilum ejus filium imperatores, (quam epistolam"
+        "en-US": "Caput V. Sequitur pars tertia, id est, Epistola Eugenii Papee ad Michaelem, et Theophilum ejus filium imperatores, (quam epistolam",
+        "pt-BR": "Capítulo V. Segue-se a terceira parte, isto é, a Epístola do Papa Eugênio aos imperadores Miguel e Teófilo, seu filho (epístola que"
       }
     },
     {
       "id": "c06",
       "title": {
         "la": "Caput VI",
-        "en-US": "Caput VI"
+        "en-US": "Caput VI",
+        "pt-BR": "Capítulo VI"
       }
     }
   ]
