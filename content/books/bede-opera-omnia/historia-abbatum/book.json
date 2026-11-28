@@ -19,7 +19,8 @@
   "composed": "c. 716-725",
   "languages": [
     "la",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bede/historia-abbatum",
   "editions": {
@@ -31,6 +32,11 @@
       "translator": "J. A. Giles",
       "year": 1843,
       "from": "la"
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -60,7 +66,8 @@
       "id": "historia-abbatum",
       "title": {
         "la": "Historia abbatum",
-        "en-US": "Lives of the Holy Abbots"
+        "en-US": "Lives of the Holy Abbots",
+        "pt-BR": "História dos abades"
       }
     }
   ]
