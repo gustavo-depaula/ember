@@ -2,13 +2,16 @@
   "id": "ephraim-nisibene-hymns",
   "cover": "quarter",
   "name": {
-    "en-US": "Nisibene Hymns"
+    "en-US": "Nisibene Hymns",
+    "pt-BR": "Hinos Nisibenos"
   },
   "author": {
-    "en-US": "Ephraim the Syrian (306-373)"
+    "en-US": "Ephraim the Syrian (306-373)",
+    "pt-BR": "Efrém, o Sírio (306-373)"
   },
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "sources": [
     {
@@ -21,11 +24,19 @@
     {
       "id": "ch001",
       "title": {
-        "en-US": "Nisibene Hymns"
+        "en-US": "Nisibene Hymns",
+        "pt-BR": "Hinos Nisibenos"
       }
     }
   ],
   "arrived": {
     "en-US": "2026-06-04"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
+    }
   }
 }
