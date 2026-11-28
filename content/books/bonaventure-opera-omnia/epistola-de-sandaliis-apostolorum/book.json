@@ -14,17 +14,23 @@
   "description": {
     "la": "Epistola de sandaliis Apostolorum (opus dubium), de calceamento fratrum. Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis.",
     "en-US": "A letter on the sandals of the Apostles and the footwear of the friars (a work of doubtful authorship attributed to Bonaventure). The Latin is the Quaracchi edition (Opera omnia VIII, 1898) from an OCR scan, without the editors’ critical notes.",
-    "pt-BR": "Carta sobre as sandálias dos Apóstolos."
+    "pt-BR": "Carta sobre as sandálias dos Apóstolos e o calçado dos frades (obra de autoria duvidosa atribuída a Boaventura). O latim é o da edição de Quaracchi (Opera omnia VIII, 1898), a partir de uma digitalização com OCR, sem as notas críticas dos editores."
   },
   "composed": "13th century",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/epistola-de-sandaliis-apostolorum",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1898
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "text",
       "title": {
-        "la": "Epistola de sandaliis Apostolorum"
+        "la": "Epistola de sandaliis Apostolorum",
+        "pt-BR": "Carta sobre as sandálias dos Apóstolos"
       }
     }
   ]
