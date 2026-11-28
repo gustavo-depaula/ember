@@ -20,15 +20,11 @@ If you will observe this direction you will be safe ; and in no other way can yo
 
 ## Second Precaution
 
-The second precaution against the world relates to temporal goods. If you desire in earnest to escape the evils which worldly goods occasion, and restrain your excessive desires, you must hold all personal possession in abhorrence, and cast from you every thought about it. You must not be solicitous about what you eat or drink or w^ar, or about any created thing whatever :
-
-you must not be 'solicitous for to-morrow/ but occupy yourself with higher things — with the kingdom of God, that is, fidelity unto Him — for all these things, as our Lord says in the gospel, ' shall be added unto you/ * He who takes care of the beasts of the field will not for get you. If you do this you will attain unto silence, and have peace in your senses.
+The second precaution against the world relates to temporal goods. If you desire in earnest to escape the evils which worldly goods occasion, and restrain your excessive desires, you must hold all personal possession in abhorrence, and cast from you every thought about it. You must not be solicitous about what you eat or drink or wear, or about any created thing whatever : you must not be 'solicitous for to-morrow/ but occupy yourself with higher things — with the kingdom of God, that is, fidelity unto Him — for all these things, as our Lord says in the gospel, ' shall be added unto you/[^1] He who takes care of the beasts of the field will not for get you. If you do this you will attain unto silence, and have peace in your senses.
 
 ## Third Precaution
 
-The third precaution is most necessary, that you may avoid all evil in your relation with the other religious of the community. Many persons from not heeding this have not only lost their peace of mind, but have fallen, and fall daily, into great disorders and sin. Be especially careful never to let your mind dwell upon, still less your tongue to speak of, what is passing in the community, its past or present state. Do not speak of any religious in particular, do not discuss his condition or his conversation, or his actions, however grave, either under the cloak of zeal, or of remedying what seems amiss, except only to him who of right should be spoken to, and then at the fitting time. Never be scandalised or surprised at what you see or hear, and preserve your self in complete forgetfulness of all. If you lived among the angels and gave heed to what was going on many St. Matth. vi. 33.
-
-things would seem to you not to be good, because you do not understand them.
+The third precaution is most necessary, that you may avoid all evil in your relation with the other religious of the community. Many persons from not heeding this have not only lost their peace of mind, but have fallen, and fall daily, into great disorders and sin. Be especially careful never to let your mind dwell upon, still less your tongue to speak of, what is passing in the community, its past or present state. Do not speak of any religious in particular, do not discuss his condition or his conversation, or his actions, however grave, either under the cloak of zeal, or of remedying what seems amiss, except only to him who of right should be spoken to, and then at the fitting time. Never be scandalised or surprised at what you see or hear, and preserve your self in complete forgetfulness of all. If you lived among the angels and gave heed to what was going on many things would seem to you not to be good, because you do not understand them.
 
 Take warning from the example of Lot's wife who, because she was disturbed at the destruction of Sodom, turned back to behold it. God punished her for this, and she ' was turned into a pillar of salt/ * This teaches you that it is the will of God, even if you were living among devils, you should so live as not to turn back in thought to consider what they were doing, but forget them utterly. You are to keep your soul wholly for God, and not to suffer the thought of this or that to disturb you.
 
@@ -40,15 +36,11 @@ If you wish to escape from Satan in religion, you must give heed to three things
 
 ## First Precaution
 
-Never set about anything, however good and charitable it may seem, either to yourself or to any other, whether in the community or out of it, except under obedience, unless you are bound to do it by the rule of your order. If you do this you will acquire merit, and be in security. You will be safe against yourself and against evil ; you will also avoid evils of which you are ignorant, and of which God will require an account one day. If you do not. observe this in little things as well as in great, notwithstanding your apparent progress, Satan will most certainly deceive you little or much. Even if your whole error consist in your not being guided in everything by obedience, you are plainly wrong, because God wills obedience rather than sacrifice,* and the actions of a religious are not his own, but those of obedience, and if he withdraws them from the control of obedience, he will have to give account of them as lost.
+Never set about anything, however good and charitable it may seem, either to yourself or to any other, whether in the community or out of it, except under obedience, unless you are bound to do it by the rule of your order. If you do this you will acquire merit, and be in security. You will be safe against yourself and against evil ; you will also avoid evils of which you are ignorant, and of which God will require an account one day. If you do not. observe this in little things as well as in great, notwithstanding your apparent progress, Satan will most certainly deceive you little or much. Even if your whole error consist in your not being guided in everything by obedience, you are plainly wrong, because God wills obedience rather than sacrifice,[^2] and the actions of a religious are not his own, but those of obedience, and if he withdraws them from the control of obedience, he will have to give account of them as lost.
 
 ## Second Precaution
 
-The second precaution is a very necessary one, because the devil interferes exceedingly in the matter to which it refers. The observance of it will bring great gain and profit, and the neglect great loss and ruin. Never look upon your superior, be he who he may, otherwise than if you were looking upon God, because he stands
-
-* i Kings xv. 22.
-
-in His place. Keep a careful watch over yourself in this matter, and do not reflect upon the character, ways, or conversation, or habits of your superior. If you do, you will injure yourself, and you will change your obedience from divine into human, and you will be influenced by what you see in your superior, and not by the invisible God Whom you should obey in him. Your obedience will be in vain, or the more barren the more you are troubled by the untowardness, or the more you are pleased by the favour, of your superior. I tell you that a great many religious in the way of perfection are ruined by not looking upon their superiors as they ought ; their obedience is almost worthless in the eyes of God, because influenced by human considerations. Unless you force yourself therefore to be indifferent as to who your superior may be, so far as your private feelings go, you will never be spiritual, neither will you faithfully observe your vows.
+The second precaution is a very necessary one, because the devil interferes exceedingly in the matter to which it refers. The observance of it will bring great gain and profit, and the neglect great loss and ruin. Never look upon your superior, be he who he may, otherwise than if you were looking upon God, because he stands in His place. Keep a careful watch over yourself in this matter, and do not reflect upon the character, ways, or conversation, or habits of your superior. If you do, you will injure yourself, and you will change your obedience from divine into human, and you will be influenced by what you see in your superior, and not by the invisible God Whom you should obey in him. Your obedience will be in vain, or the more barren the more you are troubled by the untowardness, or the more you are pleased by the favour, of your superior. I tell you that a great many religious in the way of perfection are ruined by not looking upon their superiors as they ought ; their obedience is almost worthless in the eyes of God, because influenced by human considerations. Unless you force yourself therefore to be indifferent as to who your superior may be, so far as your private feelings go, you will never be spiritual, neither will you faithfully observe your vows.
 
 ## Third Precaution
 
@@ -60,8 +52,6 @@ The third precaution against Satan is this : strive with all your heart after hu
 
 If you wish to be delivered from the uneasiness and imperfections of which the habits and conversation of the religious may be the occasion and profit by every thing that may happen, you must keep in mind that you entered the community to be mortified and tried, and that all those in authority in it are there, as in truth they are, for that purpose. Some have to mortify you by words, others by deeds, and others by what they think of you ; in all this you are to submit yourself un resisting as a statue to the polisher, the painter, and the gilder of it. If you do not, you will never be able to live as you ought with the religious in the monastery ; you will not attain to holy peace nor will you escape from much evil.
 
-## 142 Instructions and Precautions
-
 ## Second Precaution
 
 Never omit any practices, if they are such as befit you, because they are disagreeable ; neither observe them because they are pleasant, unless they be as necessary as those which are not agreeable. Otherwise you will find it impossible to acquire firmness, and conquer your weakness.
@@ -69,3 +59,7 @@ Never omit any practices, if they are such as befit you, because they are disagr
 ## Third Precaution
 
 In all your spiritual exercises never set your eyes upon the sweetness of them and cling to it, but rather on that in them which is unpleasant and troublesome, and accept it. If you do, you will never destroy self-love, nor acquire the love of God.
+
+[^1]: St. Matth. vi. 33.
+
+[^2]: 1 Kings xv. 22.
