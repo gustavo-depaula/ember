@@ -19,12 +19,18 @@
   },
   "composed": "1320",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "dante/quaestio-de-aqua-et-terra",
   "editions": {
     "la": {
       "editor": "transcription on La Wikisource"
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "quaestio",
       "title": {
-        "la": "De Forma et Situ Duorum Elementorum Aque Videlicet et Terre"
+        "la": "De Forma et Situ Duorum Elementorum Aque Videlicet et Terre",
+        "pt-BR": "Da forma e da posição dos dois elementos, isto é, da água e da terra"
       }
     }
   ]
