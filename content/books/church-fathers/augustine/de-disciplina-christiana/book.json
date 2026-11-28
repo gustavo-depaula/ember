@@ -18,13 +18,19 @@
   },
   "composed": "ca. 396",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "augustine/de-disciplina-christiana",
   "editions": {
     "la": {
       "editor": "Maurists (Benedictines of Saint-Maur), Migne PL",
       "year": 1841
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "ch001",
       "title": {
-        "la": "De disciplina christiana"
+        "la": "De disciplina christiana",
+        "pt-BR": "A disciplina cristã"
       }
     }
   ],
