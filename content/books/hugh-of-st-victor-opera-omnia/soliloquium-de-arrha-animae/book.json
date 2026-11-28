@@ -18,13 +18,19 @@
   },
   "composed": "c. 1130",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "hugh/soliloquium-de-arrha-animae",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 176)",
       "year": 1854
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,25 +47,29 @@
     {
       "id": "c001",
       "title": {
-        "la": "Prologus."
+        "la": "Prologus.",
+        "pt-BR": "Prólogo."
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "Soliloquium de arrha animae. Interlocutores sunt homo et anima. (pars 1)"
+        "la": "Soliloquium de arrha animae. Interlocutores sunt homo et anima. (pars 1)",
+        "pt-BR": "Solilóquio sobre o penhor da alma. Os interlocutores são o homem e a alma. (parte 1)"
       }
     },
     {
       "id": "c003",
       "title": {
-        "la": "Soliloquium de arrha animae. Interlocutores sunt homo et anima. (pars 2)"
+        "la": "Soliloquium de arrha animae. Interlocutores sunt homo et anima. (pars 2)",
+        "pt-BR": "Solilóquio sobre o penhor da alma. Os interlocutores são o homem e a alma. (parte 2)"
       }
     },
     {
       "id": "c004",
       "title": {
-        "la": "Confessio."
+        "la": "Confessio.",
+        "pt-BR": "Confissão."
       }
     }
   ]
