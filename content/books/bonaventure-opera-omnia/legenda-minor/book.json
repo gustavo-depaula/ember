@@ -18,13 +18,19 @@
   },
   "composed": "1263",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/legenda-minor",
   "editions": {
     "la": {
       "editor": "Quaracchi (PP. Collegii S. Bonaventurae), after the Fonti francescane transcription",
       "year": 1898
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,43 +47,50 @@
     {
       "id": "c01",
       "title": {
-        "la": "Caput I. Et primo de conversione ipsius"
+        "la": "Caput I. Et primo de conversione ipsius",
+        "pt-BR": "Capítulo I. E primeiro, da sua conversão"
       }
     },
     {
       "id": "c02",
       "title": {
-        "la": "Caput II. De institutione Religionis et efficacia praedicandi"
+        "la": "Caput II. De institutione Religionis et efficacia praedicandi",
+        "pt-BR": "Capítulo II. Da instituição da Religião e da eficácia da pregação"
       }
     },
     {
       "id": "c03",
       "title": {
-        "la": "Caput III. De praerogativa virtutum"
+        "la": "Caput III. De praerogativa virtutum",
+        "pt-BR": "Capítulo III. Da excelência das virtudes"
       }
     },
     {
       "id": "c04",
       "title": {
-        "la": "Caput IV. De studio orationis et spiritu prophetiae"
+        "la": "Caput IV. De studio orationis et spiritu prophetiae",
+        "pt-BR": "Capítulo IV. Da dedicação à oração e do espírito de profecia"
       }
     },
     {
       "id": "c05",
       "title": {
-        "la": "Caput V. De obedientia creaturarum et condescensione divina"
+        "la": "Caput V. De obedientia creaturarum et condescensione divina",
+        "pt-BR": "Capítulo V. Da obediência das criaturas e da condescendência divina"
       }
     },
     {
       "id": "c06",
       "title": {
-        "la": "Caput VI. De stigmatibus sacris"
+        "la": "Caput VI. De stigmatibus sacris",
+        "pt-BR": "Capítulo VI. Dos sagrados estigmas"
       }
     },
     {
       "id": "c07",
       "title": {
-        "la": "Caput VII. De transitu mortis"
+        "la": "Caput VII. De transitu mortis",
+        "pt-BR": "Capítulo VII. Do trânsito pela morte"
       }
     }
   ]
