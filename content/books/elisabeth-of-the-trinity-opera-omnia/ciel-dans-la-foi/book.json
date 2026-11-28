@@ -14,13 +14,19 @@
   },
   "composed": "1906",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "elisabeth-of-the-trinity/ciel-dans-la-foi",
   "editions": {
     "en-US": {
       "translator": "Benedictines of Stanbrook",
       "year": 1913
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -36,61 +42,71 @@
     {
       "id": "day-01",
       "title": {
-        "en-US": "First Day"
+        "en-US": "First Day",
+        "pt-BR": "Primeiro dia"
       }
     },
     {
       "id": "day-02",
       "title": {
-        "en-US": "Second Day"
+        "en-US": "Second Day",
+        "pt-BR": "Segundo dia"
       }
     },
     {
       "id": "day-03",
       "title": {
-        "en-US": "Third Day"
+        "en-US": "Third Day",
+        "pt-BR": "Terceiro dia"
       }
     },
     {
       "id": "day-04",
       "title": {
-        "en-US": "Fourth Day"
+        "en-US": "Fourth Day",
+        "pt-BR": "Quarto dia"
       }
     },
     {
       "id": "day-05",
       "title": {
-        "en-US": "Fifth Day"
+        "en-US": "Fifth Day",
+        "pt-BR": "Quinto dia"
       }
     },
     {
       "id": "day-06",
       "title": {
-        "en-US": "Sixth Day"
+        "en-US": "Sixth Day",
+        "pt-BR": "Sexto dia"
       }
     },
     {
       "id": "day-07",
       "title": {
-        "en-US": "Seventh Day"
+        "en-US": "Seventh Day",
+        "pt-BR": "Sétimo dia"
       }
     },
     {
       "id": "day-08",
       "title": {
-        "en-US": "Eighth Day"
+        "en-US": "Eighth Day",
+        "pt-BR": "Oitavo dia"
       }
     },
     {
       "id": "day-09",
       "title": {
-        "en-US": "Ninth Day"
+        "en-US": "Ninth Day",
+        "pt-BR": "Nono dia"
       }
     },
     {
       "id": "day-10",
       "title": {
-        "en-US": "Tenth Day"
+        "en-US": "Tenth Day",
+        "pt-BR": "Décimo dia"
       }
     }
   ]
