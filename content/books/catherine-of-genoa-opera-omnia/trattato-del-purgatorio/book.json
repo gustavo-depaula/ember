@@ -18,13 +18,19 @@
   },
   "composed": "1551 (first printed)",
   "languages": [
-    "it"
+    "it",
+    "pt-BR"
   ],
   "work": "catherine-of-genoa/trattato-del-purgatorio",
   "editions": {
     "it": {
       "editor": "Anonymous modernised edition (Documenta Catholica Omnia)",
       "year": 1900
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "it",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,121 +47,141 @@
     {
       "id": "proemio",
       "title": {
-        "it": "Proemio"
+        "it": "Proemio",
+        "pt-BR": "Proêmio"
       }
     },
     {
       "id": "c01",
       "title": {
-        "it": "Capitolo I. Perfetta uniformità delle Anime purganti al volere di Dio"
+        "it": "Capitolo I. Perfetta uniformità delle Anime purganti al volere di Dio",
+        "pt-BR": "Capítulo I. Perfeita uniformidade das Almas purgantes com o querer de Deus"
       }
     },
     {
       "id": "c02",
       "title": {
-        "it": "Capitolo II. Gioia delle Anime del Purgatorio e loro crescente visione di Dio"
+        "it": "Capitolo II. Gioia delle Anime del Purgatorio e loro crescente visione di Dio",
+        "pt-BR": "Capítulo II. Alegria das Almas do Purgatório e sua crescente visão de Deus"
       }
     },
     {
       "id": "c03",
       "title": {
-        "it": "Capitolo III. Pene delle Anime del Purgatorio"
+        "it": "Capitolo III. Pene delle Anime del Purgatorio",
+        "pt-BR": "Capítulo III. Penas das Almas do Purgatório"
       }
     },
     {
       "id": "c04",
       "title": {
-        "it": "Capitolo IV. Differenza tra dannati ed Anime purganti"
+        "it": "Capitolo IV. Differenza tra dannati ed Anime purganti",
+        "pt-BR": "Capítulo IV. Diferença entre os condenados e as Almas purgantes"
       }
     },
     {
       "id": "c05",
       "title": {
-        "it": "Capitolo V. Dio mostra la sua bontà anche verso i dannati"
+        "it": "Capitolo V. Dio mostra la sua bontà anche verso i dannati",
+        "pt-BR": "Capítulo V. Deus mostra a sua bondade também para com os condenados"
       }
     },
     {
       "id": "c06",
       "title": {
-        "it": "Capitolo VI. Purificate dal peccato, le Anime purganti scontano giocondamente le pene"
+        "it": "Capitolo VI. Purificate dal peccato, le Anime purganti scontano giocondamente le pene",
+        "pt-BR": "Capítulo VI. Purificadas do pecado, as Almas purgantes expiam alegremente as penas"
       }
     },
     {
       "id": "c07",
       "title": {
-        "it": "Capitolo VII. Con quale violenza d'amore le Anime del Purgatorio bramano di godere Iddio"
+        "it": "Capitolo VII. Con quale violenza d'amore le Anime del Purgatorio bramano di godere Iddio",
+        "pt-BR": "Capítulo VII. Com que violência de amor as Almas do Purgatório anseiam por gozar de Deus"
       }
     },
     {
       "id": "c08",
       "title": {
-        "it": "Capitolo VIII. L'Inferno e il Purgatorio rivelano la mirabile sapienza di Dio"
+        "it": "Capitolo VIII. L'Inferno e il Purgatorio rivelano la mirabile sapienza di Dio",
+        "pt-BR": "Capítulo VIII. O Inferno e o Purgatório revelam a admirável sabedoria de Deus"
       }
     },
     {
       "id": "c09",
       "title": {
-        "it": "Capitolo IX. Necessità del Purgatorio"
+        "it": "Capitolo IX. Necessità del Purgatorio",
+        "pt-BR": "Capítulo IX. Necessidade do Purgatório"
       }
     },
     {
       "id": "c10",
       "title": {
-        "it": "Capitolo X. Natura terribile del Purgatorio"
+        "it": "Capitolo X. Natura terribile del Purgatorio",
+        "pt-BR": "Capítulo X. Natureza terrível do Purgatório"
       }
     },
     {
       "id": "c11",
       "title": {
-        "it": "Capitolo XI. L'amore di Dio che attrae a sé le Anime sante e l'impedimento che esse trovano nel peccato, genera la pena del Purgatorio"
+        "it": "Capitolo XI. L'amore di Dio che attrae a sé le Anime sante e l'impedimento che esse trovano nel peccato, genera la pena del Purgatorio",
+        "pt-BR": "Capítulo XI. O amor de Deus que atrai a si as Almas santas e o impedimento que elas encontram no pecado geram a pena do Purgatório"
       }
     },
     {
       "id": "c12",
       "title": {
-        "it": "Capitolo XII. Come Dio purifica le Anime"
+        "it": "Capitolo XII. Come Dio purifica le Anime",
+        "pt-BR": "Capítulo XII. Como Deus purifica as Almas"
       }
     },
     {
       "id": "c13",
       "title": {
-        "it": "Capitolo XIII. Desiderio ardente delle Anime di trasformarsi in Dio, e sapienza di Dio nell'occultare ad esse le loro imperfezioni"
+        "it": "Capitolo XIII. Desiderio ardente delle Anime di trasformarsi in Dio, e sapienza di Dio nell'occultare ad esse le loro imperfezioni",
+        "pt-BR": "Capítulo XIII. Desejo ardente das Almas de se transformarem em Deus, e sabedoria de Deus em ocultar-lhes as suas imperfeições"
       }
     },
     {
       "id": "c14",
       "title": {
-        "it": "Capitolo XIV. Gioia e dolore delle anime purganti"
+        "it": "Capitolo XIV. Gioia e dolore delle anime purganti",
+        "pt-BR": "Capítulo XIV. Alegria e dor das almas purgantes"
       }
     },
     {
       "id": "c15",
       "title": {
-        "it": "Capitolo XV. Le Anime purganti non possono più meritare"
+        "it": "Capitolo XV. Le Anime purganti non possono più meritare",
+        "pt-BR": "Capítulo XV. As Almas purgantes já não podem merecer"
       }
     },
     {
       "id": "c16",
       "title": {
-        "it": "Capitolo XVI. Le Anime vogliono la perfetta purificazione"
+        "it": "Capitolo XVI. Le Anime vogliono la perfetta purificazione",
+        "pt-BR": "Capítulo XVI. As Almas querem a perfeita purificação"
       }
     },
     {
       "id": "c17",
       "title": {
-        "it": "Capitolo XVII. Esortazioni e rimproveri ai viventi"
+        "it": "Capitolo XVII. Esortazioni e rimproveri ai viventi",
+        "pt-BR": "Capítulo XVII. Exortações e repreensões aos vivos"
       }
     },
     {
       "id": "c18",
       "title": {
-        "it": "Capitolo XVIII. Sofferenza spontanea e lieta delle Anime purganti"
+        "it": "Capitolo XVIII. Sofferenza spontanea e lieta delle Anime purganti",
+        "pt-BR": "Capítulo XVIII. Sofrimento espontâneo e alegre das Almas purgantes"
       }
     },
     {
       "id": "c19",
       "title": {
-        "it": "Capitolo XIX. La Santa conclude la sua dottrina sulle anime del Purgatorio coll'applicazione di ciò che esperimenta nell'anima sua"
+        "it": "Capitolo XIX. La Santa conclude la sua dottrina sulle anime del Purgatorio coll'applicazione di ciò che esperimenta nell'anima sua",
+        "pt-BR": "Capítulo XIX. A Santa conclui a sua doutrina sobre as almas do Purgatório com a aplicação daquilo que experimenta na sua própria alma"
       }
     }
   ]
