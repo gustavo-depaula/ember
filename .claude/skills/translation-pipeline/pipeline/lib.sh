@@ -51,6 +51,20 @@ codexUsed() {
   print $used
 }
 codexOk() { local u=$(codexUsed); [[ -z ${NO_CODEX:-} && -n $u ]] && (( u < ${CODEX_LIMIT:-99} )); }
+# Gemini (agy, Argon high) stands in for Codex's full read while Codex's week is
+# spent: in the Nov 26 planted-error trial it caught 13 of 14 meaning errors,
+# Codex's level. Its week is small (~25 calls spent 9%), so it takes full reads
+# only, never deltas. Usage is read from agy /usage at most every 5 minutes.
+geminiUsed() {
+  local f=$here/gemini-usage
+  if [[ ! -s $f ]] || (( $(date +%s) - $(stat -f %m $f) > 300 )); then
+    ( cd /tmp && agy -p /usage 2>/dev/null ) | awk -F'\t' '/^Gemini Models/ && /Weekly/ {sub("%","",$3); print 100-$3; exit}' > $f.new
+    [[ -s $f.new ]] && mv $f.new $f || rm -f $f.new
+  fi
+  [[ -s $f ]] && print $(<$f)
+}
+geminiOk() { local u=$(geminiUsed); [[ -z ${NO_GEMINI:-} && -n $u ]] && (( u < ${GEMINI_LIMIT:-95} )); }
+geminiModel=${GEMINI_MODEL:-gemini-4-argon-high}
 # Codex translation calls wait under CODEX_GEN_LIMIT (default 97%): at 100% a
 # call fails, and two failures fail the span or send it to a Claude agent session.
 waitForCodex() {
@@ -134,6 +148,31 @@ reviewCall() { # name engine [system-prompt-file]
   local name=$1 eng=$2 sys=${3:-$here/review2.system.md}
   if [[ $eng == claude ]]; then
     claudeCall $sys $run/$name.prompt.md $run/$name.json
+  elif [[ $eng == gemini ]]; then
+    checkDeadline
+    # The prompt goes in on stdin as one stream-json message: a whole book's
+    # read is past the argv limit. No tools are needed; the sandbox keeps it so.
+    { print "Answer directly in the format the instructions ask for. Do not use any tools, do not read or write files: everything you need is below."; print; cat $sys; print; print -- ---; print; cat $run/$name.prompt.md } > $run/$name.gemini.md
+    mkdir -p $run/gemini-cwd $here/gemini-slots
+    # At most GEMINI_SLOTS (default 2) reads at once: agy has a five-hour limit too.
+    local gs= i
+    while [[ -z $gs ]]; do
+      for i in {1..${GEMINI_SLOTS:-2}}; do
+        if mkdir $here/gemini-slots/$i 2>/dev/null; then print $$ > $here/gemini-slots/$i/pid; gs=$here/gemini-slots/$i; break; fi
+        local p=$(cat $here/gemini-slots/$i/pid 2>/dev/null)
+        [[ -n $p ]] && ! kill -0 $p 2>/dev/null && [[ $(cat $here/gemini-slots/$i/pid 2>/dev/null) == $p ]] && rm -rf $here/gemini-slots/$i
+      done
+      [[ -z $gs ]] && sleep 30
+    done
+    python3.13 -c "import json,sys; print(json.dumps({'event':'user','message':{'role':'user','content':open(sys.argv[1]).read()}}))" $run/$name.gemini.md \
+      | ( cd $run/gemini-cwd && agy --input-format stream-json --output-format stream-json --model $geminiModel --print-timeout 3600s --sandbox -p= ) > $run/$name.gemini.jsonl 2> $run/$name.log
+    python3.13 -c "
+import json,sys
+r=[json.loads(l) for l in open(sys.argv[1]) if l.startswith('{')]
+r=[x['result'] for x in r if x.get('event')=='result']
+open(sys.argv[2],'w').write(r[-1].get('response','') if r and r[-1].get('status')=='SUCCESS' else '')
+" $run/$name.gemini.jsonl $run/$name.last.md 2>> $run/$name.log
+    rm -rf $gs
   else
     checkDeadline
     { cat $sys; print; print -- ---; print; cat $run/$name.prompt.md } > $run/$name.codex.md

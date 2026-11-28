@@ -188,10 +188,10 @@ while true; do
   if (( n >= 3 )); then
     last=$run/review-$n.result prev=$run/review-$((n-1)).result
     fulls=$(cat $run/review-*.mode | grep -c '^full$')
-    codexFull=$(for (( i = 1; i <= n; i++ )); do [[ $(<$run/review-$i.mode) == full && $(<$run/review-$i.engine) == codex ]] && print x; done | wc -l)
+    codexFull=$(for (( i = 1; i <= n; i++ )); do [[ $(<$run/review-$i.mode) == full && $(<$run/review-$i.engine) == (codex|gemini) ]] && print x; done | wc -l)
     claudeFull=$(for (( i = 1; i <= n; i++ )); do [[ $(<$run/review-$i.mode) == full && $(<$run/review-$i.engine) == claude ]] && print x; done | wc -l)
-    if (( codexFull == 0 )) && codexOk; then
-      : # one full read by Codex is still owed
+    if (( codexFull == 0 )) && { codexOk || geminiOk }; then
+      : # one full read by Codex (or Gemini standing in) is still owed
     elif (( claudeFull == 0 )); then
       : # and one by Claude
     elif (( fulls >= 2 && $(field $last meaning) == 0 && $(field $prev meaning) == 0 && $(field $last applied) == 0 )); then
@@ -217,8 +217,8 @@ while true; do
     (( r == 3 && $(field $p meaning) >= 3 )) && mode=full
   fi
   # A book gets one full read from each engine; Codex's comes second.
-  codexFull=$(for (( i = 1; i <= n; i++ )); do [[ $(<$run/review-$i.mode) == full && $(<$run/review-$i.engine) == codex ]] && print x; done | wc -l)
-  if (( r >= 2 && codexFull == 0 )) && codexOk; then mode=full; fi
+  codexFull=$(for (( i = 1; i <= n; i++ )); do [[ $(<$run/review-$i.mode) == full && $(<$run/review-$i.engine) == (codex|gemini) ]] && print x; done | wc -l)
+  if (( r >= 2 && codexFull == 0 )) && { codexOk || geminiOk }; then mode=full; fi
   # Claude's full read comes first; later full reads go to Codex, which
   # costs a fraction of Claude's uncached read of the whole book.
   claudeFull=$(for (( i = 1; i <= n; i++ )); do [[ $(<$run/review-$i.mode) == full && $(<$run/review-$i.engine) == claude ]] && print x; done | wc -l)
@@ -227,9 +227,9 @@ while true; do
   # 221 books after its own first read and found 136 meaning-level defects,
   # where Codex's 150 reads after Claude's found 381 (53M Claude tokens spent).
   if (( r >= 2 && codexFull == 0 && claudeFull > 0 )) && [[ -z ${NO_CODEX:-} ]]; then
-    while ! codexOk; do
+    while ! codexOk && ! geminiOk; do
       checkDeadline
-      log "$name: waiting for Codex's full read (codex week $(codexUsed)%)"
+      log "$name: waiting for Codex's full read (codex week $(codexUsed)%, gemini week $(geminiUsed)%)"
       sleep 600
     done
     mode=full
@@ -242,6 +242,7 @@ while true; do
     if codexOk && ! claudeOpen; then log "$name: Claude over its limit; Codex takes the first full read"; eng=codex; fi
   elif (( claudeFull == 0 )); then mode=full; eng=claude
   elif (( codexFull == 0 )) && codexOk; then eng=codex
+  elif (( codexFull == 0 )) && geminiOk; then eng=gemini
   elif [[ $mode == full ]] && codexOk; then eng=codex
   elif [[ $(<$run/review-$n.engine) == claude ]] && codexOk; then eng=codex
   else eng=claude; fi
