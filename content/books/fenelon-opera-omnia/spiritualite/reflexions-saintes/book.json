@@ -19,7 +19,8 @@
   "composed": 1710,
   "languages": [
     "fr-FR",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "fenelon/reflexions-saintes",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "anonymous (Boston: Charles Ewer, 1818)",
       "year": 1818
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,217 +61,248 @@
       "id": "jour-01",
       "title": {
         "fr-FR": "Premier jour. Sur le peu de foi qu’il y a dans le monde",
-        "en-US": "First Day. Of the scarceness of true faith"
+        "en-US": "First Day. Of the scarceness of true faith",
+        "pt-BR": "Primeiro dia. Sobre a pouca fé que há no mundo"
       }
     },
     {
       "id": "jour-02",
       "title": {
         "fr-FR": "Deuxième jour. Sur l’unique chemin du ciel",
-        "en-US": "Second Day. Of the only way to heaven"
+        "en-US": "Second Day. Of the only way to heaven",
+        "pt-BR": "Segundo dia. Sobre o único caminho do céu"
       }
     },
     {
       "id": "jour-03",
       "title": {
         "fr-FR": "Troisième jour. Sur la véritable dévotion",
-        "en-US": "Third Day. Of true devotion"
+        "en-US": "Third Day. Of true devotion",
+        "pt-BR": "Terceiro dia. Sobre a verdadeira devoção"
       }
     },
     {
       "id": "jour-04",
       "title": {
         "fr-FR": "Quatrième jour. Sur la véritable dévotion",
-        "en-US": "Fourth Day. Concerning imperfect conversions"
+        "en-US": "Fourth Day. Concerning imperfect conversions",
+        "pt-BR": "Quarto dia. Sobre a verdadeira devoção"
       }
     },
     {
       "id": "jour-05",
       "title": {
         "fr-FR": "Cinquième jour. Sur le bon esprit",
-        "en-US": "Fifth Day. Of renouncing the world"
+        "en-US": "Fifth Day. Of renouncing the world",
+        "pt-BR": "Quinto dia. Sobre o bom espírito"
       }
     },
     {
       "id": "jour-06",
       "title": {
         "fr-FR": "Sixième jour. Sur la patience dans les peines",
-        "en-US": "Sixth Day. Of patience in sufferings"
+        "en-US": "Sixth Day. Of patience in sufferings",
+        "pt-BR": "Sexto dia. Sobre a paciência nas penas"
       }
     },
     {
       "id": "jour-07",
       "title": {
         "fr-FR": "Septième jour. Sur la soumission et la conformité à la volonté de Dieu",
-        "en-US": "Seventh Day. Of submission and conforudtij to the will of God"
+        "en-US": "Seventh Day. Of submission and conforudtij to the will of God",
+        "pt-BR": "Sétimo dia. Sobre a submissão e a conformidade à vontade de Deus"
       }
     },
     {
       "id": "jour-08",
       "title": {
         "fr-FR": "Huitième jour. Sur les avantages de la prière",
-        "en-US": "Eighth Day. Of prayer"
+        "en-US": "Eighth Day. Of prayer",
+        "pt-BR": "Oitavo dia. Sobre as vantagens da oração"
       }
     },
     {
       "id": "jour-09",
       "title": {
         "fr-FR": "Neuvième jour. Sur l’attention à la voix de Dieu",
-        "en-US": "Ninth Day. Of hearkening to the voice of God. T.  Lord; to whom shall we"
+        "en-US": "Ninth Day. Of hearkening to the voice of God. T.  Lord; to whom shall we",
+        "pt-BR": "Nono dia. Sobre a atenção à voz de Deus"
       }
     },
     {
       "id": "jour-10",
       "title": {
         "fr-FR": "Dixième jour. Sur le bon usage des croix",
-        "en-US": "Tenth Day. Of the right use of affiictions"
+        "en-US": "Tenth Day. Of the right use of affiictions",
+        "pt-BR": "Décimo dia. Sobre o bom uso das cruzes"
       }
     },
     {
       "id": "jour-11",
       "title": {
         "fr-FR": "Onzième jour. Sur la douceur et l’humilité",
-        "en-US": "Eleventh Day. Of meekness and humility"
+        "en-US": "Eleventh Day. Of meekness and humility",
+        "pt-BR": "Décimo primeiro dia. Sobre a mansidão e a humildade"
       }
     },
     {
       "id": "jour-12",
       "title": {
         "fr-FR": "Douzième jour. Sur les défauts d’autrui",
-        "en-US": "Twelfth Day. Of the faults of others"
+        "en-US": "Twelfth Day. Of the faults of others",
+        "pt-BR": "Décimo segundo dia. Sobre os defeitos dos outros"
       }
     },
     {
       "id": "jour-13",
       "title": {
         "fr-FR": "Treizième jour. Sur l’unique nécessaire",
-        "en-US": "Thirteenth Day. Of the one thing necessary"
+        "en-US": "Thirteenth Day. Of the one thing necessary",
+        "pt-BR": "Décimo terceiro dia. Sobre o único necessário"
       }
     },
     {
       "id": "jour-14",
       "title": {
         "fr-FR": "Quatorzième jour. Sur la préparation à la mort",
-        "en-US": "Fourteenth Day. Of preiiaviv. for death"
+        "en-US": "Fourteenth Day. Of preiiaviv. for death",
+        "pt-BR": "Décimo quarto dia. Sobre a preparação para a morte"
       }
     },
     {
       "id": "jour-15",
       "title": {
         "fr-FR": "Quinzième jour. Sur les espérances éternelles",
-        "en-US": "Fifteenth Day. Of our hopes in eternity"
+        "en-US": "Fifteenth Day. Of our hopes in eternity",
+        "pt-BR": "Décimo quinto dia. Sobre as esperanças eternas"
       }
     },
     {
       "id": "jour-16",
       "title": {
         "fr-FR": "Seizième jour. Sur notre pain quotidien",
-        "en-US": "Sixteenth Day. Of our daily bread"
+        "en-US": "Sixteenth Day. Of our daily bread",
+        "pt-BR": "Décimo sexto dia. Sobre o nosso pão cotidiano"
       }
     },
     {
       "id": "jour-17",
       "title": {
         "fr-FR": "Dix-septième jour. Sur la paix de l’âme",
-        "en-US": "Seventeenth Day. Of inward peace"
+        "en-US": "Seventeenth Day. Of inward peace",
+        "pt-BR": "Décimo sétimo dia. Sobre a paz da alma"
       }
     },
     {
       "id": "jour-18",
       "title": {
         "fr-FR": "Dix-huitième jour. Sur les joies trompeuses",
-        "en-US": "Eighteenth Day. Of deceitful joys"
+        "en-US": "Eighteenth Day. Of deceitful joys",
+        "pt-BR": "Décimo oitavo dia. Sobre as alegrias enganosas"
       }
     },
     {
       "id": "jour-19",
       "title": {
         "fr-FR": "Dix-neuvième jour. Sur les saintes larmes",
-        "en-US": "Nineteenth Day. Of holy tears"
+        "en-US": "Nineteenth Day. Of holy tears",
+        "pt-BR": "Décimo nono dia. Sobre as santas lágrimas"
       }
     },
     {
       "id": "jour-20",
       "title": {
         "fr-FR": "Vingtième jour. Sur la prudence du siècle",
-        "en-US": "Twentieth Day. Of ivorldly wisdom"
+        "en-US": "Twentieth Day. Of ivorldly wisdom",
+        "pt-BR": "Vigésimo dia. Sobre a prudência do século"
       }
     },
     {
       "id": "jour-21",
       "title": {
         "fr-FR": "Vingt et unième jour. Sur la confiance en Dieu",
-        "en-US": "Twenty-first Day. Of trust in God"
+        "en-US": "Twenty-first Day. Of trust in God",
+        "pt-BR": "Vigésimo primeiro dia. Sobre a confiança em Deus"
       }
     },
     {
       "id": "jour-22",
       "title": {
         "fr-FR": "Vingt-deuxième jour. Sur la profondeur de la miséricorde de Dieu",
-        "en-US": "Twenty-second Day. Of the depth of God's inercy"
+        "en-US": "Twenty-second Day. Of the depth of God's inercy",
+        "pt-BR": "Vigésimo segundo dia. Sobre a profundidade da misericórdia de Deus"
       }
     },
     {
       "id": "jour-23",
       "title": {
         "fr-FR": "Vingt-troisième jour. Sur la douceur du joug de Jésus-Christ",
-        "en-US": "Twenty-third Day. Of the easiness of ChrisVs yoke"
+        "en-US": "Twenty-third Day. Of the easiness of ChrisVs yoke",
+        "pt-BR": "Vigésimo terceiro dia. Sobre a suavidade do jugo de Jesus Cristo"
       }
     },
     {
       "id": "jour-24",
       "title": {
         "fr-FR": "Vingt-quatrième jour. Sur la fausse liberté",
-        "en-US": "Twenty-fourth Day. Of false liberty"
+        "en-US": "Twenty-fourth Day. Of false liberty",
+        "pt-BR": "Vigésimo quarto dia. Sobre a falsa liberdade"
       }
     },
     {
       "id": "jour-25",
       "title": {
         "fr-FR": "Vingt-cinquième jour. Sur la détermination entière à être à Dieu",
-        "en-US": "Twenty-fifth Day. Of the jyerfect devoting of ourselves to God"
+        "en-US": "Twenty-fifth Day. Of the jyerfect devoting of ourselves to God",
+        "pt-BR": "Vigésimo quinto dia. Sobre a determinação inteira de ser de Deus"
       }
     },
     {
       "id": "jour-26",
       "title": {
         "fr-FR": "Vingt-sixième jour. Sur la capitulation qu’on voudroit faire avec Dieu",
-        "en-US": "Twenty-sixth Day. Of the terms men would make with God"
+        "en-US": "Twenty-sixth Day. Of the terms men would make with God",
+        "pt-BR": "Vigésimo sexto dia. Sobre a capitulação que se quereria fazer com Deus"
       }
     },
     {
       "id": "jour-27",
       "title": {
         "fr-FR": "Vingt-septième jour. Sur le bon emploi du temps",
-        "en-US": "Twenty-seventh Day. Of spending our time well"
+        "en-US": "Twenty-seventh Day. Of spending our time well",
+        "pt-BR": "Vigésimo sétimo dia. Sobre o bom emprego do tempo"
       }
     },
     {
       "id": "jour-28",
       "title": {
         "fr-FR": "Vingt-huitième jour. Sur la présence de Dieu",
-        "en-US": "Twenty-eighth Day. Of the presence of God"
+        "en-US": "Twenty-eighth Day. Of the presence of God",
+        "pt-BR": "Vigésimo oitavo dia. Sobre a presença de Deus"
       }
     },
     {
       "id": "jour-29",
       "title": {
         "fr-FR": "Vingt-neuvième jour. Sur l’amour que Dieu a pour nous",
-        "en-US": "Twenty-ninth Day. On the love God hath for us"
+        "en-US": "Twenty-ninth Day. On the love God hath for us",
+        "pt-BR": "Vigésimo nono dia. Sobre o amor que Deus tem por nós"
       }
     },
     {
       "id": "jour-30",
       "title": {
         "fr-FR": "Trentième jour. Sur l’amour que nous devons avoir pour Dieu",
-        "en-US": "Thirtieth Day. Of the love we ought to have for God"
+        "en-US": "Thirtieth Day. Of the love we ought to have for God",
+        "pt-BR": "Trigésimo dia. Sobre o amor que devemos ter a Deus"
       }
     },
     {
       "id": "jour-31",
       "title": {
         "fr-FR": "Trente et unième jour. Sur les sentimens de l’amour-divin",
-        "en-US": "Thirty-first Day. Sentiments of divine love"
+        "en-US": "Thirty-first Day. Sentiments of divine love",
+        "pt-BR": "Trigésimo primeiro dia. Sobre os sentimentos do amor divino"
       }
     }
   ]
