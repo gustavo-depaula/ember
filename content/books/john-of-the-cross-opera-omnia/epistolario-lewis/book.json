@@ -16,13 +16,19 @@
   },
   "composed": "1581–1591",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "john-of-the-cross/epistolario",
   "editions": {
     "en-US": {
       "translator": "David Lewis (prose), with Benedict Zimmerman",
       "year": 1919
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,109 +45,127 @@
     {
       "id": "c01",
       "title": {
-        "en-US": "Letter 1. To Mother Catherine of Jesus"
+        "en-US": "Letter 1. To Mother Catherine of Jesus",
+        "pt-BR": "Carta 1. À Madre Catarina de Jesus"
       }
     },
     {
       "id": "c02",
       "title": {
-        "en-US": "Letter 2. To the Religious in Veas"
+        "en-US": "Letter 2. To the Religious in Veas",
+        "pt-BR": "Carta 2. Às religiosas de Beas"
       }
     },
     {
       "id": "c03",
       "title": {
-        "en-US": "Letter 3. To the Religious of Veas"
+        "en-US": "Letter 3. To the Religious of Veas",
+        "pt-BR": "Carta 3. Às religiosas de Beas"
       }
     },
     {
       "id": "c04",
       "title": {
-        "en-US": "Letter 4. To Mother Eleanora Baptist"
+        "en-US": "Letter 4. To Mother Eleanora Baptist",
+        "pt-BR": "Carta 4. À Madre Leonor Batista"
       }
     },
     {
       "id": "c05",
       "title": {
-        "en-US": "Letter 5. To Mother Anne of St. Albert"
+        "en-US": "Letter 5. To Mother Anne of St. Albert",
+        "pt-BR": "Carta 5. À Madre Ana de Santo Alberto"
       }
     },
     {
       "id": "c06",
       "title": {
-        "en-US": "Letter 6. To the Same Religious"
+        "en-US": "Letter 6. To the Same Religious",
+        "pt-BR": "Carta 6. À mesma religiosa"
       }
     },
     {
       "id": "c07",
       "title": {
-        "en-US": "Letter 7. To the Same Religious"
+        "en-US": "Letter 7. To the Same Religious",
+        "pt-BR": "Carta 7. À mesma religiosa"
       }
     },
     {
       "id": "c08",
       "title": {
-        "en-US": "Letter 8. To F. Ambrose Mariano of St. Benedict"
+        "en-US": "Letter 8. To F. Ambrose Mariano of St. Benedict",
+        "pt-BR": "Carta 8. Ao Padre Ambrósio Mariano de São Bento"
       }
     },
     {
       "id": "c09",
       "title": {
-        "en-US": "Letter 9. To A Young Lady at Madrid"
+        "en-US": "Letter 9. To A Young Lady at Madrid",
+        "pt-BR": "Carta 9. A uma jovem de Madri"
       }
     },
     {
       "id": "c10",
       "title": {
-        "en-US": "Letter 10. To A Spiritual Son in Religion"
+        "en-US": "Letter 10. To A Spiritual Son in Religion",
+        "pt-BR": "Carta 10. A um filho espiritual religioso"
       }
     },
     {
       "id": "c11",
       "title": {
-        "en-US": "Letter 11. To Mother Eleonor of St. Gabriel"
+        "en-US": "Letter 11. To Mother Eleonor of St. Gabriel",
+        "pt-BR": "Carta 11. À Madre Leonor de São Gabriel"
       }
     },
     {
       "id": "c12",
       "title": {
-        "en-US": "Letter 12. To Mother Mary of Jesus"
+        "en-US": "Letter 12. To Mother Mary of Jesus",
+        "pt-BR": "Carta 12. À Madre Maria de Jesus"
       }
     },
     {
       "id": "c13",
       "title": {
-        "en-US": "Letter 13. To Mother Magdalen of the Holy Ghost"
+        "en-US": "Letter 13. To Mother Magdalen of the Holy Ghost",
+        "pt-BR": "Carta 13. À Madre Madalena do Espírito Santo"
       }
     },
     {
       "id": "c14",
       "title": {
-        "en-US": "Letter 14. To Dona Juana de Pedraca"
+        "en-US": "Letter 14. To Dona Juana de Pedraca",
+        "pt-BR": "Carta 14. A Dona Joana de Pedraza"
       }
     },
     {
       "id": "c15",
       "title": {
-        "en-US": "Letter 15. To Mother Mary of Jesus"
+        "en-US": "Letter 15. To Mother Mary of Jesus",
+        "pt-BR": "Carta 15. À Madre Maria de Jesus"
       }
     },
     {
       "id": "c16",
       "title": {
-        "en-US": "Letter 16. To Mother Anne of Jesus"
+        "en-US": "Letter 16. To Mother Anne of Jesus",
+        "pt-BR": "Carta 16. À Madre Ana de Jesus"
       }
     },
     {
       "id": "c17",
       "title": {
-        "en-US": "Letter 17. To Mother Mary of the Incarnation"
+        "en-US": "Letter 17. To Mother Mary of the Incarnation",
+        "pt-BR": "Carta 17. À Madre Maria da Encarnação"
       }
     },
     {
       "id": "c18",
       "title": {
-        "en-US": "Letter 18. To Dona Ana de Penalosa He Informs Her of His Recent Illness"
+        "en-US": "Letter 18. To Dona Ana de Penalosa He Informs Her of His Recent Illness",
+        "pt-BR": "Carta 18. A Dona Ana de Peñalosa: informa-a da sua recente enfermidade"
       }
     }
   ]
