@@ -14,12 +14,13 @@
   "description": {
     "la": "Canones primi concilii Lateranensis (1123) sub Callisto II, post concordatum Wormatiense celebrati.",
     "en-US": "The twenty-two canons of the ninth ecumenical council, held at the Lateran in 1123 under Callistus II after the Concordat of Worms: against simony and lay investiture, clerical concubinage and incest, and the indulgence for the Crusade. Latin text with Schroeder's English (1937).",
-    "pt-BR": "Os vinte e dois cânones do nono concílio ecumênico, reunido no Latrão em 1123 sob Calisto II, após a Concordata de Worms: contra a simonia e a investidura leiga, o concubinato clerical e a cruzada."
+    "pt-BR": "Os vinte e dois cânones do nono concílio ecumênico, reunido no Latrão em 1123 sob Calisto II, após a Concordata de Worms: contra a simonia e a investidura leiga, o concubinato clerical e as uniões entre consanguíneos, e a indulgência para a cruzada. Texto latino com a tradução inglesa de Schroeder (1937)."
   },
   "composed": "1123",
   "languages": [
     "la",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "councils/lateran-i",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "H. J. Schroeder, O.P.",
       "year": 1937
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,7 +61,8 @@
       "id": "ch001",
       "title": {
         "la": "Concilium Lateranum I (1123)",
-        "en-US": "First Lateran Council (1123)"
+        "en-US": "First Lateran Council (1123)",
+        "pt-BR": "Primeiro Concílio de Latrão (1123)"
       }
     }
   ]
