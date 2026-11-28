@@ -18,13 +18,19 @@
   },
   "composed": "c. 1160-1170",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "richard/de-quatuor-gradibus-violentae-caritatis",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 196)",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,13 +47,15 @@
     {
       "id": "c001",
       "title": {
-        "la": "De quatuor gradibus violentae charitatis (pars 1)"
+        "la": "De quatuor gradibus violentae charitatis (pars 1)",
+        "pt-BR": "Sobre os quatro graus da caridade violenta (parte 1)"
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "De quatuor gradibus violentae charitatis (pars 2)"
+        "la": "De quatuor gradibus violentae charitatis (pars 2)",
+        "pt-BR": "Sobre os quatro graus da caridade violenta (parte 2)"
       }
     }
   ]
