@@ -18,13 +18,19 @@
   },
   "composed": "1551",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "catherine-of-genoa/trattato-del-purgatorio",
   "editions": {
     "en-US": {
       "translator": "Anonymous (Catholic Publication Society, introduction by I. T. Hecker)",
       "year": 1874
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,109 +47,127 @@
     {
       "id": "intro",
       "title": {
-        "en-US": "Argument"
+        "en-US": "Argument",
+        "pt-BR": "Argumento"
       }
     },
     {
       "id": "c01",
       "title": {
-        "en-US": "Chapter I. The state of souls in purgatory.--They are exempt from all self-love."
+        "en-US": "Chapter I. The state of souls in purgatory.--They are exempt from all self-love.",
+        "pt-BR": "Capítulo I. O estado das almas no purgatório.—Estão isentas de todo amor-próprio."
       }
     },
     {
       "id": "c02",
       "title": {
-        "en-US": "Chapter II. The joy of souls in purgatory.--The saint illustrates their ever increasing vision of God.--The difficulty of speaking about their state."
+        "en-US": "Chapter II. The joy of souls in purgatory.--The saint illustrates their ever increasing vision of God.--The difficulty of speaking about their state.",
+        "pt-BR": "Capítulo II. A alegria das almas no purgatório.—A santa ilustra a sua visão de Deus, sempre crescente.—A dificuldade de falar do seu estado."
       }
     },
     {
       "id": "c03",
       "title": {
-        "en-US": "Chapter III. Separation from God is the greatest pain of purgatory.--In this, purgatory differs from hell."
+        "en-US": "Chapter III. Separation from God is the greatest pain of purgatory.--In this, purgatory differs from hell.",
+        "pt-BR": "Capítulo III. A separação de Deus é a maior pena do purgatório.—Nisto o purgatório difere do inferno."
       }
     },
     {
       "id": "c04",
       "title": {
-        "en-US": "Chapter IV. The difference between the state of the souls in hell and that of those in purgatory.--Reflections of the saint upon those who neglect their salvation."
+        "en-US": "Chapter IV. The difference between the state of the souls in hell and that of those in purgatory.--Reflections of the saint upon those who neglect their salvation.",
+        "pt-BR": "Capítulo IV. A diferença entre o estado das almas no inferno e o das que estão no purgatório.—Reflexões da santa sobre os que descuidam da sua salvação."
       }
     },
     {
       "id": "c05",
       "title": {
-        "en-US": "Chapter V. Of the peace and joy which are found in purgatory"
+        "en-US": "Chapter V. Of the peace and joy which are found in purgatory",
+        "pt-BR": "Capítulo V. Da paz e da alegria que se encontram no purgatório"
       }
     },
     {
       "id": "c06",
       "title": {
-        "en-US": "Chapter VI. A comparison to express with how great violence of love the souls in purgatory desire to enjoy God."
+        "en-US": "Chapter VI. A comparison to express with how great violence of love the souls in purgatory desire to enjoy God.",
+        "pt-BR": "Capítulo VI. Comparação para exprimir com quão grande veemência de amor as almas do purgatório desejam gozar de Deus."
       }
     },
     {
       "id": "c07",
       "title": {
-        "en-US": "Chapter VII. Of the marvelous wisdom of God in the creation of purgatory and of hell."
+        "en-US": "Chapter VII. Of the marvelous wisdom of God in the creation of purgatory and of hell.",
+        "pt-BR": "Capítulo VII. Da admirável sabedoria de Deus na criação do purgatório e do inferno."
       }
     },
     {
       "id": "c08",
       "title": {
-        "en-US": "Chapter VIII. Of the necessity of purgatory, and of its terrific character"
+        "en-US": "Chapter VIII. Of the necessity of purgatory, and of its terrific character",
+        "pt-BR": "Capítulo VIII. Da necessidade do purgatório e do seu caráter terrível"
       }
     },
     {
       "id": "c09",
       "title": {
-        "en-US": "Chapter IX. How God and the soul reciprocally regard each other in purgatory.--The saint confesses that she has no words to express these things."
+        "en-US": "Chapter IX. How God and the soul reciprocally regard each other in purgatory.--The saint confesses that she has no words to express these things.",
+        "pt-BR": "Capítulo IX. Como Deus e a alma se olham reciprocamente no purgatório.—A santa confessa que não tem palavras para exprimir estas coisas."
       }
     },
     {
       "id": "c10",
       "title": {
-        "en-US": "Chapter X. How God makes use of purgatory to complete the purification of the soul.--That she acquires therein a purity so great that if she were yet to remain after her purification she would cease to suffer."
+        "en-US": "Chapter X. How God makes use of purgatory to complete the purification of the soul.--That she acquires therein a purity so great that if she were yet to remain after her purification she would cease to suffer.",
+        "pt-BR": "Capítulo X. Como Deus se serve do purgatório para completar a purificação da alma.—Que ela adquire ali uma pureza tão grande que, se ainda tivesse de permanecer depois de purificada, deixaria de sofrer."
       }
     },
     {
       "id": "c11",
       "title": {
-        "en-US": "Chapter XI. The desire of souls in purgatory to be purified from every stain of sin.--The wisdom of God in veiling from them their defects."
+        "en-US": "Chapter XI. The desire of souls in purgatory to be purified from every stain of sin.--The wisdom of God in veiling from them their defects.",
+        "pt-BR": "Capítulo XI. O desejo das almas do purgatório de serem purificadas de toda mancha de pecado.—A sabedoria de Deus em ocultar-lhes os seus defeitos."
       }
     },
     {
       "id": "c12",
       "title": {
-        "en-US": "Chapter XII. How joy and suffering are united in purgatory"
+        "en-US": "Chapter XII. How joy and suffering are united in purgatory",
+        "pt-BR": "Capítulo XII. Como a alegria e o sofrimento se unem no purgatório"
       }
     },
     {
       "id": "c13",
       "title": {
-        "en-US": "Chapter XIII. The souls in purgatory are not in a state to merit.--How they regard the suffrages offered for them in this world."
+        "en-US": "Chapter XIII. The souls in purgatory are not in a state to merit.--How they regard the suffrages offered for them in this world.",
+        "pt-BR": "Capítulo XIII. As almas do purgatório não estão em estado de merecer.—Como consideram os sufrágios oferecidos por elas neste mundo."
       }
     },
     {
       "id": "c14",
       "title": {
-        "en-US": "Chapter XIV. Of the submission of the souls in purgatory to the will of God"
+        "en-US": "Chapter XIV. Of the submission of the souls in purgatory to the will of God",
+        "pt-BR": "Capítulo XIV. Da submissão das almas do purgatório à vontade de Deus"
       }
     },
     {
       "id": "c15",
       "title": {
-        "en-US": "Chapter XV. Reproaches of the soul in purgatory to persons in this world"
+        "en-US": "Chapter XV. Reproaches of the soul in purgatory to persons in this world",
+        "pt-BR": "Capítulo XV. Censuras da alma do purgatório às pessoas deste mundo"
       }
     },
     {
       "id": "c16",
       "title": {
-        "en-US": "Chapter XVI. Showing that the sufferings of the souls in purgatory do not prevent their peace and joy."
+        "en-US": "Chapter XVI. Showing that the sufferings of the souls in purgatory do not prevent their peace and joy.",
+        "pt-BR": "Capítulo XVI. Mostra-se que os sofrimentos das almas do purgatório não impedem a sua paz e alegria."
       }
     },
     {
       "id": "c17",
       "title": {
-        "en-US": "Chapter XVII. Which concludes with an application of all that has been said concerning the souls in purgatory to what the saint experiences in her own soul."
+        "en-US": "Chapter XVII. Which concludes with an application of all that has been said concerning the souls in purgatory to what the saint experiences in her own soul.",
+        "pt-BR": "Capítulo XVII. Que conclui com uma aplicação de tudo o que foi dito sobre as almas do purgatório ao que a santa experimenta em sua própria alma."
       }
     }
   ]
