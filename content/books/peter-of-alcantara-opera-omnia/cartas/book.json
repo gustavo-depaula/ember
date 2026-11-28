@@ -19,7 +19,8 @@
   "composed": "1562",
   "languages": [
     "es-ES",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "peter-of-alcantara/cartas",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "G. W. (Giles Willoughby)",
       "year": 1632
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "es-ES",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,13 +61,15 @@
       "id": "a-teresa-1562",
       "title": {
         "es-ES": "Carta a Santa Teresa (14 de abril de 1562)",
-        "en-US": "Letter to St. Teresa (14 April 1562)"
+        "en-US": "Letter to St. Teresa (14 April 1562)",
+        "pt-BR": "Carta a Santa Teresa (14 de abril de 1562)"
       }
     },
     {
       "id": "al-obispo-de-avila-1562",
       "title": {
-        "es-ES": "Carta al obispo de Ávila sobre la fundación de San José (1562)"
+        "es-ES": "Carta al obispo de Ávila sobre la fundación de San José (1562)",
+        "pt-BR": "Carta ao bispo de Ávila sobre a fundação de São José (1562)"
       }
     }
   ]
