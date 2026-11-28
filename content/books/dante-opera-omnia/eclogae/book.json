@@ -19,12 +19,18 @@
   },
   "composed": "1319-1320",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "dante/eclogae",
   "editions": {
     "la": {
       "editor": "transcription on La Wikisource"
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,31 +47,36 @@
     {
       "id": "eclogae",
       "title": {
-        "la": "Eclogae"
+        "la": "Eclogae",
+        "pt-BR": "Éclogas"
       },
       "children": [
         {
           "id": "carmen-iohannis",
           "title": {
-            "la": "Carmen Iohannis de Virgilio ad Dantem"
+            "la": "Carmen Iohannis de Virgilio ad Dantem",
+            "pt-BR": "Carta em versos de Giovanni del Virgilio a Dante"
           }
         },
         {
           "id": "ecloga-1",
           "title": {
-            "la": "Ecloga prima Dantis ad Iohannem de Virgilio"
+            "la": "Ecloga prima Dantis ad Iohannem de Virgilio",
+            "pt-BR": "Primeira Écloga de Dante a Giovanni del Virgilio"
           }
         },
         {
           "id": "ecloga-responsiva",
           "title": {
-            "la": "Ecloga responsiva Iohannis de Virgilio ad Dantem"
+            "la": "Ecloga responsiva Iohannis de Virgilio ad Dantem",
+            "pt-BR": "Écloga responsiva de Giovanni del Virgilio a Dante"
           }
         },
         {
           "id": "ecloga-2",
           "title": {
-            "la": "Ecloga secunda Dantis ad Iohannem de Virgilio"
+            "la": "Ecloga secunda Dantis ad Iohannem de Virgilio",
+            "pt-BR": "Segunda Écloga de Dante a Giovanni del Virgilio"
           }
         }
       ]
