@@ -2,13 +2,16 @@
   "id": "mar-jacob-canticle-on-edessa",
   "cover": "quarter",
   "name": {
-    "en-US": "Canticle on Edessa"
+    "en-US": "Canticle on Edessa",
+    "pt-BR": "Cântico sobre Edessa"
   },
   "author": {
-    "en-US": "Mar Jacob (452-521)"
+    "en-US": "Mar Jacob (452-521)",
+    "pt-BR": "Mar Jacó (452-521)"
   },
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "sources": [
     {
@@ -21,11 +24,19 @@
     {
       "id": "ch001",
       "title": {
-        "en-US": "Canticle on Edessa"
+        "en-US": "Canticle on Edessa",
+        "pt-BR": "Cântico sobre Edessa"
       }
     }
   ],
   "arrived": {
     "en-US": "2026-06-04"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
+    }
   }
 }
