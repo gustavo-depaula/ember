@@ -17,13 +17,19 @@
   },
   "composed": "680–681",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "councils/constantinople-iii",
   "editions": {
     "la": {
       "editor": "Conciliorum Oecumenicorum Decreta (Bologna 1962), ancient Latin versions, via Latin Wikisource / Documenta Catholica Omnia",
       "year": 1962
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -40,7 +46,8 @@
     {
       "id": "ch001",
       "title": {
-        "la": "Concilium Constantinopolitanum III (680–681)"
+        "la": "Concilium Constantinopolitanum III (680–681)",
+        "pt-BR": "Terceiro Concílio de Constantinopla (680–681)"
       }
     }
   ]
