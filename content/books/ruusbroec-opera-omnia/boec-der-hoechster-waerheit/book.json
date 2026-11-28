@@ -19,7 +19,8 @@
   "composed": "c. 1340-1350",
   "languages": [
     "dum",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "ruusbroec/boec-der-hoechster-waerheit",
   "editions": {
@@ -31,6 +32,11 @@
       "translator": "C. A. Wynschenk Dom",
       "year": 1916,
       "editor": "Evelyn Underhill (introduction and notes)"
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -56,105 +62,120 @@
       "id": "prologhe",
       "title": {
         "dum": "Prologhe",
-        "en-US": "Prologue"
+        "en-US": "Prologue",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "c001",
       "title": {
         "dum": "I. Hier seghet hi wat dat die sake was, dat hi dit boecsken makede",
-        "en-US": "1. Wherefore This Book Was Written"
+        "en-US": "1. Wherefore This Book Was Written",
+        "pt-BR": "1. Por que este livro foi escrito"
       }
     },
     {
       "id": "c002",
       "title": {
         "dum": "II. Hier seit hi een recapitulacie van der alre hoechster leren, die hi in allen sinen boeken geschreven heeft",
-        "en-US": "2. A Short Repetition of All the Highest Teachings Written by the Author"
+        "en-US": "2. A Short Repetition of All the Highest Teachings Written by the Author",
+        "pt-BR": "2. Breve repetição de todos os ensinamentos mais altos escritos pelo autor"
       }
     },
     {
       "id": "c003",
       "title": {
         "dum": "III. Vander eninghen overmits middel",
-        "en-US": "3. Of the Union Through Means"
+        "en-US": "3. Of the Union Through Means",
+        "pt-BR": "3. Da união por meios"
       }
     },
     {
       "id": "c004",
       "title": {
         "dum": "IV. Van verkeerden ledighen menschen",
-        "en-US": "4. Of the Men Who Practise a False Vacancy"
+        "en-US": "4. Of the Men Who Practise a False Vacancy",
+        "pt-BR": "4. Dos homens que praticam uma falsa vacuidade"
       }
     },
     {
       "id": "c005",
       "title": {
         "dum": "V. Vander eninghe sonder middel",
-        "en-US": "5. Of the Union \\vi1hoit Means"
+        "en-US": "5. Of the Union \\vi1hoit Means",
+        "pt-BR": "5. Da união sem meios"
       }
     },
     {
       "id": "c006",
       "title": {
         "dum": "VI. Van hemelscher ghesonden en van helscher qualen",
-        "en-US": "6. Of Heavenly Weal and Hellish Woe"
+        "en-US": "6. Of Heavenly Weal and Hellish Woe",
+        "pt-BR": "6. Da ventura celeste e da pena infernal"
       }
     },
     {
       "id": "c007",
       "title": {
         "dum": "VII. Waer omme alle goede menschen hier niet toe en comen",
-        "en-US": "7. Showing Wherefore All Good Men Do Not Attain to the Unmediated Union with God"
+        "en-US": "7. Showing Wherefore All Good Men Do Not Attain to the Unmediated Union with God",
+        "pt-BR": "7. Em que se mostra por que nem todos os homens bons alcançam a união imediata com Deus"
       }
     },
     {
       "id": "c008",
       "title": {
         "dum": "VIII. Hoe hem die ynnighe mensce oefenen sal, dat hi Gode verenicht moghe werden sonder middel",
-        "en-US": "8. Showing How the Inward Man Should Exercise Himself, That He May Be United with God Without Means"
+        "en-US": "8. Showing How the Inward Man Should Exercise Himself, That He May Be United with God Without Means",
+        "pt-BR": "8. Em que se mostra como o homem interior deve exercitar-se para ser unido a Deus sem meios"
       }
     },
     {
       "id": "c009",
       "title": {
         "dum": "IX. Van sommighen werken der ghenaden Gods",
-        "en-US": "9. "
+        "en-US": "9. ",
+        "pt-BR": "9. Da operação interior da graça de Deus"
       }
     },
     {
       "id": "c010",
       "title": {
         "dum": "X. Vanden behaghene der godliker persone, ende vanden behaghene tusscen God ende den goeden menschen",
-        "en-US": "10. "
+        "en-US": "10. ",
+        "pt-BR": "10. Do mútuo comprazimento das Pessoas divinas e do mútuo comprazimento entre Deus e os homens bons"
       }
     },
     {
       "id": "c011",
       "title": {
         "dum": "XI. Hoe die goede menschen, in haren scouwene Gods minne voir hebben, ende hoe sy te Gode verhaven werden",
-        "en-US": "11. How Good Men in Their Contemplation Have the Love of God Before Them, and How They Are Lifted Up Into God"
+        "en-US": "11. How Good Men in Their Contemplation Have the Love of God Before Them, and How They Are Lifted Up Into God",
+        "pt-BR": "11. Como os homens bons, na sua contemplação, têm diante de si o Amor de Deus, e como são elevados até Deus"
       }
     },
     {
       "id": "c012",
       "title": {
         "dum": "XII. Vander hoechster enicheit sonder differencie, dat is sonder ondersceit",
-        "en-US": "12. Of the Highest Union, Without Difference or Distinction"
+        "en-US": "12. Of the Highest Union, Without Difference or Distinction",
+        "pt-BR": "12. Da união mais alta, sem diferença nem distinção"
       }
     },
     {
       "id": "c013",
       "title": {
         "dum": "XIII. Van Christus drivoldech ghebet, dat wy één met Gode werden moghen",
-        "en-US": "13. Of the Threefold Prayer of Christ, That We Might Be One with God"
+        "en-US": "13. Of the Threefold Prayer of Christ, That We Might Be One with God",
+        "pt-BR": "13. Da tríplice oração de Cristo, para que sejamos um com Deus"
       }
     },
     {
       "id": "c014",
       "title": {
         "dum": "XIV. Hier laet hem de auctoir onder die sentencie der heyligher Kerken van allen dien dat hi ghescreven heeft",
-        "en-US": "14. Here the Author Declares That He Submits All That He Has Written to the Judgment of Holy Church"
+        "en-US": "14. Here the Author Declares That He Submits All That He Has Written to the Judgment of Holy Church",
+        "pt-BR": "14. Aqui o autor declara que submete tudo o que escreveu ao juízo da santa Igreja"
       }
     }
   ]
