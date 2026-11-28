@@ -1,0 +1,7 @@
+# O editor ao leitor, 1643
+
+MEU caro leitor, sei bem que, para garantir a tua estima por esta pequena obra que te apresento, basta saberes que o seu autor é o bem-aventurado Francisco de Sales: um espírito tão santo, tão virtuoso e tão iluminado não poderia falar de tal assunto senão de modo santo e digno de ser ouvido.
+
+Não creio contrariar os seus desejos ao publicá-la. Ele a guardou consigo por muito tempo, por ser uma das primeiras tentativas da sua pena. Contudo, é bem concebível que a sua incomparável caridade o tivesse levado a dá-la a ti ele mesmo, se a morte não tivesse impedido o plano que formara de dar ao público mais escritos seus, não menos úteis do que os que agora circulam por toda parte com tão alta aprovação e tão bons frutos. Sem dúvida o teria feito numa forma mais perfeita e elaborada. Seja como for, aqui está ela, exatamente como saiu das suas mãos e como foi encontrada depois da sua morte. As pessoas a quem a deixou ou a guardaram para sua própria consolação ou, por alguma outra boa razão, não julgaram conveniente publicá-la mais cedo. O texto latino foi acrescentado na margem, para torná-la mais clara pela comparação de um com o outro.* As almas adiantadas e experimentadas na vida interior encontrarão nela, como espero, satisfação. Mas peço-te, caro leitor, se desejas tirar proveito dela, que a leias com um espírito tão reverente quanto exige a santidade do assunto.
+
+* Isto não foi feito pelo cônego Mackey na tradução.

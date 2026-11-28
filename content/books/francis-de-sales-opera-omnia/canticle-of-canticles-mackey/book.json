@@ -15,13 +15,19 @@
   },
   "composed": 1595,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "francis-de-sales/explication-mystique-du-cantique",
   "editions": {
     "en-US": {
       "editor": "H. B. Mackey, O.S.B., foreword by the Archbishop of Westminster (London: Burns & Oates, 1908)",
       "year": 1908
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,61 +44,71 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Foreword by the Archbishop of Westminster"
+        "en-US": "Foreword by the Archbishop of Westminster",
+        "pt-BR": "Apresentação do Arcebispo de Westminster"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "The Publisher to the Reader, 1643"
+        "en-US": "The Publisher to the Reader, 1643",
+        "pt-BR": "O editor ao leitor, 1643"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "chapter-04",
       "title": {
-        "en-US": "Argument"
+        "en-US": "Argument",
+        "pt-BR": "Argumento"
       }
     },
     {
       "id": "chapter-05",
       "title": {
-        "en-US": "Discourse I: The First Hindrance and Its Remedy"
+        "en-US": "Discourse I: The First Hindrance and Its Remedy",
+        "pt-BR": "Discurso I: O primeiro obstáculo e o seu remédio"
       }
     },
     {
       "id": "chapter-06",
       "title": {
-        "en-US": "Discourse II: The Second Hindrance and Its Remedy"
+        "en-US": "Discourse II: The Second Hindrance and Its Remedy",
+        "pt-BR": "Discurso II: O segundo obstáculo e o seu remédio"
       }
     },
     {
       "id": "chapter-07",
       "title": {
-        "en-US": "Discourse III: The Third Hindrance and Its Remedy"
+        "en-US": "Discourse III: The Third Hindrance and Its Remedy",
+        "pt-BR": "Discurso III: O terceiro obstáculo e o seu remédio"
       }
     },
     {
       "id": "chapter-08",
       "title": {
-        "en-US": "Discourse IV: The Fourth Hindrance and Its Remedy"
+        "en-US": "Discourse IV: The Fourth Hindrance and Its Remedy",
+        "pt-BR": "Discurso IV: O quarto obstáculo e o seu remédio"
       }
     },
     {
       "id": "chapter-09",
       "title": {
-        "en-US": "Discourse V: The Fifth Hindrance and Its Remedy"
+        "en-US": "Discourse V: The Fifth Hindrance and Its Remedy",
+        "pt-BR": "Discurso V: O quinto obstáculo e o seu remédio"
       }
     },
     {
       "id": "chapter-10",
       "title": {
-        "en-US": "Discourse VI: The Soul United to God"
+        "en-US": "Discourse VI: The Soul United to God",
+        "pt-BR": "Discurso VI: A alma unida a Deus"
       }
     }
   ]
