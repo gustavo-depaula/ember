@@ -18,13 +18,19 @@
   },
   "composed": "1694",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/lettre-a-louis-xiv",
   "editions": {
     "fr-FR": {
       "editor": "Project Gutenberg, Distributed Proofreaders Europe",
       "year": 2004
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "lettre",
       "title": {
-        "fr-FR": "Lettre à Louis XIV"
+        "fr-FR": "Lettre à Louis XIV",
+        "pt-BR": "Carta a Luís XIV"
       }
     }
   ]
