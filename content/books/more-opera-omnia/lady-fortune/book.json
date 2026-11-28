@@ -15,13 +15,19 @@
   },
   "composed": 1504,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "more/lady-fortune",
   "editions": {
     "en-US": {
       "editor": "Thomas More (London: 1557)",
       "year": 1557
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,49 +44,57 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Chapter 1"
+        "en-US": "Chapter 1",
+        "pt-BR": "Capítulo 1"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "The Prologue"
+        "en-US": "The Prologue",
+        "pt-BR": "O Prólogo"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "Chapter 3"
+        "en-US": "Chapter 3",
+        "pt-BR": "Capítulo 3"
       }
     },
     {
       "id": "chapter-04",
       "title": {
-        "en-US": "FOrtune, O myghty & varyable"
+        "en-US": "FOrtune, O myghty & varyable",
+        "pt-BR": "Fortuna, ó poderosa e variável"
       }
     },
     {
       "id": "chapter-05",
       "title": {
-        "en-US": "Chapter 5"
+        "en-US": "Chapter 5",
+        "pt-BR": "Capítulo 5"
       }
     },
     {
       "id": "part-6",
       "title": {
-        "en-US": "The wordes of Fortune to the people. ꝙ. Tho. Mo"
+        "en-US": "The wordes of Fortune to the people. ꝙ. Tho. Mo",
+        "pt-BR": "As palavras da Fortuna ao povo. Quod Tho. Mo."
       },
       "children": [
         {
           "id": "chapter-06",
           "title": {
-            "en-US": "The wordes of Fortune to the people. ꝙ. Tho. Mo"
+            "en-US": "The wordes of Fortune to the people. ꝙ. Tho. Mo",
+            "pt-BR": "As palavras da Fortuna ao povo. Quod Tho. Mo."
           }
         },
         {
           "id": "chapter-07",
           "title": {
-            "en-US": "To them that trusteth in Fortune"
+            "en-US": "To them that trusteth in Fortune",
+            "pt-BR": "Aos que confiam na Fortuna"
           }
         }
       ]
