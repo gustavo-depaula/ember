@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "Benson's drama of the Passion (1914), set in the upper room of the Last Supper and in the days around it: a prologue and three acts, with the author's introduction and preface.",
-    "pt-BR": "O drama da Paixão de Benson (1914), ambientado no cenáculo da Úlima Ceia e nos dias em torno dela: um prólogo e três atos, com a introdução e o prefácio do autor."
+    "pt-BR": "O drama da Paixão de Benson (1914), ambientado no cenáculo da Última Ceia e nos dias em torno dela: um prólogo e três atos, com a introdução e o prefácio do autor."
   },
   "composed": 1914,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "benson/upper-room",
   "editions": {
     "en-US": {
       "editor": "Robert Hugh Benson (London: Hutchinson, 1914)",
       "year": 1914
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,37 +44,43 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Introduction"
+        "en-US": "Introduction",
+        "pt-BR": "Introdução"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "Prologue"
+        "en-US": "Prologue",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "chapter-04",
       "title": {
-        "en-US": "Act I"
+        "en-US": "Act I",
+        "pt-BR": "Ato I"
       }
     },
     {
       "id": "chapter-05",
       "title": {
-        "en-US": "Act II"
+        "en-US": "Act II",
+        "pt-BR": "Ato II"
       }
     },
     {
       "id": "chapter-06",
       "title": {
-        "en-US": "Act III"
+        "en-US": "Act III",
+        "pt-BR": "Ato III"
       }
     }
   ]
