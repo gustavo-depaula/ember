@@ -2,13 +2,16 @@
   "id": "apocrypha-consummation-of-thomas-the-apostle",
   "cover": "quarter",
   "name": {
-    "en-US": "Consummation of Thomas the Apostle"
+    "en-US": "Consummation of Thomas the Apostle",
+    "pt-BR": "Consumação de Tomé, o Apóstolo"
   },
   "author": {
-    "en-US": "Apocrypha"
+    "en-US": "Apocrypha",
+    "pt-BR": "Apócrifos"
   },
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "sources": [
     {
@@ -21,11 +24,19 @@
     {
       "id": "ch001",
       "title": {
-        "en-US": "Consummation of Thomas the Apostle"
+        "en-US": "Consummation of Thomas the Apostle",
+        "pt-BR": "Consumação de Tomé, o Apóstolo"
       }
     }
   ],
   "arrived": {
     "en-US": "2026-06-04"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
+    }
   }
 }
