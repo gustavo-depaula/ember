@@ -3,7 +3,7 @@
   "cover": "classic",
   "name": {
     "en-US": "Sermon at the Funeral of Henry VII",
-    "pt-BR": "Sermão nas Exequias de Henrique VII"
+    "pt-BR": "Sermão nas Exéquias de Henrique VII"
   },
   "author": {
     "en-US": "St. John Fisher",
@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "Fisher's funeral sermon for King Henry VII, preached at St Paul's in May 1509.",
-    "pt-BR": "O sermão fúnebre de Fisher por Henrique VII, pregado em São Paulo em maio de 1509."
+    "pt-BR": "O sermão fúnebre de Fisher pelo rei Henrique VII, pregado na Catedral de São Paulo, em Londres, em maio de 1509."
   },
   "composed": 1509,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "fisher/funeral-sermon-henry-vii",
   "editions": {
     "en-US": {
       "editor": "John Fisher (London: W. de Worde, 1509; EEBO-TCP A00779)",
       "year": 1509
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,7 +44,8 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Chapter 1"
+        "en-US": "Chapter 1",
+        "pt-BR": "Capítulo 1"
       }
     }
   ]
