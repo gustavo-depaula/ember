@@ -2,13 +2,16 @@
   "id": "councils-carthage-under-cyprian",
   "cover": "quarter",
   "name": {
-    "en-US": "Carthage under Cyprian (257)"
+    "en-US": "Carthage under Cyprian (257)",
+    "pt-BR": "Cartago sob Cipriano (257)"
   },
   "author": {
-    "en-US": "Councils"
+    "en-US": "Councils",
+    "pt-BR": "Concílios"
   },
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "sources": [
     {
@@ -21,11 +24,19 @@
     {
       "id": "ch001",
       "title": {
-        "en-US": "Carthage under Cyprian (257)"
+        "en-US": "Carthage under Cyprian (257)",
+        "pt-BR": "Cartago sob Cipriano (257)"
       }
     }
   ],
   "arrived": {
     "en-US": "2026-06-04"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
+    }
   }
 }
