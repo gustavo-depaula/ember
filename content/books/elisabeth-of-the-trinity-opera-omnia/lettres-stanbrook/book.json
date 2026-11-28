@@ -10,17 +10,23 @@
   },
   "description": {
     "en-US": "The letters printed in the appendix of The Praise of Glory (Stanbrook, 1914): to a friend, to Canon A., to Madame ***, to one who wished to become a Carmelite, and fragments. A selection; the groups differ in places from the French appendix.",
-    "pt-BR": "As cartas do apêndice de The Praise of Glory (Stanbrook, 1914): a uma amiga, ao cônego A., à Senhora ***, a quem desejava ser carmelita e fragmentos. Uma seleção."
+    "pt-BR": "As cartas do apêndice de The Praise of Glory (Stanbrook, 1914): a uma amiga, ao cônego A., à Senhora ***, a quem desejava ser carmelita e fragmentos. Uma seleção; os grupos diferem em parte do apêndice francês."
   },
   "composed": "1901-1906",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "elisabeth-of-the-trinity/lettres",
   "editions": {
     "en-US": {
       "translator": "Benedictines of Stanbrook",
       "year": 1913
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -36,31 +42,36 @@
     {
       "id": "g1",
       "title": {
-        "en-US": "To a Friend"
+        "en-US": "To a Friend",
+        "pt-BR": "A uma amiga"
       }
     },
     {
       "id": "g2",
       "title": {
-        "en-US": "To Canon A."
+        "en-US": "To Canon A.",
+        "pt-BR": "Ao cônego A."
       }
     },
     {
       "id": "g3",
       "title": {
-        "en-US": "To Madame ***"
+        "en-US": "To Madame ***",
+        "pt-BR": "À Senhora ***"
       }
     },
     {
       "id": "g4",
       "title": {
-        "en-US": "To Someone Who Wished to Become a Carmelite"
+        "en-US": "To Someone Who Wished to Become a Carmelite",
+        "pt-BR": "A alguém que desejava ser carmelita"
       }
     },
     {
       "id": "g5",
       "title": {
-        "en-US": "Fragments of Letters"
+        "en-US": "Fragments of Letters",
+        "pt-BR": "Fragmentos de cartas"
       }
     }
   ]
