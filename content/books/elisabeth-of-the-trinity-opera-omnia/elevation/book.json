@@ -18,7 +18,8 @@
   "composed": "1904",
   "languages": [
     "fr-FR",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "elisabeth-of-the-trinity/elevation",
   "editions": {
@@ -29,6 +30,11 @@
     "en-US": {
       "translator": "Benedictines of Stanbrook",
       "year": 1913
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -52,7 +58,8 @@
       "id": "elevation",
       "title": {
         "fr-FR": "Ô mon Dieu, Trinité que j’adore",
-        "en-US": "O my God, Trinity Whom I adore"
+        "en-US": "O my God, Trinity Whom I adore",
+        "pt-BR": "Ó meu Deus, Trindade que adoro"
       }
     }
   ]
