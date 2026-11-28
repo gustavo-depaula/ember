@@ -2,13 +2,16 @@
   "id": "apocrypha-acts-of-peter-and-andrew",
   "cover": "quarter",
   "name": {
-    "en-US": "Acts of Peter and Andrew"
+    "en-US": "Acts of Peter and Andrew",
+    "pt-BR": "Atos de Pedro e André"
   },
   "author": {
-    "en-US": "Apocrypha"
+    "en-US": "Apocrypha",
+    "pt-BR": "Apócrifos"
   },
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "sources": [
     {
@@ -21,11 +24,19 @@
     {
       "id": "ch001",
       "title": {
-        "en-US": "Acts of Peter and Andrew"
+        "en-US": "Acts of Peter and Andrew",
+        "pt-BR": "Atos de Pedro e André"
       }
     }
   ],
   "arrived": {
     "en-US": "2026-06-04"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
+    }
   }
 }
