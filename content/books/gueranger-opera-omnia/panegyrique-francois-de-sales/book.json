@@ -14,17 +14,23 @@
   "description": {
     "fr-FR": "Sermon prêché par l’abbé Guéranger à la Visitation du Mans le 29 janvier 1832, avant la restauration de Solesmes. La présentation moderne du Père Matthieu Wallut, qui précède le texte sur le site, est omise.",
     "en-US": "A sermon preached by the abbé Guéranger at the Visitation of Le Mans on 29 January 1832, before the restoration of Solesmes. The modern introduction by Fr Matthieu Wallut that precedes the text on the site is left out.",
-    "pt-BR": "Sermão pregado pelo abade Guéranger na Visitação do Mans em 29 de janeiro de 1832, antes da restauração de Solesmes. A apresentação moderna do Pe. Matthieu Wallut que precede o texto no site foi omitida."
+    "pt-BR": "Sermão pregado pelo padre Guéranger na Visitação do Mans em 29 de janeiro de 1832, antes da restauração de Solesmes. A apresentação moderna do Pe. Matthieu Wallut que precede o texto no site foi omitida."
   },
   "composed": "1832",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "gueranger/panegyrique-francois-de-sales",
   "editions": {
     "fr-FR": {
       "editor": "Manuscript sermon, as transcribed on domgueranger.net",
       "year": 1832
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "panegyrique",
       "title": {
-        "fr-FR": "Panégyrique de saint François de Sales"
+        "fr-FR": "Panégyrique de saint François de Sales",
+        "pt-BR": "Panegírico de São Francisco de Sales"
       }
     }
   ]
