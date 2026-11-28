@@ -95,9 +95,12 @@ acquireClaudeSlot() {
     for i in {1..$n}; do
       d=$here/claude-slots/$i
       if mkdir $d 2>/dev/null; then print $$ > $d/pid; slot=$d; return; fi
-      # A slot whose driver died is freed.
-      if [[ -f $d/pid ]]; then kill -0 $(<$d/pid) 2>/dev/null || rm -rf $d
-      elif (( $(date +%s) - $(stat -f %m $d) > 300 )); then rm -rf $d; fi
+      # A slot whose driver died is freed. Its pid and age are read once: a slot
+      # freed and retaken between two reads would otherwise be removed from
+      # under its new holder, letting a fourth call run uncounted (Nov 28).
+      local p=$(cat $d/pid 2>/dev/null) m=$(stat -f %m $d 2>/dev/null)
+      if [[ -n $p ]]; then kill -0 $p 2>/dev/null || { [[ $(cat $d/pid 2>/dev/null) == $p ]] && rm -rf $d; }
+      elif [[ -n $m ]] && (( $(date +%s) - m > 300 )); then rm -rf $d; fi
     done
     sleep 30
   done
