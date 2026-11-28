@@ -2,13 +2,16 @@
   "id": "apocrypha-giving-up-of-pontius-pilate",
   "cover": "quarter",
   "name": {
-    "en-US": "Giving Up of Pontius Pilate (unknown date; late)"
+    "en-US": "Giving Up of Pontius Pilate (unknown date; late)",
+    "pt-BR": "Entrega de Pôncio Pilatos (data desconhecida; tardia)"
   },
   "author": {
-    "en-US": "Apocrypha"
+    "en-US": "Apocrypha",
+    "pt-BR": "Apócrifos"
   },
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "sources": [
     {
@@ -21,11 +24,19 @@
     {
       "id": "ch001",
       "title": {
-        "en-US": "Giving Up of Pontius Pilate (unknown date; late)"
+        "en-US": "Giving Up of Pontius Pilate (unknown date; late)",
+        "pt-BR": "Entrega de Pôncio Pilatos (data desconhecida; tardia)"
       }
     }
   ],
   "arrived": {
     "en-US": "2026-06-04"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
+    }
   }
 }
