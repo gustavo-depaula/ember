@@ -16,13 +16,19 @@
   },
   "composed": "1578–1591",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "john-of-the-cross/opuscula",
   "editions": {
     "en-US": {
       "translator": "David Lewis (prose), with Benedict Zimmerman",
       "year": 1919
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,13 +45,15 @@
     {
       "id": "instrucoes",
       "title": {
-        "en-US": "Instructions and Precautions"
+        "en-US": "Instructions and Precautions",
+        "pt-BR": "Instruções e precauções"
       }
     },
     {
       "id": "censure",
       "title": {
-        "en-US": "Censure and Judgment on the Spirit and Method of Prayer of a Nun"
+        "en-US": "Censure and Judgment on the Spirit and Method of Prayer of a Nun",
+        "pt-BR": "Censura e parecer sobre o espírito e o modo de oração de uma religiosa"
       }
     }
   ]
