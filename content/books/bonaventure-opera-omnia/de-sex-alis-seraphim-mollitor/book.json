@@ -15,13 +15,19 @@
   },
   "composed": "c. 1260",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bonaventure/de-sex-alis-seraphim",
   "editions": {
     "en-US": {
       "translator": "Sabinus Mollitor",
       "year": 1920
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,55 +44,64 @@
     {
       "id": "prologue",
       "title": {
-        "en-US": "Prologue"
+        "en-US": "Prologue",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "c01",
       "title": {
-        "en-US": "Chapter I. The selection of superiors"
+        "en-US": "Chapter I. The selection of superiors",
+        "pt-BR": "Capítulo I. A escolha dos superiores"
       }
     },
     {
       "id": "c02",
       "title": {
-        "en-US": "Chapter II. Zeal for justice"
+        "en-US": "Chapter II. Zeal for justice",
+        "pt-BR": "Capítulo II. O zelo pela justiça"
       }
     },
     {
       "id": "c03",
       "title": {
-        "en-US": "Chapter III. Pity"
+        "en-US": "Chapter III. Pity",
+        "pt-BR": "Capítulo III. A piedade"
       }
     },
     {
       "id": "c04",
       "title": {
-        "en-US": "Chapter IV. Patience"
+        "en-US": "Chapter IV. Patience",
+        "pt-BR": "Capítulo IV. A paciência"
       }
     },
     {
       "id": "c05",
       "title": {
-        "en-US": "Chapter V. Edification"
+        "en-US": "Chapter V. Edification",
+        "pt-BR": "Capítulo V. A edificação"
       }
     },
     {
       "id": "c06",
       "title": {
-        "en-US": "Chapter VI. Prudent discretion"
+        "en-US": "Chapter VI. Prudent discretion",
+        "pt-BR": "Capítulo VI. A discrição prudente"
       }
     },
     {
       "id": "c07",
       "title": {
-        "en-US": "Chapter VII. Devotion"
+        "en-US": "Chapter VII. Devotion",
+        "pt-BR": "Capítulo VII. A devoção"
       }
     },
     {
       "id": "conclusion",
       "title": {
-        "en-US": "Conclusion"
+        "en-US": "Conclusion",
+        "pt-BR": "Conclusão"
       }
     }
   ]

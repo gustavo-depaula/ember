@@ -1,0 +1,5 @@
+# Prólogo
+
+“Dá ocasião ao sábio, e se lhe acrescentará sabedoria.” Assim como o homem inteligente, que muitas vezes se torna mais sábio pela insensatez dos outros, encontra até nos acontecimentos insignificantes matéria para aumentar o seu cabedal de conhecimentos, assim os superiores recém-nomeados, que talvez não estejam plenamente preparados para distinguir o que é certo do que é errado no desempenho dos seus deveres, podem encontrar neste tratado estímulo para refletir mais seriamente sobre o assunto e procurar, pelo estudo das imperfeições aqui descritas, adquirir melhor conhecimento das coisas mais altas e mais úteis, bem como de muitas outras necessárias ao superior religioso no governo dos inferiores. Pois lemos que os estudiosos foram levados a deduzir certos princípios práticos do estudo atento dos hábitos de certos animais.[^1]
+
+[^1]: *Nota do tradutor:* O tradutor inglês remete aqui às *Etimologias* de Santo Isidoro de Sevilha, segundo o fragmento de nota que a fonte conserva.
