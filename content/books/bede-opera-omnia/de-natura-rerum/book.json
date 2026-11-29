@@ -18,13 +18,19 @@
   },
   "composed": "c. 703",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bede/de-natura-rerum",
   "editions": {
     "la": {
       "editor": "Migne, Patrologia Latina 90 (1862), after Giles (1843)",
       "year": 1862
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -45,364 +51,416 @@
       "id": "praefatio",
       "title": {
         "la": "Praefatio",
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "c01",
       "title": {
         "la": "Caput I",
-        "en-US": "Chapter I"
+        "en-US": "Chapter I",
+        "pt-BR": "Capítulo I"
       }
     },
     {
       "id": "c02",
       "title": {
         "la": "Caput II",
-        "en-US": "Chapter II"
+        "en-US": "Chapter II",
+        "pt-BR": "Capítulo II"
       }
     },
     {
       "id": "c03",
       "title": {
         "la": "Caput III",
-        "en-US": "Chapter III"
+        "en-US": "Chapter III",
+        "pt-BR": "Capítulo III"
       }
     },
     {
       "id": "c04",
       "title": {
         "la": "Caput IV",
-        "en-US": "Chapter IV"
+        "en-US": "Chapter IV",
+        "pt-BR": "Capítulo IV"
       }
     },
     {
       "id": "c05",
       "title": {
         "la": "Caput V",
-        "en-US": "Chapter V"
+        "en-US": "Chapter V",
+        "pt-BR": "Capítulo V"
       }
     },
     {
       "id": "c06",
       "title": {
         "la": "Caput VI",
-        "en-US": "Chapter VI"
+        "en-US": "Chapter VI",
+        "pt-BR": "Capítulo VI"
       }
     },
     {
       "id": "c07",
       "title": {
         "la": "Caput VII",
-        "en-US": "Chapter VII"
+        "en-US": "Chapter VII",
+        "pt-BR": "Capítulo VII"
       }
     },
     {
       "id": "c08",
       "title": {
         "la": "Caput VIII",
-        "en-US": "Chapter VIII"
+        "en-US": "Chapter VIII",
+        "pt-BR": "Capítulo VIII"
       }
     },
     {
       "id": "c09",
       "title": {
         "la": "Caput IX",
-        "en-US": "Chapter IX"
+        "en-US": "Chapter IX",
+        "pt-BR": "Capítulo IX"
       }
     },
     {
       "id": "c10",
       "title": {
         "la": "Caput X",
-        "en-US": "Chapter X"
+        "en-US": "Chapter X",
+        "pt-BR": "Capítulo X"
       }
     },
     {
       "id": "c11",
       "title": {
         "la": "Caput XI",
-        "en-US": "Chapter XI"
+        "en-US": "Chapter XI",
+        "pt-BR": "Capítulo XI"
       }
     },
     {
       "id": "c12",
       "title": {
         "la": "Caput XII",
-        "en-US": "Chapter XII"
+        "en-US": "Chapter XII",
+        "pt-BR": "Capítulo XII"
       }
     },
     {
       "id": "c13",
       "title": {
         "la": "Caput XIII",
-        "en-US": "Chapter XIII"
+        "en-US": "Chapter XIII",
+        "pt-BR": "Capítulo XIII"
       }
     },
     {
       "id": "c14",
       "title": {
         "la": "Caput XIV",
-        "en-US": "Chapter XIV"
+        "en-US": "Chapter XIV",
+        "pt-BR": "Capítulo XIV"
       }
     },
     {
       "id": "c15",
       "title": {
         "la": "Caput XV",
-        "en-US": "Chapter XV"
+        "en-US": "Chapter XV",
+        "pt-BR": "Capítulo XV"
       }
     },
     {
       "id": "c16",
       "title": {
         "la": "Caput XVI",
-        "en-US": "Chapter XVI"
+        "en-US": "Chapter XVI",
+        "pt-BR": "Capítulo XVI"
       }
     },
     {
       "id": "c17",
       "title": {
         "la": "Caput XVII",
-        "en-US": "Chapter XVII"
+        "en-US": "Chapter XVII",
+        "pt-BR": "Capítulo XVII"
       }
     },
     {
       "id": "c18",
       "title": {
         "la": "Caput XVIII",
-        "en-US": "Chapter XVIII"
+        "en-US": "Chapter XVIII",
+        "pt-BR": "Capítulo XVIII"
       }
     },
     {
       "id": "c19",
       "title": {
         "la": "Caput XIX",
-        "en-US": "Chapter XIX"
+        "en-US": "Chapter XIX",
+        "pt-BR": "Capítulo XIX"
       }
     },
     {
       "id": "c20",
       "title": {
         "la": "Caput XX",
-        "en-US": "Chapter XX"
+        "en-US": "Chapter XX",
+        "pt-BR": "Capítulo XX"
       }
     },
     {
       "id": "c21",
       "title": {
         "la": "Caput XXI",
-        "en-US": "Chapter XXI"
+        "en-US": "Chapter XXI",
+        "pt-BR": "Capítulo XXI"
       }
     },
     {
       "id": "c22",
       "title": {
         "la": "Caput XXII",
-        "en-US": "Chapter XXII"
+        "en-US": "Chapter XXII",
+        "pt-BR": "Capítulo XXII"
       }
     },
     {
       "id": "c23",
       "title": {
         "la": "Caput XXIII",
-        "en-US": "Chapter XXIII"
+        "en-US": "Chapter XXIII",
+        "pt-BR": "Capítulo XXIII"
       }
     },
     {
       "id": "c24",
       "title": {
         "la": "Caput XXIV",
-        "en-US": "Chapter XXIV"
+        "en-US": "Chapter XXIV",
+        "pt-BR": "Capítulo XXIV"
       }
     },
     {
       "id": "c25",
       "title": {
         "la": "Caput XXV",
-        "en-US": "Chapter XXV"
+        "en-US": "Chapter XXV",
+        "pt-BR": "Capítulo XXV"
       }
     },
     {
       "id": "c26",
       "title": {
         "la": "Caput XXVI",
-        "en-US": "Chapter XXVI"
+        "en-US": "Chapter XXVI",
+        "pt-BR": "Capítulo XXVI"
       }
     },
     {
       "id": "c27",
       "title": {
         "la": "Caput XXVII",
-        "en-US": "Chapter XXVII"
+        "en-US": "Chapter XXVII",
+        "pt-BR": "Capítulo XXVII"
       }
     },
     {
       "id": "c28",
       "title": {
         "la": "Caput XXVIII",
-        "en-US": "Chapter XXVIII"
+        "en-US": "Chapter XXVIII",
+        "pt-BR": "Capítulo XXVIII"
       }
     },
     {
       "id": "c29",
       "title": {
         "la": "Caput XXIX",
-        "en-US": "Chapter XXIX"
+        "en-US": "Chapter XXIX",
+        "pt-BR": "Capítulo XXIX"
       }
     },
     {
       "id": "c30",
       "title": {
         "la": "Caput XXX",
-        "en-US": "Chapter XXX"
+        "en-US": "Chapter XXX",
+        "pt-BR": "Capítulo XXX"
       }
     },
     {
       "id": "c31",
       "title": {
         "la": "Caput XXXI",
-        "en-US": "Chapter XXXI"
+        "en-US": "Chapter XXXI",
+        "pt-BR": "Capítulo XXXI"
       }
     },
     {
       "id": "c32",
       "title": {
         "la": "Caput XXXII",
-        "en-US": "Chapter XXXII"
+        "en-US": "Chapter XXXII",
+        "pt-BR": "Capítulo XXXII"
       }
     },
     {
       "id": "c33",
       "title": {
         "la": "Caput XXXIII",
-        "en-US": "Chapter XXXIII"
+        "en-US": "Chapter XXXIII",
+        "pt-BR": "Capítulo XXXIII"
       }
     },
     {
       "id": "c34",
       "title": {
         "la": "Caput XXXIV",
-        "en-US": "Chapter XXXIV"
+        "en-US": "Chapter XXXIV",
+        "pt-BR": "Capítulo XXXIV"
       }
     },
     {
       "id": "c35",
       "title": {
         "la": "Caput XXXV",
-        "en-US": "Chapter XXXV"
+        "en-US": "Chapter XXXV",
+        "pt-BR": "Capítulo XXXV"
       }
     },
     {
       "id": "c36",
       "title": {
         "la": "Caput XXXVI",
-        "en-US": "Chapter XXXVI"
+        "en-US": "Chapter XXXVI",
+        "pt-BR": "Capítulo XXXVI"
       }
     },
     {
       "id": "c37",
       "title": {
         "la": "Caput XXXVII",
-        "en-US": "Chapter XXXVII"
+        "en-US": "Chapter XXXVII",
+        "pt-BR": "Capítulo XXXVII"
       }
     },
     {
       "id": "c38",
       "title": {
         "la": "Caput XXXVIII",
-        "en-US": "Chapter XXXVIII"
+        "en-US": "Chapter XXXVIII",
+        "pt-BR": "Capítulo XXXVIII"
       }
     },
     {
       "id": "c39",
       "title": {
         "la": "Caput XXXIX",
-        "en-US": "Chapter XXXIX"
+        "en-US": "Chapter XXXIX",
+        "pt-BR": "Capítulo XXXIX"
       }
     },
     {
       "id": "c40",
       "title": {
         "la": "Caput XL",
-        "en-US": "Chapter XL"
+        "en-US": "Chapter XL",
+        "pt-BR": "Capítulo XL"
       }
     },
     {
       "id": "c41",
       "title": {
         "la": "Caput XLI",
-        "en-US": "Chapter XLI"
+        "en-US": "Chapter XLI",
+        "pt-BR": "Capítulo XLI"
       }
     },
     {
       "id": "c42",
       "title": {
         "la": "Caput XLII",
-        "en-US": "Chapter XLII"
+        "en-US": "Chapter XLII",
+        "pt-BR": "Capítulo XLII"
       }
     },
     {
       "id": "c43",
       "title": {
         "la": "Caput XLIII",
-        "en-US": "Chapter XLIII"
+        "en-US": "Chapter XLIII",
+        "pt-BR": "Capítulo XLIII"
       }
     },
     {
       "id": "c44",
       "title": {
         "la": "Caput XLIV",
-        "en-US": "Chapter XLIV"
+        "en-US": "Chapter XLIV",
+        "pt-BR": "Capítulo XLIV"
       }
     },
     {
       "id": "c45",
       "title": {
         "la": "Caput XLV",
-        "en-US": "Chapter XLV"
+        "en-US": "Chapter XLV",
+        "pt-BR": "Capítulo XLV"
       }
     },
     {
       "id": "c46",
       "title": {
         "la": "Caput XLVI",
-        "en-US": "Chapter XLVI"
+        "en-US": "Chapter XLVI",
+        "pt-BR": "Capítulo XLVI"
       }
     },
     {
       "id": "c47",
       "title": {
         "la": "Caput XLVII",
-        "en-US": "Chapter XLVII"
+        "en-US": "Chapter XLVII",
+        "pt-BR": "Capítulo XLVII"
       }
     },
     {
       "id": "c48",
       "title": {
         "la": "Caput XLVIII",
-        "en-US": "Chapter XLVIII"
+        "en-US": "Chapter XLVIII",
+        "pt-BR": "Capítulo XLVIII"
       }
     },
     {
       "id": "c49",
       "title": {
         "la": "Caput XLIX",
-        "en-US": "Chapter XLIX"
+        "en-US": "Chapter XLIX",
+        "pt-BR": "Capítulo XLIX"
       }
     },
     {
       "id": "c50",
       "title": {
         "la": "Caput L",
-        "en-US": "Chapter L"
+        "en-US": "Chapter L",
+        "pt-BR": "Capítulo L"
       }
     },
     {
       "id": "c51",
       "title": {
         "la": "Caput LI",
-        "en-US": "Chapter LI"
+        "en-US": "Chapter LI",
+        "pt-BR": "Capítulo LI"
       }
     }
   ]
