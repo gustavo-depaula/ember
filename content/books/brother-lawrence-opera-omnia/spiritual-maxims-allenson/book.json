@@ -15,13 +15,19 @@
   },
   "composed": "1666-1691",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "brother-lawrence/pratique-de-la-presence-de-dieu",
   "editions": {
     "en-US": {
       "translator": "Anonymous, H. R. Allenson",
       "year": 1907
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,25 +44,29 @@
     {
       "id": "preface",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "maxims",
       "title": {
-        "en-US": "The Spiritual Maxims"
+        "en-US": "The Spiritual Maxims",
+        "pt-BR": "As máximas espirituais"
       }
     },
     {
       "id": "character",
       "title": {
-        "en-US": "The Character of Brother Lawrence, Being the Teaching of His Life"
+        "en-US": "The Character of Brother Lawrence, Being the Teaching of His Life",
+        "pt-BR": "O caráter do irmão Lourenço, que é o ensinamento de sua vida"
       }
     },
     {
       "id": "gathered-thoughts",
       "title": {
-        "en-US": "Gathered Thoughts of Brother Lawrence"
+        "en-US": "Gathered Thoughts of Brother Lawrence",
+        "pt-BR": "Pensamentos reunidos do irmão Lourenço"
       }
     }
   ]
