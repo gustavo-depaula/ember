@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "Fisher's sermon preached at St Paul's on 12 May 1521, when Luther's books were burned.",
-    "pt-BR": "O sermão de Fisher pregado em São Paulo a 12 de maio de 1521, quando os livros de Lutero foram queimados."
+    "pt-BR": "O sermão de Fisher pregado em São Paulo de Londres a 12 de maio de 1521, quando os livros de Lutero foram queimados."
   },
   "composed": 1521,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "fisher/sermon-against-luther",
   "editions": {
     "en-US": {
       "editor": "John Fisher (London: 1521; EEBO-TCP A00771)",
       "year": 1521
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,7 +44,8 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Quū venerit paracletus quem ego mittam vobis spiritū veritatis qui a patre procedit ille testimonium perhibe"
+        "en-US": "Quū venerit paracletus quem ego mittam vobis spiritū veritatis qui a patre procedit ille testimonium perhibe",
+        "pt-BR": "Quum venerit paracletus quem ego mittam vobis spiritum veritatis qui a patre procedit ille testimonium perhibebit de me"
       }
     }
   ]
