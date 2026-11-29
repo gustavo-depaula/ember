@@ -1,0 +1,5 @@
+# Livro primeiro, capítulo III
+
+1\. Ora, o homem não é movido pelo instinto da natureza, mas pela razão, e essa razão se diversifica nos indivíduos quanto ao discernimento, ao juízo ou à escolha, a ponto de parecer que quase cada um goza de uma espécie própria. Por isso julgamos que ninguém entende o outro pelos próprios atos ou paixões, como o animal bruto. Nem sucede que um penetre no outro por contemplação espiritual, como o anjo, pois o espírito humano está encoberto pela grosseria e pela opacidade do corpo mortal. 2 Foi preciso, portanto, que o gênero humano, para comunicar entre si os seus conceitos, tivesse algum sinal racional e sensível: racional, porque tem de receber da razão e levar à razão; e sensível, porque nada se pode transportar de uma razão para outra senão por um meio sensível. Por isso, se fosse apenas racional, não poderia passar; se apenas sensível, não poderia nem receber da razão nem depositar na razão.
+
+3\. Este sinal é justamente o nobre sujeito de que falamos: pois é algo sensível enquanto é som, e racional enquanto parece significar alguma coisa por convenção.

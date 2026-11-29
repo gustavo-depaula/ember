@@ -1,0 +1,7 @@
+# Livro primeiro, capítulo V
+
+1\. Julgamos, não sem razão, tirada tanto do que precede como do que se segue, que o primeiro homem dirigiu a sua primeira fala ao próprio Deus; por isso dizemos razoavelmente que esse primeiro falante falou sem demora, logo depois de receber o sopro da Virtude vivificante. Pois cremos que é mais humano, no homem, ser percebido do que perceber, contanto que seja percebido e perceba como homem. Se, pois, aquele artífice, princípio e amante da perfeição, ao soprar nele, encheu o nosso primeiro pai de toda perfeição, parece-nos razoável que o mais nobre dos animais não tenha começado a perceber antes de ser percebido.
+
+2\. Se alguém, porém, objetando em contrário, alegar que não era preciso que ele falasse, já que ainda era o único homem, e Deus discerne sem palavras todos os nossos segredos, até antes de nós, dizemos, com aquela reverência que convém usar quando julgamos algo acerca da Vontade eterna: embora Deus soubesse, e até soubesse de antemão (o que é o mesmo quanto a Deus), sem linguagem, o conceito do primeiro falante, quis todavia que também ele falasse, para que no desdobrar de tão grande dom se gloriasse Aquele que gratuitamente o dotara. E por isso se deve crer que vem de Deus em nós o alegrarmo-nos no exercício ordenado das nossas operações.
+
+3\. E daqui podemos deduzir plenamente o lugar onde foi proferida a primeira fala: pois, se o homem recebeu o sopro fora do paraíso, provamos que o lugar da primeira fala foi fora; se dentro, dentro.
