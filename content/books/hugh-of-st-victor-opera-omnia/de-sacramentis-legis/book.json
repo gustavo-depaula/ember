@@ -18,13 +18,19 @@
   },
   "composed": "c. 1130",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "hugh/de-sacramentis-legis",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 176)",
       "year": 1854
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,19 +47,22 @@
     {
       "id": "c001",
       "title": {
-        "la": "De sacramentis legis naturalis et scriptae (pars 1)"
+        "la": "De sacramentis legis naturalis et scriptae (pars 1)",
+        "pt-BR": "Sobre os sacramentos da lei natural e escrita (parte 1)"
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "De sacramentis legis naturalis et scriptae (pars 2)"
+        "la": "De sacramentis legis naturalis et scriptae (pars 2)",
+        "pt-BR": "Sobre os sacramentos da lei natural e escrita (parte 2)"
       }
     },
     {
       "id": "c003",
       "title": {
-        "la": "De sacramentis legis naturalis et scriptae (pars 3)"
+        "la": "De sacramentis legis naturalis et scriptae (pars 3)",
+        "pt-BR": "Sobre os sacramentos da lei natural e escrita (parte 3)"
       }
     }
   ]
