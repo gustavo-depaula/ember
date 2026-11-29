@@ -19,7 +19,8 @@
   "composed": "c. 1340-1350",
   "languages": [
     "dum",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "ruusbroec/blinkende-steen",
   "editions": {
@@ -31,6 +32,11 @@
       "translator": "C. A. Wynschenk Dom",
       "year": 1916,
       "editor": "Evelyn Underhill (introduction and notes)"
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -56,105 +62,120 @@
       "id": "prologhe",
       "title": {
         "dum": "Prologhe",
-        "en-US": "Prologue"
+        "en-US": "Prologue",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "c001",
       "title": {
         "dum": "I. Van drien poenten die eenen goeden mensche maken",
-        "en-US": "1. Through Three Things a Man Becomes Good"
+        "en-US": "1. Through Three Things a Man Becomes Good",
+        "pt-BR": "1. Por três coisas o homem se torna bom"
       }
     },
     {
       "id": "c002",
       "title": {
         "dum": "II. Van drien poenten die enen ynnighen mensche maken",
-        "en-US": "2. Through Three Things a Man Becomes Inward"
+        "en-US": "2. Through Three Things a Man Becomes Inward",
+        "pt-BR": "2. Por três coisas o homem se torna interior"
       }
     },
     {
       "id": "c003",
       "title": {
         "dum": "III. Van drien poenten die eenen scouwenden mensche maken",
-        "en-US": "3. Through Three Things a Man Becomes God-seeing"
+        "en-US": "3. Through Three Things a Man Becomes God-seeing",
+        "pt-BR": "3. Por três coisas o homem se torna um homem que vê a Deus"
       }
     },
     {
       "id": "c004",
       "title": {
         "dum": "IV. Vanden blickenden steene, enden nuwen name in het boec der Heimelicheit Gods",
-        "en-US": "4. Of the Sparkling Stone, and of the New Name Written in the Book of the Secrets of God"
+        "en-US": "4. Of the Sparkling Stone, and of the New Name Written in the Book of the Secrets of God",
+        "pt-BR": "4. Da pedra brilhante e do nome novo escrito no Livro dos Segredos de Deus"
       }
     },
     {
       "id": "c005",
       "title": {
         "dum": "V. Van dien werken die God ghemeynlic in allen goeden luden werct, ende van vijf partyën van sonderen",
-        "en-US": "5. Of the Works Which God Works in All in Common and of Five Kinds of Sinners"
+        "en-US": "5. Of the Works Which God Works in All in Common and of Five Kinds of Sinners",
+        "pt-BR": "5. Das obras que Deus opera em todos em comum, e de cinco espécies de pecadores"
       }
     },
     {
       "id": "c006",
       "title": {
         "dum": "VI. Van onderscheide tusschen die ghehuerde knechten ende die ghetrouwe knechten Gods",
-        "en-US": "6. Of the Difference Between the Hirelings and the Faithful Servants of God"
+        "en-US": "6. Of the Difference Between the Hirelings and the Faithful Servants of God",
+        "pt-BR": "6. Da diferença entre os mercenários e os servos fiéis de Deus"
       }
     },
     {
       "id": "c007",
       "title": {
         "dum": "VII. Van ondersceide tusschen die ghetrouwe knechten Gods en heymelike vrienden Gods",
-        "en-US": "7. Of the Difference Between the Faithful Servants and the Secret Friends of God"
+        "en-US": "7. Of the Difference Between the Faithful Servants and the Secret Friends of God",
+        "pt-BR": "7. Da diferença entre os servos fiéis e os amigos secretos de Deus"
       }
     },
     {
       "id": "c008",
       "title": {
         "dum": "VIII. Van onderscheide tusschen die heymelike vriende ende die verborghene sonen Gods",
-        "en-US": "8. Of the Difference Between the Secret Friends and the Hidden Sons of God"
+        "en-US": "8. Of the Difference Between the Secret Friends and the Hidden Sons of God",
+        "pt-BR": "8. Da diferença entre os amigos secretos e os filhos ocultos de Deus"
       }
     },
     {
       "id": "c009",
       "title": {
         "dum": "IX. Hoe wi moghen werden verborghene sonen Gods ende een scouwende leven besitten",
-        "en-US": "9. How We May Become Hidden Sons of God, and Attain to the God-seeing Life"
+        "en-US": "9. How We May Become Hidden Sons of God, and Attain to the God-seeing Life",
+        "pt-BR": "9. Como podemos tornar-nos filhos ocultos de Deus e chegar à vida que vê a Deus"
       }
     },
     {
       "id": "c010",
       "title": {
         "dum": "X. Hoe, al eest dat wi één met Gode sijn, dat wi nochtan een ander ewelic van Gode bliven moeten",
-        "en-US": "10. How We, Though One with God, Must Eternally Remain Other Than God"
+        "en-US": "10. How We, Though One with God, Must Eternally Remain Other Than God",
+        "pt-BR": "10. Como nós, embora um com Deus, devemos permanecer eternamente outros que Deus"
       }
     },
     {
       "id": "c011",
       "title": {
         "dum": "XI. Van groten onderscheit tusscen die claerheit der heilighen en die hoechste claerheit, daer wi toe comen moeghen in desen levene",
-        "en-US": "11. Of the Great Difference Between the Brightness of the Saints and the Highest Brightness to Which We Can Attain in This Life"
+        "en-US": "11. Of the Great Difference Between the Brightness of the Saints and the Highest Brightness to Which We Can Attain in This Life",
+        "pt-BR": "11. Da grande diferença entre a claridade dos santos e a mais alta claridade a que podemos chegar nesta vida"
       }
     },
     {
       "id": "c012",
       "title": {
         "dum": "XII. Vander transfiguracien Christi opten berch van Thabor",
-        "en-US": "12. Of the Transfiguration of Christ on Mount Thabor"
+        "en-US": "12. Of the Transfiguration of Christ on Mount Thabor",
+        "pt-BR": "12. Da Transfiguração de Cristo no monte Tabor"
       }
     },
     {
       "id": "c013",
       "title": {
         "dum": "XIII. Hoe wi Gods selen ghebruken",
-        "en-US": "13. How We Ought to Have Fruition of God"
+        "en-US": "13. How We Ought to Have Fruition of God",
+        "pt-BR": "13. Como devemos ter a fruição de Deus"
       }
     },
     {
       "id": "c014",
       "title": {
         "dum": "XIV. Van enen ghemeynen levene, dat coemt van scouwen ende van ghebrukene Gods",
-        "en-US": "14. Of That Common Life Which Comes from the Contemplation and Fruition of God"
+        "en-US": "14. Of That Common Life Which Comes from the Contemplation and Fruition of God",
+        "pt-BR": "14. Daquela vida comum que vem da contemplação e da fruição de Deus"
       }
     }
   ]
