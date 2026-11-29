@@ -16,13 +16,19 @@
   },
   "composed": "1695",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bossuet/meditations-sur-l-evangile-capes",
   "editions": {
     "en-US": {
       "translator": "F. M. Capes",
       "year": 1900
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,223 +45,260 @@
     {
       "id": "day-01",
       "title": {
-        "en-US": "Day 1"
+        "en-US": "Day 1",
+        "pt-BR": "Dia 1"
       }
     },
     {
       "id": "day-02",
       "title": {
-        "en-US": "Day 2"
+        "en-US": "Day 2",
+        "pt-BR": "Dia 2"
       }
     },
     {
       "id": "day-03",
       "title": {
-        "en-US": "Day 3"
+        "en-US": "Day 3",
+        "pt-BR": "Dia 3"
       }
     },
     {
       "id": "day-04",
       "title": {
-        "en-US": "Day 4"
+        "en-US": "Day 4",
+        "pt-BR": "Dia 4"
       }
     },
     {
       "id": "day-05",
       "title": {
-        "en-US": "Day 5"
+        "en-US": "Day 5",
+        "pt-BR": "Dia 5"
       }
     },
     {
       "id": "day-06",
       "title": {
-        "en-US": "Day 6"
+        "en-US": "Day 6",
+        "pt-BR": "Dia 6"
       }
     },
     {
       "id": "day-07",
       "title": {
-        "en-US": "Day 7"
+        "en-US": "Day 7",
+        "pt-BR": "Dia 7"
       }
     },
     {
       "id": "day-08",
       "title": {
-        "en-US": "Day 8"
+        "en-US": "Day 8",
+        "pt-BR": "Dia 8"
       }
     },
     {
       "id": "day-09",
       "title": {
-        "en-US": "Day 9"
+        "en-US": "Day 9",
+        "pt-BR": "Dia 9"
       }
     },
     {
       "id": "day-10",
       "title": {
-        "en-US": "Day 10"
+        "en-US": "Day 10",
+        "pt-BR": "Dia 10"
       }
     },
     {
       "id": "day-11",
       "title": {
-        "en-US": "Day 11"
+        "en-US": "Day 11",
+        "pt-BR": "Dia 11"
       }
     },
     {
       "id": "day-12",
       "title": {
-        "en-US": "Day 12"
+        "en-US": "Day 12",
+        "pt-BR": "Dia 12"
       }
     },
     {
       "id": "day-13",
       "title": {
-        "en-US": "Day 13"
+        "en-US": "Day 13",
+        "pt-BR": "Dia 13"
       }
     },
     {
       "id": "day-14",
       "title": {
-        "en-US": "Day 14"
+        "en-US": "Day 14",
+        "pt-BR": "Dia 14"
       }
     },
     {
       "id": "day-15",
       "title": {
-        "en-US": "Day 15"
+        "en-US": "Day 15",
+        "pt-BR": "Dia 15"
       }
     },
     {
       "id": "day-16",
       "title": {
-        "en-US": "Day 16"
+        "en-US": "Day 16",
+        "pt-BR": "Dia 16"
       }
     },
     {
       "id": "day-17",
       "title": {
-        "en-US": "Day 17"
+        "en-US": "Day 17",
+        "pt-BR": "Dia 17"
       }
     },
     {
       "id": "day-18",
       "title": {
-        "en-US": "Day 18"
+        "en-US": "Day 18",
+        "pt-BR": "Dia 18"
       }
     },
     {
       "id": "day-19",
       "title": {
-        "en-US": "Day 19"
+        "en-US": "Day 19",
+        "pt-BR": "Dia 19"
       }
     },
     {
       "id": "day-20",
       "title": {
-        "en-US": "Day 20"
+        "en-US": "Day 20",
+        "pt-BR": "Dia 20"
       }
     },
     {
       "id": "day-21",
       "title": {
-        "en-US": "Day 21"
+        "en-US": "Day 21",
+        "pt-BR": "Dia 21"
       }
     },
     {
       "id": "day-24",
       "title": {
-        "en-US": "Day 24"
+        "en-US": "Day 24",
+        "pt-BR": "Dia 24"
       }
     },
     {
       "id": "day-25",
       "title": {
-        "en-US": "Day 25"
+        "en-US": "Day 25",
+        "pt-BR": "Dia 25"
       }
     },
     {
       "id": "day-27",
       "title": {
-        "en-US": "Day 27"
+        "en-US": "Day 27",
+        "pt-BR": "Dia 27"
       }
     },
     {
       "id": "day-28",
       "title": {
-        "en-US": "Day 28"
+        "en-US": "Day 28",
+        "pt-BR": "Dia 28"
       }
     },
     {
       "id": "day-29",
       "title": {
-        "en-US": "Day 29"
+        "en-US": "Day 29",
+        "pt-BR": "Dia 29"
       }
     },
     {
       "id": "day-30",
       "title": {
-        "en-US": "Day 30"
+        "en-US": "Day 30",
+        "pt-BR": "Dia 30"
       }
     },
     {
       "id": "day-32",
       "title": {
-        "en-US": "Day 32"
+        "en-US": "Day 32",
+        "pt-BR": "Dia 32"
       }
     },
     {
       "id": "day-33",
       "title": {
-        "en-US": "Day 33"
+        "en-US": "Day 33",
+        "pt-BR": "Dia 33"
       }
     },
     {
       "id": "day-34",
       "title": {
-        "en-US": "Day 34"
+        "en-US": "Day 34",
+        "pt-BR": "Dia 34"
       }
     },
     {
       "id": "day-36",
       "title": {
-        "en-US": "Day 36"
+        "en-US": "Day 36",
+        "pt-BR": "Dia 36"
       }
     },
     {
       "id": "day-38",
       "title": {
-        "en-US": "Day 38"
+        "en-US": "Day 38",
+        "pt-BR": "Dia 38"
       }
     },
     {
       "id": "day-39",
       "title": {
-        "en-US": "Day 39"
+        "en-US": "Day 39",
+        "pt-BR": "Dia 39"
       }
     },
     {
       "id": "day-40",
       "title": {
-        "en-US": "Day 40"
+        "en-US": "Day 40",
+        "pt-BR": "Dia 40"
       }
     },
     {
       "id": "day-44",
       "title": {
-        "en-US": "Day 44"
+        "en-US": "Day 44",
+        "pt-BR": "Dia 44"
       }
     },
     {
       "id": "day-45",
       "title": {
-        "en-US": "Day 45"
+        "en-US": "Day 45",
+        "pt-BR": "Dia 45"
       }
     },
     {
       "id": "day-46",
       "title": {
-        "en-US": "Day 46"
+        "en-US": "Day 46",
+        "pt-BR": "Dia 46"
       }
     }
   ]
