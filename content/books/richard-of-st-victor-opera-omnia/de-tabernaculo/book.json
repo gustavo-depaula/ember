@@ -18,13 +18,19 @@
   },
   "composed": "c. 1150-1160",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "richard/de-tabernaculo",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 196)",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,91 +47,106 @@
     {
       "id": "c001",
       "title": {
-        "la": "Prologus."
+        "la": "Prologus.",
+        "pt-BR": "Prólogo."
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "Caput primum. De fabricatione arcae."
+        "la": "Caput primum. De fabricatione arcae.",
+        "pt-BR": "Capítulo primeiro. Da fabricação da arca."
       }
     },
     {
       "id": "c003",
       "title": {
-        "la": "Caput II. De factura duorum cherubin."
+        "la": "Caput II. De factura duorum cherubin.",
+        "pt-BR": "Capítulo II. Da feitura dos dois querubins."
       }
     },
     {
       "id": "c004",
       "title": {
-        "la": "Caput III. De formatione mensae."
+        "la": "Caput III. De formatione mensae.",
+        "pt-BR": "Capítulo III. Da forma da mesa."
       }
     },
     {
       "id": "c005",
       "title": {
-        "la": "Caput IV. De factura candelabri."
+        "la": "Caput IV. De factura candelabri.",
+        "pt-BR": "Capítulo IV. Da feitura do candelabro."
       }
     },
     {
       "id": "c006",
       "title": {
-        "la": "Caput V. De modo et mensura cortinarum."
+        "la": "Caput V. De modo et mensura cortinarum.",
+        "pt-BR": "Capítulo V. Do modo e da medida das cortinas."
       }
     },
     {
       "id": "c007",
       "title": {
-        "la": "Caput VI. De factura sagorum."
+        "la": "Caput VI. De factura sagorum.",
+        "pt-BR": "Capítulo VI. Da feitura das mantas."
       }
     },
     {
       "id": "c008",
       "title": {
-        "la": "Caput VII. De gemino operimento arietinarum pellium."
+        "la": "Caput VII. De gemino operimento arietinarum pellium.",
+        "pt-BR": "Capítulo VII. Da dupla cobertura de peles de carneiro."
       }
     },
     {
       "id": "c009",
       "title": {
-        "la": "Caput VIII. De modo et mensura tabularum."
+        "la": "Caput VIII. De modo et mensura tabularum.",
+        "pt-BR": "Capítulo VIII. Do modo e da medida das tábuas."
       }
     },
     {
       "id": "c010",
       "title": {
-        "la": "Caput IX. De erectione tabernaculi."
+        "la": "Caput IX. De erectione tabernaculi.",
+        "pt-BR": "Capítulo IX. Da ereção do tabernáculo."
       }
     },
     {
       "id": "c011",
       "title": {
-        "la": "Caput X. De superductione operimentorum."
+        "la": "Caput X. De superductione operimentorum.",
+        "pt-BR": "Capítulo X. Da sobreposição das coberturas."
       }
     },
     {
       "id": "c012",
       "title": {
-        "la": "Caput XI. Descriptio altaris holocausti."
+        "la": "Caput XI. Descriptio altaris holocausti.",
+        "pt-BR": "Capítulo XI. Descrição do altar do holocausto."
       }
     },
     {
       "id": "c013",
       "title": {
-        "la": "Tractatus secundus. De templo Salomonis ad litteram. (pars 1)"
+        "la": "Tractatus secundus. De templo Salomonis ad litteram. (pars 1)",
+        "pt-BR": "Segundo tratado. Do templo de Salomão segundo a letra. (parte 1)"
       }
     },
     {
       "id": "c014",
       "title": {
-        "la": "Tractatus secundus. De templo Salomonis ad litteram. (pars 2)"
+        "la": "Tractatus secundus. De templo Salomonis ad litteram. (pars 2)",
+        "pt-BR": "Segundo tratado. Do templo de Salomão segundo a letra. (parte 2)"
       }
     },
     {
       "id": "c015",
       "title": {
-        "la": "Tractatus tertius. De concordia temporum regum conregnantium super Judam et super Israel. Ad beatum Bernardum abbatem Claraevallensem."
+        "la": "Tractatus tertius. De concordia temporum regum conregnantium super Judam et super Israel. Ad beatum Bernardum abbatem Claraevallensem.",
+        "pt-BR": "Terceiro tratado. Da concordância dos tempos dos reis que reinaram ao mesmo tempo sobre Judá e sobre Israel. Ao bem-aventurado Bernardo, abade de Claraval."
       }
     }
   ]
