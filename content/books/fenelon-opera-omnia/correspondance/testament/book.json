@@ -16,22 +16,28 @@
     "en-US": "The holograph will of Fénelon, Archbishop of Cambrai.",
     "pt-BR": "O testamento olográfico de Fénelon, arcebispo de Cambrai."
   },
-  "composed": "1713",
+  "composed": "1705",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/testament",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 10, tome 10; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 10; archive.org OCR (ABBYY).",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary; period spelling kept. Residual OCR errors remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -41,7 +47,8 @@
     {
       "id": "01-testament",
       "title": {
-        "fr-FR": "Testament de Fénelon"
+        "fr-FR": "Testament de Fénelon",
+        "pt-BR": "Testamento de Fénelon"
       }
     }
   ]
