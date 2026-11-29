@@ -15,13 +15,19 @@
   },
   "composed": 1858,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "faber/ethels-book",
   "editions": {
     "en-US": {
       "editor": "Frederick William Faber (London: Thomas Richardson and Son, 1858)",
       "year": 1858
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,31 +44,36 @@
     {
       "id": "dedication",
       "title": {
-        "en-US": "Dedication"
+        "en-US": "Dedication",
+        "pt-BR": "Dedicatória"
       }
     },
     {
       "id": "last-children",
       "title": {
-        "en-US": "The Last Children; or, The Beautiful Midnight"
+        "en-US": "The Last Children; or, The Beautiful Midnight",
+        "pt-BR": "Os Últimos Meninos; ou, A Bela Meia-Noite"
       }
     },
     {
       "id": "philips-death",
       "title": {
-        "en-US": "Philip's Death; or, The Pains of Children"
+        "en-US": "Philip's Death; or, The Pains of Children",
+        "pt-BR": "A Morte de Filipe; ou, As Dores das Crianças"
       }
     },
     {
       "id": "melancholy-heart",
       "title": {
-        "en-US": "The Melancholy Heart; or, The Child to Whom Nobody Was Kind"
+        "en-US": "The Melancholy Heart; or, The Child to Whom Nobody Was Kind",
+        "pt-BR": "O Coração Melancólico; ou, A Criança com Quem Ninguém Foi Bondoso"
       }
     },
     {
       "id": "weeping-angel",
       "title": {
-        "en-US": "The Weeping Angel"
+        "en-US": "The Weeping Angel",
+        "pt-BR": "O Anjo que Chora"
       }
     }
   ]
