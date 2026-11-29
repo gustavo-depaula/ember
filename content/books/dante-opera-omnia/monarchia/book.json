@@ -19,12 +19,18 @@
   },
   "composed": "1312-1318",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "dante/monarchia",
   "editions": {
     "la": {
       "editor": "Società Dantesca Italiana text (Prue Shaw / Rostagno tradition), as transcribed on The Latin Library"
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,103 +47,120 @@
     {
       "id": "liber-1",
       "title": {
-        "la": "Liber primus"
+        "la": "Liber primus",
+        "pt-BR": "Livro primeiro"
       },
       "children": [
         {
           "id": "liber-1-cap01",
           "title": {
-            "la": "Liber primus, caput I"
+            "la": "Liber primus, caput I",
+            "pt-BR": "Livro primeiro, capítulo I"
           }
         },
         {
           "id": "liber-1-cap02",
           "title": {
-            "la": "Liber primus, caput II"
+            "la": "Liber primus, caput II",
+            "pt-BR": "Livro primeiro, capítulo II"
           }
         },
         {
           "id": "liber-1-cap03",
           "title": {
-            "la": "Liber primus, caput III"
+            "la": "Liber primus, caput III",
+            "pt-BR": "Livro primeiro, capítulo III"
           }
         },
         {
           "id": "liber-1-cap04",
           "title": {
-            "la": "Liber primus, caput IV"
+            "la": "Liber primus, caput IV",
+            "pt-BR": "Livro primeiro, capítulo IV"
           }
         },
         {
           "id": "liber-1-cap05",
           "title": {
-            "la": "Liber primus, caput V"
+            "la": "Liber primus, caput V",
+            "pt-BR": "Livro primeiro, capítulo V"
           }
         },
         {
           "id": "liber-1-cap06",
           "title": {
-            "la": "Liber primus, caput VI"
+            "la": "Liber primus, caput VI",
+            "pt-BR": "Livro primeiro, capítulo VI"
           }
         },
         {
           "id": "liber-1-cap07",
           "title": {
-            "la": "Liber primus, caput VII"
+            "la": "Liber primus, caput VII",
+            "pt-BR": "Livro primeiro, capítulo VII"
           }
         },
         {
           "id": "liber-1-cap08",
           "title": {
-            "la": "Liber primus, caput VIII"
+            "la": "Liber primus, caput VIII",
+            "pt-BR": "Livro primeiro, capítulo VIII"
           }
         },
         {
           "id": "liber-1-cap09",
           "title": {
-            "la": "Liber primus, caput IX"
+            "la": "Liber primus, caput IX",
+            "pt-BR": "Livro primeiro, capítulo IX"
           }
         },
         {
           "id": "liber-1-cap10",
           "title": {
-            "la": "Liber primus, caput X"
+            "la": "Liber primus, caput X",
+            "pt-BR": "Livro primeiro, capítulo X"
           }
         },
         {
           "id": "liber-1-cap11",
           "title": {
-            "la": "Liber primus, caput XI"
+            "la": "Liber primus, caput XI",
+            "pt-BR": "Livro primeiro, capítulo XI"
           }
         },
         {
           "id": "liber-1-cap12",
           "title": {
-            "la": "Liber primus, caput XII"
+            "la": "Liber primus, caput XII",
+            "pt-BR": "Livro primeiro, capítulo XII"
           }
         },
         {
           "id": "liber-1-cap13",
           "title": {
-            "la": "Liber primus, caput XIII"
+            "la": "Liber primus, caput XIII",
+            "pt-BR": "Livro primeiro, capítulo XIII"
           }
         },
         {
           "id": "liber-1-cap14",
           "title": {
-            "la": "Liber primus, caput XIV"
+            "la": "Liber primus, caput XIV",
+            "pt-BR": "Livro primeiro, capítulo XIV"
           }
         },
         {
           "id": "liber-1-cap15",
           "title": {
-            "la": "Liber primus, caput XV"
+            "la": "Liber primus, caput XV",
+            "pt-BR": "Livro primeiro, capítulo XV"
           }
         },
         {
           "id": "liber-1-cap16",
           "title": {
-            "la": "Liber primus, caput XVI"
+            "la": "Liber primus, caput XVI",
+            "pt-BR": "Livro primeiro, capítulo XVI"
           }
         }
       ]
@@ -145,73 +168,85 @@
     {
       "id": "liber-2",
       "title": {
-        "la": "Liber secundus"
+        "la": "Liber secundus",
+        "pt-BR": "Livro segundo"
       },
       "children": [
         {
           "id": "liber-2-cap01",
           "title": {
-            "la": "Liber secundus, caput I"
+            "la": "Liber secundus, caput I",
+            "pt-BR": "Livro segundo, capítulo I"
           }
         },
         {
           "id": "liber-2-cap02",
           "title": {
-            "la": "Liber secundus, caput II"
+            "la": "Liber secundus, caput II",
+            "pt-BR": "Livro segundo, capítulo II"
           }
         },
         {
           "id": "liber-2-cap03",
           "title": {
-            "la": "Liber secundus, caput III"
+            "la": "Liber secundus, caput III",
+            "pt-BR": "Livro segundo, capítulo III"
           }
         },
         {
           "id": "liber-2-cap04",
           "title": {
-            "la": "Liber secundus, caput IV"
+            "la": "Liber secundus, caput IV",
+            "pt-BR": "Livro segundo, capítulo IV"
           }
         },
         {
           "id": "liber-2-cap05",
           "title": {
-            "la": "Liber secundus, caput V"
+            "la": "Liber secundus, caput V",
+            "pt-BR": "Livro segundo, capítulo V"
           }
         },
         {
           "id": "liber-2-cap06",
           "title": {
-            "la": "Liber secundus, caput VI"
+            "la": "Liber secundus, caput VI",
+            "pt-BR": "Livro segundo, capítulo VI"
           }
         },
         {
           "id": "liber-2-cap07",
           "title": {
-            "la": "Liber secundus, caput VII"
+            "la": "Liber secundus, caput VII",
+            "pt-BR": "Livro segundo, capítulo VII"
           }
         },
         {
           "id": "liber-2-cap08",
           "title": {
-            "la": "Liber secundus, caput VIII"
+            "la": "Liber secundus, caput VIII",
+            "pt-BR": "Livro segundo, capítulo VIII"
           }
         },
         {
           "id": "liber-2-cap09",
           "title": {
-            "la": "Liber secundus, caput IX"
+            "la": "Liber secundus, caput IX",
+            "pt-BR": "Livro segundo, capítulo IX"
           }
         },
         {
           "id": "liber-2-cap10",
           "title": {
-            "la": "Liber secundus, caput X"
+            "la": "Liber secundus, caput X",
+            "pt-BR": "Livro segundo, capítulo X"
           }
         },
         {
           "id": "liber-2-cap11",
           "title": {
-            "la": "Liber secundus, caput XI"
+            "la": "Liber secundus, caput XI",
+            "pt-BR": "Livro segundo, capítulo XI"
           }
         }
       ]
@@ -219,97 +254,113 @@
     {
       "id": "liber-3",
       "title": {
-        "la": "Liber tertius"
+        "la": "Liber tertius",
+        "pt-BR": "Livro terceiro"
       },
       "children": [
         {
           "id": "liber-3-cap01",
           "title": {
-            "la": "Liber tertius, caput I"
+            "la": "Liber tertius, caput I",
+            "pt-BR": "Livro terceiro, capítulo I"
           }
         },
         {
           "id": "liber-3-cap02",
           "title": {
-            "la": "Liber tertius, caput II"
+            "la": "Liber tertius, caput II",
+            "pt-BR": "Livro terceiro, capítulo II"
           }
         },
         {
           "id": "liber-3-cap03",
           "title": {
-            "la": "Liber tertius, caput III"
+            "la": "Liber tertius, caput III",
+            "pt-BR": "Livro terceiro, capítulo III"
           }
         },
         {
           "id": "liber-3-cap04",
           "title": {
-            "la": "Liber tertius, caput IV"
+            "la": "Liber tertius, caput IV",
+            "pt-BR": "Livro terceiro, capítulo IV"
           }
         },
         {
           "id": "liber-3-cap05",
           "title": {
-            "la": "Liber tertius, caput V"
+            "la": "Liber tertius, caput V",
+            "pt-BR": "Livro terceiro, capítulo V"
           }
         },
         {
           "id": "liber-3-cap06",
           "title": {
-            "la": "Liber tertius, caput VI"
+            "la": "Liber tertius, caput VI",
+            "pt-BR": "Livro terceiro, capítulo VI"
           }
         },
         {
           "id": "liber-3-cap07",
           "title": {
-            "la": "Liber tertius, caput VII"
+            "la": "Liber tertius, caput VII",
+            "pt-BR": "Livro terceiro, capítulo VII"
           }
         },
         {
           "id": "liber-3-cap08",
           "title": {
-            "la": "Liber tertius, caput VIII"
+            "la": "Liber tertius, caput VIII",
+            "pt-BR": "Livro terceiro, capítulo VIII"
           }
         },
         {
           "id": "liber-3-cap09",
           "title": {
-            "la": "Liber tertius, caput IX"
+            "la": "Liber tertius, caput IX",
+            "pt-BR": "Livro terceiro, capítulo IX"
           }
         },
         {
           "id": "liber-3-cap10",
           "title": {
-            "la": "Liber tertius, caput X"
+            "la": "Liber tertius, caput X",
+            "pt-BR": "Livro terceiro, capítulo X"
           }
         },
         {
           "id": "liber-3-cap11",
           "title": {
-            "la": "Liber tertius, caput XI"
+            "la": "Liber tertius, caput XI",
+            "pt-BR": "Livro terceiro, capítulo XI"
           }
         },
         {
           "id": "liber-3-cap12",
           "title": {
-            "la": "Liber tertius, caput XII"
+            "la": "Liber tertius, caput XII",
+            "pt-BR": "Livro terceiro, capítulo XII"
           }
         },
         {
           "id": "liber-3-cap13",
           "title": {
-            "la": "Liber tertius, caput XIII"
+            "la": "Liber tertius, caput XIII",
+            "pt-BR": "Livro terceiro, capítulo XIII"
           }
         },
         {
           "id": "liber-3-cap14",
           "title": {
-            "la": "Liber tertius, caput XIV"
+            "la": "Liber tertius, caput XIV",
+            "pt-BR": "Livro terceiro, capítulo XIV"
           }
         },
         {
           "id": "liber-3-cap15",
           "title": {
-            "la": "Liber tertius, caput XV"
+            "la": "Liber tertius, caput XV",
+            "pt-BR": "Livro terceiro, capítulo XV"
           }
         }
       ]
