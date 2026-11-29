@@ -18,13 +18,19 @@
   },
   "composed": "12th century",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "victorines/victorine-epistolae",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 196)",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -81,19 +87,22 @@
     {
       "id": "g01",
       "title": {
-        "la": "Epistolae Achardi"
+        "la": "Epistolae Achardi",
+        "pt-BR": "Cartas de Achard"
       },
       "children": [
         {
           "id": "c001",
           "title": {
-            "la": "I. Ad Henricum II Anglorum regem.—Ut Richardum de Ely, thesaurarium suum, ad solvendam pauperibus et ecclesiis relictam a canonico Parisiensi pecuniam compellat."
+            "la": "I. Ad Henricum II Anglorum regem.—Ut Richardum de Ely, thesaurarium suum, ad solvendam pauperibus et ecclesiis relictam a canonico Parisiensi pecuniam compellat.",
+            "pt-BR": "I. A Henrique II, rei dos ingleses.—Que obrigue Ricardo de Ely, seu tesoureiro, a pagar aos pobres e às igrejas o dinheiro deixado por um cônego de Paris."
           }
         },
         {
           "id": "c002",
           "title": {
-            "la": "II. Ad a. Episcopum Lexoviensem.—Commendat ei ecclesiam suam."
+            "la": "II. Ad a. Episcopum Lexoviensem.—Commendat ei ecclesiam suam.",
+            "pt-BR": "II. A A., bispo de Lisieux.—Recomenda-lhe a sua igreja."
           }
         }
       ]
@@ -101,85 +110,99 @@
     {
       "id": "g02",
       "title": {
-        "la": "Epistolae Ervisii abbatis"
+        "la": "Epistolae Ervisii abbatis",
+        "pt-BR": "Cartas do abade Ervísio"
       },
       "children": [
         {
           "id": "c003",
           "title": {
-            "la": "I. De Ervisio abbate s. Victoris, patrino Philippi regis."
+            "la": "I. De Ervisio abbate s. Victoris, patrino Philippi regis.",
+            "pt-BR": "I. Sobre Ervísio, abade de São Vítor, padrinho do rei Filipe."
           }
         },
         {
           "id": "c004",
           "title": {
-            "la": "II. Epistola Ludovici regis ad Ervisium abbatem s. Victoris.—Petit justitiam ab hominibus de Amponvilla."
+            "la": "II. Epistola Ludovici regis ad Ervisium abbatem s. Victoris.—Petit justitiam ab hominibus de Amponvilla.",
+            "pt-BR": "II. Carta do rei Luís a Ervísio, abade de São Vítor.—Pede justiça contra os homens de Amponville."
           }
         },
         {
           "id": "c005",
           "title": {
-            "la": "III. Pe. S. Chrysogoni, papae capellani, ad Ervisium abbatem s. Victoris.—Ejus ob amorem se pecuniam Roberto de Bristo accommodasse."
+            "la": "III. Pe. S. Chrysogoni, papae capellani, ad Ervisium abbatem s. Victoris.—Ejus ob amorem se pecuniam Roberto de Bristo accommodasse.",
+            "pt-BR": "III. Pe., de São Crisógono, capelão do papa, a Ervísio, abade de São Vítor.—Por amor a ele, emprestou dinheiro a Roberto de Bristol."
           }
         },
         {
           "id": "c006",
           "title": {
-            "la": "IV. Epistola g. Herefordiensis episcopi, ad Ervisium, Sancti Victoris abbatem.—Petit aliquem ex ejus grege, qui Ecclesiae Wigorniensi pastore viduatae praeficiatur."
+            "la": "IV. Epistola g. Herefordiensis episcopi, ad Ervisium, Sancti Victoris abbatem.—Petit aliquem ex ejus grege, qui Ecclesiae Wigorniensi pastore viduatae praeficiatur.",
+            "pt-BR": "IV. Carta de G., bispo de Hereford, a Ervísio, abade de São Vítor.—Pede alguém do seu rebanho para pôr à frente da Igreja de Worcester, viúva do seu pastor."
           }
         },
         {
           "id": "c007",
           "title": {
-            "la": "V. Epistola Ervisii abbatis s. Victoris, ad o. Cardinalem apostolicae sedis legatum.—Regem ei liberam concedere facultatem ad suos fratres cardinales revertendi."
+            "la": "V. Epistola Ervisii abbatis s. Victoris, ad o. Cardinalem apostolicae sedis legatum.—Regem ei liberam concedere facultatem ad suos fratres cardinales revertendi.",
+            "pt-BR": "V. Carta de Ervísio, abade de São Vítor, a O., cardeal legado da Sé Apostólica.—O rei concede-lhe livre faculdade de voltar aos seus irmãos cardeais."
           }
         },
         {
           "id": "c008",
           "title": {
-            "la": "VI. Epistola Alexandri papae III ad abbatem s. Victoris.—Commendat ei Alexium diaconum apud Sanctum Victorem commorantem."
+            "la": "VI. Epistola Alexandri papae III ad abbatem s. Victoris.—Commendat ei Alexium diaconum apud Sanctum Victorem commorantem.",
+            "pt-BR": "VI. Carta do papa Alexandre III ao abade de São Vítor.—Recomenda-lhe Aléxio, diácono, que mora em São Vítor."
           }
         },
         {
           "id": "c009",
           "title": {
-            "la": "VII. Epistola Laurentii abbatis Westinensis ad Ernestum [Ervisium] abbatem s. Victoris.—Commendat ei Joannem sui prioris cognatum qui scholas regere desiderabat."
+            "la": "VII. Epistola Laurentii abbatis Westinensis ad Ernestum [Ervisium] abbatem s. Victoris.—Commendat ei Joannem sui prioris cognatum qui scholas regere desiderabat.",
+            "pt-BR": "VII. Carta de Lourenço, abade de Westminster, a Ernesto [Ervísio], abade de São Vítor.—Recomenda-lhe João, parente do seu prior, que desejava reger escolas."
           }
         },
         {
           "id": "c010",
           "title": {
-            "la": "VIII. Epistola e. Ad Ervisium s. Victoris abbatem.—Significat mala quae sibi ab Ursino milite inferuntur."
+            "la": "VIII. Epistola e. Ad Ervisium s. Victoris abbatem.—Significat mala quae sibi ab Ursino milite inferuntur.",
+            "pt-BR": "VIII. Carta de E. a Ervísio, abade de São Vítor.—Dá a conhecer os males que lhe faz o cavaleiro Ursino."
           }
         },
         {
           "id": "c011",
           "title": {
-            "la": "IX. Epistola r. Abbatis s. Evurtii ad Ervisium abbatem s. Victoris.—Excusat se quod non venerit ad eum, commendatque illi sui monasterii negotia."
+            "la": "IX. Epistola r. Abbatis s. Evurtii ad Ervisium abbatem s. Victoris.—Excusat se quod non venerit ad eum, commendatque illi sui monasterii negotia.",
+            "pt-BR": "IX. Carta de R., abade de Santo Evúrcio, a Ervísio, abade de São Vítor.—Desculpa-se por não ter ido ter com ele e recomenda-lhe os negócios do seu mosteiro."
           }
         },
         {
           "id": "c012",
           "title": {
-            "la": "X. Epistola Ricardi abbatis Bristoliensis ad Ervisium abbatem s. Victoris.—Laudat monasterii s. Victoris sanctitatem, agitque gratias de impensis Rob. Gratiis."
+            "la": "X. Epistola Ricardi abbatis Bristoliensis ad Ervisium abbatem s. Victoris.—Laudat monasterii s. Victoris sanctitatem, agitque gratias de impensis Rob. Gratiis.",
+            "pt-BR": "X. Carta de Ricardo, abade de Bristol, a Ervísio, abade de São Vítor.—Louva a santidade do mosteiro de São Vítor e agradece os favores prestados a Rob."
           }
         },
         {
           "id": "c013",
           "title": {
-            "la": "XI. Epistola g. Ad Ervisium abbatem fratrem suum.—Ejus se commendat precibus, mittitque ei munuscula."
+            "la": "XI. Epistola g. Ad Ervisium abbatem fratrem suum.—Ejus se commendat precibus, mittitque ei munuscula.",
+            "pt-BR": "XI. Carta de G. a Ervísio, abade, seu irmão.—Recomenda-se às suas orações e envia-lhe pequenos presentes."
           }
         },
         {
           "id": "c014",
           "title": {
-            "la": "XII. Epistola Odonis cardinalis ad Ervisium abbatem s. Victoris.—Commendat ei famulum et negotia ei commissa."
+            "la": "XII. Epistola Odonis cardinalis ad Ervisium abbatem s. Victoris.—Commendat ei famulum et negotia ei commissa.",
+            "pt-BR": "XII. Carta do cardeal Odo a Ervísio, abade de São Vítor.—Recomenda-lhe um servo e os negócios que lhe confiou."
           }
         },
         {
           "id": "c015",
           "title": {
-            "la": "XIII. Epistola Jonae canonici ad Ervisium abbatem s. Victoris.—Missus Caesaris Burgum rogat revocari ad s. Victorem."
+            "la": "XIII. Epistola Jonae canonici ad Ervisium abbatem s. Victoris.—Missus Caesaris Burgum rogat revocari ad s. Victorem.",
+            "pt-BR": "XIII. Carta do cônego Jonas a Ervísio, abade de São Vítor.—Enviado a Cherbourg, pede para ser chamado de volta a São Vítor."
           }
         }
       ]
@@ -187,19 +210,22 @@
     {
       "id": "g03",
       "title": {
-        "la": "Epistolae Gilduini abbatis"
+        "la": "Epistolae Gilduini abbatis",
+        "pt-BR": "Cartas do abade Gilduíno"
       },
       "children": [
         {
           "id": "c016",
           "title": {
-            "la": "I. Ad episcopum Belvacensem.—Commendat ei presbyterum, cujus frater intestatus obierat."
+            "la": "I. Ad episcopum Belvacensem.—Commendat ei presbyterum, cujus frater intestatus obierat.",
+            "pt-BR": "I. Ao bispo de Beauvais.—Recomenda-lhe um presbítero cujo irmão morrera sem testamento."
           }
         },
         {
           "id": "c017",
           "title": {
-            "la": "II. Litterae Gilduini de ecclesia s. Petri de Monte Letherico concessa monachis Longi Pontis, et de compensatione facta canonicis s. Victoris, qui in ea praebendam, et annualia possidebant."
+            "la": "II. Litterae Gilduini de ecclesia s. Petri de Monte Letherico concessa monachis Longi Pontis, et de compensatione facta canonicis s. Victoris, qui in ea praebendam, et annualia possidebant.",
+            "pt-BR": "II. Carta de Gilduíno sobre a igreja de São Pedro de Montlhéry, concedida aos monges de Longpont, e sobre a compensação dada aos cônegos de São Vítor, que nela possuíam uma prebenda e anualidades."
           }
         }
       ]
@@ -207,103 +233,120 @@
     {
       "id": "g04",
       "title": {
-        "la": "Epistolae Guarini abbatis"
+        "la": "Epistolae Guarini abbatis",
+        "pt-BR": "Cartas do abade Guarino"
       },
       "children": [
         {
           "id": "c018",
           "title": {
-            "la": "I. Alexandri et Theoderici cardinalium ad Guarinum abbatem.—Gratulantur ei de sua promotione, hortantur ut construendis magnis aedificiis non insistat."
+            "la": "I. Alexandri et Theoderici cardinalium ad Guarinum abbatem.—Gratulantur ei de sua promotione, hortantur ut construendis magnis aedificiis non insistat.",
+            "pt-BR": "I. Dos cardeais Alexandre e Teodorico ao abade Guarino.—Felicitam-no pela sua promoção e exortam-no a não se empenhar em construir grandes edifícios."
           }
         },
         {
           "id": "c019",
           "title": {
-            "la": "II. Alexandri papae III ad canonicos s. Victoris.—Cessionem Ervisii et Guarini promotionem confirmat."
+            "la": "II. Alexandri papae III ad canonicos s. Victoris.—Cessionem Ervisii et Guarini promotionem confirmat.",
+            "pt-BR": "II. Do papa Alexandre III aos cônegos de São Vítor.—Confirma a renúncia de Ervísio e a promoção de Guarino."
           }
         },
         {
           "id": "c020",
           "title": {
-            "la": "III. Alexandri papae III ad Guarinum, abbatem s. Victoris.—Gratulatur ei de sua electione, hortaturque ut pastoris vices diligenter obeat."
+            "la": "III. Alexandri papae III ad Guarinum, abbatem s. Victoris.—Gratulatur ei de sua electione, hortaturque ut pastoris vices diligenter obeat.",
+            "pt-BR": "III. Do papa Alexandre III a Guarino, abade de São Vítor.—Felicita-o pela sua eleição e exorta-o a desempenhar com diligência o ofício de pastor."
           }
         },
         {
           "id": "c021",
           "title": {
-            "la": "IV. Guarini, abbatis s. Victoris, ad Joannem cardinalem Neapolitanum.—Se non posse ei quos petierat fratres mittere, uno jam defuncto, altero graviter aegrotante; sed et aegre alios mitti posse."
+            "la": "IV. Guarini, abbatis s. Victoris, ad Joannem cardinalem Neapolitanum.—Se non posse ei quos petierat fratres mittere, uno jam defuncto, altero graviter aegrotante; sed et aegre alios mitti posse.",
+            "pt-BR": "IV. De Guarino, abade de São Vítor, a João, cardeal de Nápoles.—Não lhe pode enviar os irmãos que pedira, por ter um já morrido e estar o outro gravemente doente; e só com dificuldade se poderão enviar outros."
           }
         },
         {
           "id": "c022",
           "title": {
-            "la": "V. Guarini, abbatis s. Victoris, ad Alexandrum papam III.—Ejusdem argumenti."
+            "la": "V. Guarini, abbatis s. Victoris, ad Alexandrum papam III.—Ejusdem argumenti.",
+            "pt-BR": "V. De Guarino, abade de São Vítor, ao papa Alexandre III.—Sobre o mesmo assunto."
           }
         },
         {
           "id": "c023",
           "title": {
-            "la": "VI. Gilduini, abbatis Fontis Joannis, ad Guarinum, abbatem s. Victoris.—De annona quam ab eo mutuo petebat."
+            "la": "VI. Gilduini, abbatis Fontis Joannis, ad Guarinum, abbatem s. Victoris.—De annona quam ab eo mutuo petebat.",
+            "pt-BR": "VI. De Gilduíno, abade de Fontaine-Jean, a Guarino, abade de São Vítor.—Sobre o trigo pedido de empréstimo."
           }
         },
         {
           "id": "c024",
           "title": {
-            "la": "VII. Joannis, comitis Augi, ad Guarinum, abbatem s. Victoris.—Ut canonici quos Augum direxit, consuetudines Aroasiae observent, alioquin recedant."
+            "la": "VII. Joannis, comitis Augi, ad Guarinum, abbatem s. Victoris.—Ut canonici quos Augum direxit, consuetudines Aroasiae observent, alioquin recedant.",
+            "pt-BR": "VII. De João, conde de Eu, a Guarino, abade de São Vítor.—Que os cônegos que enviou a Eu observem os costumes de Arrouaise, ou então se retirem."
           }
         },
         {
           "id": "c025",
           "title": {
-            "la": "VIII. P. Cardinalis ad Guarinum, abbatem s. Victoris.—Quid egerit pro negotio s. Victoris, et quid faciendum consulat."
+            "la": "VIII. P. Cardinalis ad Guarinum, abbatem s. Victoris.—Quid egerit pro negotio s. Victoris, et quid faciendum consulat.",
+            "pt-BR": "VIII. Do cardeal P. a Guarino, abade de São Vítor.—O que fez pelo negócio de São Vítor e o que aconselha fazer."
           }
         },
         {
           "id": "c026",
           "title": {
-            "la": "IX. Hugonis Petri Leonis cardinalis ad Guarinum et capitulum s. Victoris.—Dolet de facto Ervisii quondam abbatis, suaque illis offert obsequia."
+            "la": "IX. Hugonis Petri Leonis cardinalis ad Guarinum et capitulum s. Victoris.—Dolet de facto Ervisii quondam abbatis, suaque illis offert obsequia.",
+            "pt-BR": "IX. Do cardeal Hugo Pierleoni a Guarino e ao capítulo de São Vítor.—Lamenta o feito de Ervísio, antigo abade, e oferece-lhes os seus serviços."
           }
         },
         {
           "id": "c027",
           "title": {
-            "la": "X. Bernardi cardinalis ad Guarinum abbatem et capitulum s. Victoris.—Condolet gravamini monasterii Sancti Victoris, commendatque illis Bernardum nepotem suum."
+            "la": "X. Bernardi cardinalis ad Guarinum abbatem et capitulum s. Victoris.—Condolet gravamini monasterii Sancti Victoris, commendatque illis Bernardum nepotem suum.",
+            "pt-BR": "X. Do cardeal Bernardo a Guarino, abade, e ao capítulo de São Vítor.—Compadece-se do gravame do mosteiro de São Vítor e recomenda-lhes Bernardo, seu sobrinho."
           }
         },
         {
           "id": "c028",
           "title": {
-            "la": "XI. Joannis Neapolitani cardinalis ad Guarinum abbatem et fratres s. Victoris.—Gratias ei refert de concessione Petri canonici quem ei miserat, omnemque ei curam et sollicitudinem pro suis negotiis promittit."
+            "la": "XI. Joannis Neapolitani cardinalis ad Guarinum abbatem et fratres s. Victoris.—Gratias ei refert de concessione Petri canonici quem ei miserat, omnemque ei curam et sollicitudinem pro suis negotiis promittit.",
+            "pt-BR": "XI. Do cardeal João de Nápoles a Guarino, abade, e aos irmãos de São Vítor.—Agradece-lhe ter-lhe concedido o cônego Pedro, que lhe enviara, e promete-lhe todo o cuidado e solicitude pelos seus negócios."
           }
         },
         {
           "id": "c029",
           "title": {
-            "la": "XII. Petri, papae camerarii, ad Guarinum, abbatem s. Victoris.—Condolet domus ejus gravaminibus."
+            "la": "XII. Petri, papae camerarii, ad Guarinum, abbatem s. Victoris.—Condolet domus ejus gravaminibus.",
+            "pt-BR": "XII. De Pedro, camareiro do papa, a Guarino, abade de São Vítor.—Compadece-se dos gravames da sua casa."
           }
         },
         {
           "id": "c030",
           "title": {
-            "la": "XIII. Alexandri et Th. Cardinalium priori et fratribus s. Victoris.—Hortantur eos ad regulae observantiam."
+            "la": "XIII. Alexandri et Th. Cardinalium priori et fratribus s. Victoris.—Hortantur eos ad regulae observantiam.",
+            "pt-BR": "XIII. Dos cardeais Alexandre e Th. ao prior e aos irmãos de São Vítor.—Exortam-nos à observância da regra."
           }
         },
         {
           "id": "c031",
           "title": {
-            "la": "XIV. Alexandri papae III ad Robertum priorem et capitulum s. Victoris.—Ejusdem argumenti."
+            "la": "XIV. Alexandri papae III ad Robertum priorem et capitulum s. Victoris.—Ejusdem argumenti.",
+            "pt-BR": "XIV. Do papa Alexandre III a Roberto, prior, e ao capítulo de São Vítor.—Sobre o mesmo assunto."
           }
         },
         {
           "id": "c032",
           "title": {
-            "la": "XV. Guarini, abbatis s. Victoris, ad Coelestinum papam III.—Gratulatur ei de ejus promotione, commendatque illi s. Victoris ecclesiam."
+            "la": "XV. Guarini, abbatis s. Victoris, ad Coelestinum papam III.—Gratulatur ei de ejus promotione, commendatque illi s. Victoris ecclesiam.",
+            "pt-BR": "XV. De Guarino, abade de São Vítor, ao papa Celestino III.—Felicita-o pela sua promoção e recomenda-lhe a igreja de São Vítor."
           }
         },
         {
           "id": "c033",
           "title": {
-            "la": "XVI. Guarini abbatis s. Victoris ad Philippum regem Francorum.—Ut finem imponat dissidio Grandimontensium."
+            "la": "XVI. Guarini abbatis s. Victoris ad Philippum regem Francorum.—Ut finem imponat dissidio Grandimontensium.",
+            "pt-BR": "XVI. De Guarino, abade de São Vítor, a Filipe, rei dos francos.—Que ponha fim à discórdia dos grandmontinos."
           }
         }
       ]
@@ -311,49 +354,57 @@
     {
       "id": "g05",
       "title": {
-        "la": "Epistolae Odonis"
+        "la": "Epistolae Odonis",
+        "pt-BR": "Cartas de Odo"
       },
       "children": [
         {
           "id": "c034",
           "title": {
-            "la": "Epistola prima. Fratri r. Frater odo Canonicae professionis votum persolvere."
+            "la": "Epistola prima. Fratri r. Frater odo Canonicae professionis votum persolvere.",
+            "pt-BR": "Primeira carta. Ao irmão R., o irmão Odo: cumprir o voto da profissão canônica."
           }
         },
         {
           "id": "c035",
           "title": {
-            "la": "Epistola II."
+            "la": "Epistola II.",
+            "pt-BR": "Carta II."
           }
         },
         {
           "id": "c036",
           "title": {
-            "la": "Epistola III."
+            "la": "Epistola III.",
+            "pt-BR": "Carta III."
           }
         },
         {
           "id": "c037",
           "title": {
-            "la": "Epistola IV."
+            "la": "Epistola IV.",
+            "pt-BR": "Carta IV."
           }
         },
         {
           "id": "c038",
           "title": {
-            "la": "Epistola V."
+            "la": "Epistola V.",
+            "pt-BR": "Carta V."
           }
         },
         {
           "id": "c039",
           "title": {
-            "la": "Epistola VI."
+            "la": "Epistola VI.",
+            "pt-BR": "Carta VI."
           }
         },
         {
           "id": "c040",
           "title": {
-            "la": "Epistola VII."
+            "la": "Epistola VII.",
+            "pt-BR": "Carta VII."
           }
         }
       ]
@@ -361,7 +412,8 @@
     {
       "id": "c041",
       "title": {
-        "la": "Epitaphium Adami"
+        "la": "Epitaphium Adami",
+        "pt-BR": "Epitáfio de Adão"
       }
     }
   ]
