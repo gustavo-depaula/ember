@@ -18,13 +18,19 @@
   },
   "composed": "c. 1150-1160",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "richard/de-exterminatione-mali",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 196)",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,313 +47,365 @@
     {
       "id": "c001",
       "title": {
-        "la": "Caput primum."
+        "la": "Caput primum.",
+        "pt-BR": "Capítulo primeiro."
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "Caput II. De gemina confessione, et gemina promotione."
+        "la": "Caput II. De gemina confessione, et gemina promotione.",
+        "pt-BR": "Capítulo II. Da dupla confissão e da dupla promoção."
       }
     },
     {
       "id": "c003",
       "title": {
-        "la": "Caput III. Quomodo confessio criminis valeat ad exterminium mali."
+        "la": "Caput III. Quomodo confessio criminis valeat ad exterminium mali.",
+        "pt-BR": "Capítulo III. Como a confissão do pecado vale para a extinção do mal."
       }
     },
     {
       "id": "c004",
       "title": {
-        "la": "Caput IV. Quomodo confessio laudis valeat ad promotionem boni."
+        "la": "Caput IV. Quomodo confessio laudis valeat ad promotionem boni.",
+        "pt-BR": "Capítulo IV. Como a confissão de louvor vale para a promoção do bem."
       }
     },
     {
       "id": "c005",
       "title": {
-        "la": "Caput V. Quod prima promotio virtutis sit in contemptu mundi."
+        "la": "Caput V. Quod prima promotio virtutis sit in contemptu mundi.",
+        "pt-BR": "Capítulo V. Que a primeira promoção da virtude está no desprezo do mundo."
       }
     },
     {
       "id": "c006",
       "title": {
-        "la": "Caput VI. Quod secunda promotio virtutis sit in contemptu sui."
+        "la": "Caput VI. Quod secunda promotio virtutis sit in contemptu sui.",
+        "pt-BR": "Capítulo VI. Que a segunda promoção da virtude está no desprezo de si."
       }
     },
     {
       "id": "c007",
       "title": {
-        "la": "Caput VII. Quomodo per contemptum mundi fiat exterminium mali."
+        "la": "Caput VII. Quomodo per contemptum mundi fiat exterminium mali.",
+        "pt-BR": "Capítulo VII. Como pelo desprezo do mundo se dá a extinção do mal."
       }
     },
     {
       "id": "c008",
       "title": {
-        "la": "Caput VIII. Quod contritio animi nunc sit in adjutorium, nunc ad firmamentum boni."
+        "la": "Caput VIII. Quod contritio animi nunc sit in adjutorium, nunc ad firmamentum boni.",
+        "pt-BR": "Capítulo VIII. Que a contrição do espírito ora serve de auxílio, ora de firmeza do bem."
       }
     },
     {
       "id": "c009",
       "title": {
-        "la": "Caput IX. De utili et inutili contritione."
+        "la": "Caput IX. De utili et inutili contritione.",
+        "pt-BR": "Capítulo IX. Da contrição útil e inútil."
       }
     },
     {
       "id": "c010",
       "title": {
-        "la": "Caput X. De gemina cordis compunctione."
+        "la": "Caput X. De gemina cordis compunctione.",
+        "pt-BR": "Capítulo X. Da dupla compunção do coração."
       }
     },
     {
       "id": "c011",
       "title": {
-        "la": "Caput XI. De vano vel vero mundi contemptu"
+        "la": "Caput XI. De vano vel vero mundi contemptu",
+        "pt-BR": "Capítulo XI. Do desprezo vão ou verdadeiro do mundo"
       }
     },
     {
       "id": "c012",
       "title": {
-        "la": "Caput XII. Quam sit difficile ad perfectum sui contemptum pertingere."
+        "la": "Caput XII. Quam sit difficile ad perfectum sui contemptum pertingere.",
+        "pt-BR": "Capítulo XII. Quão difícil é chegar ao perfeito desprezo de si."
       }
     },
     {
       "id": "c013",
       "title": {
-        "la": "Caput XIII. Quibus modis mens ad plenum sui contemptum eruditur."
+        "la": "Caput XIII. Quibus modis mens ad plenum sui contemptum eruditur.",
+        "pt-BR": "Capítulo XIII. De que modos a mente é instruída para o pleno desprezo de si."
       }
     },
     {
       "id": "c014",
       "title": {
-        "la": "Caput XIV Quod superfluus amor sui inter successus virtutum difficilius vincitur."
+        "la": "Caput XIV Quod superfluus amor sui inter successus virtutum difficilius vincitur.",
+        "pt-BR": "Capítulo XIV. Que o amor supérfluo de si é mais difícil de vencer entre os êxitos das virtudes."
       }
     },
     {
       "id": "c015",
       "title": {
-        "la": "Caput XV. Quomodo gradatim animus ad sui contemptum est promovendus."
+        "la": "Caput XV. Quomodo gradatim animus ad sui contemptum est promovendus.",
+        "pt-BR": "Capítulo XV. Como o espírito deve ser promovido gradualmente ao desprezo de si."
       }
     },
     {
       "id": "c016",
       "title": {
-        "la": "Caput XVI. Quomodo vano amore exhausto animus in Dei amore dilatatur."
+        "la": "Caput XVI. Quomodo vano amore exhausto animus in Dei amore dilatatur.",
+        "pt-BR": "Capítulo XVI. Como, esgotado o amor vão, o espírito se dilata no amor de Deus."
       }
     },
     {
       "id": "c017",
       "title": {
-        "la": "Caput XVII. De vani amoris defectu, et veri amoris profectu."
+        "la": "Caput XVII. De vani amoris defectu, et veri amoris profectu.",
+        "pt-BR": "Capítulo XVII. Do desfalecimento do amor vão e do progresso do amor verdadeiro."
       }
     },
     {
       "id": "c018",
       "title": {
-        "la": "Caput XVIII. Quomodo per vani amoris defectum mentis perturbationes deficiunt."
+        "la": "Caput XVIII. Quomodo per vani amoris defectum mentis perturbationes deficiunt.",
+        "pt-BR": "Capítulo XVIII. Como, pelo desfalecimento do amor vão, desfalecem as perturbações da mente."
       }
     },
     {
       "id": "c019",
       "title": {
-        "la": "Caput XIX. Cum qua cautela debeamus cordis perturbationes delere."
+        "la": "Caput XIX. Cum qua cautela debeamus cordis perturbationes delere.",
+        "pt-BR": "Capítulo XIX. Com que cautela devemos apagar as perturbações do coração."
       }
     },
     {
       "id": "c020",
       "title": {
-        "la": "Caput primum."
+        "la": "Caput primum.",
+        "pt-BR": "Capítulo primeiro."
       }
     },
     {
       "id": "c021",
       "title": {
-        "la": "Caput II. Qomodo investigatio et retractatio salubrium valeat ad corrigendum animum."
+        "la": "Caput II. Qomodo investigatio et retractatio salubrium valeat ad corrigendum animum.",
+        "pt-BR": "Capítulo II. Como a investigação e a reconsideração das coisas salutares valem para corrigir o espírito."
       }
     },
     {
       "id": "c022",
       "title": {
-        "la": "Caput III. Quod facilius est animum corrigere quam ejus intima penetrare."
+        "la": "Caput III. Quod facilius est animum corrigere quam ejus intima penetrare.",
+        "pt-BR": "Capítulo III. Que é mais fácil corrigir o espírito do que penetrar o seu íntimo."
       }
     },
     {
       "id": "c023",
       "title": {
-        "la": "Caput IV. Quantum valeat cum profunda admiratione infirmitatis nostrae considerationi diutius inhaerere."
+        "la": "Caput IV. Quantum valeat cum profunda admiratione infirmitatis nostrae considerationi diutius inhaerere.",
+        "pt-BR": "Capítulo IV. Quanto vale deter-se longamente, com profunda admiração, na consideração da nossa fraqueza."
       }
     },
     {
       "id": "c024",
       "title": {
-        "la": "Caput V. Quomodo post plenam correctionem sui, animus ad aeternorum contemplationem introducitur."
+        "la": "Caput V. Quomodo post plenam correctionem sui, animus ad aeternorum contemplationem introducitur.",
+        "pt-BR": "Capítulo V. Como, depois da plena correção de si, o espírito é introduzido na contemplação das coisas eternas."
       }
     },
     {
       "id": "c025",
       "title": {
-        "la": "Caput VI. Quod in futura vita post aeternorum contemplationem, animus ad omne desiderii sui beneplacitum relaxatur."
+        "la": "Caput VI. Quod in futura vita post aeternorum contemplationem, animus ad omne desiderii sui beneplacitum relaxatur.",
+        "pt-BR": "Capítulo VI. Que na vida futura, depois da contemplação das coisas eternas, o espírito é solto para todo o beneplácito do seu desejo."
       }
     },
     {
       "id": "c026",
       "title": {
-        "la": "Caput VII. Quomodo quidam in hac etiam vita ad aeternorum contemplationem sublevantur."
+        "la": "Caput VII. Quomodo quidam in hac etiam vita ad aeternorum contemplationem sublevantur.",
+        "pt-BR": "Capítulo VII. Como alguns, mesmo nesta vida, são elevados à contemplação das coisas eternas."
       }
     },
     {
       "id": "c027",
       "title": {
-        "la": "Caput VIII. Quod semper oportet per contemplationis studium praevidere quo debeamus per desiderium tendere."
+        "la": "Caput VIII. Quod semper oportet per contemplationis studium praevidere quo debeamus per desiderium tendere.",
+        "pt-BR": "Capítulo VIII. Que é sempre preciso prever, pelo empenho da contemplação, para onde devemos tender pelo desejo."
       }
     },
     {
       "id": "c028",
       "title": {
-        "la": "Caput IX. De gemina imperfectione quas semper oportet prae oculis habere."
+        "la": "Caput IX. De gemina imperfectione quas semper oportet prae oculis habere.",
+        "pt-BR": "Capítulo IX. Da dupla imperfeição que é preciso ter sempre diante dos olhos."
       }
     },
     {
       "id": "c029",
       "title": {
-        "la": "Caput X. Exemplum vel forma propositae considerationis."
+        "la": "Caput X. Exemplum vel forma propositae considerationis.",
+        "pt-BR": "Capítulo X. Exemplo ou forma da consideração proposta."
       }
     },
     {
       "id": "c030",
       "title": {
-        "la": "Caput XI. De his quae pertinent ad meditationem vel contemplationem, et quantum valeant ad virtutis promotionem talium captus."
+        "la": "Caput XI. De his quae pertinent ad meditationem vel contemplationem, et quantum valeant ad virtutis promotionem talium captus.",
+        "pt-BR": "Capítulo XI. Das coisas que pertencem à meditação ou à contemplação, e quanto vale a sua apreensão para a promoção da virtude."
       }
     },
     {
       "id": "c031",
       "title": {
-        "la": "Caput XII. De gemina praemeditatione, praemiorum videlicet et meritorum."
+        "la": "Caput XII. De gemina praemeditatione, praemiorum videlicet et meritorum.",
+        "pt-BR": "Capítulo XII. Da dupla premeditação, a saber, dos prêmios e dos méritos."
       }
     },
     {
       "id": "c032",
       "title": {
-        "la": "Caput XIII. Quomodo speculationi praemiorum oportet vehementius insistere."
+        "la": "Caput XIII. Quomodo speculationi praemiorum oportet vehementius insistere.",
+        "pt-BR": "Capítulo XIII. Como é preciso aplicar-se mais veementemente à especulação dos prêmios."
       }
     },
     {
       "id": "c033",
       "title": {
-        "la": "Caput XIV. Quod speculatio meritorum in duobus constat."
+        "la": "Caput XIV. Quod speculatio meritorum in duobus constat.",
+        "pt-BR": "Capítulo XIV. Que a especulação dos méritos consiste em duas coisas."
       }
     },
     {
       "id": "c034",
       "title": {
-        "la": "Caput XV. Quid sit meditationis, et quid sit contemplationis."
+        "la": "Caput XV. Quid sit meditationis, et quid sit contemplationis.",
+        "pt-BR": "Capítulo XV. Que é próprio da meditação e que é próprio da contemplação."
       }
     },
     {
       "id": "c035",
       "title": {
-        "la": "Caput primum."
+        "la": "Caput primum.",
+        "pt-BR": "Capítulo primeiro."
       }
     },
     {
       "id": "c036",
       "title": {
-        "la": "Caput II. De confirmatione mentis in bono et obduratione mentis in malo."
+        "la": "Caput II. De confirmatione mentis in bono et obduratione mentis in malo.",
+        "pt-BR": "Capítulo II. Da confirmação da mente no bem e do endurecimento da mente no mal."
       }
     },
     {
       "id": "c037",
       "title": {
-        "la": "Caput III. De malo praesumptionis seu desperationis."
+        "la": "Caput III. De malo praesumptionis seu desperationis.",
+        "pt-BR": "Capítulo III. Do mal da presunção ou do desespero."
       }
     },
     {
       "id": "c038",
       "title": {
-        "la": "Caput IV. Quomodo ex malorum nostrorum recordatione oporteat praesumptionem reprimere."
+        "la": "Caput IV. Quomodo ex malorum nostrorum recordatione oporteat praesumptionem reprimere.",
+        "pt-BR": "Capítulo IV. Como, pela recordação dos nossos males, é preciso reprimir a presunção."
       }
     },
     {
       "id": "c039",
       "title": {
-        "la": "Caput V. Quomodo ex bonorum nostrorum recordatione oporteat desperationem repellere."
+        "la": "Caput V. Quomodo ex bonorum nostrorum recordatione oporteat desperationem repellere.",
+        "pt-BR": "Capítulo V. Como, pela recordação dos nossos bens, é preciso repelir o desespero."
       }
     },
     {
       "id": "c040",
       "title": {
-        "la": "Caput VI. De duodceim principalibus virtutibus in quibus solidandus est animus."
+        "la": "Caput VI. De duodceim principalibus virtutibus in quibus solidandus est animus.",
+        "pt-BR": "Capítulo VI. Das doze virtudes principais em que se deve solidificar o espírito."
       }
     },
     {
       "id": "c041",
       "title": {
-        "la": "Caput VII. De soliditate timoris."
+        "la": "Caput VII. De soliditate timoris.",
+        "pt-BR": "Capítulo VII. Da solidez do temor."
       }
     },
     {
       "id": "c042",
       "title": {
-        "la": "Caput VIII. De gravitate compunctionis."
+        "la": "Caput VIII. De gravitate compunctionis.",
+        "pt-BR": "Capítulo VIII. Da gravidade da compunção."
       }
     },
     {
       "id": "c043",
       "title": {
-        "la": "Caput IX. De spei longanimitate."
+        "la": "Caput IX. De spei longanimitate.",
+        "pt-BR": "Capítulo IX. Da longanimidade da esperança."
       }
     },
     {
       "id": "c044",
       "title": {
-        "la": "Caput X. De charitatis integritate."
+        "la": "Caput X. De charitatis integritate.",
+        "pt-BR": "Capítulo X. Da integridade da caridade."
       }
     },
     {
       "id": "c045",
       "title": {
-        "la": "Caput XI. De maturitate jucunditatis."
+        "la": "Caput XI. De maturitate jucunditatis.",
+        "pt-BR": "Capítulo XI. Da maturidade da alegria."
       }
     },
     {
       "id": "c046",
       "title": {
-        "la": "Caput XII. De asperitate severitatis."
+        "la": "Caput XII. De asperitate severitatis.",
+        "pt-BR": "Capítulo XII. Da aspereza da severidade."
       }
     },
     {
       "id": "c047",
       "title": {
-        "la": "Caput XIII. De austeritate abstinentiae."
+        "la": "Caput XIII. De austeritate abstinentiae.",
+        "pt-BR": "Capítulo XIII. Da austeridade da abstinência."
       }
     },
     {
       "id": "c048",
       "title": {
-        "la": "Caput XIV. De robore patientiae."
+        "la": "Caput XIV. De robore patientiae.",
+        "pt-BR": "Capítulo XIV. Da robustez da paciência."
       }
     },
     {
       "id": "c049",
       "title": {
-        "la": "Caput XV. De sollicitudine circumspectionis."
+        "la": "Caput XV. De sollicitudine circumspectionis.",
+        "pt-BR": "Capítulo XV. Da solicitude da circunspecção."
       }
     },
     {
       "id": "c050",
       "title": {
-        "la": "Caput XVI. De assiduitate speculationis."
+        "la": "Caput XVI. De assiduitate speculationis.",
+        "pt-BR": "Capítulo XVI. Da assiduidade da especulação."
       }
     },
     {
       "id": "c051",
       "title": {
-        "la": "Caput XVII. De certitudine discretionis."
+        "la": "Caput XVII. De certitudine discretionis.",
+        "pt-BR": "Capítulo XVII. Da certeza do discernimento."
       }
     },
     {
       "id": "c052",
       "title": {
-        "la": "Caput XVIII. De quiete contemplationis."
+        "la": "Caput XVIII. De quiete contemplationis.",
+        "pt-BR": "Capítulo XVIII. Da quietude da contemplação."
       }
     }
   ]
