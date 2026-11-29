@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "Fisher's sermon at St Paul's Cross, 11 February 1526, at the abjuration of the Augustinian Robert Barnes.",
-    "pt-BR": "O sermão de Fisher em São Paulo, a 11 de fevereiro de 1526, na abjuração do agostiniano Robert Barnes."
+    "pt-BR": "O sermão de Fisher na Cruz de São Paulo, em Londres, a 11 de fevereiro de 1526, na abjuração do agostiniano Robert Barnes."
   },
   "composed": 1526,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "fisher/sermon-barnes",
   "editions": {
     "en-US": {
       "editor": "John Fisher (London: 1526; EEBO-TCP A00769)",
       "year": 1526
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,7 +44,8 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Chapter 1"
+        "en-US": "Chapter 1",
+        "pt-BR": "Capítulo 1"
       }
     }
   ]
