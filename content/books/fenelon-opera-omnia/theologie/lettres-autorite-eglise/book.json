@@ -18,13 +18,19 @@
   },
   "composed": "1713",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/lettres-autorite-eglise",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "lettres",
       "title": {
-        "fr-FR": "Lettres sur l’autorité de l’Église"
+        "fr-FR": "Lettres sur l’autorité de l’Église",
+        "pt-BR": "Cartas sobre a autoridade da Igreja"
       }
     }
   ]
