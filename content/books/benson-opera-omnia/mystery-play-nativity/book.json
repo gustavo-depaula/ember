@@ -15,13 +15,19 @@
   },
   "composed": 1908,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "benson/mystery-play-nativity",
   "editions": {
     "en-US": {
       "editor": "Robert Hugh Benson (London: Longmans, Green, 1908)",
       "year": 1908
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,49 +44,57 @@
     {
       "id": "preface",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Prologue"
+        "en-US": "Prologue",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "Scene I"
+        "en-US": "Scene I",
+        "pt-BR": "Cena I"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "Scene Ii"
+        "en-US": "Scene Ii",
+        "pt-BR": "Cena II"
       }
     },
     {
       "id": "chapter-04",
       "title": {
-        "en-US": "Scene Iii"
+        "en-US": "Scene Iii",
+        "pt-BR": "Cena III"
       }
     },
     {
       "id": "chapter-05",
       "title": {
-        "en-US": "Scene Iv"
+        "en-US": "Scene Iv",
+        "pt-BR": "Cena IV"
       }
     },
     {
       "id": "chapter-06",
       "title": {
-        "en-US": "Scene V"
+        "en-US": "Scene V",
+        "pt-BR": "Cena V"
       }
     },
     {
       "id": "chapter-07",
       "title": {
-        "en-US": "Appendices"
+        "en-US": "Appendices",
+        "pt-BR": "Apêndices"
       }
     }
   ]
