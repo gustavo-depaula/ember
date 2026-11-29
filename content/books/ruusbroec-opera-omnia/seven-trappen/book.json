@@ -19,7 +19,8 @@
   "composed": "c. 1360",
   "languages": [
     "dum",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "ruusbroec/seven-trappen",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "Mother St. Jerome (Benedictine nun of Stanbrook?)",
       "year": 1914
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,105 +61,120 @@
       "id": "prologhe",
       "title": {
         "dum": "Prologhe",
-        "en-US": "Prologue"
+        "en-US": "Prologue",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "c001",
       "title": {
         "dum": "I. Dit is die ierste trappe",
-        "en-US": "1. This Is the First Step"
+        "en-US": "1. This Is the First Step",
+        "pt-BR": "1. Este é o primeiro degrau"
       }
     },
     {
       "id": "c002",
       "title": {
         "dum": "II. Dit is die andere trappe",
-        "en-US": "2. This Is the Second Step"
+        "en-US": "2. This Is the Second Step",
+        "pt-BR": "2. Este é o segundo degrau"
       }
     },
     {
       "id": "c003",
       "title": {
         "dum": "III. Dit is die derde trappe",
-        "en-US": "3. This Is the Third Step"
+        "en-US": "3. This Is the Third Step",
+        "pt-BR": "3. Este é o terceiro degrau"
       }
     },
     {
       "id": "c004",
       "title": {
         "dum": "IV. Dit is die ‧iiij‧ trappe",
-        "en-US": "4. This Is the Fourth Step"
+        "en-US": "4. This Is the Fourth Step",
+        "pt-BR": "4. Este é o quarto degrau"
       }
     },
     {
       "id": "c005",
       "title": {
         "dum": "V. Dit is die vijfte trappe",
-        "en-US": "5. This Is the Fifth Step"
+        "en-US": "5. This Is the Fifth Step",
+        "pt-BR": "5. Este é o quinto degrau"
       }
     },
     {
       "id": "c006",
       "title": {
         "dum": "VI. Van drien wisen van oefeninghen",
-        "en-US": "6. Three Ways of Honouring God"
+        "en-US": "6. Three Ways of Honouring God",
+        "pt-BR": "6. Três modos de honrar a Deus"
       }
     },
     {
       "id": "c007",
       "title": {
         "dum": "VII. Vander ander wisen van oefeninghen",
-        "en-US": "7. Of the Second Method"
+        "en-US": "7. Of the Second Method",
+        "pt-BR": "7. Do segundo método"
       }
     },
     {
       "id": "c008",
       "title": {
         "dum": "VIII. Van der derder misen van oefeninghen",
-        "en-US": "8. Of the Third Method"
+        "en-US": "8. Of the Third Method",
+        "pt-BR": "8. Do terceiro método"
       }
     },
     {
       "id": "c009",
       "title": {
         "dum": "IX. Wat die overste iherarchiën vore ons doen",
-        "en-US": "9. What the First Three Celestial Hierarchies Do for Men"
+        "en-US": "9. What the First Three Celestial Hierarchies Do for Men",
+        "pt-BR": "9. O que as três primeiras hierarquias celestes fazem pelos homens"
       }
     },
     {
       "id": "c010",
       "title": {
         "dum": "X. Van tween weghen die Christus ons gheleert hevet",
-        "en-US": "10. Of Two Ways That the Christ Taught"
+        "en-US": "10. Of Two Ways That the Christ Taught",
+        "pt-BR": "10. De dois caminhos que o Cristo ensinou"
       }
     },
     {
       "id": "c011",
       "title": {
         "dum": "XI. Hoe vele menschen manen groet sijn, ende dolen in vele poenten",
-        "en-US": "11. That Many Think They Are Holy and Are Deceived"
+        "en-US": "11. That Many Think They Are Holy and Are Deceived",
+        "pt-BR": "11. Muitos se julgam santos e estão enganados"
       }
     },
     {
       "id": "c012",
       "title": {
         "dum": "XII. Vander hemelscher melodiën",
-        "en-US": "12. Of Celestial Melodies"
+        "en-US": "12. Of Celestial Melodies",
+        "pt-BR": "12. Das melodias celestes"
       }
     },
     {
       "id": "c013",
       "title": {
         "dum": "XIII. Die seste trappe der minnen",
-        "en-US": "13. This Is the Sixth Step"
+        "en-US": "13. This Is the Sixth Step",
+        "pt-BR": "13. Este é o sexto degrau"
       }
     },
     {
       "id": "c014",
       "title": {
         "dum": "XIV. Die sevende trappe van minnen",
-        "en-US": "14. This Is the Seventh Step"
+        "en-US": "14. This Is the Seventh Step",
+        "pt-BR": "14. Este é o sétimo degrau"
       }
     }
   ]
