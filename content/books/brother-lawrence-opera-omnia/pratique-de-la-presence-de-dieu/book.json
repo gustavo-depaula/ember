@@ -18,13 +18,19 @@
   },
   "composed": "1666-1691",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "brother-lawrence/pratique-de-la-presence-de-dieu",
   "editions": {
     "fr-FR": {
       "editor": "Librairie Fischbacher / Société chrétienne des Amis (from the Paris 1692 Maximes and the Châlons 1693-94 Mœurs et entretiens, ed. Joseph de Beaufort)",
       "year": 1924
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,50 +47,58 @@
     {
       "id": "preambule",
       "title": {
-        "fr-FR": "Préambule de l’édition de 1924"
+        "fr-FR": "Préambule de l’édition de 1924",
+        "pt-BR": "Preâmbulo da edição de 1924"
       }
     },
     {
       "id": "eloge",
       "title": {
-        "fr-FR": "Éloge du frère Laurent"
+        "fr-FR": "Éloge du frère Laurent",
+        "pt-BR": "Elogio do irmão Lourenço"
       }
     },
     {
       "id": "moeurs",
       "title": {
-        "fr-FR": "Mœurs du frère Laurent"
+        "fr-FR": "Mœurs du frère Laurent",
+        "pt-BR": "Costumes do irmão Lourenço"
       }
     },
     {
       "id": "entretiens",
       "title": {
         "fr-FR": "Entretiens",
-        "en-US": "Conversations"
+        "en-US": "Conversations",
+        "pt-BR": "Conversas"
       },
       "children": [
         {
           "id": "entretien-1",
           "title": {
-            "fr-FR": "Entretien I : 3 août 1666"
+            "fr-FR": "Entretien I : 3 août 1666",
+            "pt-BR": "Conversa I: 3 de agosto de 1666"
           }
         },
         {
           "id": "entretien-2",
           "title": {
-            "fr-FR": "Entretien II : 28 septembre 1666"
+            "fr-FR": "Entretien II : 28 septembre 1666",
+            "pt-BR": "Conversa II: 28 de setembro de 1666"
           }
         },
         {
           "id": "entretien-3",
           "title": {
-            "fr-FR": "Entretien III : 22 Novembre 1666"
+            "fr-FR": "Entretien III : 22 Novembre 1666",
+            "pt-BR": "Conversa III: 22 de novembro de 1666"
           }
         },
         {
           "id": "entretien-4",
           "title": {
-            "fr-FR": "Entretien IV : 25 novembre 1667"
+            "fr-FR": "Entretien IV : 25 novembre 1667",
+            "pt-BR": "Conversa IV: 25 de novembro de 1667"
           }
         }
       ]
@@ -92,110 +106,128 @@
     {
       "id": "maximes",
       "title": {
-        "fr-FR": "Maximes spirituelles"
+        "fr-FR": "Maximes spirituelles",
+        "pt-BR": "Máximas espirituais"
       }
     },
     {
       "id": "lettres",
       "title": {
         "fr-FR": "Lettres",
-        "en-US": "Letters"
+        "en-US": "Letters",
+        "pt-BR": "Cartas"
       },
       "children": [
         {
           "id": "lettre-01",
           "title": {
-            "fr-FR": "Lettre I"
+            "fr-FR": "Lettre I",
+            "pt-BR": "Carta I"
           }
         },
         {
           "id": "lettre-02",
           "title": {
-            "fr-FR": "Lettre II"
+            "fr-FR": "Lettre II",
+            "pt-BR": "Carta II"
           }
         },
         {
           "id": "lettre-03",
           "title": {
-            "fr-FR": "Lettre III"
+            "fr-FR": "Lettre III",
+            "pt-BR": "Carta III"
           }
         },
         {
           "id": "lettre-04",
           "title": {
-            "fr-FR": "Lettre IV"
+            "fr-FR": "Lettre IV",
+            "pt-BR": "Carta IV"
           }
         },
         {
           "id": "lettre-05",
           "title": {
-            "fr-FR": "Lettre V"
+            "fr-FR": "Lettre V",
+            "pt-BR": "Carta V"
           }
         },
         {
           "id": "lettre-06",
           "title": {
-            "fr-FR": "Lettre VI"
+            "fr-FR": "Lettre VI",
+            "pt-BR": "Carta VI"
           }
         },
         {
           "id": "lettre-07",
           "title": {
-            "fr-FR": "Lettre VII"
+            "fr-FR": "Lettre VII",
+            "pt-BR": "Carta VII"
           }
         },
         {
           "id": "lettre-08",
           "title": {
-            "fr-FR": "Lettre VIII"
+            "fr-FR": "Lettre VIII",
+            "pt-BR": "Carta VIII"
           }
         },
         {
           "id": "lettre-09",
           "title": {
-            "fr-FR": "Lettre IX"
+            "fr-FR": "Lettre IX",
+            "pt-BR": "Carta IX"
           }
         },
         {
           "id": "lettre-10",
           "title": {
-            "fr-FR": "Lettre X"
+            "fr-FR": "Lettre X",
+            "pt-BR": "Carta X"
           }
         },
         {
           "id": "lettre-11",
           "title": {
-            "fr-FR": "Lettre XI"
+            "fr-FR": "Lettre XI",
+            "pt-BR": "Carta XI"
           }
         },
         {
           "id": "lettre-12",
           "title": {
-            "fr-FR": "Lettre XII"
+            "fr-FR": "Lettre XII",
+            "pt-BR": "Carta XII"
           }
         },
         {
           "id": "lettre-13",
           "title": {
-            "fr-FR": "Lettre XIII"
+            "fr-FR": "Lettre XIII",
+            "pt-BR": "Carta XIII"
           }
         },
         {
           "id": "lettre-14",
           "title": {
-            "fr-FR": "Lettre XIV"
+            "fr-FR": "Lettre XIV",
+            "pt-BR": "Carta XIV"
           }
         },
         {
           "id": "lettre-15",
           "title": {
-            "fr-FR": "Lettre XV"
+            "fr-FR": "Lettre XV",
+            "pt-BR": "Carta XV"
           }
         },
         {
           "id": "lettre-16",
           "title": {
-            "fr-FR": "Lettre XVI"
+            "fr-FR": "Lettre XVI",
+            "pt-BR": "Carta XVI"
           }
         }
       ]

@@ -1,0 +1,15 @@
+# Conversa I: 3 de agosto de 1666
+
+A primeira vez que vi o irmão Lourenço, ele me disse que Deus lhe fizera uma graça singular em sua conversão, quando ainda estava no mundo, aos 18 anos. Que, um dia de inverno, olhando uma árvore despojada de suas folhas e considerando que algum tempo depois essas folhas apareceriam de novo, e depois as flores e os frutos, recebeu uma alta visão da providência e do poder de Deus, que nunca mais se apagou da sua alma; que essa visão o desprendeu inteiramente do mundo e lhe deu tal amor a Deus que não sabia dizer se tinha aumentado, nos mais de quarenta anos desde que recebera essa graça.
+
+Que fora lacaio do Sr. de Fulbert, o tesoureiro do Erário,[^1] e era um grande desajeitado que quebrava tudo. Que pedira para entrar em religião julgando que ali o esfolariam pelas trapalhadas e faltas que cometeria, e que assim sacrificaria a Deus a sua vida e todo o seu prazer; mas que Deus o enganara, pois ali só encontrara satisfação; que isso o fazia dizer muitas vezes a Deus: “Vós me enganastes.”
+
+[^1]: *Nota do tradutor:* O *trésorier de l’Épargne* era, na França do Antigo Regime, o oficial encarregado do Tesouro real, por cujas mãos passavam as receitas e as despesas da Coroa.
+
+Que era preciso estabelecer-se na presença de Deus, conversando continuamente com ele; que era coisa vergonhosa deixar a sua conversa para pensar em ninharias. Que era preciso nutrir a alma de uma alta ideia de Deus, e que daí tirávamos uma grande alegria de ser dele. Que era preciso vivificar a nossa fé; que era coisa lastimável termos tão pouca fé e que, em vez de a tomarmos por regra e guia, nos entretivéssemos com pequenas devoções que mudavam todos os dias; que esse caminho de fé era o espírito da Igreja e que bastava para chegar a uma alta perfeição.
+
+Que era preciso dar-se inteiramente e em puro abandono a Deus, quanto ao temporal e ao espiritual, e pôr o seu contentamento na execução da sua vontade, quer ele nos conduzisse pelos sofrimentos, quer pelas consolações; que tudo devia ser igual para aquele que se abandonara de verdade. Que era preciso fidelidade nas aridezes pelas quais Deus provava o nosso amor por ele. Que era nelas que fazíamos os bons atos de resignação e de abandono, um só dos quais muitas vezes fazia avançar muito no caminho.
+
+Que, diante das misérias e dos pecados de que ouvia falar todos os dias, em vez de se espantar, ficava, ao contrário, surpreso de que não houvesse mais, dada a malícia de que o pecador era capaz, e que rezava por ele. Mas, sabendo que Deus podia remediá-los quando quisesse, não se afligia mais com isso.
+
+Que, para chegar a abandonar-se a Deus tanto quanto ele o desejava de nós, era preciso vigiar atentamente todos os movimentos da alma, que se misturam tanto às coisas espirituais quanto às mais grosseiras; que Deus dava luz para isso aos que tinham o verdadeiro desejo de ser dele; que, se eu tinha esse propósito, podia mandar chamá-lo quando quisesse, sem receio de o importunar, e que, sem isso, não devia vir vê-lo.
