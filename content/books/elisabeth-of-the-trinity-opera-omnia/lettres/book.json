@@ -17,13 +17,19 @@
   },
   "composed": "1901-1906",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "elisabeth-of-the-trinity/lettres",
   "editions": {
     "fr-FR": {
       "editor": "Carmel de Dijon (Mère Germaine de Saint-Seine)",
       "year": 1913
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,31 +45,36 @@
     {
       "id": "g1",
       "title": {
-        "fr-FR": "À une amie"
+        "fr-FR": "À une amie",
+        "pt-BR": "A uma amiga"
       }
     },
     {
       "id": "g2",
       "title": {
-        "fr-FR": "À M. le chanoine A."
+        "fr-FR": "À M. le chanoine A.",
+        "pt-BR": "Ao Senhor Cônego A."
       }
     },
     {
       "id": "g3",
       "title": {
-        "fr-FR": "À Madame ***"
+        "fr-FR": "À Madame ***",
+        "pt-BR": "À Senhora ***"
       }
     },
     {
       "id": "g4",
       "title": {
-        "fr-FR": "À une aspirante au Carmel"
+        "fr-FR": "À une aspirante au Carmel",
+        "pt-BR": "A uma aspirante ao Carmelo"
       }
     },
     {
       "id": "g5",
       "title": {
-        "fr-FR": "Fragments divers"
+        "fr-FR": "Fragments divers",
+        "pt-BR": "Fragmentos diversos"
       }
     }
   ]
