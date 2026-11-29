@@ -19,7 +19,8 @@
   "composed": "1259",
   "languages": [
     "la",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bonaventure/itinerarium-mentis-in-deum",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "Philotheus Boehner",
       "year": 1956
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,56 +61,64 @@
       "id": "prologus",
       "title": {
         "la": "Prologus",
-        "en-US": "Prologue"
+        "en-US": "Prologue",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "c01",
       "title": {
         "la": "Caput I. De gradibus ascensionis in deum et de speculatione ipsius per vestigia eius in universo",
-        "en-US": "Chapter I. The steps in the ascent to God, and the consideration of Him through His footprints in the universe"
+        "en-US": "Chapter I. The steps in the ascent to God, and the consideration of Him through His footprints in the universe",
+        "pt-BR": "Capítulo I. Dos degraus da ascensão a Deus e da especulação dele pelos seus vestígios no universo"
       }
     },
     {
       "id": "c02",
       "title": {
         "la": "Caput II. De speculatione dei in vestigiis suis in hoc sensibili mundo",
-        "en-US": "Chapter II. The consideration of God in His footprints in this visible world"
+        "en-US": "Chapter II. The consideration of God in His footprints in this visible world",
+        "pt-BR": "Capítulo II. Da especulação de Deus nos seus vestígios neste mundo sensível"
       }
     },
     {
       "id": "c03",
       "title": {
         "la": "Caput III. De speculatione dei per suam imaginem naturalibus potentiis insignitam",
-        "en-US": "Chapter III. The consideration of God through His image imprinted on our natural powers"
+        "en-US": "Chapter III. The consideration of God through His image imprinted on our natural powers",
+        "pt-BR": "Capítulo III. Da especulação de Deus pela sua imagem impressa nas potências naturais"
       }
     },
     {
       "id": "c04",
       "title": {
         "la": "Caput IV. De speculatione dei in sua imagine donis gratuitis reformata",
-        "en-US": "Chapter IV. The consideration of God in His image reformed through the gifts of grace"
+        "en-US": "Chapter IV. The consideration of God in His image reformed through the gifts of grace",
+        "pt-BR": "Capítulo IV. Da especulação de Deus na sua imagem reformada pelos dons da graça"
       }
     },
     {
       "id": "c05",
       "title": {
         "la": "Caput V. De speculatione divinae unitatis per eius nomen primarium, quod est esse",
-        "en-US": "Chapter V. The consideration of the divine unity through its primary name, which is Being"
+        "en-US": "Chapter V. The consideration of the divine unity through its primary name, which is Being",
+        "pt-BR": "Capítulo V. Da especulação da unidade divina pelo seu nome primordial, que é o ser"
       }
     },
     {
       "id": "c06",
       "title": {
         "la": "Caput VI. De speculatione beatissimae trinitatis in eius nomine, quod est bonum",
-        "en-US": "Chapter VI. The consideration of the most blessed Trinity in its name, which is the Good"
+        "en-US": "Chapter VI. The consideration of the most blessed Trinity in its name, which is the Good",
+        "pt-BR": "Capítulo VI. Da especulação da santíssima Trindade no seu nome, que é o bem"
       }
     },
     {
       "id": "c07",
       "title": {
         "la": "Caput VII. De excessu mentali et mystico, in quo requies datur intellectui, affectu totaliter in deum per excessum transeunte",
-        "en-US": "Chapter VII. The mystical transport of the mind, in which rest is given to our understanding and our affection passes over entirely to God"
+        "en-US": "Chapter VII. The mystical transport of the mind, in which rest is given to our understanding and our affection passes over entirely to God",
+        "pt-BR": "Capítulo VII. Do arrebatamento mental e místico, no qual se dá repouso ao intelecto, passando o afeto totalmente a Deus pelo arrebatamento"
       }
     }
   ]
