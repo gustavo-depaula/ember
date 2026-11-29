@@ -15,13 +15,19 @@
   },
   "composed": 1522,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "more/four-last-things",
   "editions": {
     "en-US": {
       "editor": "Thomas More, ed. Dom Daniel O’Connor (London: Sands, 1903)",
       "year": 1903
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,55 +44,64 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Preface by Dom Daniel O’Connor"
+        "en-US": "Preface by Dom Daniel O’Connor",
+        "pt-BR": "Prefácio de Dom Daniel O’Connor"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "Memorare Novissima"
+        "en-US": "Memorare Novissima",
+        "pt-BR": "Memorare Novissima"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "The Remembrance of Death"
+        "en-US": "The Remembrance of Death",
+        "pt-BR": "A lembrança da morte"
       }
     },
     {
       "id": "chapter-04",
       "title": {
-        "en-US": "Of Pride"
+        "en-US": "Of Pride",
+        "pt-BR": "Da soberba"
       }
     },
     {
       "id": "chapter-05",
       "title": {
-        "en-US": "Of Envy"
+        "en-US": "Of Envy",
+        "pt-BR": "Da inveja"
       }
     },
     {
       "id": "chapter-06",
       "title": {
-        "en-US": "Of Wrath"
+        "en-US": "Of Wrath",
+        "pt-BR": "Da ira"
       }
     },
     {
       "id": "chapter-07",
       "title": {
-        "en-US": "Of Covetise"
+        "en-US": "Of Covetise",
+        "pt-BR": "Da avareza"
       }
     },
     {
       "id": "chapter-08",
       "title": {
-        "en-US": "Of Gluttony"
+        "en-US": "Of Gluttony",
+        "pt-BR": "Da gula"
       }
     },
     {
       "id": "chapter-09",
       "title": {
-        "en-US": "Of Sloth"
+        "en-US": "Of Sloth",
+        "pt-BR": "Da preguiça"
       }
     }
   ]
