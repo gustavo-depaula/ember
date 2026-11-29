@@ -15,13 +15,19 @@
   },
   "composed": 1535,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "fisher/spiritual-consolation",
   "editions": {
     "en-US": {
       "editor": "John Fisher, ed. 1578 (EEBO-TCP A00776)",
       "year": 1578
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,97 +44,113 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "A spirituall consolacyon vvritten by Iohn Fyssher Bishop of Rochester, to his sister Elizabeth"
+        "en-US": "A spirituall consolacyon vvritten by Iohn Fyssher Bishop of Rochester, to his sister Elizabeth",
+        "pt-BR": "Uma consolação espiritual escrita por João Fisher, bispo de Rochester, à sua irmã Elizabeth"
       }
     },
     {
       "id": "part-2",
       "title": {
-        "en-US": "The wayes to perfcet Religion made by Iohn Fyssher, Byshop of Rochester, being Prysoner in the Tower of London"
+        "en-US": "The wayes to perfcet Religion made by Iohn Fyssher, Byshop of Rochester, being Prysoner in the Tower of London",
+        "pt-BR": "Os caminhos da perfeição religiosa, compostos por João Fisher, bispo de Rochester, estando prisioneiro na Torre de Londres"
       },
       "children": [
         {
           "id": "chapter-02",
           "title": {
-            "en-US": "The wayes to perfcet Religion made by Iohn Fyssher, Byshop of Rochester, being Prysoner in the Tower of London"
+            "en-US": "The wayes to perfcet Religion made by Iohn Fyssher, Byshop of Rochester, being Prysoner in the Tower of London",
+            "pt-BR": "Os caminhos da perfeição religiosa, compostos por João Fisher, bispo de Rochester, estando prisioneiro na Torre de Londres"
           }
         },
         {
           "id": "chapter-03",
           "title": {
-            "en-US": "A comparison betvveene the lyfe of Hunters, and the lyfe of religious persons"
+            "en-US": "A comparison betvveene the lyfe of Hunters, and the lyfe of religious persons",
+            "pt-BR": "Uma comparação entre a vida dos caçadores e a vida das pessoas religiosas"
           }
         },
         {
           "id": "chapter-04",
           "title": {
-            "en-US": "The first consideration"
+            "en-US": "The first consideration",
+            "pt-BR": "A primeira consideração"
           }
         },
         {
           "id": "chapter-05",
           "title": {
-            "en-US": "The second consideration"
+            "en-US": "The second consideration",
+            "pt-BR": "A segunda consideração"
           }
         },
         {
           "id": "chapter-06",
           "title": {
-            "en-US": "The third consideration"
+            "en-US": "The third consideration",
+            "pt-BR": "A terceira consideração"
           }
         },
         {
           "id": "chapter-07",
           "title": {
-            "en-US": "The fourth Consideration"
+            "en-US": "The fourth Consideration",
+            "pt-BR": "A quarta consideração"
           }
         },
         {
           "id": "chapter-08",
           "title": {
-            "en-US": "The fifth consideration"
+            "en-US": "The fifth consideration",
+            "pt-BR": "A quinta consideração"
           }
         },
         {
           "id": "chapter-09",
           "title": {
-            "en-US": "The sixt consideration"
+            "en-US": "The sixt consideration",
+            "pt-BR": "A sexta consideração"
           }
         },
         {
           "id": "chapter-10",
           "title": {
-            "en-US": "The seuenth consideration"
+            "en-US": "The seuenth consideration",
+            "pt-BR": "A sétima consideração"
           }
         },
         {
           "id": "chapter-11",
           "title": {
-            "en-US": "The eight consideration"
+            "en-US": "The eight consideration",
+            "pt-BR": "A oitava consideração"
           }
         },
         {
           "id": "chapter-12",
           "title": {
-            "en-US": "The ninth Consideration"
+            "en-US": "The ninth Consideration",
+            "pt-BR": "A nona consideração"
           }
         },
         {
           "id": "chapter-13",
           "title": {
-            "en-US": "The tenth consideration"
+            "en-US": "The tenth consideration",
+            "pt-BR": "A décima consideração"
           }
         },
         {
           "id": "chapter-14",
           "title": {
-            "en-US": "The finall conclusion of all"
+            "en-US": "The finall conclusion of all",
+            "pt-BR": "A conclusão final de tudo"
           }
         },
         {
           "id": "chapter-15",
           "title": {
-            "en-US": "The Prayers be these"
+            "en-US": "The Prayers be these",
+            "pt-BR": "As orações são estas"
           }
         }
       ]
@@ -136,7 +158,8 @@
     {
       "id": "chapter-16",
       "title": {
-        "en-US": "A Sermon verie fruitfull, godly, and learned, vpon thvs sētēce of the Prophet Ezechiell, Lamentationes, Carm"
+        "en-US": "A Sermon verie fruitfull, godly, and learned, vpon thvs sētēce of the Prophet Ezechiell, Lamentationes, Carm",
+        "pt-BR": "Um sermão muito proveitoso, piedoso e douto, sobre esta sentença do profeta Ezequiel: Lamentationes, Carm"
       }
     }
   ]
