@@ -13,13 +13,19 @@
   },
   "composed": "1550–1591",
   "languages": [
-    "es-ES"
+    "es-ES",
+    "pt-BR"
   ],
   "work": "luis-de-leon/poesias",
   "editions": {
     "es-ES": {
       "editor": "es.wikisource transcription",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "es-ES",
+      "year": 2026
     }
   },
   "sources": [
@@ -48,67 +54,78 @@
         {
           "id": "ori-a-felipe-ruiz",
           "title": {
-            "es-ES": "A Felipe Ruiz"
+            "es-ES": "A Felipe Ruiz",
+            "pt-BR": "A Felipe Ruiz"
           }
         },
         {
           "id": "ori-a-francisco-salinas",
           "title": {
-            "es-ES": "A Francisco Salinas"
+            "es-ES": "A Francisco Salinas",
+            "pt-BR": "A Francisco Salinas"
           }
         },
         {
           "id": "ori-al-apartamiento",
           "title": {
-            "es-ES": "Al apartamiento"
+            "es-ES": "Al apartamiento",
+            "pt-BR": "Ao retiro"
           }
         },
         {
           "id": "ori-al-salir-de-la-carcel",
           "title": {
-            "es-ES": "Al salir de la cárcel"
+            "es-ES": "Al salir de la cárcel",
+            "pt-BR": "Ao sair do cárcere"
           }
         },
         {
           "id": "ori-al-salir-de-la-prision",
           "title": {
-            "es-ES": "Al salir de la prisión"
+            "es-ES": "Al salir de la prisión",
+            "pt-BR": "Ao sair da prisão"
           }
         },
         {
           "id": "ori-imitacion-de-diversos",
           "title": {
-            "es-ES": "Imitación de diversos"
+            "es-ES": "Imitación de diversos",
+            "pt-BR": "Imitação de diversos"
           }
         },
         {
           "id": "ori-noche-serena",
           "title": {
-            "es-ES": "Noche serena"
+            "es-ES": "Noche serena",
+            "pt-BR": "Noite serena"
           }
         },
         {
           "id": "ori-profecia-del-tajo",
           "title": {
-            "es-ES": "Profecía del Tajo"
+            "es-ES": "Profecía del Tajo",
+            "pt-BR": "Profecia do Tejo"
           }
         },
         {
           "id": "ori-vida-retirada",
           "title": {
-            "es-ES": "Vida retirada"
+            "es-ES": "Vida retirada",
+            "pt-BR": "Vida retirada"
           }
         },
         {
           "id": "ori-soneto-cuando-me-paro-a-contemplar-mi-vida",
           "title": {
-            "es-ES": "Soneto: «Cuando me paro a contemplar mi vida»"
+            "es-ES": "Soneto: «Cuando me paro a contemplar mi vida»",
+            "pt-BR": "Soneto: “Quando me detenho a contemplar a minha vida”"
           }
         },
         {
           "id": "ori-preguntas-de-amor",
           "title": {
-            "es-ES": "Preguntas de amor"
+            "es-ES": "Preguntas de amor",
+            "pt-BR": "Perguntas de amor"
           }
         }
       ]
@@ -124,13 +141,15 @@
         {
           "id": "buc-egloga-i",
           "title": {
-            "es-ES": "Égloga I"
+            "es-ES": "Égloga I",
+            "pt-BR": "Écloga I"
           }
         },
         {
           "id": "buc-egloga-v",
           "title": {
-            "es-ES": "Égloga V"
+            "es-ES": "Égloga V",
+            "pt-BR": "Écloga V"
           }
         }
       ]
@@ -146,7 +165,8 @@
         {
           "id": "geo-georgica-i",
           "title": {
-            "es-ES": "Geórgica I"
+            "es-ES": "Geórgica I",
+            "pt-BR": "Geórgica I"
           }
         }
       ]
