@@ -18,13 +18,19 @@
   },
   "composed": "1700",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bossuet/dissertatiunculae-adversus-probabilitatem",
   "editions": {
     "la": {
       "editor": "Abbé F. Lachat",
       "year": 1866
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,25 +47,29 @@
     {
       "id": "dissertatiuncula-1",
       "title": {
-        "la": "Dissertatiuncula prima. De dubio in negotio salutis"
+        "la": "Dissertatiuncula prima. De dubio in negotio salutis",
+        "pt-BR": "Primeira breve dissertação. Da dúvida no negócio da salvação"
       }
     },
     {
       "id": "dissertatiuncula-2",
       "title": {
-        "la": "Dissertatiuncula II. De opinione minus probabili ac simul minus tuta"
+        "la": "Dissertatiuncula II. De opinione minus probabili ac simul minus tuta",
+        "pt-BR": "Segunda breve dissertação. Da opinião menos provável e ao mesmo tempo menos segura"
       }
     },
     {
       "id": "dissertatiuncula-3",
       "title": {
-        "la": "Dissertatiuncula III. De conscientia"
+        "la": "Dissertatiuncula III. De conscientia",
+        "pt-BR": "Terceira breve dissertação. Da consciência"
       }
     },
     {
       "id": "dissertatiuncula-4",
       "title": {
-        "la": "Dissertatiuncula IV. De prudentia"
+        "la": "Dissertatiuncula IV. De prudentia",
+        "pt-BR": "Quarta breve dissertação. Da prudência"
       }
     }
   ]
