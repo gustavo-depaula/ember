@@ -18,13 +18,19 @@
   },
   "composed": "c. 1125",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "hugh/de-institutione-novitiorum",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 176)",
       "year": 1854
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,139 +47,162 @@
     {
       "id": "c001",
       "title": {
-        "la": "Caput I."
+        "la": "Caput I.",
+        "pt-BR": "Capítulo I."
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "Prologus. De tribus ad beatitudinem perducentibus, quae sunt scientia, disciplina, bonitas."
+        "la": "Prologus. De tribus ad beatitudinem perducentibus, quae sunt scientia, disciplina, bonitas.",
+        "pt-BR": "Prólogo. Das três coisas que conduzem à bem-aventurança: a ciência, a disciplina, a bondade."
       }
     },
     {
       "id": "c003",
       "title": {
-        "la": "Caput I. Quibus modis inveniatur recte vivendi scientia."
+        "la": "Caput I. Quibus modis inveniatur recte vivendi scientia.",
+        "pt-BR": "Capítulo I. De que modos se encontra a ciência de viver retamente."
       }
     },
     {
       "id": "c004",
       "title": {
-        "la": "Caput II. Quid in omni actu agendum."
+        "la": "Caput II. Quid in omni actu agendum.",
+        "pt-BR": "Capítulo II. O que se deve fazer em todo ato."
       }
     },
     {
       "id": "c005",
       "title": {
-        "la": "Caput III. Quid in singulis locis agendum."
+        "la": "Caput III. Quid in singulis locis agendum.",
+        "pt-BR": "Capítulo III. O que se deve fazer em cada lugar."
       }
     },
     {
       "id": "c006",
       "title": {
-        "la": "Caput IV. Quid singulis temporibus agendum."
+        "la": "Caput IV. Quid singulis temporibus agendum.",
+        "pt-BR": "Capítulo IV. O que se deve fazer em cada tempo."
       }
     },
     {
       "id": "c007",
       "title": {
-        "la": "Caput V. Quid erga singulas personas agendum."
+        "la": "Caput V. Quid erga singulas personas agendum.",
+        "pt-BR": "Capítulo V. O que se deve fazer em relação a cada pessoa."
       }
     },
     {
       "id": "c008",
       "title": {
-        "la": "Caput VI. Quales se debeant exhibere qui per doctrinam proficere volunt."
+        "la": "Caput VI. Quales se debeant exhibere qui per doctrinam proficere volunt.",
+        "pt-BR": "Capítulo VI. Como devem portar-se os que querem progredir pela doutrina."
       }
     },
     {
       "id": "c009",
       "title": {
-        "la": "Caput VII. De exemplis sanctorum imitandis."
+        "la": "Caput VII. De exemplis sanctorum imitandis.",
+        "pt-BR": "Capítulo VII. Da imitação dos exemplos dos santos."
       }
     },
     {
       "id": "c010",
       "title": {
-        "la": "Caput VIII. De iis quae in sacris Scripturis sunt attendenda."
+        "la": "Caput VIII. De iis quae in sacris Scripturis sunt attendenda.",
+        "pt-BR": "Capítulo VIII. Daquilo a que se deve atender nas Sagradas Escrituras."
       }
     },
     {
       "id": "c011",
       "title": {
-        "la": "Caput IX. Quomodo in omnibus operibus suis debeat homo esse circumspectus."
+        "la": "Caput IX. Quomodo in omnibus operibus suis debeat homo esse circumspectus.",
+        "pt-BR": "Capítulo IX. Como o homem deve ser circunspecto em todas as suas obras."
       }
     },
     {
       "id": "c012",
       "title": {
-        "la": "Caput X. Quid sit disciplina, et quantum valeat."
+        "la": "Caput X. Quid sit disciplina, et quantum valeat.",
+        "pt-BR": "Capítulo X. O que é a disciplina e quanto vale."
       }
     },
     {
       "id": "c013",
       "title": {
-        "la": "Caput XI. De disciplina servanda in habitu."
+        "la": "Caput XI. De disciplina servanda in habitu.",
+        "pt-BR": "Capítulo XI. Da disciplina a guardar no vestuário."
       }
     },
     {
       "id": "c014",
       "title": {
-        "la": "Caput XII. De disciplina servanda in gestu."
+        "la": "Caput XII. De disciplina servanda in gestu.",
+        "pt-BR": "Capítulo XII. Da disciplina a guardar no gesto."
       }
     },
     {
       "id": "c015",
       "title": {
-        "la": "Caput XIII. De disciplina in locutione servanda; et primo quid loquendum."
+        "la": "Caput XIII. De disciplina in locutione servanda; et primo quid loquendum.",
+        "pt-BR": "Capítulo XIII. Da disciplina a guardar na fala; e, primeiro, do que se deve dizer."
       }
     },
     {
       "id": "c016",
       "title": {
-        "la": "Caput XIV. Cui loquendum."
+        "la": "Caput XIV. Cui loquendum.",
+        "pt-BR": "Capítulo XIV. A quem se deve falar."
       }
     },
     {
       "id": "c017",
       "title": {
-        "la": "Caput XV. Ubi loquendum."
+        "la": "Caput XV. Ubi loquendum.",
+        "pt-BR": "Capítulo XV. Onde se deve falar."
       }
     },
     {
       "id": "c018",
       "title": {
-        "la": "Caput XVI. Quando tacendum et quando loquendum."
+        "la": "Caput XVI. Quando tacendum et quando loquendum.",
+        "pt-BR": "Capítulo XVI. Quando se deve calar e quando se deve falar."
       }
     },
     {
       "id": "c019",
       "title": {
-        "la": "Caput XVII. Quomodo loquendum sit."
+        "la": "Caput XVII. Quomodo loquendum sit.",
+        "pt-BR": "Capítulo XVII. Como se deve falar."
       }
     },
     {
       "id": "c020",
       "title": {
-        "la": "Caput XVIII. De disciplina in mensa servanda, et primo in habitu et gesta."
+        "la": "Caput XVIII. De disciplina in mensa servanda, et primo in habitu et gesta.",
+        "pt-BR": "Capítulo XVIII. Da disciplina a guardar à mesa, e primeiro no porte e no gesto."
       }
     },
     {
       "id": "c021",
       "title": {
-        "la": "Caput XIX. De triplici observatione disciplinae in cibo, et primo quid comedendum."
+        "la": "Caput XIX. De triplici observatione disciplinae in cibo, et primo quid comedendum.",
+        "pt-BR": "Capítulo XIX. Da tríplice observância da disciplina no alimento, e primeiro do que se deve comer."
       }
     },
     {
       "id": "c022",
       "title": {
-        "la": "Caput XX. Secundo, quantum comedendum."
+        "la": "Caput XX. Secundo, quantum comedendum.",
+        "pt-BR": "Capítulo XX. Segundo, quanto se deve comer."
       }
     },
     {
       "id": "c023",
       "title": {
-        "la": "Caput XXI. Tertio, quomodo comedendum."
+        "la": "Caput XXI. Tertio, quomodo comedendum.",
+        "pt-BR": "Capítulo XXI. Terceiro, como se deve comer."
       }
     }
   ]
