@@ -16,13 +16,19 @@
   },
   "composed": "1569",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "teresa-of-avila/exclamaciones-stanbrook",
   "editions": {
     "en-US": {
       "translator": "Benedictines of Stanbrook",
       "year": 1913
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,97 +45,113 @@
     {
       "id": "e01",
       "title": {
-        "en-US": "Exclamation I"
+        "en-US": "Exclamation I",
+        "pt-BR": "Exclamação I"
       }
     },
     {
       "id": "e02",
       "title": {
-        "en-US": "Exclamation II"
+        "en-US": "Exclamation II",
+        "pt-BR": "Exclamação II"
       }
     },
     {
       "id": "e03",
       "title": {
-        "en-US": "Exclamation III"
+        "en-US": "Exclamation III",
+        "pt-BR": "Exclamação III"
       }
     },
     {
       "id": "e04",
       "title": {
-        "en-US": "Exclamation IV"
+        "en-US": "Exclamation IV",
+        "pt-BR": "Exclamação IV"
       }
     },
     {
       "id": "e05",
       "title": {
-        "en-US": "Exclamation V"
+        "en-US": "Exclamation V",
+        "pt-BR": "Exclamação V"
       }
     },
     {
       "id": "e06",
       "title": {
-        "en-US": "Exclamation VI"
+        "en-US": "Exclamation VI",
+        "pt-BR": "Exclamação VI"
       }
     },
     {
       "id": "e07",
       "title": {
-        "en-US": "Exclamation VII"
+        "en-US": "Exclamation VII",
+        "pt-BR": "Exclamação VII"
       }
     },
     {
       "id": "e08",
       "title": {
-        "en-US": "Exclamation VIII"
+        "en-US": "Exclamation VIII",
+        "pt-BR": "Exclamação VIII"
       }
     },
     {
       "id": "e09",
       "title": {
-        "en-US": "Exclamation IX"
+        "en-US": "Exclamation IX",
+        "pt-BR": "Exclamação IX"
       }
     },
     {
       "id": "e10",
       "title": {
-        "en-US": "Exclamation X"
+        "en-US": "Exclamation X",
+        "pt-BR": "Exclamação X"
       }
     },
     {
       "id": "e11",
       "title": {
-        "en-US": "Exclamation XI"
+        "en-US": "Exclamation XI",
+        "pt-BR": "Exclamação XI"
       }
     },
     {
       "id": "e12",
       "title": {
-        "en-US": "Exclamation XII"
+        "en-US": "Exclamation XII",
+        "pt-BR": "Exclamação XII"
       }
     },
     {
       "id": "e13",
       "title": {
-        "en-US": "Exclamation XIII"
+        "en-US": "Exclamation XIII",
+        "pt-BR": "Exclamação XIII"
       }
     },
     {
       "id": "e14",
       "title": {
-        "en-US": "Exclamation XIV"
+        "en-US": "Exclamation XIV",
+        "pt-BR": "Exclamação XIV"
       }
     },
     {
       "id": "e15",
       "title": {
-        "en-US": "Exclamation XV"
+        "en-US": "Exclamation XV",
+        "pt-BR": "Exclamação XV"
       }
     },
     {
       "id": "e16",
       "title": {
-        "en-US": "Exclamation XVI"
+        "en-US": "Exclamation XVI",
+        "pt-BR": "Exclamação XVI"
       }
     }
   ]
