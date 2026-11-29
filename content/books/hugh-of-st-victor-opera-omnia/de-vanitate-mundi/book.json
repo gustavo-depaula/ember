@@ -18,13 +18,19 @@
   },
   "composed": "c. 1130",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "hugh/de-vanitate-mundi",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 176)",
       "year": 1854
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,13 +47,15 @@
     {
       "id": "g01",
       "title": {
-        "la": "Liber primus"
+        "la": "Liber primus",
+        "pt-BR": "Livro primeiro"
       },
       "children": [
         {
           "id": "c001",
           "title": {
-            "la": "Caput I"
+            "la": "Caput I",
+            "pt-BR": "Capítulo I"
           }
         }
       ]
@@ -55,19 +63,22 @@
     {
       "id": "g02",
       "title": {
-        "la": "Liber secundus"
+        "la": "Liber secundus",
+        "pt-BR": "Livro segundo"
       },
       "children": [
         {
           "id": "c002",
           "title": {
-            "la": "Prooemium"
+            "la": "Prooemium",
+            "pt-BR": "Proêmio"
           }
         },
         {
           "id": "c003",
           "title": {
-            "la": "Caput I"
+            "la": "Caput I",
+            "pt-BR": "Capítulo I"
           }
         }
       ]
@@ -75,13 +86,15 @@
     {
       "id": "g03",
       "title": {
-        "la": "Liber tertius. Intermissis rebus transeuntibus, inquiritur de divinis"
+        "la": "Liber tertius. Intermissis rebus transeuntibus, inquiritur de divinis",
+        "pt-BR": "Livro terceiro. Deixadas as coisas passageiras, indaga-se sobre as divinas"
       },
       "children": [
         {
           "id": "c004",
           "title": {
-            "la": "Liber tertius. Intermissis rebus transeuntibus, inquiritur de divinis"
+            "la": "Liber tertius. Intermissis rebus transeuntibus, inquiritur de divinis",
+            "pt-BR": "Livro terceiro. Deixadas as coisas passageiras, indaga-se sobre as divinas"
           }
         }
       ]
@@ -89,13 +102,15 @@
     {
       "id": "g04",
       "title": {
-        "la": "Liber quartus. De inquisitione mysticae arcae, et de contextu historiae sacrae et profanae, per quam…"
+        "la": "Liber quartus. De inquisitione mysticae arcae, et de contextu historiae sacrae et profanae, per quam…",
+        "pt-BR": "Livro quarto. Da investigação da arca mística e da trama da história sagrada e profana, pela qual…"
       },
       "children": [
         {
           "id": "c005",
           "title": {
-            "la": "Liber quartus. De inquisitione mysticae arcae, et de contextu historiae sacrae et profanae, per quam…"
+            "la": "Liber quartus. De inquisitione mysticae arcae, et de contextu historiae sacrae et profanae, per quam…",
+            "pt-BR": "Livro quarto. Da investigação da arca mística e da trama da história sagrada e profana, pela qual…"
           }
         }
       ]
