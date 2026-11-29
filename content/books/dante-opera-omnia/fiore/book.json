@@ -4,7 +4,7 @@
   "name": {
     "it": "Il Fiore",
     "en-US": "The Flower (Il Fiore)",
-    "pt-BR": "O Flor (Il Fiore)"
+    "pt-BR": "A Flor (Il Fiore)"
   },
   "author": {
     "it": "Attribuito a Dante (attribuzione dubbia)",
@@ -14,17 +14,23 @@
   "description": {
     "it": "Il Fiore: corona di 232 sonetti, rifacimento italiano del Roman de la Rose (fine del XIII secolo), il cui protagonista si chiama Durante; dal 1881 attribuito a Dante giovane, e oggi ancora discusso. Testo di it.wikisource dai Poemetti allegorico-didattici del secolo XIII (a cura di Luigi Di Benedetto, 1941), venti sonetti per capitolo, un verso per riga, con le rubriche dell’edizione.",
     "en-US": "Il Fiore: a crown of 232 sonnets, an Italian reworking of the Roman de la Rose (late 13th century) whose hero is called Durante, attributed since 1881 to the young Dante and still disputed. The text is from it.wikisource, taken from Poemetti allegorico-didattici del secolo XIII (ed. Luigi Di Benedetto, 1941), twenty sonnets to a chapter, one verse to a line, with the edition’s rubrics. Attribution to Dante doubtful. No public-domain English exists.",
-    "pt-BR": "O Fiore: coroa de 232 sonetos, refundição italiana do Roman de la Rose (fim do século XIII), atribuída a Dante jovem, atribuição ainda discutida."
+    "pt-BR": "Il Fiore: coroa de 232 sonetos, refundição italiana do Roman de la Rose (fim do século XIII), cujo protagonista se chama Durante; desde 1881 atribuída a Dante jovem, e ainda hoje discutida. Texto de it.wikisource, tirado dos Poemetti allegorico-didattici del secolo XIII (org. Luigi Di Benedetto, 1941), vinte sonetos por capítulo, um verso por linha, com as rubricas da edição."
   },
   "composed": "13th century",
   "languages": [
-    "it"
+    "it",
+    "pt-BR"
   ],
   "work": "dante/fiore",
   "editions": {
     "it": {
       "editor": "Luigi Di Benedetto, in Poemetti allegorico-didattici del secolo XIII (Bari: Laterza, 1941), transcribed on it.wikisource",
       "year": 1941
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "it",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,73 +47,85 @@
     {
       "id": "sonetti-001-020",
       "title": {
-        "it": "Sonetti 1-20"
+        "it": "Sonetti 1-20",
+        "pt-BR": "Sonetos 1-20"
       }
     },
     {
       "id": "sonetti-021-040",
       "title": {
-        "it": "Sonetti 21-40"
+        "it": "Sonetti 21-40",
+        "pt-BR": "Sonetos 21-40"
       }
     },
     {
       "id": "sonetti-041-060",
       "title": {
-        "it": "Sonetti 41-60"
+        "it": "Sonetti 41-60",
+        "pt-BR": "Sonetos 41-60"
       }
     },
     {
       "id": "sonetti-061-080",
       "title": {
-        "it": "Sonetti 61-80"
+        "it": "Sonetti 61-80",
+        "pt-BR": "Sonetos 61-80"
       }
     },
     {
       "id": "sonetti-081-100",
       "title": {
-        "it": "Sonetti 81-100"
+        "it": "Sonetti 81-100",
+        "pt-BR": "Sonetos 81-100"
       }
     },
     {
       "id": "sonetti-101-120",
       "title": {
-        "it": "Sonetti 101-120"
+        "it": "Sonetti 101-120",
+        "pt-BR": "Sonetos 101-120"
       }
     },
     {
       "id": "sonetti-121-140",
       "title": {
-        "it": "Sonetti 121-140"
+        "it": "Sonetti 121-140",
+        "pt-BR": "Sonetos 121-140"
       }
     },
     {
       "id": "sonetti-141-160",
       "title": {
-        "it": "Sonetti 141-160"
+        "it": "Sonetti 141-160",
+        "pt-BR": "Sonetos 141-160"
       }
     },
     {
       "id": "sonetti-161-180",
       "title": {
-        "it": "Sonetti 161-180"
+        "it": "Sonetti 161-180",
+        "pt-BR": "Sonetos 161-180"
       }
     },
     {
       "id": "sonetti-181-200",
       "title": {
-        "it": "Sonetti 181-200"
+        "it": "Sonetti 181-200",
+        "pt-BR": "Sonetos 181-200"
       }
     },
     {
       "id": "sonetti-201-220",
       "title": {
-        "it": "Sonetti 201-220"
+        "it": "Sonetti 201-220",
+        "pt-BR": "Sonetos 201-220"
       }
     },
     {
       "id": "sonetti-221-232",
       "title": {
-        "it": "Sonetti 221-232"
+        "it": "Sonetti 221-232",
+        "pt-BR": "Sonetos 221-232"
       }
     }
   ]
