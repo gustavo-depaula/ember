@@ -16,13 +16,19 @@
   },
   "composed": "1127-1128",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bernard/de-gratia-et-libero-arbitrio",
   "editions": {
     "en-US": {
       "translator": "Watkin Williams",
       "year": 1920
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,91 +45,106 @@
     {
       "id": "praefatio",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "c01",
       "title": {
-        "en-US": "Chapter I"
+        "en-US": "Chapter I",
+        "pt-BR": "Capítulo I"
       }
     },
     {
       "id": "c02",
       "title": {
-        "en-US": "Chapter II"
+        "en-US": "Chapter II",
+        "pt-BR": "Capítulo II"
       }
     },
     {
       "id": "c03",
       "title": {
-        "en-US": "Chapter III"
+        "en-US": "Chapter III",
+        "pt-BR": "Capítulo III"
       }
     },
     {
       "id": "c04",
       "title": {
-        "en-US": "Chapter IV"
+        "en-US": "Chapter IV",
+        "pt-BR": "Capítulo IV"
       }
     },
     {
       "id": "c05",
       "title": {
-        "en-US": "Chapter V"
+        "en-US": "Chapter V",
+        "pt-BR": "Capítulo V"
       }
     },
     {
       "id": "c06",
       "title": {
-        "en-US": "Chapter VI"
+        "en-US": "Chapter VI",
+        "pt-BR": "Capítulo VI"
       }
     },
     {
       "id": "c07",
       "title": {
-        "en-US": "Chapter VII"
+        "en-US": "Chapter VII",
+        "pt-BR": "Capítulo VII"
       }
     },
     {
       "id": "c08",
       "title": {
-        "en-US": "Chapter VIII"
+        "en-US": "Chapter VIII",
+        "pt-BR": "Capítulo VIII"
       }
     },
     {
       "id": "c09",
       "title": {
-        "en-US": "Chapter IX"
+        "en-US": "Chapter IX",
+        "pt-BR": "Capítulo IX"
       }
     },
     {
       "id": "c10",
       "title": {
-        "en-US": "Chapter X"
+        "en-US": "Chapter X",
+        "pt-BR": "Capítulo X"
       }
     },
     {
       "id": "c11",
       "title": {
-        "en-US": "Chapter XI"
+        "en-US": "Chapter XI",
+        "pt-BR": "Capítulo XI"
       }
     },
     {
       "id": "c12",
       "title": {
-        "en-US": "Chapter XII"
+        "en-US": "Chapter XII",
+        "pt-BR": "Capítulo XII"
       }
     },
     {
       "id": "c13",
       "title": {
-        "en-US": "Chapter XIII"
+        "en-US": "Chapter XIII",
+        "pt-BR": "Capítulo XIII"
       }
     },
     {
       "id": "c14",
       "title": {
-        "en-US": "Chapter XIV"
+        "en-US": "Chapter XIV",
+        "pt-BR": "Capítulo XIV"
       }
     }
   ]
