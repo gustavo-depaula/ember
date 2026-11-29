@@ -14,12 +14,13 @@
   "description": {
     "it": "Le ventisei lettere autentiche di san Filippo Neri (1515-1595) pubblicate da Alfonso Capecelatro nei «Documenti» della sua Vita di san Filippo Neri (1879): a Francesco Vai, a san Carlo Borromeo, al cardinale Federigo Borromeo, alle monache Trievi di Firenze, a Fiora Ragni e ad altri figli spirituali, ciascuna con il sommario dell’editore. Segue una lettera al coadiutore di Bologna non compresa nelle stampe precedenti. Il testo italiano viene dalla scansione OCR e non è rivisto sulle immagini; la traduzione inglese segue lettera per lettera.",
     "en-US": "The twenty-six authentic letters of St. Philip Neri (1515-1595) as published by Alfonso Capecelatro in the Documents of his Life of St. Philip Neri (1879): to Francesco Vai, to St. Charles Borromeo, to Cardinal Federigo Borromeo, to the Trievi nuns of Florence, to Fiora Ragni and other spiritual children, each with the editor’s summary. A twenty-seventh letter, to the coadjutor of Bologna, which the earlier prints omit, is added in Italian. The Italian is from OCR and not proofread against the page images; the English is the translation in Antrobus’s edition of Bacci, letter for letter.",
-    "pt-BR": "As vinte e seis cartas autênticas de são Filipe Néri (1515-1595), publicadas por Alfonso Capecelatro nos «Documentos» de sua Vida de são Filipe Néri (1879): a Francesco Vai, a são Carlos Borromeu, ao cardeal Federico Borromeu, às religiosas Trievi de Florença, a Fiora Ragni e a outros filhos espirituais, cada uma com o sumário do editor."
+    "pt-BR": "As vinte e seis cartas autênticas de são Filipe Néri (1515-1595), publicadas por Alfonso Capecelatro nos «Documentos» de sua Vida de são Filipe Néri (1879): a Francesco Vai, a são Carlos Borromeu, ao cardeal Federico Borromeu, às religiosas Trievi de Florença, a Fiora Ragni e a outros filhos espirituais, cada uma com o sumário do editor. Segue-se uma carta ao coadjutor de Bolonha, não incluída nas edições anteriores."
   },
   "composed": "1556-1595",
   "languages": [
     "it",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "philip-neri/lettere",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "Anonymous (Oratorian translation, ed. Frederick Ignatius Antrobus)",
       "year": 1902
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "it",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,188 +61,215 @@
       "id": "l01",
       "title": {
         "it": "Lettera I. A Messer Francesco Vai, Prato",
-        "en-US": "Letter I. To Messer Francesco Vai, Prato"
+        "en-US": "Letter I. To Messer Francesco Vai, Prato",
+        "pt-BR": "Carta I. A Messer Francesco Vai, Prato"
       }
     },
     {
       "id": "l02",
       "title": {
         "it": "Lettera II. A Madonna Fiora Ragni, Napoli",
-        "en-US": "Letter II. To Madonna Fiora Ragni, Naples"
+        "en-US": "Letter II. To Madonna Fiora Ragni, Naples",
+        "pt-BR": "Carta II. A Dona Fiora Ragni, Nápoles"
       }
     },
     {
       "id": "l03",
       "title": {
         "it": "Lettera III. A persona incerta, Firenze",
-        "en-US": "Letter III. To a person unknown, Florence"
+        "en-US": "Letter III. To a person unknown, Florence",
+        "pt-BR": "Carta III. A um destinatário desconhecido, Florença"
       }
     },
     {
       "id": "l04",
       "title": {
         "it": "Lettera IV. A suor Maria Vittoria Trievi, monaca in San Pietro Martire, Firenze",
-        "en-US": "Letter IV. To Sister Maria Vittoria Trievi, nun at San Pietro Martire, Florence"
+        "en-US": "Letter IV. To Sister Maria Vittoria Trievi, nun at San Pietro Martire, Florence",
+        "pt-BR": "Carta IV. À irmã Maria Vittoria Trievi, religiosa em San Pietro Martire, Florença"
       }
     },
     {
       "id": "l05",
       "title": {
         "it": "Lettera V. Alla stessa suor Maria Vittoria Trievi",
-        "en-US": "Letter V. To Sister Maria Vittoria Trievi, again"
+        "en-US": "Letter V. To Sister Maria Vittoria Trievi, again",
+        "pt-BR": "Carta V. À mesma irmã Maria Vittoria Trievi"
       }
     },
     {
       "id": "l06",
       "title": {
         "it": "Lettera VI. A suor Anna Maria Trievi, monaca in Santa Lucia",
-        "en-US": "Letter VI. To Sister Anna Maria Trievi, a nun in Santa Lucia, Florence"
+        "en-US": "Letter VI. To Sister Anna Maria Trievi, a nun in Santa Lucia, Florence",
+        "pt-BR": "Carta VI. À irmã Anna Maria Trievi, religiosa em Santa Lucia"
       }
     },
     {
       "id": "l07",
       "title": {
         "it": "Lettera VII. A san Carlo Borromeo, Milano",
-        "en-US": "Letter VII. To St. Charles Borromeo, Milan"
+        "en-US": "Letter VII. To St. Charles Borromeo, Milan",
+        "pt-BR": "Carta VII. A são Carlos Borromeu, Milão"
       }
     },
     {
       "id": "l08",
       "title": {
         "it": "Lettera VIII. A Donna Felice Orsina Colonna, vicereina di Sicilia, Napoli",
-        "en-US": "Letter VIII. To Donna Felice Orsina Colonna, Vice-Queen of Sicily, Naples"
+        "en-US": "Letter VIII. To Donna Felice Orsina Colonna, Vice-Queen of Sicily, Naples",
+        "pt-BR": "Carta VIII. A Dona Felice Orsina Colonna, vice-rainha da Sicília, Nápoles"
       }
     },
     {
       "id": "l09",
       "title": {
         "it": "Lettera IX. A monsignor Domenico Pinelli, vescovo di Fermo",
-        "en-US": "Letter IX. To Monsignor Domenico Pinelli, Bishop of Fermo"
+        "en-US": "Letter IX. To Monsignor Domenico Pinelli, Bishop of Fermo",
+        "pt-BR": "Carta IX. A monsenhor Domenico Pinelli, bispo de Fermo"
       }
     },
     {
       "id": "l10",
       "title": {
         "it": "Lettera X. A Madonna Fiora Ragni, Napoli",
-        "en-US": "Letter X. To Madonna Fiora Ragni, Naples"
+        "en-US": "Letter X. To Madonna Fiora Ragni, Naples",
+        "pt-BR": "Carta X. A Dona Fiora Ragni, Nápoles"
       }
     },
     {
       "id": "l11",
       "title": {
         "it": "Lettera XI. A san Carlo Borromeo, Milano",
-        "en-US": "Letter XI. To St. Charles Borromeo, Milan"
+        "en-US": "Letter XI. To St. Charles Borromeo, Milan",
+        "pt-BR": "Carta XI. A são Carlos Borromeu, Milão"
       }
     },
     {
       "id": "l12",
       "title": {
         "it": "Lettera XII. A san Carlo Borromeo, Milano",
-        "en-US": "Letter XII. To St. Charles Borromeo, Milan"
+        "en-US": "Letter XII. To St. Charles Borromeo, Milan",
+        "pt-BR": "Carta XII. A são Carlos Borromeu, Milão"
       }
     },
     {
       "id": "l13",
       "title": {
         "it": "Lettera XIII. A suor Anna Maria Trievi, monaca in Santa Lucia, Firenze",
-        "en-US": "Letter XIII. To Sister Anna Maria Trievi, a nun in Santa Lucia, Florence"
+        "en-US": "Letter XIII. To Sister Anna Maria Trievi, a nun in Santa Lucia, Florence",
+        "pt-BR": "Carta XIII. À irmã Anna Maria Trievi, religiosa em Santa Lucia, Florença"
       }
     },
     {
       "id": "l14",
       "title": {
         "it": "Lettera XIV. A san Carlo Borromeo, Milano",
-        "en-US": "Letter XIV. To St. Charles Borromeo, Milan"
+        "en-US": "Letter XIV. To St. Charles Borromeo, Milan",
+        "pt-BR": "Carta XIV. A são Carlos Borromeu, Milão"
       }
     },
     {
       "id": "l15",
       "title": {
         "it": "Lettera XV. A suor Maria Vittoria Trievi, monaca in San Pietro Martire, Firenze",
-        "en-US": "Letter XV. To Sister Maria Vittoria Trievi, nun at San Pietro Martire, Florence"
+        "en-US": "Letter XV. To Sister Maria Vittoria Trievi, nun at San Pietro Martire, Florence",
+        "pt-BR": "Carta XV. À irmã Maria Vittoria Trievi, religiosa em San Pietro Martire, Florença"
       }
     },
     {
       "id": "l16",
       "title": {
         "it": "Lettera XVI. Al vescovo di San Severino",
-        "en-US": "Letter XVI. To the Bishop of San Severino"
+        "en-US": "Letter XVI. To the Bishop of San Severino",
+        "pt-BR": "Carta XVI. Ao bispo de San Severino"
       }
     },
     {
       "id": "l17",
       "title": {
         "it": "Lettera XVII. A Tiberio (frammento)",
-        "en-US": "Letter XVII. To Tiberio (a fragment)"
+        "en-US": "Letter XVII. To Tiberio (a fragment)",
+        "pt-BR": "Carta XVII. A Tiberio (fragmento)"
       }
     },
     {
       "id": "l18",
       "title": {
         "it": "Lettera XVIII. A monsignor Michele Mercati, San Miniato",
-        "en-US": "Letter XVIII. To Monsignor Michele Mercati, San Miniato"
+        "en-US": "Letter XVIII. To Monsignor Michele Mercati, San Miniato",
+        "pt-BR": "Carta XVIII. A monsenhor Michele Mercati, San Miniato"
       }
     },
     {
       "id": "l19",
       "title": {
         "it": "Lettera XIX. Al venerabile Giovenale Ancina, Napoli",
-        "en-US": "Letter XIX. To the Blessed Giovenale Ancina, Naples"
+        "en-US": "Letter XIX. To the Blessed Giovenale Ancina, Naples",
+        "pt-BR": "Carta XIX. Ao venerável Giovenale Ancina, Nápoles"
       }
     },
     {
       "id": "l20",
       "title": {
         "it": "Lettera XX. Al venerabile Alessandro Luzzago, Brescia",
-        "en-US": "Letter XX. To the Venerable Alessandro Luzzago, Brescia"
+        "en-US": "Letter XX. To the Venerable Alessandro Luzzago, Brescia",
+        "pt-BR": "Carta XX. Ao venerável Alessandro Luzzago, Brescia"
       }
     },
     {
       "id": "l21",
       "title": {
         "it": "Lettera XXI. Al vescovo di San Severino",
-        "en-US": "Letter XXI. To the Bishop of San Severino"
+        "en-US": "Letter XXI. To the Bishop of San Severino",
+        "pt-BR": "Carta XXI. Ao bispo de San Severino"
       }
     },
     {
       "id": "l22",
       "title": {
         "it": "Lettera XXII. Al cardinale Federigo Borromeo, Arona",
-        "en-US": "Letter XXII. To Cardinal Federigo Borromeo, Arona"
+        "en-US": "Letter XXII. To Cardinal Federigo Borromeo, Arona",
+        "pt-BR": "Carta XXII. Ao cardeal Federico Borromeu, Arona"
       }
     },
     {
       "id": "l23",
       "title": {
         "it": "Lettera XXIII. A suor Anna Maria Trievi, monaca in Santa Lucia, Firenze",
-        "en-US": "Letter XXIII. To Sister Anna Maria Trievi, a nun in Santa Lucia, Florence"
+        "en-US": "Letter XXIII. To Sister Anna Maria Trievi, a nun in Santa Lucia, Florence",
+        "pt-BR": "Carta XXIII. À irmã Anna Maria Trievi, religiosa em Santa Lucia, Florença"
       }
     },
     {
       "id": "l24",
       "title": {
         "it": "Lettera XXIV. A messer Vittorio dell’Ancisa, Firenze",
-        "en-US": "Letter XXIV. To Messer Vittorio dell’Ancisa, Florence"
+        "en-US": "Letter XXIV. To Messer Vittorio dell’Ancisa, Florence",
+        "pt-BR": "Carta XXIV. A messer Vittorio dell’Ancisa, Florença"
       }
     },
     {
       "id": "l25",
       "title": {
         "it": "Lettera XXV. A suor Anna Maria Trievi, monaca in Santa Lucia, Firenze",
-        "en-US": "Letter XXV. To Sister Anna Maria Trievi, a nun in Santa Lucia, Florence"
+        "en-US": "Letter XXV. To Sister Anna Maria Trievi, a nun in Santa Lucia, Florence",
+        "pt-BR": "Carta XXV. À irmã Anna Maria Trievi, religiosa em Santa Lucia, Florença"
       }
     },
     {
       "id": "l26",
       "title": {
         "it": "Lettera XXVI. Alle signore Spada, Napoli",
-        "en-US": "Letter XXVI. To the Signore Spada, Naples"
+        "en-US": "Letter XXVI. To the Signore Spada, Naples",
+        "pt-BR": "Carta XXVI. Às senhoras Spada, Nápoles"
       }
     },
     {
       "id": "l27",
       "title": {
-        "it": "Lettera XXVII. Al coadiutore di Bologna (inedita al tempo delle stampe)"
+        "it": "Lettera XXVII. Al coadiutore di Bologna (inedita al tempo delle stampe)",
+        "pt-BR": "Carta XXVII. Ao coadjutor de Bolonha (inédita ao tempo das edições impressas)"
       }
     }
   ]
