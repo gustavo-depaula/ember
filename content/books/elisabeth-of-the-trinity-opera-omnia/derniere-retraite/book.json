@@ -3,7 +3,7 @@
   "name": {
     "fr-FR": "Dernière retraite de « Laudem Gloriæ »",
     "en-US": "The Last Retreat of “Laudem Gloriæ”",
-    "pt-BR": "Última retiro de «Laudem Gloriae»"
+    "pt-BR": "Último retiro de “Laudem Gloriæ”"
   },
   "author": {
     "fr-FR": "Sainte Élisabeth de la Trinité",
@@ -18,7 +18,8 @@
   "composed": "1906",
   "languages": [
     "fr-FR",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "elisabeth-of-the-trinity/derniere-retraite",
   "editions": {
@@ -29,6 +30,11 @@
     "en-US": {
       "translator": "Benedictines of Stanbrook",
       "year": 1913
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -52,112 +58,128 @@
       "id": "day-01",
       "title": {
         "fr-FR": "Premier jour",
-        "en-US": "First Day"
+        "en-US": "First Day",
+        "pt-BR": "Primeiro dia"
       }
     },
     {
       "id": "day-02",
       "title": {
         "fr-FR": "Deuxième jour",
-        "en-US": "Second Day"
+        "en-US": "Second Day",
+        "pt-BR": "Segundo dia"
       }
     },
     {
       "id": "day-03",
       "title": {
         "fr-FR": "Troisième jour",
-        "en-US": "Third Day"
+        "en-US": "Third Day",
+        "pt-BR": "Terceiro dia"
       }
     },
     {
       "id": "day-04",
       "title": {
         "fr-FR": "Quatrième jour",
-        "en-US": "Fourth Day"
+        "en-US": "Fourth Day",
+        "pt-BR": "Quarto dia"
       }
     },
     {
       "id": "day-05",
       "title": {
         "fr-FR": "Cinquième jour",
-        "en-US": "Fifth Day"
+        "en-US": "Fifth Day",
+        "pt-BR": "Quinto dia"
       }
     },
     {
       "id": "day-06",
       "title": {
         "fr-FR": "Sixième jour",
-        "en-US": "Sixth Day"
+        "en-US": "Sixth Day",
+        "pt-BR": "Sexto dia"
       }
     },
     {
       "id": "day-07",
       "title": {
         "fr-FR": "Septième jour",
-        "en-US": "Seventh Day"
+        "en-US": "Seventh Day",
+        "pt-BR": "Sétimo dia"
       }
     },
     {
       "id": "day-08",
       "title": {
         "fr-FR": "Huitième jour",
-        "en-US": "Eighth Day"
+        "en-US": "Eighth Day",
+        "pt-BR": "Oitavo dia"
       }
     },
     {
       "id": "day-09",
       "title": {
         "fr-FR": "Neuvième jour",
-        "en-US": "Ninth Day"
+        "en-US": "Ninth Day",
+        "pt-BR": "Nono dia"
       }
     },
     {
       "id": "day-10",
       "title": {
         "fr-FR": "Dixième jour",
-        "en-US": "Tenth Day"
+        "en-US": "Tenth Day",
+        "pt-BR": "Décimo dia"
       }
     },
     {
       "id": "day-11",
       "title": {
         "fr-FR": "Onzième jour",
-        "en-US": "Eleventh Day"
+        "en-US": "Eleventh Day",
+        "pt-BR": "Décimo primeiro dia"
       }
     },
     {
       "id": "day-12",
       "title": {
         "fr-FR": "Douzième jour",
-        "en-US": "Twelfth Day"
+        "en-US": "Twelfth Day",
+        "pt-BR": "Décimo segundo dia"
       }
     },
     {
       "id": "day-13",
       "title": {
         "fr-FR": "Treizième jour",
-        "en-US": "Thirteenth Day"
+        "en-US": "Thirteenth Day",
+        "pt-BR": "Décimo terceiro dia"
       }
     },
     {
       "id": "day-14",
       "title": {
         "fr-FR": "Quatorzième jour",
-        "en-US": "Fourteenth Day"
+        "en-US": "Fourteenth Day",
+        "pt-BR": "Décimo quarto dia"
       }
     },
     {
       "id": "day-15",
       "title": {
         "fr-FR": "Quinzième jour",
-        "en-US": "Fifteenth Day"
+        "en-US": "Fifteenth Day",
+        "pt-BR": "Décimo quinto dia"
       }
     },
     {
       "id": "day-16",
       "title": {
         "fr-FR": "Seizième jour",
-        "en-US": "Sixteenth Day"
+        "en-US": "Sixteenth Day",
+        "pt-BR": "Décimo sexto dia"
       }
     }
   ]
