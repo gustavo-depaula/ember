@@ -18,13 +18,19 @@
   },
   "composed": "c. 1150-1160",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "richard/de-statu-interioris-hominis",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 196)",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,319 +47,372 @@
     {
       "id": "c001",
       "title": {
-        "la": "Prologus."
+        "la": "Prologus.",
+        "pt-BR": "Prólogo."
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "Caput primum."
+        "la": "Caput primum.",
+        "pt-BR": "Capítulo primeiro."
       }
     },
     {
       "id": "c003",
       "title": {
-        "la": "Caput II. De tribus principalibus in homine."
+        "la": "Caput II. De tribus principalibus in homine.",
+        "pt-BR": "Capítulo II. Das três partes principais do homem."
       }
     },
     {
       "id": "c004",
       "title": {
-        "la": "Caput III. De dignitate liberi arbitrii."
+        "la": "Caput III. De dignitate liberi arbitrii.",
+        "pt-BR": "Capítulo III. Da dignidade do livre-arbítrio."
       }
     },
     {
       "id": "c005",
       "title": {
-        "la": "Caput IV. De utilitate consilii."
+        "la": "Caput IV. De utilitate consilii.",
+        "pt-BR": "Capítulo IV. Da utilidade do conselho."
       }
     },
     {
       "id": "c006",
       "title": {
-        "la": "Caput V. De infirmitate carnalis desiderii."
+        "la": "Caput V. De infirmitate carnalis desiderii.",
+        "pt-BR": "Capítulo V. Da fraqueza do desejo carnal."
       }
     },
     {
       "id": "c007",
       "title": {
-        "la": "Caput VI. De principatu liberi arbitrii."
+        "la": "Caput VI. De principatu liberi arbitrii.",
+        "pt-BR": "Capítulo VI. Do principado do livre-arbítrio."
       }
     },
     {
       "id": "c008",
       "title": {
-        "la": "Caput VII. De virtute utilis consilii."
+        "la": "Caput VII. De virtute utilis consilii.",
+        "pt-BR": "Capítulo VII. Da virtude do conselho útil."
       }
     },
     {
       "id": "c009",
       "title": {
-        "la": "Caput VIII. De inquietudine carnalis desiderii."
+        "la": "Caput VIII. De inquietudine carnalis desiderii.",
+        "pt-BR": "Capítulo VIII. Da inquietação do desejo carnal."
       }
     },
     {
       "id": "c010",
       "title": {
-        "la": "Caput IX. De inquietudine humani affectus."
+        "la": "Caput IX. De inquietudine humani affectus.",
+        "pt-BR": "Capítulo IX. Da inquietação do afeto humano."
       }
     },
     {
       "id": "c011",
       "title": {
-        "la": "Caput X. De inquietatione carnalis appetitus."
+        "la": "Caput X. De inquietatione carnalis appetitus.",
+        "pt-BR": "Capítulo X. Da inquietação do apetite carnal."
       }
     },
     {
       "id": "c012",
       "title": {
-        "la": "Caput XI. De triplici incommodo hominis."
+        "la": "Caput XI. De triplici incommodo hominis.",
+        "pt-BR": "Capítulo XI. Do tríplice mal do homem."
       }
     },
     {
       "id": "c013",
       "title": {
-        "la": "Caput XII. De infirmitate liberi arbitrii."
+        "la": "Caput XII. De infirmitate liberi arbitrii.",
+        "pt-BR": "Capítulo XII. Da fraqueza do livre-arbítrio."
       }
     },
     {
       "id": "c014",
       "title": {
-        "la": "Caput XIII. Quid sit libertatis vel quid potestatis."
+        "la": "Caput XIII. Quid sit libertatis vel quid potestatis.",
+        "pt-BR": "Capítulo XIII. O que é próprio da liberdade e o que é próprio do poder."
       }
     },
     {
       "id": "c015",
       "title": {
-        "la": "Caput XIV. De potestate liberi arbitrii ante peccatum."
+        "la": "Caput XIV. De potestate liberi arbitrii ante peccatum.",
+        "pt-BR": "Capítulo XIV. Do poder do livre-arbítrio antes do pecado."
       }
     },
     {
       "id": "c016",
       "title": {
-        "la": "Caput XV. De privatione primae potestatis."
+        "la": "Caput XV. De privatione primae potestatis.",
+        "pt-BR": "Capítulo XV. Da privação do primeiro poder."
       }
     },
     {
       "id": "c017",
       "title": {
-        "la": "Caput XVI. De recuperatione primae potestatis."
+        "la": "Caput XVI. De recuperatione primae potestatis.",
+        "pt-BR": "Capítulo XVI. Da recuperação do primeiro poder."
       }
     },
     {
       "id": "c018",
       "title": {
-        "la": "Caput XVII. De perturbatione internae pacis et conflictatione virtutum cum vitiis."
+        "la": "Caput XVII. De perturbatione internae pacis et conflictatione virtutum cum vitiis.",
+        "pt-BR": "Capítulo XVII. Da perturbação da paz interior e do combate das virtudes com os vícios."
       }
     },
     {
       "id": "c019",
       "title": {
-        "la": "Caput XVIII. Quomodo vitium vitio resistat."
+        "la": "Caput XVIII. Quomodo vitium vitio resistat.",
+        "pt-BR": "Capítulo XVIII. Como um vício resiste a outro vício."
       }
     },
     {
       "id": "c020",
       "title": {
-        "la": "Caput XIX. Quomodo virtus virtuti contradicat."
+        "la": "Caput XIX. Quomodo virtus virtuti contradicat.",
+        "pt-BR": "Capítulo XIX. Como uma virtude contradiz outra virtude."
       }
     },
     {
       "id": "c021",
       "title": {
-        "la": "Caput XX. De gratia et natura."
+        "la": "Caput XX. De gratia et natura.",
+        "pt-BR": "Capítulo XX. Da graça e da natureza."
       }
     },
     {
       "id": "c022",
       "title": {
-        "la": "Caput XXI. De integritate gratiae ante peccatum."
+        "la": "Caput XXI. De integritate gratiae ante peccatum.",
+        "pt-BR": "Capítulo XXI. Da integridade da graça antes do pecado."
       }
     },
     {
       "id": "c023",
       "title": {
-        "la": "Caput XXII. De stabilitate gratiae ante peccatum."
+        "la": "Caput XXII. De stabilitate gratiae ante peccatum.",
+        "pt-BR": "Capítulo XXII. Da estabilidade da graça antes do pecado."
       }
     },
     {
       "id": "c024",
       "title": {
-        "la": "Caput XXIII. De tribus gradibus libertatis, et quod summam libertatem habeat homo."
+        "la": "Caput XXIII. De tribus gradibus libertatis, et quod summam libertatem habeat homo.",
+        "pt-BR": "Capítulo XXIII. Dos três graus de liberdade, e de que o homem possui a suma liberdade."
       }
     },
     {
       "id": "c025",
       "title": {
-        "la": "Caput XXIV. De ignorantia boni et mali."
+        "la": "Caput XXIV. De ignorantia boni et mali.",
+        "pt-BR": "Capítulo XXIV. Da ignorância do bem e do mal."
       }
     },
     {
       "id": "c026",
       "title": {
-        "la": "Caput XXV. De gemino errore judicii."
+        "la": "Caput XXV. De gemino errore judicii.",
+        "pt-BR": "Capítulo XXV. Do duplo erro do juízo."
       }
     },
     {
       "id": "c027",
       "title": {
-        "la": "Caput XXVI. De quinque gradibus discretionis."
+        "la": "Caput XXVI. De quinque gradibus discretionis.",
+        "pt-BR": "Capítulo XXVI. Dos cinco graus do discernimento."
       }
     },
     {
       "id": "c028",
       "title": {
-        "la": "Caput XXVII. Quod discretionis gratia modo datur, modo subtrahitur."
+        "la": "Caput XXVII. Quod discretionis gratia modo datur, modo subtrahitur.",
+        "pt-BR": "Capítulo XXVII. Que a graça do discernimento ora é dada, ora é retirada."
       }
     },
     {
       "id": "c029",
       "title": {
-        "la": "Caput XXVIII. De duobus gradibus deliberationis."
+        "la": "Caput XXVIII. De duobus gradibus deliberationis.",
+        "pt-BR": "Capítulo XXVIII. Dos dois graus da deliberação."
       }
     },
     {
       "id": "c030",
       "title": {
-        "la": "Caput XXIX. De discretionis et deliberationis norma, et quae talenta, quomodo sint augenda."
+        "la": "Caput XXIX. De discretionis et deliberationis norma, et quae talenta, quomodo sint augenda.",
+        "pt-BR": "Capítulo XXIX. Da norma do discernimento e da deliberação, e de quais talentos, e como, devem ser aumentados."
       }
     },
     {
       "id": "c031",
       "title": {
-        "la": "Caput XXX. Cur non sint quinque gradus deliberationis, sicut et discretionis."
+        "la": "Caput XXX. Cur non sint quinque gradus deliberationis, sicut et discretionis.",
+        "pt-BR": "Capítulo XXX. Por que não há cinco graus de deliberação, como os há de discernimento."
       }
     },
     {
       "id": "c032",
       "title": {
-        "la": "Caput XXXI. Quod illuminantem gratiam non semper habemus praesentem, nunquam autem sufficientem."
+        "la": "Caput XXXI. Quod illuminantem gratiam non semper habemus praesentem, nunquam autem sufficientem.",
+        "pt-BR": "Capítulo XXXI. Que nem sempre temos presente a graça que ilumina, e nunca a temos suficiente."
       }
     },
     {
       "id": "c033",
       "title": {
-        "la": "Caput XXXII. De concupiscentia mali."
+        "la": "Caput XXXII. De concupiscentia mali.",
+        "pt-BR": "Capítulo XXXII. Da concupiscência do mal."
       }
     },
     {
       "id": "c034",
       "title": {
-        "la": "Caput XXXIII. Quod totum hominis infirmitati subjacet."
+        "la": "Caput XXXIII. Quod totum hominis infirmitati subjacet.",
+        "pt-BR": "Capítulo XXXIII. Que o homem inteiro está sujeito à fraqueza."
       }
     },
     {
       "id": "c035",
       "title": {
-        "la": "Caput XXXIV. Quomodo sit inordinatus, vel quam immoderatus affectus."
+        "la": "Caput XXXIV. Quomodo sit inordinatus, vel quam immoderatus affectus.",
+        "pt-BR": "Capítulo XXXIV. Como o afeto é desordenado e quão imoderado."
       }
     },
     {
       "id": "c036",
       "title": {
-        "la": "Caput XXXV. Quomodo homo ad legitimam integritatis mensuram perducitur."
+        "la": "Caput XXXV. Quomodo homo ad legitimam integritatis mensuram perducitur.",
+        "pt-BR": "Capítulo XXXV. Como o homem é conduzido à justa medida da integridade."
       }
     },
     {
       "id": "c037",
       "title": {
-        "la": "Caput XXXVI. Quibus gradibus ad integritatis plenitudinem perducimur."
+        "la": "Caput XXXVI. Quibus gradibus ad integritatis plenitudinem perducimur.",
+        "pt-BR": "Capítulo XXXVI. Por que graus somos conduzidos à plenitude da integridade."
       }
     },
     {
       "id": "c038",
       "title": {
-        "la": "Caput XXXVII. Quod eadem perfectionis forma futura sit in cogitatione, et in affectione."
+        "la": "Caput XXXVII. Quod eadem perfectionis forma futura sit in cogitatione, et in affectione.",
+        "pt-BR": "Capítulo XXXVII. Que a mesma forma de perfeição haverá no pensamento e na afeição."
       }
     },
     {
       "id": "c039",
       "title": {
-        "la": "Caput primum."
+        "la": "Caput primum.",
+        "pt-BR": "Capítulo primeiro."
       }
     },
     {
       "id": "c040",
       "title": {
-        "la": "Caput II. Quid sit vitium, et quid sit peccatum."
+        "la": "Caput II. Quid sit vitium, et quid sit peccatum.",
+        "pt-BR": "Capítulo II. O que é o vício e o que é o pecado."
       }
     },
     {
       "id": "c041",
       "title": {
-        "la": "Caput III. Quod tribus modis peccata contrahimus."
+        "la": "Caput III. Quod tribus modis peccata contrahimus.",
+        "pt-BR": "Capítulo III. Que contraímos os pecados de três modos."
       }
     },
     {
       "id": "c042",
       "title": {
-        "la": "Caput IV. Quid quibus peccatis sit proprium."
+        "la": "Caput IV. Quid quibus peccatis sit proprium.",
+        "pt-BR": "Capítulo IV. O que é próprio de cada espécie de pecado."
       }
     },
     {
       "id": "c043",
       "title": {
-        "la": "Caput V. De peccato triplici, actionis, cogitationis, consuetudinis."
+        "la": "Caput V. De peccato triplici, actionis, cogitationis, consuetudinis.",
+        "pt-BR": "Capítulo V. Do tríplice pecado: de ação, de pensamento, de costume."
       }
     },
     {
       "id": "c044",
       "title": {
-        "la": "Caput VI. Quod praedicta singula tribus modis possint accipi."
+        "la": "Caput VI. Quod praedicta singula tribus modis possint accipi.",
+        "pt-BR": "Capítulo VI. Que cada uma das coisas ditas se pode entender de três modos."
       }
     },
     {
       "id": "c045",
       "title": {
-        "la": "Caput VII. Quid quibus peccatis sit familiare."
+        "la": "Caput VII. Quid quibus peccatis sit familiare.",
+        "pt-BR": "Capítulo VII. O que é familiar a cada espécie de pecado."
       }
     },
     {
       "id": "c046",
       "title": {
-        "la": "Caput primum."
+        "la": "Caput primum.",
+        "pt-BR": "Capítulo primeiro."
       }
     },
     {
       "id": "c047",
       "title": {
-        "la": "Caput II. De triplici institutione."
+        "la": "Caput II. De triplici institutione.",
+        "pt-BR": "Capítulo II. Da tríplice instituição."
       }
     },
     {
       "id": "c048",
       "title": {
-        "la": "Caput III. De triplici comminatione."
+        "la": "Caput III. De triplici comminatione.",
+        "pt-BR": "Capítulo III. Da tríplice ameaça."
       }
     },
     {
       "id": "c049",
       "title": {
-        "la": "Caput IV. De triplici promissione."
+        "la": "Caput IV. De triplici promissione.",
+        "pt-BR": "Capítulo IV. Da tríplice promessa."
       }
     },
     {
       "id": "c050",
       "title": {
-        "la": "Caput V. De triplici virtute triplicis promissionis."
+        "la": "Caput V. De triplici virtute triplicis promissionis.",
+        "pt-BR": "Capítulo V. Da tríplice virtude da tríplice promessa."
       }
     },
     {
       "id": "c051",
       "title": {
-        "la": "Caput VI. De triplici levamine contra triplicem dolorem."
+        "la": "Caput VI. De triplici levamine contra triplicem dolorem.",
+        "pt-BR": "Capítulo VI. Do tríplice alívio contra a tríplice dor."
       }
     },
     {
       "id": "c052",
       "title": {
-        "la": "Caput VII. Assignatio triplicis promissionis."
+        "la": "Caput VII. Assignatio triplicis promissionis.",
+        "pt-BR": "Capítulo VII. Exposição da tríplice promessa."
       }
     },
     {
       "id": "c053",
       "title": {
-        "la": "Caput VIII. Assignatio multiplicis utilitatis in divinis promissionibus, et praedictorum recapitulatio."
+        "la": "Caput VIII. Assignatio multiplicis utilitatis in divinis promissionibus, et praedictorum recapitulatio.",
+        "pt-BR": "Capítulo VIII. Exposição da múltipla utilidade das promessas divinas, e recapitulação do que foi dito."
       }
     }
   ]
