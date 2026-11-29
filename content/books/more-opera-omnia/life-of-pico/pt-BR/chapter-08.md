@@ -1,0 +1,3 @@
+# De seu estudo do direito canônico
+
+No décimo quarto ano de sua idade, por mandado de sua mãe (que desejava muito vivamente vê-lo sacerdote), partiu para Bolonha a estudar as leis da Igreja. Depois de as ter provado durante dois anos, percebendo que aquela faculdade não se apoiava senão em meras tradições e ordenações, o seu ânimo afastou-se dela. Contudo, não perdeu ali o seu tempo, pois naqueles dois anos, sendo ainda menino, compilou um breviário ou suma de todas as decretais, na qual, tão brevemente quanto possível, compreendeu a substância de todo aquele grande volume, e fez um livro de não pequena valia até para doutores muito sábios e consumados.

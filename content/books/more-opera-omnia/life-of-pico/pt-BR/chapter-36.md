@@ -1,0 +1,3 @@
+# O argumento da epístola seguinte
+
+Depois que João Francisco, sobrinho de Pico, começara uma mudança em sua vida (como aparece na primeira epístola de Pico a ele), parece por esta carta que a gente da corte onde ele convivia comentou o caso de diversos modos (como é ali o seu mal-educado costume), para censura dele, como lhes parecia, mas, na verdade, para a sua própria. Uns o julgavam loucura, outros o chamavam hipocrisia, uns zombavam dele, outros o caluniavam. De todo esse proceder (como podemos conjecturar por esta epístola) ele escreveu a este conde Pico, seu tio, o qual nesta carta o conforta e o anima, como é evidente no seu decurso.

@@ -1,0 +1,3 @@
+# Como evitou as dignidades
+
+Quando via muitos homens desejarem com grande trabalho e dinheiro, e procurarem com afã, os ofícios e dignidades da Igreja (que hoje em dia, ai de nós, são comumente comprados e vendidos), ele mesmo recusou recebê-los quando dois reis lhos ofereceram. Quando outro homem lhe ofereceu grande promoção mundana se fosse para a corte do rei, deu-lhe tal resposta que bem lhe fez saber que não desejava nem honra nem riquezas mundanas, mas antes as tinha em nada, para mais tranquilamente se dar ao estudo e ao serviço de Deus. Deste modo persuadiu-o de que, para um filósofo e para quem busca a sabedoria, não era louvor juntar riquezas, mas recusá-las.

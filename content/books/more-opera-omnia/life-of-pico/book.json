@@ -15,13 +15,19 @@
   },
   "composed": 1510,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "more/life-of-pico",
   "editions": {
     "en-US": {
       "editor": "Thomas More, tr. (London: Wynkyn de Worde, 1525)",
       "year": 1525
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,193 +44,225 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Chapter 1"
+        "en-US": "Chapter 1",
+        "pt-BR": "Capítulo 1"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "Unto his ryght entyerly beloued syster in chryst Ioyeuce Leygh Thomas more gretyng in our lorde"
+        "en-US": "Unto his ryght entyerly beloued syster in chryst Ioyeuce Leygh Thomas more gretyng in our lorde",
+        "pt-BR": "À sua muito entranhadamente amada irmã em Cristo, Joyeuce Leigh, Tomás More saúda em Nosso Senhor"
       }
     },
     {
       "id": "part-3",
       "title": {
-        "en-US": "The lyfe of Iohn̄ Picus Erle of Mirandula"
+        "en-US": "The lyfe of Iohn̄ Picus Erle of Mirandula",
+        "pt-BR": "A vida de João Pico, conde da Mírandola"
       },
       "children": [
         {
           "id": "chapter-03",
           "title": {
-            "en-US": "Chapter 3"
+            "en-US": "Chapter 3",
+            "pt-BR": "Capítulo 3"
           }
         },
         {
           "id": "chapter-04",
           "title": {
-            "en-US": "Of his parentes and tyme of his byrth"
+            "en-US": "Of his parentes and tyme of his byrth",
+            "pt-BR": "De seus pais e do tempo de seu nascimento"
           }
         },
         {
           "id": "chapter-05",
           "title": {
-            "en-US": "Of the wondre that appered before his byrth"
+            "en-US": "Of the wondre that appered before his byrth",
+            "pt-BR": "Do prodígio que apareceu antes de seu nascimento"
           }
         },
         {
           "id": "chapter-06",
           "title": {
-            "en-US": "Of his persone"
+            "en-US": "Of his persone",
+            "pt-BR": "De sua pessoa"
           }
         },
         {
           "id": "chapter-07",
           "title": {
-            "en-US": "Of his settynge forthe to scole and study in humanyte"
+            "en-US": "Of his settynge forthe to scole and study in humanyte",
+            "pt-BR": "De como foi posto na escola e de seu estudo das humanidades"
           }
         },
         {
           "id": "chapter-08",
           "title": {
-            "en-US": "Of his study in Canone"
+            "en-US": "Of his study in Canone",
+            "pt-BR": "De seu estudo do direito canônico"
           }
         },
         {
           "id": "chapter-09",
           "title": {
-            "en-US": "Of his study in phylosophye & deuynyte"
+            "en-US": "Of his study in phylosophye & deuynyte",
+            "pt-BR": "De seu estudo da filosofia e da teologia"
           }
         },
         {
           "id": "chapter-10",
           "title": {
-            "en-US": "Of his mynde and vayngloryouse dispicious of Rome"
+            "en-US": "Of his mynde and vayngloryouse dispicious of Rome",
+            "pt-BR": "De seu ânimo e de suas vangloriosas disputas em Roma"
           }
         },
         {
           "id": "chapter-11",
           "title": {
-            "en-US": "Of the chaunge of his lyfe"
+            "en-US": "Of the chaunge of his lyfe",
+            "pt-BR": "Da mudança de sua vida"
           }
         },
         {
           "id": "chapter-12",
           "title": {
-            "en-US": "Of the fame of his vertue and the r • sorte vnto hym therfore"
+            "en-US": "Of the fame of his vertue and the r • sorte vnto hym therfore",
+            "pt-BR": "Da fama de sua virtude e de quantos por isso acorriam a ele"
           }
         },
         {
           "id": "chapter-13",
           "title": {
-            "en-US": "The burnyng of wanton bokes"
+            "en-US": "The burnyng of wanton bokes",
+            "pt-BR": "A queima dos livros lascivos"
           }
         },
         {
           "id": "chapter-14",
           "title": {
-            "en-US": "Of his study and dilygence in holy scrypture"
+            "en-US": "Of his study and dilygence in holy scrypture",
+            "pt-BR": "De seu estudo e diligência na Sagrada Escritura"
           }
         },
         {
           "id": "chapter-15",
           "title": {
-            "en-US": "Of his lernynge vnyuersally"
+            "en-US": "Of his lernynge vnyuersally",
+            "pt-BR": "De seu saber universal"
           }
         },
         {
           "id": "chapter-16",
           "title": {
-            "en-US": "Fyue causes yt in so shorte tyme brought hym to se meruclouse connynge"
+            "en-US": "Fyue causes yt in so shorte tyme brought hym to se meruclouse connynge",
+            "pt-BR": "Cinco causas que em tão pouco tempo o levaram a tão maravilhoso saber"
           }
         },
         {
           "id": "chapter-17",
           "title": {
-            "en-US": "Of his condycyons and his vertue"
+            "en-US": "Of his condycyons and his vertue",
+            "pt-BR": "De seus costumes e de sua virtude"
           }
         },
         {
           "id": "chapter-18",
           "title": {
-            "en-US": "Of the sale of his lordeshyppes and almysse"
+            "en-US": "Of the sale of his lordeshyppes and almysse",
+            "pt-BR": "Da venda de seus senhorios e de suas esmolas"
           }
         },
         {
           "id": "chapter-19",
           "title": {
-            "en-US": "Of ye volūtary afflecciō & paynīg of his own body"
+            "en-US": "Of ye volūtary afflecciō & paynīg of his own body",
+            "pt-BR": "Da aflição voluntária e da mortificação de seu próprio corpo"
           }
         },
         {
           "id": "chapter-20",
           "title": {
-            "en-US": "Of his placabilite or benygne nature"
+            "en-US": "Of his placabilite or benygne nature",
+            "pt-BR": "De sua mansidão, ou natureza benigna"
           }
         },
         {
           "id": "chapter-21",
           "title": {
-            "en-US": "How he eschewed dygnites"
+            "en-US": "How he eschewed dygnites",
+            "pt-BR": "Como evitou as dignidades"
           }
         },
         {
           "id": "chapter-22",
           "title": {
-            "en-US": "Of the dispysynge of worldly glorye"
+            "en-US": "Of the dispysynge of worldly glorye",
+            "pt-BR": "Do desprezo da glória mundana"
           }
         },
         {
           "id": "chapter-23",
           "title": {
-            "en-US": "How moche he set more by deuceyon then connynge"
+            "en-US": "How moche he set more by deuceyon then connynge",
+            "pt-BR": "Quanto mais estimava a devoção que o saber"
           }
         },
         {
           "id": "chapter-24",
           "title": {
-            "en-US": "Of his liberalite & contempt of rychesse"
+            "en-US": "Of his liberalite & contempt of rychesse",
+            "pt-BR": "De sua liberalidade e do desprezo das riquezas"
           }
         },
         {
           "id": "chapter-25",
           "title": {
-            "en-US": "Of his louynge mynde & • tuouse behauour to his frēndes"
+            "en-US": "Of his louynge mynde & • tuouse behauour to his frēndes",
+            "pt-BR": "De seu ânimo amoroso e de seu virtuoso trato com os amigos"
           }
         },
         {
           "id": "chapter-26",
           "title": {
-            "en-US": "what he hated & what he loued"
+            "en-US": "what he hated & what he loued",
+            "pt-BR": "O que ele odiava e o que amava"
           }
         },
         {
           "id": "chapter-27",
           "title": {
-            "en-US": "Of his feruent loue to god"
+            "en-US": "Of his feruent loue to god",
+            "pt-BR": "De seu fervoroso amor a Deus"
           }
         },
         {
           "id": "chapter-28",
           "title": {
-            "en-US": "Of his deth"
+            "en-US": "Of his deth",
+            "pt-BR": "De sua morte"
           }
         },
         {
           "id": "chapter-29",
           "title": {
-            "en-US": "Of his behauyour in the extremes of his lyfe"
+            "en-US": "Of his behauyour in the extremes of his lyfe",
+            "pt-BR": "De seu comportamento nos últimos momentos de sua vida"
           }
         },
         {
           "id": "chapter-30",
           "title": {
-            "en-US": "How his deth was taken"
+            "en-US": "How his deth was taken",
+            "pt-BR": "Como foi recebida a sua morte"
           }
         },
         {
           "id": "chapter-31",
           "title": {
-            "en-US": "Of the state of his soule"
+            "en-US": "Of the state of his soule",
+            "pt-BR": "Do estado de sua alma"
           }
         }
       ]
@@ -232,43 +270,50 @@
     {
       "id": "part-4",
       "title": {
-        "en-US": "Here foloweth thre epistles of y• sayd Picus of which thre: two be wryten vnto Iohan Fraunsces his neuew / the"
+        "en-US": "Here foloweth thre epistles of y• sayd Picus of which thre: two be wryten vnto Iohan Fraunsces his neuew / the",
+        "pt-BR": "Seguem-se três epístolas do dito Pico, das quais duas foram escritas a João Francisco, seu sobrinho…"
       },
       "children": [
         {
           "id": "chapter-32",
           "title": {
-            "en-US": "The argument & mater of the fyrst epystle of Picus vnto his neuew Iohan Fraunsces"
+            "en-US": "The argument & mater of the fyrst epystle of Picus vnto his neuew Iohan Fraunsces",
+            "pt-BR": "O argumento e a matéria da primeira epístola de Pico a seu sobrinho João Francisco"
           }
         },
         {
           "id": "chapter-33",
           "title": {
-            "en-US": "Iohan Picus erle of Mirandula to Iohan Fraunsces his neuew by his brother helth in hym that is very helth"
+            "en-US": "Iohan Picus erle of Mirandula to Iohan Fraunsces his neuew by his brother helth in hym that is very helth",
+            "pt-BR": "João Pico, conde da Mírandola, a João Francisco, seu sobrinho por parte de seu irmão, saúde naquele que é a verdadeira saúde"
           }
         },
         {
           "id": "chapter-34",
           "title": {
-            "en-US": "The mater or argument of the epistle of Picus to Andrewe Corncus"
+            "en-US": "The mater or argument of the epistle of Picus to Andrewe Corncus",
+            "pt-BR": "A matéria ou argumento da epístola de Pico a André Corneo"
           }
         },
         {
           "id": "chapter-35",
           "title": {
-            "en-US": "Iohan Picus erle of Myrandula to Andrewe Corneus gretynge"
+            "en-US": "Iohan Picus erle of Myrandula to Andrewe Corneus gretynge",
+            "pt-BR": "João Pico, conde da Mírandola, a André Corneo, saudação"
           }
         },
         {
           "id": "chapter-36",
           "title": {
-            "en-US": "The argument of the epystle folowynge"
+            "en-US": "The argument of the epystle folowynge",
+            "pt-BR": "O argumento da epístola seguinte"
           }
         },
         {
           "id": "chapter-37",
           "title": {
-            "en-US": "Iohan Picꝰ erle of Myrandula to Fraū sces his neuew gretynge in our lorde"
+            "en-US": "Iohan Picꝰ erle of Myrandula to Fraū sces his neuew gretynge in our lorde",
+            "pt-BR": "João Pico, conde da Mírandola, a Francisco, seu sobrinho, saudação em Nosso Senhor"
           }
         }
       ]
@@ -276,79 +321,92 @@
     {
       "id": "chapter-38",
       "title": {
-        "en-US": "The interpretacion of Iohan Picꝰ vpon this psalme Conserua me domine"
+        "en-US": "The interpretacion of Iohan Picꝰ vpon this psalme Conserua me domine",
+        "pt-BR": "A interpretação de João Pico sobre este salmo *Conserva me, Domine*"
       }
     },
     {
       "id": "part-6",
       "title": {
-        "en-US": "Here begyn.xij. rules of Iohan Picus erle of Myrandula partely excytyng partely dytectynge a man in spyrytuall"
+        "en-US": "Here begyn.xij. rules of Iohan Picus erle of Myrandula partely excytyng partely dytectynge a man in spyrytuall",
+        "pt-BR": "Aqui começam doze regras de João Pico, conde da Mírandola, em parte incitando, em parte dirigindo o homem no combate espiritual"
       },
       "children": [
         {
           "id": "chapter-39",
           "title": {
-            "en-US": "Chapter 39"
+            "en-US": "Chapter 39",
+            "pt-BR": "Capítulo 39"
           }
         },
         {
           "id": "chapter-40",
           "title": {
-            "en-US": "The seconde rule"
+            "en-US": "The seconde rule",
+            "pt-BR": "A segunda regra"
           }
         },
         {
           "id": "chapter-41",
           "title": {
-            "en-US": "The thyrde rule"
+            "en-US": "The thyrde rule",
+            "pt-BR": "A terceira regra"
           }
         },
         {
           "id": "chapter-42",
           "title": {
-            "en-US": "The fourth rule"
+            "en-US": "The fourth rule",
+            "pt-BR": "A quarta regra"
           }
         },
         {
           "id": "chapter-43",
           "title": {
-            "en-US": "The fyft rule"
+            "en-US": "The fyft rule",
+            "pt-BR": "A quinta regra"
           }
         },
         {
           "id": "chapter-44",
           "title": {
-            "en-US": "The syxte rule"
+            "en-US": "The syxte rule",
+            "pt-BR": "A sexta regra"
           }
         },
         {
           "id": "chapter-45",
           "title": {
-            "en-US": "The.vii. rule"
+            "en-US": "The.vii. rule",
+            "pt-BR": "A sétima regra"
           }
         },
         {
           "id": "chapter-46",
           "title": {
-            "en-US": "The viii. rule"
+            "en-US": "The viii. rule",
+            "pt-BR": "A oitava regra"
           }
         },
         {
           "id": "chapter-47",
           "title": {
-            "en-US": "The.x. rule"
+            "en-US": "The.x. rule",
+            "pt-BR": "A décima regra"
           }
         },
         {
           "id": "chapter-48",
           "title": {
-            "en-US": "The.xj. rule"
+            "en-US": "The.xj. rule",
+            "pt-BR": "A décima primeira regra"
           }
         },
         {
           "id": "chapter-49",
           "title": {
-            "en-US": "The.xij. rule"
+            "en-US": "The.xij. rule",
+            "pt-BR": "A décima segunda regra"
           }
         }
       ]
@@ -356,85 +414,99 @@
     {
       "id": "part-7",
       "title": {
-        "en-US": "Part 7"
+        "en-US": "Part 7",
+        "pt-BR": "Parte 7"
       },
       "children": [
         {
           "id": "chapter-50",
           "title": {
-            "en-US": "Part 7"
+            "en-US": "Part 7",
+            "pt-BR": "Parte 7"
           }
         },
         {
           "id": "chapter-51",
           "title": {
-            "en-US": "The pleasure lytle and short"
+            "en-US": "The pleasure lytle and short",
+            "pt-BR": "O prazer, pequeno e breve"
           }
         },
         {
           "id": "chapter-52",
           "title": {
-            "en-US": "The folowers gryefe & heuynes"
+            "en-US": "The folowers gryefe & heuynes",
+            "pt-BR": "O desgosto e o pesar que se seguem"
           }
         },
         {
           "id": "chapter-53",
           "title": {
-            "en-US": "The losse of a better thyng"
+            "en-US": "The losse of a better thyng",
+            "pt-BR": "A perda de um bem melhor"
           }
         },
         {
           "id": "chapter-54",
           "title": {
-            "en-US": "This lyfe a dreme and a shadow"
+            "en-US": "This lyfe a dreme and a shadow",
+            "pt-BR": "Esta vida, um sonho e uma sombra"
           }
         },
         {
           "id": "chapter-55",
           "title": {
-            "en-US": "Deth at our hand and vnware"
+            "en-US": "Deth at our hand and vnware",
+            "pt-BR": "A morte, à mão e imprevista"
           }
         },
         {
           "id": "chapter-56",
           "title": {
-            "en-US": "Fere of impenitent departynge"
+            "en-US": "Fere of impenitent departynge",
+            "pt-BR": "O temor de partir sem penitência"
           }
         },
         {
           "id": "chapter-57",
           "title": {
-            "en-US": "Eternall rewarde eternall payne"
+            "en-US": "Eternall rewarde eternall payne",
+            "pt-BR": "Recompensa eterna, pena eterna"
           }
         },
         {
           "id": "chapter-58",
           "title": {
-            "en-US": "The nature and dygnite of man"
+            "en-US": "The nature and dygnite of man",
+            "pt-BR": "A natureza e a dignidade do homem"
           }
         },
         {
           "id": "chapter-59",
           "title": {
-            "en-US": "The peace of a good mynde"
+            "en-US": "The peace of a good mynde",
+            "pt-BR": "A paz da boa consciência"
           }
         },
         {
           "id": "chapter-60",
           "title": {
-            "en-US": "The grete benefyces of god"
+            "en-US": "The grete benefyces of god",
+            "pt-BR": "Os grandes benefícios de Deus"
           }
         },
         {
           "id": "chapter-61",
           "title": {
-            "en-US": "The paynfull crosse of chryst"
+            "en-US": "The paynfull crosse of chryst",
+            "pt-BR": "A dolorosa cruz de Cristo"
           }
         },
         {
           "id": "chapter-62",
           "title": {
-            "en-US": "The wytnes of martyrs & example of sayntes"
+            "en-US": "The wytnes of martyrs & example of sayntes",
+            "pt-BR": "O testemunho dos mártires e o exemplo dos santos"
           }
         }
       ]
@@ -442,85 +514,99 @@
     {
       "id": "part-8",
       "title": {
-        "en-US": "The.xij. ꝓpertees or cōdicyons of a louer"
+        "en-US": "The.xij. ꝓpertees or cōdicyons of a louer",
+        "pt-BR": "As doze propriedades ou condições de um amante"
       },
       "children": [
         {
           "id": "chapter-63",
           "title": {
-            "en-US": "The.xij. ꝓpertees or cōdicyons of a louer"
+            "en-US": "The.xij. ꝓpertees or cōdicyons of a louer",
+            "pt-BR": "As doze propriedades ou condições de um amante"
           }
         },
         {
           "id": "chapter-64",
           "title": {
-            "en-US": "Chapter 64"
+            "en-US": "Chapter 64",
+            "pt-BR": "Capítulo 64"
           }
         },
         {
           "id": "chapter-65",
           "title": {
-            "en-US": "The seconde properte"
+            "en-US": "The seconde properte",
+            "pt-BR": "A segunda propriedade"
           }
         },
         {
           "id": "chapter-66",
           "title": {
-            "en-US": "The thyrde properte"
+            "en-US": "The thyrde properte",
+            "pt-BR": "A terceira propriedade"
           }
         },
         {
           "id": "chapter-67",
           "title": {
-            "en-US": "The fourth properte"
+            "en-US": "The fourth properte",
+            "pt-BR": "A quarta propriedade"
           }
         },
         {
           "id": "chapter-68",
           "title": {
-            "en-US": "The fyft properte"
+            "en-US": "The fyft properte",
+            "pt-BR": "A quinta propriedade"
           }
         },
         {
           "id": "chapter-69",
           "title": {
-            "en-US": "The.vi. properte"
+            "en-US": "The.vi. properte",
+            "pt-BR": "A sexta propriedade"
           }
         },
         {
           "id": "chapter-70",
           "title": {
-            "en-US": "The.vii. properte"
+            "en-US": "The.vii. properte",
+            "pt-BR": "A sétima propriedade"
           }
         },
         {
           "id": "chapter-71",
           "title": {
-            "en-US": "The.viii. properte"
+            "en-US": "The.viii. properte",
+            "pt-BR": "A oitava propriedade"
           }
         },
         {
           "id": "chapter-72",
           "title": {
-            "en-US": "The.ix. properte"
+            "en-US": "The.ix. properte",
+            "pt-BR": "A nona propriedade"
           }
         },
         {
           "id": "chapter-73",
           "title": {
-            "en-US": "The.x. properte"
+            "en-US": "The.x. properte",
+            "pt-BR": "A décima propriedade"
           }
         },
         {
           "id": "chapter-74",
           "title": {
-            "en-US": "The.xi. properte"
+            "en-US": "The.xi. properte",
+            "pt-BR": "A décima primeira propriedade"
           }
         },
         {
           "id": "chapter-75",
           "title": {
-            "en-US": "The.xii. properte"
+            "en-US": "The.xii. properte",
+            "pt-BR": "A décima segunda propriedade"
           }
         }
       ]
@@ -528,13 +614,15 @@
     {
       "id": "chapter-76",
       "title": {
-        "en-US": "A prayer of Picus Mirandula vnto god"
+        "en-US": "A prayer of Picus Mirandula vnto god",
+        "pt-BR": "Uma oração de Pico da Mírandola a Deus"
       }
     },
     {
       "id": "chapter-77",
       "title": {
-        "en-US": "Chapter 77"
+        "en-US": "Chapter 77",
+        "pt-BR": "Capítulo 77"
       }
     }
   ]
