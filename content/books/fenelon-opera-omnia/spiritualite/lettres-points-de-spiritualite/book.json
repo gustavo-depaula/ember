@@ -18,13 +18,19 @@
   },
   "composed": "1700–1715",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/lettres-points-de-spiritualite",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,19 +47,22 @@
     {
       "id": "01-frequente-communion",
       "title": {
-        "fr-FR": "Lettre sur la fréquente communion"
+        "fr-FR": "Lettre sur la fréquente communion",
+        "pt-BR": "Carta sobre a comunhão frequente"
       }
     },
     {
       "id": "02-confession-et-sacremens",
       "title": {
-        "fr-FR": "Lettres sur la confession et sur le fréquent usage des sacremens de Pénitence et d’Eucharistie"
+        "fr-FR": "Lettres sur la confession et sur le fréquent usage des sacremens de Pénitence et d’Eucharistie",
+        "pt-BR": "Cartas sobre a confissão e sobre o uso frequente dos sacramentos da Penitência e da Eucaristia"
       }
     },
     {
       "id": "03-direction",
       "title": {
-        "fr-FR": "Lettre sur la direction"
+        "fr-FR": "Lettre sur la direction",
+        "pt-BR": "Carta sobre a direção"
       }
     }
   ]
