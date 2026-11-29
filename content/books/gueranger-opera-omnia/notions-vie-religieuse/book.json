@@ -19,7 +19,8 @@
   "composed": "1885",
   "languages": [
     "fr-FR",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "gueranger/notions-vie-religieuse",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "Anonymous, authorised version (St. Louis: Herder)",
       "year": 1908
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,84 +61,96 @@
       "id": "preface",
       "title": {
         "fr-FR": "Préface de l’édition française",
-        "en-US": "Prefaces"
+        "en-US": "Prefaces",
+        "pt-BR": "Prefácio da edição francesa"
       }
     },
     {
       "id": "vie-religieuse",
       "title": {
         "fr-FR": "Essence de la vie religieuse",
-        "en-US": "Essence of the religious life"
+        "en-US": "Essence of the religious life",
+        "pt-BR": "Essência da vida religiosa"
       }
     },
     {
       "id": "vie-monastique",
       "title": {
         "fr-FR": "Essence de la vie monastique",
-        "en-US": "Essence of the monastic life"
+        "en-US": "Essence of the monastic life",
+        "pt-BR": "Essência da vida monástica"
       }
     },
     {
       "id": "regle",
       "title": {
         "fr-FR": "De l’excellence et de l’observation de la Règle",
-        "en-US": "On the excellence and observance of the Rule"
+        "en-US": "On the excellence and observance of the Rule",
+        "pt-BR": "Da excelência e da observância da Regra"
       }
     },
     {
       "id": "fondement",
       "title": {
         "fr-FR": "Du fondement essentiel de la vie religieuse",
-        "en-US": "On the essential foundation of the religious life"
+        "en-US": "On the essential foundation of the religious life",
+        "pt-BR": "Do fundamento essencial da vida religiosa"
       }
     },
     {
       "id": "foi",
       "title": {
         "fr-FR": "De la foi",
-        "en-US": "On faith"
+        "en-US": "On faith",
+        "pt-BR": "Da fé"
       }
     },
     {
       "id": "esperance",
       "title": {
         "fr-FR": "De l’espérance",
-        "en-US": "On hope"
+        "en-US": "On hope",
+        "pt-BR": "Da esperança"
       }
     },
     {
       "id": "amour-de-dieu",
       "title": {
         "fr-FR": "De l’amour de Dieu",
-        "en-US": "On the love of God"
+        "en-US": "On the love of God",
+        "pt-BR": "Do amor de Deus"
       }
     },
     {
       "id": "amour-de-jesus-christ",
       "title": {
         "fr-FR": "De l’amour de Notre Seigneur Jésus-Christ",
-        "en-US": "On the love of our Lord Jesus Christ"
+        "en-US": "On the love of our Lord Jesus Christ",
+        "pt-BR": "Do amor de Nosso Senhor Jesus Cristo"
       }
     },
     {
       "id": "perfection",
       "title": {
         "fr-FR": "De la perfection",
-        "en-US": "On perfection"
+        "en-US": "On perfection",
+        "pt-BR": "Da perfeição"
       }
     },
     {
       "id": "imitation",
       "title": {
         "fr-FR": "De l’imitation de Notre Seigneur Jésus-Christ",
-        "en-US": "On the imitation of our Lord Jesus Christ"
+        "en-US": "On the imitation of our Lord Jesus Christ",
+        "pt-BR": "Da imitação de Nosso Senhor Jesus Cristo"
       }
     },
     {
       "id": "conseils-evangeliques",
       "title": {
         "fr-FR": "Des conseils évangéliques",
-        "en-US": "On the evangelical counsels"
+        "en-US": "On the evangelical counsels",
+        "pt-BR": "Dos conselhos evangélicos"
       }
     }
   ]
