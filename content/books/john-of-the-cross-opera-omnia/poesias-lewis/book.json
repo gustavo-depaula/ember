@@ -16,13 +16,19 @@
   },
   "composed": "1568–1591",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "john-of-the-cross/poesias",
   "editions": {
     "en-US": {
       "translator": "Various (David Lewis and Benedict Zimmerman edition)",
       "year": 1919
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,157 +45,183 @@
     {
       "id": "p01",
       "title": {
-        "en-US": "The Dark Night"
+        "en-US": "The Dark Night",
+        "pt-BR": "A noite escura"
       }
     },
     {
       "id": "p02",
       "title": {
-        "en-US": "Song of the Soul and Its Bridegroom"
+        "en-US": "Song of the Soul and Its Bridegroom",
+        "pt-BR": "Canção da alma e de seu Esposo"
       }
     },
     {
       "id": "p03",
       "title": {
-        "en-US": "The Living Flame of Love"
+        "en-US": "The Living Flame of Love",
+        "pt-BR": "A chama viva de amor"
       }
     },
     {
       "id": "p04",
       "title": {
-        "en-US": "A Soul Longing for the Vision of God"
+        "en-US": "A Soul Longing for the Vision of God",
+        "pt-BR": "Alma que anseia pela visão de Deus"
       }
     },
     {
       "id": "p05",
       "title": {
-        "en-US": "Ecstasy of Contemplation"
+        "en-US": "Ecstasy of Contemplation",
+        "pt-BR": "Êxtase de contemplação"
       }
     },
     {
       "id": "p06",
       "title": {
-        "en-US": "Ecstasy of Contemplation (second poem)"
+        "en-US": "Ecstasy of Contemplation (second poem)",
+        "pt-BR": "Êxtase de contemplação (segundo poema)"
       }
     },
     {
       "id": "p07",
       "title": {
-        "en-US": "God the Supreme Good"
+        "en-US": "God the Supreme Good",
+        "pt-BR": "Deus, o sumo bem"
       }
     },
     {
       "id": "p08",
       "title": {
-        "en-US": "God the Supreme Good (second poem)"
+        "en-US": "God the Supreme Good (second poem)",
+        "pt-BR": "Deus, o sumo bem (segundo poema)"
       }
     },
     {
       "id": "p09",
       "title": {
-        "en-US": "Song of the Soul Rejoicing in the Knowledge of God by Faith"
+        "en-US": "Song of the Soul Rejoicing in the Knowledge of God by Faith",
+        "pt-BR": "Canção da alma que se alegra em conhecer a Deus pela fé"
       }
     },
     {
       "id": "p10",
       "title": {
-        "en-US": "Song of Christ and the Soul"
+        "en-US": "Song of Christ and the Soul",
+        "pt-BR": "Canção de Cristo e da alma"
       }
     },
     {
       "id": "p11",
       "title": {
-        "en-US": "The Communication of the Three Persons"
+        "en-US": "The Communication of the Three Persons",
+        "pt-BR": "A comunicação das três Pessoas"
       }
     },
     {
       "id": "p12",
       "title": {
-        "en-US": "The Creation"
+        "en-US": "The Creation",
+        "pt-BR": "A criação"
       }
     },
     {
       "id": "p13",
       "title": {
-        "en-US": "The Creation (second poem)"
+        "en-US": "The Creation (second poem)",
+        "pt-BR": "A criação (segundo poema)"
       }
     },
     {
       "id": "p14",
       "title": {
-        "en-US": "The Desires of the Holy Fathers"
+        "en-US": "The Desires of the Holy Fathers",
+        "pt-BR": "Os desejos dos santos Padres"
       }
     },
     {
       "id": "p15",
       "title": {
-        "en-US": "The Desires of the Holy Fathers (second poem)"
+        "en-US": "The Desires of the Holy Fathers (second poem)",
+        "pt-BR": "Os desejos dos santos Padres (segundo poema)"
       }
     },
     {
       "id": "p16",
       "title": {
-        "en-US": "The Incarnation"
+        "en-US": "The Incarnation",
+        "pt-BR": "A encarnação"
       }
     },
     {
       "id": "p17",
       "title": {
-        "en-US": "The Incarnation (second poem)"
+        "en-US": "The Incarnation (second poem)",
+        "pt-BR": "A encarnação (segundo poema)"
       }
     },
     {
       "id": "p18",
       "title": {
-        "en-US": "The Nativity"
+        "en-US": "The Nativity",
+        "pt-BR": "A Natividade"
       }
     },
     {
       "id": "p19",
       "title": {
-        "en-US": "Super Flumina Babylonis"
+        "en-US": "Super Flumina Babylonis",
+        "pt-BR": "Super Flumina Babylonis"
       }
     },
     {
       "id": "p20",
       "title": {
-        "en-US": "Song I: The Soul's Craving"
+        "en-US": "Song I: The Soul's Craving",
+        "pt-BR": "Canção I: O anseio da alma"
       }
     },
     {
       "id": "p21",
       "title": {
-        "en-US": "Song II: The Exiled Soul"
+        "en-US": "Song II: The Exiled Soul",
+        "pt-BR": "Canção II: A alma exilada"
       }
     },
     {
       "id": "p22",
       "title": {
-        "en-US": "Song III: Desolation"
+        "en-US": "Song III: Desolation",
+        "pt-BR": "Canção III: Desolação"
       }
     },
     {
       "id": "p23",
       "title": {
-        "en-US": "The Dark Night (second version)"
+        "en-US": "The Dark Night (second version)",
+        "pt-BR": "A noite escura (segunda versão)"
       }
     },
     {
       "id": "p24",
       "title": {
-        "en-US": "Oh Sweet Dark Night"
+        "en-US": "Oh Sweet Dark Night",
+        "pt-BR": "Ó doce noite escura"
       }
     },
     {
       "id": "p25",
       "title": {
-        "en-US": "The Soul's Desire to Be with Christ"
+        "en-US": "The Soul's Desire to Be with Christ",
+        "pt-BR": "O desejo da alma de estar com Cristo"
       }
     },
     {
       "id": "p26",
       "title": {
-        "en-US": "Ecstasy (Entró el alma en olvido)"
+        "en-US": "Ecstasy (Entró el alma en olvido)",
+        "pt-BR": "Êxtase (Entró el alma en olvido)"
       }
     }
   ]
