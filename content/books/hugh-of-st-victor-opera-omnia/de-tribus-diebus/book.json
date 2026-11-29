@@ -18,13 +18,19 @@
   },
   "composed": "c. 1130",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "hugh/de-tribus-diebus",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 176)",
       "year": 1854
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,163 +47,190 @@
     {
       "id": "c001",
       "title": {
-        "la": "Caput I. De tribus invisibilibus Dei, a quibus emanant omnia, quae sunt potentia, sapientia, benignitas."
+        "la": "Caput I. De tribus invisibilibus Dei, a quibus emanant omnia, quae sunt potentia, sapientia, benignitas.",
+        "pt-BR": "Capítulo I. Das três coisas invisíveis de Deus, das quais emanam todas as coisas: o poder, a sabedoria, a benignidade."
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "Caput II. De immensitate divinae potentiae quam perspicimus ex creaturarum multitudine."
+        "la": "Caput II. De immensitate divinae potentiae quam perspicimus ex creaturarum multitudine.",
+        "pt-BR": "Capítulo II. Da imensidão do poder divino, que contemplamos na multidão das criaturas."
       }
     },
     {
       "id": "c003",
       "title": {
-        "la": "Caput III. De creaturarum magnitudine."
+        "la": "Caput III. De creaturarum magnitudine.",
+        "pt-BR": "Capítulo III. Da grandeza das criaturas."
       }
     },
     {
       "id": "c004",
       "title": {
-        "la": "Caput IV. De earumdem pulchritudine in quatuor."
+        "la": "Caput IV. De earumdem pulchritudine in quatuor.",
+        "pt-BR": "Capítulo IV. Da beleza delas em quatro aspectos."
       }
     },
     {
       "id": "c005",
       "title": {
-        "la": "Caput V. De situ et dispositione rerum in loco."
+        "la": "Caput V. De situ et dispositione rerum in loco.",
+        "pt-BR": "Capítulo V. Da posição e da disposição das coisas no lugar."
       }
     },
     {
       "id": "c006",
       "title": {
-        "la": "Caput VI. De dispositione temporum."
+        "la": "Caput VI. De dispositione temporum.",
+        "pt-BR": "Capítulo VI. Da disposição dos tempos."
       }
     },
     {
       "id": "c007",
       "title": {
-        "la": "Caput VII. De ordine qui in unaquaque re consideratur ex dispositione partium."
+        "la": "Caput VII. De ordine qui in unaquaque re consideratur ex dispositione partium.",
+        "pt-BR": "Capítulo VII. Da ordem que se considera em cada coisa a partir da disposição das partes."
       }
     },
     {
       "id": "c008",
       "title": {
-        "la": "Caput VIII. De omnifario rerum motu."
+        "la": "Caput VIII. De omnifario rerum motu.",
+        "pt-BR": "Capítulo VIII. Do movimento das coisas em todas as suas formas."
       }
     },
     {
       "id": "c009",
       "title": {
-        "la": "Caput IX. De specie figurisque rerum."
+        "la": "Caput IX. De specie figurisque rerum.",
+        "pt-BR": "Capítulo IX. Da aparência e das figuras das coisas."
       }
     },
     {
       "id": "c010",
       "title": {
-        "la": "Caput X. De iis quae, quia rara sunt, miranda sunt."
+        "la": "Caput X. De iis quae, quia rara sunt, miranda sunt.",
+        "pt-BR": "Capítulo X. Das coisas que, por serem raras, são admiráveis."
       }
     },
     {
       "id": "c011",
       "title": {
-        "la": "Caput XI. De iis quae, quia pulchra sunt, mirabilia."
+        "la": "Caput XI. De iis quae, quia pulchra sunt, mirabilia.",
+        "pt-BR": "Capítulo XI. Das coisas que, por serem belas, são maravilhosas."
       }
     },
     {
       "id": "c012",
       "title": {
-        "la": "Caput XII. De rerum variis coloribus."
+        "la": "Caput XII. De rerum variis coloribus.",
+        "pt-BR": "Capítulo XII. Das várias cores das coisas."
       }
     },
     {
       "id": "c013",
       "title": {
-        "la": "Caput XIII. De sensibilibus rerum qualitatibus."
+        "la": "Caput XIII. De sensibilibus rerum qualitatibus.",
+        "pt-BR": "Capítulo XIII. Das qualidades sensíveis das coisas."
       }
     },
     {
       "id": "c014",
       "title": {
-        "la": "Caput XIV. De utilitate rerum quadruplici."
+        "la": "Caput XIV. De utilitate rerum quadruplici.",
+        "pt-BR": "Capítulo XIV. Da utilidade quádrupla das coisas."
       }
     },
     {
       "id": "c015",
       "title": {
-        "la": "Caput XV. De tribus similibus et quanta sit divini opificii supra humanum excellentia."
+        "la": "Caput XV. De tribus similibus et quanta sit divini opificii supra humanum excellentia.",
+        "pt-BR": "Capítulo XV. Das três coisas semelhantes, e de quanto a obra divina excede a humana."
       }
     },
     {
       "id": "c016",
       "title": {
-        "la": "Caput XVI. Quod inter tria invisibilia Dei, sapientia sit prima investiganda."
+        "la": "Caput XVI. Quod inter tria invisibilia Dei, sapientia sit prima investiganda.",
+        "pt-BR": "Capítulo XVI. Que, entre as três coisas invisíveis de Deus, a sabedoria deve ser investigada primeiro."
       }
     },
     {
       "id": "c017",
       "title": {
-        "la": "Caput XVII. Quomodo per rationalem creaturam ostenditur rerum Creator esse aeternus."
+        "la": "Caput XVII. Quomodo per rationalem creaturam ostenditur rerum Creator esse aeternus.",
+        "pt-BR": "Capítulo XVII. Como pela criatura racional se mostra que o Criador das coisas é eterno."
       }
     },
     {
       "id": "c018",
       "title": {
-        "la": "Caput XVIII. Ex motu rerum quadruplici Creatoris quoque aeternitatem comprobari."
+        "la": "Caput XVIII. Ex motu rerum quadruplici Creatoris quoque aeternitatem comprobari.",
+        "pt-BR": "Capítulo XVIII. Que também pelo movimento quádruplo das coisas se comprova a eternidade do Criador."
       }
     },
     {
       "id": "c019",
       "title": {
-        "la": "Caput XIX. Quod rerum Creator unus est et immutabilis."
+        "la": "Caput XIX. Quod rerum Creator unus est et immutabilis.",
+        "pt-BR": "Capítulo XIX. Que o Criador das coisas é uno e imutável."
       }
     },
     {
       "id": "c020",
       "title": {
-        "la": "Caput XX. Mutationem secundum quantitatem aut qualitatem Deo competere non posse."
+        "la": "Caput XX. Mutationem secundum quantitatem aut qualitatem Deo competere non posse.",
+        "pt-BR": "Capítulo XX. Que a mudança segundo a quantidade ou a qualidade não pode convir a Deus."
       }
     },
     {
       "id": "c021",
       "title": {
-        "la": "Caput XXI. Ex anima rationali divinam ostendi posse Trinitatem."
+        "la": "Caput XXI. Ex anima rationali divinam ostendi posse Trinitatem.",
+        "pt-BR": "Capítulo XXI. Que a partir da alma racional se pode mostrar a Trindade divina."
       }
     },
     {
       "id": "c022",
       "title": {
-        "la": "Caput XXII. Quod in divinis Pater suam sapientiam propter eam ipsam diligit."
+        "la": "Caput XXII. Quod in divinis Pater suam sapientiam propter eam ipsam diligit.",
+        "pt-BR": "Capítulo XXII. Que, em Deus, o Pai ama a sua sabedoria por ela mesma."
       }
     },
     {
       "id": "c023",
       "title": {
-        "la": "Caput XXIII. In summa Trinitate mutuam esse dilectionem."
+        "la": "Caput XXIII. In summa Trinitate mutuam esse dilectionem.",
+        "pt-BR": "Capítulo XXIII. Que na suma Trindade o amor é mútuo."
       }
     },
     {
       "id": "c024",
       "title": {
-        "la": "Caput XXIV. Summi Patris ad homines ut Filium suum audiant exhortatio, et per eam antedictorum probatio."
+        "la": "Caput XXIV. Summi Patris ad homines ut Filium suum audiant exhortatio, et per eam antedictorum probatio.",
+        "pt-BR": "Capítulo XXIV. Exortação do Pai supremo aos homens para que ouçam o seu Filho, e por ela a prova do que foi dito."
       }
     },
     {
       "id": "c025",
       "title": {
-        "la": "Caput XXV. Quod ordo conditionis et cognitionis rerum e diverso se habeant."
+        "la": "Caput XXV. Quod ordo conditionis et cognitionis rerum e diverso se habeant.",
+        "pt-BR": "Capítulo XXV. Que a ordem da criação e a do conhecimento das coisas são inversas."
       }
     },
     {
       "id": "c026",
       "title": {
-        "la": "Caput XXVI. De tribus diebus invisibilis lucis."
+        "la": "Caput XXVI. De tribus diebus invisibilis lucis.",
+        "pt-BR": "Capítulo XXVI. Dos três dias da luz invisível."
       }
     },
     {
       "id": "c027",
       "title": {
-        "la": "Caput XXVII. Quod dicti dies mystici prius in genere humano completi sint, et in nobis compleri debeant, et quomodo."
+        "la": "Caput XXVII. Quod dicti dies mystici prius in genere humano completi sint, et in nobis compleri debeant, et quomodo.",
+        "pt-BR": "Capítulo XXVII. Que os ditos dias místicos se cumpriram primeiro no gênero humano e devem cumprir-se em nós, e de que modo."
       }
     }
   ]
