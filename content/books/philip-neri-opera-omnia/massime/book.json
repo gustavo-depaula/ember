@@ -18,13 +18,19 @@
   },
   "composed": "1847 (sayings of c. 1550-1595)",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "philip-neri/massime",
   "editions": {
     "en-US": {
       "translator": "Frederick William Faber",
       "year": 1847
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,79 +47,92 @@
     {
       "id": "preface",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "january",
       "title": {
-        "en-US": "January"
+        "en-US": "January",
+        "pt-BR": "Janeiro"
       }
     },
     {
       "id": "february",
       "title": {
-        "en-US": "February"
+        "en-US": "February",
+        "pt-BR": "Fevereiro"
       }
     },
     {
       "id": "march",
       "title": {
-        "en-US": "March"
+        "en-US": "March",
+        "pt-BR": "Março"
       }
     },
     {
       "id": "april",
       "title": {
-        "en-US": "April"
+        "en-US": "April",
+        "pt-BR": "Abril"
       }
     },
     {
       "id": "may",
       "title": {
-        "en-US": "May"
+        "en-US": "May",
+        "pt-BR": "Maio"
       }
     },
     {
       "id": "june",
       "title": {
-        "en-US": "June"
+        "en-US": "June",
+        "pt-BR": "Junho"
       }
     },
     {
       "id": "july",
       "title": {
-        "en-US": "July"
+        "en-US": "July",
+        "pt-BR": "Julho"
       }
     },
     {
       "id": "august",
       "title": {
-        "en-US": "August"
+        "en-US": "August",
+        "pt-BR": "Agosto"
       }
     },
     {
       "id": "september",
       "title": {
-        "en-US": "September"
+        "en-US": "September",
+        "pt-BR": "Setembro"
       }
     },
     {
       "id": "october",
       "title": {
-        "en-US": "October"
+        "en-US": "October",
+        "pt-BR": "Outubro"
       }
     },
     {
       "id": "november",
       "title": {
-        "en-US": "November"
+        "en-US": "November",
+        "pt-BR": "Novembro"
       }
     },
     {
       "id": "december",
       "title": {
-        "en-US": "December"
+        "en-US": "December",
+        "pt-BR": "Dezembro"
       }
     }
   ]
