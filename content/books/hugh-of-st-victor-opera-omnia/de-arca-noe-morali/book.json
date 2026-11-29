@@ -18,13 +18,19 @@
   },
   "composed": "c. 1125-1130",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "hugh/de-arca-noe-morali",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 176)",
       "year": 1854
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,37 +47,43 @@
     {
       "id": "c001",
       "title": {
-        "la": "Prologus."
+        "la": "Prologus.",
+        "pt-BR": "Prólogo."
       }
     },
     {
       "id": "g01",
       "title": {
-        "la": "Liber primus"
+        "la": "Liber primus",
+        "pt-BR": "Livro primeiro"
       },
       "children": [
         {
           "id": "c002",
           "title": {
-            "la": "Caput primum. Quae igitur sit differentia, etc."
+            "la": "Caput primum. Quae igitur sit differentia, etc.",
+            "pt-BR": "Capítulo primeiro. Qual é, pois, a diferença, etc."
           }
         },
         {
           "id": "c003",
           "title": {
-            "la": "Caput II. Quod duobus modis inhabitet Deus cor hominis, et quod multis nominibus dicatur inhabitatio Dei, et inhabitator Deus, et quod arca sit exemplar aedificii spiritualis."
+            "la": "Caput II. Quod duobus modis inhabitet Deus cor hominis, et quod multis nominibus dicatur inhabitatio Dei, et inhabitator Deus, et quod arca sit exemplar aedificii spiritualis.",
+            "pt-BR": "Capítulo II. Que Deus habita de dois modos o coração do homem; que a habitação de Deus e Deus que nela habita são chamados com muitos nomes; e que a arca é o modelo do edifício espiritual."
           }
         },
         {
           "id": "c004",
           "title": {
-            "la": "Caput III. De forma et quantitate arcae secundum litteram."
+            "la": "Caput III. De forma et quantitate arcae secundum litteram.",
+            "pt-BR": "Capítulo III. Da forma e das dimensões da arca segundo a letra."
           }
         },
         {
           "id": "c005",
           "title": {
-            "la": "Caput IV. De arca Ecclesiae, seu Ecclesia."
+            "la": "Caput IV. De arca Ecclesiae, seu Ecclesia.",
+            "pt-BR": "Capítulo IV. Da arca da Igreja, ou a Igreja."
           }
         }
       ]
@@ -79,115 +91,134 @@
     {
       "id": "g02",
       "title": {
-        "la": "Liber secundus"
+        "la": "Liber secundus",
+        "pt-BR": "Livro segundo"
       },
       "children": [
         {
           "id": "c006",
           "title": {
-            "la": "Caput primum. De arca sapientiae."
+            "la": "Caput primum. De arca sapientiae.",
+            "pt-BR": "Capítulo primeiro. Da arca da sabedoria."
           }
         },
         {
           "id": "c007",
           "title": {
-            "la": "Caput II. De ostio, et fenestra hujus arc ae"
+            "la": "Caput II. De ostio, et fenestra hujus arc ae",
+            "pt-BR": "Capítulo II. Da porta e da janela desta arca."
           }
         },
         {
           "id": "c008",
           "title": {
-            "la": "Caput III. De quatuor modis exeundi per actionem."
+            "la": "Caput III. De quatuor modis exeundi per actionem.",
+            "pt-BR": "Capítulo III. Dos quatro modos de sair pela ação."
           }
         },
         {
           "id": "c009",
           "title": {
-            "la": "Caput IV. De quatuor modis exeundi per contemplationem."
+            "la": "Caput IV. De quatuor modis exeundi per contemplationem.",
+            "pt-BR": "Capítulo IV. Dos quatro modos de sair pela contemplação."
           }
         },
         {
           "id": "c010",
           "title": {
-            "la": "Caput V. Quomodo ramus olivae deportetur ad arcam sapientiae."
+            "la": "Caput V. Quomodo ramus olivae deportetur ad arcam sapientiae.",
+            "pt-BR": "Capítulo V. Como o ramo de oliveira é levado à arca da sabedoria."
           }
         },
         {
           "id": "c011",
           "title": {
-            "la": "Caput VI. De tribus mansionibus arcae sapientiae, sive intellectualis."
+            "la": "Caput VI. De tribus mansionibus arcae sapientiae, sive intellectualis.",
+            "pt-BR": "Capítulo VI. Das três moradas da arca da sabedoria, ou intelectual."
           }
         },
         {
           "id": "c012",
           "title": {
-            "la": "Caput VII. De columna in medio arcae hujus erecta."
+            "la": "Caput VII. De columna in medio arcae hujus erecta.",
+            "pt-BR": "Capítulo VII. Da coluna erguida no meio desta arca."
           }
         },
         {
           "id": "c013",
           "title": {
-            "la": "Caput VIII. De diversitate arcam ascendentium."
+            "la": "Caput VIII. De diversitate arcam ascendentium.",
+            "pt-BR": "Capítulo VIII. Da diversidade dos que sobem à arca."
           }
         },
         {
           "id": "c014",
           "title": {
-            "la": "Caput IX. De ligno vitae, et libro vitae in columna."
+            "la": "Caput IX. De ligno vitae, et libro vitae in columna.",
+            "pt-BR": "Capítulo IX. Da árvore da vida e do livro da vida na coluna."
           }
         },
         {
           "id": "c015",
           "title": {
-            "la": "Caput X. De duobus, quae sunt in ligno, et de libro, et ligno vitae."
+            "la": "Caput X. De duobus, quae sunt in ligno, et de libro, et ligno vitae.",
+            "pt-BR": "Capítulo X. Das duas coisas que há na árvore, e do livro e da árvore da vida."
           }
         },
         {
           "id": "c016",
           "title": {
-            "la": "Caput XI. De diversis libris, et quis liber vitae dicatur."
+            "la": "Caput XI. De diversis libris, et quis liber vitae dicatur.",
+            "pt-BR": "Capítulo XI. Dos diversos livros, e de qual se chama livro da vida."
           }
         },
         {
           "id": "c017",
           "title": {
-            "la": "Caput XII. De tribus libris."
+            "la": "Caput XII. De tribus libris.",
+            "pt-BR": "Capítulo XII. Dos três livros."
           }
         },
         {
           "id": "c018",
           "title": {
-            "la": "Caput XIII. De tribus verbis."
+            "la": "Caput XIII. De tribus verbis.",
+            "pt-BR": "Capítulo XIII. Das três palavras."
           }
         },
         {
           "id": "c019",
           "title": {
-            "la": "Caput XIV. De tribus lignis vitae."
+            "la": "Caput XIV. De tribus lignis vitae.",
+            "pt-BR": "Capítulo XIV. Das três árvores da vida."
           }
         },
         {
           "id": "c020",
           "title": {
-            "la": "Caput XV. Item de tribus libris vitae."
+            "la": "Caput XV. Item de tribus libris vitae.",
+            "pt-BR": "Capítulo XV. Ainda dos três livros da vida."
           }
         },
         {
           "id": "c021",
           "title": {
-            "la": "Caput XVI. Item de tribus verbis."
+            "la": "Caput XVI. Item de tribus verbis.",
+            "pt-BR": "Capítulo XVI. Ainda das três palavras."
           }
         },
         {
           "id": "c022",
           "title": {
-            "la": "Caput XVII. De trivus paradisis, et comparatione trium lignorum quae sunt in eis."
+            "la": "Caput XVII. De trivus paradisis, et comparatione trium lignorum quae sunt in eis.",
+            "pt-BR": "Capítulo XVII. Dos três paraísos e da comparação das três árvores que neles há."
           }
         },
         {
           "id": "c023",
           "title": {
-            "la": "Caput XVIII. De arbore sapientiae, et vero ligno vitae, ejusque incrementis, et profectu."
+            "la": "Caput XVIII. De arbore sapientiae, et vero ligno vitae, ejusque incrementis, et profectu.",
+            "pt-BR": "Capítulo XVIII. Da árvore da sabedoria e da verdadeira árvore da vida, do seu crescimento e progresso."
           }
         }
       ]
@@ -195,103 +226,120 @@
     {
       "id": "g03",
       "title": {
-        "la": "Liber tertius"
+        "la": "Liber tertius",
+        "pt-BR": "Livro terceiro"
       },
       "children": [
         {
           "id": "c024",
           "title": {
-            "la": "Prologus."
+            "la": "Prologus.",
+            "pt-BR": "Prólogo."
           }
         },
         {
           "id": "c025",
           "title": {
-            "la": "Caput primum. De seminatione arboris sapientiae per timorem."
+            "la": "Caput primum. De seminatione arboris sapientiae per timorem.",
+            "pt-BR": "Capítulo primeiro. Da semeadura da árvore da sabedoria pelo temor."
           }
         },
         {
           "id": "c026",
           "title": {
-            "la": "Caput II. De rigatione arboris sapientiae per gratiam."
+            "la": "Caput II. De rigatione arboris sapientiae per gratiam.",
+            "pt-BR": "Capítulo II. Da rega da árvore da sabedoria pela graça."
           }
         },
         {
           "id": "c027",
           "title": {
-            "la": "Caput III. De putrefactione arboris savientiae per dolorem."
+            "la": "Caput III. De putrefactione arboris savientiae per dolorem.",
+            "pt-BR": "Capítulo III. Da putrefação da árvore da sabedoria pela dor."
           }
         },
         {
           "id": "c028",
           "title": {
-            "la": "Caput IV. De radicatione arboris sapientiae per fidem."
+            "la": "Caput IV. De radicatione arboris sapientiae per fidem.",
+            "pt-BR": "Capítulo IV. Do enraizamento da árvore da sabedoria pela fé."
           }
         },
         {
           "id": "c029",
           "title": {
-            "la": "Caput V. De germinatione arboris sapientiae per devotionem."
+            "la": "Caput V. De germinatione arboris sapientiae per devotionem.",
+            "pt-BR": "Capítulo V. Da germinação da árvore da sabedoria pela devoção."
           }
         },
         {
           "id": "c030",
           "title": {
-            "la": "Caput VI. De ortu arboris sapientiae per compunctionem."
+            "la": "Caput VI. De ortu arboris sapientiae per compunctionem.",
+            "pt-BR": "Capítulo VI. Do nascimento da árvore da sabedoria pela compunção."
           }
         },
         {
           "id": "c031",
           "title": {
-            "la": "Caput VII. De incremento arboris sapientiae per desiderium."
+            "la": "Caput VII. De incremento arboris sapientiae per desiderium.",
+            "pt-BR": "Capítulo VII. Do crescimento da árvore da sabedoria pelo desejo."
           }
         },
         {
           "id": "c032",
           "title": {
-            "la": "Caput VIII. De roboratione arboris sapientiae per charitatem."
+            "la": "Caput VIII. De roboratione arboris sapientiae per charitatem.",
+            "pt-BR": "Capítulo VIII. Do fortalecimento da árvore da sabedoria pela caridade."
           }
         },
         {
           "id": "c033",
           "title": {
-            "la": "Caput IX. De virore arboris sapientiae per spem."
+            "la": "Caput IX. De virore arboris sapientiae per spem.",
+            "pt-BR": "Capítulo IX. Do verdor da árvore da sabedoria pela esperança."
           }
         },
         {
           "id": "c034",
           "title": {
-            "la": "Caput X. Quomodo frondescat arbor sapientiae per circumspectionem."
+            "la": "Caput X. Quomodo frondescat arbor sapientiae per circumspectionem.",
+            "pt-BR": "Capítulo X. Como a árvore da sabedoria se cobre de folhas pela circunspecção."
           }
         },
         {
           "id": "c035",
           "title": {
-            "la": "Caput XI Quomodo floreat arbor sapientiae per disciplinam."
+            "la": "Caput XI Quomodo floreat arbor sapientiae per disciplinam.",
+            "pt-BR": "Capítulo XI. Como floresce a árvore da sabedoria pela disciplina."
           }
         },
         {
           "id": "c036",
           "title": {
-            "la": "Caput XII. Quomodo fructificet per virtutem."
+            "la": "Caput XII. Quomodo fructificet per virtutem.",
+            "pt-BR": "Capítulo XII. Como frutifica pela virtude."
           }
         },
         {
           "id": "c037",
           "title": {
-            "la": "Caput XIII. Quomodo per patientiam, et perseverantiam maturescat."
+            "la": "Caput XIII. Quomodo per patientiam, et perseverantiam maturescat.",
+            "pt-BR": "Capítulo XIII. Como amadurece pela paciência e pela perseverança."
           }
         },
         {
           "id": "c038",
           "title": {
-            "la": "Caput XIV. Quomodo per mortem carpatur."
+            "la": "Caput XIV. Quomodo per mortem carpatur.",
+            "pt-BR": "Capítulo XIV. Como é colhida pela morte."
           }
         },
         {
           "id": "c039",
           "title": {
-            "la": "Caput XV. Quomodo per contemplationem cibat"
+            "la": "Caput XV. Quomodo per contemplationem cibat",
+            "pt-BR": "Capítulo XV. Como alimenta pela contemplação."
           }
         }
       ]
@@ -299,61 +347,71 @@
     {
       "id": "g04",
       "title": {
-        "la": "Liber quartus"
+        "la": "Liber quartus",
+        "pt-BR": "Livro quarto"
       },
       "children": [
         {
           "id": "c040",
           "title": {
-            "la": "Caput primum. Ubi et ex quo aedificata domus Dei."
+            "la": "Caput primum. Ubi et ex quo aedificata domus Dei.",
+            "pt-BR": "Capítulo primeiro. Onde e de que é edificada a casa de Deus."
           }
         },
         {
           "id": "c041",
           "title": {
-            "la": "Caput II. De ordine et dispositione cogitationum nostrarum, quae finitae non sunt, ut ex eis construatur domus Dei."
+            "la": "Caput II. De ordine et dispositione cogitationum nostrarum, quae finitae non sunt, ut ex eis construatur domus Dei.",
+            "pt-BR": "Capítulo II. Da ordem e disposição dos nossos pensamentos, que não são finitos, para que deles se construa a casa de Deus."
           }
         },
         {
           "id": "c042",
           "title": {
-            "la": "Caput III. De duobus operibus Dei, id est conditionis et restaurationis, in quibus exercendus est animus, ne a mundo distrahatur."
+            "la": "Caput III. De duobus operibus Dei, id est conditionis et restaurationis, in quibus exercendus est animus, ne a mundo distrahatur.",
+            "pt-BR": "Capítulo III. Das duas obras de Deus, isto é, a da fundação e a da restauração, nas quais o ânimo deve exercitar-se para não ser distraído pelo mundo."
           }
         },
         {
           "id": "c043",
           "title": {
-            "la": "Caput IV. Quare in abdito, et obscure locutus sit Deus."
+            "la": "Caput IV. Quare in abdito, et obscure locutus sit Deus.",
+            "pt-BR": "Capítulo IV. Por que Deus falou em segredo e obscuramente."
           }
         },
         {
           "id": "c044",
           "title": {
-            "la": "Caput V. Quare cum paucis, et raro loquatur, et locutus sit Deus."
+            "la": "Caput V. Quare cum paucis, et raro loquatur, et locutus sit Deus.",
+            "pt-BR": "Capítulo V. Por que Deus fala, e falou, com poucos e raramente."
           }
         },
         {
           "id": "c045",
           "title": {
-            "la": "Caput VI. Quod aliter pensant electi opera Dei, et aliter reprobi."
+            "la": "Caput VI. Quod aliter pensant electi opera Dei, et aliter reprobi.",
+            "pt-BR": "Capítulo VI. Que os eleitos ponderam as obras de Deus de um modo, e os réprobos de outro."
           }
         },
         {
           "id": "c046",
           "title": {
-            "la": "Caput VII. Duos esse mundos visibilem, et invisibilem."
+            "la": "Caput VII. Duos esse mundos visibilem, et invisibilem.",
+            "pt-BR": "Capítulo VII. Que há dois mundos, o visível e o invisível."
           }
         },
         {
           "id": "c047",
           "title": {
-            "la": "Caput VIII. De tribus speciebus hominum respectu arcae."
+            "la": "Caput VIII. De tribus speciebus hominum respectu arcae.",
+            "pt-BR": "Capítulo VIII. Das três espécies de homens em relação à arca."
           }
         },
         {
           "id": "c048",
           "title": {
-            "la": "Caput IX. Quae sunt opera restaurationis humanae."
+            "la": "Caput IX. Quae sunt opera restaurationis humanae.",
+            "pt-BR": "Capítulo IX. Quais são as obras da restauração humana."
           }
         }
       ]
