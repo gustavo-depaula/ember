@@ -31,7 +31,9 @@ waitForQuota() {
     checkDeadline
     claudeOpen && return
     log "quota: session ${s:-?}% week ${w:-?}%, waiting"
-    sleep 600
+    # Short: the caller holds a claude slot, so every minute slept past the
+    # session's reset keeps all three slots idle (20 minutes on Nov 29).
+    sleep 120
   done
 }
 
