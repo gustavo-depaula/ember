@@ -1,0 +1,5 @@
+# Sétima carta
+
+*À Reverenda Madre*
+
+Minha Reverenda e Muito Honrada Madre, — As minhas orações, por pouco que valham, não lhe faltarão; prometi-o e cumprirei a minha palavra. Como poderíamos ser felizes se ao menos encontrássemos o Tesouro de que nos fala o Evangelho: tudo o mais nos pareceria nada! Como é infinito! Quanto mais se trabalha e se procura nele, maiores são as riquezas que se encontram. Trabalhemos, pois, sem cessar nesta procura e não nos cansemos nem desistamos até o termos encontrado. [Seguem-se alguns assuntos particulares, depois dos quais o autor prossegue], Não sei o que será de mim: parece-me que a paz da alma e o repouso do espírito descem sobre mim, mesmo durante o sono. Estar sem o sentimento desta paz seria de fato uma aflição; mas, com esta calma na alma, consolar-me-ia até no purgatório. Não sei o que Deus pretende fazer comigo, nem para que me guarda; estou numa calma tão grande que nada temo. Que posso temer quando estou com Ele? E com Ele, na Sua Presença, mantenho-me o mais que posso. Que todas as coisas O louvem. Amém. — Seu, etc.

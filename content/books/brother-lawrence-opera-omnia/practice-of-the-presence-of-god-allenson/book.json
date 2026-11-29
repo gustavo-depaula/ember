@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "The four Conversations that Abbé de Beaufort took down from Brother Lawrence in 1666-1667 and his sixteen Letters, in the English of the new and revised Allenson edition of 1906, which compared the older translation with the French of 1692, put the letters in chronological order and added a letter (the seventh) and part of the original preface. The letters are therefore numbered differently from the French; the French book of the same work has the Maxims, the Éloge and the Mœurs besides. This edition does not carry Brother Lawrence’s Spiritual Maxims, which are in the separate Allenson book of 1907.",
-    "pt-BR": "As quatro Conversas que o abade de Beaufort recolheu do irmão Lourenço em 1666-1667 e as suas dezesseis Cartas, no inglês da edição nova e revista de Allenson (1906), que cotejou a tradução antiga com o francês de 1692, pôs as cartas em ordem cronológica e acrescentou uma carta (a sétima) e parte do prefácio original. A numeração das cartas difere, portanto, da do francês."
+    "pt-BR": "As quatro Conversas que o abade de Beaufort recolheu do irmão Lourenço em 1666-1667 e as suas dezesseis Cartas, no inglês da edição nova e revista de Allenson (1906), que cotejou a tradução antiga com o francês de 1692, pôs as cartas em ordem cronológica e acrescentou uma carta (a sétima) e parte do prefácio original. A numeração das cartas difere, portanto, da do francês; o livro francês da mesma obra traz ainda as Máximas, o Éloge e as Mœurs. Esta edição não inclui as Máximas espirituais do irmão Lourenço, que estão no livro separado de Allenson de 1907."
   },
   "composed": "1666-1691",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "brother-lawrence/pratique-de-la-presence-de-dieu",
   "editions": {
     "en-US": {
       "translator": "Anonymous (revised by H. G.), H. R. Allenson",
       "year": 1906
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,43 +44,50 @@
     {
       "id": "preface",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "preface-1692",
       "title": {
-        "en-US": "From the Preface to the Original Edition (1692)"
+        "en-US": "From the Preface to the Original Edition (1692)",
+        "pt-BR": "Do prefácio da edição original (1692)"
       }
     },
     {
       "id": "conversations",
       "title": {
-        "en-US": "Conversations"
+        "en-US": "Conversations",
+        "pt-BR": "Conversas"
       },
       "children": [
         {
           "id": "conversation-01",
           "title": {
-            "en-US": "First Conversation"
+            "en-US": "First Conversation",
+            "pt-BR": "Primeira conversa"
           }
         },
         {
           "id": "conversation-02",
           "title": {
-            "en-US": "Second Conversation"
+            "en-US": "Second Conversation",
+            "pt-BR": "Segunda conversa"
           }
         },
         {
           "id": "conversation-03",
           "title": {
-            "en-US": "Third Conversation"
+            "en-US": "Third Conversation",
+            "pt-BR": "Terceira conversa"
           }
         },
         {
           "id": "conversation-04",
           "title": {
-            "en-US": "Fourth Conversation"
+            "en-US": "Fourth Conversation",
+            "pt-BR": "Quarta conversa"
           }
         }
       ]
@@ -82,103 +95,120 @@
     {
       "id": "letters",
       "title": {
-        "en-US": "Letters"
+        "en-US": "Letters",
+        "pt-BR": "Cartas"
       },
       "children": [
         {
           "id": "letter-01",
           "title": {
-            "en-US": "First Letter"
+            "en-US": "First Letter",
+            "pt-BR": "Primeira carta"
           }
         },
         {
           "id": "letter-02",
           "title": {
-            "en-US": "Second Letter"
+            "en-US": "Second Letter",
+            "pt-BR": "Segunda carta"
           }
         },
         {
           "id": "letter-03",
           "title": {
-            "en-US": "Third Letter"
+            "en-US": "Third Letter",
+            "pt-BR": "Terceira carta"
           }
         },
         {
           "id": "letter-04",
           "title": {
-            "en-US": "Fourth Letter"
+            "en-US": "Fourth Letter",
+            "pt-BR": "Quarta carta"
           }
         },
         {
           "id": "letter-05",
           "title": {
-            "en-US": "Fifth Letter"
+            "en-US": "Fifth Letter",
+            "pt-BR": "Quinta carta"
           }
         },
         {
           "id": "letter-06",
           "title": {
-            "en-US": "Sixth Letter"
+            "en-US": "Sixth Letter",
+            "pt-BR": "Sexta carta"
           }
         },
         {
           "id": "letter-07",
           "title": {
-            "en-US": "Seventh Letter"
+            "en-US": "Seventh Letter",
+            "pt-BR": "Sétima carta"
           }
         },
         {
           "id": "letter-08",
           "title": {
-            "en-US": "Eighth Letter"
+            "en-US": "Eighth Letter",
+            "pt-BR": "Oitava carta"
           }
         },
         {
           "id": "letter-09",
           "title": {
-            "en-US": "Ninth Letter"
+            "en-US": "Ninth Letter",
+            "pt-BR": "Nona carta"
           }
         },
         {
           "id": "letter-10",
           "title": {
-            "en-US": "Tenth Letter"
+            "en-US": "Tenth Letter",
+            "pt-BR": "Décima carta"
           }
         },
         {
           "id": "letter-11",
           "title": {
-            "en-US": "Eleventh Letter"
+            "en-US": "Eleventh Letter",
+            "pt-BR": "Décima primeira carta"
           }
         },
         {
           "id": "letter-12",
           "title": {
-            "en-US": "Twelfth Letter"
+            "en-US": "Twelfth Letter",
+            "pt-BR": "Décima segunda carta"
           }
         },
         {
           "id": "letter-13",
           "title": {
-            "en-US": "Thirteenth Letter"
+            "en-US": "Thirteenth Letter",
+            "pt-BR": "Décima terceira carta"
           }
         },
         {
           "id": "letter-14",
           "title": {
-            "en-US": "Fourteenth Letter"
+            "en-US": "Fourteenth Letter",
+            "pt-BR": "Décima quarta carta"
           }
         },
         {
           "id": "letter-15",
           "title": {
-            "en-US": "Fifteenth Letter"
+            "en-US": "Fifteenth Letter",
+            "pt-BR": "Décima quinta carta"
           }
         },
         {
           "id": "letter-16",
           "title": {
-            "en-US": "Sixteenth Letter"
+            "en-US": "Sixteenth Letter",
+            "pt-BR": "Décima sexta carta"
           }
         }
       ]
