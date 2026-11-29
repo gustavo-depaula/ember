@@ -16,13 +16,19 @@
   },
   "composed": "1578–1591",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "john-of-the-cross/avisos",
   "editions": {
     "en-US": {
       "translator": "David Lewis (prose), with Benedict Zimmerman",
       "year": 1919
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,181 +45,211 @@
     {
       "id": "m01",
       "title": {
-        "en-US": "Prologue"
+        "en-US": "Prologue",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "m02",
       "title": {
-        "en-US": "Imitation of Christ"
+        "en-US": "Imitation of Christ",
+        "pt-BR": "Imitação de Cristo"
       }
     },
     {
       "id": "m03",
       "title": {
-        "en-US": "The Theological Virtues"
+        "en-US": "The Theological Virtues",
+        "pt-BR": "As virtudes teologais"
       }
     },
     {
       "id": "m04",
       "title": {
-        "en-US": "Faith"
+        "en-US": "Faith",
+        "pt-BR": "Fé"
       }
     },
     {
       "id": "m05",
       "title": {
-        "en-US": "Hope"
+        "en-US": "Hope",
+        "pt-BR": "Esperança"
       }
     },
     {
       "id": "m06",
       "title": {
-        "en-US": "Fear of God"
+        "en-US": "Fear of God",
+        "pt-BR": "Temor de Deus"
       }
     },
     {
       "id": "m07",
       "title": {
-        "en-US": "Charity"
+        "en-US": "Charity",
+        "pt-BR": "Caridade"
       }
     },
     {
       "id": "m08",
       "title": {
-        "en-US": "Peace"
+        "en-US": "Peace",
+        "pt-BR": "Paz"
       }
     },
     {
       "id": "m09",
       "title": {
-        "en-US": "Love of Our Neighbour"
+        "en-US": "Love of Our Neighbour",
+        "pt-BR": "Amor do próximo"
       }
     },
     {
       "id": "m10",
       "title": {
-        "en-US": "Disorderly Appetites"
+        "en-US": "Disorderly Appetites",
+        "pt-BR": "Apetites desordenados"
       }
     },
     {
       "id": "m11",
       "title": {
-        "en-US": "Prudence"
+        "en-US": "Prudence",
+        "pt-BR": "Prudência"
       }
     },
     {
       "id": "m12",
       "title": {
-        "en-US": "The Angels"
+        "en-US": "The Angels",
+        "pt-BR": "Os anjos"
       }
     },
     {
       "id": "m13",
       "title": {
-        "en-US": "A Spiritual Director"
+        "en-US": "A Spiritual Director",
+        "pt-BR": "O diretor espiritual"
       }
     },
     {
       "id": "m14",
       "title": {
-        "en-US": "Religion, Prayer"
+        "en-US": "Religion, Prayer",
+        "pt-BR": "Religião, oração"
       }
     },
     {
       "id": "m15",
       "title": {
-        "en-US": "Necessity of Prayer"
+        "en-US": "Necessity of Prayer",
+        "pt-BR": "Necessidade da oração"
       }
     },
     {
       "id": "m16",
       "title": {
-        "en-US": "Fruits of Prayer"
+        "en-US": "Fruits of Prayer",
+        "pt-BR": "Frutos da oração"
       }
     },
     {
       "id": "m17",
       "title": {
-        "en-US": "The Properties of Prayer"
+        "en-US": "The Properties of Prayer",
+        "pt-BR": "As propriedades da oração"
       }
     },
     {
       "id": "m18",
       "title": {
-        "en-US": "Motives for Prayer"
+        "en-US": "Motives for Prayer",
+        "pt-BR": "Motivos para a oração"
       }
     },
     {
       "id": "m19",
       "title": {
-        "en-US": "Place for Prayer"
+        "en-US": "Place for Prayer",
+        "pt-BR": "Lugar da oração"
       }
     },
     {
       "id": "m20",
       "title": {
-        "en-US": "Hindrances to Prayer"
+        "en-US": "Hindrances to Prayer",
+        "pt-BR": "Obstáculos à oração"
       }
     },
     {
       "id": "m21",
       "title": {
-        "en-US": "Obedience"
+        "en-US": "Obedience",
+        "pt-BR": "Obediência"
       }
     },
     {
       "id": "m22",
       "title": {
-        "en-US": "Fortitude, Patience"
+        "en-US": "Fortitude, Patience",
+        "pt-BR": "Fortaleza, paciência"
       }
     },
     {
       "id": "m23",
       "title": {
-        "en-US": "Modesty"
+        "en-US": "Modesty",
+        "pt-BR": "Modéstia"
       }
     },
     {
       "id": "m24",
       "title": {
-        "en-US": "Silence"
+        "en-US": "Silence",
+        "pt-BR": "Silêncio"
       }
     },
     {
       "id": "m25",
       "title": {
-        "en-US": "Humility"
+        "en-US": "Humility",
+        "pt-BR": "Humildade"
       }
     },
     {
       "id": "m26",
       "title": {
-        "en-US": "Vanity"
+        "en-US": "Vanity",
+        "pt-BR": "Vaidade"
       }
     },
     {
       "id": "m27",
       "title": {
-        "en-US": "Voluntary Poverty"
+        "en-US": "Voluntary Poverty",
+        "pt-BR": "Pobreza voluntária"
       }
     },
     {
       "id": "m28",
       "title": {
-        "en-US": "Avarice"
+        "en-US": "Avarice",
+        "pt-BR": "Avareza"
       }
     },
     {
       "id": "m29",
       "title": {
-        "en-US": "Poverty of Spirit"
+        "en-US": "Poverty of Spirit",
+        "pt-BR": "Pobreza de espírito"
       }
     },
     {
       "id": "m30",
       "title": {
-        "en-US": "Prayer of the Enamoured Soul"
+        "en-US": "Prayer of the Enamoured Soul",
+        "pt-BR": "Oração da alma enamorada"
       }
     }
   ]
