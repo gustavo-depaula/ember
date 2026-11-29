@@ -3,7 +3,7 @@
   "cover": "classic",
   "name": {
     "en-US": "Vexilla Regis: A Book of Devotions and Intercessions",
-    "pt-BR": "Vexilla Regis: Livro de Devoções e Intercesões"
+    "pt-BR": "Vexilla Regis: Livro de Devoções e Intercessões"
   },
   "author": {
     "en-US": "Mgr. Robert Hugh Benson",
@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "Benson's war-time prayer book (1914-15), a compilation of intercessions: forms of prayer for every day of the week (for a just issue, the dead, the dying and wounded, prisoners, the destitute, sinners and enemies, and Our Lady's patronage over the realm), and general and particular devotions.",
-    "pt-BR": "O livro de orações de Benson do tempo da guerra (1914-15), uma compilação de intercesões: fórmulas de oração para cada dia da semana (por um desfecho justo, pelos mortos, pelos moribundos e feridos, por prisioneiros, desamparados, pecadores e inimigos, e pelo patrocínio de Nossa Senhora sobre o reino) e devoções gerais e particulares."
+    "pt-BR": "O livro de orações de Benson do tempo da guerra (1914-15), uma compilação de intercessões: fórmulas de oração para cada dia da semana (por um desfecho justo, pelos mortos, pelos moribundos e feridos, por prisioneiros, desamparados, pecadores e inimigos, e pelo patrocínio de Nossa Senhora sobre o reino) e devoções gerais e particulares."
   },
   "composed": 1914,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "benson/vexilla-regis",
   "editions": {
     "en-US": {
       "editor": "Robert Hugh Benson (London: Longmans, Green, 1914)",
       "year": 1914
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,55 +44,64 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "part-1",
       "title": {
-        "en-US": "Part I: Forms of Prayer for Every Day of the Week"
+        "en-US": "Part I: Forms of Prayer for Every Day of the Week",
+        "pt-BR": "Parte I: Fórmulas de oração para cada dia da semana"
       },
       "children": [
         {
           "id": "chapter-02",
           "title": {
-            "en-US": "Sunday: For a Happy and Just Issue"
+            "en-US": "Sunday: For a Happy and Just Issue",
+            "pt-BR": "Domingo: Por um desfecho feliz e justo"
           }
         },
         {
           "id": "chapter-03",
           "title": {
-            "en-US": "Monday: For the Dead"
+            "en-US": "Monday: For the Dead",
+            "pt-BR": "Segunda-feira: Pelos mortos"
           }
         },
         {
           "id": "chapter-04",
           "title": {
-            "en-US": "Tuesday: For the Dying and Wounded, and Those Who Tend Them"
+            "en-US": "Tuesday: For the Dying and Wounded, and Those Who Tend Them",
+            "pt-BR": "Terça-feira: Pelos moribundos e feridos, e por aqueles que deles cuidam"
           }
         },
         {
           "id": "chapter-05",
           "title": {
-            "en-US": "Wednesday: For Prisoners, the Timid and Anxious"
+            "en-US": "Wednesday: For Prisoners, the Timid and Anxious",
+            "pt-BR": "Quarta-feira: Pelos prisioneiros, os temerosos e os ansiosos"
           }
         },
         {
           "id": "chapter-06",
           "title": {
-            "en-US": "Thursday: For Widows, Orphans, the Hungry and Homeless"
+            "en-US": "Thursday: For Widows, Orphans, the Hungry and Homeless",
+            "pt-BR": "Quinta-feira: Pelas viúvas, pelos órfãos, pelos famintos e pelos sem-teto"
           }
         },
         {
           "id": "chapter-07",
           "title": {
-            "en-US": "Friday: For Sinners, and for Our Enemies"
+            "en-US": "Friday: For Sinners, and for Our Enemies",
+            "pt-BR": "Sexta-feira: Pelos pecadores e pelos nossos inimigos"
           }
         },
         {
           "id": "chapter-08",
           "title": {
-            "en-US": "Saturday: For Our Lady’s Patronage on Behalf of Our King and Realm"
+            "en-US": "Saturday: For Our Lady’s Patronage on Behalf of Our King and Realm",
+            "pt-BR": "Sábado: Pelo patrocínio de Nossa Senhora em favor do nosso Rei e do nosso reino"
           }
         }
       ]
@@ -94,13 +109,15 @@
     {
       "id": "part-2",
       "title": {
-        "en-US": "Part II: Devotions, General and Particular"
+        "en-US": "Part II: Devotions, General and Particular",
+        "pt-BR": "Parte II: Devoções gerais e particulares"
       },
       "children": [
         {
           "id": "chapter-09",
           "title": {
-            "en-US": "Devotions, General and Particular"
+            "en-US": "Devotions, General and Particular",
+            "pt-BR": "Devoções gerais e particulares"
           }
         }
       ]
