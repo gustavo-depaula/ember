@@ -19,12 +19,18 @@
   },
   "composed": "1283-1315",
   "languages": [
-    "it"
+    "it",
+    "pt-BR"
   ],
   "work": "dante/rime",
   "editions": {
     "it": {
       "editor": "transcription on it.wikisource (edition not stated)"
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "it",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,235 +47,274 @@
     {
       "id": "sezione-1",
       "title": {
-        "it": "Rime della Vita Nuova"
+        "it": "Rime della Vita Nuova",
+        "pt-BR": "Rimas da Vida Nova"
       },
       "children": [
         {
           "id": "rime-001",
           "title": {
-            "it": "1. A ciascun’alma presa e gentil core"
+            "it": "1. A ciascun’alma presa e gentil core",
+            "pt-BR": "1. A cada alma cativa e coração gentil"
           }
         },
         {
           "id": "rime-002",
           "title": {
-            "it": "2. Vedeste, al mio parere, onne valore"
+            "it": "2. Vedeste, al mio parere, onne valore",
+            "pt-BR": "2. Vistes, a meu parecer, todo valor"
           }
         },
         {
           "id": "rime-003",
           "title": {
-            "it": "3. Naturalmente chere ogni amadore"
+            "it": "3. Naturalmente chere ogni amadore",
+            "pt-BR": "3. Naturalmente quer todo amador"
           }
         },
         {
           "id": "rime-004",
           "title": {
-            "it": "4. Di ciò che stato sei dimandatore"
+            "it": "4. Di ciò che stato sei dimandatore",
+            "pt-BR": "4. Daquilo que foste perguntador"
           }
         },
         {
           "id": "rime-005",
           "title": {
-            "it": "5. O voi che per la via d’Amor passate"
+            "it": "5. O voi che per la via d’Amor passate",
+            "pt-BR": "5. Ó vós que pela via do Amor passais"
           }
         },
         {
           "id": "rime-006",
           "title": {
-            "it": "6. Piangete, amanti, poi che piange Amore"
+            "it": "6. Piangete, amanti, poi che piange Amore",
+            "pt-BR": "6. Chorai, amantes, pois que chora Amor"
           }
         },
         {
           "id": "rime-007",
           "title": {
-            "it": "7. Morte villana, di pietà nemica"
+            "it": "7. Morte villana, di pietà nemica",
+            "pt-BR": "7. Morte vilã, de piedade inimiga"
           }
         },
         {
           "id": "rime-008",
           "title": {
-            "it": "8. Cavalcando l’altr’ier per un cammin"
+            "it": "8. Cavalcando l’altr’ier per un cammin",
+            "pt-BR": "8. Cavalgando anteontem por um caminho"
           }
         },
         {
           "id": "rime-009",
           "title": {
-            "it": "9. Ballata i’ voi che tu ritrovi Amore"
+            "it": "9. Ballata i’ voi che tu ritrovi Amore",
+            "pt-BR": "9. Balada, quero que tu encontres Amor"
           }
         },
         {
           "id": "rime-010",
           "title": {
-            "it": "10. Tutti li miei penser parlan d’Amore"
+            "it": "10. Tutti li miei penser parlan d’Amore",
+            "pt-BR": "10. Todos os meus pensamentos falam de Amor"
           }
         },
         {
           "id": "rime-011",
           "title": {
-            "it": "11. Con l’altre donne mia vista gabbate"
+            "it": "11. Con l’altre donne mia vista gabbate",
+            "pt-BR": "11. Com as outras damas zombais do meu semblante"
           }
         },
         {
           "id": "rime-012",
           "title": {
-            "it": "12. Ciò che m’incontra, ne la mente more"
+            "it": "12. Ciò che m’incontra, ne la mente more",
+            "pt-BR": "12. O que me acontece, na mente morre"
           }
         },
         {
           "id": "rime-013",
           "title": {
-            "it": "13. Spesse fiate vegnomi a la mente"
+            "it": "13. Spesse fiate vegnomi a la mente",
+            "pt-BR": "13. Muitas vezes me vêm à mente"
           }
         },
         {
           "id": "rime-014",
           "title": {
-            "it": "14. Donne ch’avete intelletto d’amore"
+            "it": "14. Donne ch’avete intelletto d’amore",
+            "pt-BR": "14. Damas que tendes intelecto de amor"
           }
         },
         {
           "id": "rime-015",
           "title": {
-            "it": "15. Ben aggia l’amoroso e dolce core"
+            "it": "15. Ben aggia l’amoroso e dolce core",
+            "pt-BR": "15. Bem haja o amoroso e doce coração"
           }
         },
         {
           "id": "rime-016",
           "title": {
-            "it": "16. Amore e ’l cor gentil sono una cosa"
+            "it": "16. Amore e ’l cor gentil sono una cosa",
+            "pt-BR": "16. Amor e o coração gentil são uma coisa só"
           }
         },
         {
           "id": "rime-017",
           "title": {
-            "it": "17. Ne li occhi porta la mia donna Amore"
+            "it": "17. Ne li occhi porta la mia donna Amore",
+            "pt-BR": "17. Nos olhos traz minha dama Amor"
           }
         },
         {
           "id": "rime-018",
           "title": {
-            "it": "18. Voi che portate la sembianza umile"
+            "it": "18. Voi che portate la sembianza umile",
+            "pt-BR": "18. Vós que trazeis o semblante humilde"
           }
         },
         {
           "id": "rime-019",
           "title": {
-            "it": "19. Se’ tu colui c’hai trattato sovente"
+            "it": "19. Se’ tu colui c’hai trattato sovente",
+            "pt-BR": "19. És tu aquele que tratou amiúde"
           }
         },
         {
           "id": "rime-020",
           "title": {
-            "it": "20. Donna pietosa e di novella etate"
+            "it": "20. Donna pietosa e di novella etate",
+            "pt-BR": "20. Dama compassiva e de nova idade"
           }
         },
         {
           "id": "rime-021",
           "title": {
-            "it": "21. Io mi senti’ svegliar dentro a lo core"
+            "it": "21. Io mi senti’ svegliar dentro a lo core",
+            "pt-BR": "21. Eu me senti despertar dentro do coração"
           }
         },
         {
           "id": "rime-022",
           "title": {
-            "it": "22. Tanto gentile e tanto onesta pare"
+            "it": "22. Tanto gentile e tanto onesta pare",
+            "pt-BR": "22. Tão gentil e tão honesta parece"
           }
         },
         {
           "id": "rime-023",
           "title": {
-            "it": "23. Vede perfettamente onne salute"
+            "it": "23. Vede perfettamente onne salute",
+            "pt-BR": "23. Vê perfeitamente toda salvação"
           }
         },
         {
           "id": "rime-024",
           "title": {
-            "it": "24. Sì lungiamente m’ha tenuto Amore"
+            "it": "24. Sì lungiamente m’ha tenuto Amore",
+            "pt-BR": "24. Tão longamente me teve Amor"
           }
         },
         {
           "id": "rime-025",
           "title": {
-            "it": "25. Li occhi dolenti per pietà del core"
+            "it": "25. Li occhi dolenti per pietà del core",
+            "pt-BR": "25. Os olhos doloridos por piedade do coração"
           }
         },
         {
           "id": "rime-026",
           "title": {
-            "it": "26. Venite a intender li sospiri miei"
+            "it": "26. Venite a intender li sospiri miei",
+            "pt-BR": "26. Vinde entender os meus suspiros"
           }
         },
         {
           "id": "rime-027",
           "title": {
-            "it": "27. Quantunque volte, lasso!, mi rimembra"
+            "it": "27. Quantunque volte, lasso!, mi rimembra",
+            "pt-BR": "27. Todas as vezes, ai de mim!, que me lembra"
           }
         },
         {
           "id": "rime-028",
           "title": {
-            "it": "28. Avvegna ched el m’aggia più per tempo"
+            "it": "28. Avvegna ched el m’aggia più per tempo",
+            "pt-BR": "28. Ainda que me tenham mais cedo"
           }
         },
         {
           "id": "rime-029",
           "title": {
-            "it": "29. I’ vegno il giorno a te infinite volte"
+            "it": "29. I’ vegno il giorno a te infinite volte",
+            "pt-BR": "29. Eu venho a ti cada dia infinitas vezes"
           }
         },
         {
           "id": "rime-030",
           "title": {
-            "it": "30. Era venuta ne la mente mia"
+            "it": "30. Era venuta ne la mente mia",
+            "pt-BR": "30. Viera à minha mente"
           }
         },
         {
           "id": "rime-031",
           "title": {
-            "it": "31. Videro li occhi miei quanta pietate"
+            "it": "31. Videro li occhi miei quanta pietate",
+            "pt-BR": "31. Viram os meus olhos quanta piedade"
           }
         },
         {
           "id": "rime-032",
           "title": {
-            "it": "32. Color d’amore e di pietà sembianti"
+            "it": "32. Color d’amore e di pietà sembianti",
+            "pt-BR": "32. Cor de amor e semblantes de piedade"
           }
         },
         {
           "id": "rime-033",
           "title": {
-            "it": "33. \"L’amaro lagrimar che voi faceste"
+            "it": "33. \"L’amaro lagrimar che voi faceste",
+            "pt-BR": "33. “O amargo lacrimejar que vós fizestes"
           }
         },
         {
           "id": "rime-034",
           "title": {
-            "it": "34. Gentil pensero che parla di vui"
+            "it": "34. Gentil pensero che parla di vui",
+            "pt-BR": "34. Gentil pensamento que fala de vós"
           }
         },
         {
           "id": "rime-035",
           "title": {
-            "it": "35. Lasso! per forza di molti sospiri"
+            "it": "35. Lasso! per forza di molti sospiri",
+            "pt-BR": "35. Ai de mim! pela força de muitos suspiros"
           }
         },
         {
           "id": "rime-036",
           "title": {
-            "it": "36. Deh peregrini che pensosi andate"
+            "it": "36. Deh peregrini che pensosi andate",
+            "pt-BR": "36. Ah, peregrinos que pensativos ides"
           }
         },
         {
           "id": "rime-037",
           "title": {
-            "it": "37. Oltre la spera che più larga gira"
+            "it": "37. Oltre la spera che più larga gira",
+            "pt-BR": "37. Além da esfera que mais larga gira"
           }
         },
         {
           "id": "rime-038",
           "title": {
-            "it": "38. Dante Allaghier, Cecco, ’l tu’ servo e amico"
+            "it": "38. Dante Allaghier, Cecco, ’l tu’ servo e amico",
+            "pt-BR": "38. Dante Allaghier, Cecco, teu servo e amigo"
           }
         }
       ]
@@ -277,211 +322,246 @@
     {
       "id": "sezione-2",
       "title": {
-        "it": "Altre rime del tempo della Vita Nuova"
+        "it": "Altre rime del tempo della Vita Nuova",
+        "pt-BR": "Outras rimas do tempo da Vida Nova"
       },
       "children": [
         {
           "id": "rime-039",
           "title": {
-            "it": "39. Provedi, saggio, ad esta visione"
+            "it": "39. Provedi, saggio, ad esta visione",
+            "pt-BR": "39. Atenta, sábio, nesta visão"
           }
         },
         {
           "id": "rime-040",
           "title": {
-            "it": "40. Savete giudicar vostra ragione"
+            "it": "40. Savete giudicar vostra ragione",
+            "pt-BR": "40. Sabeis julgar a vossa questão"
           }
         },
         {
           "id": "rime-041",
           "title": {
-            "it": "41. Per pruova di saper com vale o quanto"
+            "it": "41. Per pruova di saper com vale o quanto",
+            "pt-BR": "41. Para provar e saber como vale ou quanto"
           }
         },
         {
           "id": "rime-042",
           "title": {
-            "it": "42. Qual che voi siate, amico, vostro manto"
+            "it": "42. Qual che voi siate, amico, vostro manto",
+            "pt-BR": "42. Quem quer que sejais, amigo, vosso manto"
           }
         },
         {
           "id": "rime-043",
           "title": {
-            "it": "43. Lo vostro fermo dir fino ed orrato"
+            "it": "43. Lo vostro fermo dir fino ed orrato",
+            "pt-BR": "43. O vosso firme dizer, fino e honrado"
           }
         },
         {
           "id": "rime-044",
           "title": {
-            "it": "44. Non canoscendo, amico, vostro nomo"
+            "it": "44. Non canoscendo, amico, vostro nomo",
+            "pt-BR": "44. Não conhecendo, amigo, o vosso nome"
           }
         },
         {
           "id": "rime-045",
           "title": {
-            "it": "45. Lasso! lo dol che più mi dole e serra"
+            "it": "45. Lasso! lo dol che più mi dole e serra",
+            "pt-BR": "45. Ai de mim! a dor que mais me dói e aperta"
           }
         },
         {
           "id": "rime-046",
           "title": {
-            "it": "46. Amor mi fa sì fedelmente amare"
+            "it": "46. Amor mi fa sì fedelmente amare",
+            "pt-BR": "46. Amor me faz tão fielmente amar"
           }
         },
         {
           "id": "rime-047",
           "title": {
-            "it": "47. Savere e cortesia, ingegno ed arte"
+            "it": "47. Savere e cortesia, ingegno ed arte",
+            "pt-BR": "47. Saber e cortesia, engenho e arte"
           }
         },
         {
           "id": "rime-048",
           "title": {
-            "it": "48. Se Lippo amico se’ tu che mi leggi"
+            "it": "48. Se Lippo amico se’ tu che mi leggi",
+            "pt-BR": "48. Se és tu Lippo, amigo, quem me lê"
           }
         },
         {
           "id": "rime-049",
           "title": {
-            "it": "49. Lo meo servente core"
+            "it": "49. Lo meo servente core",
+            "pt-BR": "49. O meu coração servidor"
           }
         },
         {
           "id": "rime-050",
           "title": {
-            "it": "50. La dispietata mente, che pur mira"
+            "it": "50. La dispietata mente, che pur mira",
+            "pt-BR": "50. A mente impiedosa, que sempre olha"
           }
         },
         {
           "id": "rime-051",
           "title": {
-            "it": "51. Non mi poriano già mai fare ammenda"
+            "it": "51. Non mi poriano già mai fare ammenda",
+            "pt-BR": "51. Não me poderiam jamais fazer reparação"
           }
         },
         {
           "id": "rime-052",
           "title": {
-            "it": "52. Guido, i’ vorrei che tu e Lapo ed io"
+            "it": "52. Guido, i’ vorrei che tu e Lapo ed io",
+            "pt-BR": "52. Guido, eu quereria que tu e Lapo e eu"
           }
         },
         {
           "id": "rime-053",
           "title": {
-            "it": "53. S’io fosse quelli che d’amor fu degno"
+            "it": "53. S’io fosse quelli che d’amor fu degno",
+            "pt-BR": "53. Se eu fosse aquele que de amor foi digno"
           }
         },
         {
           "id": "rime-054",
           "title": {
-            "it": "54. Se vedi Amore, assai ti priego, Dante"
+            "it": "54. Se vedi Amore, assai ti priego, Dante",
+            "pt-BR": "54. Se vires Amor, muito te rogo, Dante"
           }
         },
         {
           "id": "rime-055",
           "title": {
-            "it": "55. Dante, un sospiro messaggier del core"
+            "it": "55. Dante, un sospiro messaggier del core",
+            "pt-BR": "55. Dante, um suspiro mensageiro do coração"
           }
         },
         {
           "id": "rime-056",
           "title": {
-            "it": "56. Per una ghirlandetta"
+            "it": "56. Per una ghirlandetta",
+            "pt-BR": "56. Por uma grinaldazinha"
           }
         },
         {
           "id": "rime-057",
           "title": {
-            "it": "57. Madonna, quel signor che voi portate"
+            "it": "57. Madonna, quel signor che voi portate",
+            "pt-BR": "57. Senhora, aquele senhor que vós trazeis"
           }
         },
         {
           "id": "rime-058",
           "title": {
-            "it": "58. Deh, Violetta, che in ombra d’Amore"
+            "it": "58. Deh, Violetta, che in ombra d’Amore",
+            "pt-BR": "58. Ah, Violeta, que à sombra de Amor"
           }
         },
         {
           "id": "rime-059",
           "title": {
-            "it": "59. Volgete li occhi a veder chi mi tira"
+            "it": "59. Volgete li occhi a veder chi mi tira",
+            "pt-BR": "59. Volvei os olhos para ver quem me puxa"
           }
         },
         {
           "id": "rime-060",
           "title": {
-            "it": "60. Deh ragioniamo insieme un poco, Amore"
+            "it": "60. Deh ragioniamo insieme un poco, Amore",
+            "pt-BR": "60. Ah, discorramos juntos um pouco, Amor"
           }
         },
         {
           "id": "rime-061",
           "title": {
-            "it": "61. Sonar bracchetti, e cacciatori aizzare"
+            "it": "61. Sonar bracchetti, e cacciatori aizzare",
+            "pt-BR": "61. Soar os sabujos, e os caçadores açular"
           }
         },
         {
           "id": "rime-062",
           "title": {
-            "it": "62. Com più vi fere Amor co’ suoi vincastri"
+            "it": "62. Com più vi fere Amor co’ suoi vincastri",
+            "pt-BR": "62. Quanto mais vos fere Amor com as suas varas"
           }
         },
         {
           "id": "rime-063",
           "title": {
-            "it": "63. Sonetto, se Meuccio t’è mostrato"
+            "it": "63. Sonetto, se Meuccio t’è mostrato",
+            "pt-BR": "63. Soneto, se Meuccio te for mostrado"
           }
         },
         {
           "id": "rime-064",
           "title": {
-            "it": "64. Poi che traesti infino al ferro l’arco"
+            "it": "64. Poi che traesti infino al ferro l’arco",
+            "pt-BR": "64. Pois que puxaste o arco até o ferro"
           }
         },
         {
           "id": "rime-065",
           "title": {
-            "it": "65. De gli occhi de la mia donna si move"
+            "it": "65. De gli occhi de la mia donna si move",
+            "pt-BR": "65. Dos olhos de minha dama se move"
           }
         },
         {
           "id": "rime-066",
           "title": {
-            "it": "66. Ne le man vostre, gentil donna mia"
+            "it": "66. Ne le man vostre, gentil donna mia",
+            "pt-BR": "66. Nas vossas mãos, gentil dama minha"
           }
         },
         {
           "id": "rime-067",
           "title": {
-            "it": "67. E’ m’incresce di me sì duramente"
+            "it": "67. E’ m’incresce di me sì duramente",
+            "pt-BR": "67. Tenho pena de mim tão duramente"
           }
         },
         {
           "id": "rime-068",
           "title": {
-            "it": "68. Lo doloroso amor che mi conduce"
+            "it": "68. Lo doloroso amor che mi conduce",
+            "pt-BR": "68. O doloroso amor que me conduz"
           }
         },
         {
           "id": "rime-069",
           "title": {
-            "it": "69. Di donne io vidi una gentile schiera"
+            "it": "69. Di donne io vidi una gentile schiera",
+            "pt-BR": "69. De damas eu vi um gentil cortejo"
           }
         },
         {
           "id": "rime-070",
           "title": {
-            "it": "70. Onde venite voi così pensose?"
+            "it": "70. Onde venite voi così pensose?",
+            "pt-BR": "70. De onde vindes vós tão pensativas?"
           }
         },
         {
           "id": "rime-071",
           "title": {
-            "it": "71. - Voi, donne, che pietoso atto mostrate"
+            "it": "71. - Voi, donne, che pietoso atto mostrate",
+            "pt-BR": "71. — Vós, damas, que mostrais compassivo semblante"
           }
         },
         {
           "id": "rime-072",
           "title": {
-            "it": "72. Un dì si venne a me Malinconia"
+            "it": "72. Un dì si venne a me Malinconia",
+            "pt-BR": "72. Um dia veio a mim a Melancolia"
           }
         }
       ]
@@ -489,43 +569,50 @@
     {
       "id": "sezione-3",
       "title": {
-        "it": "Tenzone con Forese Donati"
+        "it": "Tenzone con Forese Donati",
+        "pt-BR": "Tenção com Forese Donati"
       },
       "children": [
         {
           "id": "rime-073",
           "title": {
-            "it": "73. Chi udisse tossir la mal fatata"
+            "it": "73. Chi udisse tossir la mal fatata",
+            "pt-BR": "73. Quem ouvisse tossir a malfadada"
           }
         },
         {
           "id": "rime-074",
           "title": {
-            "it": "74. L’altra notte mi venne una gran tosse"
+            "it": "74. L’altra notte mi venne una gran tosse",
+            "pt-BR": "74. Na outra noite me veio uma grande tosse"
           }
         },
         {
           "id": "rime-075",
           "title": {
-            "it": "75. Ben ti faranno il nodo Salamone"
+            "it": "75. Ben ti faranno il nodo Salamone",
+            "pt-BR": "75. Bem te farão o nó de Salomão"
           }
         },
         {
           "id": "rime-076",
           "title": {
-            "it": "76. Va, rivesti San Gal prima che dichi"
+            "it": "76. Va, rivesti San Gal prima che dichi",
+            "pt-BR": "76. Vai, reveste São Galo antes que fales"
           }
         },
         {
           "id": "rime-077",
           "title": {
-            "it": "77. Bicci novel, figliuol di non so cui"
+            "it": "77. Bicci novel, figliuol di non so cui",
+            "pt-BR": "77. Bicci novo, filho de não sei quem"
           }
         },
         {
           "id": "rime-078",
           "title": {
-            "it": "78. Ben so che fosti figliuol d’Alaghieri"
+            "it": "78. Ben so che fosti figliuol d’Alaghieri",
+            "pt-BR": "78. Bem sei que foste filho de Alaghieri"
           }
         }
       ]
@@ -533,49 +620,57 @@
     {
       "id": "sezione-4",
       "title": {
-        "it": "Rime allegoriche e dottrinali"
+        "it": "Rime allegoriche e dottrinali",
+        "pt-BR": "Rimas alegóricas e doutrinais"
       },
       "children": [
         {
           "id": "rime-079",
           "title": {
-            "it": "79. Voi che ’ntendendo il terzo ciel movete"
+            "it": "79. Voi che ’ntendendo il terzo ciel movete",
+            "pt-BR": "79. Vós que, entendendo, o terceiro céu moveis"
           }
         },
         {
           "id": "rime-080",
           "title": {
-            "it": "80. Voi che savete ragionar d’Amore"
+            "it": "80. Voi che savete ragionar d’Amore",
+            "pt-BR": "80. Vós que sabeis discorrer de Amor"
           }
         },
         {
           "id": "rime-081",
           "title": {
-            "it": "81. Amor che ne la mente mi ragiona"
+            "it": "81. Amor che ne la mente mi ragiona",
+            "pt-BR": "81. Amor que na mente me discorre"
           }
         },
         {
           "id": "rime-082",
           "title": {
-            "it": "82. Le dolci rime d’amor ch’i’ solia"
+            "it": "82. Le dolci rime d’amor ch’i’ solia",
+            "pt-BR": "82. As doces rimas de amor que eu costumava"
           }
         },
         {
           "id": "rime-083",
           "title": {
-            "it": "83. Poscia ch’Amor del tutto m’ha lasciato"
+            "it": "83. Poscia ch’Amor del tutto m’ha lasciato",
+            "pt-BR": "83. Já que Amor de todo me deixou"
           }
         },
         {
           "id": "rime-084",
           "title": {
-            "it": "84. Parole mie che per lo mondo siete"
+            "it": "84. Parole mie che per lo mondo siete",
+            "pt-BR": "84. Palavras minhas que pelo mundo estais"
           }
         },
         {
           "id": "rime-085",
           "title": {
-            "it": "85. O dolci rime che parlando andate"
+            "it": "85. O dolci rime che parlando andate",
+            "pt-BR": "85. Ó doces rimas que ides falando"
           }
         }
       ]
@@ -583,91 +678,106 @@
     {
       "id": "sezione-5",
       "title": {
-        "it": "Altre rime d’amore e di corrispondenza"
+        "it": "Altre rime d’amore e di corrispondenza",
+        "pt-BR": "Outras rimas de amor e de correspondência"
       },
       "children": [
         {
           "id": "rime-086",
           "title": {
-            "it": "86. Due donne in cima de la mente mia"
+            "it": "86. Due donne in cima de la mente mia",
+            "pt-BR": "86. Duas damas no alto da minha mente"
           }
         },
         {
           "id": "rime-087",
           "title": {
-            "it": "87. - I’ mi son pargoletta bella e nova"
+            "it": "87. - I’ mi son pargoletta bella e nova",
+            "pt-BR": "87. — Eu sou menina bela e nova"
           }
         },
         {
           "id": "rime-088",
           "title": {
-            "it": "88. Perché ti vedi giovinetta e bella"
+            "it": "88. Perché ti vedi giovinetta e bella",
+            "pt-BR": "88. Porque te vês jovenzinha e bela"
           }
         },
         {
           "id": "rime-089",
           "title": {
-            "it": "89. Chi guarderà già mai sanza paura"
+            "it": "89. Chi guarderà già mai sanza paura",
+            "pt-BR": "89. Quem olhará jamais sem medo"
           }
         },
         {
           "id": "rime-090",
           "title": {
-            "it": "90. Amor, che movi tua vertù dal cielo"
+            "it": "90. Amor, che movi tua vertù dal cielo",
+            "pt-BR": "90. Amor, que moves tua virtude do céu"
           }
         },
         {
           "id": "rime-091",
           "title": {
-            "it": "91. Io sento sì d’Amor la gran possanza"
+            "it": "91. Io sento sì d’Amor la gran possanza",
+            "pt-BR": "91. Eu sinto tanto de Amor o grande poder"
           }
         },
         {
           "id": "rime-092",
           "title": {
-            "it": "92. Dante Alleghier, d’ogni senno pregiato"
+            "it": "92. Dante Alleghier, d’ogni senno pregiato",
+            "pt-BR": "92. Dante Alleghier, de todo senso estimado"
           }
         },
         {
           "id": "rime-093",
           "title": {
-            "it": "93. Io Dante a te che m’hai così chiamato"
+            "it": "93. Io Dante a te che m’hai così chiamato",
+            "pt-BR": "93. Eu, Dante, a ti que assim me chamaste"
           }
         },
         {
           "id": "rime-094",
           "title": {
-            "it": "94. Novellamente Amor mi giura e dice"
+            "it": "94. Novellamente Amor mi giura e dice",
+            "pt-BR": "94. Novamente Amor me jura e diz"
           }
         },
         {
           "id": "rime-095",
           "title": {
-            "it": "95. I’ ho veduto già senza radice"
+            "it": "95. I’ ho veduto già senza radice",
+            "pt-BR": "95. Eu já vi sem raiz"
           }
         },
         {
           "id": "rime-096",
           "title": {
-            "it": "96. Perch’io non trovo chi meco ragioni"
+            "it": "96. Perch’io non trovo chi meco ragioni",
+            "pt-BR": "96. Porque não encontro quem comigo discorra"
           }
         },
         {
           "id": "rime-097",
           "title": {
-            "it": "97. Dante, i’ non so in qual albergo soni"
+            "it": "97. Dante, i’ non so in qual albergo soni",
+            "pt-BR": "97. Dante, eu não sei em que albergue ressoe"
           }
         },
         {
           "id": "rime-098",
           "title": {
-            "it": "98. Dante, i’ ho preso l’abito di doglia"
+            "it": "98. Dante, i’ ho preso l’abito di doglia",
+            "pt-BR": "98. Dante, eu tomei o hábito da dor"
           }
         },
         {
           "id": "rime-099",
           "title": {
-            "it": "99. Messer Brunetto, questa pulzelletta"
+            "it": "99. Messer Brunetto, questa pulzelletta",
+            "pt-BR": "99. Messer Brunetto, esta donzelinha"
           }
         }
       ]
@@ -675,31 +785,36 @@
     {
       "id": "sezione-6",
       "title": {
-        "it": "Rime per la donna pietra"
+        "it": "Rime per la donna pietra",
+        "pt-BR": "Rimas para a dama Pietra"
       },
       "children": [
         {
           "id": "rime-100",
           "title": {
-            "it": "100. Io son venuto al punto de la rota"
+            "it": "100. Io son venuto al punto de la rota",
+            "pt-BR": "100. Eu cheguei ao ponto da roda"
           }
         },
         {
           "id": "rime-101",
           "title": {
-            "it": "101. Al poco giorno e al gran cerchio d’ombra"
+            "it": "101. Al poco giorno e al gran cerchio d’ombra",
+            "pt-BR": "101. Ao pouco dia e ao grande círculo de sombra"
           }
         },
         {
           "id": "rime-102",
           "title": {
-            "it": "102. Amor, tu vedi ben che questa donna"
+            "it": "102. Amor, tu vedi ben che questa donna",
+            "pt-BR": "102. Amor, tu vês bem que esta dama"
           }
         },
         {
           "id": "rime-103",
           "title": {
-            "it": "103. Così nel mio parlar voglio esser aspro"
+            "it": "103. Così nel mio parlar voglio esser aspro",
+            "pt-BR": "103. Assim no meu falar quero ser áspero"
           }
         }
       ]
@@ -707,97 +822,113 @@
     {
       "id": "sezione-7",
       "title": {
-        "it": "Rime varie del tempo dell’esilio"
+        "it": "Rime varie del tempo dell’esilio",
+        "pt-BR": "Rimas várias do tempo do exílio"
       },
       "children": [
         {
           "id": "rime-104",
           "title": {
-            "it": "104. Tre donne intorno al cor mi son venute"
+            "it": "104. Tre donne intorno al cor mi son venute",
+            "pt-BR": "104. Três damas em torno do coração me vieram"
           }
         },
         {
           "id": "rime-105",
           "title": {
-            "it": "105. Se vedi li occhi miei di pianger vaghi"
+            "it": "105. Se vedi li occhi miei di pianger vaghi",
+            "pt-BR": "105. Se vês os meus olhos desejosos de chorar"
           }
         },
         {
           "id": "rime-106",
           "title": {
-            "it": "106. Doglia mi reca ne lo core ardire"
+            "it": "106. Doglia mi reca ne lo core ardire",
+            "pt-BR": "106. A dor me traz ao coração ousadia"
           }
         },
         {
           "id": "rime-107",
           "title": {
-            "it": "107. Lassar vo’ lo trovare di Becchina"
+            "it": "107. Lassar vo’ lo trovare di Becchina",
+            "pt-BR": "107. Quero deixar o trovar de Becchina"
           }
         },
         {
           "id": "rime-108",
           "title": {
-            "it": "108. Dante Alighier, s’i’ son bon begolardo"
+            "it": "108. Dante Alighier, s’i’ son bon begolardo",
+            "pt-BR": "108. Dante Alighier, se eu sou bom tagarela"
           }
         },
         {
           "id": "rime-109",
           "title": {
-            "it": "109. Cecco Angelier, tu mi pari un musardo"
+            "it": "109. Cecco Angelier, tu mi pari un musardo",
+            "pt-BR": "109. Cecco Angelier, tu me pareces um basbaque"
           }
         },
         {
           "id": "rime-110",
           "title": {
-            "it": "110. Dante, quando per caso s’abbandona"
+            "it": "110. Dante, quando per caso s’abbandona",
+            "pt-BR": "110. Dante, quando por acaso se abandona"
           }
         },
         {
           "id": "rime-111",
           "title": {
-            "it": "111. Io sono stato con Amore insieme"
+            "it": "111. Io sono stato con Amore insieme",
+            "pt-BR": "111. Eu estive junto com Amor"
           }
         },
         {
           "id": "rime-112",
           "title": {
-            "it": "112. Cercando di trovar minera in oro"
+            "it": "112. Cercando di trovar minera in oro",
+            "pt-BR": "112. Procurando encontrar mina de ouro"
           }
         },
         {
           "id": "rime-113",
           "title": {
-            "it": "113. Degno fa voi trovare ogni tesoro"
+            "it": "113. Degno fa voi trovare ogni tesoro",
+            "pt-BR": "113. Digno vos faz de encontrar todo tesouro"
           }
         },
         {
           "id": "rime-114",
           "title": {
-            "it": "114. Io mi credea del tutto esser partito"
+            "it": "114. Io mi credea del tutto esser partito",
+            "pt-BR": "114. Eu me cria de todo apartado"
           }
         },
         {
           "id": "rime-115",
           "title": {
-            "it": "115. Poi ch’i’ fu’, Dante, dal mio natal sito"
+            "it": "115. Poi ch’i’ fu’, Dante, dal mio natal sito",
+            "pt-BR": "115. Depois que eu fui, Dante, do meu sítio natal"
           }
         },
         {
           "id": "rime-116",
           "title": {
-            "it": "116. Amor, da che convien pur ch’io mi doglia"
+            "it": "116. Amor, da che convien pur ch’io mi doglia",
+            "pt-BR": "116. Amor, já que convém que eu me lamente"
           }
         },
         {
           "id": "rime-117",
           "title": {
-            "it": "117. Per quella via che la bellezza corre"
+            "it": "117. Per quella via che la bellezza corre",
+            "pt-BR": "117. Por aquela via que a beleza corre"
           }
         },
         {
           "id": "rime-118",
           "title": {
-            "it": "118. Lisetta voi de la vergogna storre"
+            "it": "118. Lisetta voi de la vergogna storre",
+            "pt-BR": "118. Lisetta quero tirar da vergonha"
           }
         }
       ]
