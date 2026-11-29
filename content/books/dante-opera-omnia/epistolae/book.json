@@ -19,13 +19,19 @@
   },
   "composed": "1304-1316",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "dante/epistolae",
   "editions": {
     "la": {
       "editor": "Ermenegildo Pistelli, for the Società Dantesca Italiana, as transcribed on The Latin Library",
       "year": 1921
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,85 +48,99 @@
     {
       "id": "epistolae",
       "title": {
-        "la": "Epistolae"
+        "la": "Epistolae",
+        "pt-BR": "Epístolas"
       },
       "children": [
         {
           "id": "epistola-01",
           "title": {
-            "la": "Epistola I: ad cardinalem Nicolaum Ostiensem (pro parte Alborum)"
+            "la": "Epistola I: ad cardinalem Nicolaum Ostiensem (pro parte Alborum)",
+            "pt-BR": "Epístola I: ao cardeal Nicolau de Óstia (em nome dos Brancos)"
           }
         },
         {
           "id": "epistola-02",
           "title": {
-            "la": "Epistola II: ad comites de Romena"
+            "la": "Epistola II: ad comites de Romena",
+            "pt-BR": "Epístola II: aos condes de Romena"
           }
         },
         {
           "id": "epistola-03",
           "title": {
-            "la": "Epistola III: ad exulem Pistoriensem"
+            "la": "Epistola III: ad exulem Pistoriensem",
+            "pt-BR": "Epístola III: a um exilado de Pistoia"
           }
         },
         {
           "id": "epistola-04",
           "title": {
-            "la": "Epistola IV: ad Moroellum Malaspinam"
+            "la": "Epistola IV: ad Moroellum Malaspinam",
+            "pt-BR": "Epístola IV: a Moroello Malaspina"
           }
         },
         {
           "id": "epistola-05",
           "title": {
-            "la": "Epistola V: ad Italiae reges et principes"
+            "la": "Epistola V: ad Italiae reges et principes",
+            "pt-BR": "Epístola V: aos reis e príncipes da Itália"
           }
         },
         {
           "id": "epistola-06",
           "title": {
-            "la": "Epistola VI: ad Florentinos intrinsecos"
+            "la": "Epistola VI: ad Florentinos intrinsecos",
+            "pt-BR": "Epístola VI: aos florentinos de dentro da cidade"
           }
         },
         {
           "id": "epistola-07",
           "title": {
-            "la": "Epistola VII: ad Henricum VII imperatorem"
+            "la": "Epistola VII: ad Henricum VII imperatorem",
+            "pt-BR": "Epístola VII: ao imperador Henrique VII"
           }
         },
         {
           "id": "epistola-08",
           "title": {
-            "la": "Epistola VIII: comitissae de Battifolle ad Margaritam reginam"
+            "la": "Epistola VIII: comitissae de Battifolle ad Margaritam reginam",
+            "pt-BR": "Epístola VIII: da condessa de Battifolle à rainha Margarida"
           }
         },
         {
           "id": "epistola-09",
           "title": {
-            "la": "Epistola IX: comitissae de Battifolle ad Margaritam reginam"
+            "la": "Epistola IX: comitissae de Battifolle ad Margaritam reginam",
+            "pt-BR": "Epístola IX: da condessa de Battifolle à rainha Margarida"
           }
         },
         {
           "id": "epistola-10",
           "title": {
-            "la": "Epistola X: comitissae de Battifolle ad Margaritam reginam"
+            "la": "Epistola X: comitissae de Battifolle ad Margaritam reginam",
+            "pt-BR": "Epístola X: da condessa de Battifolle à rainha Margarida"
           }
         },
         {
           "id": "epistola-11",
           "title": {
-            "la": "Epistola XI: ad cardinales Italicos"
+            "la": "Epistola XI: ad cardinales Italicos",
+            "pt-BR": "Epístola XI: aos cardeais italianos"
           }
         },
         {
           "id": "epistola-12",
           "title": {
-            "la": "Epistola XII: ad amicum Florentinum"
+            "la": "Epistola XII: ad amicum Florentinum",
+            "pt-BR": "Epístola XII: a um amigo florentino"
           }
         },
         {
           "id": "epistola-13",
           "title": {
-            "la": "Epistola XIII: ad Canem Grandem de la Scala (auctoritas disputata)"
+            "la": "Epistola XIII: ad Canem Grandem de la Scala (auctoritas disputata)",
+            "pt-BR": "Epístola XIII: a Cangrande della Scala (autenticidade discutida)"
           }
         }
       ]
