@@ -17,13 +17,19 @@
   },
   "composed": "1901-1906",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "elisabeth-of-the-trinity/poesies",
   "editions": {
     "fr-FR": {
       "editor": "Carmel de Dijon (Mère Germaine de Saint-Seine)",
       "year": 1913
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,79 +45,92 @@
     {
       "id": "p01",
       "title": {
-        "fr-FR": "La Carmélite"
+        "fr-FR": "La Carmélite",
+        "pt-BR": "A Carmelita"
       }
     },
     {
       "id": "p02",
       "title": {
-        "fr-FR": "Noël 1902"
+        "fr-FR": "Noël 1902",
+        "pt-BR": "Natal de 1902"
       }
     },
     {
       "id": "p03",
       "title": {
-        "fr-FR": "Noël 1904"
+        "fr-FR": "Noël 1904",
+        "pt-BR": "Natal de 1904"
       }
     },
     {
       "id": "p04",
       "title": {
-        "fr-FR": "Noël 1905"
+        "fr-FR": "Noël 1905",
+        "pt-BR": "Natal de 1905"
       }
     },
     {
       "id": "p05",
       "title": {
-        "fr-FR": "Instaure omnia in Christo"
+        "fr-FR": "Instaure omnia in Christo",
+        "pt-BR": "Instaure omnia in Christo"
       }
     },
     {
       "id": "p06",
       "title": {
-        "fr-FR": "Le Ciel de la gloire et le Ciel de la foi"
+        "fr-FR": "Le Ciel de la gloire et le Ciel de la foi",
+        "pt-BR": "O Céu da glória e o Céu da fé"
       }
     },
     {
       "id": "p07",
       "title": {
-        "fr-FR": "Les lois de l’amour"
+        "fr-FR": "Les lois de l’amour",
+        "pt-BR": "As leis do amor"
       }
     },
     {
       "id": "p08",
       "title": {
-        "fr-FR": "Le rêve d’une Louange de gloire"
+        "fr-FR": "Le rêve d’une Louange de gloire",
+        "pt-BR": "O sonho de um Louvor de glória"
       }
     },
     {
       "id": "p09",
       "title": {
-        "fr-FR": "Le Ciel dans l’âme"
+        "fr-FR": "Le Ciel dans l’âme",
+        "pt-BR": "O Céu na alma"
       }
     },
     {
       "id": "p10",
       "title": {
-        "fr-FR": "Rendez-vous de Laudem gloriæ à sa chère sœur"
+        "fr-FR": "Rendez-vous de Laudem gloriæ à sa chère sœur",
+        "pt-BR": "Encontro de Laudem gloriæ com sua querida irmã"
       }
     },
     {
       "id": "p11",
       "title": {
-        "fr-FR": "À sa Mère Prieure, pour un anniversaire"
+        "fr-FR": "À sa Mère Prieure, pour un anniversaire",
+        "pt-BR": "À sua Madre Priora, num aniversário"
       }
     },
     {
       "id": "p12",
       "title": {
-        "fr-FR": "Qui est comme Dieu !"
+        "fr-FR": "Qui est comme Dieu !",
+        "pt-BR": "Quem é como Deus!"
       }
     },
     {
       "id": "p13",
       "title": {
-        "fr-FR": "À l’une de ses sœurs"
+        "fr-FR": "À l’une de ses sœurs",
+        "pt-BR": "A uma de suas irmãs"
       }
     }
   ]
