@@ -13,17 +13,23 @@
   "description": {
     "es-ES": "Las veintiséis cartas de San Juan de la Cruz que publicó el P. Silverio de Santa Teresa (1581–1591), a carmelitas descalzas, a religiosos y a seglares, con las notas del editor.",
     "en-US": "The twenty-six letters of St. John of the Cross published by P. Silverio de Santa Teresa (1581–1591), to discalced Carmelite nuns, friars and lay people, with the editor's notes.",
-    "pt-BR": "As vinte e seis cartas de São João da Cruz publicadas pelo P. Silvério de Santa Teresa (1581–1591), a carmelitas descalças, a religiosos e a leigos."
+    "pt-BR": "As vinte e seis cartas de São João da Cruz publicadas pelo P. Silvério de Santa Teresa (1581–1591), a carmelitas descalças, a religiosos e a leigos, com as notas do editor."
   },
   "composed": "1581–1591",
   "languages": [
-    "es-ES"
+    "es-ES",
+    "pt-BR"
   ],
   "work": "john-of-the-cross/epistolario",
   "editions": {
     "es-ES": {
       "editor": "P. Silverio de Santa Teresa",
       "year": 1931
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "es-ES",
+      "year": 2026
     }
   },
   "sources": [
@@ -40,157 +46,183 @@
     {
       "id": "carta-1",
       "title": {
-        "es-ES": "Carta I"
+        "es-ES": "Carta I",
+        "pt-BR": "Carta I"
       }
     },
     {
       "id": "carta-2",
       "title": {
-        "es-ES": "Carta II"
+        "es-ES": "Carta II",
+        "pt-BR": "Carta II"
       }
     },
     {
       "id": "carta-3",
       "title": {
-        "es-ES": "Carta III"
+        "es-ES": "Carta III",
+        "pt-BR": "Carta III"
       }
     },
     {
       "id": "carta-4",
       "title": {
-        "es-ES": "Carta IV"
+        "es-ES": "Carta IV",
+        "pt-BR": "Carta IV"
       }
     },
     {
       "id": "carta-5",
       "title": {
-        "es-ES": "Carta V"
+        "es-ES": "Carta V",
+        "pt-BR": "Carta V"
       }
     },
     {
       "id": "carta-6",
       "title": {
-        "es-ES": "Carta VI"
+        "es-ES": "Carta VI",
+        "pt-BR": "Carta VI"
       }
     },
     {
       "id": "carta-7",
       "title": {
-        "es-ES": "Carta VII"
+        "es-ES": "Carta VII",
+        "pt-BR": "Carta VII"
       }
     },
     {
       "id": "carta-8",
       "title": {
-        "es-ES": "Carta VIII"
+        "es-ES": "Carta VIII",
+        "pt-BR": "Carta VIII"
       }
     },
     {
       "id": "carta-9",
       "title": {
-        "es-ES": "Carta IX"
+        "es-ES": "Carta IX",
+        "pt-BR": "Carta IX"
       }
     },
     {
       "id": "carta-10",
       "title": {
-        "es-ES": "Carta X"
+        "es-ES": "Carta X",
+        "pt-BR": "Carta X"
       }
     },
     {
       "id": "carta-11",
       "title": {
-        "es-ES": "Carta XI"
+        "es-ES": "Carta XI",
+        "pt-BR": "Carta XI"
       }
     },
     {
       "id": "carta-12",
       "title": {
-        "es-ES": "Carta XII"
+        "es-ES": "Carta XII",
+        "pt-BR": "Carta XII"
       }
     },
     {
       "id": "carta-13",
       "title": {
-        "es-ES": "Carta XIII"
+        "es-ES": "Carta XIII",
+        "pt-BR": "Carta XIII"
       }
     },
     {
       "id": "carta-14",
       "title": {
-        "es-ES": "Carta XIV"
+        "es-ES": "Carta XIV",
+        "pt-BR": "Carta XIV"
       }
     },
     {
       "id": "carta-15",
       "title": {
-        "es-ES": "Carta XV"
+        "es-ES": "Carta XV",
+        "pt-BR": "Carta XV"
       }
     },
     {
       "id": "carta-16",
       "title": {
-        "es-ES": "Carta XVI"
+        "es-ES": "Carta XVI",
+        "pt-BR": "Carta XVI"
       }
     },
     {
       "id": "carta-17",
       "title": {
-        "es-ES": "Carta XVII"
+        "es-ES": "Carta XVII",
+        "pt-BR": "Carta XVII"
       }
     },
     {
       "id": "carta-18",
       "title": {
-        "es-ES": "Carta XVIII"
+        "es-ES": "Carta XVIII",
+        "pt-BR": "Carta XVIII"
       }
     },
     {
       "id": "carta-19",
       "title": {
-        "es-ES": "Carta XIX"
+        "es-ES": "Carta XIX",
+        "pt-BR": "Carta XIX"
       }
     },
     {
       "id": "carta-20",
       "title": {
-        "es-ES": "Carta XX"
+        "es-ES": "Carta XX",
+        "pt-BR": "Carta XX"
       }
     },
     {
       "id": "carta-21",
       "title": {
-        "es-ES": "Carta XXI"
+        "es-ES": "Carta XXI",
+        "pt-BR": "Carta XXI"
       }
     },
     {
       "id": "carta-22",
       "title": {
-        "es-ES": "Carta XXII"
+        "es-ES": "Carta XXII",
+        "pt-BR": "Carta XXII"
       }
     },
     {
       "id": "carta-23",
       "title": {
-        "es-ES": "Carta XXIII"
+        "es-ES": "Carta XXIII",
+        "pt-BR": "Carta XXIII"
       }
     },
     {
       "id": "carta-24",
       "title": {
-        "es-ES": "Carta XXIV"
+        "es-ES": "Carta XXIV",
+        "pt-BR": "Carta XXIV"
       }
     },
     {
       "id": "carta-25",
       "title": {
-        "es-ES": "Carta XXV"
+        "es-ES": "Carta XXV",
+        "pt-BR": "Carta XXV"
       }
     },
     {
       "id": "carta-26",
       "title": {
-        "es-ES": "Carta XXVI"
+        "es-ES": "Carta XXVI",
+        "pt-BR": "Carta XXVI"
       }
     }
   ]
