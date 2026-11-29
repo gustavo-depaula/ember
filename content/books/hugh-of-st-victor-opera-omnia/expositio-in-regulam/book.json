@@ -18,13 +18,19 @@
   },
   "composed": "c. 1130",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "hugh/expositio-in-regulam",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 176)",
       "year": 1854
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,73 +47,85 @@
     {
       "id": "c001",
       "title": {
-        "la": "Caput primum. De charitate dei et proximi. De unitate cordium, et communitate rerum."
+        "la": "Caput primum. De charitate dei et proximi. De unitate cordium, et communitate rerum.",
+        "pt-BR": "Capítulo primeiro. Da caridade para com Deus e o próximo. Da unidade dos corações e da comunhão dos bens."
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "Caput II. De humilitate."
+        "la": "Caput II. De humilitate.",
+        "pt-BR": "Capítulo II. Da humildade."
       }
     },
     {
       "id": "c003",
       "title": {
-        "la": "Caput III. De oratione et jejunio."
+        "la": "Caput III. De oratione et jejunio.",
+        "pt-BR": "Capítulo III. Da oração e do jejum."
       }
     },
     {
       "id": "c004",
       "title": {
-        "la": "Caput IV. De refectione utriusque hominis."
+        "la": "Caput IV. De refectione utriusque hominis.",
+        "pt-BR": "Capítulo IV. Da refeição de um e outro homem."
       }
     },
     {
       "id": "c005",
       "title": {
-        "la": "Caput V. De infirmis procurandis."
+        "la": "Caput V. De infirmis procurandis.",
+        "pt-BR": "Capítulo V. Do cuidado dos enfermos."
       }
     },
     {
       "id": "c006",
       "title": {
-        "la": "Caput VI. De habitu exteriori et interiori"
+        "la": "Caput VI. De habitu exteriori et interiori",
+        "pt-BR": "Capítulo VI. Do hábito exterior e interior"
       }
     },
     {
       "id": "c007",
       "title": {
-        "la": "Caput VII. De correctione fratrum."
+        "la": "Caput VII. De correctione fratrum.",
+        "pt-BR": "Capítulo VII. Da correção dos irmãos."
       }
     },
     {
       "id": "c008",
       "title": {
-        "la": "Caput VIII. De custodia rerum communium."
+        "la": "Caput VIII. De custodia rerum communium.",
+        "pt-BR": "Capítulo VIII. Da guarda das coisas comuns."
       }
     },
     {
       "id": "c009",
       "title": {
-        "la": "Caput IX. De munditia vestium et corporum."
+        "la": "Caput IX. De munditia vestium et corporum.",
+        "pt-BR": "Capítulo IX. Da limpeza das vestes e dos corpos."
       }
     },
     {
       "id": "c010",
       "title": {
-        "la": "Caput X. De venia postulanda et offensa remittenda."
+        "la": "Caput X. De venia postulanda et offensa remittenda.",
+        "pt-BR": "Capítulo X. Do pedir perdão e do perdoar a ofensa."
       }
     },
     {
       "id": "c011",
       "title": {
-        "la": "Caput XI. De obedientia."
+        "la": "Caput XI. De obedientia.",
+        "pt-BR": "Capítulo XI. Da obediência."
       }
     },
     {
       "id": "c012",
       "title": {
-        "la": "Caput XII. De jugi meditatione regulae."
+        "la": "Caput XII. De jugi meditatione regulae.",
+        "pt-BR": "Capítulo XII. Da meditação contínua da Regra."
       }
     }
   ]
