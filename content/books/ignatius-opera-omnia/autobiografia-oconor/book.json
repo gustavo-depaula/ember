@@ -12,17 +12,23 @@
   },
   "description": {
     "en-US": "The account of his life dictated by St. Ignatius to Fr. Gonçalves da Câmara (1553–1555), in the English of J. F. X. O'Conor, S.J. (1900), made from the Latin version of Annibal du Coudret and divided into eight chapters. It follows the Latin, so it parts from the Spanish and Italian here and there; the Spanish edition, with its own division, is a separate book.",
-    "pt-BR": "O relato da vida ditado por Santo Inácio ao P. Gonçalves da Câmara (1553–1555), na versão inglesa de J. F. X. O'Conor, S.J. (1900), feita a partir da tradução latina de Annibal du Coudret."
+    "pt-BR": "O relato da vida ditado por Santo Inácio ao P. Gonçalves da Câmara (1553–1555), na versão inglesa de J. F. X. O'Conor, S.J. (1900), feita a partir da versão latina de Annibal du Coudret e dividida em oito capítulos. Segue o latim e por isso se afasta aqui e ali do espanhol e do italiano; a edição espanhola, com divisão própria, é um livro à parte."
   },
   "composed": "1553–1555",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "ignatius-of-loyola/autobiografia",
   "editions": {
     "en-US": {
       "translator": "J. F. X. O'Conor, S.J.",
       "year": 1900
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,61 +45,71 @@
     {
       "id": "editors-preface",
       "title": {
-        "en-US": "Editor's Preface"
+        "en-US": "Editor's Preface",
+        "pt-BR": "Prefácio do editor"
       }
     },
     {
       "id": "preface",
       "title": {
-        "en-US": "Preface of the Writer"
+        "en-US": "Preface of the Writer",
+        "pt-BR": "Prefácio do redator"
       }
     },
     {
       "id": "chapter-1",
       "title": {
-        "en-US": "Chapter I"
+        "en-US": "Chapter I",
+        "pt-BR": "Capítulo I"
       }
     },
     {
       "id": "chapter-2",
       "title": {
-        "en-US": "Chapter II"
+        "en-US": "Chapter II",
+        "pt-BR": "Capítulo II"
       }
     },
     {
       "id": "chapter-3",
       "title": {
-        "en-US": "Chapter III"
+        "en-US": "Chapter III",
+        "pt-BR": "Capítulo III"
       }
     },
     {
       "id": "chapter-4",
       "title": {
-        "en-US": "Chapter IV"
+        "en-US": "Chapter IV",
+        "pt-BR": "Capítulo IV"
       }
     },
     {
       "id": "chapter-5",
       "title": {
-        "en-US": "Chapter V"
+        "en-US": "Chapter V",
+        "pt-BR": "Capítulo V"
       }
     },
     {
       "id": "chapter-6",
       "title": {
-        "en-US": "Chapter VI"
+        "en-US": "Chapter VI",
+        "pt-BR": "Capítulo VI"
       }
     },
     {
       "id": "chapter-7",
       "title": {
-        "en-US": "Chapter VII"
+        "en-US": "Chapter VII",
+        "pt-BR": "Capítulo VII"
       }
     },
     {
       "id": "chapter-8",
       "title": {
-        "en-US": "Chapter VIII"
+        "en-US": "Chapter VIII",
+        "pt-BR": "Capítulo VIII"
       }
     }
   ]
