@@ -18,13 +18,19 @@
   },
   "composed": "c. 1179",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "walter/contra-quatuor-labyrinthos",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 199)",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,25 +47,29 @@
     {
       "id": "c001",
       "title": {
-        "la": "Ex libro primo."
+        "la": "Ex libro primo.",
+        "pt-BR": "Do livro primeiro."
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "Ex libro secundo"
+        "la": "Ex libro secundo",
+        "pt-BR": "Do livro segundo"
       }
     },
     {
       "id": "c003",
       "title": {
-        "la": "Ex libro tertio."
+        "la": "Ex libro tertio.",
+        "pt-BR": "Do livro terceiro."
       }
     },
     {
       "id": "c004",
       "title": {
-        "la": "Ex libro quarto."
+        "la": "Ex libro quarto.",
+        "pt-BR": "Do livro quarto."
       }
     }
   ]
