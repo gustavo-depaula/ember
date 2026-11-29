@@ -19,7 +19,8 @@
   "composed": "1887–1897",
   "languages": [
     "fr-FR",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "therese-of-lisieux/lettres-1898",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "T. N. Taylor",
       "year": 1912
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,49 +61,56 @@
       "id": "l-celine",
       "title": {
         "fr-FR": "Lettres à sa sœur Céline",
-        "en-US": "Letters to Her Sister Céline"
+        "en-US": "Letters to Her Sister Céline",
+        "pt-BR": "Cartas à sua irmã Celina"
       }
     },
     {
       "id": "l-agnes",
       "title": {
         "fr-FR": "Lettres à Mère Agnès de Jésus",
-        "en-US": "Letters to Mother Agnes of Jesus"
+        "en-US": "Letters to Mother Agnes of Jesus",
+        "pt-BR": "Cartas a Madre Inês de Jesus"
       }
     },
     {
       "id": "l-marie",
       "title": {
         "fr-FR": "Lettres à Sœur Marie du Sacré-Cœur",
-        "en-US": "Letters to Sister Mary of the Sacred Heart"
+        "en-US": "Letters to Sister Mary of the Sacred Heart",
+        "pt-BR": "Cartas à Irmã Maria do Sagrado Coração"
       }
     },
     {
       "id": "l-francoise",
       "title": {
         "fr-FR": "Lettres à Sœur Françoise-Thérèse",
-        "en-US": "Letters to Sister Frances Teresa"
+        "en-US": "Letters to Sister Frances Teresa",
+        "pt-BR": "Cartas à Irmã Francisca Teresa"
       }
     },
     {
       "id": "l-marie-guerin",
       "title": {
         "fr-FR": "Lettres à sa cousine Marie Guérin",
-        "en-US": "Letters to Her Cousin Marie Guérin"
+        "en-US": "Letters to Her Cousin Marie Guérin",
+        "pt-BR": "Cartas à sua prima Maria Guérin"
       }
     },
     {
       "id": "l-jeanne",
       "title": {
         "fr-FR": "Lettre à sa cousine Jeanne Guérin",
-        "en-US": "Letter to Her Cousin Jeanne Guérin"
+        "en-US": "Letter to Her Cousin Jeanne Guérin",
+        "pt-BR": "Carta à sua prima Joana Guérin"
       }
     },
     {
       "id": "l-missionnaires",
       "title": {
         "fr-FR": "Lettres aux deux missionnaires, ses frères spirituels",
-        "en-US": "Letters to Her Brother Missionaries"
+        "en-US": "Letters to Her Brother Missionaries",
+        "pt-BR": "Cartas aos dois missionários, seus irmãos espirituais"
       }
     }
   ]
