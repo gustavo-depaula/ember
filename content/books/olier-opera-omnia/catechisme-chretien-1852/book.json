@@ -18,13 +18,19 @@
   },
   "composed": 1656,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "olier/catechisme-chretien",
   "editions": {
     "en-US": {
       "translator": "anonymous",
       "year": 1852
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,157 +47,183 @@
     {
       "id": "part-1",
       "title": {
-        "en-US": "Part I"
+        "en-US": "Part I",
+        "pt-BR": "Parte I"
       },
       "children": [
         {
           "id": "p1-lecon-01",
           "title": {
-            "en-US": "Part 1, lesson 1. Of the Spirit, and of the two lives of our Lord Jesus Christ"
+            "en-US": "Part 1, lesson 1. Of the Spirit, and of the two lives of our Lord Jesus Christ",
+            "pt-BR": "Parte 1, lição 1. Do Espírito e das duas vidas de Nosso Senhor Jesus Cristo"
           }
         },
         {
           "id": "p1-lecon-02",
           "title": {
-            "en-US": "Part 1, lesson 2. Of the loss of grace after baptism, and of the labor of penance necessary to recover it"
+            "en-US": "Part 1, lesson 2. Of the loss of grace after baptism, and of the labor of penance necessary to recover it",
+            "pt-BR": "Parte 1, lição 2. Da perda da graça depois do batismo, e do trabalho da penitência necessário para recuperá-la"
           }
         },
         {
           "id": "p1-lecon-03",
           "title": {
-            "en-US": "Part 1, lesson 3"
+            "en-US": "Part 1, lesson 3",
+            "pt-BR": "Parte 1, lição 3"
           }
         },
         {
           "id": "p1-lecon-04",
           "title": {
-            "en-US": "Part 1, lesson 4. Of the Spirit and inclinations of Adam ; that the Christian Spirit is very different from them"
+            "en-US": "Part 1, lesson 4. Of the Spirit and inclinations of Adam ; that the Christian Spirit is very different from them",
+            "pt-BR": "Parte 1, lição 4. Do Espírito e das inclinações de Adão; que o Espírito cristão é muito diferente deles"
           }
         },
         {
           "id": "p1-lecon-05",
           "title": {
-            "en-US": "Part 1, lesson 5. That Christians are obliged to mortify in themselves the inclinations of Adam and of the flesh, and crucify the old man"
+            "en-US": "Part 1, lesson 5. That Christians are obliged to mortify in themselves the inclinations of Adam and of the flesh, and crucify the old man",
+            "pt-BR": "Parte 1, lição 5. Que os cristãos são obrigados a mortificar em si mesmos as inclinações de Adão e da carne, e a crucificar o homem velho"
           }
         },
         {
           "id": "p1-lecon-06",
           "title": {
-            "en-US": "Part 1, lesson 6. Of the source of the malignity of the flesh, which we are obliged to renounce"
+            "en-US": "Part 1, lesson 6. Of the source of the malignity of the flesh, which we are obliged to renounce",
+            "pt-BR": "Parte 1, lição 6. Da fonte da malignidade da carne, à qual somos obrigados a renunciar"
           }
         },
         {
           "id": "p1-lecon-07",
           "title": {
-            "en-US": "Part 1, lesson 7. Of the love of the cross, that is, of abjection, sufferings, and poverty, which the Holy Ghost gives us in Baptism"
+            "en-US": "Part 1, lesson 7. Of the love of the cross, that is, of abjection, sufferings, and poverty, which the Holy Ghost gives us in Baptism",
+            "pt-BR": "Parte 1, lição 7. Do amor à cruz, isto é, à abjeção, aos sofrimentos e à pobreza, que o Espírito Santo nos dá no batismo"
           }
         },
         {
           "id": "p1-lecon-08",
           "title": {
-            "en-US": "Part 1, lesson 8"
+            "en-US": "Part 1, lesson 8",
+            "pt-BR": "Parte 1, lição 8"
           }
         },
         {
           "id": "p1-lecon-09",
           "title": {
-            "en-US": "Part 1, lesson 9"
+            "en-US": "Part 1, lesson 9",
+            "pt-BR": "Parte 1, lição 9"
           }
         },
         {
           "id": "p1-lecon-10",
           "title": {
-            "en-US": "Part 1, lesson 10"
+            "en-US": "Part 1, lesson 10",
+            "pt-BR": "Parte 1, lição 10"
           }
         },
         {
           "id": "p1-lecon-11",
           "title": {
-            "en-US": "Part 1, lesson 11. Of Pride, and of the desire of honor, which we must resist"
+            "en-US": "Part 1, lesson 11. Of Pride, and of the desire of honor, which we must resist",
+            "pt-BR": "Parte 1, lição 11. Do orgulho e do desejo de honra, aos quais devemos resistir"
           }
         },
         {
           "id": "p1-lecon-12",
           "title": {
-            "en-US": "Part 1, lesson 12. That honor is due to God alone; how we ought to act, when we are despised"
+            "en-US": "Part 1, lesson 12. That honor is due to God alone; how we ought to act, when we are despised",
+            "pt-BR": "Parte 1, lição 12. Que a honra é devida somente a Deus; como devemos agir quando somos desprezados"
           }
         },
         {
           "id": "p1-lecon-13",
           "title": {
-            "en-US": "Part 1, lesson 13. That the miserable desire of being honored is a common and universal desire; of the manner of combating and renouncing it"
+            "en-US": "Part 1, lesson 13. That the miserable desire of being honored is a common and universal desire; of the manner of combating and renouncing it",
+            "pt-BR": "Parte 1, lição 13. Que o miserável desejo de ser honrado é um desejo comum e universal; do modo de combatê-lo e de renunciar a ele"
           }
         },
         {
           "id": "p1-lecon-14",
           "title": {
-            "en-US": "Part 1, lesson 14. Of the obligation we are under to love pains, sufferings, and persecutions, founded upon the fact that by ourselves we are sin"
+            "en-US": "Part 1, lesson 14. Of the obligation we are under to love pains, sufferings, and persecutions, founded upon the fact that by ourselves we are sin",
+            "pt-BR": "Parte 1, lição 14. Da obrigação que temos de amar as penas, os sofrimentos e as perseguições, fundada em que, por nós mesmos, somos pecado"
           }
         },
         {
           "id": "p1-lecon-15",
           "title": {
-            "en-US": "Part 1, lesson 15. Explanation of the preceding doctrine"
+            "en-US": "Part 1, lesson 15. Explanation of the preceding doctrine",
+            "pt-BR": "Parte 1, lição 15. Explicação da doutrina precedente"
           }
         },
         {
           "id": "p1-lecon-16",
           "title": {
-            "en-US": "Part 1, lesson 16. Continuation of the same subject ; that our flesh is nothing but sin"
+            "en-US": "Part 1, lesson 16. Continuation of the same subject ; that our flesh is nothing but sin",
+            "pt-BR": "Parte 1, lição 16. Continuação do mesmo assunto; que a nossa carne não é senão pecado"
           }
         },
         {
           "id": "p1-lecon-17",
           "title": {
-            "en-US": "Part 1, lesson 17. That our flesh is wholly opposed and rebellious to God and his divine Spirit"
+            "en-US": "Part 1, lesson 17. That our flesh is wholly opposed and rebellious to God and his divine Spirit",
+            "pt-BR": "Parte 1, lição 17. Que a nossa carne é inteiramente oposta e rebelde a Deus e ao seu Espírito divino"
           }
         },
         {
           "id": "p1-lecon-18",
           "title": {
-            "en-US": "Part 1, lesson 18. That the malignity of the flesh deserves every kind of humiliations on the part of God and creatures"
+            "en-US": "Part 1, lesson 18. That the malignity of the flesh deserves every kind of humiliations on the part of God and creatures",
+            "pt-BR": "Parte 1, lição 18. Que a malignidade da carne merece toda espécie de humilhações da parte de Deus e das criaturas"
           }
         },
         {
           "id": "p1-lecon-19",
           "title": {
-            "en-US": "Part 1, lesson 19. Of the obligation we are under, in consequence of our sins, to bear poverty, which is the third branch of the cross of Christians"
+            "en-US": "Part 1, lesson 19. Of the obligation we are under, in consequence of our sins, to bear poverty, which is the third branch of the cross of Christians",
+            "pt-BR": "Parte 1, lição 19. Da obrigação que temos, em consequência dos nossos pecados, de suportar a pobreza, que é o terceiro ramo da cruz dos cristãos"
           }
         },
         {
           "id": "p1-lecon-20",
           "title": {
-            "en-US": "Part 1, lesson 20. Of the grace wrought in the soul by the mysteries of our Lord in which we must participate. First, of the mystery of the Incarnation"
+            "en-US": "Part 1, lesson 20. Of the grace wrought in the soul by the mysteries of our Lord in which we must participate. First, of the mystery of the Incarnation",
+            "pt-BR": "Parte 1, lição 20. Da graça operada na alma pelos mistérios de Nosso Senhor, dos quais devemos participar. Primeiro, do mistério da Encarnação"
           }
         },
         {
           "id": "p1-lecon-21",
           "title": {
-            "en-US": "Part 1, lesson 21. Of the mystery of the Crucifixion, and its grace"
+            "en-US": "Part 1, lesson 21. Of the mystery of the Crucifixion, and its grace",
+            "pt-BR": "Parte 1, lição 21. Do mistério da Crucifixão e da sua graça"
           }
         },
         {
           "id": "p1-lecon-22",
           "title": {
-            "en-US": "Part 1, lesson 22. Of the mystery of the Death of our Lord, and of the state of death which it operates in us"
+            "en-US": "Part 1, lesson 22. Of the mystery of the Death of our Lord, and of the state of death which it operates in us",
+            "pt-BR": "Parte 1, lição 22. Do mistério da Morte de Nosso Senhor e do estado de morte que ele opera em nós"
           }
         },
         {
           "id": "p1-lecon-23",
           "title": {
-            "en-US": "Part 1, lesson 23. Of the mystery of the Burial of our Lord, and in what the grace of this mystery differs from that of death"
+            "en-US": "Part 1, lesson 23. Of the mystery of the Burial of our Lord, and in what the grace of this mystery differs from that of death",
+            "pt-BR": "Parte 1, lição 23. Do mistério da Sepultura de Nosso Senhor, e em que a graça deste mistério difere da graça da morte"
           }
         },
         {
           "id": "p1-lecon-24",
           "title": {
-            "en-US": "Part 1, lesson 24. Of the mystery of the Resurrection, and of the grace that it operates in us"
+            "en-US": "Part 1, lesson 24. Of the mystery of the Resurrection, and of the grace that it operates in us",
+            "pt-BR": "Parte 1, lição 24. Do mistério da Ressurreição e da graça que ele opera em nós"
           }
         },
         {
           "id": "p1-lecon-25",
           "title": {
-            "en-US": "Part 1, lesson 25. Of the mystery of the Ascension of our Lord ; of its grace and state, which is that of the perfect"
+            "en-US": "Part 1, lesson 25. Of the mystery of the Ascension of our Lord ; of its grace and state, which is that of the perfect",
+            "pt-BR": "Parte 1, lição 25. Do mistério da Ascensão de Nosso Senhor; da sua graça e do seu estado, que é o dos perfeitos"
           }
         }
       ]
@@ -199,97 +231,113 @@
     {
       "id": "part-2",
       "title": {
-        "en-US": "Part II"
+        "en-US": "Part II",
+        "pt-BR": "Parte II"
       },
       "children": [
         {
           "id": "p2-lecon-01",
           "title": {
-            "en-US": "Part 2, lesson 1. That prayer is the principal means ; and that it is necessary to pray with humility and confidence"
+            "en-US": "Part 2, lesson 1. That prayer is the principal means ; and that it is necessary to pray with humility and confidence",
+            "pt-BR": "Parte 2, lição 1. Que a oração é o principal meio; e que é necessário orar com humildade e confiança"
           }
         },
         {
           "id": "p2-lecon-02",
           "title": {
-            "en-US": "Part 2, lesson 2. Of the intercession of Saints, who pray for us in Christ and by Christ"
+            "en-US": "Part 2, lesson 2. Of the intercession of Saints, who pray for us in Christ and by Christ",
+            "pt-BR": "Parte 2, lição 2. Da intercessão dos santos, que oram por nós em Cristo e por Cristo"
           }
         },
         {
           "id": "p2-lecon-03",
           "title": {
-            "en-US": "Part 2, lesson 3. That the sacrifice of the altar is the same as that of the cross; and that our Lord carries to it the same dispositions that he had upon the cross"
+            "en-US": "Part 2, lesson 3. That the sacrifice of the altar is the same as that of the cross; and that our Lord carries to it the same dispositions that he had upon the cross",
+            "pt-BR": "Parte 2, lição 3. Que o sacrifício do altar é o mesmo que o da cruz; e que Nosso Senhor leva a ele as mesmas disposições que teve na cruz"
           }
         },
         {
           "id": "p2-lecon-04",
           "title": {
-            "en-US": "Part 2, lesson 4. That we can receive holy communion for the good and advantage of others"
+            "en-US": "Part 2, lesson 4. That we can receive holy communion for the good and advantage of others",
+            "pt-BR": "Parte 2, lição 4. Que podemos receber a santa comunhão para o bem e o proveito dos outros"
           }
         },
         {
           "id": "p2-lecon-05",
           "title": {
-            "en-US": "Part 2, lesson 5. That our Lord Jesus Christ dwells in us, and that we can at all times communi cate spiritually"
+            "en-US": "Part 2, lesson 5. That our Lord Jesus Christ dwells in us, and that we can at all times communi cate spiritually",
+            "pt-BR": "Parte 2, lição 5. Que Nosso Senhor Jesus Cristo habita em nós, e que podemos a todo tempo comungar espiritualmente"
           }
         },
         {
           "id": "p2-lecon-06",
           "title": {
-            "en-US": "Part 2, lesson 6. How we may communicate spiritually, and unite ourselves to the Spirit of our Lord in all our actions"
+            "en-US": "Part 2, lesson 6. How we may communicate spiritually, and unite ourselves to the Spirit of our Lord in all our actions",
+            "pt-BR": "Parte 2, lição 6. Como podemos comungar espiritualmente e unir-nos ao Espírito de Nosso Senhor em todas as nossas ações"
           }
         },
         {
           "id": "p2-lecon-07",
           "title": {
-            "en-US": "Part 2, lesson 7. Application of the preceding doctrine to the exercise of meditation"
+            "en-US": "Part 2, lesson 7. Application of the preceding doctrine to the exercise of meditation",
+            "pt-BR": "Parte 2, lição 7. Aplicação da doutrina precedente ao exercício da meditação"
           }
         },
         {
           "id": "p2-lecon-08",
           "title": {
-            "en-US": "Part 2, lesson 8. Method to be followed in meditation"
+            "en-US": "Part 2, lesson 8. Method to be followed in meditation",
+            "pt-BR": "Parte 2, lição 8. Método a seguir na meditação"
           }
         },
         {
           "id": "p2-lecon-09",
           "title": {
-            "en-US": "Part 2, lesson 9. That we can pray to God, although we may not know him perfectly, and are even ignorant of our wants"
+            "en-US": "Part 2, lesson 9. That we can pray to God, although we may not know him perfectly, and are even ignorant of our wants",
+            "pt-BR": "Parte 2, lição 9. Que podemos orar a Deus, embora não o conheçamos perfeitamente e até ignoremos as nossas necessidades"
           }
         },
         {
           "id": "p2-lecon-10",
           "title": {
-            "en-US": "Part 2, lesson 10. How Christ is our mediator with God for our religious duties, which explains a difficulty raised by heretics on the use of the Latin tongue in the public prayer of the church"
+            "en-US": "Part 2, lesson 10. How Christ is our mediator with God for our religious duties, which explains a difficulty raised by heretics on the use of the Latin tongue in the public prayer of the church",
+            "pt-BR": "Parte 2, lição 10. Como Cristo é o nosso mediador junto de Deus em nossos deveres religiosos, o que explica uma dificuldade levantada pelos hereges sobre o uso da língua latina na oração pública da Igreja"
           }
         },
         {
           "id": "p2-lecon-11",
           "title": {
-            "en-US": "Part 2, lesson 11. That in uniting ourselves to Christ in meditation, we enter into a participation of his prayers and graces"
+            "en-US": "Part 2, lesson 11. That in uniting ourselves to Christ in meditation, we enter into a participation of his prayers and graces",
+            "pt-BR": "Parte 2, lição 11. Que, unindo-nos a Cristo na meditação, entramos em participação das suas orações e graças"
           }
         },
         {
           "id": "p2-lecon-12",
           "title": {
-            "en-US": "Part 2, lesson 12. How we may know that we are united to our Lord in meditation"
+            "en-US": "Part 2, lesson 12. How we may know that we are united to our Lord in meditation",
+            "pt-BR": "Parte 2, lição 12. Como podemos saber que estamos unidos a Nosso Senhor na meditação"
           }
         },
         {
           "id": "p2-lecon-13",
           "title": {
-            "en-US": "Part 2, lesson 13. That in uniting ourselves to Jesus Christ, we participate in the operations of the Holy Spirit not only in him, but also in each of the saints of the church"
+            "en-US": "Part 2, lesson 13. That in uniting ourselves to Jesus Christ, we participate in the operations of the Holy Spirit not only in him, but also in each of the saints of the church",
+            "pt-BR": "Parte 2, lição 13. Que, unindo-nos a Jesus Cristo, participamos das operações do Espírito Santo não só nele, mas também em cada um dos santos da Igreja"
           }
         },
         {
           "id": "p2-lecon-14",
           "title": {
-            "en-US": "Part 2, lesson 14. How often we should unite ourselves to the Spirit of Jesus Christ during prayer"
+            "en-US": "Part 2, lesson 14. How often we should unite ourselves to the Spirit of Jesus Christ during prayer",
+            "pt-BR": "Parte 2, lição 14. Quantas vezes devemos unir-nos ao Espírito de Jesus Cristo durante a oração"
           }
         },
         {
           "id": "p2-lecon-15",
           "title": {
-            "en-US": "Part 2, lesson 15. That the happiness of Christians in meditation and holy communion, approaches the happiness of the blessed in heaven"
+            "en-US": "Part 2, lesson 15. That the happiness of Christians in meditation and holy communion, approaches the happiness of the blessed in heaven",
+            "pt-BR": "Parte 2, lição 15. Que a felicidade dos cristãos na meditação e na santa comunhão se aproxima da felicidade dos bem-aventurados no céu"
           }
         }
       ]
