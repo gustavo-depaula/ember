@@ -18,13 +18,19 @@
   },
   "composed": "1836",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "gueranger/origines-eglise-romaine",
   "editions": {
     "fr-FR": {
       "editor": "Dom Delatte, Dom Guéranger, abbé de Solesmes (Paris, 1910)",
       "year": 1836
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,13 +47,15 @@
     {
       "id": "preface",
       "title": {
-        "fr-FR": "Préface"
+        "fr-FR": "Préface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "importance-plan",
       "title": {
-        "fr-FR": "Importance des origines de l’Église romaine. Plan de l’ouvrage"
+        "fr-FR": "Importance des origines de l’Église romaine. Plan de l’ouvrage",
+        "pt-BR": "Importância das origens da Igreja romana. Plano da obra"
       }
     }
   ]
