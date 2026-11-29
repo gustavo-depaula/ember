@@ -3,7 +3,7 @@
     "name": "Ember",
     "slug": "ember",
     "scheme": "ember",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "orientation": "default",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -52,7 +52,7 @@
       [
         "expo-build-properties",
         {
-          "ios": { "deploymentTarget": "16.4" },
+          "ios": { "deploymentTarget": "16.4", "enableSceneSupport": true },
           "android": { "enableMinifyInReleaseBuilds": true }
         }
       ],
