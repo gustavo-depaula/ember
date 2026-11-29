@@ -18,13 +18,19 @@
   },
   "composed": "c. 1600",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "scupoli/sentiero-del-paradiso",
   "editions": {
     "en-US": {
       "translator": "Anonymous (Library of Spiritual Works for English Catholics, London: Rivingtons)",
       "year": 1875
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,91 +47,106 @@
     {
       "id": "c01",
       "title": {
-        "en-US": "Chapter I. What is the Nature of our Heart, and how it ought to be Governed"
+        "en-US": "Chapter I. What is the Nature of our Heart, and how it ought to be Governed",
+        "pt-BR": "Capítulo I. Qual é a natureza do nosso coração, e como deve ser governado"
       }
     },
     {
       "id": "c02",
       "title": {
-        "en-US": "Chapter II. Of the Care we should have to preserve a Peaceful Spirit"
+        "en-US": "Chapter II. Of the Care we should have to preserve a Peaceful Spirit",
+        "pt-BR": "Capítulo II. Do cuidado que devemos ter para conservar um espírito pacífico"
       }
     },
     {
       "id": "c03",
       "title": {
-        "en-US": "Chapter III. How this Building of Inward Peace must be gradually constructed"
+        "en-US": "Chapter III. How this Building of Inward Peace must be gradually constructed",
+        "pt-BR": "Capítulo III. Como este edifício da paz interior deve ser construído pouco a pouco"
       }
     },
     {
       "id": "c04",
       "title": {
-        "en-US": "Chapter IV. How the Soul must refuse all Consolations, for this is true Humility and Poverty of Spirit, by which Interior Peace is acquired"
+        "en-US": "Chapter IV. How the Soul must refuse all Consolations, for this is true Humility and Poverty of Spirit, by which Interior Peace is acquired",
+        "pt-BR": "Capítulo IV. Como a alma deve recusar todas as consolações, pois esta é a verdadeira humildade e pobreza de espírito, pela qual se adquire a paz interior"
       }
     },
     {
       "id": "c05",
       "title": {
-        "en-US": "Chapter V. How the Soul should keep herself in a state of inward Solitude, that God may work within her"
+        "en-US": "Chapter V. How the Soul should keep herself in a state of inward Solitude, that God may work within her",
+        "pt-BR": "Capítulo V. Como a alma deve manter-se num estado de solidão interior, para que Deus opere nela"
       }
     },
     {
       "id": "c06",
       "title": {
-        "en-US": "Chapter VI. Of the Prudence which we ought to exercise in the Love of our Neighbour, so as not to disturb this Peace"
+        "en-US": "Chapter VI. Of the Prudence which we ought to exercise in the Love of our Neighbour, so as not to disturb this Peace",
+        "pt-BR": "Capítulo VI. Da prudência que devemos usar no amor do próximo, para não perturbar esta paz"
       }
     },
     {
       "id": "c07",
       "title": {
-        "en-US": "Chapter VII. How the Soul, despoiled of its own Will, must present itself before God"
+        "en-US": "Chapter VII. How the Soul, despoiled of its own Will, must present itself before God",
+        "pt-BR": "Capítulo VII. Como a alma, despojada da própria vontade, deve apresentar-se diante de Deus"
       }
     },
     {
       "id": "c08",
       "title": {
-        "en-US": "Chapter VIII. Of the Faith we should have in the Most Holy Sacrament of the Altar; and how we should Offer ourselves unto the Lord"
+        "en-US": "Chapter VIII. Of the Faith we should have in the Most Holy Sacrament of the Altar; and how we should Offer ourselves unto the Lord",
+        "pt-BR": "Capítulo VIII. Da fé que devemos ter no Santíssimo Sacramento do Altar; e de como devemos oferecer-nos ao Senhor"
       }
     },
     {
       "id": "c09",
       "title": {
-        "en-US": "Chapter IX. That we ought not to seek Pleasures, nor the things which gratify our Tastes; but God Alone"
+        "en-US": "Chapter IX. That we ought not to seek Pleasures, nor the things which gratify our Tastes; but God Alone",
+        "pt-BR": "Capítulo IX. Que não devemos buscar os prazeres, nem as coisas que agradam ao nosso gosto, mas só a Deus"
       }
     },
     {
       "id": "c10",
       "title": {
-        "en-US": "Chapter X. That the Servant of God must not be Discouraged, though he feel within himself some Repugnance and Disquiet as to this Peace"
+        "en-US": "Chapter X. That the Servant of God must not be Discouraged, though he feel within himself some Repugnance and Disquiet as to this Peace",
+        "pt-BR": "Capítulo X. Que o servo de Deus não deve desanimar, ainda que sinta em si alguma repugnância e inquietação quanto a esta paz"
       }
     },
     {
       "id": "c11",
       "title": {
-        "en-US": "Chapter XI. Of the Diligence which the Devil employs to disturb this Peace, and how we ought to guard ourselves against his Devices"
+        "en-US": "Chapter XI. Of the Diligence which the Devil employs to disturb this Peace, and how we ought to guard ourselves against his Devices",
+        "pt-BR": "Capítulo XI. Da diligência que o demônio emprega para perturbar esta paz, e de como nos devemos guardar de suas ciladas"
       }
     },
     {
       "id": "c12",
       "title": {
-        "en-US": "Chapter XII. That the Soul ought not to Disquiet itself on account of inward Trials"
+        "en-US": "Chapter XII. That the Soul ought not to Disquiet itself on account of inward Trials",
+        "pt-BR": "Capítulo XII. Que a alma não deve inquietar-se por causa das provações interiores"
       }
     },
     {
       "id": "c13",
       "title": {
-        "en-US": "Chapter XIII. That Temptations are sent us by God for our good"
+        "en-US": "Chapter XIII. That Temptations are sent us by God for our good",
+        "pt-BR": "Capítulo XIII. Que as tentações nos são enviadas por Deus para o nosso bem"
       }
     },
     {
       "id": "c14",
       "title": {
-        "en-US": "Chapter XIV. Of the Remedy which we ought to use, so as not to be disquieted under Faults and Infirmities"
+        "en-US": "Chapter XIV. Of the Remedy which we ought to use, so as not to be disquieted under Faults and Infirmities",
+        "pt-BR": "Capítulo XIV. Do remédio que devemos usar para não nos inquietarmos com as faltas e enfermidades"
       }
     },
     {
       "id": "c15",
       "title": {
-        "en-US": "Chapter XV. How the Soul, without loss of Time, should recover Calmness, and make Progress"
+        "en-US": "Chapter XV. How the Soul, without loss of Time, should recover Calmness, and make Progress",
+        "pt-BR": "Capítulo XV. Como a alma, sem perda de tempo, deve recobrar a calma e fazer progresso"
       }
     }
   ]
