@@ -18,13 +18,19 @@
   },
   "composed": "c. 1600",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "scupoli/aggiunta",
   "editions": {
     "en-US": {
       "translator": "Anonymous (Library of Spiritual Works for English Catholics, London: Rivingtons)",
       "year": 1875
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,229 +47,267 @@
     {
       "id": "c01",
       "title": {
-        "en-US": "Chapter I. What is the Nature of Christian Perfection"
+        "en-US": "Chapter I. What is the Nature of Christian Perfection",
+        "pt-BR": "Capítulo I. Em que consiste a perfeição cristã"
       }
     },
     {
       "id": "c02",
       "title": {
-        "en-US": "Chapter II. Of the Necessity of a Conflict in order to gain Christian Perfection"
+        "en-US": "Chapter II. Of the Necessity of a Conflict in order to gain Christian Perfection",
+        "pt-BR": "Capítulo II. Da necessidade de um combate para alcançar a perfeição cristã"
       }
     },
     {
       "id": "c03",
       "title": {
-        "en-US": "Chapter III. Of Three Things which are needful for the Young Soldier of Christ"
+        "en-US": "Chapter III. Of Three Things which are needful for the Young Soldier of Christ",
+        "pt-BR": "Capítulo III. De três coisas necessárias ao jovem soldado de Cristo"
       }
     },
     {
       "id": "c04",
       "title": {
-        "en-US": "Chapter IV. Of Resistance and Violence, and of the Art of using them"
+        "en-US": "Chapter IV. Of Resistance and Violence, and of the Art of using them",
+        "pt-BR": "Capítulo IV. Da resistência e da violência, e da arte de usá-las"
       }
     },
     {
       "id": "c05",
       "title": {
-        "en-US": "Chapter V. That we have need to Watch continually over our Will, so as to discover the particular Passion to which it inclines"
+        "en-US": "Chapter V. That we have need to Watch continually over our Will, so as to discover the particular Passion to which it inclines",
+        "pt-BR": "Capítulo V. Que precisamos vigiar continuamente a nossa vontade, para descobrir a paixão particular a que ela se inclina"
       }
     },
     {
       "id": "c06",
       "title": {
-        "en-US": "Chapter VI. How by removing the first Passion, which is Love of the Creature and of Self, and by giving it to God, all the rest will be well Regulated and Ordered"
+        "en-US": "Chapter VI. How by removing the first Passion, which is Love of the Creature and of Self, and by giving it to God, all the rest will be well Regulated and Ordered",
+        "pt-BR": "Capítulo VI. Como, removendo a primeira paixão, que é o amor da criatura e de si mesmo, e dando-o a Deus, todas as demais ficarão bem reguladas e ordenadas"
       }
     },
     {
       "id": "c07",
       "title": {
-        "en-US": "Chapter VII. That the Human Will stands in need of Succour"
+        "en-US": "Chapter VII. That the Human Will stands in need of Succour",
+        "pt-BR": "Capítulo VII. Que a vontade humana precisa de socorro"
       }
     },
     {
       "id": "c08",
       "title": {
-        "en-US": "Chapter VIII. How the Will of Man is greatly strengthened by overcoming the World"
+        "en-US": "Chapter VIII. How the Will of Man is greatly strengthened by overcoming the World",
+        "pt-BR": "Capítulo VIII. Como a vontade do homem se fortalece grandemente vencendo o mundo"
       }
     },
     {
       "id": "c09",
       "title": {
-        "en-US": "Chapter IX. Of the Second Aid to the Will"
+        "en-US": "Chapter IX. Of the Second Aid to the Will",
+        "pt-BR": "Capítulo IX. Do segundo auxílio da vontade"
       }
     },
     {
       "id": "c10",
       "title": {
-        "en-US": "Chapter X. Of Temptations to Spiritual Pride"
+        "en-US": "Chapter X. Of Temptations to Spiritual Pride",
+        "pt-BR": "Capítulo X. Das tentações de soberba espiritual"
       }
     },
     {
       "id": "c11",
       "title": {
-        "en-US": "Chapter XI. Of the Third Aid of the Human Will"
+        "en-US": "Chapter XI. Of the Third Aid of the Human Will",
+        "pt-BR": "Capítulo XI. Do terceiro auxílio da vontade humana"
       }
     },
     {
       "id": "c12",
       "title": {
-        "en-US": "Chapter XII. In what Way a Man may gain the Habit of keeping in the Presence of God whenever he will"
+        "en-US": "Chapter XII. In what Way a Man may gain the Habit of keeping in the Presence of God whenever he will",
+        "pt-BR": "Capítulo XII. De que modo se pode adquirir o hábito de estar na Presença de Deus sempre que se quiser"
       }
     },
     {
       "id": "c13",
       "title": {
-        "en-US": "Chapter XIII. Some Advice about Prayer"
+        "en-US": "Chapter XIII. Some Advice about Prayer",
+        "pt-BR": "Capítulo XIII. Alguns conselhos sobre a oração"
       }
     },
     {
       "id": "c14",
       "title": {
-        "en-US": "Chapter XIV. Of another Way of Praying"
+        "en-US": "Chapter XIV. Of another Way of Praying",
+        "pt-BR": "Capítulo XIV. De outro modo de orar"
       }
     },
     {
       "id": "c15",
       "title": {
-        "en-US": "Chapter XV. Of the Fourth Aid of the Human Will"
+        "en-US": "Chapter XV. Of the Fourth Aid of the Human Will",
+        "pt-BR": "Capítulo XV. Do quarto auxílio da vontade humana"
       }
     },
     {
       "id": "c16",
       "title": {
-        "en-US": "Chapter XVI. Of Meditation on the Being of God"
+        "en-US": "Chapter XVI. Of Meditation on the Being of God",
+        "pt-BR": "Capítulo XVI. Da meditação sobre o Ser de Deus"
       }
     },
     {
       "id": "c17",
       "title": {
-        "en-US": "Chapter XVII. Of Meditation on the Power of God"
+        "en-US": "Chapter XVII. Of Meditation on the Power of God",
+        "pt-BR": "Capítulo XVII. Da meditação sobre o Poder de Deus"
       }
     },
     {
       "id": "c18",
       "title": {
-        "en-US": "Chapter XVIII. Of Meditation on the Wisdom of God"
+        "en-US": "Chapter XVIII. Of Meditation on the Wisdom of God",
+        "pt-BR": "Capítulo XVIII. Da meditação sobre a Sabedoria de Deus"
       }
     },
     {
       "id": "c19",
       "title": {
-        "en-US": "Chapter XIX. Of Meditation on the Goodness of God"
+        "en-US": "Chapter XIX. Of Meditation on the Goodness of God",
+        "pt-BR": "Capítulo XIX. Da meditação sobre a Bondade de Deus"
       }
     },
     {
       "id": "c20",
       "title": {
-        "en-US": "Chapter XX. Of Meditation on the Beauty of God"
+        "en-US": "Chapter XX. Of Meditation on the Beauty of God",
+        "pt-BR": "Capítulo XX. Da meditação sobre a Beleza de Deus"
       }
     },
     {
       "id": "c21",
       "title": {
-        "en-US": "Chapter XXI. What God has done for Man, and with what Love; and what He would further do for him, if needful"
+        "en-US": "Chapter XXI. What God has done for Man, and with what Love; and what He would further do for him, if needful",
+        "pt-BR": "Capítulo XXI. O que Deus fez pelo homem, e com que amor; e o que ainda faria por ele, se fosse preciso"
       }
     },
     {
       "id": "c22",
       "title": {
-        "en-US": "Chapter XXII. What God does every Day for Man"
+        "en-US": "Chapter XXII. What God does every Day for Man",
+        "pt-BR": "Capítulo XXII. O que Deus faz cada dia pelo homem"
       }
     },
     {
       "id": "c23",
       "title": {
-        "en-US": "Chapter XXIII. How great is the Goodness of our God in waiting for and bearing with the Sinner"
+        "en-US": "Chapter XXIII. How great is the Goodness of our God in waiting for and bearing with the Sinner",
+        "pt-BR": "Capítulo XXIII. Quão grande é a Bondade do nosso Deus em esperar e suportar o pecador"
       }
     },
     {
       "id": "c24",
       "title": {
-        "en-US": "Chapter XXIV. What God will do in another Life, not only for him who has always served Him, but also for the converted Sinner"
+        "en-US": "Chapter XXIV. What God will do in another Life, not only for him who has always served Him, but also for the converted Sinner",
+        "pt-BR": "Capítulo XXIV. O que Deus fará na outra vida, não só por aquele que sempre o serviu, mas também pelo pecador convertido"
       }
     },
     {
       "id": "c25",
       "title": {
-        "en-US": "Chapter XXV. Of the Fifth Support of the Human Will"
+        "en-US": "Chapter XXV. Of the Fifth Support of the Human Will",
+        "pt-BR": "Capítulo XXV. Do quinto apoio da vontade humana"
       }
     },
     {
       "id": "c26",
       "title": {
-        "en-US": "Chapter XXVI. In what Way Self-love may be discovered"
+        "en-US": "Chapter XXVI. In what Way Self-love may be discovered",
+        "pt-BR": "Capítulo XXVI. De que modo se pode descobrir o amor-próprio"
       }
     },
     {
       "id": "c27",
       "title": {
-        "en-US": "Chapter XXVII. Of the Birth Aid"
+        "en-US": "Chapter XXVII. Of the Birth Aid",
+        "pt-BR": "Capítulo XXVII. Do sexto auxílio"
       }
     },
     {
       "id": "c28",
       "title": {
-        "en-US": "Chapter XXVIII. Of Sacramental Communion"
+        "en-US": "Chapter XXVIII. Of Sacramental Communion",
+        "pt-BR": "Capítulo XXVIII. Da Comunhão sacramental"
       }
     },
     {
       "id": "c29",
       "title": {
-        "en-US": "Chapter XXIX. Of Sacramental Confession"
+        "en-US": "Chapter XXIX. Of Sacramental Confession",
+        "pt-BR": "Capítulo XXIX. Da Confissão sacramental"
       }
     },
     {
       "id": "c30",
       "title": {
-        "en-US": "Chapter XXX. How to overcome the Impure Passion"
+        "en-US": "Chapter XXX. How to overcome the Impure Passion",
+        "pt-BR": "Capítulo XXX. Como vencer a paixão impura"
       }
     },
     {
       "id": "c31",
       "title": {
-        "en-US": "Chapter XXXI. How many things should be Avoided, so as not to fall into the Vice of Impurity"
+        "en-US": "Chapter XXXI. How many things should be Avoided, so as not to fall into the Vice of Impurity",
+        "pt-BR": "Capítulo XXXI. De quantas coisas devemos fugir para não cair no vício da impureza"
       }
     },
     {
       "id": "c32",
       "title": {
-        "en-US": "Chapter XXXII. What we should do when we have Fallen into this Sin of Impurity"
+        "en-US": "Chapter XXXII. What we should do when we have Fallen into this Sin of Impurity",
+        "pt-BR": "Capítulo XXXII. O que devemos fazer quando caímos neste pecado de impureza"
       }
     },
     {
       "id": "c33",
       "title": {
-        "en-US": "Chapter XXXIII. Of some Motives which should lead the Sinner to turn to God without delay"
+        "en-US": "Chapter XXXIII. Of some Motives which should lead the Sinner to turn to God without delay",
+        "pt-BR": "Capítulo XXXIII. De alguns motivos que devem levar o pecador a voltar-se para Deus sem demora"
       }
     },
     {
       "id": "c34",
       "title": {
-        "en-US": "Chapter XXXIV. How to obtain the Gift of Tears for our Offences against God, and Conversion"
+        "en-US": "Chapter XXXIV. How to obtain the Gift of Tears for our Offences against God, and Conversion",
+        "pt-BR": "Capítulo XXXIV. Como obter o dom das lágrimas pelas nossas ofensas contra Deus, e a conversão"
       }
     },
     {
       "id": "c35",
       "title": {
-        "en-US": "Chapter XXXV. Of some Reasons why Men live without Weeping for their Offences against God, without Virtues, and without Christian Perfection"
+        "en-US": "Chapter XXXV. Of some Reasons why Men live without Weeping for their Offences against God, without Virtues, and without Christian Perfection",
+        "pt-BR": "Capítulo XXXV. De algumas razões por que os homens vivem sem chorar as suas ofensas contra Deus, sem virtudes e sem perfeição cristã"
       }
     },
     {
       "id": "c36",
       "title": {
-        "en-US": "Chapter XXXVI. Of Love towards Enemies"
+        "en-US": "Chapter XXXVI. Of Love towards Enemies",
+        "pt-BR": "Capítulo XXXVI. Do amor aos inimigos"
       }
     },
     {
       "id": "c37",
       "title": {
-        "en-US": "Chapter XXXVIII. Of Examination of Conscience"
+        "en-US": "Chapter XXXVIII. Of Examination of Conscience",
+        "pt-BR": "Capítulo XXXVII. Do exame de consciência"
       }
     },
     {
       "id": "c38",
       "title": {
-        "en-US": "Chapter XXXVIII. Of Two Rules for Living in Peace"
+        "en-US": "Chapter XXXVIII. Of Two Rules for Living in Peace",
+        "pt-BR": "Capítulo XXXVIII. De duas regras para viver em paz"
       }
     }
   ]
