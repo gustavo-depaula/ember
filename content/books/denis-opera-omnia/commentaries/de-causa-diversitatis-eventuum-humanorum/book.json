@@ -14,7 +14,7 @@
   "description": {
     "la": "De causa diversitatis eventuum humanorum.",
     "en-US": "Denis the Carthusian's commentary, literal and then mystical, from the Montreuil edition.",
-    "pt-BR": "O comentário de Dionísio, o Cartuxo, literal e depois místico, da edição de Montreuil."
+    "pt-BR": "Pequeno tratado de Dionísio, o Cartuxo, composto a pedido do cardeal Nicolau de Cusa, sobre a causa da diversidade dos acontecimentos humanos e o livro de Jó, da edição de Montreuil."
   },
   "sources": [
     {
@@ -24,7 +24,8 @@
     }
   ],
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "toc": [
     {
@@ -190,5 +191,12 @@
   ],
   "arrived": {
     "la": "2026-10-21"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
+    }
   }
 }
