@@ -16,13 +16,19 @@
   },
   "composed": "1227",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "anonymous-franciscan/sacrum-commercium",
   "editions": {
     "en-US": {
       "translator": "Montgomery Carmichael",
       "year": 1901
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,151 +45,176 @@
     {
       "id": "c01",
       "title": {
-        "en-US": "Chapter I. In Praise of Poverty"
+        "en-US": "Chapter I. In Praise of Poverty",
+        "pt-BR": "Capítulo I. Em louvor da Pobreza"
       }
     },
     {
       "id": "c02",
       "title": {
-        "en-US": "Chapter II. How the Blessed Francis Made Diligent Search for the Lady Poverty"
+        "en-US": "Chapter II. How the Blessed Francis Made Diligent Search for the Lady Poverty",
+        "pt-BR": "Capítulo II. Como o bem-aventurado Francisco buscou diligentemente a Senhora Pobreza"
       }
     },
     {
       "id": "c03",
       "title": {
-        "en-US": "Chapter III. How Two Old Men Showed the Blessed Francis Where the Might Find the Lady Poverty"
+        "en-US": "Chapter III. How Two Old Men Showed the Blessed Francis Where the Might Find the Lady Poverty",
+        "pt-BR": "Capítulo III. Como dois anciãos mostraram ao bem-aventurado Francisco onde poderia encontrar a Senhora Pobreza"
       }
     },
     {
       "id": "c04",
       "title": {
-        "en-US": "Chapter IV. Of the First Companions of the Blessed Francis"
+        "en-US": "Chapter IV. Of the First Companions of the Blessed Francis",
+        "pt-BR": "Capítulo IV. Dos primeiros companheiros do bem-aventurado Francisco"
       }
     },
     {
       "id": "c05",
       "title": {
-        "en-US": "Chapter V. How the Blessed Francis and His Companions Found the Lady Poverty on the Mountain"
+        "en-US": "Chapter V. How the Blessed Francis and His Companions Found the Lady Poverty on the Mountain",
+        "pt-BR": "Capítulo V. Como o bem-aventurado Francisco e seus companheiros encontraram a Senhora Pobreza no monte"
       }
     },
     {
       "id": "c06",
       "title": {
-        "en-US": "Chapter VI. The Blessed Francis and His Companions, Exalting Her Virtues in Divers Ways, Beseech the Lady Poverty to Abide with Them Forever"
+        "en-US": "Chapter VI. The Blessed Francis and His Companions, Exalting Her Virtues in Divers Ways, Beseech the Lady Poverty to Abide with Them Forever",
+        "pt-BR": "Capítulo VI. O bem-aventurado Francisco e seus companheiros, exaltando de diversos modos as suas virtudes, suplicam à Senhora Pobreza que permaneça para sempre com eles"
       }
     },
     {
       "id": "c07",
       "title": {
-        "en-US": "Chapter VII. The Answer of My Lady Poverty"
+        "en-US": "Chapter VII. The Answer of My Lady Poverty",
+        "pt-BR": "Capítulo VII. A resposta de minha Senhora Pobreza"
       }
     },
     {
       "id": "c08",
       "title": {
-        "en-US": "Chapter VIII. Of the Apostles"
+        "en-US": "Chapter VIII. Of the Apostles",
+        "pt-BR": "Capítulo VIII. Dos apóstolos"
       }
     },
     {
       "id": "c09",
       "title": {
-        "en-US": "Chapter IX. Of the Successors of the Apostles"
+        "en-US": "Chapter IX. Of the Successors of the Apostles",
+        "pt-BR": "Capítulo IX. Dos sucessores dos apóstolos"
       }
     },
     {
       "id": "c10",
       "title": {
-        "en-US": "Chapter X. That Times of Peace Are Unpropitious to Poverty"
+        "en-US": "Chapter X. That Times of Peace Are Unpropitious to Poverty",
+        "pt-BR": "Capítulo X. Que os tempos de paz são desfavoráveis à Pobreza"
       }
     },
     {
       "id": "c11",
       "title": {
-        "en-US": "Chapter XI. Of Persecution"
+        "en-US": "Chapter XI. Of Persecution",
+        "pt-BR": "Capítulo XI. Da Perseguição"
       }
     },
     {
       "id": "c12",
       "title": {
-        "en-US": "Chapter XII. Of the Followers of a Spurious Poverty"
+        "en-US": "Chapter XII. Of the Followers of a Spurious Poverty",
+        "pt-BR": "Capítulo XII. Dos seguidores de uma falsa pobreza"
       }
     },
     {
       "id": "c13",
       "title": {
-        "en-US": "Chapter XIII. Of Avarice"
+        "en-US": "Chapter XIII. Of Avarice",
+        "pt-BR": "Capítulo XIII. Da Avareza"
       }
     },
     {
       "id": "c14",
       "title": {
-        "en-US": "Chapter XIV. How the Lady Poverty Spoke of Good Religious"
+        "en-US": "Chapter XIV. How the Lady Poverty Spoke of Good Religious",
+        "pt-BR": "Capítulo XIV. Como a Senhora Pobreza falou dos bons religiosos"
       }
     },
     {
       "id": "c15",
       "title": {
-        "en-US": "Chapter XV. How Avarice Took the Name of Discretion"
+        "en-US": "Chapter XV. How Avarice Took the Name of Discretion",
+        "pt-BR": "Capítulo XV. Como a Avareza tomou o nome de Discrição"
       }
     },
     {
       "id": "c16",
       "title": {
-        "en-US": "Chapter XVI. How Avarice Took the Name of Prudence"
+        "en-US": "Chapter XVI. How Avarice Took the Name of Prudence",
+        "pt-BR": "Capítulo XVI. Como a Avareza tomou o nome de Prudência"
       }
     },
     {
       "id": "c17",
       "title": {
-        "en-US": "Chapter XVII. How Avarice Called in the Aid of Sloth"
+        "en-US": "Chapter XVII. How Avarice Called in the Aid of Sloth",
+        "pt-BR": "Capítulo XVII. Como a Avareza chamou em seu auxílio a Preguiça"
       }
     },
     {
       "id": "c18",
       "title": {
-        "en-US": "Chapter XVIII. Of the Religious Who Were Conquered by Sloth"
+        "en-US": "Chapter XVIII. Of the Religious Who Were Conquered by Sloth",
+        "pt-BR": "Capítulo XVIII. Dos religiosos que foram vencidos pela Preguiça"
       }
     },
     {
       "id": "c19",
       "title": {
-        "en-US": "Chapter XIX. How the Lady Poverty Sorrowed Over Certain Religious Who Were Poor in the World, and Yet More Prone Than Others to Self-indulgence in Religion"
+        "en-US": "Chapter XIX. How the Lady Poverty Sorrowed Over Certain Religious Who Were Poor in the World, and Yet More Prone Than Others to Self-indulgence in Religion",
+        "pt-BR": "Capítulo XIX. Como a Senhora Pobreza se entristeceu por certos religiosos que eram pobres no mundo e, contudo, mais propensos que os outros à vida cômoda na vida religiosa"
       }
     },
     {
       "id": "c20",
       "title": {
-        "en-US": "Chapter XX. How the Lady Poverty Showed the Blessed Francis the Perfect Walk in the Religious Life"
+        "en-US": "Chapter XX. How the Lady Poverty Showed the Blessed Francis the Perfect Walk in the Religious Life",
+        "pt-BR": "Capítulo XX. Como a Senhora Pobreza mostrou ao bem-aventurado Francisco o caminho perfeito da vida religiosa"
       }
     },
     {
       "id": "c21",
       "title": {
-        "en-US": "Chapter XXI. How the Blessed Francis Made Answer to the Lady Poverty"
+        "en-US": "Chapter XXI. How the Blessed Francis Made Answer to the Lady Poverty",
+        "pt-BR": "Capítulo XXI. Como o bem-aventurado Francisco respondeu à Senhora Pobreza"
       }
     },
     {
       "id": "c22",
       "title": {
-        "en-US": "Chapter XXII. How the Lady Poverty Gave Her Consent"
+        "en-US": "Chapter XXII. How the Lady Poverty Gave Her Consent",
+        "pt-BR": "Capítulo XXII. Como a Senhora Pobreza deu o seu consentimento"
       }
     },
     {
       "id": "c23",
       "title": {
-        "en-US": "Chapter XXIII. How the Blessed Francis Thanked God for the Consent of the Lady Poverty"
+        "en-US": "Chapter XXIII. How the Blessed Francis Thanked God for the Consent of the Lady Poverty",
+        "pt-BR": "Capítulo XXIII. Como o bem-aventurado Francisco agradeceu a Deus o consentimento da Senhora Pobreza"
       }
     },
     {
       "id": "c24",
       "title": {
-        "en-US": "Chapter XXIV. Of the Sojourn of My Lady Poverty with the Brothers"
+        "en-US": "Chapter XXIV. Of the Sojourn of My Lady Poverty with the Brothers",
+        "pt-BR": "Capítulo XXIV. Da permanência de minha Senhora Pobreza com os irmãos"
       }
     },
     {
       "id": "c25",
       "title": {
-        "en-US": "Chapter XXV. How My Lady Poverty Blessed the Brothers, Exhorting Them to Persevere in the Grace Which They Had Received"
+        "en-US": "Chapter XXV. How My Lady Poverty Blessed the Brothers, Exhorting Them to Persevere in the Grace Which They Had Received",
+        "pt-BR": "Capítulo XXV. Como minha Senhora Pobreza abençoou os irmãos, exortando-os a perseverar na graça que haviam recebido"
       }
     }
   ]
