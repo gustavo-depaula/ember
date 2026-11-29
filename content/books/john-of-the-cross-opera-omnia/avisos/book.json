@@ -13,17 +13,23 @@
   "description": {
     "es-ES": "Los avisos y sentencias espirituales de San Juan de la Cruz: los Dichos de luz y amor del autógrafo de Andújar con su prólogo, los Puntos de amor, las Doce estrellas y los avisos copiados por la M. Magdalena del Espíritu Santo y otros. Texto crítico del P. Silverio de Santa Teresa, con sus notas.",
     "en-US": "The spiritual maxims and counsels of St. John of the Cross: the Sayings of Light and Love of the Andújar autograph with their prologue, the Points of Love, the Twelve Stars, and the counsels copied by Mother Magdalena of the Holy Spirit and others. Spanish critical text of P. Silverio de Santa Teresa with his notes.",
-    "pt-BR": "Os avisos e sentenças espirituais de São João da Cruz: os Ditos de luz e amor do autógrafo de Andújar com seu prólogo, os Pontos de amor, as Doze estrelas e os avisos copiados pela M. Madalena do Espírito Santo e outros."
+    "pt-BR": "Os avisos e sentenças espirituais de São João da Cruz: os Ditos de luz e amor do autógrafo de Andújar com seu prólogo, os Pontos de amor, as Doze estrelas e os avisos copiados pela M. Madalena do Espírito Santo e outros. Texto crítico do P. Silverio de Santa Teresa, com suas notas."
   },
   "composed": "1578–1591",
   "languages": [
-    "es-ES"
+    "es-ES",
+    "pt-BR"
   ],
   "work": "john-of-the-cross/avisos",
   "editions": {
     "es-ES": {
       "editor": "P. Silverio de Santa Teresa",
       "year": 1931
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "es-ES",
+      "year": 2026
     }
   },
   "sources": [
@@ -40,37 +46,43 @@
     {
       "id": "avisos-1",
       "title": {
-        "es-ES": "Avisos y sentencias"
+        "es-ES": "Avisos y sentencias",
+        "pt-BR": "Avisos e sentenças"
       }
     },
     {
       "id": "dichos",
       "title": {
-        "es-ES": "Avisos y sentencias espirituales (Dichos de luz y amor)"
+        "es-ES": "Avisos y sentencias espirituales (Dichos de luz y amor)",
+        "pt-BR": "Avisos e sentenças espirituais (Ditos de luz e amor)"
       }
     },
     {
       "id": "puntos-de-amor",
       "title": {
-        "es-ES": "Puntos de amor"
+        "es-ES": "Puntos de amor",
+        "pt-BR": "Pontos de amor"
       }
     },
     {
       "id": "doce-estrellas",
       "title": {
-        "es-ES": "Doce estrellas para llegar a la suma perfección"
+        "es-ES": "Doce estrellas para llegar a la suma perfección",
+        "pt-BR": "Doze estrelas para chegar à suma perfeição"
       }
     },
     {
       "id": "magdalena",
       "title": {
-        "es-ES": "Avisos que tenía la M. Magdalena del Espíritu Santo"
+        "es-ES": "Avisos que tenía la M. Magdalena del Espíritu Santo",
+        "pt-BR": "Avisos que tinha a M. Madalena do Espírito Santo"
       }
     },
     {
       "id": "otros-avisos",
       "title": {
-        "es-ES": "Otros avisos"
+        "es-ES": "Otros avisos",
+        "pt-BR": "Outros avisos"
       }
     }
   ]
