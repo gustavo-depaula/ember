@@ -15,13 +15,19 @@
   },
   "composed": 1535,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "fisher/treatise-of-prayer",
   "editions": {
     "en-US": {
       "editor": "John Fisher, tr. R.A. (1640; EEBO-TCP A00765)",
       "year": 1640
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,19 +44,22 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "A TREATISE OF PRAYER, AND OF THE FRVITS AND maner of praying"
+        "en-US": "A TREATISE OF PRAYER, AND OF THE FRVITS AND maner of praying",
+        "pt-BR": "UM TRATADO DA ORAÇÃO, E DOS FRUTOS E DO MODO DE ORAR"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "Chapter 2"
+        "en-US": "Chapter 2",
+        "pt-BR": "Capítulo 2"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "THE ARMOVR OF S. EPHRAEM"
+        "en-US": "THE ARMOVR OF S. EPHRAEM",
+        "pt-BR": "A ARMADURA DE SANTO EFRÉM"
       }
     }
   ]
