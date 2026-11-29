@@ -15,13 +15,19 @@
   },
   "composed": 1700,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "fenelon/lettres-spirituelles",
   "editions": {
     "en-US": {
       "editor": "James W. Metcalf (New York: M. W. Dodd, 1853)",
       "year": 1853
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,241 +44,281 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Letter I. The advantage of humiliation"
+        "en-US": "Letter I. The advantage of humiliation",
+        "pt-BR": "Carta I. O proveito da humilhação"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "Letter II. How to bear suffering so as to preserve our peace"
+        "en-US": "Letter II. How to bear suffering so as to preserve our peace",
+        "pt-BR": "Carta II. Como suportar o sofrimento de modo a conservar a nossa paz"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "Letter III. The beauty of the cross"
+        "en-US": "Letter III. The beauty of the cross",
+        "pt-BR": "Carta III. A beleza da cruz"
       }
     },
     {
       "id": "chapter-04",
       "title": {
-        "en-US": "Letter IV. The death of self"
+        "en-US": "Letter IV. The death of self",
+        "pt-BR": "Carta IV. A morte do eu"
       }
     },
     {
       "id": "chapter-05",
       "title": {
-        "en-US": "Letter V. Peace lies in simplicity and obedience"
+        "en-US": "Letter V. Peace lies in simplicity and obedience",
+        "pt-BR": "Carta V. A paz está na simplicidade e na obediência"
       }
     },
     {
       "id": "chapter-06",
       "title": {
-        "en-US": "Letter VI. The true source of peace is in the surrender of the will"
+        "en-US": "Letter VI. The true source of peace is in the surrender of the will",
+        "pt-BR": "Carta VI. A verdadeira fonte da paz está na entrega da vontade"
       }
     },
     {
       "id": "chapter-07",
       "title": {
-        "en-US": "Letter VII. True good is only reached by abandonment"
+        "en-US": "Letter VII. True good is only reached by abandonment",
+        "pt-BR": "Carta VII. O verdadeiro bem só se alcança pelo abandono"
       }
     },
     {
       "id": "chapter-08",
       "title": {
-        "en-US": "Letter VIII. Knowledge puffeth up; charity edifieth"
+        "en-US": "Letter VIII. Knowledge puffeth up; charity edifieth",
+        "pt-BR": "Carta VIII. A ciência incha; a caridade edifica"
       }
     },
     {
       "id": "chapter-09",
       "title": {
-        "en-US": "Letter IX. We are not to choose the manner in which our blessings shall be bestowed"
+        "en-US": "Letter IX. We are not to choose the manner in which our blessings shall be bestowed",
+        "pt-BR": "Carta IX. Não nos cabe escolher o modo como as nossas bênçãos nos serão concedidas"
       }
     },
     {
       "id": "chapter-10",
       "title": {
-        "en-US": "Letter X. The discovery and death of self"
+        "en-US": "Letter X. The discovery and death of self",
+        "pt-BR": "Carta X. A descoberta e a morte do eu"
       }
     },
     {
       "id": "chapter-11",
       "title": {
-        "en-US": "Letter XI. The sight of our imperfections should not take away our peace"
+        "en-US": "Letter XI. The sight of our imperfections should not take away our peace",
+        "pt-BR": "Carta XI. A visão das nossas imperfeições não deve tirar-nos a paz"
       }
     },
     {
       "id": "chapter-12",
       "title": {
-        "en-US": "Letter XII. Living by the cross and by faith"
+        "en-US": "Letter XII. Living by the cross and by faith",
+        "pt-BR": "Carta XII. Viver da cruz e da fé"
       }
     },
     {
       "id": "chapter-13",
       "title": {
-        "en-US": "Letter XIII. Despair at our imperfection is a greater obstacle than the imperfection itself"
+        "en-US": "Letter XIII. Despair at our imperfection is a greater obstacle than the imperfection itself",
+        "pt-BR": "Carta XIII. O desespero diante da nossa imperfeição é obstáculo maior do que a própria imperfeição"
       }
     },
     {
       "id": "chapter-14",
       "title": {
-        "en-US": "Letter XIV. Pure faith sees God alone"
+        "en-US": "Letter XIV. Pure faith sees God alone",
+        "pt-BR": "Carta XIV. A fé pura só vê a Deus"
       }
     },
     {
       "id": "chapter-15",
       "title": {
-        "en-US": "Letter XV. Our knowledge stands in the way of our becoming wise"
+        "en-US": "Letter XV. Our knowledge stands in the way of our becoming wise",
+        "pt-BR": "Carta XV. O nosso saber nos impede de nos tornarmos sábios"
       }
     },
     {
       "id": "chapter-16",
       "title": {
-        "en-US": "Letter XVI. Those who endeavor to injure us are to be loved and welcomed as the hand of God"
+        "en-US": "Letter XVI. Those who endeavor to injure us are to be loved and welcomed as the hand of God",
+        "pt-BR": "Carta XVI. Os que procuram prejudicar-nos devem ser amados e acolhidos como a mão de Deus"
       }
     },
     {
       "id": "chapter-17",
       "title": {
-        "en-US": "Letter XVII. Quietness in God our true resource"
+        "en-US": "Letter XVII. Quietness in God our true resource",
+        "pt-BR": "Carta XVII. A quietude em Deus, o nosso verdadeiro recurso"
       }
     },
     {
       "id": "chapter-18",
       "title": {
-        "en-US": "Letter XVIII. True friendships are founded only in God"
+        "en-US": "Letter XVIII. True friendships are founded only in God",
+        "pt-BR": "Carta XVIII. As verdadeiras amizades só se fundam em Deus"
       }
     },
     {
       "id": "chapter-19",
       "title": {
-        "en-US": "Letter XIX. The cross a source of our pleasure"
+        "en-US": "Letter XIX. The cross a source of our pleasure",
+        "pt-BR": "Carta XIX. A cruz, fonte do nosso contentamento"
       }
     },
     {
       "id": "chapter-20",
       "title": {
-        "en-US": "Letter XX. The absence of feeling and the revelation of self no sufficient causes of distress"
+        "en-US": "Letter XX. The absence of feeling and the revelation of self no sufficient causes of distress",
+        "pt-BR": "Carta XX. A falta de sentimento e a revelação do eu não são motivos suficientes de aflição"
       }
     },
     {
       "id": "chapter-21",
       "title": {
-        "en-US": "Letter XXI. The imperfection of others to be borne in love"
+        "en-US": "Letter XXI. The imperfection of others to be borne in love",
+        "pt-BR": "Carta XXI. As imperfeições dos outros devem ser suportadas com amor"
       }
     },
     {
       "id": "chapter-22",
       "title": {
-        "en-US": "Letter XXII. The fear of death not taken away by our own courage, but by the grace of God"
+        "en-US": "Letter XXII. The fear of death not taken away by our own courage, but by the grace of God",
+        "pt-BR": "Carta XXII. O temor da morte não é tirado pela nossa coragem, mas pela graça de Deus"
       }
     },
     {
       "id": "chapter-23",
       "title": {
-        "en-US": "Letter XXIII. Sensitiveness under reproof the surest sign we needed it"
+        "en-US": "Letter XXIII. Sensitiveness under reproof the surest sign we needed it",
+        "pt-BR": "Carta XXIII. A suscetibilidade diante da repreensão é o sinal mais seguro de que precisávamos dela"
       }
     },
     {
       "id": "chapter-24",
       "title": {
-        "en-US": "Letter XXIV. Imperfection only is intolerant of imperfection"
+        "en-US": "Letter XXIV. Imperfection only is intolerant of imperfection",
+        "pt-BR": "Carta XXIV. Só a imperfeição não tolera a imperfeição"
       }
     },
     {
       "id": "chapter-25",
       "title": {
-        "en-US": "Letter XXV. We should listen to God and not to self-love"
+        "en-US": "Letter XXV. We should listen to God and not to self-love",
+        "pt-BR": "Carta XXV. Devemos escutar a Deus, e não ao amor-próprio"
       }
     },
     {
       "id": "chapter-26",
       "title": {
-        "en-US": "Letter XXVI. Absolute trust the shortest road to God"
+        "en-US": "Letter XXVI. Absolute trust the shortest road to God",
+        "pt-BR": "Carta XXVI. A confiança absoluta, o caminho mais curto para Deus"
       }
     },
     {
       "id": "chapter-27",
       "title": {
-        "en-US": "Letter XXVII. The time of temptation and distress is no time to form resolves"
+        "en-US": "Letter XXVII. The time of temptation and distress is no time to form resolves",
+        "pt-BR": "Carta XXVII. O tempo da tentação e da aflição não é tempo de tomar resoluções"
       }
     },
     {
       "id": "chapter-28",
       "title": {
-        "en-US": "Letter XXVIII. Who has love, has all"
+        "en-US": "Letter XXVIII. Who has love, has all",
+        "pt-BR": "Carta XXVIII. Quem tem o amor tem tudo"
       }
     },
     {
       "id": "chapter-29",
       "title": {
-        "en-US": "Letter XXIX. Weakness preferable to strength, and practice better than knowledge"
+        "en-US": "Letter XXIX. Weakness preferable to strength, and practice better than knowledge",
+        "pt-BR": "Carta XXIX. A fraqueza é preferível à força, e a prática é melhor do que o saber"
       }
     },
     {
       "id": "chapter-30",
       "title": {
-        "en-US": "Letter XXX. Beware of the pride of reasoning; the true guide to knowledge is love"
+        "en-US": "Letter XXX. Beware of the pride of reasoning; the true guide to knowledge is love",
+        "pt-BR": "Carta XXX. Guarda-te do orgulho do raciocínio; o verdadeiro guia para o conhecimento é o amor"
       }
     },
     {
       "id": "chapter-31",
       "title": {
-        "en-US": "Letter XXXI. The gifts of God not to be rejected on account of the channel that brings them"
+        "en-US": "Letter XXXI. The gifts of God not to be rejected on account of the channel that brings them",
+        "pt-BR": "Carta XXXI. Os dons de Deus não devem ser rejeitados por causa do canal que os traz"
       }
     },
     {
       "id": "chapter-32",
       "title": {
-        "en-US": "Letter XXXII. Poverty and spoliation the way of Christ"
+        "en-US": "Letter XXXII. Poverty and spoliation the way of Christ",
+        "pt-BR": "Carta XXXII. A pobreza e o despojamento, caminho de Cristo"
       }
     },
     {
       "id": "chapter-33",
       "title": {
-        "en-US": "Letter XXXIII. The will of God our only treasure"
+        "en-US": "Letter XXXIII. The will of God our only treasure",
+        "pt-BR": "Carta XXXIII. A vontade de Deus, nosso único tesouro"
       }
     },
     {
       "id": "chapter-34",
       "title": {
-        "en-US": "Letter XXXIV. Abandonment not a heroic sacrifice, but a simple sinking into the will of God"
+        "en-US": "Letter XXXIV. Abandonment not a heroic sacrifice, but a simple sinking into the will of God",
+        "pt-BR": "Carta XXXIV. O abandono não é um sacrifício heroico, mas um simples afundar-se na vontade de Deus"
       }
     },
     {
       "id": "chapter-35",
       "title": {
-        "en-US": "Letter XXXV. Daily dying takes the place of final death"
+        "en-US": "Letter XXXV. Daily dying takes the place of final death",
+        "pt-BR": "Carta XXXV. O morrer de cada dia toma o lugar da morte final"
       }
     },
     {
       "id": "chapter-36",
       "title": {
-        "en-US": "Letter XXXVI. Suffering belongs to the living, not the dead"
+        "en-US": "Letter XXXVI. Suffering belongs to the living, not the dead",
+        "pt-BR": "Carta XXXVI. O sofrimento pertence aos vivos, não aos mortos"
       }
     },
     {
       "id": "chapter-37",
       "title": {
-        "en-US": "Letter XXXVII. The limits of our grace are those of our temptation"
+        "en-US": "Letter XXXVII. The limits of our grace are those of our temptation",
+        "pt-BR": "Carta XXXVII. Os limites da nossa graça são os da nossa tentação"
       }
     },
     {
       "id": "chapter-38",
       "title": {
-        "en-US": "Letter XXXVIII. Resisting God, an effectual bar to grace"
+        "en-US": "Letter XXXVIII. Resisting God, an effectual bar to grace",
+        "pt-BR": "Carta XXXVIII. Resistir a Deus, obstáculo eficaz à graça"
       }
     },
     {
       "id": "chapter-39",
       "title": {
-        "en-US": "Letter XXXIX. God speaks more effectually in the soul, than to it"
+        "en-US": "Letter XXXIX. God speaks more effectually in the soul, than to it",
+        "pt-BR": "Carta XXXIX. Deus fala mais eficazmente na alma do que à alma"
       }
     },
     {
       "id": "chapter-40",
       "title": {
-        "en-US": "Letter XL. The circumcision of the heart"
+        "en-US": "Letter XL. The circumcision of the heart",
+        "pt-BR": "Carta XL. A circuncisão do coração"
       }
     }
   ]

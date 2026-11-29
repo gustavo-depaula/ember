@@ -1,0 +1,9 @@
+# Carta VIII. A ciência incha; a caridade edifica
+
+Alegra-me saber das tuas disposições e ver que me comunicas com simplicidade tudo o que se passa em ti. Nunca hesites em escrever-me tudo o que pensares que Deus pede.
+
+Não é nada surpreendente que tenhas uma espécie de ambição ciumenta de progredir na vida espiritual e de ter intimidade com pessoas distintas que são piedosas. Tais coisas, por natureza, lisonjeiam muito o nosso amor-próprio, que as busca avidamente. Mas não devemos procurar satisfazer essa ambição fazendo grandes progressos na vida religiosa e cultivando o convívio de pessoas de alta posição; o nosso objetivo deve ser morrer para as delícias lisonjeiras do amor-próprio, tornando-nos humildes e enamorados da obscuridade e do desprezo, e ter um olhar simples, voltado só para Deus.
+
+Podemos ouvir falar de perfeição sem fim e familiarizar-nos perfeitamente com a sua linguagem, e no entanto estar tão longe de alcançá-la como sempre. O nosso grande objetivo deve ser fazer-nos surdos ao eu, escutar a Deus em silêncio, renunciar a toda vaidade e dedicar-nos à virtude sólida. Falemos pouco e façamos muito, sem pensar se somos observados ou não.
+
+Deus te ensinará mais do que os cristãos mais experientes, e melhor do que todos os livros que o mundo já viu. E qual é o teu objetivo nessa caça tão ávida ao saber? Não sabes que tudo de que precisamos é ser pobres de espírito e não saber outra coisa senão Cristo, e Cristo crucificado? A ciência incha; só a caridade edifica (1 Coríntios 8:1). Contenta-te, pois, só com a caridade. O quê! Será possível que o amor de Deus e o abandono de si por amor dele só se alcancem pela aquisição de tanto saber? Já tens mais do que usas, e precisas muito menos de novas luzes do que da prática do que já sabes. Oh, como nos enganamos quando supomos que progredimos porque a nossa vã curiosidade se satisfaz com a iluminação do intelecto! Sê humilde e não esperes dos homens os dons de Deus.

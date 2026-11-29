@@ -1,0 +1,5 @@
+# Carta XXVI. A confiança absoluta, o caminho mais curto para Deus
+
+Não tenho dúvida de que Deus te trata constantemente como um dos seus amigos, isto é, com cruzes, sofrimentos e humilhações. Os caminhos e meios de que Deus se serve para atrair as almas a si realizam o seu desígnio muito mais rápida e eficazmente do que todos os esforços da criatura; pois destroem o amor-próprio pela própria raiz, onde, com todo o nosso esforço, mal conseguiríamos descobri-lo. Deus conhece todos os seus meandros e o ataca nas suas fortalezas mais sólidas.
+
+Se tivéssemos força e fé bastantes para nos confiar inteiramente a Deus e segui-lo com simplicidade aonde quer que Ele nos conduzisse, não precisaríamos de nenhum grande esforço do espírito para chegar à perfeição. Mas, como somos tão fracos na fé que exigimos conhecer todo o caminho sem confiar em Deus, a nossa estrada se alonga e os nossos assuntos espirituais se atrasam. Abandona-te tão absolutamente quanto possível a Deus, e continua a fazê-lo até o teu último suspiro, e Ele nunca te desamparará.

@@ -1,0 +1,3 @@
+# Carta I. O proveito da humilhação
+
+Peço muitas vezes a Deus que te guarde no côncavo da sua mão. O ponto mais essencial é a humildade. Ela é útil para tudo, pois produz um espírito dócil que torna tudo fácil. Serias mais culpado do que muitos outros se opusesses alguma resistência a Deus neste ponto. Por um lado, recebeste abundante luz e graça sobre a necessidade de te tornares como uma criancinha; por outro, ninguém teve uma experiência mais própria para humilhar o coração e destruir a confiança em si mesmo. O grande proveito que se tira da experiência da nossa fraqueza é tornar-nos humildes e obedientes. O Senhor te guarde!

@@ -1,0 +1,3 @@
+# Carta VII. O verdadeiro bem só se alcança pelo abandono
+
+O mal converte-se em bem quando é recebido com paciência por amor de Deus; e o bem converte-se em mal quando nos apegamos a ele por amor de nós mesmos. O verdadeiro bem está só no desapego e no abandono a Deus. Estás agora na provação; põe-te com confiança e sem reserva em suas mãos. O que eu não sacrificaria para te ver mais uma vez recobrar a saúde do corpo, mas enjoar-te de todo o coração do amor do mundo! O apego a nós mesmos é mil vezes mais infeccioso do que um veneno contagioso, pois contém a peçonha do eu. Rezo por ti de todo o coração.

@@ -1,0 +1,3 @@
+# Carta XII. Viver da cruz e da fé
+
+Tudo é cruz; não tenho outra alegria senão a amargura; mas a cruz mais pesada deve ser levada em paz. Às vezes não se pode nem carregá-la nem arrastá-la; só podemos cair debaixo dela, esmagados e exaustos. Peço a Deus que te poupe o mais possível ao repartir o teu sofrimento; é o nosso pão de cada dia; só Deus sabe de quanto precisamos; e temos de viver na fé, alimentando-nos dos meios de morte, confiantes, embora não o vejamos, de que Deus, com secreta compaixão, proporciona as nossas provações ao socorro despercebido que Ele administra no íntimo. Esta vida de fé é a mais penetrante de todas as mortes.

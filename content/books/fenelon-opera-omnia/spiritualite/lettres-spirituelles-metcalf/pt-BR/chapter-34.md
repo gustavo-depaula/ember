@@ -1,0 +1,7 @@
+# Carta XXXIV. O abandono não é um sacrifício heroico, mas um simples afundar-se na vontade de Deus
+
+A tua única tarefa, minha querida filha, é suportar as tuas enfermidades de corpo e de espírito. Quando sou fraco, diz o Apóstolo, então é que sou forte; a força se aperfeiçoa na fraqueza. Só somos fortes em Deus na medida em que somos fracos em nós mesmos; a tua fraqueza será a tua força se a aceitares com toda a humildade.
+
+Somos tentados a crer que a fraqueza e a humildade são incompatíveis com o abandono, porque este é apresentado como um ato generoso da alma pelo qual ela testemunha o seu grande amor e faz os sacrifícios mais heroicos. Mas um verdadeiro abandono não corresponde de modo algum a essa descrição lisonjeira; é um simples repousar no amor de Deus, como uma criança repousa nos braços da mãe. Um abandono perfeito deve chegar até a abandonar o próprio abandono. Renunciamos a nós mesmos sem o saber; se o soubéssemos, a renúncia já não seria completa, pois não pode haver apoio maior do que a consciência de estarmos inteiramente entregues.
+
+O abandono consiste, não em fazer grandes coisas em que o eu se deleite, mas simplesmente em suportar a nossa fraqueza e a nossa enfermidade, em deixar tudo como está. É pacífico, pois já não seria sincero se ainda estivéssemos inquietos a respeito de alguma coisa a que renunciamos. É assim que o abandono é a fonte da verdadeira paz; se não temos paz, é porque o nosso abandono é extremamente imperfeito.

@@ -1,0 +1,3 @@
+# Carta XXXV. O morrer de cada dia toma o lugar da morte final
+
+Devemos carregar as nossas cruzes; o eu é a maior delas; não estamos inteiramente livres dele enquanto não pudermos tolerar-nos a nós mesmos com tanta simplicidade e paciência como toleramos o próximo. Se morrermos em parte cada dia da nossa vida, teremos muito pouco que fazer no último. Aquilo que tanto tememos no futuro não nos causará medo algum quando chegar, se não permitirmos que os seus terrores sejam exagerados pelas ansiedades inquietas do amor-próprio. Suporta-te a ti mesmo, e consente com toda a humildade em ser suportado pelo teu próximo. Oh, como estas pequenas mortes de cada dia destruirão por completo o poder do morrer final!
