@@ -18,13 +18,19 @@
   },
   "composed": "c. 1153-1162",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "richard/benjamin-minor",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 196)",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,523 +47,610 @@
     {
       "id": "c001",
       "title": {
-        "la": "Caput primum. De studio sapientiae, et ejus commendatione. Benjamin adolescentulus in mentis excessu (Psal. Lxvii)."
+        "la": "Caput primum. De studio sapientiae, et ejus commendatione. Benjamin adolescentulus in mentis excessu (Psal. Lxvii).",
+        "pt-BR": "Capítulo primeiro. Do estudo da sabedoria e do seu louvor. Benjamim, jovenzinho, em excesso da mente (Salmo 67)."
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "Caput II. De desiderio justitiae, et ejus proprietate."
+        "la": "Caput II. De desiderio justitiae, et ejus proprietate.",
+        "pt-BR": "Capítulo II. Do desejo da justiça e da sua propriedade."
       }
     },
     {
       "id": "c003",
       "title": {
-        "la": "Caput III. De gemino totius boni fonte, ratione videlicet et affectione."
+        "la": "Caput III. De gemino totius boni fonte, ratione videlicet et affectione.",
+        "pt-BR": "Capítulo III. Da dupla fonte de todo bem, a saber, a razão e a afeição."
       }
     },
     {
       "id": "c004",
       "title": {
-        "la": "Caput IV. Quomodo per studium sapientiae animus latenter saepe inducitur ad exercitia justitiae."
+        "la": "Caput IV. Quomodo per studium sapientiae animus latenter saepe inducitur ad exercitia justitiae.",
+        "pt-BR": "Capítulo IV. Como, pelo estudo da sabedoria, o espírito é muitas vezes levado ocultamente aos exercícios da justiça."
       }
     },
     {
       "id": "c005",
       "title": {
-        "la": "Caput V. Quomodo imaginatio subserviat rationi, sensualitas affectioni."
+        "la": "Caput V. Quomodo imaginatio subserviat rationi, sensualitas affectioni.",
+        "pt-BR": "Capítulo V. Como a imaginação serve à razão, e a sensualidade à afeição."
       }
     },
     {
       "id": "c006",
       "title": {
-        "la": "Caput VI. De vitio imaginationis et sensualitatis."
+        "la": "Caput VI. De vitio imaginationis et sensualitatis.",
+        "pt-BR": "Capítulo VI. Do vício da imaginação e da sensualidade."
       }
     },
     {
       "id": "c007",
       "title": {
-        "la": "Caput VII. Qui sint affectus principales, et quo ordine vel modo redigantur in virtutes."
+        "la": "Caput VII. Qui sint affectus principales, et quo ordine vel modo redigantur in virtutes.",
+        "pt-BR": "Capítulo VII. Quais são os afetos principais, e em que ordem ou de que modo se convertem em virtudes."
       }
     },
     {
       "id": "c008",
       "title": {
-        "la": "Caput VIII. Quomodo, vel unde oriatur ordinatus timor."
+        "la": "Caput VIII. Quomodo, vel unde oriatur ordinatus timor.",
+        "pt-BR": "Capítulo VIII. Como, ou de onde, nasce o temor ordenado."
       }
     },
     {
       "id": "c009",
       "title": {
-        "la": "Caput IX. Quomodo oriatur vel ordinetur dolor."
+        "la": "Caput IX. Quomodo oriatur vel ordinetur dolor.",
+        "pt-BR": "Capítulo IX. Como nasce ou se ordena a dor."
       }
     },
     {
       "id": "c010",
       "title": {
-        "la": "Caput X. Quomodo oriatur vel ordinetur spes."
+        "la": "Caput X. Quomodo oriatur vel ordinetur spes.",
+        "pt-BR": "Capítulo X. Como nasce ou se ordena a esperança."
       }
     },
     {
       "id": "c011",
       "title": {
-        "la": "Caput XI. Quando oriatur vel ordinetur amor."
+        "la": "Caput XI. Quando oriatur vel ordinetur amor.",
+        "pt-BR": "Capítulo XI. Quando nasce ou se ordena o amor."
       }
     },
     {
       "id": "c012",
       "title": {
-        "la": "Caput XII. Quid sit proprium amoris."
+        "la": "Caput XII. Quid sit proprium amoris.",
+        "pt-BR": "Capítulo XII. O que é próprio do amor."
       }
     },
     {
       "id": "c013",
       "title": {
-        "la": "Caput XIII. Quomodo per invisibilium amorem mens instigetur ad invisibilium investigationem."
+        "la": "Caput XIII. Quomodo per invisibilium amorem mens instigetur ad invisibilium investigationem.",
+        "pt-BR": "Capítulo XIII. Como, pelo amor das coisas invisíveis, a mente é instigada à investigação das coisas invisíveis."
       }
     },
     {
       "id": "c014",
       "title": {
-        "la": "Caput XIV. Quae sit prima via omni ingredienti ad invisibilium contemplationem, videlicet per imaginationem."
+        "la": "Caput XIV. Quae sit prima via omni ingredienti ad invisibilium contemplationem, videlicet per imaginationem.",
+        "pt-BR": "Capítulo XIV. Qual é o primeiro caminho para todo aquele que entra na contemplação das coisas invisíveis, a saber, pela imaginação."
       }
     },
     {
       "id": "c015",
       "title": {
-        "la": "Caput XV. Quomodo infirmorum speculationi divinae Scripturae alludant."
+        "la": "Caput XV. Quomodo infirmorum speculationi divinae Scripturae alludant.",
+        "pt-BR": "Capítulo XV. Como as divinas Escrituras se acomodam à especulação dos fracos."
       }
     },
     {
       "id": "c016",
       "title": {
-        "la": "Caput XVI. Quod imaginatio alia sit bestialis, alia rationalis."
+        "la": "Caput XVI. Quod imaginatio alia sit bestialis, alia rationalis.",
+        "pt-BR": "Capítulo XVI. Que há uma imaginação bestial e outra racional."
       }
     },
     {
       "id": "c017",
       "title": {
-        "la": "Caput XVII. Quod cum imaginationem, rationem, voluntatem dicimus, diversis modis id accipimus."
+        "la": "Caput XVII. Quod cum imaginationem, rationem, voluntatem dicimus, diversis modis id accipimus.",
+        "pt-BR": "Capítulo XVII. Que, quando dizemos imaginação, razão, vontade, o tomamos em diversos sentidos."
       }
     },
     {
       "id": "c018",
       "title": {
-        "la": "Caput XVIII. De gemina speculatione, quae surgit ex imaginatione."
+        "la": "Caput XVIII. De gemina speculatione, quae surgit ex imaginatione.",
+        "pt-BR": "Capítulo XVIII. Da dupla especulação que nasce da imaginação."
       }
     },
     {
       "id": "c019",
       "title": {
-        "la": "Caput XIX. De prima speculatione, et ejus proprietate."
+        "la": "Caput XIX. De prima speculatione, et ejus proprietate.",
+        "pt-BR": "Capítulo XIX. Da primeira especulação e da sua propriedade."
       }
     },
     {
       "id": "c020",
       "title": {
-        "la": "Caput XX. De officio primae speculationis."
+        "la": "Caput XX. De officio primae speculationis.",
+        "pt-BR": "Capítulo XX. Do ofício da primeira especulação."
       }
     },
     {
       "id": "c021",
       "title": {
-        "la": "Caput XXI. De utilitate primae speculationis."
+        "la": "Caput XXI. De utilitate primae speculationis.",
+        "pt-BR": "Capítulo XXI. Da utilidade da primeira especulação."
       }
     },
     {
       "id": "c022",
       "title": {
-        "la": "Caput XXII. De secunda speculatione, et ejus proprietate."
+        "la": "Caput XXII. De secunda speculatione, et ejus proprietate.",
+        "pt-BR": "Capítulo XXII. Da segunda especulação e da sua propriedade."
       }
     },
     {
       "id": "c023",
       "title": {
-        "la": "Caput XXIII. Quid sit familiare, seu etiam speciale speculationi secundae."
+        "la": "Caput XXIII. Quid sit familiare, seu etiam speciale speculationi secundae.",
+        "pt-BR": "Capítulo XXIII. O que é familiar, ou mesmo próprio, da segunda especulação."
       }
     },
     {
       "id": "c024",
       "title": {
-        "la": "Caput XXIV. Quanta sit jucunditas speculationis secundae."
+        "la": "Caput XXIV. Quanta sit jucunditas speculationis secundae.",
+        "pt-BR": "Capítulo XXIV. Quão grande é o encanto da segunda especulação."
       }
     },
     {
       "id": "c025",
       "title": {
-        "la": "Caput XXV. De gemina virtutum prole quae nascitur ex edomita sensualitate."
+        "la": "Caput XXV. De gemina virtutum prole quae nascitur ex edomita sensualitate.",
+        "pt-BR": "Capítulo XXV. Da dupla prole de virtudes que nasce da sensualidade domada."
       }
     },
     {
       "id": "c026",
       "title": {
-        "la": "Caput XXVI. De rigore abstinentiae, et vigore patientiae, et eorum proprietate."
+        "la": "Caput XXVI. De rigore abstinentiae, et vigore patientiae, et eorum proprietate.",
+        "pt-BR": "Capítulo XXVI. Do rigor da abstinência e do vigor da paciência, e da sua propriedade."
       }
     },
     {
       "id": "c027",
       "title": {
-        "la": "Caput XXVII. Quod sensualitatis appetitus non temperatur, si imaginationis evagatio non restringitur."
+        "la": "Caput XXVII. Quod sensualitatis appetitus non temperatur, si imaginationis evagatio non restringitur.",
+        "pt-BR": "Capítulo XXVII. Que o apetite da sensualidade não se tempera se não se refreia o vaguear da imaginação."
       }
     },
     {
       "id": "c028",
       "title": {
-        "la": "Caput XXVIII. Quomodo per abstinentiam et patientiam animus roboratur ad omnem obedientiam."
+        "la": "Caput XXVIII. Quomodo per abstinentiam et patientiam animus roboratur ad omnem obedientiam.",
+        "pt-BR": "Capítulo XXVIII. Como, pela abstinência e pela paciência, o espírito se fortalece para toda obediência."
       }
     },
     {
       "id": "c029",
       "title": {
-        "la": "Caput XXIX. Quomodo ex abstinentia, humana laus surgit, et quam caute ejus appetitus temperandus sit."
+        "la": "Caput XXIX. Quomodo ex abstinentia, humana laus surgit, et quam caute ejus appetitus temperandus sit.",
+        "pt-BR": "Capítulo XXIX. Como da abstinência nasce o louvor humano, e com quanta cautela se deve temperar o seu apetite."
       }
     },
     {
       "id": "c030",
       "title": {
-        "la": "Caput XXX. Unde maxime soleat laus surgere, et quod vera laus sit de recta voluntate."
+        "la": "Caput XXX. Unde maxime soleat laus surgere, et quod vera laus sit de recta voluntate.",
+        "pt-BR": "Capítulo XXX. De onde costuma nascer sobretudo o louvor, e que o verdadeiro louvor é o da vontade reta."
       }
     },
     {
       "id": "c031",
       "title": {
-        "la": "Caput XXXI. Quomodo virtutibus praedictis muniatur tam disciplina cordis, quam corporis."
+        "la": "Caput XXXI. Quomodo virtutibus praedictis muniatur tam disciplina cordis, quam corporis.",
+        "pt-BR": "Capítulo XXXI. Como, pelas virtudes mencionadas, se protege tanto a disciplina do coração como a do corpo."
       }
     },
     {
       "id": "c032",
       "title": {
-        "la": "Caput XXXII. Quod disciplina cogitationum non possit custodiri sine disciplina sensuum."
+        "la": "Caput XXXII. Quod disciplina cogitationum non possit custodiri sine disciplina sensuum.",
+        "pt-BR": "Capítulo XXXII. Que a disciplina dos pensamentos não pode ser guardada sem a disciplina dos sentidos."
       }
     },
     {
       "id": "c033",
       "title": {
-        "la": "Caput XXXIII. Quomodo in cordis custodia vicissim sibi virtutes praedictae cooperentur."
+        "la": "Caput XXXIII. Quomodo in cordis custodia vicissim sibi virtutes praedictae cooperentur.",
+        "pt-BR": "Capítulo XXXIII. Como, na guarda do coração, as virtudes mencionadas cooperam umas com as outras."
       }
     },
     {
       "id": "c034",
       "title": {
-        "la": "Caput XXXIV. Quod perfectam patientiam semper comitatur misericordia."
+        "la": "Caput XXXIV. Quod perfectam patientiam semper comitatur misericordia.",
+        "pt-BR": "Capítulo XXXIV. Que a misericórdia sempre acompanha a paciência perfeita."
       }
     },
     {
       "id": "c035",
       "title": {
-        "la": "Caput XXXV. Commendatio perfectae patientiae."
+        "la": "Caput XXXV. Commendatio perfectae patientiae.",
+        "pt-BR": "Capítulo XXXV. Louvor da paciência perfeita."
       }
     },
     {
       "id": "c036",
       "title": {
-        "la": "Caput XXXVI. Quomodo, vel quo ordine oriatur verum gaudium."
+        "la": "Caput XXXVI. Quomodo, vel quo ordine oriatur verum gaudium.",
+        "pt-BR": "Capítulo XXXVI. Como, ou em que ordem, nasce a verdadeira alegria."
       }
     },
     {
       "id": "c037",
       "title": {
-        "la": "Caput XXXVII. Comparatio interioris et exterioris dulcedinis."
+        "la": "Caput XXXVII. Comparatio interioris et exterioris dulcedinis.",
+        "pt-BR": "Capítulo XXXVII. Comparação entre a doçura interior e a exterior."
       }
     },
     {
       "id": "c038",
       "title": {
-        "la": "Caput XXXVIII. Quid soleat impedire illud internum gaudium."
+        "la": "Caput XXXVIII. Quid soleat impedire illud internum gaudium.",
+        "pt-BR": "Capítulo XXXVIII. O que costuma impedir aquela alegria interior."
       }
     },
     {
       "id": "c039",
       "title": {
-        "la": "Caput XXXIX. Quomodo interna dulcedo soleat animum et ad fortia roborare, et ad humilia inclinare."
+        "la": "Caput XXXIX. Quomodo interna dulcedo soleat animum et ad fortia roborare, et ad humilia inclinare.",
+        "pt-BR": "Capítulo XXXIX. Como a doçura interior costuma fortalecer o espírito para as coisas árduas e incliná-lo às humildes."
       }
     },
     {
       "id": "c040",
       "title": {
-        "la": "Caput XL. Quomodo vel quo ordine oriatur in nobis odium vitiorum."
+        "la": "Caput XL. Quomodo vel quo ordine oriatur in nobis odium vitiorum.",
+        "pt-BR": "Capítulo XL. Como, ou em que ordem, nasce em nós o ódio aos vícios."
       }
     },
     {
       "id": "c041",
       "title": {
-        "la": "Caput XLI. Quam sit rarum ex vero vitiorum odio, zelum rectitudinis habere."
+        "la": "Caput XLI. Quam sit rarum ex vero vitiorum odio, zelum rectitudinis habere.",
+        "pt-BR": "Capítulo XLI. Quão raro é ter, por verdadeiro ódio aos vícios, o zelo da retidão."
       }
     },
     {
       "id": "c042",
       "title": {
-        "la": "Caput XLII. Quod sit officium veri zelatoris."
+        "la": "Caput XLII. Quod sit officium veri zelatoris.",
+        "pt-BR": "Capítulo XLII. Qual é o ofício do verdadeiro zelador."
       }
     },
     {
       "id": "c043",
       "title": {
-        "la": "Caput XLIII. Quod veri zelatoris sit vigilare, non solum contra saevitiam, sed etiam contra fraudulentiam."
+        "la": "Caput XLIII. Quod veri zelatoris sit vigilare, non solum contra saevitiam, sed etiam contra fraudulentiam.",
+        "pt-BR": "Capítulo XLIII. Que é próprio do verdadeiro zelador vigiar não só contra a crueldade, mas também contra a fraude."
       }
     },
     {
       "id": "c044",
       "title": {
-        "la": "Caput XLIV. Quale sit, vel quantum habere perfectum zelum animarum."
+        "la": "Caput XLIV. Quale sit, vel quantum habere perfectum zelum animarum.",
+        "pt-BR": "Capítulo XLIV. Que coisa é, e quão grande, ter o perfeito zelo das almas."
       }
     },
     {
       "id": "c045",
       "title": {
-        "la": "Caput XLV. Quomodo, vel unde oriatur ordinatus pudor."
+        "la": "Caput XLV. Quomodo, vel unde oriatur ordinatus pudor.",
+        "pt-BR": "Capítulo XLV. Como, ou de onde, nasce o pudor ordenado."
       }
     },
     {
       "id": "c046",
       "title": {
-        "la": "Caput XLVI. Quis, vel qualis sit ordinatus pudor."
+        "la": "Caput XLVI. Quis, vel qualis sit ordinatus pudor.",
+        "pt-BR": "Capítulo XLVI. Qual é, e de que natureza, o pudor ordenado."
       }
     },
     {
       "id": "c047",
       "title": {
-        "la": "Caput XLVII. Quam sit rarum habere pudorem verum."
+        "la": "Caput XLVII. Quam sit rarum habere pudorem verum.",
+        "pt-BR": "Capítulo XLVII. Quão raro é ter verdadeiro pudor."
       }
     },
     {
       "id": "c048",
       "title": {
-        "la": "Caput XLVIII. Quid sit proprium pudoris."
+        "la": "Caput XLVIII. Quid sit proprium pudoris.",
+        "pt-BR": "Capítulo XLVIII. O que é próprio do pudor."
       }
     },
     {
       "id": "c049",
       "title": {
-        "la": "Caput XLIX. De utilitate et venustate verecundiae."
+        "la": "Caput XLIX. De utilitate et venustate verecundiae.",
+        "pt-BR": "Capítulo XLIX. Da utilidade e da graça do recato."
       }
     },
     {
       "id": "c050",
       "title": {
-        "la": "Caput L. Quomodo verecunda mens modestiae metas transgreditur, cum per superbiam et vanam gloriam corrumpitur."
+        "la": "Caput L. Quomodo verecunda mens modestiae metas transgreditur, cum per superbiam et vanam gloriam corrumpitur.",
+        "pt-BR": "Capítulo L. Como a mente recatada ultrapassa os limites da modéstia quando é corrompida pela soberba e pela vanglória."
       }
     },
     {
       "id": "c051",
       "title": {
-        "la": "Caput LI. Quomodo verecunda mens ab intentionis suae rectitudine dejicitur."
+        "la": "Caput LI. Quomodo verecunda mens ab intentionis suae rectitudine dejicitur.",
+        "pt-BR": "Capítulo LI. Como a mente recatada é derrubada da retidão da sua intenção."
       }
     },
     {
       "id": "c052",
       "title": {
-        "la": "Caput LII Quomodo sub uno eodemque tempore unde una corrumpitur, inde aliae virtutes quandoque nutriuntur."
+        "la": "Caput LII Quomodo sub uno eodemque tempore unde una corrumpitur, inde aliae virtutes quandoque nutriuntur.",
+        "pt-BR": "Capítulo LII. Como, num só e mesmo tempo, daquilo mesmo com que uma virtude se corrompe, outras por vezes se nutrem."
       }
     },
     {
       "id": "c053",
       "title": {
-        "la": "Caput LIII. Cum quanta instantia, vel cautela corrigenda sit intentio depravata."
+        "la": "Caput LIII. Cum quanta instantia, vel cautela corrigenda sit intentio depravata.",
+        "pt-BR": "Capítulo LIII. Com quanta insistência e cautela se deve corrigir a intenção depravada."
       }
     },
     {
       "id": "c054",
       "title": {
-        "la": "Caput LIV. Quomodo, vel quam caute oporteat intentionem mutare, et morum honesta non deserere."
+        "la": "Caput LIV. Quomodo, vel quam caute oporteat intentionem mutare, et morum honesta non deserere.",
+        "pt-BR": "Capítulo LIV. Como, e com quanta cautela, convém mudar a intenção sem abandonar a honestidade dos costumes."
       }
     },
     {
       "id": "c055",
       "title": {
-        "la": "Caput LV. Qua maxime consideratione debeamus intentionis depravationem castigare."
+        "la": "Caput LV. Qua maxime consideratione debeamus intentionis depravationem castigare.",
+        "pt-BR": "Capítulo LV. Com que consideração sobretudo devemos castigar a depravação da intenção."
       }
     },
     {
       "id": "c056",
       "title": {
-        "la": "Caput LVI. Quod mens in omni corruptione sua debeat et patienter dolere, et de sua correctione non desperare."
+        "la": "Caput LVI. Quod mens in omni corruptione sua debeat et patienter dolere, et de sua correctione non desperare.",
+        "pt-BR": "Capítulo LVI. Que a mente, em toda a sua corrupção, deve doer-se com paciência e não desesperar da sua correção."
       }
     },
     {
       "id": "c057",
       "title": {
-        "la": "Caput LVII. Quomodo, vel quam caute per exprobrationem peccati vel per exactionem debiti, debeat corrupta mens flagellari."
+        "la": "Caput LVII. Quomodo, vel quam caute per exprobrationem peccati vel per exactionem debiti, debeat corrupta mens flagellari.",
+        "pt-BR": "Capítulo LVII. Como, e com quanta cautela, a mente corrompida deve ser flagelada pela exprobração do pecado ou pela exigência da dívida."
       }
     },
     {
       "id": "c058",
       "title": {
-        "la": "Caput LVIII. Quomodo per nimiam afflictionem mens quandoque usque ad impudentiam effrenatur."
+        "la": "Caput LVIII. Quomodo per nimiam afflictionem mens quandoque usque ad impudentiam effrenatur.",
+        "pt-BR": "Capítulo LVIII. Como, por excessiva aflição, a mente às vezes se desenfreia até a impudência."
       }
     },
     {
       "id": "c059",
       "title": {
-        "la": "Caput LIX. Quod nec ordinata verecundia sit bona, nisi sit et moderata."
+        "la": "Caput LIX. Quod nec ordinata verecundia sit bona, nisi sit et moderata.",
+        "pt-BR": "Capítulo LIX. Que nem o recato ordenado é bom se não for também moderado."
       }
     },
     {
       "id": "c060",
       "title": {
-        "la": "Caput LX. De principalium affectuum numero, et ordinandi modo compendiosa recapitulatio."
+        "la": "Caput LX. De principalium affectuum numero, et ordinandi modo compendiosa recapitulatio.",
+        "pt-BR": "Capítulo LX. Recapitulação breve do número dos afetos principais e do modo de ordená-los."
       }
     },
     {
       "id": "c061",
       "title": {
-        "la": "Caput LXI. Quod affectus ordinati veraciter sunt boni, si sunt et moderati."
+        "la": "Caput LXI. Quod affectus ordinati veraciter sunt boni, si sunt et moderati.",
+        "pt-BR": "Capítulo LXI. Que os afetos ordenados são verdadeiramente bons se são também moderados."
       }
     },
     {
       "id": "c062",
       "title": {
-        "la": "Caput LXII. Quibus modis timor mensuram aequitatis transgreditur."
+        "la": "Caput LXII. Quibus modis timor mensuram aequitatis transgreditur.",
+        "pt-BR": "Capítulo LXII. De que modos o temor ultrapassa a medida da equidade."
       }
     },
     {
       "id": "c063",
       "title": {
-        "la": "Caput LXIII. Ad quam impudentem evagationem nimius timor mentem prostituit."
+        "la": "Caput LXIII. Ad quam impudentem evagationem nimius timor mentem prostituit.",
+        "pt-BR": "Capítulo LXIII. A que impudente vaguear o temor excessivo prostitui a mente."
       }
     },
     {
       "id": "c064",
       "title": {
-        "la": "Caput LXIV. De vi, vel efficacia timoris sine quo nec mala deserimus, nec bona inchoamus."
+        "la": "Caput LXIV. De vi, vel efficacia timoris sine quo nec mala deserimus, nec bona inchoamus.",
+        "pt-BR": "Capítulo LXIV. Da força e eficácia do temor, sem o qual nem abandonamos os males nem começamos os bens."
       }
     },
     {
       "id": "c065",
       "title": {
-        "la": "Caput LXV. De principalitate timoris, et aliis affectibus qui quibus principentur."
+        "la": "Caput LXV. De principalitate timoris, et aliis affectibus qui quibus principentur.",
+        "pt-BR": "Capítulo LXV. Da primazia do temor, e de quais afetos presidem a quais."
       }
     },
     {
       "id": "c066",
       "title": {
-        "la": "Caput LXVI. Quomodo virtutes in vitia vertantur nisi per discretionem moderentur."
+        "la": "Caput LXVI. Quomodo virtutes in vitia vertantur nisi per discretionem moderentur.",
+        "pt-BR": "Capítulo LXVI. Como as virtudes se convertem em vícios se não forem moderadas pelo discernimento."
       }
     },
     {
       "id": "c067",
       "title": {
-        "la": "Caput LXVII. Quomodo, vel quam sero oriatur discretio cum sit prima proles rationis."
+        "la": "Caput LXVII. Quomodo, vel quam sero oriatur discretio cum sit prima proles rationis.",
+        "pt-BR": "Capítulo LXVII. Como, e quão tarde, nasce o discernimento, sendo a primeira prole da razão."
       }
     },
     {
       "id": "c068",
       "title": {
-        "la": "Caput LXVIII. De discretionis utilitate, vel ejus proprietate."
+        "la": "Caput LXVIII. De discretionis utilitate, vel ejus proprietate.",
+        "pt-BR": "Capítulo LXVIII. Da utilidade do discernimento e da sua propriedade."
       }
     },
     {
       "id": "c069",
       "title": {
-        "la": "Caput LXIX. Quam sit utile et item quam sit difficile discretioni perfecte obtemperare."
+        "la": "Caput LXIX. Quam sit utile et item quam sit difficile discretioni perfecte obtemperare.",
+        "pt-BR": "Capítulo LXIX. Quão útil e, ao mesmo tempo, quão difícil é obedecer perfeitamente ao discernimento."
       }
     },
     {
       "id": "c070",
       "title": {
-        "la": "Caput LXX. De multiplici officio verae discretionis."
+        "la": "Caput LXX. De multiplici officio verae discretionis.",
+        "pt-BR": "Capítulo LXX. Do múltiplo ofício do verdadeiro discernimento."
       }
     },
     {
       "id": "c071",
       "title": {
-        "la": "Caput LXXI. De gemina prole rationis, gratia videlicet discretionis, et gratia contemplationis."
+        "la": "Caput LXXI. De gemina prole rationis, gratia videlicet discretionis, et gratia contemplationis.",
+        "pt-BR": "Capítulo LXXI. Da dupla prole da razão, a saber, a graça do discernimento e a graça da contemplação."
       }
     },
     {
       "id": "c072",
       "title": {
-        "la": "Caput LXXII. Quomodo per plenam cognitionem sui, sublevetur animus ad contemplationem Dei."
+        "la": "Caput LXXII. Quomodo per plenam cognitionem sui, sublevetur animus ad contemplationem Dei.",
+        "pt-BR": "Capítulo LXXII. Como, pelo pleno conhecimento de si, o espírito se eleva à contemplação de Deus."
       }
     },
     {
       "id": "c073",
       "title": {
-        "la": "Caput LXXIII. Quam sit arduum, vel difficile gratiam contemplationis obtinere."
+        "la": "Caput LXXIII. Quam sit arduum, vel difficile gratiam contemplationis obtinere.",
+        "pt-BR": "Capítulo LXXIII. Quão árduo e difícil é obter a graça da contemplação."
       }
     },
     {
       "id": "c074",
       "title": {
-        "la": "Caput LXXIV. De illo contemplationis genere, quod est supra rationem."
+        "la": "Caput LXXIV. De illo contemplationis genere, quod est supra rationem.",
+        "pt-BR": "Capítulo LXXIV. Daquele gênero de contemplação que está acima da razão."
       }
     },
     {
       "id": "c075",
       "title": {
-        "la": "Caput LXXV. De supereminentia spiritualium theoriarum."
+        "la": "Caput LXXV. De supereminentia spiritualium theoriarum.",
+        "pt-BR": "Capítulo LXXV. Da supereminência das teorias espirituais."
       }
     },
     {
       "id": "c076",
       "title": {
-        "la": "Caput LXXVI. Quam sit rarum, vel quam jucundum, spirituales theorias in usum adducere et in oblectamentum vertere."
+        "la": "Caput LXXVI. Quam sit rarum, vel quam jucundum, spirituales theorias in usum adducere et in oblectamentum vertere.",
+        "pt-BR": "Capítulo LXXVI. Quão raro, e quão agradável, é tornar habituais as teorias espirituais e convertê-las em deleite."
       }
     },
     {
       "id": "c077",
       "title": {
-        "la": "Caput LXXVII. Quod frustra nitimur ad summa sine praeveniente gratia."
+        "la": "Caput LXXVII. Quod frustra nitimur ad summa sine praeveniente gratia.",
+        "pt-BR": "Capítulo LXXVII. Que em vão nos esforçamos para as alturas sem a graça preveniente."
       }
     },
     {
       "id": "c078",
       "title": {
-        "la": "Caput LXXVIII. Quantum valeat plena cognitio sui."
+        "la": "Caput LXXVIII. Quantum valeat plena cognitio sui.",
+        "pt-BR": "Capítulo LXXVIII. Quanto vale o pleno conhecimento de si."
       }
     },
     {
       "id": "c079",
       "title": {
-        "la": "Caput LXXIX. Quibus modis ad scientiae altitudinem pertingimus."
+        "la": "Caput LXXIX. Quibus modis ad scientiae altitudinem pertingimus.",
+        "pt-BR": "Capítulo LXXIX. De que modos chegamos à altura da ciência."
       }
     },
     {
       "id": "c080",
       "title": {
-        "la": "Caput LXXX. Quomodo summis conatibus nostris, divina revelatio occurrat."
+        "la": "Caput LXXX. Quomodo summis conatibus nostris, divina revelatio occurrat.",
+        "pt-BR": "Capítulo LXXX. Como a revelação divina vem ao encontro dos nossos maiores esforços."
       }
     },
     {
       "id": "c081",
       "title": {
-        "la": "Caput LXXXI. Quam suspecta debeat esse omnis revelatio, quam non comitatur Scripturarum attestatio."
+        "la": "Caput LXXXI. Quam suspecta debeat esse omnis revelatio, quam non comitatur Scripturarum attestatio.",
+        "pt-BR": "Capítulo LXXXI. Quão suspeita deve ser toda revelação que não é acompanhada pelo testemunho das Escrituras."
       }
     },
     {
       "id": "c082",
       "title": {
-        "la": "Caput LXXXII. Quam sint incomprehensibilia, quae mens per excessum videt ex revelatione divina."
+        "la": "Caput LXXXII. Quam sint incomprehensibilia, quae mens per excessum videt ex revelatione divina.",
+        "pt-BR": "Capítulo LXXXII. Quão incompreensíveis são as coisas que a mente vê em excesso por revelação divina."
       }
     },
     {
       "id": "c083",
       "title": {
-        "la": "Caput LXXXIII. Quod illa mens divinas revelationes percipit, quae in intimis stare consuevit."
+        "la": "Caput LXXXIII. Quod illa mens divinas revelationes percipit, quae in intimis stare consuevit.",
+        "pt-BR": "Capítulo LXXXIII. Que percebe as revelações divinas aquela mente que costuma permanecer no seu íntimo."
       }
     },
     {
       "id": "c084",
       "title": {
-        "la": "Caput LXXXIV. Quomodo mens se ad interiora colligere debeat, quae in coelestium contemplationem anhelat."
+        "la": "Caput LXXXIV. Quomodo mens se ad interiora colligere debeat, quae in coelestium contemplationem anhelat.",
+        "pt-BR": "Capítulo LXXXIV. Como deve recolher-se ao interior a mente que anseia pela contemplação das coisas celestes."
       }
     },
     {
       "id": "c085",
       "title": {
-        "la": "Caput LXXXV. Quam sit jucundum, et dulce contemplationis gratiam familiare habere."
+        "la": "Caput LXXXV. Quam sit jucundum, et dulce contemplationis gratiam familiare habere.",
+        "pt-BR": "Capítulo LXXXV. Quão agradável e doce é ter por familiar a graça da contemplação."
       }
     },
     {
       "id": "c086",
       "title": {
-        "la": "Caput LXXXVI. De duobus generibus contemplationum."
+        "la": "Caput LXXXVI. De duobus generibus contemplationum.",
+        "pt-BR": "Capítulo LXXXVI. Dos dois gêneros de contemplação."
       }
     },
     {
       "id": "c087",
       "title": {
-        "la": "Caput LXXXVII. Quomodo contemplatio desinat in meditationem, vel quomodo meditatio surgat in contemplationem."
+        "la": "Caput LXXXVII. Quomodo contemplatio desinat in meditationem, vel quomodo meditatio surgat in contemplationem.",
+        "pt-BR": "Capítulo LXXXVII. Como a contemplação termina em meditação, ou como a meditação se eleva à contemplação."
       }
     }
   ]
