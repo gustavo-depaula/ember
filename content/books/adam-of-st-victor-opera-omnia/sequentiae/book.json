@@ -14,17 +14,23 @@
   "description": {
     "la": "Sequentiae Adami de Sancto Victore: triginta et sex prosae de temporali et sanctorali, cum annotationibus Migne.",
     "en-US": "The sequences (proses) attributed to Adam of St. Victor in Migne, thirty-six liturgical poems for the feasts of the Lord and of the saints, each with the Latin editor’s note on its rhythm and occasion. One verse to a line. Latin only, from the Migne text (Patrologia Latina 196, 1855), a machine-corrected OCR.",
-    "pt-BR": "As sequências atribuídas a Adão de São Vítor por Migne, trinta e seis poemas litúrgicos para as festas do Senhor e dos santos, cada um com a nota do editor sobre o seu ritmo e ocasião. Um verso por linha."
+    "pt-BR": "As sequências atribuídas a Adão de São Vítor por Migne, trinta e seis poemas litúrgicos para as festas do Senhor e dos santos, com notas do editor sobre o ritmo e a ocasião. Um verso por linha."
   },
   "composed": "c. 1130-1170",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "adam/sequentiae",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 196)",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,217 +47,253 @@
     {
       "id": "c001",
       "title": {
-        "la": "I. De Sancto Stephano."
+        "la": "I. De Sancto Stephano.",
+        "pt-BR": "I. De Santo Estêvão."
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "II. De Sancto Joanne Evangelista."
+        "la": "II. De Sancto Joanne Evangelista.",
+        "pt-BR": "II. De São João Evangelista."
       }
     },
     {
       "id": "c003",
       "title": {
-        "la": "III. Dominica Intra Octavas Nativitatis Domini."
+        "la": "III. Dominica Intra Octavas Nativitatis Domini.",
+        "pt-BR": "III. Domingo na Oitava do Natal do Senhor."
       }
     },
     {
       "id": "c004",
       "title": {
-        "la": "IV. De Resurrectione Domini."
+        "la": "IV. De Resurrectione Domini.",
+        "pt-BR": "IV. Da Ressurreição do Senhor."
       }
     },
     {
       "id": "c005",
       "title": {
-        "la": "V. De Resurrectione Domini alia Prosa."
+        "la": "V. De Resurrectione Domini alia Prosa.",
+        "pt-BR": "V. Outra prosa da Ressurreição do Senhor."
       }
     },
     {
       "id": "c006",
       "title": {
-        "la": "VI. In Festis Paschalibus, alia Prosa."
+        "la": "VI. In Festis Paschalibus, alia Prosa.",
+        "pt-BR": "VI. Outra prosa para as festas pascais."
       }
     },
     {
       "id": "c007",
       "title": {
-        "la": "VII. De Resurrectione Domini alia Prosa."
+        "la": "VII. De Resurrectione Domini alia Prosa.",
+        "pt-BR": "VII. Outra prosa da Ressurreição do Senhor."
       }
     },
     {
       "id": "c008",
       "title": {
-        "la": "VIII. De Sancto Spiritu."
+        "la": "VIII. De Sancto Spiritu.",
+        "pt-BR": "VIII. Do Espírito Santo."
       }
     },
     {
       "id": "c009",
       "title": {
-        "la": "IX. De Sancto Spiritu alia Prosa."
+        "la": "IX. De Sancto Spiritu alia Prosa.",
+        "pt-BR": "IX. Outra prosa do Espírito Santo."
       }
     },
     {
       "id": "c010",
       "title": {
-        "la": "X. De Sancto Spiritu alia Prosa."
+        "la": "X. De Sancto Spiritu alia Prosa.",
+        "pt-BR": "X. Outra prosa do Espírito Santo."
       }
     },
     {
       "id": "c011",
       "title": {
-        "la": "XI. De Sancta Trinitate."
+        "la": "XI. De Sancta Trinitate.",
+        "pt-BR": "XI. Da Santa Trindade."
       }
     },
     {
       "id": "c012",
       "title": {
-        "la": "XII. In Dedicatione Templi."
+        "la": "XII. In Dedicatione Templi.",
+        "pt-BR": "XII. Na Dedicação do Templo."
       }
     },
     {
       "id": "c013",
       "title": {
-        "la": "XIII. In Dedicatione Ecclesiae Prosa."
+        "la": "XIII. In Dedicatione Ecclesiae Prosa.",
+        "pt-BR": "XIII. Prosa na Dedicação da Igreja."
       }
     },
     {
       "id": "c014",
       "title": {
-        "la": "XIV. De Sancto Andrea."
+        "la": "XIV. De Sancto Andrea.",
+        "pt-BR": "XIV. De Santo André."
       }
     },
     {
       "id": "c015",
       "title": {
-        "la": "XV. De Sancto Nicolao."
+        "la": "XV. De Sancto Nicolao.",
+        "pt-BR": "XV. De São Nicolau."
       }
     },
     {
       "id": "c016",
       "title": {
-        "la": "XVI. De Sancta Agnete."
+        "la": "XVI. De Sancta Agnete.",
+        "pt-BR": "XVI. De Santa Inês."
       }
     },
     {
       "id": "c017",
       "title": {
-        "la": "XVII. De Sancto Vincentio."
+        "la": "XVII. De Sancto Vincentio.",
+        "pt-BR": "XVII. De São Vicente."
       }
     },
     {
       "id": "c018",
       "title": {
-        "la": "XVIII. in Conversione Sancti Pauli."
+        "la": "XVIII. in Conversione Sancti Pauli.",
+        "pt-BR": "XVIII. Na Conversão de São Paulo."
       }
     },
     {
       "id": "c019",
       "title": {
-        "la": "XIX. In Purificatione Beatae Mariae."
+        "la": "XIX. In Purificatione Beatae Mariae.",
+        "pt-BR": "XIX. Na Purificação da Bem-aventurada Maria."
       }
     },
     {
       "id": "c020",
       "title": {
-        "la": "XX. In Inventione Sanctae Crucis."
+        "la": "XX. In Inventione Sanctae Crucis.",
+        "pt-BR": "XX. Na Invenção da Santa Cruz."
       }
     },
     {
       "id": "c021",
       "title": {
-        "la": "XXI. De Sancto Joanne Baptista."
+        "la": "XXI. De Sancto Joanne Baptista.",
+        "pt-BR": "XXI. De São João Batista."
       }
     },
     {
       "id": "c022",
       "title": {
-        "la": "XXII. De Sancto Petro Apostolo."
+        "la": "XXII. De Sancto Petro Apostolo.",
+        "pt-BR": "XXII. De São Pedro Apóstolo."
       }
     },
     {
       "id": "c023",
       "title": {
-        "la": "XXIII. de Sanctis Apostolis Petro et Paulo."
+        "la": "XXIII. de Sanctis Apostolis Petro et Paulo.",
+        "pt-BR": "XXIII. Dos Santos Apóstolos Pedro e Paulo."
       }
     },
     {
       "id": "c024",
       "title": {
-        "la": "XXIV. De Sancto Laurentio."
+        "la": "XXIV. De Sancto Laurentio.",
+        "pt-BR": "XXIV. De São Lourenço."
       }
     },
     {
       "id": "c025",
       "title": {
-        "la": "XXV. In Assumptione Beatae Virginis."
+        "la": "XXV. In Assumptione Beatae Virginis.",
+        "pt-BR": "XXV. Na Assunção da Bem-aventurada Virgem."
       }
     },
     {
       "id": "c026",
       "title": {
-        "la": "XXVI. De Sancto Bartholomaeo."
+        "la": "XXVI. De Sancto Bartholomaeo.",
+        "pt-BR": "XXVI. De São Bartolomeu."
       }
     },
     {
       "id": "c027",
       "title": {
-        "la": "XXVII. de Sancto Augustino."
+        "la": "XXVII. de Sancto Augustino.",
+        "pt-BR": "XXVII. De Santo Agostinho."
       }
     },
     {
       "id": "c028",
       "title": {
-        "la": "XXVIII. in Festo Decollationis Sancti Joannis Baptistae."
+        "la": "XXVIII. in Festo Decollationis Sancti Joannis Baptistae.",
+        "pt-BR": "XXVIII. Na Festa da Degolação de São João Batista."
       }
     },
     {
       "id": "c029",
       "title": {
-        "la": "XXIX. In Exaltatione Sanctae Crucis."
+        "la": "XXIX. In Exaltatione Sanctae Crucis.",
+        "pt-BR": "XXIX. Na Exaltação da Santa Cruz."
       }
     },
     {
       "id": "c030",
       "title": {
-        "la": "XXX. De Sancto Matthaeo Evangelista."
+        "la": "XXX. De Sancto Matthaeo Evangelista.",
+        "pt-BR": "XXX. De São Mateus Evangelista."
       }
     },
     {
       "id": "c031",
       "title": {
-        "la": "XXXI. De Sancto Michaele"
+        "la": "XXXI. De Sancto Michaele",
+        "pt-BR": "XXXI. De São Miguel"
       }
     },
     {
       "id": "c032",
       "title": {
-        "la": "XXXII. de Sancto Dionysio."
+        "la": "XXXII. de Sancto Dionysio.",
+        "pt-BR": "XXXII. De São Dionísio."
       }
     },
     {
       "id": "c033",
       "title": {
-        "la": "XXXIII. de Sancto Luca Evangelista."
+        "la": "XXXIII. de Sancto Luca Evangelista.",
+        "pt-BR": "XXXIII. De São Lucas Evangelista."
       }
     },
     {
       "id": "c034",
       "title": {
-        "la": "XXXIV. de Omnibus Sanctis."
+        "la": "XXXIV. de Omnibus Sanctis.",
+        "pt-BR": "XXXIV. De Todos os Santos."
       }
     },
     {
       "id": "c035",
       "title": {
-        "la": "XXXV. De Sancto Martino."
+        "la": "XXXV. De Sancto Martino.",
+        "pt-BR": "XXXV. De São Martinho."
       }
     },
     {
       "id": "c036",
       "title": {
-        "la": "XXXVI. de Sancta Catharina."
+        "la": "XXXVI. de Sancta Catharina.",
+        "pt-BR": "XXXVI. De Santa Catarina."
       }
     }
   ]
