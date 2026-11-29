@@ -18,13 +18,19 @@
   },
   "composed": "c. 1150-1160",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "richard/in-visionem-ezechielis",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 196)",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,127 +47,148 @@
     {
       "id": "c001",
       "title": {
-        "la": "Prologus. Animalium et rotarum litteralis explicatio."
+        "la": "Prologus. Animalium et rotarum litteralis explicatio.",
+        "pt-BR": "Prólogo. Explicação literal dos viventes e das rodas."
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "Caput primum. Compendiosa comprehensio eorum aedificiorum quae ad unam medietatem pertinent."
+        "la": "Caput primum. Compendiosa comprehensio eorum aedificiorum quae ad unam medietatem pertinent.",
+        "pt-BR": "Capítulo primeiro. Breve compêndio dos edifícios que pertencem a uma das metades."
       }
     },
     {
       "id": "c003",
       "title": {
-        "la": "Caput II. Compendiosa praelibatio eorum aedificiorum quae ad aliam medietatem pertinent."
+        "la": "Caput II. Compendiosa praelibatio eorum aedificiorum quae ad aliam medietatem pertinent.",
+        "pt-BR": "Capítulo II. Breve antecipação dos edifícios que pertencem à outra metade."
       }
     },
     {
       "id": "c004",
       "title": {
-        "la": "Caput III Quomodo, vel quam multis circumstantiis mystica haec descriptio commendetur."
+        "la": "Caput III Quomodo, vel quam multis circumstantiis mystica haec descriptio commendetur.",
+        "pt-BR": "Capítulo III. Como, e por quantas circunstâncias, esta descrição mística é recomendada."
       }
     },
     {
       "id": "c005",
       "title": {
-        "la": "Caput IV. Collectis hinc inde Scripturae testimoniis, hoc hic de una porticu astruitur quod de caeteris omnibus jure intelligatur."
+        "la": "Caput IV. Collectis hinc inde Scripturae testimoniis, hoc hic de una porticu astruitur quod de caeteris omnibus jure intelligatur.",
+        "pt-BR": "Capítulo IV. Reunidos de um lado e de outro testemunhos da Escritura, afirma-se aqui de um só pórtico o que com razão se deve entender de todos os outros."
       }
     },
     {
       "id": "c006",
       "title": {
-        "la": "Caput V. De his quae ad unam medietatem cujuslibet porticus pertinere videntur."
+        "la": "Caput V. De his quae ad unam medietatem cujuslibet porticus pertinere videntur.",
+        "pt-BR": "Capítulo V. Do que parece pertencer a uma das metades de qualquer pórtico."
       }
     },
     {
       "id": "c007",
       "title": {
-        "la": "Caput VI. De caeteris quae de porticu restant, ad totius descriptionis completionem."
+        "la": "Caput VI. De caeteris quae de porticu restant, ad totius descriptionis completionem.",
+        "pt-BR": "Capítulo VI. Do que resta acerca do pórtico, para completar toda a descrição."
       }
     },
     {
       "id": "c008",
       "title": {
-        "la": "Caput VII. Expositio litterae super descriptionem orientalis portae."
+        "la": "Caput VII. Expositio litterae super descriptionem orientalis portae.",
+        "pt-BR": "Capítulo VII. Exposição da letra sobre a descrição da porta oriental."
       }
     },
     {
       "id": "c009",
       "title": {
-        "la": "Caput VIII. De his quae pertinent ad descriptionem totius."
+        "la": "Caput VIII. De his quae pertinent ad descriptionem totius.",
+        "pt-BR": "Capítulo VIII. Do que pertence à descrição do conjunto."
       }
     },
     {
       "id": "c010",
       "title": {
-        "la": "Caput IX. De aquilonari et australi porticu exterioris atrii."
+        "la": "Caput IX. De aquilonari et australi porticu exterioris atrii.",
+        "pt-BR": "Capítulo IX. Dos pórticos do norte e do sul do átrio exterior."
       }
     },
     {
       "id": "c011",
       "title": {
-        "la": "Caput X. De tribus porticibus interioris atrii."
+        "la": "Caput X. De tribus porticibus interioris atrii.",
+        "pt-BR": "Capítulo X. Dos três pórticos do átrio interior."
       }
     },
     {
       "id": "c012",
       "title": {
-        "la": "Caput XI. De mensis ubi immolabatur holocaustum, et de gazophylaciis cantorum."
+        "la": "Caput XI. De mensis ubi immolabatur holocaustum, et de gazophylaciis cantorum.",
+        "pt-BR": "Capítulo XI. Das mesas onde se imolava o holocausto, e dos gazofilácios dos cantores."
       }
     },
     {
       "id": "c013",
       "title": {
-        "la": "Caput XII. De coquinis quae subter porticus fabricatae erant et de atrio interiori."
+        "la": "Caput XII. De coquinis quae subter porticus fabricatae erant et de atrio interiori.",
+        "pt-BR": "Capítulo XII. Das cozinhas construídas sob os pórticos, e do átrio interior."
       }
     },
     {
       "id": "c014",
       "title": {
-        "la": "Caput XIII. De quantitate vel aedificiorum quae templo adjacebant."
+        "la": "Caput XIII. De quantitate vel aedificiorum quae templo adjacebant.",
+        "pt-BR": "Capítulo XIII. Da grandeza dos edifícios que estavam junto ao templo."
       }
     },
     {
       "id": "c015",
       "title": {
-        "la": "Caput XIV. De situ vel ratione caeterorum aedificiorum quae ad occidentalem plagam erant."
+        "la": "Caput XIV. De situ vel ratione caeterorum aedificiorum quae ad occidentalem plagam erant.",
+        "pt-BR": "Capítulo XIV. Da situação e da disposição dos outros edifícios que estavam do lado ocidental."
       }
     },
     {
       "id": "c016",
       "title": {
-        "la": "Caput XV Quomodo, vel unde colligitur quae sit arduitas montis."
+        "la": "Caput XV Quomodo, vel unde colligitur quae sit arduitas montis.",
+        "pt-BR": "Capítulo XV. Como, ou de onde, se depreende qual é a altura do monte."
       }
     },
     {
       "id": "c017",
       "title": {
-        "la": "Caput XVI. Descriptio templi ipsiusque vestibuli."
+        "la": "Caput XVI. Descriptio templi ipsiusque vestibuli.",
+        "pt-BR": "Capítulo XVI. Descrição do templo e do seu vestíbulo."
       }
     },
     {
       "id": "c018",
       "title": {
-        "la": "Caput XVII. Descriptio aedificiorum quae templo adjacebant."
+        "la": "Caput XVII. Descriptio aedificiorum quae templo adjacebant.",
+        "pt-BR": "Capítulo XVII. Descrição dos edifícios que estavam junto ao templo."
       }
     },
     {
       "id": "c019",
       "title": {
-        "la": "Caput XVIII. De caeteris quae restant usque ad finem descriptionis."
+        "la": "Caput XVIII. De caeteris quae restant usque ad finem descriptionis.",
+        "pt-BR": "Capítulo XVIII. Do que resta até o fim da descrição."
       }
     },
     {
       "id": "c020",
       "title": {
-        "la": "Caput XIX. De descriptione altaris holocausti."
+        "la": "Caput XIX. De descriptione altaris holocausti.",
+        "pt-BR": "Capítulo XIX. Da descrição do altar do holocausto."
       }
     },
     {
       "id": "c021",
       "title": {
-        "la": "Caput XX. Terrae promissionis descriptio seu divisio, et quae portio debeatur sacerdotibus, et quae levitis."
+        "la": "Caput XX. Terrae promissionis descriptio seu divisio, et quae portio debeatur sacerdotibus, et quae levitis.",
+        "pt-BR": "Capítulo XX. Descrição ou divisão da terra da promessa, e que porção se deve aos sacerdotes e qual aos levitas."
       }
     }
   ]
