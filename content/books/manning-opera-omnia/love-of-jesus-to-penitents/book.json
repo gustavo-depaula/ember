@@ -15,13 +15,19 @@
   },
   "composed": 1862,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "manning/love-of-jesus-to-penitents",
   "editions": {
     "en-US": {
       "editor": "Henry Edward Manning (London: Burns and Lambert, 1862; this printing 1872)",
       "year": 1872
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,37 +44,43 @@
     {
       "id": "dedication",
       "title": {
-        "en-US": "Dedicatory Letter to Fr. Coffin"
+        "en-US": "Dedicatory Letter to Fr. Coffin",
+        "pt-BR": "Carta dedicatória ao Pe. Coffin"
       }
     },
     {
       "id": "chapter-1",
       "title": {
-        "en-US": "Chapter I. The Sacrament of Penance the Special Sacrament of the Compassion of Jesus"
+        "en-US": "Chapter I. The Sacrament of Penance the Special Sacrament of the Compassion of Jesus",
+        "pt-BR": "Capítulo I. O Sacramento da Penitência, Sacramento especial da Compaixão de Jesus"
       }
     },
     {
       "id": "chapter-2",
       "title": {
-        "en-US": "Chapter II. The Sacrament of Penance a Means of Self-Knowledge"
+        "en-US": "Chapter II. The Sacrament of Penance a Means of Self-Knowledge",
+        "pt-BR": "Capítulo II. O Sacramento da Penitência, meio de autoconhecimento"
       }
     },
     {
       "id": "chapter-3",
       "title": {
-        "en-US": "Chapter III. The Sacrament of Penance the Means of Perfecting our Contrition"
+        "en-US": "Chapter III. The Sacrament of Penance the Means of Perfecting our Contrition",
+        "pt-BR": "Capítulo III. O Sacramento da Penitência, meio de aperfeiçoar a nossa contrição"
       }
     },
     {
       "id": "chapter-4",
       "title": {
-        "en-US": "Chapter IV. The Sacrament of Penance the Sacrament of Reparation"
+        "en-US": "Chapter IV. The Sacrament of Penance the Sacrament of Reparation",
+        "pt-BR": "Capítulo IV. O Sacramento da Penitência, Sacramento da Reparação"
       }
     },
     {
       "id": "chapter-5",
       "title": {
-        "en-US": "Chapter V. The Sacrament of Penance the Sacrament of Perseverance"
+        "en-US": "Chapter V. The Sacrament of Penance the Sacrament of Perseverance",
+        "pt-BR": "Capítulo V. O Sacramento da Penitência, Sacramento da Perseverança"
       }
     }
   ]
