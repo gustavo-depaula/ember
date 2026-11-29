@@ -18,13 +18,19 @@
   },
   "composed": "c. 700-735",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bede/hymni-et-carmina",
   "editions": {
     "la": {
       "editor": "Migne, Patrologia Latina 94 (1862), after Giles",
       "year": 1862
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -45,105 +51,120 @@
       "id": "h01",
       "title": {
         "la": "Hymnus I",
-        "en-US": "Hymn I"
+        "en-US": "Hymn I",
+        "pt-BR": "Hino I"
       }
     },
     {
       "id": "h02",
       "title": {
         "la": "Hymnus II",
-        "en-US": "Hymn II"
+        "en-US": "Hymn II",
+        "pt-BR": "Hino II"
       }
     },
     {
       "id": "h03",
       "title": {
         "la": "Hymnus III",
-        "en-US": "Hymn III"
+        "en-US": "Hymn III",
+        "pt-BR": "Hino III"
       }
     },
     {
       "id": "h04",
       "title": {
         "la": "Hymnus IV",
-        "en-US": "Hymn IV"
+        "en-US": "Hymn IV",
+        "pt-BR": "Hino IV"
       }
     },
     {
       "id": "h05",
       "title": {
         "la": "Hymnus V",
-        "en-US": "Hymn V"
+        "en-US": "Hymn V",
+        "pt-BR": "Hino V"
       }
     },
     {
       "id": "h06",
       "title": {
         "la": "Hymnus VI",
-        "en-US": "Hymn VI"
+        "en-US": "Hymn VI",
+        "pt-BR": "Hino VI"
       }
     },
     {
       "id": "h07",
       "title": {
         "la": "Hymnus VII",
-        "en-US": "Hymn VII"
+        "en-US": "Hymn VII",
+        "pt-BR": "Hino VII"
       }
     },
     {
       "id": "h08",
       "title": {
         "la": "Hymnus VIII",
-        "en-US": "Hymn VIII"
+        "en-US": "Hymn VIII",
+        "pt-BR": "Hino VIII"
       }
     },
     {
       "id": "h09",
       "title": {
         "la": "Hymnus IX",
-        "en-US": "Hymn IX"
+        "en-US": "Hymn IX",
+        "pt-BR": "Hino IX"
       }
     },
     {
       "id": "h10",
       "title": {
         "la": "Hymnus X",
-        "en-US": "Hymn X"
+        "en-US": "Hymn X",
+        "pt-BR": "Hino X"
       }
     },
     {
       "id": "h11",
       "title": {
         "la": "Hymnus XI",
-        "en-US": "Hymn XI"
+        "en-US": "Hymn XI",
+        "pt-BR": "Hino XI"
       }
     },
     {
       "id": "h12",
       "title": {
         "la": "Hymnus XII",
-        "en-US": "Hymn XII"
+        "en-US": "Hymn XII",
+        "pt-BR": "Hino XII"
       }
     },
     {
       "id": "h13",
       "title": {
         "la": "Hymnus XIII",
-        "en-US": "Hymn XIII"
+        "en-US": "Hymn XIII",
+        "pt-BR": "Hino XIII"
       }
     },
     {
       "id": "de-die-iudicii",
       "title": {
         "la": "De die iudicii",
-        "en-US": "On the Day of Judgment"
+        "en-US": "On the Day of Judgment",
+        "pt-BR": "Sobre o Dia do Juízo"
       }
     },
     {
       "id": "epigramma-ioannes",
       "title": {
         "la": "Epigramma de beato Ioanne et eius Apocalypsi",
-        "en-US": "Epigram on St. John and his Apocalypse"
+        "en-US": "Epigram on St. John and his Apocalypse",
+        "pt-BR": "Epigrama sobre São João e o seu Apocalipse"
       }
     }
   ]
