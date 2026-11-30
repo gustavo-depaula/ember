@@ -16,13 +16,19 @@
   },
   "composed": "c. 1140",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bernard/de-conversione-ad-clericos",
   "editions": {
     "en-US": {
       "translator": "Anonymous (London)",
       "year": 1677
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,199 +45,232 @@
     {
       "id": "preface",
       "title": {
-        "en-US": "The Translator's Preface to All New-Converts"
+        "en-US": "The Translator's Preface to All New-Converts",
+        "pt-BR": "Prefácio do tradutor a todos os recém-convertidos"
       }
     },
     {
       "id": "sermon-to-the-clergy",
       "title": {
-        "en-US": "A Sermon Preached to the Clergy concerning Conversion"
+        "en-US": "A Sermon Preached to the Clergy concerning Conversion",
+        "pt-BR": "Sermão pregado ao clero sobre a conversão"
       },
       "children": [
         {
           "id": "c01",
           "title": {
-            "en-US": "Chapter I. That no body can be converted to God, unless he be prevented by the Will of God, and by his Voice crying unto him within"
+            "en-US": "Chapter I. That no body can be converted to God, unless he be prevented by the Will of God, and by his Voice crying unto him within",
+            "pt-BR": "Capítulo I. Que ninguém pode converter-se a Deus se não for prevenido pela vontade de Deus e pela sua voz que clama dentro dele"
           }
         },
         {
           "id": "c02",
           "title": {
-            "en-US": "Chapter II. That God's Voice offers it self to all, and presents it self to the Soul that's unwilling to hear it"
+            "en-US": "Chapter II. That God's Voice offers it self to all, and presents it self to the Soul that's unwilling to hear it",
+            "pt-BR": "Capítulo II. Que a voz de Deus se oferece a todos e se apresenta à alma que não a quer ouvir"
           }
         },
         {
           "id": "c03",
           "title": {
-            "en-US": "Chapter III. That by the Voice of God the reasonable part of the Soul is made able to see, reprove, distinguish, and discern all its own miseries"
+            "en-US": "Chapter III. That by the Voice of God the reasonable part of the Soul is made able to see, reprove, distinguish, and discern all its own miseries",
+            "pt-BR": "Capítulo III. Que pela voz de Deus a parte racional da alma se torna capaz de ver, repreender, distinguir e discernir todas as suas misérias"
           }
         },
         {
           "id": "c04",
           "title": {
-            "en-US": "Chapter IV. That he who loves Wickedness, hates both his own Soul and Body"
+            "en-US": "Chapter IV. That he who loves Wickedness, hates both his own Soul and Body",
+            "pt-BR": "Capítulo IV. Que quem ama a iniquidade odeia tanto a sua alma como o seu corpo"
           }
         },
         {
           "id": "c05",
           "title": {
-            "en-US": "Chapter V. Of the punishment as well of Soul as Body, and fruitless Repentance after death"
+            "en-US": "Chapter V. Of the punishment as well of Soul as Body, and fruitless Repentance after death",
+            "pt-BR": "Capítulo V. Do castigo tanto da alma como do corpo, e do arrependimento infrutífero depois da morte"
           }
         },
         {
           "id": "c06",
           "title": {
-            "en-US": "Chapter VI. That the worm of Conscience ought here to be felt, and by little and little extinguished; and not to be cherished and nourished to immortality"
+            "en-US": "Chapter VI. That the worm of Conscience ought here to be felt, and by little and little extinguished; and not to be cherished and nourished to immortality",
+            "pt-BR": "Capítulo VI. Que o verme da consciência deve ser sentido aqui e extinto pouco a pouco, e não acalentado e nutrido para a imortalidade"
           }
         },
         {
           "id": "c07",
           "title": {
-            "en-US": "Chapter VII. That to some it seems easy for man's will to obey the Divine Voice"
+            "en-US": "Chapter VII. That to some it seems easy for man's will to obey the Divine Voice",
+            "pt-BR": "Capítulo VII. Que a alguns parece fácil à vontade do homem obedecer à voz divina"
           }
         },
         {
           "id": "c08",
           "title": {
-            "en-US": "Chapter VIII. How the will of man by Gluttony, Curiosity and Pride, and by all the senses of the Body rebels against the Divine Voice"
+            "en-US": "Chapter VIII. How the will of man by Gluttony, Curiosity and Pride, and by all the senses of the Body rebels against the Divine Voice",
+            "pt-BR": "Capítulo VIII. Como a vontade do homem, pela gula, pela curiosidade e pela soberba, e por todos os sentidos do corpo, se rebela contra a voz divina"
           }
         },
         {
           "id": "c09",
           "title": {
-            "en-US": "Chapter IX. How the reasonable part of the Soul being now vexed and afflicted, is convinced of the vainly presumed facility, and confounded at the difficulty of this matter"
+            "en-US": "Chapter IX. How the reasonable part of the Soul being now vexed and afflicted, is convinced of the vainly presumed facility, and confounded at the difficulty of this matter",
+            "pt-BR": "Capítulo IX. Como a parte racional da alma, já vexada e aflita, se convence da facilidade em vão presumida e se confunde com a dificuldade desta empresa"
           }
         },
         {
           "id": "c10",
           "title": {
-            "en-US": "Chapter X. A comfortable Respiration to the poor in Spirit"
+            "en-US": "Chapter X. A comfortable Respiration to the poor in Spirit",
+            "pt-BR": "Capítulo X. Um respiro consolador para os pobres em espírito"
           }
         },
         {
           "id": "c11",
           "title": {
-            "en-US": "Chapter XI. That he cannot hope for the Kingdom of God, in whose flesh Sin does still reign"
+            "en-US": "Chapter XI. That he cannot hope for the Kingdom of God, in whose flesh Sin does still reign",
+            "pt-BR": "Capítulo XI. Que não pode esperar o Reino de Deus aquele em cuja carne o pecado ainda reina"
           }
         },
         {
           "id": "c12",
           "title": {
-            "en-US": "Chapter XII. The desires of Gluttony, and Lust, and other Vanities, what they will end in"
+            "en-US": "Chapter XII. The desires of Gluttony, and Lust, and other Vanities, what they will end in",
+            "pt-BR": "Capítulo XII. Em que vão parar os desejos da gula, da luxúria e das demais vaidades"
           }
         },
         {
           "id": "c13",
           "title": {
-            "en-US": "Chapter XIII. Of the Slavery of Vices"
+            "en-US": "Chapter XIII. Of the Slavery of Vices",
+            "pt-BR": "Capítulo XIII. Da escravidão dos vícios"
           }
         },
         {
           "id": "c14",
           "title": {
-            "en-US": "Chapter XIV. Of the infidelity of Riches, and uncertainty of Death"
+            "en-US": "Chapter XIV. Of the infidelity of Riches, and uncertainty of Death",
+            "pt-BR": "Capítulo XIV. Da infidelidade das riquezas e da incerteza da morte"
           }
         },
         {
           "id": "c15",
           "title": {
-            "en-US": "Chapter XV. That the Works which we do in time, are as it were Seeds of Eternal Reward"
+            "en-US": "Chapter XV. That the Works which we do in time, are as it were Seeds of Eternal Reward",
+            "pt-BR": "Capítulo XV. Que as obras que fazemos no tempo são como sementes da recompensa eterna"
           }
         },
         {
           "id": "c16",
           "title": {
-            "en-US": "Chapter XVI. That it is impossible for him that sins, so to hide himself, as not to be seen"
+            "en-US": "Chapter XVI. That it is impossible for him that sins, so to hide himself, as not to be seen",
+            "pt-BR": "Capítulo XVI. Que é impossível a quem peca esconder-se de modo que não seja visto"
           }
         },
         {
           "id": "c17",
           "title": {
-            "en-US": "Chapter XVII. What we may judg will become of those who live wickedly"
+            "en-US": "Chapter XVII. What we may judg will become of those who live wickedly",
+            "pt-BR": "Capítulo XVII. O que podemos julgar que será dos que vivem mal"
           }
         },
         {
           "id": "c18",
           "title": {
-            "en-US": "Chapter XVIII. That the Spirit being enclined to good, the Flesh resists it"
+            "en-US": "Chapter XVIII. That the Spirit being enclined to good, the Flesh resists it",
+            "pt-BR": "Capítulo XVIII. Que, inclinando-se o espírito ao bem, a carne lhe resiste"
           }
         },
         {
           "id": "c19",
           "title": {
-            "en-US": "Chapter XIX. That we must Mourn, and after Mourning be Comforted"
+            "en-US": "Chapter XIX. That we must Mourn, and after Mourning be Comforted",
+            "pt-BR": "Capítulo XIX. Que devemos chorar e, depois de chorar, ser consolados"
           }
         },
         {
           "id": "c20",
           "title": {
-            "en-US": "Chapter XX. That after Consolation we are to set our selves to Contemplate Heavenly things"
+            "en-US": "Chapter XX. That after Consolation we are to set our selves to Contemplate Heavenly things",
+            "pt-BR": "Capítulo XX. Que, depois da consolação, devemos aplicar-nos a contemplar as coisas celestes"
           }
         },
         {
           "id": "c21",
           "title": {
-            "en-US": "Chapter XXI. That the Soul ought to take up its rest in this Contemplation"
+            "en-US": "Chapter XXI. That the Soul ought to take up its rest in this Contemplation",
+            "pt-BR": "Capítulo XXI. Que a alma deve repousar nesta contemplação"
           }
         },
         {
           "id": "c22",
           "title": {
-            "en-US": "Chapter XXII. That being refreshed with the taste of Contemplation, he is made to understand Divine things"
+            "en-US": "Chapter XXII. That being refreshed with the taste of Contemplation, he is made to understand Divine things",
+            "pt-BR": "Capítulo XXII. Que, reanimado pelo gosto da contemplação, ele é levado a entender as coisas divinas"
           }
         },
         {
           "id": "c23",
           "title": {
-            "en-US": "Chapter XXIII. That Sins that have been punished, and are not reiterated, cannot hurt us"
+            "en-US": "Chapter XXIII. That Sins that have been punished, and are not reiterated, cannot hurt us",
+            "pt-BR": "Capítulo XXIII. Que os pecados que foram castigados e não se repetem não nos podem prejudicar"
           }
         },
         {
           "id": "c24",
           "title": {
-            "en-US": "Chapter XXIV. Of Mercy which is promised to the Merciful"
+            "en-US": "Chapter XXIV. Of Mercy which is promised to the Merciful",
+            "pt-BR": "Capítulo XXIV. Da misericórdia prometida aos misericordiosos"
           }
         },
         {
           "id": "c25",
           "title": {
-            "en-US": "Chapter XXV. That the Heart is to be cleansed, that God may be seen"
+            "en-US": "Chapter XXV. That the Heart is to be cleansed, that God may be seen",
+            "pt-BR": "Capítulo XXV. Que é preciso purificar o coração para ver a Deus"
           }
         },
         {
           "id": "c26",
           "title": {
-            "en-US": "Chapter XXVI. Of the Peaceable, Patient, and Peace-maker"
+            "en-US": "Chapter XXVI. Of the Peaceable, Patient, and Peace-maker",
+            "pt-BR": "Capítulo XXVI. Do pacífico, do paciente e do pacificador"
           }
         },
         {
           "id": "c27",
           "title": {
-            "en-US": "Chapter XXVII. A Reprehension of the Ambitious, who having not their hearts cleansed, presume to pacify God towards others"
+            "en-US": "Chapter XXVII. A Reprehension of the Ambitious, who having not their hearts cleansed, presume to pacify God towards others",
+            "pt-BR": "Capítulo XXVII. Repreensão dos ambiciosos que, sem terem o coração purificado, presumem aplacar a Deus em favor dos outros"
           }
         },
         {
           "id": "c28",
           "title": {
-            "en-US": "Chapter XXVIII. That some usurp to themselves the degree of Peacemakers"
+            "en-US": "Chapter XXVIII. That some usurp to themselves the degree of Peacemakers",
+            "pt-BR": "Capítulo XXVIII. Que alguns usurpam para si o grau de pacificadores"
           }
         },
         {
           "id": "c29",
           "title": {
-            "en-US": "Chapter XXIX. A Complaint against the Incontinent, for not Revering Holy Orders"
+            "en-US": "Chapter XXIX. A Complaint against the Incontinent, for not Revering Holy Orders",
+            "pt-BR": "Capítulo XXIX. Queixa contra os incontinentes, por não reverenciarem as ordens sagradas"
           }
         },
         {
           "id": "c30",
           "title": {
-            "en-US": "Chapter XXX. An Exhortation to Repentance, that being first humbled, they may be afterwards exalted"
+            "en-US": "Chapter XXX. An Exhortation to Repentance, that being first humbled, they may be afterwards exalted",
+            "pt-BR": "Capítulo XXX. Exortação à penitência, para que, humilhados primeiro, sejam depois exaltados"
           }
         },
         {
           "id": "c31",
           "title": {
-            "en-US": "Chapter XXXI. Of enduring Persecution, according to the last Beatitude"
+            "en-US": "Chapter XXXI. Of enduring Persecution, according to the last Beatitude",
+            "pt-BR": "Capítulo XXXI. De suportar a perseguição, segundo a última bem-aventurança"
           }
         }
       ]
@@ -239,25 +278,29 @@
     {
       "id": "parables",
       "title": {
-        "en-US": "Three Sermons (the Parables)"
+        "en-US": "Three Sermons (the Parables)",
+        "pt-BR": "Três sermões (as Parábolas)"
       },
       "children": [
         {
           "id": "parable-1",
           "title": {
-            "en-US": "Sermon I: Of the Spiritual Combat"
+            "en-US": "Sermon I: Of the Spiritual Combat",
+            "pt-BR": "Sermão I: Do combate espiritual"
           }
         },
         {
           "id": "parable-2",
           "title": {
-            "en-US": "Sermon II"
+            "en-US": "Sermon II",
+            "pt-BR": "Sermão II"
           }
         },
         {
           "id": "parable-3",
           "title": {
-            "en-US": "Sermon III"
+            "en-US": "Sermon III",
+            "pt-BR": "Sermão III"
           }
         }
       ]
