@@ -18,13 +18,19 @@
   },
   "composed": 1656,
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "olier/catechisme-chretien",
   "editions": {
     "fr-FR": {
       "editor": "Jacques-Paul Migne",
       "year": 1856
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,157 +47,183 @@
     {
       "id": "part-1",
       "title": {
-        "fr-FR": "Première partie"
+        "fr-FR": "Première partie",
+        "pt-BR": "Primeira parte"
       },
       "children": [
         {
           "id": "p1-lecon-01",
           "title": {
-            "fr-FR": "Partie 1, leçon 1. De l’esprit et des deux vies de Notre-Seigneur Jésus-Christ"
+            "fr-FR": "Partie 1, leçon 1. De l’esprit et des deux vies de Notre-Seigneur Jésus-Christ",
+            "pt-BR": "Parte 1, lição 1. Do espírito e das duas vidas de Nosso Senhor Jesus Cristo"
           }
         },
         {
           "id": "p1-lecon-02",
           "title": {
-            "fr-FR": "Partie 1, leçon 2. De la perte de la grâce après le baptême, et du travail de la pénitence pour la recouvrer"
+            "fr-FR": "Partie 1, leçon 2. De la perte de la grâce après le baptême, et du travail de la pénitence pour la recouvrer",
+            "pt-BR": "Parte 1, lição 2. Da perda da graça depois do batismo, e do trabalho da penitência para recobrá-la"
           }
         },
         {
           "id": "p1-lecon-03",
           "title": {
-            "fr-FR": "Partie 1, leçon 3. De la dignité du chrétien en qui Jésus-Christ habite pour lui inspirer ses mœurs et ses sentiments, en un mot pour l’animer de sa vie même"
+            "fr-FR": "Partie 1, leçon 3. De la dignité du chrétien en qui Jésus-Christ habite pour lui inspirer ses mœurs et ses sentiments, en un mot pour l’animer de sa vie même",
+            "pt-BR": "Parte 1, lição 3. Da dignidade do cristão, em quem Jesus Cristo habita para lhe inspirar os seus costumes e os seus sentimentos, numa palavra, para o animar com a sua própria vida"
           }
         },
         {
           "id": "p1-lecon-04",
           "title": {
-            "fr-FR": "Partie 1, leçon 4. De l’esprit et des inclinations d’Adam; que la condition des chrétiens en est bien éloignée"
+            "fr-FR": "Partie 1, leçon 4. De l’esprit et des inclinations d’Adam; que la condition des chrétiens en est bien éloignée",
+            "pt-BR": "Parte 1, lição 4. Do espírito e das inclinações de Adão; que a condição dos cristãos está bem longe deles"
           }
         },
         {
           "id": "p1-lecon-05",
           "title": {
-            "fr-FR": "Partie 1, leçon 5. De l’obligation qu’ont les chrétiens de mortifier en eux les inclinations d’Adam et de la chair, et de crucifier le vieil homme"
+            "fr-FR": "Partie 1, leçon 5. De l’obligation qu’ont les chrétiens de mortifier en eux les inclinations d’Adam et de la chair, et de crucifier le vieil homme",
+            "pt-BR": "Parte 1, lição 5. Da obrigação que têm os cristãos de mortificar em si as inclinações de Adão e da carne, e de crucificar o homem velho"
           }
         },
         {
           "id": "p1-lecon-06",
           "title": {
-            "fr-FR": "Partie 1, leçon 6. De la source de la grande malignité de la chair, à laquelle nous sommes obligés de renoncer"
+            "fr-FR": "Partie 1, leçon 6. De la source de la grande malignité de la chair, à laquelle nous sommes obligés de renoncer",
+            "pt-BR": "Parte 1, lição 6. Da fonte da grande malignidade da carne, à qual somos obrigados a renunciar"
           }
         },
         {
           "id": "p1-lecon-07",
           "title": {
-            "fr-FR": "Partie 1, leçon 7. De l’amour de la croix, c’est-à-dire de l’abjection, des souffrances et de la pauvreté que le Saint-Esprit nous donne dans le baptême"
+            "fr-FR": "Partie 1, leçon 7. De l’amour de la croix, c’est-à-dire de l’abjection, des souffrances et de la pauvreté que le Saint-Esprit nous donne dans le baptême",
+            "pt-BR": "Parte 1, lição 7. Do amor da cruz, isto é, da abjeção, dos sofrimentos e da pobreza que o Espírito Santo nos dá no batismo"
           }
         },
         {
           "id": "p1-lecon-08",
           "title": {
-            "fr-FR": "Partie 1, leçon 8. De notre première génération, où le démon est le père de nos inclinations perverses ; et de la régénération du baptême, où Jésus-Christ étant notre père, nous communique sa vie divine"
+            "fr-FR": "Partie 1, leçon 8. De notre première génération, où le démon est le père de nos inclinations perverses ; et de la régénération du baptême, où Jésus-Christ étant notre père, nous communique sa vie divine",
+            "pt-BR": "Parte 1, lição 8. Da nossa primeira geração, em que o demônio é o pai das nossas inclinações perversas; e da regeneração do batismo, em que Jesus Cristo, sendo nosso pai, nos comunica a sua vida divina"
           }
         },
         {
           "id": "p1-lecon-09",
           "title": {
-            "fr-FR": "Partie 1, leçon 9. De l’obligation que nous avons de porter la croix, et d’en conserver l’amour, à cause de l’Esprit au baptême qui nous a imprimé cet amour"
+            "fr-FR": "Partie 1, leçon 9. De l’obligation que nous avons de porter la croix, et d’en conserver l’amour, à cause de l’Esprit au baptême qui nous a imprimé cet amour",
+            "pt-BR": "Parte 1, lição 9. Da obrigação que temos de carregar a cruz e de conservar o seu amor, por causa do Espírito que, no batismo, nos imprimiu esse amor"
           }
         },
         {
           "id": "p1-lecon-10",
           "title": {
-            "fr-FR": "Partie 1, leçon 10. D’une autre obligation d’aimer la croix, et en particulier le mépris, l’abjection et l’oubli, qui font la première branche de la croix ; provenant de ce que l’homme, dans son fond et par lui-même, n’est que néant"
+            "fr-FR": "Partie 1, leçon 10. D’une autre obligation d’aimer la croix, et en particulier le mépris, l’abjection et l’oubli, qui font la première branche de la croix ; provenant de ce que l’homme, dans son fond et par lui-même, n’est que néant",
+            "pt-BR": "Parte 1, lição 10. De outra obrigação de amar a cruz, e em particular o desprezo, a abjeção e o esquecimento, que formam o primeiro braço da cruz; a qual provém de que o homem, no seu fundo e por si mesmo, não é senão nada"
           }
         },
         {
           "id": "p1-lecon-11",
           "title": {
-            "fr-FR": "Partie 1, leçon 11. De l’orgueil et du désir de l’honneur auquel il faut résister"
+            "fr-FR": "Partie 1, leçon 11. De l’orgueil et du désir de l’honneur auquel il faut résister",
+            "pt-BR": "Parte 1, lição 11. Do orgulho e do desejo da honra, a que é preciso resistir"
           }
         },
         {
           "id": "p1-lecon-12",
           "title": {
-            "fr-FR": "Partie 1, leçon 12. Que l’honneur est dû à Dieu seul ; comment on doit se comporter quand on est méprisé"
+            "fr-FR": "Partie 1, leçon 12. Que l’honneur est dû à Dieu seul ; comment on doit se comporter quand on est méprisé",
+            "pt-BR": "Parte 1, lição 12. Que a honra é devida só a Deus; como se deve proceder quando se é desprezado"
           }
         },
         {
           "id": "p1-lecon-13",
           "title": {
-            "fr-FR": "Partie 1, leçon 13. Que le malheureux désir de l’honneur est un désir commun et universel; manière de le combattre et d’y renoncer"
+            "fr-FR": "Partie 1, leçon 13. Que le malheureux désir de l’honneur est un désir commun et universel; manière de le combattre et d’y renoncer",
+            "pt-BR": "Parte 1, lição 13. Que o desgraçado desejo da honra é um desejo comum e universal; maneira de combatê-lo e de renunciar a ele"
           }
         },
         {
           "id": "p1-lecon-14",
           "title": {
-            "fr-FR": "Partie 1, leçon 14. De l’obligation que nous avons d’aimer la douleur, la souffrance, la persécution, fondée sur ce que par nous-mêmes nous ne sommes que péché"
+            "fr-FR": "Partie 1, leçon 14. De l’obligation que nous avons d’aimer la douleur, la souffrance, la persécution, fondée sur ce que par nous-mêmes nous ne sommes que péché",
+            "pt-BR": "Parte 1, lição 14. Da obrigação que temos de amar a dor, o sofrimento, a perseguição, fundada em que por nós mesmos não somos senão pecado"
           }
         },
         {
           "id": "p1-lecon-15",
           "title": {
-            "fr-FR": "Partie 1, leçon 15. Explication de la doctrine précédente"
+            "fr-FR": "Partie 1, leçon 15. Explication de la doctrine précédente",
+            "pt-BR": "Parte 1, lição 15. Explicação da doutrina precedente"
           }
         },
         {
           "id": "p1-lecon-16",
           "title": {
-            "fr-FR": "Partie 1, leçon 16. Suite de la même vérité ; que notre chair n’est que péché"
+            "fr-FR": "Partie 1, leçon 16. Suite de la même vérité ; que notre chair n’est que péché",
+            "pt-BR": "Parte 1, lição 16. Continuação da mesma verdade; que a nossa carne não é senão pecado"
           }
         },
         {
           "id": "p1-lecon-17",
           "title": {
-            "fr-FR": "Partie 1, leçon 17. Que notre chair est tout opposée et rebelle à Dieu et à son divin Esprit"
+            "fr-FR": "Partie 1, leçon 17. Que notre chair est tout opposée et rebelle à Dieu et à son divin Esprit",
+            "pt-BR": "Parte 1, lição 17. Que a nossa carne é toda oposta e rebelde a Deus e ao seu divino Espírito"
           }
         },
         {
           "id": "p1-lecon-18",
           "title": {
-            "fr-FR": "Partie 1, leçon 18. Que la malignité de notre chair mérite toutes sortes d’humiliations de la part de Dieu et des créatures"
+            "fr-FR": "Partie 1, leçon 18. Que la malignité de notre chair mérite toutes sortes d’humiliations de la part de Dieu et des créatures",
+            "pt-BR": "Parte 1, lição 18. Que a malignidade da nossa carne merece toda espécie de humilhações da parte de Deus e das criaturas"
           }
         },
         {
           "id": "p1-lecon-19",
           "title": {
-            "fr-FR": "Partie 1, leçon 19. De l’obligation que nous avons, par suite de notre péché, de supporter la pauvreté, qui est la troisième branche de la croix des chrétiens"
+            "fr-FR": "Partie 1, leçon 19. De l’obligation que nous avons, par suite de notre péché, de supporter la pauvreté, qui est la troisième branche de la croix des chrétiens",
+            "pt-BR": "Parte 1, lição 19. Da obrigação que temos, em consequência do nosso pecado, de suportar a pobreza, que é o terceiro braço da cruz dos cristãos"
           }
         },
         {
           "id": "p1-lecon-20",
           "title": {
-            "fr-FR": "Partie 1, leçon 20. De la grâce qu’opèrent dans l’âme les mystères de Notre-Seigneur auxquels il faut participer; et, premièrement du mystère de l’incarnation"
+            "fr-FR": "Partie 1, leçon 20. De la grâce qu’opèrent dans l’âme les mystères de Notre-Seigneur auxquels il faut participer; et, premièrement du mystère de l’incarnation",
+            "pt-BR": "Parte 1, lição 20. Da graça que operam na alma os mistérios de Nosso Senhor, dos quais é preciso participar; e, primeiramente, do mistério da encarnação"
           }
         },
         {
           "id": "p1-lecon-21",
           "title": {
-            "fr-FR": "Partie 1, leçon 21. Du mystère du crucifiement et de sa grâce"
+            "fr-FR": "Partie 1, leçon 21. Du mystère du crucifiement et de sa grâce",
+            "pt-BR": "Parte 1, lição 21. Do mistério da crucifixão e da sua graça"
           }
         },
         {
           "id": "p1-lecon-22",
           "title": {
-            "fr-FR": "Partie 1, leçon 22. Du mystère de la mort de Notre-Seigneur et de l’état de mort qu’il opère"
+            "fr-FR": "Partie 1, leçon 22. Du mystère de la mort de Notre-Seigneur et de l’état de mort qu’il opère",
+            "pt-BR": "Parte 1, lição 22. Do mistério da morte de Nosso Senhor e do estado de morte que ele opera"
           }
         },
         {
           "id": "p1-lecon-23",
           "title": {
-            "fr-FR": "Partie 1, leçon 23. Du mystère de la sépulture, et en quoi sa grâce diffère de celle de la mort"
+            "fr-FR": "Partie 1, leçon 23. Du mystère de la sépulture, et en quoi sa grâce diffère de celle de la mort",
+            "pt-BR": "Parte 1, lição 23. Do mistério da sepultura, e em que a sua graça difere da graça da morte"
           }
         },
         {
           "id": "p1-lecon-24",
           "title": {
-            "fr-FR": "Partie 1, leçon 24. Du mystère de la résurrection et de la grâce qu’il opère en nous"
+            "fr-FR": "Partie 1, leçon 24. Du mystère de la résurrection et de la grâce qu’il opère en nous",
+            "pt-BR": "Parte 1, lição 24. Do mistério da ressurreição e da graça que ele opera em nós"
           }
         },
         {
           "id": "p1-lecon-25",
           "title": {
-            "fr-FR": "Partie 1, leçon 25. Du mystère de l’ascension, de sa grâce et de son état, qui est celui des parfaits"
+            "fr-FR": "Partie 1, leçon 25. Du mystère de l’ascension, de sa grâce et de son état, qui est celui des parfaits",
+            "pt-BR": "Parte 1, lição 25. Do mistério da ascensão, da sua graça e do seu estado, que é o dos perfeitos"
           }
         }
       ]
@@ -199,97 +231,113 @@
     {
       "id": "part-2",
       "title": {
-        "fr-FR": "Seconde partie"
+        "fr-FR": "Seconde partie",
+        "pt-BR": "Segunda parte"
       },
       "children": [
         {
           "id": "p2-lecon-01",
           "title": {
-            "fr-FR": "Partie 2, leçon 1. Que la prière est le moyen principal, et qu’il faut prier avec humilité et confiance"
+            "fr-FR": "Partie 2, leçon 1. Que la prière est le moyen principal, et qu’il faut prier avec humilité et confiance",
+            "pt-BR": "Parte 2, lição 1. Que a oração é o meio principal, e que é preciso orar com humildade e confiança"
           }
         },
         {
           "id": "p2-lecon-02",
           "title": {
-            "fr-FR": "Partie 2, leçon 2. De l’intercession des saints qui prient pour nous en Jésus-Christ et par Jésus-Christ"
+            "fr-FR": "Partie 2, leçon 2. De l’intercession des saints qui prient pour nous en Jésus-Christ et par Jésus-Christ",
+            "pt-BR": "Parte 2, lição 2. Da intercessão dos santos, que oram por nós em Jesus Cristo e por Jesus Cristo"
           }
         },
         {
           "id": "p2-lecon-03",
           "title": {
-            "fr-FR": "Partie 2, leçon 3. Que le sacrifice de l’autel est le même que le sacrifice de la croix ; que Notre-Seigneur y porte les mêmes dispositions qu’il a eues à la croix"
+            "fr-FR": "Partie 2, leçon 3. Que le sacrifice de l’autel est le même que le sacrifice de la croix ; que Notre-Seigneur y porte les mêmes dispositions qu’il a eues à la croix",
+            "pt-BR": "Parte 2, lição 3. Que o sacrifício do altar é o mesmo que o sacrifício da cruz; que Nosso Senhor nele traz as mesmas disposições que teve na cruz"
           }
         },
         {
           "id": "p2-lecon-04",
           "title": {
-            "fr-FR": "Partie 2, leçon 4. Que l’on peut recevoir la sainte communion pour le bien et l’utilité des autres"
+            "fr-FR": "Partie 2, leçon 4. Que l’on peut recevoir la sainte communion pour le bien et l’utilité des autres",
+            "pt-BR": "Parte 2, lição 4. Que se pode receber a santa comunhão para o bem e a utilidade dos outros"
           }
         },
         {
           "id": "p2-lecon-05",
           "title": {
-            "fr-FR": "Partie 2, leçon 5. Que Notre-Seigneur Jésus-Christ habite en nous, et que nous pouvons en tout temps communier spirituellement."
+            "fr-FR": "Partie 2, leçon 5. Que Notre-Seigneur Jésus-Christ habite en nous, et que nous pouvons en tout temps communier spirituellement.",
+            "pt-BR": "Parte 2, lição 5. Que Nosso Senhor Jesus Cristo habita em nós, e que podemos em todo tempo comungar espiritualmente."
           }
         },
         {
           "id": "p2-lecon-06",
           "title": {
-            "fr-FR": "Partie 2, leçon 6. De la manière de faire la communion spirituelle, et de nous unir à l’Esprit de Notre-Seigneur dans toutes nos œuvres"
+            "fr-FR": "Partie 2, leçon 6. De la manière de faire la communion spirituelle, et de nous unir à l’Esprit de Notre-Seigneur dans toutes nos œuvres",
+            "pt-BR": "Parte 2, lição 6. Da maneira de fazer a comunhão espiritual e de nos unirmos ao Espírito de Nosso Senhor em todas as nossas obras"
           }
         },
         {
           "id": "p2-lecon-07",
           "title": {
-            "fr-FR": "Partie 2, leçon 7. Application de la doctrine précédente à l’exercice de l’oraison"
+            "fr-FR": "Partie 2, leçon 7. Application de la doctrine précédente à l’exercice de l’oraison",
+            "pt-BR": "Parte 2, lição 7. Aplicação da doutrina precedente ao exercício da oração"
           }
         },
         {
           "id": "p2-lecon-08",
           "title": {
-            "fr-FR": "Partie 2, leçon 8. Méthode que l’on peut suivre dans l’oraison"
+            "fr-FR": "Partie 2, leçon 8. Méthode que l’on peut suivre dans l’oraison",
+            "pt-BR": "Parte 2, lição 8. Método que se pode seguir na oração"
           }
         },
         {
           "id": "p2-lecon-09",
           "title": {
-            "fr-FR": "Partie 2, leçon 9. Nous pouvons prier Dieu, quoique nous ne le connaissions point parfaitement et que nous ignorions même nos propres besoins."
+            "fr-FR": "Partie 2, leçon 9. Nous pouvons prier Dieu, quoique nous ne le connaissions point parfaitement et que nous ignorions même nos propres besoins.",
+            "pt-BR": "Parte 2, lição 9. Podemos orar a Deus, embora não o conheçamos perfeitamente e ignoremos até as nossas próprias necessidades."
           }
         },
         {
           "id": "p2-lecon-10",
           "title": {
-            "fr-FR": "Partie 2, leçon 10. Comment Notre-Seigneur est médiateur de religion ; ce qui détruit une difficulté des hérétiques sur la prière publique de l’Eglise en langue latine"
+            "fr-FR": "Partie 2, leçon 10. Comment Notre-Seigneur est médiateur de religion ; ce qui détruit une difficulté des hérétiques sur la prière publique de l’Eglise en langue latine",
+            "pt-BR": "Parte 2, lição 10. Como Nosso Senhor é mediador de religião; o que desfaz uma dificuldade dos hereges sobre a oração pública da Igreja em língua latina"
           }
         },
         {
           "id": "p2-lecon-11",
           "title": {
-            "fr-FR": "Partie 2, leçon 11. Qu’en s’unissant à Jésus-Christ dans l’oraison, on communie à sa prière et à tous ses autres biens"
+            "fr-FR": "Partie 2, leçon 11. Qu’en s’unissant à Jésus-Christ dans l’oraison, on communie à sa prière et à tous ses autres biens",
+            "pt-BR": "Parte 2, lição 11. Que, unindo-se a Jesus Cristo na oração, se comunga na sua oração e em todos os seus outros bens"
           }
         },
         {
           "id": "p2-lecon-12",
           "title": {
-            "fr-FR": "Partie 2, leçon 12. Comment on peut savoir que dans l’oraison on est uni à Notre-Seigneur Jésus-Christ"
+            "fr-FR": "Partie 2, leçon 12. Comment on peut savoir que dans l’oraison on est uni à Notre-Seigneur Jésus-Christ",
+            "pt-BR": "Parte 2, lição 12. Como se pode saber que na oração se está unido a Nosso Senhor Jesus Cristo"
           }
         },
         {
           "id": "p2-lecon-13",
           "title": {
-            "fr-FR": "Partie 2, leçon 13. Qu’en s’unissant à Jésus-Christ, non seulement on communie au Saint-Esprit opérant en lui , mais encore à ce même Esprit opérant dans chacun des saints de l’Eglise"
+            "fr-FR": "Partie 2, leçon 13. Qu’en s’unissant à Jésus-Christ, non seulement on communie au Saint-Esprit opérant en lui , mais encore à ce même Esprit opérant dans chacun des saints de l’Eglise",
+            "pt-BR": "Parte 2, lição 13. Que, unindo-se a Jesus Cristo, não só se comunga no Espírito Santo que opera nele, mas também nesse mesmo Espírito que opera em cada um dos santos da Igreja"
           }
         },
         {
           "id": "p2-lecon-14",
           "title": {
-            "fr-FR": "Partie 2, leçon 14. Quand doit-on s’unir à l’esprit de Jésus-Christ dans la prière"
+            "fr-FR": "Partie 2, leçon 14. Quand doit-on s’unir à l’esprit de Jésus-Christ dans la prière",
+            "pt-BR": "Parte 2, lição 14. Quando devemos unir-nos ao espírito de Jesus Cristo na oração"
           }
         },
         {
           "id": "p2-lecon-15",
           "title": {
-            "fr-FR": "Partie 2, leçon 15. Que le bonheur des chrétiens, dans l’oraison et dans la sainte communion, approche de celui des saints du paradis"
+            "fr-FR": "Partie 2, leçon 15. Que le bonheur des chrétiens, dans l’oraison et dans la sainte communion, approche de celui des saints du paradis",
+            "pt-BR": "Parte 2, lição 15. Que a felicidade dos cristãos, na oração e na santa comunhão, se aproxima da dos santos do paraíso"
           }
         }
       ]
