@@ -15,13 +15,19 @@
   },
   "composed": 1679,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bossuet/politique-tiree-de-l-ecriture-sainte",
   "editions": {
     "en-US": {
       "editor": "Anonymous translator; reprinted from the Catholic Spectator, 1826 (Baltimore: George Keating, 1842)",
       "year": 1842
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,43 +44,50 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "The Author's Preliminary Address to His Royal Pupil"
+        "en-US": "The Author's Preliminary Address to His Royal Pupil",
+        "pt-BR": "Discurso preliminar do autor ao seu real discípulo"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "Article 1. Man Is Made to Live in Society"
+        "en-US": "Article 1. Man Is Made to Live in Society",
+        "pt-BR": "Artigo 1. O homem é feito para viver em sociedade"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "Article 2. The Society of Mankind Gives Birth to Civil Society"
+        "en-US": "Article 2. The Society of Mankind Gives Birth to Civil Society",
+        "pt-BR": "Artigo 2. A sociedade do gênero humano dá origem à sociedade civil"
       }
     },
     {
       "id": "chapter-04",
       "title": {
-        "en-US": "Article 3. To Form Nations and Unite the People It Is Necessary to Have a Government"
+        "en-US": "Article 3. To Form Nations and Unite the People It Is Necessary to Have a Government",
+        "pt-BR": "Artigo 3. Para formar as nações e unir os povos, é necessário um governo"
       }
     },
     {
       "id": "chapter-05",
       "title": {
-        "en-US": "Article 4. On Laws"
+        "en-US": "Article 4. On Laws",
+        "pt-BR": "Artigo 4. Das leis"
       }
     },
     {
       "id": "chapter-06",
       "title": {
-        "en-US": "Article 5. Consequences of the General Principles of Humanity"
+        "en-US": "Article 5. Consequences of the General Principles of Humanity",
+        "pt-BR": "Artigo 5. Consequências dos princípios gerais da humanidade"
       }
     },
     {
       "id": "chapter-07",
       "title": {
-        "en-US": "Article 6. On the Love of Country"
+        "en-US": "Article 6. On the Love of Country",
+        "pt-BR": "Artigo 6. Do amor da pátria"
       }
     }
   ]
