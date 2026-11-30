@@ -17,13 +17,19 @@
   },
   "composed": "1312-1318",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "dante/monarchia",
   "editions": {
     "en-US": {
       "translator": "F. J. Church",
       "year": 1878
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -40,103 +46,120 @@
     {
       "id": "liber-1",
       "title": {
-        "en-US": "Book I"
+        "en-US": "Book I",
+        "pt-BR": "Livro I"
       },
       "children": [
         {
           "id": "liber-1-cap-01",
           "title": {
-            "en-US": "Book I, Chapter I"
+            "en-US": "Book I, Chapter I",
+            "pt-BR": "Livro I, capítulo I"
           }
         },
         {
           "id": "liber-1-cap-02",
           "title": {
-            "en-US": "Book I, Chapter II"
+            "en-US": "Book I, Chapter II",
+            "pt-BR": "Livro I, capítulo II"
           }
         },
         {
           "id": "liber-1-cap-03",
           "title": {
-            "en-US": "Book I, Chapter III"
+            "en-US": "Book I, Chapter III",
+            "pt-BR": "Livro I, capítulo III"
           }
         },
         {
           "id": "liber-1-cap-04",
           "title": {
-            "en-US": "Book I, Chapter IV"
+            "en-US": "Book I, Chapter IV",
+            "pt-BR": "Livro I, capítulo IV"
           }
         },
         {
           "id": "liber-1-cap-05",
           "title": {
-            "en-US": "Book I, Chapter V"
+            "en-US": "Book I, Chapter V",
+            "pt-BR": "Livro I, capítulo V"
           }
         },
         {
           "id": "liber-1-cap-06",
           "title": {
-            "en-US": "Book I, Chapter VI"
+            "en-US": "Book I, Chapter VI",
+            "pt-BR": "Livro I, capítulo VI"
           }
         },
         {
           "id": "liber-1-cap-07",
           "title": {
-            "en-US": "Book I, Chapter VII"
+            "en-US": "Book I, Chapter VII",
+            "pt-BR": "Livro I, capítulo VII"
           }
         },
         {
           "id": "liber-1-cap-08",
           "title": {
-            "en-US": "Book I, Chapter VIII"
+            "en-US": "Book I, Chapter VIII",
+            "pt-BR": "Livro I, capítulo VIII"
           }
         },
         {
           "id": "liber-1-cap-09",
           "title": {
-            "en-US": "Book I, Chapter IX"
+            "en-US": "Book I, Chapter IX",
+            "pt-BR": "Livro I, capítulo IX"
           }
         },
         {
           "id": "liber-1-cap-10",
           "title": {
-            "en-US": "Book I, Chapter X"
+            "en-US": "Book I, Chapter X",
+            "pt-BR": "Livro I, capítulo X"
           }
         },
         {
           "id": "liber-1-cap-11",
           "title": {
-            "en-US": "Book I, Chapter XI"
+            "en-US": "Book I, Chapter XI",
+            "pt-BR": "Livro I, capítulo XI"
           }
         },
         {
           "id": "liber-1-cap-12",
           "title": {
-            "en-US": "Book I, Chapter XII"
+            "en-US": "Book I, Chapter XII",
+            "pt-BR": "Livro I, capítulo XII"
           }
         },
         {
           "id": "liber-1-cap-13",
           "title": {
-            "en-US": "Book I, Chapter XIII"
+            "en-US": "Book I, Chapter XIII",
+            "pt-BR": "Livro I, capítulo XIII"
           }
         },
         {
           "id": "liber-1-cap-14",
           "title": {
-            "en-US": "Book I, Chapter XIV"
+            "en-US": "Book I, Chapter XIV",
+            "pt-BR": "Livro I, capítulo XIV"
           }
         },
         {
           "id": "liber-1-cap-15",
           "title": {
-            "en-US": "Book I, Chapter XV"
+            "en-US": "Book I, Chapter XV",
+            "pt-BR": "Livro I, capítulo XV"
           }
         },
         {
           "id": "liber-1-cap-16",
           "title": {
-            "en-US": "Book I, Chapter XVI"
+            "en-US": "Book I, Chapter XVI",
+            "pt-BR": "Livro I, capítulo XVI"
           }
         }
       ]
@@ -144,85 +167,99 @@
     {
       "id": "liber-2",
       "title": {
-        "en-US": "Book II"
+        "en-US": "Book II",
+        "pt-BR": "Livro II"
       },
       "children": [
         {
           "id": "liber-2-cap-01",
           "title": {
-            "en-US": "Book II, Chapter I"
+            "en-US": "Book II, Chapter I",
+            "pt-BR": "Livro II, capítulo I"
           }
         },
         {
           "id": "liber-2-cap-02",
           "title": {
-            "en-US": "Book II, Chapter II"
+            "en-US": "Book II, Chapter II",
+            "pt-BR": "Livro II, capítulo II"
           }
         },
         {
           "id": "liber-2-cap-03",
           "title": {
-            "en-US": "Book II, Chapter III"
+            "en-US": "Book II, Chapter III",
+            "pt-BR": "Livro II, capítulo III"
           }
         },
         {
           "id": "liber-2-cap-04",
           "title": {
-            "en-US": "Book II, Chapter IV"
+            "en-US": "Book II, Chapter IV",
+            "pt-BR": "Livro II, capítulo IV"
           }
         },
         {
           "id": "liber-2-cap-05",
           "title": {
-            "en-US": "Book II, Chapter V"
+            "en-US": "Book II, Chapter V",
+            "pt-BR": "Livro II, capítulo V"
           }
         },
         {
           "id": "liber-2-cap-06",
           "title": {
-            "en-US": "Book II, Chapter VI"
+            "en-US": "Book II, Chapter VI",
+            "pt-BR": "Livro II, capítulo VI"
           }
         },
         {
           "id": "liber-2-cap-07",
           "title": {
-            "en-US": "Book II, Chapter VII"
+            "en-US": "Book II, Chapter VII",
+            "pt-BR": "Livro II, capítulo VII"
           }
         },
         {
           "id": "liber-2-cap-08",
           "title": {
-            "en-US": "Book II, Chapter VIII"
+            "en-US": "Book II, Chapter VIII",
+            "pt-BR": "Livro II, capítulo VIII"
           }
         },
         {
           "id": "liber-2-cap-09",
           "title": {
-            "en-US": "Book II, Chapter IX"
+            "en-US": "Book II, Chapter IX",
+            "pt-BR": "Livro II, capítulo IX"
           }
         },
         {
           "id": "liber-2-cap-10",
           "title": {
-            "en-US": "Book II, Chapter X"
+            "en-US": "Book II, Chapter X",
+            "pt-BR": "Livro II, capítulo X"
           }
         },
         {
           "id": "liber-2-cap-11",
           "title": {
-            "en-US": "Book II, Chapter XI"
+            "en-US": "Book II, Chapter XI",
+            "pt-BR": "Livro II, capítulo XI"
           }
         },
         {
           "id": "liber-2-cap-12",
           "title": {
-            "en-US": "Book II, Chapter XII"
+            "en-US": "Book II, Chapter XII",
+            "pt-BR": "Livro II, capítulo XII"
           }
         },
         {
           "id": "liber-2-cap-13",
           "title": {
-            "en-US": "Book II, Chapter XIII"
+            "en-US": "Book II, Chapter XIII",
+            "pt-BR": "Livro II, capítulo XIII"
           }
         }
       ]
@@ -230,103 +267,120 @@
     {
       "id": "liber-3",
       "title": {
-        "en-US": "Book III"
+        "en-US": "Book III",
+        "pt-BR": "Livro III"
       },
       "children": [
         {
           "id": "liber-3-cap-01",
           "title": {
-            "en-US": "Book III, Chapter I"
+            "en-US": "Book III, Chapter I",
+            "pt-BR": "Livro III, capítulo I"
           }
         },
         {
           "id": "liber-3-cap-02",
           "title": {
-            "en-US": "Book III, Chapter II"
+            "en-US": "Book III, Chapter II",
+            "pt-BR": "Livro III, capítulo II"
           }
         },
         {
           "id": "liber-3-cap-03",
           "title": {
-            "en-US": "Book III, Chapter III"
+            "en-US": "Book III, Chapter III",
+            "pt-BR": "Livro III, capítulo III"
           }
         },
         {
           "id": "liber-3-cap-04",
           "title": {
-            "en-US": "Book III, Chapter IV"
+            "en-US": "Book III, Chapter IV",
+            "pt-BR": "Livro III, capítulo IV"
           }
         },
         {
           "id": "liber-3-cap-05",
           "title": {
-            "en-US": "Book III, Chapter V"
+            "en-US": "Book III, Chapter V",
+            "pt-BR": "Livro III, capítulo V"
           }
         },
         {
           "id": "liber-3-cap-06",
           "title": {
-            "en-US": "Book III, Chapter VI"
+            "en-US": "Book III, Chapter VI",
+            "pt-BR": "Livro III, capítulo VI"
           }
         },
         {
           "id": "liber-3-cap-07",
           "title": {
-            "en-US": "Book III, Chapter VII"
+            "en-US": "Book III, Chapter VII",
+            "pt-BR": "Livro III, capítulo VII"
           }
         },
         {
           "id": "liber-3-cap-08",
           "title": {
-            "en-US": "Book III, Chapter VIII"
+            "en-US": "Book III, Chapter VIII",
+            "pt-BR": "Livro III, capítulo VIII"
           }
         },
         {
           "id": "liber-3-cap-09",
           "title": {
-            "en-US": "Book III, Chapter IX"
+            "en-US": "Book III, Chapter IX",
+            "pt-BR": "Livro III, capítulo IX"
           }
         },
         {
           "id": "liber-3-cap-10",
           "title": {
-            "en-US": "Book III, Chapter X"
+            "en-US": "Book III, Chapter X",
+            "pt-BR": "Livro III, capítulo X"
           }
         },
         {
           "id": "liber-3-cap-11",
           "title": {
-            "en-US": "Book III, Chapter XI"
+            "en-US": "Book III, Chapter XI",
+            "pt-BR": "Livro III, capítulo XI"
           }
         },
         {
           "id": "liber-3-cap-12",
           "title": {
-            "en-US": "Book III, Chapter XII"
+            "en-US": "Book III, Chapter XII",
+            "pt-BR": "Livro III, capítulo XII"
           }
         },
         {
           "id": "liber-3-cap-13",
           "title": {
-            "en-US": "Book III, Chapter XIII"
+            "en-US": "Book III, Chapter XIII",
+            "pt-BR": "Livro III, capítulo XIII"
           }
         },
         {
           "id": "liber-3-cap-14",
           "title": {
-            "en-US": "Book III, Chapter XIV"
+            "en-US": "Book III, Chapter XIV",
+            "pt-BR": "Livro III, capítulo XIV"
           }
         },
         {
           "id": "liber-3-cap-15",
           "title": {
-            "en-US": "Book III, Chapter XV"
+            "en-US": "Book III, Chapter XV",
+            "pt-BR": "Livro III, capítulo XV"
           }
         },
         {
           "id": "liber-3-cap-16",
           "title": {
-            "en-US": "Book III, Chapter XVI"
+            "en-US": "Book III, Chapter XVI",
+            "pt-BR": "Livro III, capítulo XVI"
           }
         }
       ]

@@ -1,0 +1,17 @@
+# Livro II, capítulo XII
+
+Pois são os que professam zelar pela fé de Cristo que principalmente “se enfureceram juntos” e “imaginaram coisas vãs”[^274] contra o império romano. São homens que não têm compaixão dos pobres de Cristo, a quem não só defraudam nas rendas da Igreja; os próprios patrimônios da Igreja são usurpados todos os dias. E a Igreja empobrece, enquanto eles, fazendo alarde de justiça, se recusam a permitir que o ministro da justiça cumpra o seu ofício.
+
+[^274]: *Nota do tradutor:* eco do Salmo 2:1-2, sobre as nações e os povos que se levantam contra o Senhor e contra o seu Ungido.
+
+Nem este empobrecimento acontece sem o juízo de Deus. Pois as posses deles não socorrem os pobres, a quem pertence como patrimônio a riqueza da Igreja. E estas posses são mantidas sem gratidão para com o império que as dá. Que voltem estas posses ao lugar de onde vieram. Vieram bem; o seu retorno é mau: pois foram bem dadas e são mal possuídas. Que diremos a pastores como estes? Que diremos quando os bens da Igreja são dissipados, enquanto se ampliam as propriedades privadas dos seus parentes? Mas talvez seja melhor prosseguir com o que temos diante de nós e, em religioso silêncio, aguardar o auxílio do nosso Salvador.
+
+Digo, pois, que, se o império romano não existia por direito, Cristo, ao nascer, pressupôs e sancionou uma coisa injusta. Mas o consequente é falso; logo, o contraditório do antecedente é verdadeiro. Pois é sempre verdade, das proposições contraditórias, que, se uma é falsa, a outra é verdadeira. Não é necessário provar a falsidade do consequente a um verdadeiro crente: se for fiel, concederá que é falso; e, se não for fiel, este raciocínio não é para ele.
+
+Provo a consequência assim. Sempre que um homem, por livre escolha, cumpre uma ordem pública, aprova com o seu ato a justiça dessa ordem e persuade dela. Ora, os atos persuadem mais do que as palavras (como sustenta Aristóteles no décimo livro da sua *Ética*).[^273] Por isso ele nos persuade mais do que se fosse uma simples aprovação em palavras. Mas Cristo, como diz Lucas, que escreve a sua história, quis nascer da Virgem Maria sob um edito da autoridade romana, para que, naquele censo sem igual do gênero humano, o Filho de Deus, feito homem, fosse contado como homem: e isto era cumprir aquele edito. Talvez seja até mais religioso supor que foi de Deus que o decreto emanou por meio de César, para que Aquele que por tão longos anos fora esperado entre os homens se inscrevesse ele mesmo com os homens mortais.
+
+Portanto, Cristo, com a sua ação, confirmou a justiça do edito de Augusto, que então exercia o poder romano. Ora, emitir um edito justo implica jurisdição. Segue-se necessariamente que Aquele que mostrou considerar justo um edito há de ter mostrado também que considerava justa a jurisdição sob a qual ele foi emitido. Mas, se essa jurisdição não existisse por direito, seria injusta.
+
+E deve-se notar o seguinte sobre o argumento tomado para destruir o consequente. Embora ele valha em parte pela sua forma, mostra a sua força na segunda figura, se for reduzido a silogismo, assim como o argumento fundado na posição do antecedente está na primeira figura. A redução faz-se assim: tudo o que é injusto é persuadido injustamente aos homens; Cristo não nos persuadiu injustamente; logo, não nos persuadiu a fazer coisas injustas. A partir da posição do antecedente, assim: toda injustiça é persuadida injustamente aos homens: Cristo persuadiu certa injustiça ao homem; logo, persuadiu injustamente.
+
+[^273]: *Ét.* x. 1.
