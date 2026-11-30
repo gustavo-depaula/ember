@@ -1,0 +1,3 @@
+# Capítulo X
+
+Depois do meu regresso, pus-me a procurar essa senhora que o meu senhor me nomeara no caminho dos suspiros. E, para que a minha fala seja mais breve, digo que em pouco tempo a fiz minha defesa a tal ponto que muita gente falava disso além dos limites da cortesia; o que muitas vezes me pesava duramente. E por essa causa, isto é, por esse falatório excessivo, que parecia difamar-me de vício, aquela gentilíssima, que foi destruidora de todos os vícios e rainha da virtude, passando por certo lugar, negou-me a sua dulcíssima saudação, na qual estava toda a minha beatitude. E, saindo um pouco do presente propósito, quero dar a entender o que a sua saudação operava em mim com a sua virtude.

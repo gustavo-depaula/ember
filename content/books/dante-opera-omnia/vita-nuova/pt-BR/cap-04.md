@@ -1,0 +1,3 @@
+# Capítulo IV
+
+Desde essa visão, o meu Espírito natural começou a ser impedido na sua operação, porque a alma estava toda entregue a pensar nessa gentilíssima; por isso, em pouco tempo, fiquei de condição tão frágil e fraca que a muitos amigos pesava o meu aspecto; e muitos, cheios de inveja, procuravam saber de mim aquilo que eu queria esconder inteiramente dos outros. E eu, percebendo a malícia das perguntas que me faziam, pela vontade de Amor, que me comandava segundo o conselho da razão, respondia-lhes que era Amor quem assim me tinha governado. Falava de Amor porque trazia no rosto tantos dos seus sinais que isso não se podia encobrir. E quando me perguntavam: “Por quem te destruiu assim esse Amor?”, eu os olhava sorrindo e nada lhes dizia.

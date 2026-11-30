@@ -15,12 +15,13 @@
   "description": {
     "it": "Il libello di Dante giovane (1292-1294): la storia del suo amore per Beatrice, dal primo incontro a nove anni alla visione che lo spinge a tacere di lei «infino a tanto che io non potessi più degnamente trattare di lei». Prosimetro di quarantadue capitoli con trentuno componimenti, ciascuno accompagnato dalla sua divisione. Testo dell’edizione Agresti (Torino: Roux e Viarengo, 1903), nella trascrizione del Progetto Gutenberg, diviso nei quarantadue capitoli di Barbi; le poesie sono versi, una riga per verso.",
     "en-US": "Dante’s little book of his youth (1292-1294): the story of his love for Beatrice, from their first meeting at nine years old to the vision that leads him to say nothing more of her until he can write of her more worthily. A prosimetrum of forty-two chapters with thirty-one poems, each followed by its division. The Italian is the Agresti edition (Turin: Roux e Viarengo, 1903) as transcribed by Project Gutenberg, divided into Barbi’s forty-two chapters; the poems are verse, one line to a verse. The English is Rossetti’s verse and prose, cut to the same forty-two chapters.",
-    "pt-BR": "O livrinho da juventude de Dante (1292-1294): a história do seu amor por Beatriz, do primeiro encontro aos nove anos até a visão que o leva a calar-se sobre ela até poder tratar dela mais dignamente. Prosimetro de quarenta e dois capítulos com trinta e uma poesias."
+    "pt-BR": "O livrinho da juventude de Dante (1292-1294): a história do seu amor por Beatriz, do primeiro encontro aos nove anos até a visão que o leva a calar-se sobre ela até poder tratar dela mais dignamente. Prosímetro de quarenta e dois capítulos com trinta e uma poesias."
   },
   "composed": "1292-1294",
   "languages": [
     "it",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "dante/vita-nuova",
   "editions": {
@@ -31,6 +32,11 @@
     "en-US": {
       "translator": "Dante Gabriel Rossetti",
       "year": 1861
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "it",
+      "year": 2026
     }
   },
   "sources": [
@@ -56,294 +62,336 @@
       "id": "cap-01",
       "title": {
         "it": "Capitolo I",
-        "en-US": "Chapter I"
+        "en-US": "Chapter I",
+        "pt-BR": "Capítulo I"
       }
     },
     {
       "id": "cap-02",
       "title": {
         "it": "Capitolo II",
-        "en-US": "Chapter II"
+        "en-US": "Chapter II",
+        "pt-BR": "Capítulo II"
       }
     },
     {
       "id": "cap-03",
       "title": {
         "it": "Capitolo III",
-        "en-US": "Chapter III"
+        "en-US": "Chapter III",
+        "pt-BR": "Capítulo III"
       }
     },
     {
       "id": "cap-04",
       "title": {
         "it": "Capitolo IV",
-        "en-US": "Chapter IV"
+        "en-US": "Chapter IV",
+        "pt-BR": "Capítulo IV"
       }
     },
     {
       "id": "cap-05",
       "title": {
         "it": "Capitolo V",
-        "en-US": "Chapter V"
+        "en-US": "Chapter V",
+        "pt-BR": "Capítulo V"
       }
     },
     {
       "id": "cap-06",
       "title": {
         "it": "Capitolo VI",
-        "en-US": "Chapter VI"
+        "en-US": "Chapter VI",
+        "pt-BR": "Capítulo VI"
       }
     },
     {
       "id": "cap-07",
       "title": {
         "it": "Capitolo VII",
-        "en-US": "Chapter VII"
+        "en-US": "Chapter VII",
+        "pt-BR": "Capítulo VII"
       }
     },
     {
       "id": "cap-08",
       "title": {
         "it": "Capitolo VIII",
-        "en-US": "Chapter VIII"
+        "en-US": "Chapter VIII",
+        "pt-BR": "Capítulo VIII"
       }
     },
     {
       "id": "cap-09",
       "title": {
         "it": "Capitolo IX",
-        "en-US": "Chapter IX"
+        "en-US": "Chapter IX",
+        "pt-BR": "Capítulo IX"
       }
     },
     {
       "id": "cap-10",
       "title": {
         "it": "Capitolo X",
-        "en-US": "Chapter X"
+        "en-US": "Chapter X",
+        "pt-BR": "Capítulo X"
       }
     },
     {
       "id": "cap-11",
       "title": {
         "it": "Capitolo XI",
-        "en-US": "Chapter XI"
+        "en-US": "Chapter XI",
+        "pt-BR": "Capítulo XI"
       }
     },
     {
       "id": "cap-12",
       "title": {
         "it": "Capitolo XII",
-        "en-US": "Chapter XII"
+        "en-US": "Chapter XII",
+        "pt-BR": "Capítulo XII"
       }
     },
     {
       "id": "cap-13",
       "title": {
         "it": "Capitolo XIII",
-        "en-US": "Chapter XIII"
+        "en-US": "Chapter XIII",
+        "pt-BR": "Capítulo XIII"
       }
     },
     {
       "id": "cap-14",
       "title": {
         "it": "Capitolo XIV",
-        "en-US": "Chapter XIV"
+        "en-US": "Chapter XIV",
+        "pt-BR": "Capítulo XIV"
       }
     },
     {
       "id": "cap-15",
       "title": {
         "it": "Capitolo XV",
-        "en-US": "Chapter XV"
+        "en-US": "Chapter XV",
+        "pt-BR": "Capítulo XV"
       }
     },
     {
       "id": "cap-16",
       "title": {
         "it": "Capitolo XVI",
-        "en-US": "Chapter XVI"
+        "en-US": "Chapter XVI",
+        "pt-BR": "Capítulo XVI"
       }
     },
     {
       "id": "cap-17",
       "title": {
         "it": "Capitolo XVII",
-        "en-US": "Chapter XVII"
+        "en-US": "Chapter XVII",
+        "pt-BR": "Capítulo XVII"
       }
     },
     {
       "id": "cap-18",
       "title": {
         "it": "Capitolo XVIII",
-        "en-US": "Chapter XVIII"
+        "en-US": "Chapter XVIII",
+        "pt-BR": "Capítulo XVIII"
       }
     },
     {
       "id": "cap-19",
       "title": {
         "it": "Capitolo XIX",
-        "en-US": "Chapter XIX"
+        "en-US": "Chapter XIX",
+        "pt-BR": "Capítulo XIX"
       }
     },
     {
       "id": "cap-20",
       "title": {
         "it": "Capitolo XX",
-        "en-US": "Chapter XX"
+        "en-US": "Chapter XX",
+        "pt-BR": "Capítulo XX"
       }
     },
     {
       "id": "cap-21",
       "title": {
         "it": "Capitolo XXI",
-        "en-US": "Chapter XXI"
+        "en-US": "Chapter XXI",
+        "pt-BR": "Capítulo XXI"
       }
     },
     {
       "id": "cap-22",
       "title": {
         "it": "Capitolo XXII",
-        "en-US": "Chapter XXII"
+        "en-US": "Chapter XXII",
+        "pt-BR": "Capítulo XXII"
       }
     },
     {
       "id": "cap-23",
       "title": {
         "it": "Capitolo XXIII",
-        "en-US": "Chapter XXIII"
+        "en-US": "Chapter XXIII",
+        "pt-BR": "Capítulo XXIII"
       }
     },
     {
       "id": "cap-24",
       "title": {
         "it": "Capitolo XXIV",
-        "en-US": "Chapter XXIV"
+        "en-US": "Chapter XXIV",
+        "pt-BR": "Capítulo XXIV"
       }
     },
     {
       "id": "cap-25",
       "title": {
         "it": "Capitolo XXV",
-        "en-US": "Chapter XXV"
+        "en-US": "Chapter XXV",
+        "pt-BR": "Capítulo XXV"
       }
     },
     {
       "id": "cap-26",
       "title": {
         "it": "Capitolo XXVI",
-        "en-US": "Chapter XXVI"
+        "en-US": "Chapter XXVI",
+        "pt-BR": "Capítulo XXVI"
       }
     },
     {
       "id": "cap-27",
       "title": {
         "it": "Capitolo XXVII",
-        "en-US": "Chapter XXVII"
+        "en-US": "Chapter XXVII",
+        "pt-BR": "Capítulo XXVII"
       }
     },
     {
       "id": "cap-28",
       "title": {
         "it": "Capitolo XXVIII",
-        "en-US": "Chapter XXVIII"
+        "en-US": "Chapter XXVIII",
+        "pt-BR": "Capítulo XXVIII"
       }
     },
     {
       "id": "cap-29",
       "title": {
         "it": "Capitolo XXIX",
-        "en-US": "Chapter XXIX"
+        "en-US": "Chapter XXIX",
+        "pt-BR": "Capítulo XXIX"
       }
     },
     {
       "id": "cap-30",
       "title": {
         "it": "Capitolo XXX",
-        "en-US": "Chapter XXX"
+        "en-US": "Chapter XXX",
+        "pt-BR": "Capítulo XXX"
       }
     },
     {
       "id": "cap-31",
       "title": {
         "it": "Capitolo XXXI",
-        "en-US": "Chapter XXXI"
+        "en-US": "Chapter XXXI",
+        "pt-BR": "Capítulo XXXI"
       }
     },
     {
       "id": "cap-32",
       "title": {
         "it": "Capitolo XXXII",
-        "en-US": "Chapter XXXII"
+        "en-US": "Chapter XXXII",
+        "pt-BR": "Capítulo XXXII"
       }
     },
     {
       "id": "cap-33",
       "title": {
         "it": "Capitolo XXXIII",
-        "en-US": "Chapter XXXIII"
+        "en-US": "Chapter XXXIII",
+        "pt-BR": "Capítulo XXXIII"
       }
     },
     {
       "id": "cap-34",
       "title": {
         "it": "Capitolo XXXIV",
-        "en-US": "Chapter XXXIV"
+        "en-US": "Chapter XXXIV",
+        "pt-BR": "Capítulo XXXIV"
       }
     },
     {
       "id": "cap-35",
       "title": {
         "it": "Capitolo XXXV",
-        "en-US": "Chapter XXXV"
+        "en-US": "Chapter XXXV",
+        "pt-BR": "Capítulo XXXV"
       }
     },
     {
       "id": "cap-36",
       "title": {
         "it": "Capitolo XXXVI",
-        "en-US": "Chapter XXXVI"
+        "en-US": "Chapter XXXVI",
+        "pt-BR": "Capítulo XXXVI"
       }
     },
     {
       "id": "cap-37",
       "title": {
         "it": "Capitolo XXXVII",
-        "en-US": "Chapter XXXVII"
+        "en-US": "Chapter XXXVII",
+        "pt-BR": "Capítulo XXXVII"
       }
     },
     {
       "id": "cap-38",
       "title": {
         "it": "Capitolo XXXVIII",
-        "en-US": "Chapter XXXVIII"
+        "en-US": "Chapter XXXVIII",
+        "pt-BR": "Capítulo XXXVIII"
       }
     },
     {
       "id": "cap-39",
       "title": {
         "it": "Capitolo XXXIX",
-        "en-US": "Chapter XXXIX"
+        "en-US": "Chapter XXXIX",
+        "pt-BR": "Capítulo XXXIX"
       }
     },
     {
       "id": "cap-40",
       "title": {
         "it": "Capitolo XL",
-        "en-US": "Chapter XL"
+        "en-US": "Chapter XL",
+        "pt-BR": "Capítulo XL"
       }
     },
     {
       "id": "cap-41",
       "title": {
         "it": "Capitolo XLI",
-        "en-US": "Chapter XLI"
+        "en-US": "Chapter XLI",
+        "pt-BR": "Capítulo XLI"
       }
     },
     {
       "id": "cap-42",
       "title": {
         "it": "Capitolo XLII",
-        "en-US": "Chapter XLII"
+        "en-US": "Chapter XLII",
+        "pt-BR": "Capítulo XLII"
       }
     }
   ]
