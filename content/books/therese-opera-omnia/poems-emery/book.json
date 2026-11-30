@@ -18,13 +18,19 @@
   },
   "composed": "1893–1897",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "therese-of-lisieux/poems-emery",
   "editions": {
     "en-US": {
       "translator": "S. L. Emery",
       "year": 1907
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,121 +47,141 @@
     {
       "id": "first-part",
       "title": {
-        "en-US": "First Part"
+        "en-US": "First Part",
+        "pt-BR": "Primeira parte"
       },
       "children": [
         {
           "id": "poem-01",
           "title": {
-            "en-US": "My Song of To-Day"
+            "en-US": "My Song of To-Day",
+            "pt-BR": "Meu canto de hoje"
           }
         },
         {
           "id": "poem-02",
           "title": {
-            "en-US": "To Live of Love"
+            "en-US": "To Live of Love",
+            "pt-BR": "Viver de amor"
           }
         },
         {
           "id": "poem-03",
           "title": {
-            "en-US": "Canticle to the Holy Face"
+            "en-US": "Canticle to the Holy Face",
+            "pt-BR": "Cântico à Santa Face"
           }
         },
         {
           "id": "poem-04",
           "title": {
-            "en-US": "Thou Hast Broken My Bonds O Lord"
+            "en-US": "Thou Hast Broken My Bonds O Lord",
+            "pt-BR": "Rompestes os meus laços, Senhor"
           }
         },
         {
           "id": "poem-05",
           "title": {
-            "en-US": "Jesus, My Well Beloved, Remember Thou!"
+            "en-US": "Jesus, My Well Beloved, Remember Thou!",
+            "pt-BR": "Jesus, meu Bem-Amado, lembrai-vos!"
           }
         },
         {
           "id": "poem-06",
           "title": {
-            "en-US": "To the Sacred Heart"
+            "en-US": "To the Sacred Heart",
+            "pt-BR": "Ao Sagrado Coração"
           }
         },
         {
           "id": "poem-07",
           "title": {
-            "en-US": "The Eternal Canticle"
+            "en-US": "The Eternal Canticle",
+            "pt-BR": "O Cântico Eterno"
           }
         },
         {
           "id": "poem-08",
           "title": {
-            "en-US": "I Thirst for Love"
+            "en-US": "I Thirst for Love",
+            "pt-BR": "Tenho sede de amor"
           }
         },
         {
           "id": "poem-09",
           "title": {
-            "en-US": "My Heaven on Earth"
+            "en-US": "My Heaven on Earth",
+            "pt-BR": "Meu céu na terra"
           }
         },
         {
           "id": "poem-10",
           "title": {
-            "en-US": "My Hope"
+            "en-US": "My Hope",
+            "pt-BR": "Minha esperança"
           }
         },
         {
           "id": "poem-11",
           "title": {
-            "en-US": "My Wishes Before the Tabernacle"
+            "en-US": "My Wishes Before the Tabernacle",
+            "pt-BR": "Meus desejos diante do sacrário"
           }
         },
         {
           "id": "poem-12",
           "title": {
-            "en-US": "Jesus Only"
+            "en-US": "Jesus Only",
+            "pt-BR": "Só Jesus"
           }
         },
         {
           "id": "poem-13",
           "title": {
-            "en-US": "To Scatter Flowers"
+            "en-US": "To Scatter Flowers",
+            "pt-BR": "Lançar flores"
           }
         },
         {
           "id": "poem-14",
           "title": {
-            "en-US": "A Work of Love"
+            "en-US": "A Work of Love",
+            "pt-BR": "Uma obra de amor"
           }
         },
         {
           "id": "poem-15",
           "title": {
-            "en-US": "My Armor"
+            "en-US": "My Armor",
+            "pt-BR": "Minha armadura"
           }
         },
         {
           "id": "poem-16",
           "title": {
-            "en-US": "My Peace and My Joy"
+            "en-US": "My Peace and My Joy",
+            "pt-BR": "Minha paz e minha alegria"
           }
         },
         {
           "id": "poem-17",
           "title": {
-            "en-US": "A Lily Amidst Thorns"
+            "en-US": "A Lily Amidst Thorns",
+            "pt-BR": "Um lírio entre espinhos"
           }
         },
         {
           "id": "poem-18",
           "title": {
-            "en-US": "A Withered Rose"
+            "en-US": "A Withered Rose",
+            "pt-BR": "Uma rosa murcha"
           }
         },
         {
           "id": "poem-19",
           "title": {
-            "en-US": "Abandonment"
+            "en-US": "Abandonment",
+            "pt-BR": "Abandono"
           }
         }
       ]
@@ -163,31 +189,36 @@
     {
       "id": "second-part",
       "title": {
-        "en-US": "Second Part"
+        "en-US": "Second Part",
+        "pt-BR": "Segunda parte"
       },
       "children": [
         {
           "id": "poem-20",
           "title": {
-            "en-US": "The Dew Divine"
+            "en-US": "The Dew Divine",
+            "pt-BR": "O orvalho divino"
           }
         },
         {
           "id": "poem-21",
           "title": {
-            "en-US": "To Our Lady of Victories"
+            "en-US": "To Our Lady of Victories",
+            "pt-BR": "A Nossa Senhora das Vitórias"
           }
         },
         {
           "id": "poem-22",
           "title": {
-            "en-US": "The Queen of Heaven to Her Little Mary"
+            "en-US": "The Queen of Heaven to Her Little Mary",
+            "pt-BR": "A Rainha do Céu à sua pequena Maria"
           }
         },
         {
           "id": "poem-23",
           "title": {
-            "en-US": "Why I Love Thee Mary"
+            "en-US": "Why I Love Thee Mary",
+            "pt-BR": "Por que te amo, Maria"
           }
         }
       ]
@@ -195,37 +226,43 @@
     {
       "id": "third-part",
       "title": {
-        "en-US": "Third Part"
+        "en-US": "Third Part",
+        "pt-BR": "Terceira parte"
       },
       "children": [
         {
           "id": "poem-24",
           "title": {
-            "en-US": "To My Angel Guardian"
+            "en-US": "To My Angel Guardian",
+            "pt-BR": "Ao meu Anjo da Guarda"
           }
         },
         {
           "id": "poem-25",
           "title": {
-            "en-US": "To My Little Brothers in Heaven, the Holy Innocents"
+            "en-US": "To My Little Brothers in Heaven, the Holy Innocents",
+            "pt-BR": "Aos meus irmãozinhos do Céu, os Santos Inocentes"
           }
         },
         {
           "id": "poem-26",
           "title": {
-            "en-US": "The Melody of St. Cecilia"
+            "en-US": "The Melody of St. Cecilia",
+            "pt-BR": "A melodia de Santa Cecília"
           }
         },
         {
           "id": "poem-27",
           "title": {
-            "en-US": "Canticle of St. Agnes"
+            "en-US": "Canticle of St. Agnes",
+            "pt-BR": "Cântico de Santa Inês"
           }
         },
         {
           "id": "poem-28",
           "title": {
-            "en-US": "To the Venerable Teophane Venard, Martyred"
+            "en-US": "To the Venerable Teophane Venard, Martyred",
+            "pt-BR": "Ao Venerável Teófano Vénard, mártir"
           }
         }
       ]
@@ -233,25 +270,29 @@
     {
       "id": "fourth-part",
       "title": {
-        "en-US": "Fourth Part"
+        "en-US": "Fourth Part",
+        "pt-BR": "Quarta parte"
       },
       "children": [
         {
           "id": "poem-29",
           "title": {
-            "en-US": "The Story of a Shepherdess Who Became a Queen"
+            "en-US": "The Story of a Shepherdess Who Became a Queen",
+            "pt-BR": "A história de uma pastora que se tornou rainha"
           }
         },
         {
           "id": "poem-30",
           "title": {
-            "en-US": "Prayer of a Child of a Saint"
+            "en-US": "Prayer of a Child of a Saint",
+            "pt-BR": "Oração da filha de um santo"
           }
         },
         {
           "id": "poem-31",
           "title": {
-            "en-US": "What I Used to Love"
+            "en-US": "What I Used to Love",
+            "pt-BR": "O que eu amava"
           }
         }
       ]
@@ -259,43 +300,50 @@
     {
       "id": "fifth-part",
       "title": {
-        "en-US": "Fifth Part"
+        "en-US": "Fifth Part",
+        "pt-BR": "Quinta parte"
       },
       "children": [
         {
           "id": "poem-32",
           "title": {
-            "en-US": "Jesus at Bethany"
+            "en-US": "Jesus at Bethany",
+            "pt-BR": "Jesus em Betânia"
           }
         },
         {
           "id": "poem-33",
           "title": {
-            "en-US": "Bird Cage of the Infant Jesus"
+            "en-US": "Bird Cage of the Infant Jesus",
+            "pt-BR": "A gaiola do Menino Jesus"
           }
         },
         {
           "id": "poem-34",
           "title": {
-            "en-US": "The Flight of the Holy Family into Egypt"
+            "en-US": "The Flight of the Holy Family into Egypt",
+            "pt-BR": "A fuga da Sagrada Família para o Egito"
           }
         },
         {
           "id": "poem-35",
           "title": {
-            "en-US": "The Little Divine Beggar of Christmas"
+            "en-US": "The Little Divine Beggar of Christmas",
+            "pt-BR": "O pequeno mendigo divino do Natal"
           }
         },
         {
           "id": "poem-36",
           "title": {
-            "en-US": "The Angels of the Crib"
+            "en-US": "The Angels of the Crib",
+            "pt-BR": "Os anjos do presépio"
           }
         },
         {
           "id": "poem-37",
           "title": {
-            "en-US": "Poems in Honor of Jeanne D’Arc"
+            "en-US": "Poems in Honor of Jeanne D’Arc",
+            "pt-BR": "Poemas em honra de Joana d’Arc"
           }
         }
       ]
