@@ -19,7 +19,8 @@
   "composed": "c. 700-734",
   "languages": [
     "la",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bede/epistolae",
   "editions": {
@@ -31,6 +32,11 @@
       "translator": "J. A. Giles",
       "year": 1843,
       "from": "la"
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -60,104 +66,121 @@
       "id": "e01",
       "title": {
         "la": "Epistola I, Ad Albinum Abbatem",
-        "en-US": "Letter I. To Abbot Albinus, on His Ecclesiastical History"
+        "en-US": "Letter I. To Abbot Albinus, on His Ecclesiastical History",
+        "pt-BR": "Carta I, ao abade Albino"
       }
     },
     {
       "id": "e02",
       "title": {
         "la": "Epistola II, Ad Ecgberctum Antistitem",
-        "en-US": "Letter II. To Bishop Egbert, on Ecclesiastical Discipline"
+        "en-US": "Letter II. To Bishop Egbert, on Ecclesiastical Discipline",
+        "pt-BR": "Carta II, ao bispo Egberto"
       }
     },
     {
       "id": "e03",
       "title": {
-        "la": "Epistola III, Ad Plegwinum Apologetica"
+        "la": "Epistola III, Ad Plegwinum Apologetica",
+        "pt-BR": "Carta III, apologética a Plegwin"
       }
     },
     {
       "id": "e04",
       "title": {
-        "la": "Epistola IV, Ad Wicredam"
+        "la": "Epistola IV, Ad Wicredam",
+        "pt-BR": "Carta IV, a Wicred"
       }
     },
     {
       "id": "f01",
       "title": {
-        "la": "Fragmentum: appendix ad epistolam praecedentem"
+        "la": "Fragmentum: appendix ad epistolam praecedentem",
+        "pt-BR": "Fragmento: apêndice à carta precedente"
       }
     },
     {
       "id": "e05",
       "title": {
-        "la": "Epistola V, Ad Accam. de Principio Genesis"
+        "la": "Epistola V, Ad Accam. de Principio Genesis",
+        "pt-BR": "Carta V, a Acca. Sobre o princípio do Gênesis"
       }
     },
     {
       "id": "e06",
       "title": {
-        "la": "Epistola VI, Ad Eumdem Accam"
+        "la": "Epistola VI, Ad Eumdem Accam",
+        "pt-BR": "Carta VI, ao mesmo Acca"
       }
     },
     {
       "id": "e07",
       "title": {
-        "la": "Epistola VII, Ad Nothelmum Presbyterum"
+        "la": "Epistola VII, Ad Nothelmum Presbyterum",
+        "pt-BR": "Carta VII, ao presbítero Nothelm"
       }
     },
     {
       "id": "e08",
       "title": {
-        "la": "Epistola VIII, Ad Accam Episcopum"
+        "la": "Epistola VIII, Ad Accam Episcopum",
+        "pt-BR": "Carta VIII, ao bispo Acca"
       }
     },
     {
       "id": "e09",
       "title": {
-        "la": "Epistola IX, Ad Accam. de Evangelio Lucae"
+        "la": "Epistola IX, Ad Accam. de Evangelio Lucae",
+        "pt-BR": "Carta IX, a Acca. Sobre o Evangelho de Lucas"
       }
     },
     {
       "id": "e10",
       "title": {
-        "la": "Epistola X, Ad Accam. de Expositione Actuum"
+        "la": "Epistola X, Ad Accam. de Expositione Actuum",
+        "pt-BR": "Carta X, a Acca. Sobre a exposição dos Atos"
       }
     },
     {
       "id": "e11",
       "title": {
-        "la": "Epistola XI, Praefatio de Retractatione Actuum"
+        "la": "Epistola XI, Praefatio de Retractatione Actuum",
+        "pt-BR": "Carta XI, prefácio à retratação dos Atos"
       }
     },
     {
       "id": "e12",
       "title": {
-        "la": "Epistola XII, Ad Eusebium"
+        "la": "Epistola XII, Ad Eusebium",
+        "pt-BR": "Carta XII, a Eusébio"
       }
     },
     {
       "id": "e13",
       "title": {
-        "la": "Epistola XIII, Ad Accam"
+        "la": "Epistola XIII, Ad Accam",
+        "pt-BR": "Carta XIII, a Acca"
       }
     },
     {
       "id": "e14",
       "title": {
-        "la": "Epistola XIV, De Mansionibus Filiorum Israel"
+        "la": "Epistola XIV, De Mansionibus Filiorum Israel",
+        "pt-BR": "Carta XIV, sobre as estações dos filhos de Israel"
       }
     },
     {
       "id": "e15",
       "title": {
-        "la": "Epistola XV, De Eo Quod Ait Isaias"
+        "la": "Epistola XV, De Eo Quod Ait Isaias",
+        "pt-BR": "Carta XV, sobre o que diz Isaías"
       }
     },
     {
       "id": "e16",
       "title": {
-        "la": "Epistola XVI, De Septem Epistolis Canonicis"
+        "la": "Epistola XVI, De Septem Epistolis Canonicis",
+        "pt-BR": "Carta XVI, sobre as sete epístolas canônicas"
       }
     }
   ]
