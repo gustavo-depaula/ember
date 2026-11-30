@@ -24,7 +24,8 @@
     }
   ],
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "toc": [
     {
@@ -40,7 +41,7 @@
       "title": {
         "la": "Vita",
         "en-US": "Vita",
-        "pt-BR": "Vita"
+        "pt-BR": "Vida"
       }
     },
     {
@@ -48,7 +49,7 @@
       "title": {
         "la": "Revelationes d. dionysio factæ",
         "en-US": "Revelationes d. dionysio factæ",
-        "pt-BR": "Revelationes d. dionysio factæ"
+        "pt-BR": "Revelações feitas a D. Dionísio"
       }
     },
     {
@@ -56,11 +57,18 @@
       "title": {
         "la": "Elenchus",
         "en-US": "Elenchus",
-        "pt-BR": "Elenchus"
+        "pt-BR": "Catálogo"
       }
     }
   ],
   "arrived": {
     "la": "2026-10-21"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
+    }
   }
 }
