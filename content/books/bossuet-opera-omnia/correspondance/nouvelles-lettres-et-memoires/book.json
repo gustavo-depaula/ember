@@ -18,13 +18,19 @@
   },
   "composed": "1687–1703",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/nouvelles-lettres-et-memoires",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,169 +47,197 @@
     {
       "id": "l001",
       "title": {
-        "fr-FR": "Lettre première. Bossuet à M. de Lagutère, Promoteur de C0nd0m. Paris, 29 décembre 1669"
+        "fr-FR": "Lettre première. Bossuet à M. de Lagutère, Promoteur de C0nd0m. Paris, 29 décembre 1669",
+        "pt-BR": "Primeira carta. Bossuet ao sr. de Lagutère, promotor de Condom. Paris, 29 de dezembro de 1669"
       }
     },
     {
       "id": "l002",
       "title": {
-        "fr-FR": "Lettre II. Bossuet à M. de Lagutère, Promoteur de Condom. À Paris, 4 mai 1670"
+        "fr-FR": "Lettre II. Bossuet à M. de Lagutère, Promoteur de Condom. À Paris, 4 mai 1670",
+        "pt-BR": "Carta II. Bossuet ao sr. de Lagutère, promotor de Condom. Em Paris, 4 de maio de 1670"
       }
     },
     {
       "id": "l003",
       "title": {
-        "fr-FR": "Lettre III. Bossuet à M. de Lagutère, Promoteur de Condom. À Saint-Germain, 10 mai 1671"
+        "fr-FR": "Lettre III. Bossuet à M. de Lagutère, Promoteur de Condom. À Saint-Germain, 10 mai 1671",
+        "pt-BR": "Carta III. Bossuet ao sr. de Lagutère, promotor de Condom. Em Saint-Germain, 10 de maio de 1671"
       }
     },
     {
       "id": "l004",
       "title": {
-        "fr-FR": "Lettre IV. Bossuet à M. de Lagutère, Promoteur de Condom. À Saint-Germain, 19 février 1672"
+        "fr-FR": "Lettre IV. Bossuet à M. de Lagutère, Promoteur de Condom. À Saint-Germain, 19 février 1672",
+        "pt-BR": "Carta IV. Bossuet ao sr. de Lagutère, promotor de Condom. Em Saint-Germain, 19 de fevereiro de 1672"
       }
     },
     {
       "id": "l005",
       "title": {
-        "fr-FR": "Lettre V. (extrait). Malebranche à Bossuet. 1687"
+        "fr-FR": "Lettre V. (extrait). Malebranche à Bossuet. 1687",
+        "pt-BR": "Carta V. (excerto). Malebranche a Bossuet. 1687"
       }
     },
     {
       "id": "l006",
       "title": {
-        "fr-FR": "Lettre VI. (extrait). M. d’Allemans à Malebranche. À Champniers, le 30 mars 1667"
+        "fr-FR": "Lettre VI. (extrait). M. d’Allemans à Malebranche. À Champniers, le 30 mars 1667",
+        "pt-BR": "Carta VI. (excerto). O sr. d’Allemans a Malebranche. Em Champniers, 30 de março de 1667"
       }
     },
     {
       "id": "l007",
       "title": {
-        "fr-FR": "Lettre VII. (extrait). M. d’Allemans à Malebranche. À Montardy, ce 1er juin 1687"
+        "fr-FR": "Lettre VII. (extrait). M. d’Allemans à Malebranche. À Montardy, ce 1er juin 1687",
+        "pt-BR": "Carta VII. (excerto). O sr. d’Allemans a Malebranche. Em Montardy, 1º de junho de 1687"
       }
     },
     {
       "id": "l008",
       "title": {
-        "fr-FR": "Lettre VIII. (extrait). M. d’Allemans à Malebranche. Champniers, 30 octobre 1687"
+        "fr-FR": "Lettre VIII. (extrait). M. d’Allemans à Malebranche. Champniers, 30 octobre 1687",
+        "pt-BR": "Carta VIII. (excerto). O sr. d’Allemans a Malebranche. Champniers, 30 de outubro de 1687"
       }
     },
     {
       "id": "l009",
       "title": {
-        "fr-FR": "Lettre IX. Bossuet à M. de Vernon, Procureur du Roi au Présidial de Meaux. À Paris, ce 18 novembre 1686"
+        "fr-FR": "Lettre IX. Bossuet à M. de Vernon, Procureur du Roi au Présidial de Meaux. À Paris, ce 18 novembre 1686",
+        "pt-BR": "Carta IX. Bossuet ao sr. de Vernon, procurador do rei no Presidial de Meaux. Em Paris, 18 de novembro de 1686"
       }
     },
     {
       "id": "l010",
       "title": {
-        "fr-FR": "Lettre X. Bossuet à la Marquise de Laval. À Germigny, ce 19 août 1689"
+        "fr-FR": "Lettre X. Bossuet à la Marquise de Laval. À Germigny, ce 19 août 1689",
+        "pt-BR": "Carta X. Bossuet à marquesa de Laval. Em Germigny, 19 de agosto de 1689"
       }
     },
     {
       "id": "l011",
       "title": {
-        "fr-FR": "Lettre XI. Bossuet à Madame de Maintenon. Paris, 9 juin 1703"
+        "fr-FR": "Lettre XI. Bossuet à Madame de Maintenon. Paris, 9 juin 1703",
+        "pt-BR": "Carta XI. Bossuet à sra. de Maintenon. Paris, 9 de junho de 1703"
       }
     },
     {
       "id": "l012",
       "title": {
-        "fr-FR": "Extrait des Lettres du Chancelier de Pontchartrain"
+        "fr-FR": "Extrait des Lettres du Chancelier de Pontchartrain",
+        "pt-BR": "Excerto das cartas do chanceler de Pontchartrain"
       }
     },
     {
       "id": "l013",
       "title": {
-        "fr-FR": "Mémoire de Bossuet au Chancelier"
+        "fr-FR": "Mémoire de Bossuet au Chancelier",
+        "pt-BR": "Memorial de Bossuet ao chanceler"
       }
     },
     {
       "id": "l014",
       "title": {
-        "fr-FR": "Lettre à M. le Cardinal de Noailles. À Germigny, ce 25 octobre 1702"
+        "fr-FR": "Lettre à M. le Cardinal de Noailles. À Germigny, ce 25 octobre 1702",
+        "pt-BR": "Carta ao sr. cardeal de Noailles. Em Germigny, 25 de outubro de 1702"
       }
     },
     {
       "id": "l015",
       "title": {
-        "fr-FR": "Premier Mémoire. Présenté à Sa Majesté, le 2 novembre 1702"
+        "fr-FR": "Premier Mémoire. Présenté à Sa Majesté, le 2 novembre 1702",
+        "pt-BR": "Primeiro memorial. Apresentado a Sua Majestade, em 2 de novembro de 1702"
       }
     },
     {
       "id": "l016",
       "title": {
-        "fr-FR": "Lettre à M. le Cardinal de Noailles. À Germigny, ce 24 octobre 1702"
+        "fr-FR": "Lettre à M. le Cardinal de Noailles. À Germigny, ce 24 octobre 1702",
+        "pt-BR": "Carta ao sr. cardeal de Noailles. Em Germigny, 24 de outubro de 1702"
       }
     },
     {
       "id": "l017",
       "title": {
-        "fr-FR": "Iie Mémoire, Ou Requête au Roi, Présentée par M. l’évêque de Meaux"
+        "fr-FR": "Iie Mémoire, Ou Requête au Roi, Présentée par M. l’évêque de Meaux",
+        "pt-BR": "Segundo memorial, ou requerimento ao rei, apresentado pelo sr. bispo de Meaux"
       }
     },
     {
       "id": "l018",
       "title": {
-        "fr-FR": "Iiie Memoire. Sur la Censure d’Un Docteur, à Laquelle On Voudrait Assujettir les Évêques"
+        "fr-FR": "Iiie Memoire. Sur la Censure d’Un Docteur, à Laquelle On Voudrait Assujettir les Évêques",
+        "pt-BR": "Terceiro memorial. Sobre a censura de um doutor, à qual se quereria sujeitar os bispos"
       }
     },
     {
       "id": "l019",
       "title": {
-        "fr-FR": "Lettre à M. le Cardinal de Noailles. Ce 27 octobre 1702"
+        "fr-FR": "Lettre à M. le Cardinal de Noailles. Ce 27 octobre 1702",
+        "pt-BR": "Carta ao sr. cardeal de Noailles. 27 de outubro de 1702"
       }
     },
     {
       "id": "l020",
       "title": {
-        "fr-FR": "Lettre à M. le Cardinal de Noailles. À Meaux, ce 30 octobre 1702"
+        "fr-FR": "Lettre à M. le Cardinal de Noailles. À Meaux, ce 30 octobre 1702",
+        "pt-BR": "Carta ao sr. cardeal de Noailles. Em Meaux, 30 de outubro de 1702"
       }
     },
     {
       "id": "l021",
       "title": {
-        "fr-FR": "Lettre à M. le Cardinal de Noailles. À Meaux, ce 31 octobre 1702"
+        "fr-FR": "Lettre à M. le Cardinal de Noailles. À Meaux, ce 31 octobre 1702",
+        "pt-BR": "Carta ao sr. cardeal de Noailles. Em Meaux, 31 de outubro de 1702"
       }
     },
     {
       "id": "l022",
       "title": {
-        "fr-FR": "Lettre à M. A Meaux, ce 1er novembre 1702"
+        "fr-FR": "Lettre à M. A Meaux, ce 1er novembre 1702",
+        "pt-BR": "Carta a um senhor. Em Meaux, 1º de novembro de 1702"
       }
     },
     {
       "id": "l023",
       "title": {
-        "fr-FR": "Lettre à M. le Cardinal de Noailles. À Germigny, ce 5 novembre 1702"
+        "fr-FR": "Lettre à M. le Cardinal de Noailles. À Germigny, ce 5 novembre 1702",
+        "pt-BR": "Carta ao sr. cardeal de Noailles. Em Germigny, 5 de novembro de 1702"
       }
     },
     {
       "id": "l024",
       "title": {
-        "fr-FR": "Lettre à Madame de Maintenon. À Versailles, ce jeudi 16 novembre 1702"
+        "fr-FR": "Lettre à Madame de Maintenon. À Versailles, ce jeudi 16 novembre 1702",
+        "pt-BR": "Carta à sra. de Maintenon. Em Versalhes, quinta-feira, 16 de novembro de 1702"
       }
     },
     {
       "id": "l025",
       "title": {
-        "fr-FR": "Lettre à M. le Cardinal de Noailles. À Versailles, samedi matin 18 novembre 1702"
+        "fr-FR": "Lettre à M. le Cardinal de Noailles. À Versailles, samedi matin 18 novembre 1702",
+        "pt-BR": "Carta ao sr. cardeal de Noailles. Em Versalhes, sábado de manhã, 18 de novembro de 1702"
       }
     },
     {
       "id": "l026",
       "title": {
-        "fr-FR": "Lettre à M. le Cardinal de Noailles. À Versailles, samedi soir 18 novembre 1702"
+        "fr-FR": "Lettre à M. le Cardinal de Noailles. À Versailles, samedi soir 18 novembre 1702",
+        "pt-BR": "Carta ao sr. cardeal de Noailles. Em Versalhes, sábado à noite, 18 de novembro de 1702"
       }
     },
     {
       "id": "l027",
       "title": {
-        "fr-FR": "Ive Mémoire. sur les Ordonnances des Évêques, Pour répondre à la difficulté principale que faisait M. le chancelier"
+        "fr-FR": "Ive Mémoire. sur les Ordonnances des Évêques, Pour répondre à la difficulté principale que faisait M. le chancelier",
+        "pt-BR": "Quarto memorial. Sobre as ordenanças dos bispos, para responder à principal dificuldade que fazia o sr. chanceler"
       }
     },
     {
       "id": "l028",
       "title": {
-        "fr-FR": "Ve Mémoire. Sur les Règlements de l’Imprimerie"
+        "fr-FR": "Ve Mémoire. Sur les Règlements de l’Imprimerie",
+        "pt-BR": "Quinto memorial. Sobre os regulamentos da imprensa"
       }
     }
   ]
