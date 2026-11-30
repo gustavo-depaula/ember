@@ -18,13 +18,19 @@
   },
   "composed": "1695–1711",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/examen-de-conscience-sur-les-devoirs-de-la-royaute",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,19 +47,22 @@
     {
       "id": "01-examen-de-conscience",
       "title": {
-        "fr-FR": "Examen de conscience sur les devoirs de la royauté"
+        "fr-FR": "Examen de conscience sur les devoirs de la royauté",
+        "pt-BR": "Exame de consciência sobre os deveres da realeza"
       },
       "children": [
         {
           "id": "01-examen-de-conscience-01",
           "title": {
-            "fr-FR": "Examen de conscience sur les devoirs de la royauté, partie 1"
+            "fr-FR": "Examen de conscience sur les devoirs de la royauté, partie 1",
+            "pt-BR": "Exame de consciência sobre os deveres da realeza, parte 1"
           }
         },
         {
           "id": "01-examen-de-conscience-02",
           "title": {
-            "fr-FR": "Examen de conscience sur les devoirs de la royauté, partie 2"
+            "fr-FR": "Examen de conscience sur les devoirs de la royauté, partie 2",
+            "pt-BR": "Exame de consciência sobre os deveres da realeza, parte 2"
           }
         }
       ]
