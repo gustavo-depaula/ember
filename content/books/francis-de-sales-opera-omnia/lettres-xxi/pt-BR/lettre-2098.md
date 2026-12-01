@@ -1,0 +1,11 @@
+# Carta MMXCVIII. Lamentar as faltas do próximo, mas ter compaixão do pecador e do imperfeito. – Como tratar a nós mesmos. – O hábito das virtudes. – Meio de chegar ao repouso de espírito no meio de todas as vicissitudes
+
+*a)*
+
+(Ms. de Annecy e de Caen) É preciso sentir muito as faltas do próximo, mas é preciso saber ao mesmo tempo que a caridade se exerce em suportá-las e não em espantar-se com elas. É preciso recomendá-lo a Nosso Senhor, e procurar exercer a virtude contrária à falta, com grande perfeição. É preciso, com Nosso Senhor, detestar e odiar o pecado e estar pesaroso das imperfeições e defeitos do próximo, mas é preciso ter compaixão do pecador e do imperfeito, e suportá-lo e aguentá-lo, à imitação do Salvador, que bem o sofre. E é assim que nos é preciso tratar a nós mesmos, de sorte que, tendo reparado a ofensa de Deus, da qual devemos estar bem pesarosos, é preciso amar e abraçar de bom coração o desprezo e a abjeção que daí nos advêm.
+
+(Ms. de Annecy) O hábito das virtudes adquire-se pela razão. As virtudes podem fazer os seus atos por este hábito, sem a licença da razão. Cassiano diz (*Conferências* 12, 7) que os homens perfeitamente virtuosos têm tal hábito da virtude que, mesmo dormindo, não sonham senão com a virtude; e São Gregório diz, falando das misérias humanas (São Gregório Magno, *Morais sobre Jó* 23, 24, 47): Ó felizes misérias! sois amáveis porque impedis o meu coração de se afeiçoar às coisas deste mundo.
+
+b)
+
+(Ms. de Nancy) É a grande palavra do nosso repouso prever muitas vezes o agravamento dos nossos negócios e trabalhos e dispor-nos para isso, e, quando os acidentes sobrevêm, usar do domínio que a nossa vontade superior tem sobre a inferior; porque impedir que esta parte inferior resmungue e se aflija não é possível; mas é preciso deixá-la fazer, e pôr a superior no seu lugar, aceitando de bom coração o que Deus quer ou permite que nos aconteça, à maneira que Nosso Senhor fez na sua agonia: A minha alma está triste até a morte (Mateus 26:38). Mas, ó Senhor, devemos dizer, não tenhais em conta as inclinações e rebeliões desta parte inferior, e não deixeis, por graça, de exercer a vossa vontade sobre mim, que sou feliz demais porque me visitais e me despojais de mim mesma para me revestirdes de vós mesmo.

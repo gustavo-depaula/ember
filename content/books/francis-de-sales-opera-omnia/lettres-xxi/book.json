@@ -18,13 +18,19 @@
   },
   "composed": "",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "francis-de-sales/lettres-xxi",
   "editions": {
     "fr-FR": {
       "editor": "Religieuses de la Visitation d’Annecy",
       "year": 1920
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,595 +47,694 @@
     {
       "id": "annee-01",
       "title": {
-        "fr-FR": "Lettres"
+        "fr-FR": "Lettres",
+        "pt-BR": "Cartas"
       },
       "children": [
         {
           "id": "lettre-1965",
           "title": {
-            "fr-FR": "Lettre MCMLXV. À la Soeur Fichet Religieuse de la Visitation d'Annecy"
+            "fr-FR": "Lettre MCMLXV. À la Soeur Fichet Religieuse de la Visitation d'Annecy",
+            "pt-BR": "Carta MCMLXV. À Irmã Fichet, religiosa da Visitação de Annecy"
           }
         },
         {
           "id": "lettre-1966",
           "title": {
-            "fr-FR": "Lettre MCMLXVI. À la Mère de Chantal"
+            "fr-FR": "Lettre MCMLXVI. À la Mère de Chantal",
+            "pt-BR": "Carta MCMLXVI. À Madre de Chantal"
           }
         },
         {
           "id": "lettre-1967",
           "title": {
-            "fr-FR": "Lettre MCMLXVII. À Madame de Charmoisy"
+            "fr-FR": "Lettre MCMLXVII. À Madame de Charmoisy",
+            "pt-BR": "Carta MCMLXVII. À Senhora de Charmoisy"
           }
         },
         {
           "id": "lettre-1968",
           "title": {
-            "fr-FR": "Lettre MCMLXVIII. À M. Clériadus de Genève-Lullin"
+            "fr-FR": "Lettre MCMLXVIII. À M. Clériadus de Genève-Lullin",
+            "pt-BR": "Carta MCMLXVIII. Ao Sr. Clériadus de Genève-Lullin"
           }
         },
         {
           "id": "lettre-1969",
           "title": {
-            "fr-FR": "Lettre MCMLXIX. Au Père Claude-Louis-Nicolas de Quoex Prieur du Monastère de Talloires"
+            "fr-FR": "Lettre MCMLXIX. Au Père Claude-Louis-Nicolas de Quoex Prieur du Monastère de Talloires",
+            "pt-BR": "Carta MCMLXIX. Ao Padre Cláudio Luís Nicolau de Quoex, Prior do Mosteiro de Talloires"
           }
         },
         {
           "id": "lettre-1970",
           "title": {
-            "fr-FR": "Lettre MCMLXX. À M. René Gros de Saint-Joyre ( L7, Note 783 )"
+            "fr-FR": "Lettre MCMLXX. À M. René Gros de Saint-Joyre ( L7, Note 783 )",
+            "pt-BR": "Carta MCMLXX. Ao Sr. Renato Gros de Saint-Joyre ( L7, Nota 783 )"
           }
         },
         {
           "id": "lettre-1971",
           "title": {
-            "fr-FR": "Lettre MCMLXXI. À un Gentilhomme de Dijon"
+            "fr-FR": "Lettre MCMLXXI. À un Gentilhomme de Dijon",
+            "pt-BR": "Carta MCMLXXI. A um fidalgo de Dijon"
           }
         },
         {
           "id": "lettre-1972",
           "title": {
-            "fr-FR": "Lettre MCMLXXII. À un Ami"
+            "fr-FR": "Lettre MCMLXXII. À un Ami",
+            "pt-BR": "Carta MCMLXXII. A um amigo"
           }
         },
         {
           "id": "lettre-1973",
           "title": {
-            "fr-FR": "Lettre MCMLXXIII. À un Étudiant"
+            "fr-FR": "Lettre MCMLXXIII. À un Étudiant",
+            "pt-BR": "Carta MCMLXXIII. A um estudante"
           }
         },
         {
           "id": "lettre-1974",
           "title": {
-            "fr-FR": "Lettre MCMLXXIV. À un Gentilhomme"
+            "fr-FR": "Lettre MCMLXXIV. À un Gentilhomme",
+            "pt-BR": "Carta MCMLXXIV. A um fidalgo"
           }
         },
         {
           "id": "lettre-1975",
           "title": {
-            "fr-FR": "Lettre MCMLXXV. À un Inconnu"
+            "fr-FR": "Lettre MCMLXXV. À un Inconnu",
+            "pt-BR": "Carta MCMLXXV. A um desconhecido"
           }
         },
         {
           "id": "lettre-1976",
           "title": {
-            "fr-FR": "Lettre MCMLXXVI. À une Dame"
+            "fr-FR": "Lettre MCMLXXVI. À une Dame",
+            "pt-BR": "Carta MCMLXXVI. A uma senhora"
           }
         },
         {
           "id": "lettre-1977",
           "title": {
-            "fr-FR": "Lettre MCMLXXVII. À la Même"
+            "fr-FR": "Lettre MCMLXXVII. À la Même",
+            "pt-BR": "Carta MCMLXXVII. À mesma"
           }
         },
         {
           "id": "lettre-1978",
           "title": {
-            "fr-FR": "Lettre MCMLXXVIII. À la Même"
+            "fr-FR": "Lettre MCMLXXVIII. À la Même",
+            "pt-BR": "Carta MCMLXXVIII. À mesma"
           }
         },
         {
           "id": "lettre-1979",
           "title": {
-            "fr-FR": "Lettre MCMLXXIX. À une Dame"
+            "fr-FR": "Lettre MCMLXXIX. À une Dame",
+            "pt-BR": "Carta MCMLXXIX. A uma senhora"
           }
         },
         {
           "id": "lettre-1980",
           "title": {
-            "fr-FR": "Lettre MCMLXXX. À -Une Dame"
+            "fr-FR": "Lettre MCMLXXX. À -Une Dame",
+            "pt-BR": "Carta MCMLXXX. A uma senhora"
           }
         },
         {
           "id": "lettre-1981",
           "title": {
-            "fr-FR": "Lettre MCMLXXXI. À une Dame"
+            "fr-FR": "Lettre MCMLXXXI. À une Dame",
+            "pt-BR": "Carta MCMLXXXI. A uma senhora"
           }
         },
         {
           "id": "lettre-1982",
           "title": {
-            "fr-FR": "Lettre MCMLXXXII. À une Dame"
+            "fr-FR": "Lettre MCMLXXXII. À une Dame",
+            "pt-BR": "Carta MCMLXXXII. A uma senhora"
           }
         },
         {
           "id": "lettre-1983",
           "title": {
-            "fr-FR": "Lettre MCMLXXXIII. À une Dame"
+            "fr-FR": "Lettre MCMLXXXIII. À une Dame",
+            "pt-BR": "Carta MCMLXXXIII. A uma senhora"
           }
         },
         {
           "id": "lettre-1984",
           "title": {
-            "fr-FR": "Lettre MCMLXXXIV. À une Dame"
+            "fr-FR": "Lettre MCMLXXXIV. À une Dame",
+            "pt-BR": "Carta MCMLXXXIV. A uma senhora"
           }
         },
         {
           "id": "lettre-1985",
           "title": {
-            "fr-FR": "Lettre MCMLXXXV. À une Demoiselle"
+            "fr-FR": "Lettre MCMLXXXV. À une Demoiselle",
+            "pt-BR": "Carta MCMLXXXV. A uma senhorita"
           }
         },
         {
           "id": "lettre-1986",
           "title": {
-            "fr-FR": "Lettre MCMLXXXVI. À une Demoiselle"
+            "fr-FR": "Lettre MCMLXXXVI. À une Demoiselle",
+            "pt-BR": "Carta MCMLXXXVI. A uma senhorita"
           }
         },
         {
           "id": "lettre-1987",
           "title": {
-            "fr-FR": "Lettre MCMLXXXVII. À une Demoiselle"
+            "fr-FR": "Lettre MCMLXXXVII. À une Demoiselle",
+            "pt-BR": "Carta MCMLXXXVII. A uma senhorita"
           }
         },
         {
           "id": "lettre-1988",
           "title": {
-            "fr-FR": "Lettre MCMLXXXVIII. À la Même"
+            "fr-FR": "Lettre MCMLXXXVIII. À la Même",
+            "pt-BR": "Carta MCMLXXXVIII. À mesma"
           }
         },
         {
           "id": "lettre-1989",
           "title": {
-            "fr-FR": "Lettre MCMLXXXIX. À une Inconnue"
+            "fr-FR": "Lettre MCMLXXXIX. À une Inconnue",
+            "pt-BR": "Carta MCMLXXXIX. A uma desconhecida"
           }
         },
         {
           "id": "lettre-1990",
           "title": {
-            "fr-FR": "Lettre MCMXC. À une Inconnue"
+            "fr-FR": "Lettre MCMXC. À une Inconnue",
+            "pt-BR": "Carta MCMXC. A uma desconhecida"
           }
         },
         {
           "id": "lettre-1991",
           "title": {
-            "fr-FR": "Lettre MCMXCI. À une Dame"
+            "fr-FR": "Lettre MCMXCI. À une Dame",
+            "pt-BR": "Carta MCMXCI. A uma senhora"
           }
         },
         {
           "id": "lettre-1992",
           "title": {
-            "fr-FR": "Lettre MCMXCII. À une Dame"
+            "fr-FR": "Lettre MCMXCII. À une Dame",
+            "pt-BR": "Carta MCMXCII. A uma senhora"
           }
         },
         {
           "id": "lettre-1993",
           "title": {
-            "fr-FR": "Lettre MCMXCIII. À la Même"
+            "fr-FR": "Lettre MCMXCIII. À la Même",
+            "pt-BR": "Carta MCMXCIII. À mesma"
           }
         },
         {
           "id": "lettre-1994",
           "title": {
-            "fr-FR": "Lettre MCMXCIV. À une Demoiselle"
+            "fr-FR": "Lettre MCMXCIV. À une Demoiselle",
+            "pt-BR": "Carta MCMXCIV. A uma senhorita"
           }
         },
         {
           "id": "lettre-1995",
           "title": {
-            "fr-FR": "Lettre MCMXCV. À une Dame"
+            "fr-FR": "Lettre MCMXCV. À une Dame",
+            "pt-BR": "Carta MCMXCV. A uma senhora"
           }
         },
         {
           "id": "lettre-1996",
           "title": {
-            "fr-FR": "Lettre MCMXCVI. À une Dame"
+            "fr-FR": "Lettre MCMXCVI. À une Dame",
+            "pt-BR": "Carta MCMXCVI. A uma senhora"
           }
         },
         {
           "id": "lettre-1997",
           "title": {
-            "fr-FR": "Lettre MCMXCVII. À une Demoiselle"
+            "fr-FR": "Lettre MCMXCVII. À une Demoiselle",
+            "pt-BR": "Carta MCMXCVII. A uma senhorita"
           }
         },
         {
           "id": "lettre-1998",
           "title": {
-            "fr-FR": "Lettre MCMXCVIII. À une Demoiselle"
+            "fr-FR": "Lettre MCMXCVIII. À une Demoiselle",
+            "pt-BR": "Carta MCMXCVIII. A uma senhorita"
           }
         },
         {
           "id": "lettre-1999",
           "title": {
-            "fr-FR": "Lettre MCMXCIX. À la Même"
+            "fr-FR": "Lettre MCMXCIX. À la Même",
+            "pt-BR": "Carta MCMXCIX. À mesma"
           }
         },
         {
           "id": "lettre-2000",
           "title": {
-            "fr-FR": "Lettre MM. À une Demoiselle"
+            "fr-FR": "Lettre MM. À une Demoiselle",
+            "pt-BR": "Carta MM. A uma senhorita"
           }
         },
         {
           "id": "lettre-2001",
           "title": {
-            "fr-FR": "Lettre MMI. À une Inconnue"
+            "fr-FR": "Lettre MMI. À une Inconnue",
+            "pt-BR": "Carta MMI. A uma desconhecida"
           }
         },
         {
           "id": "lettre-2002",
           "title": {
-            "fr-FR": "Lettre MMII. À une Dame"
+            "fr-FR": "Lettre MMII. À une Dame",
+            "pt-BR": "Carta MMII. A uma senhora"
           }
         },
         {
           "id": "lettre-2003",
           "title": {
-            "fr-FR": "Lettre MMIII. À une Cousine"
+            "fr-FR": "Lettre MMIII. À une Cousine",
+            "pt-BR": "Carta MMIII. A uma prima"
           }
         },
         {
           "id": "lettre-2004",
           "title": {
-            "fr-FR": "Lettre MMIV. À une Novice de la Visitation"
+            "fr-FR": "Lettre MMIV. À une Novice de la Visitation",
+            "pt-BR": "Carta MMIV. A uma noviça da Visitação"
           }
         },
         {
           "id": "lettre-2005",
           "title": {
-            "fr-FR": "Lettre MMV. À une Religieuse de la Visitation"
+            "fr-FR": "Lettre MMV. À une Religieuse de la Visitation",
+            "pt-BR": "Carta MMV. A uma religiosa da Visitação"
           }
         },
         {
           "id": "lettre-2006",
           "title": {
-            "fr-FR": "Lettre MMVI. À une Religieuse"
+            "fr-FR": "Lettre MMVI. À une Religieuse",
+            "pt-BR": "Carta MMVI. A uma religiosa"
           }
         },
         {
           "id": "lettre-2007",
           "title": {
-            "fr-FR": "Lettre MMVII. À une Religieuse"
+            "fr-FR": "Lettre MMVII. À une Religieuse",
+            "pt-BR": "Carta MMVII. A uma religiosa"
           }
         },
         {
           "id": "lettre-2008",
           "title": {
-            "fr-FR": "Lettre MMVIII. À une Religieuse"
+            "fr-FR": "Lettre MMVIII. À une Religieuse",
+            "pt-BR": "Carta MMVIII. A uma religiosa"
           }
         },
         {
           "id": "lettre-2009",
           "title": {
-            "fr-FR": "Lettre MMIX. À une Religieuse"
+            "fr-FR": "Lettre MMIX. À une Religieuse",
+            "pt-BR": "Carta MMIX. A uma religiosa"
           }
         },
         {
           "id": "lettre-2010",
           "title": {
-            "fr-FR": "Lettre MMX. À une Religieuse de l'Abbaye de Sainte-Catherine"
+            "fr-FR": "Lettre MMX. À une Religieuse de l'Abbaye de Sainte-Catherine",
+            "pt-BR": "Carta MMX. A uma religiosa da Abadia de Santa Catarina"
           }
         },
         {
           "id": "lettre-2048",
           "title": {
-            "fr-FR": "Lettre MMXLVIII. À Monseigneur Jean-Pierre Camus Evêque de Belley"
+            "fr-FR": "Lettre MMXLVIII. À Monseigneur Jean-Pierre Camus Evêque de Belley",
+            "pt-BR": "Carta MMXLVIII. A Dom João Pedro Camus, Bispo de Belley"
           }
         },
         {
           "id": "lettre-2050",
           "title": {
-            "fr-FR": "Lettre MML. Au Même"
+            "fr-FR": "Lettre MML. Au Même",
+            "pt-BR": "Carta MML. Ao mesmo"
           }
         },
         {
           "id": "lettre-2051",
           "title": {
-            "fr-FR": "Lettre MMLI. À une Religieuse de la Visitation"
+            "fr-FR": "Lettre MMLI. À une Religieuse de la Visitation",
+            "pt-BR": "Carta MMLI. A uma religiosa da Visitação"
           }
         },
         {
           "id": "lettre-2052",
           "title": {
-            "fr-FR": "Lettre MMLII. À la Mère de Chantal"
+            "fr-FR": "Lettre MMLII. À la Mère de Chantal",
+            "pt-BR": "Carta MMLII. À Madre de Chantal"
           }
         },
         {
           "id": "lettre-2053",
           "title": {
-            "fr-FR": "Lettre MMLIII. À la Même"
+            "fr-FR": "Lettre MMLIII. À la Même",
+            "pt-BR": "Carta MMLIII. À mesma"
           }
         },
         {
           "id": "lettre-2054",
           "title": {
-            "fr-FR": "Lettre MMLIV. À la Même"
+            "fr-FR": "Lettre MMLIV. À la Même",
+            "pt-BR": "Carta MMLIV. À mesma"
           }
         },
         {
           "id": "lettre-2055",
           "title": {
-            "fr-FR": "Lettre MMLV. À une Personne Inconnue"
+            "fr-FR": "Lettre MMLV. À une Personne Inconnue",
+            "pt-BR": "Carta MMLV. A uma pessoa desconhecida"
           }
         },
         {
           "id": "lettre-2056",
           "title": {
-            "fr-FR": "Lettre MMLVI. À une Personne Inconnue"
+            "fr-FR": "Lettre MMLVI. À une Personne Inconnue",
+            "pt-BR": "Carta MMLVI. A uma pessoa desconhecida"
           }
         },
         {
           "id": "lettre-2057",
           "title": {
-            "fr-FR": "Lettre MMLVII. À une Dame"
+            "fr-FR": "Lettre MMLVII. À une Dame",
+            "pt-BR": "Carta MMLVII. A uma senhora"
           }
         },
         {
           "id": "lettre-2058",
           "title": {
-            "fr-FR": "Lettre MMLVIII. Adresse d'Une Lettre"
+            "fr-FR": "Lettre MMLVIII. Adresse d'Une Lettre",
+            "pt-BR": "Carta MMLVIII. Endereço de uma carta"
           }
         },
         {
           "id": "lettre-2059",
           "title": {
-            "fr-FR": "Lettre MMLIX. Adresse d'Une Lettre a la Mère Favre"
+            "fr-FR": "Lettre MMLIX. Adresse d'Une Lettre a la Mère Favre",
+            "pt-BR": "Carta MMLIX. Endereço de uma carta à Madre Favre"
           }
         },
         {
           "id": "lettre-2060",
           "title": {
-            "fr-FR": "Lettre MMLX. Dans le Trouble et l'Inquiétude, Remettre Tout à Dieu. - le \" Coup de Fouet \" de sa Main Divine. - Retranchements à Faire"
+            "fr-FR": "Lettre MMLX. Dans le Trouble et l'Inquiétude, Remettre Tout à Dieu. - le \" Coup de Fouet \" de sa Main Divine. - Retranchements à Faire",
+            "pt-BR": "Carta MMLX. Na perturbação e na inquietação, entregar tudo a Deus. – O “golpe de chicote” da sua mão divina. – Cortes a fazer"
           }
         },
         {
           "id": "lettre-2061",
           "title": {
-            "fr-FR": "Lettre MMLXI. L'Âme Qui Ne Veut Pas Offenser Dieu Ne Doit Pas Pointiller Autour de ses Actions. - \" un des Grans Articles du Prouffit Spirituel. \" - la Lecture Pieuse"
+            "fr-FR": "Lettre MMLXI. L'Âme Qui Ne Veut Pas Offenser Dieu Ne Doit Pas Pointiller Autour de ses Actions. - \" un des Grans Articles du Prouffit Spirituel. \" - la Lecture Pieuse",
+            "pt-BR": "Carta MMLXI. A alma que não quer ofender a Deus não deve esmiuçar as suas ações. – “Um dos grandes artigos do proveito espiritual.” – A leitura piedosa"
           }
         },
         {
           "id": "lettre-2062",
           "title": {
-            "fr-FR": "Lettre MMLXII. Pour Quel Motif Surtout Aimer les Parents. - les Vertus \" de Cœur \" et les Vertus Apparentes. - Dans les Maladies Spirituelles et Corporelles, User des Remèdes Voulus par Dieu, Mais S'en Remettre, pour le Résultat, à son Bon Plaisir. - un Sentiment et un Ardent Désir du Saint"
+            "fr-FR": "Lettre MMLXII. Pour Quel Motif Surtout Aimer les Parents. - les Vertus \" de Cœur \" et les Vertus Apparentes. - Dans les Maladies Spirituelles et Corporelles, User des Remèdes Voulus par Dieu, Mais S'en Remettre, pour le Résultat, à son Bon Plaisir. - un Sentiment et un Ardent Désir du Saint",
+            "pt-BR": "Carta MMLXII. Por que motivo sobretudo amar os parentes. – As virtudes “de coração” e as virtudes aparentes. – Nas doenças espirituais e corporais, usar os remédios queridos por Deus, mas entregar-se, quanto ao resultado, ao seu beneplácito. – Um sentimento e um ardente desejo do Santo"
           }
         },
         {
           "id": "lettre-2063",
           "title": {
-            "fr-FR": "Lettre MMLXIII. Les Effets de l'Amour Pur à l'Égard du Prochain Expliqués par une Belle Comparaison. - Comment Cet Amour Parfait Se Communique. - le Corail et l'Amitié"
+            "fr-FR": "Lettre MMLXIII. Les Effets de l'Amour Pur à l'Égard du Prochain Expliqués par une Belle Comparaison. - Comment Cet Amour Parfait Se Communique. - le Corail et l'Amitié",
+            "pt-BR": "Carta MMLXIII. Os efeitos do amor puro para com o próximo explicados por uma bela comparação. – Como este amor perfeito se comunica. – O coral e a amizade"
           }
         },
         {
           "id": "lettre-2064",
           "title": {
-            "fr-FR": "Lettre MMLXIV. Pourquoi la Souffrance, et Comment l'Endurer. - Trois Remèdes Contre le Trouble Qu'apportent à l'Âme les Évènements de Cette Vie"
+            "fr-FR": "Lettre MMLXIV. Pourquoi la Souffrance, et Comment l'Endurer. - Trois Remèdes Contre le Trouble Qu'apportent à l'Âme les Évènements de Cette Vie",
+            "pt-BR": "Carta MMLXIV. Por que o sofrimento, e como suportá-lo. – Três remédios contra a perturbação que os acontecimentos desta vida trazem à alma"
           }
         },
         {
           "id": "lettre-2065",
           "title": {
-            "fr-FR": "Lettre MMLXV. Respect Qu'on Doit Porter aux Prêtres. - le Directeur Veut Pouvoir Manier l'Âme de la Baronne. - les Actes d'Amour et de Confiance Seront le Remède à Tous ses Maux Intérieurs. - Exemple de la Femme Mariée, Proposé à l'Âme Épouse de Jésus-Christ"
+            "fr-FR": "Lettre MMLXV. Respect Qu'on Doit Porter aux Prêtres. - le Directeur Veut Pouvoir Manier l'Âme de la Baronne. - les Actes d'Amour et de Confiance Seront le Remède à Tous ses Maux Intérieurs. - Exemple de la Femme Mariée, Proposé à l'Âme Épouse de Jésus-Christ",
+            "pt-BR": "Carta MMLXV. Respeito que se deve ter aos sacerdotes. – O diretor quer poder conduzir a alma da baronesa. – Os atos de amor e de confiança serão o remédio para todos os seus males interiores. – Exemplo da mulher casada, proposto à alma esposa de Jesus Cristo"
           }
         },
         {
           "id": "lettre-2066",
           "title": {
-            "fr-FR": "Lettre MMLXVI. Un Mot de Saint Augustin. - Dieu Répond à Tous Ceux Qui Lui Demandent Conseil ; d'Où Vient Que Beaucoup N'entendent Pas sa Réponse ? - le Serviteur Fidèle. - Comment Combattre la Vaine Gloire. - l'Obéissance Amoureuse et la Simplicité"
+            "fr-FR": "Lettre MMLXVI. Un Mot de Saint Augustin. - Dieu Répond à Tous Ceux Qui Lui Demandent Conseil ; d'Où Vient Que Beaucoup N'entendent Pas sa Réponse ? - le Serviteur Fidèle. - Comment Combattre la Vaine Gloire. - l'Obéissance Amoureuse et la Simplicité",
+            "pt-BR": "Carta MMLXVI. Uma palavra de Santo Agostinho. – Deus responde a todos os que lhe pedem conselho; donde vem que muitos não ouvem a sua resposta? – O servo fiel. – Como combater a vanglória. – A obediência amorosa e a simplicidade"
           }
         },
         {
           "id": "lettre-2067",
           "title": {
-            "fr-FR": "Lettre MMLXVII. Les Vœux du Père pour Lui-Même et pour sa Fille Spirituelle. - la Mortification Dans les Repas. - Quel Est le Seul Désir Qui Remplit le Cœur de François de Sales"
+            "fr-FR": "Lettre MMLXVII. Les Vœux du Père pour Lui-Même et pour sa Fille Spirituelle. - la Mortification Dans les Repas. - Quel Est le Seul Désir Qui Remplit le Cœur de François de Sales",
+            "pt-BR": "Carta MMLXVII. Os votos do Pai por si mesmo e por sua filha espiritual. – A mortificação nas refeições. – Qual é o único desejo que enche o coração de Francisco de Sales"
           }
         },
         {
           "id": "lettre-2068",
           "title": {
-            "fr-FR": "Lettre MMLXVIII. Aimer Indistinctement Toutes les Croix Qui Nous Arrivent. - Quelles Sont les Meilleures. - les Croix \" un Peu Mignardes \". - Ce Qui Donne le Prix à la Croix"
+            "fr-FR": "Lettre MMLXVIII. Aimer Indistinctement Toutes les Croix Qui Nous Arrivent. - Quelles Sont les Meilleures. - les Croix \" un Peu Mignardes \". - Ce Qui Donne le Prix à la Croix",
+            "pt-BR": "Carta MMLXVIII. Amar indistintamente todas as cruzes que nos sobrevêm. – Quais são as melhores. – As cruzes “um pouco delicadinhas”. – O que dá valor à cruz"
           }
         },
         {
           "id": "lettre-2069",
           "title": {
-            "fr-FR": "Lettre MMLXIX. L'Humilité et l'Amour du Mépris, Pierre de Touche de l'Avancement de l'Âme. - Quelle Doit Être son Attitude Dans les Outrages et les Louanges.- Moyen d'Attirer en Soi les Grâces de Dieu. - l'Acceptation de Notre Misère Nous Approche de Lui"
+            "fr-FR": "Lettre MMLXIX. L'Humilité et l'Amour du Mépris, Pierre de Touche de l'Avancement de l'Âme. - Quelle Doit Être son Attitude Dans les Outrages et les Louanges.- Moyen d'Attirer en Soi les Grâces de Dieu. - l'Acceptation de Notre Misère Nous Approche de Lui",
+            "pt-BR": "Carta MMLXIX. A humildade e o amor do desprezo, pedra de toque do progresso da alma. – Qual deve ser a sua atitude nos ultrajes e nos louvores. – Meio de atrair a si as graças de Deus. – A aceitação da nossa miséria nos aproxima dele"
           }
         },
         {
           "id": "lettre-2070",
           "title": {
-            "fr-FR": "Lettre MMLXX. Compassion Surnaturelle du Saint pour les Souffrances de sa Fille. - les Holocaustes de l'Ancienne Loi et l'Écorchement du Cœur. - Dieu Nous Aime : Qu'importe le Reste ? - Jésus-Christ a Tout Souffert pour S'unir à son Épouse ; Que Doit Faire Celle-Ci pour Lui \" Tesmoigner ses Amours Reciproques \" et le Baiser ?"
+            "fr-FR": "Lettre MMLXX. Compassion Surnaturelle du Saint pour les Souffrances de sa Fille. - les Holocaustes de l'Ancienne Loi et l'Écorchement du Cœur. - Dieu Nous Aime : Qu'importe le Reste ? - Jésus-Christ a Tout Souffert pour S'unir à son Épouse ; Que Doit Faire Celle-Ci pour Lui \" Tesmoigner ses Amours Reciproques \" et le Baiser ?",
+            "pt-BR": "Carta MMLXX. Compaixão sobrenatural do Santo pelos sofrimentos de sua filha. – Os holocaustos da antiga Lei e o esfolamento do coração. – Deus nos ama: que importa o resto? – Jesus Cristo sofreu tudo para unir-se à sua esposa; que deve fazer esta para “lhe testemunhar os seus amores recíprocos” e beijá-lo?"
           }
         },
         {
           "id": "lettre-2071",
           "title": {
-            "fr-FR": "Lettre MMLXXI. S'abandonner à Notre-Seigneur et Dépendre de sa Providence. – une \" Resolue Resolution \". - en Quoi Consiste l'Amour de Dieu. - la Seule Gloire à Chercher. - Aspirations Suggérées pour S'unir à la Volonté Divine"
+            "fr-FR": "Lettre MMLXXI. S'abandonner à Notre-Seigneur et Dépendre de sa Providence. – une \" Resolue Resolution \". - en Quoi Consiste l'Amour de Dieu. - la Seule Gloire à Chercher. - Aspirations Suggérées pour S'unir à la Volonté Divine",
+            "pt-BR": "Carta MMLXXI. Abandonar-se a Nosso Senhor e depender da sua Providência. – Uma “resoluta resolução”. – Em que consiste o amor de Deus. – A única glória a buscar. – Aspirações sugeridas para unir-se à vontade divina"
           }
         },
         {
           "id": "lettre-2072",
           "title": {
-            "fr-FR": "Lettre MMLXXII. L'Examen du Cœur et Ce Qui Doit le Tenir en Repos. - un Acte Toujours en Notre Pouvoir. - Confiance en Notre-Seigneur ; Quelle Est la Mesure de sa Providence à Notre Égard. - S'attacher à la Fin et Non aux Moyens.- Manière de Combattre les Pensées de Jalousie. - l'Esprit de Douceur et l'Esprit de Souffrance. - Il Faut S' \" Accommoder \" à sa Croix"
+            "fr-FR": "Lettre MMLXXII. L'Examen du Cœur et Ce Qui Doit le Tenir en Repos. - un Acte Toujours en Notre Pouvoir. - Confiance en Notre-Seigneur ; Quelle Est la Mesure de sa Providence à Notre Égard. - S'attacher à la Fin et Non aux Moyens.- Manière de Combattre les Pensées de Jalousie. - l'Esprit de Douceur et l'Esprit de Souffrance. - Il Faut S' \" Accommoder \" à sa Croix",
+            "pt-BR": "Carta MMLXXII. O exame do coração e o que deve mantê-lo em repouso. – Um ato sempre em nosso poder. – Confiança em Nosso Senhor; qual é a medida da sua providência para conosco. – Apegar-se ao fim e não aos meios. – Maneira de combater os pensamentos de ciúme. – O espírito de doçura e o espírito de sofrimento. – É preciso “acomodar-se” à sua cruz"
           }
         },
         {
           "id": "lettre-2073",
           "title": {
-            "fr-FR": "Lettre MMLXXIII. \" la Parole de la Fervente Indifference \". - Leçons à Apprendre de Saint Paul. - Moyen d'Acquérir la Promptitude à Faire le Bien"
+            "fr-FR": "Lettre MMLXXIII. \" la Parole de la Fervente Indifference \". - Leçons à Apprendre de Saint Paul. - Moyen d'Acquérir la Promptitude à Faire le Bien",
+            "pt-BR": "Carta MMLXXIII. “A palavra da fervorosa indiferença”. – Lições a aprender de São Paulo. – Meio de adquirir a prontidão em fazer o bem"
           }
         },
         {
           "id": "lettre-2074",
           "title": {
-            "fr-FR": "Lettre MMLXXIV. Peut-On Parvenir à la Perfection en Pratiquant une Seule Vertu ? - Qu'est-Ce Que la Vertu ? - Dans la Charité, Toutes les Vertus Sont Comprises.- Diviniser les Vertus Naturelles. - Comment On Acquiert l'Habitude de la Vertu"
+            "fr-FR": "Lettre MMLXXIV. Peut-On Parvenir à la Perfection en Pratiquant une Seule Vertu ? - Qu'est-Ce Que la Vertu ? - Dans la Charité, Toutes les Vertus Sont Comprises.- Diviniser les Vertus Naturelles. - Comment On Acquiert l'Habitude de la Vertu",
+            "pt-BR": "Carta MMLXXIV. Pode-se chegar à perfeição praticando uma só virtude? – Que é a virtude? – Na caridade estão compreendidas todas as virtudes. – Divinizar as virtudes naturais. – Como se adquire o hábito da virtude"
           }
         },
         {
           "id": "lettre-2075",
           "title": {
-            "fr-FR": "Lettre MMLXXV. Les \"menues Occurrences \" et les \" Fascheux Evenemens \".- Ardent Souhait du Saint. - Pourquoi S'humilier. - \" Affections \" à Tirer de la Passion. - Deux Sortes de Martyrs. - Porter sa Croix Comme Notre-Seigneur"
+            "fr-FR": "Lettre MMLXXV. Les \"menues Occurrences \" et les \" Fascheux Evenemens \".- Ardent Souhait du Saint. - Pourquoi S'humilier. - \" Affections \" à Tirer de la Passion. - Deux Sortes de Martyrs. - Porter sa Croix Comme Notre-Seigneur",
+            "pt-BR": "Carta MMLXXV. As “miúdas ocorrências” e os “penosos acontecimentos”. – Ardente desejo do Santo. – Por que humilhar-se. – “Afeições” a tirar da Paixão. – Duas espécies de mártires. – Levar a sua cruz como Nosso Senhor"
           }
         },
         {
           "id": "lettre-2076",
           "title": {
-            "fr-FR": "Lettre MMLXXVI. La Statue Dans sa Niche et le Petit Oiseau Dans son Nid. - Souffrir Avec Amour.- une Consolation et un Vœu de François de Sales"
+            "fr-FR": "Lettre MMLXXVI. La Statue Dans sa Niche et le Petit Oiseau Dans son Nid. - Souffrir Avec Amour.- une Consolation et un Vœu de François de Sales",
+            "pt-BR": "Carta MMLXXVI. A estátua no seu nicho e o passarinho no seu ninho. – Sofrer com amor. – Uma consolação e um voto de Francisco de Sales"
           }
         },
         {
           "id": "lettre-2077",
           "title": {
-            "fr-FR": "Lettre MMLXXVII. Ne Pas Vouloir Sentir l'Amour. - l'Âme Irrévocablement Abandonnée à Dieu Est Sûre de l'Avoir. - un Cœur \"tout Escorche \" Sera un \" Cœur Compatissant \". - Indéfectible Unité des Deux Saints. - Prière pour Leur \"unique Cœur \""
+            "fr-FR": "Lettre MMLXXVII. Ne Pas Vouloir Sentir l'Amour. - l'Âme Irrévocablement Abandonnée à Dieu Est Sûre de l'Avoir. - un Cœur \"tout Escorche \" Sera un \" Cœur Compatissant \". - Indéfectible Unité des Deux Saints. - Prière pour Leur \"unique Cœur \"",
+            "pt-BR": "Carta MMLXXVII. Não querer sentir o amor. – A alma irrevogavelmente abandonada a Deus está segura de tê-lo. – Um coração “todo esfolado” será um “coração compassivo”. – Indefectível unidade dos dois Santos. – Oração pelo seu “único coração”"
           }
         },
         {
           "id": "lettre-2078",
           "title": {
-            "fr-FR": "Lettre MMLXXVIII. Conduite à Tenir Dans les Affaires Affligeantes. - Chemins Qui Mènent au Port et \"\" Bonnes Estoffes pour l'Avancement d'Une Ame \". - la Consolation Prépare aux Grands Travaux et à la Croix"
+            "fr-FR": "Lettre MMLXXVIII. Conduite à Tenir Dans les Affaires Affligeantes. - Chemins Qui Mènent au Port et \"\" Bonnes Estoffes pour l'Avancement d'Une Ame \". - la Consolation Prépare aux Grands Travaux et à la Croix",
+            "pt-BR": "Carta MMLXXVIII. Conduta a ter nos negócios aflitivos. – Caminhos que levam ao porto e “bons tecidos para o progresso de uma alma”. – A consolação prepara para os grandes trabalhos e para a cruz"
           }
         },
         {
           "id": "lettre-2079",
           "title": {
-            "fr-FR": "Lettre MMLXXIX. Prix de la \" Resignation de Soy Mesme\" Acquise au Milieu des Contradictions.- un Grand Bonheur"
+            "fr-FR": "Lettre MMLXXIX. Prix de la \" Resignation de Soy Mesme\" Acquise au Milieu des Contradictions.- un Grand Bonheur",
+            "pt-BR": "Carta MMLXXIX. Valor da “resignação de si mesmo” adquirida no meio das contradições. – Uma grande felicidade"
           }
         },
         {
           "id": "lettre-2080",
           "title": {
-            "fr-FR": "Lettre MMLXXX. Vouloir la Croix, C'est la Transformer"
+            "fr-FR": "Lettre MMLXXX. Vouloir la Croix, C'est la Transformer",
+            "pt-BR": "Carta MMLXXX. Querer a cruz é transformá-la"
           }
         },
         {
           "id": "lettre-2081",
           "title": {
-            "fr-FR": "Lettre MMLXXXI. Le \" Petit Rien \" Devant la Grandeur de Dieu. - Dans la Tentation et la Souffrance, Regarder la Providence et Aimer ses Dispositions sur Nous"
+            "fr-FR": "Lettre MMLXXXI. Le \" Petit Rien \" Devant la Grandeur de Dieu. - Dans la Tentation et la Souffrance, Regarder la Providence et Aimer ses Dispositions sur Nous",
+            "pt-BR": "Carta MMLXXXI. O “pequeno nada” diante da grandeza de Deus. – Na tentação e no sofrimento, olhar a Providência e amar as suas disposições a nosso respeito"
           }
         },
         {
           "id": "lettre-2082",
           "title": {
-            "fr-FR": "Lettre MMLXXXII. Imperfection de l'Esprit Délicat. - Aimer à Se Sentir Pauvre et Faible Devant Dieu. - Comment Se. Comporter Dans les Aridités et les Chutes, et Se \" Mettre en la Sainte Indifférence \". - au Lieu de Réfléchir sur Soi-Même, Regarder le Sauveur. - Dans Quelles Dispositions la Mère de Chantal Doit Aller à l'Oraison et Ce Qu'elle Doit Y Faire"
+            "fr-FR": "Lettre MMLXXXII. Imperfection de l'Esprit Délicat. - Aimer à Se Sentir Pauvre et Faible Devant Dieu. - Comment Se. Comporter Dans les Aridités et les Chutes, et Se \" Mettre en la Sainte Indifférence \". - au Lieu de Réfléchir sur Soi-Même, Regarder le Sauveur. - Dans Quelles Dispositions la Mère de Chantal Doit Aller à l'Oraison et Ce Qu'elle Doit Y Faire",
+            "pt-BR": "Carta MMLXXXII. Imperfeição do espírito delicado. – Gostar de sentir-se pobre e fraco diante de Deus. – Como portar-se nas aridezes e nas quedas, e “pôr-se na santa indiferença”. – Em vez de refletir sobre si mesmo, olhar o Salvador. – Com que disposições a Madre de Chantal deve ir à oração e o que nela deve fazer"
           }
         },
         {
           "id": "lettre-2083",
           "title": {
-            "fr-FR": "Lettre MMLXXXIII. La Seule Chose Qui Attire le Cœur de François de Sales. - Pourquoi le Dépouillement Total. - par la Souffrance, l'Âme Parvient à une Très Simple et Délicate Union au Bon Plaisir de Dieu. - l'Unique Regard de la Mère de Chantal"
+            "fr-FR": "Lettre MMLXXXIII. La Seule Chose Qui Attire le Cœur de François de Sales. - Pourquoi le Dépouillement Total. - par la Souffrance, l'Âme Parvient à une Très Simple et Délicate Union au Bon Plaisir de Dieu. - l'Unique Regard de la Mère de Chantal",
+            "pt-BR": "Carta MMLXXXIII. A única coisa que atrai o coração de Francisco de Sales. – Por que o despojamento total. – Pelo sofrimento, a alma chega a uma muito simples e delicada união ao beneplácito de Deus. – O único olhar da Madre de Chantal"
           }
         },
         {
           "id": "lettre-2084",
           "title": {
-            "fr-FR": "Lettre MMLXXXIV. Une Partie de la Charge d'Une Supérieure. - Ce Qui Nous Donnerait le Bonheur. - la Parfaite Simplicité Que Dieu Demande de la Mère de Chantal et le Plus Agréable Sacrifice Qu'elle Pourra Lui Faire"
+            "fr-FR": "Lettre MMLXXXIV. Une Partie de la Charge d'Une Supérieure. - Ce Qui Nous Donnerait le Bonheur. - la Parfaite Simplicité Que Dieu Demande de la Mère de Chantal et le Plus Agréable Sacrifice Qu'elle Pourra Lui Faire",
+            "pt-BR": "Carta MMLXXXIV. Uma parte do encargo de uma superiora. – O que nos daria a felicidade. – A perfeita simplicidade que Deus pede da Madre de Chantal e o mais agradável sacrifício que ela lhe poderá fazer"
           }
         },
         {
           "id": "lettre-2085",
           "title": {
-            "fr-FR": "Lettre MMLXXXV. La Connaissance de la Volonté Divine Doit Être Fidèlement Gardée ; S'y Conformer Aussi Bien Dans les Ténèbres Que Dans la Lumière. - Manière de Traiter Avec le Prochain et de Tirer Profit des Contradictions. - Quel Soin la Mère de Chantal Doit Laisser à son Directeur. - en Toutes Choses, l'Acquiescement, l'Abandon, la \" Simple Remise \" à Dieu. - Comment Agir et Parler"
+            "fr-FR": "Lettre MMLXXXV. La Connaissance de la Volonté Divine Doit Être Fidèlement Gardée ; S'y Conformer Aussi Bien Dans les Ténèbres Que Dans la Lumière. - Manière de Traiter Avec le Prochain et de Tirer Profit des Contradictions. - Quel Soin la Mère de Chantal Doit Laisser à son Directeur. - en Toutes Choses, l'Acquiescement, l'Abandon, la \" Simple Remise \" à Dieu. - Comment Agir et Parler",
+            "pt-BR": "Carta MMLXXXV. O conhecimento da vontade divina deve ser fielmente guardado; conformar-se a ela tanto nas trevas como na luz. – Maneira de tratar com o próximo e de tirar proveito das contradições. – Que cuidado a Madre de Chantal deve deixar ao seu diretor. – Em todas as coisas, a aquiescência, o abandono, a “simples entrega” a Deus. – Como agir e falar"
           }
         },
         {
           "id": "lettre-2086",
           "title": {
-            "fr-FR": "Lettre MMLXXXVI. Pas de \" Tendreté \", Ni de Souci du Lendemain. - la Volonté de la Mère de Chantal, Abîmée en Celle de Notre-Seigneur. - au Guide, le Discernement; à l'Âme, l'Aveugle Abandon Sous la Conduite de la Providence, Même Dans les Désolations Intérieures. - le Repos en Dieu et l'Obéissance"
+            "fr-FR": "Lettre MMLXXXVI. Pas de \" Tendreté \", Ni de Souci du Lendemain. - la Volonté de la Mère de Chantal, Abîmée en Celle de Notre-Seigneur. - au Guide, le Discernement; à l'Âme, l'Aveugle Abandon Sous la Conduite de la Providence, Même Dans les Désolations Intérieures. - le Repos en Dieu et l'Obéissance",
+            "pt-BR": "Carta MMLXXXVI. Nada de “ternura”, nem de preocupação com o amanhã. – A vontade da Madre de Chantal, abismada na de Nosso Senhor. – Ao guia, o discernimento; à alma, o abandono cego sob a condução da Providência, mesmo nas desolações interiores. – O repouso em Deus e a obediência"
           }
         },
         {
           "id": "lettre-2087",
           "title": {
-            "fr-FR": "Lettre MMLXXXVII. L'Instrument Entre les Mains de Notre-Seigneur. - Rester Dans l'État Où Dieu Nous Met. - Que Doit Faire un \" Pauvre Petit Esprit \". - Abandon à la Providence. - Se Moquer des Tentations et Parler à Notre-Seigneur d'Autre Chose. - Dans les Peines Intérieures Qui Font Perdre Pied, Regarder Notre \" Cher Capitaine\" et Employer Deux Sortes d'Armes. - Tout le \" Faire\" de la Mère de Chantal; à Quoi Elle Est Obligée"
+            "fr-FR": "Lettre MMLXXXVII. L'Instrument Entre les Mains de Notre-Seigneur. - Rester Dans l'État Où Dieu Nous Met. - Que Doit Faire un \" Pauvre Petit Esprit \". - Abandon à la Providence. - Se Moquer des Tentations et Parler à Notre-Seigneur d'Autre Chose. - Dans les Peines Intérieures Qui Font Perdre Pied, Regarder Notre \" Cher Capitaine\" et Employer Deux Sortes d'Armes. - Tout le \" Faire\" de la Mère de Chantal; à Quoi Elle Est Obligée",
+            "pt-BR": "Carta MMLXXXVII. O instrumento nas mãos de Nosso Senhor. – Permanecer no estado em que Deus nos põe. – Que deve fazer um “pobre pequeno espírito”. – Abandono à Providência. – Zombar das tentações e falar a Nosso Senhor de outra coisa. – Nas penas interiores que fazem perder o pé, olhar o nosso “caro Capitão” e empregar duas espécies de armas. – Todo o “fazer” da Madre de Chantal; a que ela está obrigada"
           }
         },
         {
           "id": "lettre-2088",
           "title": {
-            "fr-FR": "Lettre MMLXXXVIII. Où le Cœur Doit-Il Prendre son Repos ? - Souhait d'Un Total Dénuement"
+            "fr-FR": "Lettre MMLXXXVIII. Où le Cœur Doit-Il Prendre son Repos ? - Souhait d'Un Total Dénuement",
+            "pt-BR": "Carta MMLXXXVIII. Onde deve o coração tomar o seu repouso? – Desejo de um total despojamento"
           }
         },
         {
           "id": "lettre-2089",
           "title": {
-            "fr-FR": "Lettre MMLXXXIX. L' \" Amour Royal \" des Bienheureux. -Pourquoi le \" Roy des Cœurs \" Aima Parfois les Larmes"
+            "fr-FR": "Lettre MMLXXXIX. L' \" Amour Royal \" des Bienheureux. -Pourquoi le \" Roy des Cœurs \" Aima Parfois les Larmes",
+            "pt-BR": "Carta MMLXXXIX. O “amor real” dos bem-aventurados. – Por que o “Rei dos corações” amou por vezes as lágrimas"
           }
         },
         {
           "id": "lettre-2090",
           "title": {
-            "fr-FR": "Lettre MMXC. Deux Choses Demandées à l'Âme Conduite par la Voie de Simplicité. - l'Humilité Exclut Tout Propre Choix. - Comment S'acquiert l'Amour. - la Douceur Dans le Trouble et à l'Égard du Prochain. - Manière de Faire la Correction. - Ce Qui Est \" Tous-Jours Imperfection\" et Ce Qui Est de Grande Perfection \". - Remède pour les Distractions"
+            "fr-FR": "Lettre MMXC. Deux Choses Demandées à l'Âme Conduite par la Voie de Simplicité. - l'Humilité Exclut Tout Propre Choix. - Comment S'acquiert l'Amour. - la Douceur Dans le Trouble et à l'Égard du Prochain. - Manière de Faire la Correction. - Ce Qui Est \" Tous-Jours Imperfection\" et Ce Qui Est de Grande Perfection \". - Remède pour les Distractions",
+            "pt-BR": "Carta MMXC. Duas coisas pedidas à alma conduzida pela via da simplicidade. – A humildade exclui toda escolha própria. – Como se adquire o amor. – A doçura na perturbação e para com o próximo. – Maneira de fazer a correção. – O que é “sempre imperfeição” e o que é “de grande perfeição”. – Remédio para as distrações"
           }
         },
         {
           "id": "lettre-2091",
           "title": {
-            "fr-FR": "Lettre MMXCI. La Vraie Pauvreté Est Celle Que Notre-Seigneur et sa Sainte Mère Ont Pratiquée.- Souhait d'Un Fondateur "
+            "fr-FR": "Lettre MMXCI. La Vraie Pauvreté Est Celle Que Notre-Seigneur et sa Sainte Mère Ont Pratiquée.- Souhait d'Un Fondateur ",
+            "pt-BR": "Carta MMXCI. A verdadeira pobreza é a que Nosso Senhor e sua santa Mãe praticaram. – Desejo de um fundador"
           }
         },
         {
           "id": "lettre-2092",
           "title": {
-            "fr-FR": "Lettre MMXCII. Règle Touchant les Avis Spirituels. - la Plus Grande Assurance Qu'on Peut Avoir en Cette Vie. - Comment Combattre les Pensées de Soupçon et de Méfiance. - Ne Vouloir Que Dieu. - le Cœur en Haut. - Conduite à Tenir à l'Égard d'Une Personne Qui \" Moleste Grandement\""
+            "fr-FR": "Lettre MMXCII. Règle Touchant les Avis Spirituels. - la Plus Grande Assurance Qu'on Peut Avoir en Cette Vie. - Comment Combattre les Pensées de Soupçon et de Méfiance. - Ne Vouloir Que Dieu. - le Cœur en Haut. - Conduite à Tenir à l'Égard d'Une Personne Qui \" Moleste Grandement\"",
+            "pt-BR": "Carta MMXCII. Regra acerca dos avisos espirituais. – A maior segurança que se pode ter nesta vida. – Como combater os pensamentos de suspeita e de desconfiança. – Não querer senão a Deus. – O coração no alto. – Conduta a ter para com uma pessoa que “molesta grandemente”"
           }
         },
         {
           "id": "lettre-2093",
           "title": {
-            "fr-FR": "Lettre MMXCIII. Joie Qu'éprouve François de Sales à S'abandonner à la Providence. - Où Tend son Esprit et Ce Qui Prédomine en son Cœur"
+            "fr-FR": "Lettre MMXCIII. Joie Qu'éprouve François de Sales à S'abandonner à la Providence. - Où Tend son Esprit et Ce Qui Prédomine en son Cœur",
+            "pt-BR": "Carta MMXCIII. Alegria que Francisco de Sales sente em abandonar-se à Providência. – Para onde tende o seu espírito e o que predomina em seu coração"
           }
         },
         {
           "id": "lettre-2094",
           "title": {
-            "fr-FR": "Lettre MMXCIV. Se Tenir Dans l'Indifférence, et Pourquoi. - la Famine à Annecy.- Confiance en Notre-Seigneur; Il Prend Soin de Tout et Il \" Est Si Proche \""
+            "fr-FR": "Lettre MMXCIV. Se Tenir Dans l'Indifférence, et Pourquoi. - la Famine à Annecy.- Confiance en Notre-Seigneur; Il Prend Soin de Tout et Il \" Est Si Proche \"",
+            "pt-BR": "Carta MMXCIV. Manter-se na indiferença, e por quê. – A fome em Annecy. – Confiança em Nosso Senhor; ele cuida de tudo e “está tão perto”"
           }
         },
         {
           "id": "lettre-2095",
           "title": {
-            "fr-FR": "Lettre MMXCV. Zèle du Saint pour le Service des Âmes. - Ce Que Dieu Lui Demande.- Sentiment de son Impuissance. - le \" Petit Filet de Bonne Volonté\" de François de Sales. - aux Prises Avec la Tentation, Il Redouble de Confiance en Dieu. - Consolations et Aspirations Ardentes Vers l'Amour Divin.- une Prière Qu'il Fait à la Sainte Vierge"
+            "fr-FR": "Lettre MMXCV. Zèle du Saint pour le Service des Âmes. - Ce Que Dieu Lui Demande.- Sentiment de son Impuissance. - le \" Petit Filet de Bonne Volonté\" de François de Sales. - aux Prises Avec la Tentation, Il Redouble de Confiance en Dieu. - Consolations et Aspirations Ardentes Vers l'Amour Divin.- une Prière Qu'il Fait à la Sainte Vierge",
+            "pt-BR": "Carta MMXCV. Zelo do Santo pelo serviço das almas. – O que Deus lhe pede. – Sentimento da sua impotência. – O “pequeno fio de boa vontade” de Francisco de Sales. – Às voltas com a tentação, redobra de confiança em Deus. – Consolações e aspirações ardentes ao amor divino. – Uma oração que ele faz à Santíssima Virgem"
           }
         },
         {
           "id": "lettre-2096",
           "title": {
-            "fr-FR": "Lettre MMXCVI. Pensée Consolante sur la Mort des Amis. - Apprendre Dès Ici-Bas le Cantique du Saint Amour. – \" une Planche pour Passer a la Vie Celeste. \" - Mourir à Soi-Même pour Vivre à Dieu"
+            "fr-FR": "Lettre MMXCVI. Pensée Consolante sur la Mort des Amis. - Apprendre Dès Ici-Bas le Cantique du Saint Amour. – \" une Planche pour Passer a la Vie Celeste. \" - Mourir à Soi-Même pour Vivre à Dieu",
+            "pt-BR": "Carta MMXCVI. Pensamento consolador sobre a morte dos amigos. – Aprender desde aqui na terra o cântico do santo amor. – “Uma prancha para passar à vida celeste.” – Morrer a si mesmo para viver para Deus"
           }
         },
         {
           "id": "lettre-2097",
           "title": {
-            "fr-FR": "Lettre MMXCVII. Deux \" Cheres Vertus \". - en Quoi Consiste la Vraie Sainteté et Quelle Est la Meilleure Extase. – l'Humilité, Seul Moyen pour Arriver au Sommet de la Perfection ; Quel Cas Notre-Seigneur en Fait. - une Sainte Science. - le Trésor des Tunes Pures"
+            "fr-FR": "Lettre MMXCVII. Deux \" Cheres Vertus \". - en Quoi Consiste la Vraie Sainteté et Quelle Est la Meilleure Extase. – l'Humilité, Seul Moyen pour Arriver au Sommet de la Perfection ; Quel Cas Notre-Seigneur en Fait. - une Sainte Science. - le Trésor des Tunes Pures",
+            "pt-BR": "Carta MMXCVII. Duas “caras virtudes”. – Em que consiste a verdadeira santidade e qual é o melhor êxtase. – A humildade, único meio para chegar ao cume da perfeição; que caso Nosso Senhor faz dela. – Uma santa ciência. – O tesouro das almas puras"
           }
         },
         {
           "id": "lettre-2098",
           "title": {
-            "fr-FR": "Lettre MMXCVIII. Regretter les Fautes du Prochain, Mais Avoir Compassion du Pécheur et de l'Imparfait. - Comment Nous Traiter Nous-Même. - l'Habitude des Vertus. - Moyen de Parvenir au Repos d'Esprit au Milieu de Toutes les Vicissitudes"
+            "fr-FR": "Lettre MMXCVIII. Regretter les Fautes du Prochain, Mais Avoir Compassion du Pécheur et de l'Imparfait. - Comment Nous Traiter Nous-Même. - l'Habitude des Vertus. - Moyen de Parvenir au Repos d'Esprit au Milieu de Toutes les Vicissitudes",
+            "pt-BR": "Carta MMXCVIII. Lamentar as faltas do próximo, mas ter compaixão do pecador e do imperfeito. – Como tratar a nós mesmos. – O hábito das virtudes. – Meio de chegar ao repouso de espírito no meio de todas as vicissitudes"
           }
         },
         {
           "id": "lettre-2099",
           "title": {
-            "fr-FR": "Lettre MMXCIX. Jusqu'à la Fin de Notre Vie, Il Faut Toujours Recommencer à S'anéantir. – le Gémissement de Saint Paul. - S'humilier de ses Faiblesses, Mais \" Remonter son Cœur en Dieu \" par la Confiance. - une Parole Qu'il Faut Répéter Souvent. - Indifférence pour l'Affection des Créatures ; Quel Amour Doit Nous Suffire"
+            "fr-FR": "Lettre MMXCIX. Jusqu'à la Fin de Notre Vie, Il Faut Toujours Recommencer à S'anéantir. – le Gémissement de Saint Paul. - S'humilier de ses Faiblesses, Mais \" Remonter son Cœur en Dieu \" par la Confiance. - une Parole Qu'il Faut Répéter Souvent. - Indifférence pour l'Affection des Créatures ; Quel Amour Doit Nous Suffire",
+            "pt-BR": "Carta MMXCIX. Até o fim da nossa vida, é preciso sempre recomeçar a aniquilar-se. – O gemido de São Paulo. – Humilhar-se das próprias fraquezas, mas “reerguer o coração em Deus” pela confiança. – Uma palavra que é preciso repetir muitas vezes. – Indiferença à afeição das criaturas; que amor nos deve bastar"
           }
         },
         {
           "id": "lettre-2100",
           "title": {
-            "fr-FR": "Lettre MMC. Pureté d'Intention des Amantes de l'Epoux Céleste,"
+            "fr-FR": "Lettre MMC. Pureté d'Intention des Amantes de l'Epoux Céleste,",
+            "pt-BR": "Carta MMC. Pureza de intenção das amantes do Esposo celeste"
           }
         }
       ]
