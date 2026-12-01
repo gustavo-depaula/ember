@@ -62,7 +62,7 @@ codexOk() { local u=$(codexUsed); [[ -z ${NO_CODEX:-} && -n $u ]] && (( u < ${CO
 geminiUsed() {
   local f=$here/gemini-usage
   if [[ ! -s $f ]] || (( $(date +%s) - $(stat -f %m $f) > 300 )); then
-    ( cd /tmp && agy -p /usage 2>/dev/null ) | awk -F'\t' '/^Gemini Models/ {sub("%","",$3); if (/Weekly/) w=100-$3; if (/Five Hour/) h=$3} END {if (w != "") print (h != "" && h < 5) ? 100 : w}' > $f.new
+    ( cd /tmp && agy -p /usage 2>/dev/null ) | awk -F'\t' '/^Gemini Models/ {sub("%","",$3); if (/Weekly/) w=100-$3; if (/Five Hour/) h=$3} END {if (w != "") print (h != "" && h+0 < 5) ? 100 : w}' > $f.new
     [[ -s $f.new ]] && mv $f.new $f || rm -f $f.new
   fi
   [[ -s $f ]] && print $(<$f)
