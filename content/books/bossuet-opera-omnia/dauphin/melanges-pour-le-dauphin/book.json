@@ -18,13 +18,19 @@
   },
   "composed": "1675",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/melanges-pour-le-dauphin",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1865
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,49 +47,57 @@
     {
       "id": "piece-001",
       "title": {
-        "fr-FR": "Instruction à monseigneur le dauphin pour sa première Communion"
+        "fr-FR": "Instruction à monseigneur le dauphin pour sa première Communion",
+        "pt-BR": "Instrução a Monsenhor o Delfim para sua primeira Comunhão"
       }
     },
     {
       "id": "piece-002",
       "title": {
-        "fr-FR": "Preuves de l'existence de Dieu par les créatures"
+        "fr-FR": "Preuves de l'existence de Dieu par les créatures",
+        "pt-BR": "Provas da existência de Deus pelas criaturas"
       }
     },
     {
       "id": "piece-003",
       "title": {
-        "fr-FR": "Exhortation à l'amour de la vertu, adressée à monseigneur le dauphin"
+        "fr-FR": "Exhortation à l'amour de la vertu, adressée à monseigneur le dauphin",
+        "pt-BR": "Exortação ao amor da virtude, dirigida a Monsenhor o Delfim"
       }
     },
     {
       "id": "piece-004",
       "title": {
-        "fr-FR": "Ad virtutis studium exhortatio, serenissimo delphino"
+        "fr-FR": "Ad virtutis studium exhortatio, serenissimo delphino",
+        "pt-BR": "Ad virtutis studium exhortatio, serenissimo delphino"
       }
     },
     {
       "id": "morale-d-aristote",
       "title": {
-        "fr-FR": "Extraits de la Morale d’Aristote"
+        "fr-FR": "Extraits de la Morale d’Aristote",
+        "pt-BR": "Extratos da Ética de Aristóteles"
       }
     },
     {
       "id": "sentences",
       "title": {
-        "fr-FR": "Sentences choisies"
+        "fr-FR": "Sentences choisies",
+        "pt-BR": "Sentenças escolhidas"
       }
     },
     {
       "id": "grammaire-latine",
       "title": {
-        "fr-FR": "Grammaire latine et maximes de César"
+        "fr-FR": "Grammaire latine et maximes de César",
+        "pt-BR": "Gramática latina e máximas de César"
       }
     },
     {
       "id": "plan-de-theologie",
       "title": {
-        "fr-FR": "Plan d’un traité de théologie"
+        "fr-FR": "Plan d’un traité de théologie",
+        "pt-BR": "Plano de um tratado de teologia"
       }
     }
   ]
