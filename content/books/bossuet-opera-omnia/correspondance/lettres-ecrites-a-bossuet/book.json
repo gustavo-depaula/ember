@@ -18,13 +18,19 @@
   },
   "composed": "1670–1704",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/lettres-ecrites-a-bossuet",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,283 +47,330 @@
     {
       "id": "l001",
       "title": {
-        "fr-FR": "Lettre première. M. l’abbé Fleury à Bossuet. À Paris, ce jeudi 28 septembre 1684"
+        "fr-FR": "Lettre première. M. l’abbé Fleury à Bossuet. À Paris, ce jeudi 28 septembre 1684",
+        "pt-BR": "Carta primeira. O sr. abade Fleury a Bossuet. Em Paris, quinta-feira, 28 de setembro de 1684"
       }
     },
     {
       "id": "l002",
       "title": {
-        "fr-FR": "Lettre II. M. l’abbé de Saint-Luc à Bossuet. À Paris, ce 28 septembre 1684"
+        "fr-FR": "Lettre II. M. l’abbé de Saint-Luc à Bossuet. À Paris, ce 28 septembre 1684",
+        "pt-BR": "Carta II. O sr. abade de Saint-Luc a Bossuet. Em Paris, 28 de setembro de 1684"
       }
     },
     {
       "id": "l003",
       "title": {
-        "fr-FR": "Lettre III. M. l’abbé Fleury à Bossuet. À Paris, ce 15 octobre 1684"
+        "fr-FR": "Lettre III. M. l’abbé Fleury à Bossuet. À Paris, ce 15 octobre 1684",
+        "pt-BR": "Carta III. O sr. abade Fleury a Bossuet. Em Paris, 15 de outubro de 1684"
       }
     },
     {
       "id": "l004",
       "title": {
-        "fr-FR": "Lettre IV. M. Obrecht à Bossuet. À Strasbourg, ce 1er mai 1686"
+        "fr-FR": "Lettre IV. M. Obrecht à Bossuet. À Strasbourg, ce 1er mai 1686",
+        "pt-BR": "Carta IV. O sr. Obrecht a Bossuet. Em Estrasburgo, 1º de maio de 1686"
       }
     },
     {
       "id": "l005",
       "title": {
-        "fr-FR": "Lettre V. M. Obrecht à Bossuet. De Strasbourg, ce 20 juin 1687"
+        "fr-FR": "Lettre V. M. Obrecht à Bossuet. De Strasbourg, ce 20 juin 1687",
+        "pt-BR": "Carta V. O sr. Obrecht a Bossuet. De Estrasburgo, 20 de junho de 1687"
       }
     },
     {
       "id": "l006",
       "title": {
-        "fr-FR": "Lettre VI. M. Obrecht à Bossuet. À Strasbourg, ce 14 juillet 1687"
+        "fr-FR": "Lettre VI. M. Obrecht à Bossuet. À Strasbourg, ce 14 juillet 1687",
+        "pt-BR": "Carta VI. O sr. Obrecht a Bossuet. Em Estrasburgo, 14 de julho de 1687"
       }
     },
     {
       "id": "l007",
       "title": {
-        "fr-FR": "Lettre VII. M. Obrecht à Bossuet. À Strasbourg, ce 10 mai 1692"
+        "fr-FR": "Lettre VII. M. Obrecht à Bossuet. À Strasbourg, ce 10 mai 1692",
+        "pt-BR": "Carta VII. O sr. Obrecht a Bossuet. Em Estrasburgo, 10 de maio de 1692"
       }
     },
     {
       "id": "l008",
       "title": {
-        "fr-FR": "Lettre VIII. M. Obrecht à Bossuet. À Strasbourg, ce 10 juin 1692"
+        "fr-FR": "Lettre VIII. M. Obrecht à Bossuet. À Strasbourg, ce 10 juin 1692",
+        "pt-BR": "Carta VIII. O sr. Obrecht a Bossuet. Em Estrasburgo, 10 de junho de 1692"
       }
     },
     {
       "id": "l009",
       "title": {
-        "fr-FR": "Lettre IX. Dom Claude Devert à Bossuet. Au prieuré de Saint-Pierre d’Abbeville, ce 20 juillet 1686"
+        "fr-FR": "Lettre IX. Dom Claude Devert à Bossuet. Au prieuré de Saint-Pierre d’Abbeville, ce 20 juillet 1686",
+        "pt-BR": "Carta IX. Dom Claude Devert a Bossuet. No priorado de Saint-Pierre de Abbeville, 20 de julho de 1686"
       }
     },
     {
       "id": "l010",
       "title": {
-        "fr-FR": "Lettre X. Dom Claude Devert Abossuet. Abbeville, ce 16 août 1686"
+        "fr-FR": "Lettre X. Dom Claude Devert Abossuet. Abbeville, ce 16 août 1686",
+        "pt-BR": "Carta X. Dom Claude Devert a Bossuet. Abbeville, 16 de agosto de 1686"
       }
     },
     {
       "id": "l011",
       "title": {
-        "fr-FR": "Lettre XI. Dom Claude Devert à Bossuet. Au prieuré de Saint-Pierre d’Abbeville, ce 26 septembre 1686"
+        "fr-FR": "Lettre XI. Dom Claude Devert à Bossuet. Au prieuré de Saint-Pierre d’Abbeville, ce 26 septembre 1686",
+        "pt-BR": "Carta XI. Dom Claude Devert a Bossuet. No priorado de Saint-Pierre de Abbeville, 26 de setembro de 1686"
       }
     },
     {
       "id": "l012",
       "title": {
-        "fr-FR": "Lettre XII. Dom Claude Devert à Bossuet. À Paris, ce 28 juin 1687"
+        "fr-FR": "Lettre XII. Dom Claude Devert à Bossuet. À Paris, ce 28 juin 1687",
+        "pt-BR": "Carta XII. Dom Claude Devert a Bossuet. Em Paris, 28 de junho de 1687"
       }
     },
     {
       "id": "l013",
       "title": {
-        "fr-FR": "Lettre XIII. Dom Mabillon à Bossuet. À Paris, ce 29 octobre 1686"
+        "fr-FR": "Lettre XIII. Dom Mabillon à Bossuet. À Paris, ce 29 octobre 1686",
+        "pt-BR": "Carta XIII. Dom Mabillon a Bossuet. Em Paris, 29 de outubro de 1686"
       }
     },
     {
       "id": "l014",
       "title": {
-        "fr-FR": "Lettre XIV. L’abbé Renaudot à Bossuet. À Paris, ce 10 juillet 1687"
+        "fr-FR": "Lettre XIV. L’abbé Renaudot à Bossuet. À Paris, ce 10 juillet 1687",
+        "pt-BR": "Carta XIV. O abade Renaudot a Bossuet. Em Paris, 10 de julho de 1687"
       }
     },
     {
       "id": "l015",
       "title": {
-        "fr-FR": "Lettre XV. L’abbé Renaudot à Bossuet. À Paris, ce 13 octobre 1687"
+        "fr-FR": "Lettre XV. L’abbé Renaudot à Bossuet. À Paris, ce 13 octobre 1687",
+        "pt-BR": "Carta XV. O abade Renaudot a Bossuet. Em Paris, 13 de outubro de 1687"
       }
     },
     {
       "id": "l016",
       "title": {
-        "fr-FR": "Lettre XVI. M. le Feuvre, Docteur de Sorbonne, à Bossuet. Ce 13 mai 1687"
+        "fr-FR": "Lettre XVI. M. le Feuvre, Docteur de Sorbonne, à Bossuet. Ce 13 mai 1687",
+        "pt-BR": "Carta XVI. O sr. le Feuvre, doutor da Sorbonne, a Bossuet. 13 de maio de 1687"
       }
     },
     {
       "id": "l017",
       "title": {
-        "fr-FR": "Lettre XVII. M. Pirot, Docteur de Sorbonne, à Bossuet. En Sorbonne, ce 7 juin 1687"
+        "fr-FR": "Lettre XVII. M. Pirot, Docteur de Sorbonne, à Bossuet. En Sorbonne, ce 7 juin 1687",
+        "pt-BR": "Carta XVII. O sr. Pirot, doutor da Sorbonne, a Bossuet. Na Sorbonne, 7 de junho de 1687"
       }
     },
     {
       "id": "l018",
       "title": {
-        "fr-FR": "Lettre XVIII. Dom Bernard de Montfaucon à Bossuet"
+        "fr-FR": "Lettre XVIII. Dom Bernard de Montfaucon à Bossuet",
+        "pt-BR": "Carta XVIII. Dom Bernard de Montfaucon a Bossuet"
       }
     },
     {
       "id": "l019",
       "title": {
-        "fr-FR": "Lettre XIX. L’abbé de Langeron, à Bossuet. Le samedi saint, 1688"
+        "fr-FR": "Lettre XIX. L’abbé de Langeron, à Bossuet. Le samedi saint, 1688",
+        "pt-BR": "Carta XIX. O abade de Langeron a Bossuet. Sábado Santo, 1688"
       }
     },
     {
       "id": "l020",
       "title": {
-        "fr-FR": "Lettre XX. M. des Mahis, Chanoine d’Orléans, à Bossuet. À Orléans, ce 5 mai 1688"
+        "fr-FR": "Lettre XX. M. des Mahis, Chanoine d’Orléans, à Bossuet. À Orléans, ce 5 mai 1688",
+        "pt-BR": "Carta XX. O sr. des Mahis, cônego de Orléans, a Bossuet. Em Orléans, 5 de maio de 1688"
       }
     },
     {
       "id": "l021",
       "title": {
-        "fr-FR": "Lettre XXI. M. des Mahis à Bossuet. À Paris, ce 27 juillet 1691"
+        "fr-FR": "Lettre XXI. M. des Mahis à Bossuet. À Paris, ce 27 juillet 1691",
+        "pt-BR": "Carta XXI. O sr. des Mahis a Bossuet. Em Paris, 27 de julho de 1691"
       }
     },
     {
       "id": "l022",
       "title": {
-        "fr-FR": "Lettre XXII. Le Ministre de la Maison du Roi à Bossuet. À Marly, 14 juin 1688"
+        "fr-FR": "Lettre XXII. Le Ministre de la Maison du Roi à Bossuet. À Marly, 14 juin 1688",
+        "pt-BR": "Carta XXII. O ministro da Casa do Rei a Bossuet. Em Marly, 14 de junho de 1688"
       }
     },
     {
       "id": "l023",
       "title": {
-        "fr-FR": "Lettre XXIII. L’abbé de Fénelon à Bossuet. À Versailles, ce 3 mars 1692"
+        "fr-FR": "Lettre XXIII. L’abbé de Fénelon à Bossuet. À Versailles, ce 3 mars 1692",
+        "pt-BR": "Carta XXIII. O abade de Fénelon a Bossuet. Em Versalhes, 3 de março de 1692"
       }
     },
     {
       "id": "l024",
       "title": {
-        "fr-FR": "Lettre XXIV. L’abbé de Fénelon à Bossuet. À Versailles, ce 23 mars 1692"
+        "fr-FR": "Lettre XXIV. L’abbé de Fénelon à Bossuet. À Versailles, ce 23 mars 1692",
+        "pt-BR": "Carta XXIV. O abade de Fénelon a Bossuet. Em Versalhes, 23 de março de 1692"
       }
     },
     {
       "id": "l025",
       "title": {
-        "fr-FR": "Lettre XXV. L’abbé de Fénelon à Bossuet. À Versailles, ce 25 avril 1692"
+        "fr-FR": "Lettre XXV. L’abbé de Fénelon à Bossuet. À Versailles, ce 25 avril 1692",
+        "pt-BR": "Carta XXV. O abade de Fénelon a Bossuet. Em Versalhes, 25 de abril de 1692"
       }
     },
     {
       "id": "l026",
       "title": {
-        "fr-FR": "Lettre XXVI. L’abbé de Fénelon à Bossuet. À Versailles, ce 4 mai 1692"
+        "fr-FR": "Lettre XXVI. L’abbé de Fénelon à Bossuet. À Versailles, ce 4 mai 1692",
+        "pt-BR": "Carta XXVI. O abade de Fénelon a Bossuet. Em Versalhes, 4 de maio de 1692"
       }
     },
     {
       "id": "l027",
       "title": {
-        "fr-FR": "Lettre XXVII. L’abbé de Fénelon, à Bossuet. À Versailles, ce 16 décembre 1694"
+        "fr-FR": "Lettre XXVII. L’abbé de Fénelon, à Bossuet. À Versailles, ce 16 décembre 1694",
+        "pt-BR": "Carta XXVII. O abade de Fénelon a Bossuet. Em Versalhes, 16 de dezembro de 1694"
       }
     },
     {
       "id": "l028",
       "title": {
-        "fr-FR": "Lettre XXVIII. M. Gerbais, Docteur de Sorbonne, à Bossuet. À Paris, ce 18 mars 1691"
+        "fr-FR": "Lettre XXVIII. M. Gerbais, Docteur de Sorbonne, à Bossuet. À Paris, ce 18 mars 1691",
+        "pt-BR": "Carta XXVIII. O sr. Gerbais, doutor da Sorbonne, a Bossuet. Em Paris, 18 de março de 1691"
       }
     },
     {
       "id": "l029",
       "title": {
-        "fr-FR": "Lettre XXIX. M. Pirot, Docteur de Sorbonne, à Bossuet. En Sorbonne, ce 13 mars 1692"
+        "fr-FR": "Lettre XXIX. M. Pirot, Docteur de Sorbonne, à Bossuet. En Sorbonne, ce 13 mars 1692",
+        "pt-BR": "Carta XXIX. O sr. Pirot, doutor da Sorbonne, a Bossuet. Na Sorbonne, 13 de março de 1692"
       }
     },
     {
       "id": "l030",
       "title": {
-        "fr-FR": "Lettre XXX. M. Pirot, Docteur de Sorbonne, à Bossuet. En Sorbonne, ce 21 mars 1692"
+        "fr-FR": "Lettre XXX. M. Pirot, Docteur de Sorbonne, à Bossuet. En Sorbonne, ce 21 mars 1692",
+        "pt-BR": "Carta XXX. O sr. Pirot, doutor da Sorbonne, a Bossuet. Na Sorbonne, 21 de março de 1692"
       }
     },
     {
       "id": "l031",
       "title": {
-        "fr-FR": "Lettre XXXI. M. Gerbais, Docteur de Sorbonne, à Bossuet. À Paris, ce 12 avril 1692"
+        "fr-FR": "Lettre XXXI. M. Gerbais, Docteur de Sorbonne, à Bossuet. À Paris, ce 12 avril 1692",
+        "pt-BR": "Carta XXXI. O sr. Gerbais, doutor da Sorbonne, a Bossuet. Em Paris, 12 de abril de 1692"
       }
     },
     {
       "id": "l032",
       "title": {
-        "fr-FR": "Lettre XXXII. M. Dupin à Bossuet. À Paria, ce 12 avril 1692"
+        "fr-FR": "Lettre XXXII. M. Dupin à Bossuet. À Paria, ce 12 avril 1692",
+        "pt-BR": "Carta XXXII. O sr. Dupin a Bossuet. Em Paris, 12 de abril de 1692"
       }
     },
     {
       "id": "l033",
       "title": {
-        "fr-FR": "Lettre XXXIII. M. Arnauld, Docteur de Sorbonne, à Bossuet. Juillet 1693"
+        "fr-FR": "Lettre XXXIII. M. Arnauld, Docteur de Sorbonne, à Bossuet. Juillet 1693",
+        "pt-BR": "Carta XXXIII. O sr. Arnauld, doutor da Sorbonne, a Bossuet. Julho de 1693"
       }
     },
     {
       "id": "l034",
       "title": {
-        "fr-FR": "Lettre XXXIV. M. Pirot, Docteur de Sorbonne, à Bossuet. En Sorbonne, ce 9 septembre 1693"
+        "fr-FR": "Lettre XXXIV. M. Pirot, Docteur de Sorbonne, à Bossuet. En Sorbonne, ce 9 septembre 1693",
+        "pt-BR": "Carta XXXIV. O sr. Pirot, doutor da Sorbonne, a Bossuet. Na Sorbonne, 9 de setembro de 1693"
       }
     },
     {
       "id": "l035",
       "title": {
-        "fr-FR": "Lettre XXXV. M. Pirot, Docteur de Sorbonne, à Bossuet. En Sorbonne, ce 21 juillet 1700"
+        "fr-FR": "Lettre XXXV. M. Pirot, Docteur de Sorbonne, à Bossuet. En Sorbonne, ce 21 juillet 1700",
+        "pt-BR": "Carta XXXV. O sr. Pirot, doutor da Sorbonne, a Bossuet. Na Sorbonne, 21 de julho de 1700"
       }
     },
     {
       "id": "l036",
       "title": {
-        "fr-FR": "Lettre XXXVI. Le P. De la Rue, Jésuite, à Bossuet. À Nimes, ce 17 janvier 1701"
+        "fr-FR": "Lettre XXXVI. Le P. De la Rue, Jésuite, à Bossuet. À Nimes, ce 17 janvier 1701",
+        "pt-BR": "Carta XXXVI. O P. De la Rue, jesuíta, a Bossuet. Em Nîmes, 17 de janeiro de 1701"
       }
     },
     {
       "id": "l037",
       "title": {
-        "fr-FR": "Lettre XXXVII. M. Vuitasse, Professeur de Sorbonne, à Bossuet. En Sorbonne, ce 6 avril 1701"
+        "fr-FR": "Lettre XXXVII. M. Vuitasse, Professeur de Sorbonne, à Bossuet. En Sorbonne, ce 6 avril 1701",
+        "pt-BR": "Carta XXXVII. O sr. Vuitasse, professor da Sorbonne, a Bossuet. Na Sorbonne, 6 de abril de 1701"
       }
     },
     {
       "id": "l038",
       "title": {
-        "fr-FR": "Lettre XXXVIII. M Capperonnier, Licencié en Théologie, à Bossuet. Paris, 1702"
+        "fr-FR": "Lettre XXXVIII. M Capperonnier, Licencié en Théologie, à Bossuet. Paris, 1702",
+        "pt-BR": "Carta XXXVIII. O sr. Capperonnier, licenciado em Teologia, a Bossuet. Paris, 1702"
       }
     },
     {
       "id": "l039",
       "title": {
-        "fr-FR": "Lettre XXXIX. M. Capperonnier, Licencié en Théologie, à Bossuet. 1703"
+        "fr-FR": "Lettre XXXIX. M. Capperonnier, Licencié en Théologie, à Bossuet. 1703",
+        "pt-BR": "Carta XXXIX. O sr. Capperonnier, licenciado em Teologia, a Bossuet. 1703"
       }
     },
     {
       "id": "l040",
       "title": {
-        "fr-FR": "Lettre XL. M. l’évêque d’Arras, à Bossuet. À Douai, ce 25 juillet 1702"
+        "fr-FR": "Lettre XL. M. l’évêque d’Arras, à Bossuet. À Douai, ce 25 juillet 1702",
+        "pt-BR": "Carta XL. O sr. bispo de Arras a Bossuet. Em Douai, 25 de julho de 1702"
       }
     },
     {
       "id": "l041",
       "title": {
-        "fr-FR": "Lettre XLI. M. Monnier de Richardin, Recteur de l’Université de Douai, à Bossuet. À Douai, ce 28 juillet 1702"
+        "fr-FR": "Lettre XLI. M. Monnier de Richardin, Recteur de l’Université de Douai, à Bossuet. À Douai, ce 28 juillet 1702",
+        "pt-BR": "Carta XLI. O sr. Monnier de Richardin, reitor da Universidade de Douai, a Bossuet. Em Douai, 28 de julho de 1702"
       }
     },
     {
       "id": "l042",
       "title": {
-        "fr-FR": "XLII. Mémoire pour l’Université de Douai"
+        "fr-FR": "XLII. Mémoire pour l’Université de Douai",
+        "pt-BR": "XLII. Memorial para a Universidade de Douai"
       }
     },
     {
       "id": "l043",
       "title": {
-        "fr-FR": "Les Facultés. — Celle de Théologie"
+        "fr-FR": "Les Facultés. — Celle de Théologie",
+        "pt-BR": "As Faculdades. — A de Teologia"
       }
     },
     {
       "id": "l044",
       "title": {
-        "fr-FR": "Les Facultés des Droits"
+        "fr-FR": "Les Facultés des Droits",
+        "pt-BR": "As Faculdades de Direito"
       }
     },
     {
       "id": "l045",
       "title": {
-        "fr-FR": "Lettre XLIII. M. de Fleury, Évêque de Fréjus, à Bossuet. À Fréjus, ce 30 mai 1703"
+        "fr-FR": "Lettre XLIII. M. de Fleury, Évêque de Fréjus, à Bossuet. À Fréjus, ce 30 mai 1703",
+        "pt-BR": "Carta XLIII. O sr. de Fleury, bispo de Fréjus, a Bossuet. Em Fréjus, 30 de maio de 1703"
       }
     },
     {
       "id": "l046",
       "title": {
-        "fr-FR": "Lettre XLIV. M. de Bissy, Évêque de Toul, à Bossuet. À Toul, ce 2 novembre 1703"
+        "fr-FR": "Lettre XLIV. M. de Bissy, Évêque de Toul, à Bossuet. À Toul, ce 2 novembre 1703",
+        "pt-BR": "Carta XLIV. O sr. de Bissy, bispo de Toul, a Bossuet. Em Toul, 2 de novembro de 1703"
       }
     },
     {
       "id": "l047",
       "title": {
-        "fr-FR": "Lettre XLV. M. Pussyran"
+        "fr-FR": "Lettre XLV. M. Pussyran",
+        "pt-BR": "Carta XLV. O sr. Pussyran"
       }
     }
   ]
