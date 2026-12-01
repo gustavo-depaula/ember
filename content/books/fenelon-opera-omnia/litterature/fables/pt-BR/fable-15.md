@@ -1,0 +1,5 @@
+# 15. O Lobo e o jovem Carneiro
+
+Uns carneiros estavam em segurança no seu redil; os cães dormiam; e o pastor, à sombra de um grande olmo, tocava flauta com outros pastores vizinhos. Um lobo faminto veio, pelas frestas da cerca, examinar o estado do rebanho. Um jovem carneiro sem experiência, que nunca tinha visto nada, entrou em conversa com ele: Que vens buscar aqui? disse ao glutão. A erva tenra e florida, respondeu-lhe o lobo. Sabes que nada é mais doce do que pastar num verde prado esmaltado de flores, para aplacar a fome, e ir matar a sede num regato límpido: encontrei aqui uma coisa e outra: que mais é preciso? Amo a filosofia que ensina a contentar-se com pouco. Será então verdade, replicou o jovem carneiro, que não comes a carne dos animais, e que um pouco de erva te basta? Se é assim, vivamos como irmãos, e pastemos juntos. Imediatamente o carneiro sai do redil para o prado, onde o sóbrio filósofo o despedaçou e o engoliu.
+
+Desconfiai das belas palavras das pessoas que se gabam de ser virtuosas. Julgai-as pelas suas ações, e não pelos seus discursos.

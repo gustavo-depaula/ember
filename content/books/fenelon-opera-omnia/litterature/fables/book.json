@@ -18,13 +18,19 @@
   },
   "composed": "1690–1696",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/fables",
   "editions": {
     "fr-FR": {
       "editor": "Firmin Didot frères, Paris",
       "year": 1841
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,217 +47,253 @@
     {
       "id": "fable-01",
       "title": {
-        "fr-FR": "1. Histoire d’une vieille Reine et d’une jeune Paysanne"
+        "fr-FR": "1. Histoire d’une vieille Reine et d’une jeune Paysanne",
+        "pt-BR": "1. História de uma velha Rainha e de uma jovem Camponesa"
       }
     },
     {
       "id": "fable-02",
       "title": {
-        "fr-FR": "2. Histoire de la reine Gisèle et de la fée Corysante"
+        "fr-FR": "2. Histoire de la reine Gisèle et de la fée Corysante",
+        "pt-BR": "2. História da rainha Gisela e da fada Corysante"
       }
     },
     {
       "id": "fable-03",
       "title": {
-        "fr-FR": "3. Histoire d’une jeune princesse"
+        "fr-FR": "3. Histoire d’une jeune princesse",
+        "pt-BR": "3. História de uma jovem princesa"
       }
     },
     {
       "id": "fable-04",
       "title": {
-        "fr-FR": "4. Histoire de Florise"
+        "fr-FR": "4. Histoire de Florise",
+        "pt-BR": "4. História de Florise"
       }
     },
     {
       "id": "fable-05",
       "title": {
-        "fr-FR": "5. Histoire du roi Alfaroute et de Clariphile"
+        "fr-FR": "5. Histoire du roi Alfaroute et de Clariphile",
+        "pt-BR": "5. História do rei Alfaroute e de Clariphile"
       }
     },
     {
       "id": "fable-06",
       "title": {
-        "fr-FR": "6. Histoire de Rosimond et de Braminte"
+        "fr-FR": "6. Histoire de Rosimond et de Braminte",
+        "pt-BR": "6. História de Rosimond e de Braminte"
       }
     },
     {
       "id": "fable-07",
       "title": {
-        "fr-FR": "7. L’Anneau de Gygès"
+        "fr-FR": "7. L’Anneau de Gygès",
+        "pt-BR": "7. O Anel de Giges"
       }
     },
     {
       "id": "fable-08",
       "title": {
-        "fr-FR": "8. Voyage dans l’île des Plaisirs"
+        "fr-FR": "8. Voyage dans l’île des Plaisirs",
+        "pt-BR": "8. Viagem à ilha dos Prazeres"
       }
     },
     {
       "id": "fable-09",
       "title": {
-        "fr-FR": "9. La patience et l’éducation corrigent bien des défauts"
+        "fr-FR": "9. La patience et l’éducation corrigent bien des défauts",
+        "pt-BR": "9. A paciência e a educação corrigem muitos defeitos"
       }
     },
     {
       "id": "fable-10",
       "title": {
-        "fr-FR": "10. Le Hibou"
+        "fr-FR": "10. Le Hibou",
+        "pt-BR": "10. O Mocho"
       }
     },
     {
       "id": "fable-11",
       "title": {
-        "fr-FR": "11. L’Abeille et la Mouche"
+        "fr-FR": "11. L’Abeille et la Mouche",
+        "pt-BR": "11. A Abelha e a Mosca"
       }
     },
     {
       "id": "fable-12",
       "title": {
-        "fr-FR": "12. Le Renard puni de sa curiosité"
+        "fr-FR": "12. Le Renard puni de sa curiosité",
+        "pt-BR": "12. A Raposa castigada por sua curiosidade"
       }
     },
     {
       "id": "fable-13",
       "title": {
-        "fr-FR": "13. Les deux Renards"
+        "fr-FR": "13. Les deux Renards",
+        "pt-BR": "13. As duas Raposas"
       }
     },
     {
       "id": "fable-14",
       "title": {
-        "fr-FR": "14. Le Dragon et les Renards"
+        "fr-FR": "14. Le Dragon et les Renards",
+        "pt-BR": "14. O Dragão e as Raposas"
       }
     },
     {
       "id": "fable-15",
       "title": {
-        "fr-FR": "15. Le Loup et le jeune Mouton"
+        "fr-FR": "15. Le Loup et le jeune Mouton",
+        "pt-BR": "15. O Lobo e o jovem Carneiro"
       }
     },
     {
       "id": "fable-16",
       "title": {
-        "fr-FR": "16. Le Chat et les Lapins"
+        "fr-FR": "16. Le Chat et les Lapins",
+        "pt-BR": "16. O Gato e os Coelhos"
       }
     },
     {
       "id": "fable-17",
       "title": {
-        "fr-FR": "17. Le Lièvre qui fait le brave"
+        "fr-FR": "17. Le Lièvre qui fait le brave",
+        "pt-BR": "17. A Lebre que se faz de valente"
       }
     },
     {
       "id": "fable-18",
       "title": {
-        "fr-FR": "18. Le Singe"
+        "fr-FR": "18. Le Singe",
+        "pt-BR": "18. O Macaco"
       }
     },
     {
       "id": "fable-19",
       "title": {
-        "fr-FR": "19. Les deux Souris"
+        "fr-FR": "19. Les deux Souris",
+        "pt-BR": "19. Os dois Ratinhos"
       }
     },
     {
       "id": "fable-20",
       "title": {
-        "fr-FR": "20. Le Pigeon puni de son inquiétude"
+        "fr-FR": "20. Le Pigeon puni de son inquiétude",
+        "pt-BR": "20. O Pombo castigado por sua inquietação"
       }
     },
     {
       "id": "fable-21",
       "title": {
-        "fr-FR": "21. Le jeune Bacchus et le Faune"
+        "fr-FR": "21. Le jeune Bacchus et le Faune",
+        "pt-BR": "21. O jovem Baco e o Fauno"
       }
     },
     {
       "id": "fable-22",
       "title": {
-        "fr-FR": "22. Le Nourrisson des Muses favorisé du soleil"
+        "fr-FR": "22. Le Nourrisson des Muses favorisé du soleil",
+        "pt-BR": "22. O Pupilo das Musas favorecido pelo sol"
       }
     },
     {
       "id": "fable-23",
       "title": {
-        "fr-FR": "23. Aristée et Virgile"
+        "fr-FR": "23. Aristée et Virgile",
+        "pt-BR": "23. Aristeu e Virgílio"
       }
     },
     {
       "id": "fable-24",
       "title": {
-        "fr-FR": "24. Le Rossignol et la Fauvette"
+        "fr-FR": "24. Le Rossignol et la Fauvette",
+        "pt-BR": "24. O Rouxinol e a Toutinegra"
       }
     },
     {
       "id": "fable-25",
       "title": {
-        "fr-FR": "25. Le départ de Lycon"
+        "fr-FR": "25. Le départ de Lycon",
+        "pt-BR": "25. A partida de Lícon"
       }
     },
     {
       "id": "fable-26",
       "title": {
-        "fr-FR": "26. Chasse de Diane"
+        "fr-FR": "26. Chasse de Diane",
+        "pt-BR": "26. Caçada de Diana"
       }
     },
     {
       "id": "fable-27",
       "title": {
-        "fr-FR": "27. Les Abeilles et les Vers à Soie"
+        "fr-FR": "27. Les Abeilles et les Vers à Soie",
+        "pt-BR": "27. As Abelhas e os Bichos-da-Seda"
       }
     },
     {
       "id": "fable-28",
       "title": {
-        "fr-FR": "28. L’Assemblée des animaux pour choisir un roi"
+        "fr-FR": "28. L’Assemblée des animaux pour choisir un roi",
+        "pt-BR": "28. A Assembleia dos animais para escolher um rei"
       }
     },
     {
       "id": "fable-29",
       "title": {
-        "fr-FR": "29. Les deux Lionceaux"
+        "fr-FR": "29. Les deux Lionceaux",
+        "pt-BR": "29. Os dois Leõezinhos"
       }
     },
     {
       "id": "fable-30",
       "title": {
-        "fr-FR": "30. Les Abeilles"
+        "fr-FR": "30. Les Abeilles",
+        "pt-BR": "30. As Abelhas"
       }
     },
     {
       "id": "fable-31",
       "title": {
-        "fr-FR": "31. Le Nil et le Gange"
+        "fr-FR": "31. Le Nil et le Gange",
+        "pt-BR": "31. O Nilo e o Ganges"
       }
     },
     {
       "id": "fable-32",
       "title": {
-        "fr-FR": "32. Prière indiscrète de Nélée, petit-fils de Nestor"
+        "fr-FR": "32. Prière indiscrète de Nélée, petit-fils de Nestor",
+        "pt-BR": "32. Oração indiscreta de Neleu, neto de Nestor"
       }
     },
     {
       "id": "fable-33",
       "title": {
-        "fr-FR": "33. Histoire d’Alibée, Persan"
+        "fr-FR": "33. Histoire d’Alibée, Persan",
+        "pt-BR": "33. História de Alibée, persa"
       }
     },
     {
       "id": "fable-34",
       "title": {
-        "fr-FR": "34. Le berger Cléobule et la nymphe Phidile"
+        "fr-FR": "34. Le berger Cléobule et la nymphe Phidile",
+        "pt-BR": "34. O pastor Cleóbulo e a ninfa Fídile"
       }
     },
     {
       "id": "fable-35",
       "title": {
-        "fr-FR": "35. Les Aventures de Mélésichthon"
+        "fr-FR": "35. Les Aventures de Mélésichthon",
+        "pt-BR": "35. As Aventuras de Melesícton"
       }
     },
     {
       "id": "fable-36",
       "title": {
-        "fr-FR": "36. Les Aventures d’Aristonoüs"
+        "fr-FR": "36. Les Aventures d’Aristonoüs",
+        "pt-BR": "36. As Aventuras de Aristônoo"
       }
     }
   ]

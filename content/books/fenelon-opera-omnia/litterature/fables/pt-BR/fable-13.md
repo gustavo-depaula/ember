@@ -1,0 +1,5 @@
+# 13. As duas Raposas
+
+Duas raposas entraram de noite, de surpresa, num galinheiro; estrangularam o galo, as galinhas e os frangos: depois dessa carnificina, saciaram a fome. Uma, que era jovem e ardente, queria devorar tudo; a outra, que era velha e avarenta, queria guardar algumas provisões para o futuro. A velha dizia: Minha filha, a experiência tornou-me sábia; vi muitas coisas desde que estou no mundo. Não comamos todo o nosso bem num só dia. Fizemos fortuna; é um tesouro que encontramos, é preciso poupá-lo. A jovem respondeu: Quero comer tudo enquanto estou aqui, e fartar-me para oito dias; pois, quanto a voltar aqui, qual nada! amanhã não será bom estar por aqui; o dono, para vingar a morte das suas galinhas, nos mataria a pauladas. Depois dessa conversa, cada uma toma o seu partido. A jovem come tanto que rebenta, e mal consegue ir morrer na sua toca. A velha, que se julga muito mais sábia por moderar os seus apetites e viver com economia, quer no dia seguinte voltar à sua presa, e é morta a pauladas pelo dono.
+
+Assim cada idade tem os seus defeitos: os jovens são impetuosos e insaciáveis nos seus prazeres; os velhos são incorrigíveis na sua avareza.
