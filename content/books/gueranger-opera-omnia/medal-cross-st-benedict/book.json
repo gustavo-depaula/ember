@@ -18,13 +18,19 @@
   },
   "composed": "1862",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "gueranger/medaille-saint-benoit",
   "editions": {
     "en-US": {
       "translator": "A Benedictine monk (London: Burns and Oates)",
       "year": 1880
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,109 +47,127 @@
     {
       "id": "introduction",
       "title": {
-        "en-US": "Introduction"
+        "en-US": "Introduction",
+        "pt-BR": "Introdução"
       }
     },
     {
       "id": "author-preface",
       "title": {
-        "en-US": "Author’s preface"
+        "en-US": "Author’s preface",
+        "pt-BR": "Prefácio do autor"
       }
     },
     {
       "id": "01",
       "title": {
-        "en-US": "Chapter I. On the figure of the cross represented on the medal"
+        "en-US": "Chapter I. On the figure of the cross represented on the medal",
+        "pt-BR": "Capítulo I. Da figura da cruz representada na medalha"
       }
     },
     {
       "id": "02",
       "title": {
-        "en-US": "Chapter II. Of the effigy of St. Benedict represented on the medal"
+        "en-US": "Chapter II. Of the effigy of St. Benedict represented on the medal",
+        "pt-BR": "Capítulo II. Da efígie de São Bento representada na medalha"
       }
     },
     {
       "id": "03",
       "title": {
-        "en-US": "Chapter III. Of the letters which are inscribed on the medal"
+        "en-US": "Chapter III. Of the letters which are inscribed on the medal",
+        "pt-BR": "Capítulo III. Das letras inscritas na medalha"
       }
     },
     {
       "id": "04",
       "title": {
-        "en-US": "Chapter IV. Origin of the medal of St. Benedict"
+        "en-US": "Chapter IV. Origin of the medal of St. Benedict",
+        "pt-BR": "Capítulo IV. Origem da medalha de São Bento"
       }
     },
     {
       "id": "05",
       "title": {
-        "en-US": "Chapter V. Of the use to be made of the medal of St. Benedict"
+        "en-US": "Chapter V. Of the use to be made of the medal of St. Benedict",
+        "pt-BR": "Capítulo V. Do uso que se deve fazer da medalha de São Bento"
       }
     },
     {
       "id": "06",
       "title": {
-        "en-US": "Chapter VI. The miraculous effects of the medal of St. Benedict in the seventeenth century"
+        "en-US": "Chapter VI. The miraculous effects of the medal of St. Benedict in the seventeenth century",
+        "pt-BR": "Capítulo VI. Os efeitos miraculosos da medalha de São Bento no século XVII"
       }
     },
     {
       "id": "07",
       "title": {
-        "en-US": "Chapter VII. The effects of the medal of St. Benedict in the nineteenth century"
+        "en-US": "Chapter VII. The effects of the medal of St. Benedict in the nineteenth century",
+        "pt-BR": "Capítulo VII. Os efeitos da medalha de São Bento no século XIX"
       }
     },
     {
       "id": "08",
       "title": {
-        "en-US": "Chapter VIII. On the spiritual favours obtained by the use of the medal"
+        "en-US": "Chapter VIII. On the spiritual favours obtained by the use of the medal",
+        "pt-BR": "Capítulo VIII. Dos favores espirituais obtidos pelo uso da medalha"
       }
     },
     {
       "id": "09",
       "title": {
-        "en-US": "Chapter IX. Protection against the snares of the devil"
+        "en-US": "Chapter IX. Protection against the snares of the devil",
+        "pt-BR": "Capítulo IX. Proteção contra as ciladas do demônio"
       }
     },
     {
       "id": "10",
       "title": {
-        "en-US": "Chapter X. The medal a preservation in danger"
+        "en-US": "Chapter X. The medal a preservation in danger",
+        "pt-BR": "Capítulo X. A medalha, preservação no perigo"
       }
     },
     {
       "id": "11",
       "title": {
-        "en-US": "Chapter XI. Approbation of St. Benedict’s medal by the Holy See"
+        "en-US": "Chapter XI. Approbation of St. Benedict’s medal by the Holy See",
+        "pt-BR": "Capítulo XI. Aprovação da medalha de São Bento pela Santa Sé"
       }
     },
     {
       "id": "12",
       "title": {
-        "en-US": "Chapter XII. Consequences of the brief of Benedict XIV in regard to the medal of St. Benedict"
+        "en-US": "Chapter XII. Consequences of the brief of Benedict XIV in regard to the medal of St. Benedict",
+        "pt-BR": "Capítulo XII. Consequências do breve de Bento XIV quanto à medalha de São Bento"
       }
     },
     {
       "id": "13",
       "title": {
-        "en-US": "Chapter XIII. List of the indulgences attached to the medal of St. Benedict by the brief of Benedict XIV"
+        "en-US": "Chapter XIII. List of the indulgences attached to the medal of St. Benedict by the brief of Benedict XIV",
+        "pt-BR": "Capítulo XIII. Lista das indulgências concedidas à medalha de São Bento pelo breve de Bento XIV"
       }
     },
     {
       "id": "14",
       "title": {
-        "en-US": "Chapter XIV. Rite to be used in blessing the medal of St. Benedict"
+        "en-US": "Chapter XIV. Rite to be used in blessing the medal of St. Benedict",
+        "pt-BR": "Capítulo XIV. Rito a ser usado na bênção da medalha de São Bento"
       }
     },
     {
       "id": "15",
       "title": {
-        "en-US": "Chapter XV. On devotion to St. Benedict"
+        "en-US": "Chapter XV. On devotion to St. Benedict",
+        "pt-BR": "Capítulo XV. Da devoção a São Bento"
       }
     },
     {
       "id": "appendix",
       "title": {
-        "en-US": "Appendix"
+        "en-US": "Appendix",
+        "pt-BR": "Apêndice"
       }
     }
   ]
