@@ -15,13 +15,19 @@
   },
   "composed": "1818-1865",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "newman/verses-on-various-occasions",
   "editions": {
     "en-US": {
       "editor": "John Henry Newman (Longmans, new impression of 1903; Newman Reader)",
       "year": 1867
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,1069 +44,1247 @@
     {
       "id": "dedication",
       "title": {
-        "en-US": "Dedication"
+        "en-US": "Dedication",
+        "pt-BR": "Dedicatória"
       }
     },
     {
       "id": "verse-001",
       "title": {
-        "en-US": "1. Solitude"
+        "en-US": "1. Solitude",
+        "pt-BR": "1. Solidão"
       }
     },
     {
       "id": "verse-002",
       "title": {
-        "en-US": "2. My Birthday"
+        "en-US": "2. My Birthday",
+        "pt-BR": "2. Meu aniversário"
       }
     },
     {
       "id": "verse-003",
       "title": {
-        "en-US": "3. Paraphrase of Isaiah, ch. lxiv"
+        "en-US": "3. Paraphrase of Isaiah, ch. lxiv",
+        "pt-BR": "3. Paráfrase de Isaías, cap. 64"
       }
     },
     {
       "id": "verse-004",
       "title": {
-        "en-US": "4. To F. W. N. on his Birthday"
+        "en-US": "4. To F. W. N. on his Birthday",
+        "pt-BR": "4. A F. W. N. em seu aniversário"
       }
     },
     {
       "id": "verse-005",
       "title": {
-        "en-US": "5. Nature and Art"
+        "en-US": "5. Nature and Art",
+        "pt-BR": "5. Natureza e Arte"
       }
     },
     {
       "id": "verse-006",
       "title": {
-        "en-US": "6. Introduction to an Album"
+        "en-US": "6. Introduction to an Album",
+        "pt-BR": "6. Introdução a um álbum"
       }
     },
     {
       "id": "verse-007",
       "title": {
-        "en-US": "7. Snapdragon"
+        "en-US": "7. Snapdragon",
+        "pt-BR": "7. Boca-de-leão"
       }
     },
     {
       "id": "verse-008",
       "title": {
-        "en-US": "8. The Trance of Time"
+        "en-US": "8. The Trance of Time",
+        "pt-BR": "8. O transe do tempo"
       }
     },
     {
       "id": "verse-009",
       "title": {
-        "en-US": "9. Consolations in Bereavement"
+        "en-US": "9. Consolations in Bereavement",
+        "pt-BR": "9. Consolações no luto"
       }
     },
     {
       "id": "verse-010",
       "title": {
-        "en-US": "10. A Picture"
+        "en-US": "10. A Picture",
+        "pt-BR": "10. Um retrato"
       }
     },
     {
       "id": "verse-011",
       "title": {
-        "en-US": "11. My Lady Nature and her Daughters"
+        "en-US": "11. My Lady Nature and her Daughters",
+        "pt-BR": "11. Minha Senhora Natureza e suas filhas"
       }
     },
     {
       "id": "verse-012",
       "title": {
-        "en-US": "12. Opusculum"
+        "en-US": "12. Opusculum",
+        "pt-BR": "12. Opusculum"
       }
     },
     {
       "id": "verse-013",
       "title": {
-        "en-US": "13. A Voice from afar"
+        "en-US": "13. A Voice from afar",
+        "pt-BR": "13. Uma voz de longe"
       }
     },
     {
       "id": "verse-014",
       "title": {
-        "en-US": "14. The Hidden Ones"
+        "en-US": "14. The Hidden Ones",
+        "pt-BR": "14. Os ocultos"
       }
     },
     {
       "id": "verse-015",
       "title": {
-        "en-US": "15. A Thanksgiving"
+        "en-US": "15. A Thanksgiving",
+        "pt-BR": "15. Ação de graças"
       }
     },
     {
       "id": "verse-016",
       "title": {
-        "en-US": "16. Monks"
+        "en-US": "16. Monks",
+        "pt-BR": "16. Monges"
       }
     },
     {
       "id": "verse-017",
       "title": {
-        "en-US": "17. Epiphany-Eve"
+        "en-US": "17. Epiphany-Eve",
+        "pt-BR": "17. Véspera da Epifania"
       }
     },
     {
       "id": "verse-018",
       "title": {
-        "en-US": "18. The Winter Flower"
+        "en-US": "18. The Winter Flower",
+        "pt-BR": "18. A flor de inverno"
       }
     },
     {
       "id": "verse-019",
       "title": {
-        "en-US": "19. Kind Remembrances"
+        "en-US": "19. Kind Remembrances",
+        "pt-BR": "19. Lembranças afetuosas"
       }
     },
     {
       "id": "verse-020",
       "title": {
-        "en-US": "20. Seeds in the Air"
+        "en-US": "20. Seeds in the Air",
+        "pt-BR": "20. Sementes no ar"
       }
     },
     {
       "id": "verse-021",
       "title": {
-        "en-US": "21. The Pilgrim"
+        "en-US": "21. The Pilgrim",
+        "pt-BR": "21. O peregrino"
       }
     },
     {
       "id": "verse-022",
       "title": {
-        "en-US": "22. Home"
+        "en-US": "22. Home",
+        "pt-BR": "22. Lar"
       }
     },
     {
       "id": "verse-023",
       "title": {
-        "en-US": "23. The Brand of Cain"
+        "en-US": "23. The Brand of Cain",
+        "pt-BR": "23. A marca de Caim"
       }
     },
     {
       "id": "verse-024",
       "title": {
-        "en-US": "24. Zeal and Love"
+        "en-US": "24. Zeal and Love",
+        "pt-BR": "24. Zelo e amor"
       }
     },
     {
       "id": "verse-025",
       "title": {
-        "en-US": "25. Persecution"
+        "en-US": "25. Persecution",
+        "pt-BR": "25. Perseguição"
       }
     },
     {
       "id": "verse-026",
       "title": {
-        "en-US": "26. Zeal and Purity"
+        "en-US": "26. Zeal and Purity",
+        "pt-BR": "26. Zelo e pureza"
       }
     },
     {
       "id": "verse-027",
       "title": {
-        "en-US": "27. The Gift of Perseverance"
+        "en-US": "27. The Gift of Perseverance",
+        "pt-BR": "27. O dom da perseverança"
       }
     },
     {
       "id": "verse-028",
       "title": {
-        "en-US": "28. The Sign of the Cross"
+        "en-US": "28. The Sign of the Cross",
+        "pt-BR": "28. O sinal da cruz"
       }
     },
     {
       "id": "verse-029",
       "title": {
-        "en-US": "29. Bondage"
+        "en-US": "29. Bondage",
+        "pt-BR": "29. Servidão"
       }
     },
     {
       "id": "verse-030",
       "title": {
-        "en-US": "30. The Scars of Sin"
+        "en-US": "30. The Scars of Sin",
+        "pt-BR": "30. As cicatrizes do pecado"
       }
     },
     {
       "id": "verse-031",
       "title": {
-        "en-US": "31. Angelic Guidance"
+        "en-US": "31. Angelic Guidance",
+        "pt-BR": "31. Guia angélica"
       }
     },
     {
       "id": "verse-032",
       "title": {
-        "en-US": "32. Substance and Shadow"
+        "en-US": "32. Substance and Shadow",
+        "pt-BR": "32. Substância e sombra"
       }
     },
     {
       "id": "verse-033",
       "title": {
-        "en-US": "33. Wanderings"
+        "en-US": "33. Wanderings",
+        "pt-BR": "33. Andanças"
       }
     },
     {
       "id": "verse-034",
       "title": {
-        "en-US": "34. The Saint and the Hero"
+        "en-US": "34. The Saint and the Hero",
+        "pt-BR": "34. O santo e o herói"
       }
     },
     {
       "id": "verse-035",
       "title": {
-        "en-US": "35. Private Judgment"
+        "en-US": "35. Private Judgment",
+        "pt-BR": "35. Juízo particular"
       }
     },
     {
       "id": "verse-036",
       "title": {
-        "en-US": "36. The Watchman"
+        "en-US": "36. The Watchman",
+        "pt-BR": "36. A sentinela"
       }
     },
     {
       "id": "verse-037",
       "title": {
-        "en-US": "37. The Isles of the Sirens"
+        "en-US": "37. The Isles of the Sirens",
+        "pt-BR": "37. As ilhas das Sereias"
       }
     },
     {
       "id": "verse-038",
       "title": {
-        "en-US": "38. Absolution"
+        "en-US": "38. Absolution",
+        "pt-BR": "38. Absolvição"
       }
     },
     {
       "id": "verse-039",
       "title": {
-        "en-US": "39. Memory"
+        "en-US": "39. Memory",
+        "pt-BR": "39. Memória"
       }
     },
     {
       "id": "verse-040",
       "title": {
-        "en-US": "40. The Haven"
+        "en-US": "40. The Haven",
+        "pt-BR": "40. O porto"
       }
     },
     {
       "id": "verse-041",
       "title": {
-        "en-US": "41. A Word in Season"
+        "en-US": "41. A Word in Season",
+        "pt-BR": "41. Uma palavra a tempo"
       }
     },
     {
       "id": "verse-042",
       "title": {
-        "en-US": "42. Fair Words"
+        "en-US": "42. Fair Words",
+        "pt-BR": "42. Belas palavras"
       }
     },
     {
       "id": "verse-043",
       "title": {
-        "en-US": "43. England"
+        "en-US": "43. England",
+        "pt-BR": "43. Inglaterra"
       }
     },
     {
       "id": "verse-044",
       "title": {
-        "en-US": "44. Moses"
+        "en-US": "44. Moses",
+        "pt-BR": "44. Moisés"
       }
     },
     {
       "id": "verse-045",
       "title": {
-        "en-US": "45. The Patient Church"
+        "en-US": "45. The Patient Church",
+        "pt-BR": "45. A Igreja paciente"
       }
     },
     {
       "id": "verse-046",
       "title": {
-        "en-US": "46. Jeremiah"
+        "en-US": "46. Jeremiah",
+        "pt-BR": "46. Jeremias"
       }
     },
     {
       "id": "verse-047",
       "title": {
-        "en-US": "47. Penance"
+        "en-US": "47. Penance",
+        "pt-BR": "47. Penitência"
       }
     },
     {
       "id": "verse-048",
       "title": {
-        "en-US": "48. The Course of Truth"
+        "en-US": "48. The Course of Truth",
+        "pt-BR": "48. O curso da verdade"
       }
     },
     {
       "id": "verse-049",
       "title": {
-        "en-US": "49. Christmas without Christ"
+        "en-US": "49. Christmas without Christ",
+        "pt-BR": "49. Natal sem Cristo"
       }
     },
     {
       "id": "verse-050",
       "title": {
-        "en-US": "50. Sleeplessness"
+        "en-US": "50. Sleeplessness",
+        "pt-BR": "50. Insônia"
       }
     },
     {
       "id": "verse-051",
       "title": {
-        "en-US": "51. Abraham"
+        "en-US": "51. Abraham",
+        "pt-BR": "51. Abraão"
       }
     },
     {
       "id": "verse-052",
       "title": {
-        "en-US": "52. The Greek Fathers"
+        "en-US": "52. The Greek Fathers",
+        "pt-BR": "52. Os Padres gregos"
       }
     },
     {
       "id": "verse-053",
       "title": {
-        "en-US": "53. The Witness"
+        "en-US": "53. The Witness",
+        "pt-BR": "53. A testemunha"
       }
     },
     {
       "id": "verse-054",
       "title": {
-        "en-US": "54. The Death of Moses"
+        "en-US": "54. The Death of Moses",
+        "pt-BR": "54. A morte de Moisés"
       }
     },
     {
       "id": "verse-055",
       "title": {
-        "en-US": "55. Melchizedek"
+        "en-US": "55. Melchizedek",
+        "pt-BR": "55. Melquisedeque"
       }
     },
     {
       "id": "verse-056",
       "title": {
-        "en-US": "56. Corcyra"
+        "en-US": "56. Corcyra",
+        "pt-BR": "56. Corcira"
       }
     },
     {
       "id": "verse-057",
       "title": {
-        "en-US": "57. Transfiguration"
+        "en-US": "57. Transfiguration",
+        "pt-BR": "57. Transfiguração"
       }
     },
     {
       "id": "verse-058",
       "title": {
-        "en-US": "58. Behind the Veil"
+        "en-US": "58. Behind the Veil",
+        "pt-BR": "58. Atrás do véu"
       }
     },
     {
       "id": "verse-059",
       "title": {
-        "en-US": "59. Judgment"
+        "en-US": "59. Judgment",
+        "pt-BR": "59. Juízo"
       }
     },
     {
       "id": "verse-060",
       "title": {
-        "en-US": "60. Sensitiveness"
+        "en-US": "60. Sensitiveness",
+        "pt-BR": "60. Sensibilidade"
       }
     },
     {
       "id": "verse-061",
       "title": {
-        "en-US": "61. David and Jonathan"
+        "en-US": "61. David and Jonathan",
+        "pt-BR": "61. Davi e Jônatas"
       }
     },
     {
       "id": "verse-062",
       "title": {
-        "en-US": "62. Humiliation"
+        "en-US": "62. Humiliation",
+        "pt-BR": "62. Humilhação"
       }
     },
     {
       "id": "verse-063",
       "title": {
-        "en-US": "63. The Call of David"
+        "en-US": "63. The Call of David",
+        "pt-BR": "63. A vocação de Davi"
       }
     },
     {
       "id": "verse-064",
       "title": {
-        "en-US": "64. A Blight"
+        "en-US": "64. A Blight",
+        "pt-BR": "64. Uma praga"
       }
     },
     {
       "id": "verse-065",
       "title": {
-        "en-US": "65. Joseph"
+        "en-US": "65. Joseph",
+        "pt-BR": "65. José"
       }
     },
     {
       "id": "verse-066",
       "title": {
-        "en-US": "66. Superstition"
+        "en-US": "66. Superstition",
+        "pt-BR": "66. Superstição"
       }
     },
     {
       "id": "verse-067",
       "title": {
-        "en-US": "67. Isaac"
+        "en-US": "67. Isaac",
+        "pt-BR": "67. Isaac"
       }
     },
     {
       "id": "verse-068",
       "title": {
-        "en-US": "68. Reverses"
+        "en-US": "68. Reverses",
+        "pt-BR": "68. Reveses"
       }
     },
     {
       "id": "verse-069",
       "title": {
-        "en-US": "69. Hope"
+        "en-US": "69. Hope",
+        "pt-BR": "69. Esperança"
       }
     },
     {
       "id": "verse-070",
       "title": {
-        "en-US": "70. St. Paul at Melita"
+        "en-US": "70. St. Paul at Melita",
+        "pt-BR": "70. São Paulo em Melita"
       }
     },
     {
       "id": "verse-071",
       "title": {
-        "en-US": "71. Messina"
+        "en-US": "71. Messina",
+        "pt-BR": "71. Messina"
       }
     },
     {
       "id": "verse-072",
       "title": {
-        "en-US": "72. Warnings"
+        "en-US": "72. Warnings",
+        "pt-BR": "72. Advertências"
       }
     },
     {
       "id": "verse-073",
       "title": {
-        "en-US": "73. Dreams"
+        "en-US": "73. Dreams",
+        "pt-BR": "73. Sonhos"
       }
     },
     {
       "id": "verse-074",
       "title": {
-        "en-US": "74. Temptation"
+        "en-US": "74. Temptation",
+        "pt-BR": "74. Tentação"
       }
     },
     {
       "id": "verse-075",
       "title": {
-        "en-US": "75. Our Future"
+        "en-US": "75. Our Future",
+        "pt-BR": "75. Nosso futuro"
       }
     },
     {
       "id": "verse-076",
       "title": {
-        "en-US": "76. Heathenism"
+        "en-US": "76. Heathenism",
+        "pt-BR": "76. Paganismo"
       }
     },
     {
       "id": "verse-077",
       "title": {
-        "en-US": "77. Taormini"
+        "en-US": "77. Taormini",
+        "pt-BR": "77. Taormina"
       }
     },
     {
       "id": "verse-078",
       "title": {
-        "en-US": "78. Sympathy"
+        "en-US": "78. Sympathy",
+        "pt-BR": "78. Simpatia"
       }
     },
     {
       "id": "verse-079",
       "title": {
-        "en-US": "79. Relics of Saints"
+        "en-US": "79. Relics of Saints",
+        "pt-BR": "79. Relíquias dos santos"
       }
     },
     {
       "id": "verse-080",
       "title": {
-        "en-US": "80. Day-Labourers"
+        "en-US": "80. Day-Labourers",
+        "pt-BR": "80. Diaristas"
       }
     },
     {
       "id": "verse-081",
       "title": {
-        "en-US": "81. Warfare"
+        "en-US": "81. Warfare",
+        "pt-BR": "81. Combate"
       }
     },
     {
       "id": "verse-082",
       "title": {
-        "en-US": "82. Sacrilege"
+        "en-US": "82. Sacrilege",
+        "pt-BR": "82. Sacrilégio"
       }
     },
     {
       "id": "verse-083",
       "title": {
-        "en-US": "83. Liberalism"
+        "en-US": "83. Liberalism",
+        "pt-BR": "83. Liberalismo"
       }
     },
     {
       "id": "verse-084",
       "title": {
-        "en-US": "84. Declension"
+        "en-US": "84. Declension",
+        "pt-BR": "84. Declínio"
       }
     },
     {
       "id": "verse-085",
       "title": {
-        "en-US": "85. The Age to Come"
+        "en-US": "85. The Age to Come",
+        "pt-BR": "85. A era vindoura"
       }
     },
     {
       "id": "verse-086",
       "title": {
-        "en-US": "86. External Religion"
+        "en-US": "86. External Religion",
+        "pt-BR": "86. Religião exterior"
       }
     },
     {
       "id": "verse-087",
       "title": {
-        "en-US": "87. St. Gregory Nazianzen"
+        "en-US": "87. St. Gregory Nazianzen",
+        "pt-BR": "87. São Gregório Nazianzeno"
       }
     },
     {
       "id": "verse-088",
       "title": {
-        "en-US": "88. The Good Samaritan"
+        "en-US": "88. The Good Samaritan",
+        "pt-BR": "88. O bom samaritano"
       }
     },
     {
       "id": "verse-089",
       "title": {
-        "en-US": "89. Reverence"
+        "en-US": "89. Reverence",
+        "pt-BR": "89. Reverência"
       }
     },
     {
       "id": "verse-090",
       "title": {
-        "en-US": "90. The Pillar of the Cloud"
+        "en-US": "90. The Pillar of the Cloud",
+        "pt-BR": "90. A coluna de nuvem"
       }
     },
     {
       "id": "verse-091",
       "title": {
-        "en-US": "91. Samaria"
+        "en-US": "91. Samaria",
+        "pt-BR": "91. Samaria"
       }
     },
     {
       "id": "verse-092",
       "title": {
-        "en-US": "92. Jonah"
+        "en-US": "92. Jonah",
+        "pt-BR": "92. Jonas"
       }
     },
     {
       "id": "verse-093",
       "title": {
-        "en-US": "93. Faith against Sight"
+        "en-US": "93. Faith against Sight",
+        "pt-BR": "93. A fé contra a vista"
       }
     },
     {
       "id": "verse-094",
       "title": {
-        "en-US": "94. Desolation"
+        "en-US": "94. Desolation",
+        "pt-BR": "94. Desolação"
       }
     },
     {
       "id": "verse-095",
       "title": {
-        "en-US": "95. Zeal and Patience"
+        "en-US": "95. Zeal and Patience",
+        "pt-BR": "95. Zelo e paciência"
       }
     },
     {
       "id": "verse-096",
       "title": {
-        "en-US": "96. The Religion of Cain"
+        "en-US": "96. The Religion of Cain",
+        "pt-BR": "96. A religião de Caim"
       }
     },
     {
       "id": "verse-097",
       "title": {
-        "en-US": "97. St. Paul"
+        "en-US": "97. St. Paul",
+        "pt-BR": "97. São Paulo"
       }
     },
     {
       "id": "verse-098",
       "title": {
-        "en-US": "98. Flowers without Fruit"
+        "en-US": "98. Flowers without Fruit",
+        "pt-BR": "98. Flores sem fruto"
       }
     },
     {
       "id": "verse-099",
       "title": {
-        "en-US": "99. Zeal and Meekness"
+        "en-US": "99. Zeal and Meekness",
+        "pt-BR": "99. Zelo e mansidão"
       }
     },
     {
       "id": "verse-100",
       "title": {
-        "en-US": "100. Vexations"
+        "en-US": "100. Vexations",
+        "pt-BR": "100. Contrariedades"
       }
     },
     {
       "id": "verse-101",
       "title": {
-        "en-US": "101. The Church in Prayer"
+        "en-US": "101. The Church in Prayer",
+        "pt-BR": "101. A Igreja em oração"
       }
     },
     {
       "id": "verse-102",
       "title": {
-        "en-US": "102. The Wrath to Come"
+        "en-US": "102. The Wrath to Come",
+        "pt-BR": "102. A ira vindoura"
       }
     },
     {
       "id": "verse-103",
       "title": {
-        "en-US": "103. Pusillanimity"
+        "en-US": "103. Pusillanimity",
+        "pt-BR": "103. Pusilanimidade"
       }
     },
     {
       "id": "verse-104",
       "title": {
-        "en-US": "104. James and John"
+        "en-US": "104. James and John",
+        "pt-BR": "104. Tiago e João"
       }
     },
     {
       "id": "verse-105",
       "title": {
-        "en-US": "105. Hora Novissima"
+        "en-US": "105. Hora Novissima",
+        "pt-BR": "105. Hora Novissima"
       }
     },
     {
       "id": "verse-106",
       "title": {
-        "en-US": "106. Progress of Unbelief"
+        "en-US": "106. Progress of Unbelief",
+        "pt-BR": "106. Progresso da incredulidade"
       }
     },
     {
       "id": "verse-107",
       "title": {
-        "en-US": "107. Consolation"
+        "en-US": "107. Consolation",
+        "pt-BR": "107. Consolação"
       }
     },
     {
       "id": "verse-108",
       "title": {
-        "en-US": "108. Uzzah and Obed-Edom"
+        "en-US": "108. Uzzah and Obed-Edom",
+        "pt-BR": "108. Uzá e Obed-Edom"
       }
     },
     {
       "id": "verse-109",
       "title": {
-        "en-US": "109. The Gift of Tongues"
+        "en-US": "109. The Gift of Tongues",
+        "pt-BR": "109. O dom das línguas"
       }
     },
     {
       "id": "verse-110",
       "title": {
-        "en-US": "110. The Power of Prayer"
+        "en-US": "110. The Power of Prayer",
+        "pt-BR": "110. O poder da oração"
       }
     },
     {
       "id": "verse-111",
       "title": {
-        "en-US": "111. Semita Justorum"
+        "en-US": "111. Semita Justorum",
+        "pt-BR": "111. Semita Justorum"
       }
     },
     {
       "id": "verse-112",
       "title": {
-        "en-US": "112. The Elements"
+        "en-US": "112. The Elements",
+        "pt-BR": "112. Os elementos"
       }
     },
     {
       "id": "verse-113",
       "title": {
-        "en-US": "113. Apostasy"
+        "en-US": "113. Apostasy",
+        "pt-BR": "113. Apostasia"
       }
     },
     {
       "id": "verse-114",
       "title": {
-        "en-US": "114. Judaism"
+        "en-US": "114. Judaism",
+        "pt-BR": "114. Judaísmo"
       }
     },
     {
       "id": "verse-115",
       "title": {
-        "en-US": "115. Separation of Friends"
+        "en-US": "115. Separation of Friends",
+        "pt-BR": "115. Separação de amigos"
       }
     },
     {
       "id": "verse-116",
       "title": {
-        "en-US": "116. The Priestly Office"
+        "en-US": "116. The Priestly Office",
+        "pt-BR": "116. O ofício sacerdotal"
       }
     },
     {
       "id": "verse-117",
       "title": {
-        "en-US": "117. Morning"
+        "en-US": "117. Morning",
+        "pt-BR": "117. Manhã"
       }
     },
     {
       "id": "verse-118",
       "title": {
-        "en-US": "118. Evening"
+        "en-US": "118. Evening",
+        "pt-BR": "118. Tarde"
       }
     },
     {
       "id": "verse-119",
       "title": {
-        "en-US": "119. A Hermitage"
+        "en-US": "119. A Hermitage",
+        "pt-BR": "119. Um eremitério"
       }
     },
     {
       "id": "verse-120",
       "title": {
-        "en-US": "120. The Married and the Single"
+        "en-US": "120. The Married and the Single",
+        "pt-BR": "120. Os casados e os solteiros"
       }
     },
     {
       "id": "verse-121",
       "title": {
-        "en-US": "121. Intercession of the Saints"
+        "en-US": "121. Intercession of the Saints",
+        "pt-BR": "121. Intercessão dos santos"
       }
     },
     {
       "id": "verse-122",
       "title": {
-        "en-US": "122. Waiting for the Morning"
+        "en-US": "122. Waiting for the Morning",
+        "pt-BR": "122. À espera da manhã"
       }
     },
     {
       "id": "verse-123",
       "title": {
-        "en-US": "123. Hymn for Matins, Sunday"
+        "en-US": "123. Hymn for Matins, Sunday",
+        "pt-BR": "123. Hino para Matinas, domingo"
       }
     },
     {
       "id": "verse-124",
       "title": {
-        "en-US": "124. Hymn for Matins, ditto"
+        "en-US": "124. Hymn for Matins, ditto",
+        "pt-BR": "124. Hino para Matinas, idem"
       }
     },
     {
       "id": "verse-125",
       "title": {
-        "en-US": "125. Hymn for Matins, Monday"
+        "en-US": "125. Hymn for Matins, Monday",
+        "pt-BR": "125. Hino para Matinas, segunda-feira"
       }
     },
     {
       "id": "verse-126",
       "title": {
-        "en-US": "126. Hymn for Matins, Tuesday"
+        "en-US": "126. Hymn for Matins, Tuesday",
+        "pt-BR": "126. Hino para Matinas, terça-feira"
       }
     },
     {
       "id": "verse-127",
       "title": {
-        "en-US": "127. Hymn for Matins, Wednesday"
+        "en-US": "127. Hymn for Matins, Wednesday",
+        "pt-BR": "127. Hino para Matinas, quarta-feira"
       }
     },
     {
       "id": "verse-128",
       "title": {
-        "en-US": "128. Hymn for Matins, Thursday"
+        "en-US": "128. Hymn for Matins, Thursday",
+        "pt-BR": "128. Hino para Matinas, quinta-feira"
       }
     },
     {
       "id": "verse-129",
       "title": {
-        "en-US": "129. Hymn for Matins, Friday"
+        "en-US": "129. Hymn for Matins, Friday",
+        "pt-BR": "129. Hino para Matinas, sexta-feira"
       }
     },
     {
       "id": "verse-130",
       "title": {
-        "en-US": "130. Hymn for Matins, Saturday"
+        "en-US": "130. Hymn for Matins, Saturday",
+        "pt-BR": "130. Hino para Matinas, sábado"
       }
     },
     {
       "id": "verse-131",
       "title": {
-        "en-US": "131. Hymn for Lauds, Sunday"
+        "en-US": "131. Hymn for Lauds, Sunday",
+        "pt-BR": "131. Hino para Laudes, domingo"
       }
     },
     {
       "id": "verse-132",
       "title": {
-        "en-US": "132. Hymn for Lauds, ditto"
+        "en-US": "132. Hymn for Lauds, ditto",
+        "pt-BR": "132. Hino para Laudes, idem"
       }
     },
     {
       "id": "verse-133",
       "title": {
-        "en-US": "133. Hymn for Lauds, Monday"
+        "en-US": "133. Hymn for Lauds, Monday",
+        "pt-BR": "133. Hino para Laudes, segunda-feira"
       }
     },
     {
       "id": "verse-134",
       "title": {
-        "en-US": "134. Hymn for Lauds, Tuesday"
+        "en-US": "134. Hymn for Lauds, Tuesday",
+        "pt-BR": "134. Hino para Laudes, terça-feira"
       }
     },
     {
       "id": "verse-135",
       "title": {
-        "en-US": "135. Hymn for Lauds, Wednesday"
+        "en-US": "135. Hymn for Lauds, Wednesday",
+        "pt-BR": "135. Hino para Laudes, quarta-feira"
       }
     },
     {
       "id": "verse-136",
       "title": {
-        "en-US": "136. Hymn for Lauds, Thursday"
+        "en-US": "136. Hymn for Lauds, Thursday",
+        "pt-BR": "136. Hino para Laudes, quinta-feira"
       }
     },
     {
       "id": "verse-137",
       "title": {
-        "en-US": "137. Hymn for Lauds, Friday"
+        "en-US": "137. Hymn for Lauds, Friday",
+        "pt-BR": "137. Hino para Laudes, sexta-feira"
       }
     },
     {
       "id": "verse-138",
       "title": {
-        "en-US": "138. Hymn for Lauds, Saturday"
+        "en-US": "138. Hymn for Lauds, Saturday",
+        "pt-BR": "138. Hino para Laudes, sábado"
       }
     },
     {
       "id": "verse-139",
       "title": {
-        "en-US": "139. Hymn for Prime"
+        "en-US": "139. Hymn for Prime",
+        "pt-BR": "139. Hino para Prima"
       }
     },
     {
       "id": "verse-140",
       "title": {
-        "en-US": "140. Hymn for Terce"
+        "en-US": "140. Hymn for Terce",
+        "pt-BR": "140. Hino para Terça"
       }
     },
     {
       "id": "verse-141",
       "title": {
-        "en-US": "141. Hymn for Sext"
+        "en-US": "141. Hymn for Sext",
+        "pt-BR": "141. Hino para Sexta"
       }
     },
     {
       "id": "verse-142",
       "title": {
-        "en-US": "142. Hymn for None"
+        "en-US": "142. Hymn for None",
+        "pt-BR": "142. Hino para Noa"
       }
     },
     {
       "id": "verse-143",
       "title": {
-        "en-US": "143. Hymn for Vespers, Sunday"
+        "en-US": "143. Hymn for Vespers, Sunday",
+        "pt-BR": "143. Hino para Vésperas, domingo"
       }
     },
     {
       "id": "verse-144",
       "title": {
-        "en-US": "144. Hymn for Vespers, Monday"
+        "en-US": "144. Hymn for Vespers, Monday",
+        "pt-BR": "144. Hino para Vésperas, segunda-feira"
       }
     },
     {
       "id": "verse-145",
       "title": {
-        "en-US": "145. Hymn for Vespers, Tuesday"
+        "en-US": "145. Hymn for Vespers, Tuesday",
+        "pt-BR": "145. Hino para Vésperas, terça-feira"
       }
     },
     {
       "id": "verse-146",
       "title": {
-        "en-US": "146. Hymn for Vespers, Wednesday"
+        "en-US": "146. Hymn for Vespers, Wednesday",
+        "pt-BR": "146. Hino para Vésperas, quarta-feira"
       }
     },
     {
       "id": "verse-147",
       "title": {
-        "en-US": "147. Hymn for Vespers, Thursday"
+        "en-US": "147. Hymn for Vespers, Thursday",
+        "pt-BR": "147. Hino para Vésperas, quinta-feira"
       }
     },
     {
       "id": "verse-148",
       "title": {
-        "en-US": "148. Hymn for Vespers, Friday"
+        "en-US": "148. Hymn for Vespers, Friday",
+        "pt-BR": "148. Hino para Vésperas, sexta-feira"
       }
     },
     {
       "id": "verse-149",
       "title": {
-        "en-US": "149. Hymn for Vespers, Saturday"
+        "en-US": "149. Hymn for Vespers, Saturday",
+        "pt-BR": "149. Hino para Vésperas, sábado"
       }
     },
     {
       "id": "verse-150",
       "title": {
-        "en-US": "150. Hymn for Compline"
+        "en-US": "150. Hymn for Compline",
+        "pt-BR": "150. Hino para Completas"
       }
     },
     {
       "id": "verse-151",
       "title": {
-        "en-US": "151. Hymn for First Vespers, Advent"
+        "en-US": "151. Hymn for First Vespers, Advent",
+        "pt-BR": "151. Hino para as Primeiras Vésperas, Advento"
       }
     },
     {
       "id": "verse-152",
       "title": {
-        "en-US": "152. Hymn for Matins, ditto"
+        "en-US": "152. Hymn for Matins, ditto",
+        "pt-BR": "152. Hino para Matinas, idem"
       }
     },
     {
       "id": "verse-153",
       "title": {
-        "en-US": "153. Hymn for Lauds, ditto"
+        "en-US": "153. Hymn for Lauds, ditto",
+        "pt-BR": "153. Hino para Laudes, idem"
       }
     },
     {
       "id": "verse-154",
       "title": {
-        "en-US": "154. Hymn for Matins, Transfiguration"
+        "en-US": "154. Hymn for Matins, Transfiguration",
+        "pt-BR": "154. Hino para Matinas, Transfiguração"
       }
     },
     {
       "id": "verse-155",
       "title": {
-        "en-US": "155. Hymn for Lauds, ditto"
+        "en-US": "155. Hymn for Lauds, ditto",
+        "pt-BR": "155. Hino para Laudes, idem"
       }
     },
     {
       "id": "verse-156",
       "title": {
-        "en-US": "156. Hymn for a Martyr"
+        "en-US": "156. Hymn for a Martyr",
+        "pt-BR": "156. Hino para um mártir"
       }
     },
     {
       "id": "verse-157",
       "title": {
-        "en-US": "157. Hymn for a Confessor Bishop"
+        "en-US": "157. Hymn for a Confessor Bishop",
+        "pt-BR": "157. Hino para um bispo confessor"
       }
     },
     {
       "id": "verse-158",
       "title": {
-        "en-US": "158. Ethelwald"
+        "en-US": "158. Ethelwald",
+        "pt-BR": "158. Etelvaldo"
       }
     },
     {
       "id": "verse-159",
       "title": {
-        "en-US": "159. Candlemas"
+        "en-US": "159. Candlemas",
+        "pt-BR": "159. Candelária"
       }
     },
     {
       "id": "verse-160",
       "title": {
-        "en-US": "160. The Pilgrim Queen"
+        "en-US": "160. The Pilgrim Queen",
+        "pt-BR": "160. A Rainha peregrina"
       }
     },
     {
       "id": "verse-161",
       "title": {
-        "en-US": "161. The Month of Mary"
+        "en-US": "161. The Month of Mary",
+        "pt-BR": "161. O mês de Maria"
       }
     },
     {
       "id": "verse-162",
       "title": {
-        "en-US": "162. The Queen of Seasons"
+        "en-US": "162. The Queen of Seasons",
+        "pt-BR": "162. A Rainha das estações"
       }
     },
     {
       "id": "verse-163",
       "title": {
-        "en-US": "163. Valentine to a Little Girl"
+        "en-US": "163. Valentine to a Little Girl",
+        "pt-BR": "163. Cartão de São Valentim para uma menina"
       }
     },
     {
       "id": "verse-164",
       "title": {
-        "en-US": "164. St. Philip Neri in his Mission"
+        "en-US": "164. St. Philip Neri in his Mission",
+        "pt-BR": "164. São Filipe Néri em sua missão"
       }
     },
     {
       "id": "verse-165",
       "title": {
-        "en-US": "165. St. Philip in himself"
+        "en-US": "165. St. Philip in himself",
+        "pt-BR": "165. São Filipe em si mesmo"
       }
     },
     {
       "id": "verse-166",
       "title": {
-        "en-US": "166. St. Philip in his God"
+        "en-US": "166. St. Philip in his God",
+        "pt-BR": "166. São Filipe em seu Deus"
       }
     },
     {
       "id": "verse-167",
       "title": {
-        "en-US": "167. Guardian Angel"
+        "en-US": "167. Guardian Angel",
+        "pt-BR": "167. Anjo da guarda"
       }
     },
     {
       "id": "verse-168",
       "title": {
-        "en-US": "168. The Golden Prison"
+        "en-US": "168. The Golden Prison",
+        "pt-BR": "168. A prisão dourada"
       }
     },
     {
       "id": "verse-169",
       "title": {
-        "en-US": "169. Heathen Greece"
+        "en-US": "169. Heathen Greece",
+        "pt-BR": "169. A Grécia pagã"
       }
     },
     {
       "id": "verse-170",
       "title": {
-        "en-US": "170. A Martyr Convert"
+        "en-US": "170. A Martyr Convert",
+        "pt-BR": "170. Uma mártir convertida"
       }
     },
     {
       "id": "verse-171",
       "title": {
-        "en-US": "171. St. Philip in his School"
+        "en-US": "171. St. Philip in his School",
+        "pt-BR": "171. São Filipe em sua escola"
       }
     },
     {
       "id": "verse-172",
       "title": {
-        "en-US": "172. St. Philip in his Disciples"
+        "en-US": "172. St. Philip in his Disciples",
+        "pt-BR": "172. São Filipe em seus discípulos"
       }
     },
     {
       "id": "verse-173",
       "title": {
-        "en-US": "173. For the Dead"
+        "en-US": "173. For the Dead",
+        "pt-BR": "173. Pelos mortos"
       }
     },
     {
       "id": "verse-174",
       "title": {
-        "en-US": "174. To Edward Caswall"
+        "en-US": "174. To Edward Caswall",
+        "pt-BR": "174. A Edward Caswall"
       }
     },
     {
       "id": "verse-175",
       "title": {
-        "en-US": "175. The Two Worlds"
+        "en-US": "175. The Two Worlds",
+        "pt-BR": "175. Os dois mundos"
       }
     },
     {
       "id": "verse-176",
       "title": {
-        "en-US": "176. St. Michael"
+        "en-US": "176. St. Michael",
+        "pt-BR": "176. São Miguel"
       }
     },
     {
       "id": "verse-177",
       "title": {
-        "en-US": "177. The Dream of Gerontius"
+        "en-US": "177. The Dream of Gerontius",
+        "pt-BR": "177. O Sonho de Gerôncio"
       }
     }
   ]
