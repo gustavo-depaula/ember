@@ -81,6 +81,24 @@
     {
       "type": "rubric",
       "text": {
+        "en-US": "On the crucifix:",
+        "pt-BR": "Na cruz:"
+      }
+    },
+    {
+      "type": "prayer",
+      "inline": {
+        "en-US": "My God, I offer You this Rosary for Your glory, so I can honor your Holy Mother, the Blessed Virgin, so I can share and meditate upon her suffering. I humbly beg you to give me true repentance for all my sins. Give me wisdom and humility, so that I may receive all the indulgences contained in this prayer.",
+        "pt-BR": "Ó Deus e Senhor meu, eu vos ofereço este Terço para a vossa glória, para que sirva para honrar a vossa Santa Mãe, a Virgem Maria, e para que eu possa compartilhar e meditar os seus sofrimentos. Humildemente eu vos peço: concedei-me o arrependimento verdadeiro de meus pecados e dai-me a sabedoria e a humildade necessárias para que eu receba todas as indulgências concedidas por essas orações."
+      }
+    },
+    {
+      "type": "prayer",
+      "ref": "act-of-contrition"
+    },
+    {
+      "type": "rubric",
+      "text": {
         "en-US": "We begin with three Hail Marys in memory of the tears of the Blessed Virgin Mary.",
         "pt-BR": "Começamos com três Ave-Marias em memória das lágrimas da Virgem Maria."
       }
@@ -94,6 +112,13 @@
           "ref": "hail-mary"
         }
       ]
+    },
+    {
+      "type": "prayer",
+      "inline": {
+        "en-US": "Most Merciful Mother, remind us always about the Sorrows of your Son, Jesus.",
+        "pt-BR": "Ó Mãe de Misericórdia, lembrai-nos sempre das dores de vosso Filho, Jesus Cristo."
+      }
     },
     {
       "type": "divider"
@@ -130,6 +155,10 @@
           "text": "{{meditation}}"
         },
         {
+          "type": "prayer",
+          "ref": "our-father"
+        },
+        {
           "type": "repeat",
           "count": 7,
           "sections": [
@@ -138,6 +167,13 @@
               "ref": "hail-mary"
             }
           ]
+        },
+        {
+          "type": "prayer",
+          "inline": {
+            "en-US": "Most Merciful Mother, remind us always about the Sorrows of your Son, Jesus.",
+            "pt-BR": "Ó Mãe de Misericórdia, lembrai-nos sempre das dores de vosso Filho, Jesus Cristo."
+          }
         },
         {
           "type": "divider"
