@@ -18,13 +18,19 @@
   },
   "composed": 1847,
   "languages": [
-    "de"
+    "de",
+    "pt-BR"
   ],
   "work": "deharbe/katholischer-katechismus",
   "editions": {
     "de": {
       "editor": "mehrere katholische Geistliche der Vereinigten Staaten",
       "year": 1871
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "de",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,223 +44,260 @@
     {
       "id": "gebete",
       "title": {
-        "de": "Gebete"
+        "de": "Gebete",
+        "pt-BR": "Orações"
       }
     },
     {
       "id": "einleitung",
       "title": {
-        "de": "Einleitung: Vom Ziel und Ende des Menschen"
+        "de": "Einleitung: Vom Ziel und Ende des Menschen",
+        "pt-BR": "Introdução: Do fim e destino do homem"
       }
     },
     {
       "id": "hauptstueck-1-glauben",
       "title": {
-        "de": "Erstes Hauptstück: Von dem Glauben"
+        "de": "Erstes Hauptstück: Von dem Glauben",
+        "pt-BR": "Primeira parte: Da fé"
       }
     },
     {
       "id": "artikel-01",
       "title": {
-        "de": "Erster Glaubensartikel"
+        "de": "Erster Glaubensartikel",
+        "pt-BR": "Primeiro artigo de fé"
       }
     },
     {
       "id": "artikel-02",
       "title": {
-        "de": "Zweiter Glaubensartikel"
+        "de": "Zweiter Glaubensartikel",
+        "pt-BR": "Segundo artigo de fé"
       }
     },
     {
       "id": "artikel-03",
       "title": {
-        "de": "Dritter Glaubensartikel"
+        "de": "Dritter Glaubensartikel",
+        "pt-BR": "Terceiro artigo de fé"
       }
     },
     {
       "id": "artikel-04",
       "title": {
-        "de": "Vierter Glaubensartikel"
+        "de": "Vierter Glaubensartikel",
+        "pt-BR": "Quarto artigo de fé"
       }
     },
     {
       "id": "artikel-05",
       "title": {
-        "de": "Fünfter Glaubensartikel"
+        "de": "Fünfter Glaubensartikel",
+        "pt-BR": "Quinto artigo de fé"
       }
     },
     {
       "id": "artikel-06",
       "title": {
-        "de": "Sechster Glaubensartikel"
+        "de": "Sechster Glaubensartikel",
+        "pt-BR": "Sexto artigo de fé"
       }
     },
     {
       "id": "artikel-07",
       "title": {
-        "de": "Siebenter Glaubensartikel"
+        "de": "Siebenter Glaubensartikel",
+        "pt-BR": "Sétimo artigo de fé"
       }
     },
     {
       "id": "artikel-08",
       "title": {
-        "de": "Achter Glaubensartikel"
+        "de": "Achter Glaubensartikel",
+        "pt-BR": "Oitavo artigo de fé"
       }
     },
     {
       "id": "artikel-09",
       "title": {
-        "de": "Neunter Glaubensartikel"
+        "de": "Neunter Glaubensartikel",
+        "pt-BR": "Nono artigo de fé"
       }
     },
     {
       "id": "artikel-10-12",
       "title": {
-        "de": "Zehnter bis zwölfter Glaubensartikel"
+        "de": "Zehnter bis zwölfter Glaubensartikel",
+        "pt-BR": "Décimo a décimo segundo artigos de fé"
       }
     },
     {
       "id": "hauptstueck-2-gebote",
       "title": {
-        "de": "Zweites Hauptstück: Von den Geboten"
+        "de": "Zweites Hauptstück: Von den Geboten",
+        "pt-BR": "Segunda parte: Dos mandamentos"
       }
     },
     {
       "id": "zehn-gebote",
       "title": {
-        "de": "Von den zehn Geboten Gottes (Erstes Gebot)"
+        "de": "Von den zehn Geboten Gottes (Erstes Gebot)",
+        "pt-BR": "Dos dez mandamentos de Deus (Primeiro mandamento)"
       }
     },
     {
       "id": "gebot-02",
       "title": {
-        "de": "Zweites Gebot"
+        "de": "Zweites Gebot",
+        "pt-BR": "Segundo mandamento"
       }
     },
     {
       "id": "gebot-03",
       "title": {
-        "de": "Drittes Gebot"
+        "de": "Drittes Gebot",
+        "pt-BR": "Terceiro mandamento"
       }
     },
     {
       "id": "gebot-04",
       "title": {
-        "de": "Viertes Gebot"
+        "de": "Viertes Gebot",
+        "pt-BR": "Quarto mandamento"
       }
     },
     {
       "id": "gebot-05",
       "title": {
-        "de": "Fünftes Gebot"
+        "de": "Fünftes Gebot",
+        "pt-BR": "Quinto mandamento"
       }
     },
     {
       "id": "gebot-06",
       "title": {
-        "de": "Sechstes Gebot"
+        "de": "Sechstes Gebot",
+        "pt-BR": "Sexto mandamento"
       }
     },
     {
       "id": "gebot-07",
       "title": {
-        "de": "Siebentes Gebot"
+        "de": "Siebentes Gebot",
+        "pt-BR": "Sétimo mandamento"
       }
     },
     {
       "id": "gebot-08",
       "title": {
-        "de": "Achtes bis zehntes Gebot"
+        "de": "Achtes bis zehntes Gebot",
+        "pt-BR": "Oitavo a décimo mandamento"
       }
     },
     {
       "id": "kirchengebote",
       "title": {
-        "de": "Von den Geboten der Kirche"
+        "de": "Von den Geboten der Kirche",
+        "pt-BR": "Dos mandamentos da Igreja"
       }
     },
     {
       "id": "suende",
       "title": {
-        "de": "Von der Uebertretung der Gebote: Von der Sünde"
+        "de": "Von der Uebertretung der Gebote: Von der Sünde",
+        "pt-BR": "Da transgressão dos mandamentos: Do pecado"
       }
     },
     {
       "id": "tugend",
       "title": {
-        "de": "Von der christlichen Tugend und Vollkommenheit"
+        "de": "Von der christlichen Tugend und Vollkommenheit",
+        "pt-BR": "Da virtude e da perfeição cristã"
       }
     },
     {
       "id": "hauptstueck-3-gnadenmittel",
       "title": {
-        "de": "Drittes Hauptstück: Von den Gnadenmitteln und der Gnade"
+        "de": "Drittes Hauptstück: Von den Gnadenmitteln und der Gnade",
+        "pt-BR": "Terceira parte: Dos meios da graça e da graça"
       }
     },
     {
       "id": "sakramente",
       "title": {
-        "de": "Von den heiligen Sakramenten"
+        "de": "Von den heiligen Sakramenten",
+        "pt-BR": "Dos santos Sacramentos"
       }
     },
     {
       "id": "taufe",
       "title": {
-        "de": "Von der Taufe"
+        "de": "Von der Taufe",
+        "pt-BR": "Do Batismo"
       }
     },
     {
       "id": "firmung",
       "title": {
-        "de": "Von der Firmung"
+        "de": "Von der Firmung",
+        "pt-BR": "Da Confirmação"
       }
     },
     {
       "id": "eucharistie",
       "title": {
-        "de": "Von dem allerheiligsten Sakramente des Altars"
+        "de": "Von dem allerheiligsten Sakramente des Altars",
+        "pt-BR": "Do Santíssimo Sacramento do Altar"
       }
     },
     {
       "id": "busse",
       "title": {
-        "de": "Von der Buße"
+        "de": "Von der Buße",
+        "pt-BR": "Da Penitência"
       }
     },
     {
       "id": "oelung",
       "title": {
-        "de": "Von der letzten Oelung"
+        "de": "Von der letzten Oelung",
+        "pt-BR": "Da Extrema-Unção"
       }
     },
     {
       "id": "priesterweihe",
       "title": {
-        "de": "Von der Priesterweihe"
+        "de": "Von der Priesterweihe",
+        "pt-BR": "Da Ordem"
       }
     },
     {
       "id": "ehe",
       "title": {
-        "de": "Von der Ehe"
+        "de": "Von der Ehe",
+        "pt-BR": "Do Matrimônio"
       }
     },
     {
       "id": "sakramentalien",
       "title": {
-        "de": "Von den Sakramentalien"
+        "de": "Von den Sakramentalien",
+        "pt-BR": "Dos sacramentais"
       }
     },
     {
       "id": "gebet",
       "title": {
-        "de": "Vom Gebete"
+        "de": "Vom Gebete",
+        "pt-BR": "Da oração"
       }
     },
     {
       "id": "zeremonien",
       "title": {
-        "de": "Von kirchlichen Ceremonien und Gebräuchen"
+        "de": "Von kirchlichen Ceremonien und Gebräuchen",
+        "pt-BR": "Das cerimônias e costumes da Igreja"
       }
     }
   ]
