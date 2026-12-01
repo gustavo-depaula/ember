@@ -1,0 +1,21 @@
+# § IX. Diferença entre os Setenta e o hebraico
+
+Convém agora considerar o que nos dirão os Setenta. Já relatamos o seu título. Enquanto no segundo versículo o hebraico traz simplesmente: “Meu Deus, meu Deus! Por que me abandonastes?”, tal como o encontramos recitado pelo próprio Jesus Cristo na cruz, os Setenta inseriram: “Olhai-me”, para explicar que Jesus Cristo, acostumado aos ternos olhares de seu Pai, não pode suportar ser privado deles, ele que é o objeto eterno das suas complacências. Mas importa notar bem, nos evangelistas, que Jesus Cristo não pronunciou essa palavra e que apenas seguiu o hebraico, dizendo: “Meu Deus, meu Deus!”, sem dizer: “Olhai-me”.
+
+No mesmo versículo, em vez destas palavras: “As palavras do meu rugido”, os Setenta leram: “As palavras dos meus pecados”, isto é, os pecados do mundo, que se tinham tornado seus, como se disse.
+
+No versículo 3, eles acrescentam que “não é para ele uma loucura” recorrer a Deus sem esmorecer, porque o fiel, qualquer que seja o desdém que experimente da parte de Deus, deve sempre recorrer a ele, como fez Jesus Cristo, voltando por três vezes à oração no sagrado horto das Oliveiras.
+
+No versículo 4, os Setenta traduzem: “Vós habitais no santuário, vós que sois o louvor de Israel”; onde o santuário é indicado como o lugar onde Deus escuta todas as orações e recebe os louvores de todo Israel, que celebrava eternamente as suas misericórdias. É, pois, para no-las indicar que os Setenta traduziram desta sorte.
+
+No versículo 20, os Setenta acrescentam: “Provede à minha defesa”; pelo que podemos entender que Jesus Cristo pedia a Deus que defendesse a sua pessoa e a sua doutrina de todos os ultrajes que os judeus lhe faziam.
+
+Até aqui vê-se claramente que as diferenças dos Setenta nada mudam no sentido; mas eis uma que parecerá mais considerável. O hebraico lê no versículo 30: “A sua alma não viverá”, ao passo que os Setenta traduziram: “A minha alma viverá para ele”, versículo 31 segundo a Vulgata. Os que aprenderam apenas os primeiros elementos da língua hebraica sabem que aqui a lição diferente do hebraico vem só de um traço, que faz a mudança de pessoa, e de uma simples letra, que terá escapado no exemplar dos Setenta[^2]. Mas, no fundo, se se tiver o cuidado de lembrar que aquele de quem está escrito: “A minha alma viverá para Deus” tinha dito antes que estava morto, como notamos, se vive agora, é porque ressuscita; por isso não vive senão para Deus, e, como diz o santo Apóstolo, “se morreu uma vez, foi pelo pecado; e, se vive agora, é para Deus[^1]”.
+
+[^2]: *Nota do tradutor:* o hebraico traz *ve-nafshô lô ḥiyyâ*, “e a sua alma, ele não a fez viver”. Os Setenta leram *nafshî*, “a minha alma”, com o *yod* da primeira pessoa no lugar do *vav* da terceira, letras que diferem por um traço; e leram *lô* escrito com *vav*, “para ele”, no lugar de *lô* escrito com *alef*, “não”. Daí “a minha alma vive para ele”.
+
+O que os Setenta acrescentam, “que a posteridade de Jesus Cristo servirá a Deus, e que se anunciará diante do Senhor uma raça futura”, não é senão uma explicação mais clara do povo que a ressurreição de Jesus Cristo fará nascer; e tudo isso não faz visivelmente senão um só e mesmo sentido com o texto original, sem que haja a menor mudança que mereça consideração, como já foi notado.
+
+Não direi mais nada; só me resta louvar a Deus, que nos deu neste salmo uma profecia tão clara, ou antes uma história tão precisa dos sofrimentos e da glória de Jesus Cristo. Nada há ali para Davi, que não foi crucificado, que não viu jogarem as suas vestes do alto de uma cruz, que não ressuscitou para anunciar a seus irmãos a glória de Deus, que não converteu os judeus pela sua morte, nem chamou de volta ao conhecimento de Deus toda a gentilidade: tudo isso só convém a Jesus Cristo. Davi não esqueceu a Eucaristia, e é com consolação que a vemos aparecer por duas vezes num salmo em que são narrados por ordem os mistérios do crucificado. Só resta concluir este raciocínio por onde ele começou, reconhecendo que Davi, como pai, como profeta e como figura de Jesus Cristo, pôde dizer em seu nome tantas coisas maravilhosas e precisas, que sem dúvida alguma não convêm ao próprio Davi.
+
+[^1]: Romanos 6:10.

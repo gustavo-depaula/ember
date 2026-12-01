@@ -1,0 +1,103 @@
+# Observações históricas
+
+Do Padre de la Rue ao cardeal Maury, Saurin como o Sr. Patin, Maffei como o Sr. Villemain, todos os apologistas de Bossuet o proclamam grande orador, grande filósofo, grande historiador, grande teólogo; nenhum lhe dá o título de hábil intérprete, de douto comentador dos Livros santos. No entanto, foram os santos Livros que fizeram Bossuet tudo o que ele é: aí se encontra o princípio da sua ciência, aí a inspiração do seu estilo, aí o fogo sagrado que inflama o seu gênio. Como ele mesmo diz de Santo Agostinho, “o seu fundo é estar nutrido da Escritura, tirar dela o espírito, tomar-lhe os mais altos princípios, manejá-los como mestre e com a diversidade conveniente (1).” Só os seus trabalhos de exegese o teriam conduzido à imortalidade. Como é, então, que essas vastas pesquisas, essas profundas dissertações, esses admiráveis comentários sobre os oráculos divinos passam como despercebidos? Seria então verdade o que tantas vezes se disse: que todos conhecem Bossuet pela fama, muitos pelas Orações fúnebres e pela História universal, cem talvez por todas as suas obras? Mas não nos afastemos do nosso propósito; passemos logo aos escritos contidos neste volume.
+
+## I.
+
+*A Sabedoria*. — Quem é o autor deste Livro? Eis, antes de tudo, uma questão que não se pode resolver de modo certo e preciso: uns dizem Salomão, outros Zorobabel, outros Fílon, o Antigo, outros ainda um dos Setenta Intérpretes. São sobretudo os gregos que defendem a primeira opinião, segundo este título tão antigo quanto
+
+(1) *Defesa da tradição e dos santos Padres*, liv. IV, cap. 18.
+
+II
+
+a obra: *A Sabedoria de Salomão*; citam também este texto, que parece característico: “Vós me escolhestes para ser o rei do vosso povo,... e me ordenastes construir um templo sobre o vosso monte santo (1).” Os gregos, contudo, não atribuem sem reservas a origem da *Sabedoria* ao mais sábio dos homens: O filho de Davi, dizem eles, não escreveu, mas apenas inspirou o santo Livro; é o autor, não das frases e das palavras, mas das sentenças e dos pensamentos. Resta, pois, a questão: Quem segurou a pena, se assim se pode falar? quem redigiu as máximas da Sabedoria? Aqui se apresentam as três últimas opiniões; pois os latinos nomeiam, divergindo entre si, Zorobabel, Fílon e um dos Setenta. Não se pode resolver claramente esta controvérsia.
+
+Seja como for, o grego passa por ser o texto original. Embora o grego não tenha a simplicidade do hebraico, Deus quis desta vez, diz São Jerônimo, acomodar os oráculos celestes ao gosto do maior número. O Concílio de Trento incluiu a *Sabedoria* entre os Livros divinamente inspirados; e Bossuet nos dá este escrito segundo a versão ítala que se encontra em nossas Bíblias.
+
+O *Eclesiástico*. — Este livro foi composto em hebraico por Jesus, filho de Sirac, sob Onias III, por volta do ano 171 segundo Bossuet, segundo outros 180 antes de Jesus Cristo; e o neto do autor o traduziu para o grego, numa viagem ao Egito, sob Ptolomeu Fiscão, no ano 132, também antes de Jesus Cristo. Os gregos o intitulam *Sabedoria de Jesus, filho de Sirac*; os latinos o chamaram *Eclesiástico*, porque era lido nas igrejas. O texto hebraico perdeu-se; já não temos senão a versão grega. Os judeus sempre leram o *Eclesiástico* como um Livro santo; mas foi a Igreja que o revestiu, em vários concílios, da autoridade soberana, inscrevendo-o no cânon das Escrituras divinas.[^1]
+
+[^1]: *Nota do tradutor:* Quando esta edição foi publicada (1862), não se conhecia nenhum manuscrito hebraico do Eclesiástico. A partir de 1896 encontraram-se fragmentos hebraicos na genizá da sinagoga do Cairo, e mais tarde outros em Qumran e Massada; recuperou-se assim cerca de dois terços do texto hebraico.
+
+A primeira versão latina, muito antiga, remonta a antes de São Jerônimo, mas nem por isso é mais exata; longe disso, afasta-se do original tanto pelo sentido como por frequentes acréscimos. De onde vêm esses numerosos desvios? O autor, diz um, na esperança de obter mais clareza, fez antes uma paráfrase que uma tradução. — Não, replica outro; traduziu literalmente, mas tinha diante dos olhos o texto hebraico, ou talvez um texto grego que já não existe. — Enfim, a crer num terceiro, a tradução primitiva era irrepreensível em todos os pontos, mas os copistas a alteraram profundamente, fazendo passar para o texto tanto as glosas dos intérpretes como as suas próprias inadvertências.
+
+Uma versão mais fiel se oferecia a Bossuet: ele dela se valeu. Cumprindo um voto do Concílio de Trento, Sisto V mandou uma comissão examinar os exemplares da Sagrada Escritura. Um teólogo de Luca, que fora encarregado de rever os Setenta, Flamínio Nobili, publicou o
+
+(1) Sabedoria 9:7, 8.
+
+III
+
+texto grego em 1587, e a tradução latina no ano seguinte. Esta tradução, chamada *Sixtina* do nome de Sisto V, é muito estimada pelos eruditos. É a que Bossuet apresenta, com a *Vulgata*, no comentário do *Eclesiástico*.
+
+Bossuet publicou a *Sabedoria* e o *Eclesiástico* em 1693, com as outras obras atribuídas a Salomão.
+
+## II.
+
+*Explicação da profecia de Isaías, precedida das cartas do Sr. de Valincour*. — Bossuet compôs este escrito no último período da doença que o arrebatou à eloquência, à teologia, à Igreja. Foi por volta do fim de 1701 que notou os primeiros sintomas do mal, e logo sofreu as horríveis torturas do mal da pedra. Quando um leve alívio lhe dava alguma trégua, corrigia as suas obras ou produzia ainda obras-primas; quando um novo acesso redobrava o seu suplício, hauria forças e consolações na leitura e na meditação dos Livros santos. “No começo da sua doença, nós lhe lemos, diz o sacerdote que o assistia, todo o Novo Testamento e mais de sessenta vezes o Evangelho de São João (1).” O seu secretário escreveu mais tarde: “Lê e relê o Evangelho, sobretudo São João, e em São João os trechos mais comoventes; leu também duas vezes os *Atos dos Apóstolos*, e agora passa às *Epístolas* de São Paulo (2).” No meio dessas leituras exclamava muitas vezes: “Agradeçamos a Deus por nos ter preparado na sua Palavra tão grandes consolações (3).” — “Meu Deus, não posso crer que me tenhais dado inutilmente esta confiança na vossa bondade (4).”
+
+Foi no meio desses sofrimentos e dessa felicidade, foi nessas circunstâncias que uma carta do Sr. de Valincour o levou a empreender a obra indicada acima. Cumulado de estima e de honras, membro de várias sociedades eruditas, ocupando a cadeira de Racine na Academia Francesa, o Sr. de Valincour era secretário da marinha e conselheiro do rei. Ao mesmo tempo que cultivava as letras e as ciências, entregava-se a profundos estudos sobre a Sagrada Escritura e a religião. Uma dificuldade que encontrou em Isaías preocupou-lhe vivamente o espírito. No meio de suas pesquisas e perplexidades, recebeu uma obra que Bossuet lhe enviava: as Instruções sobre a versão de Trévoux; aproveitou com alegria a ocasião que por si mesma se oferecia de lhe submeter a dificuldade cuja solução procurava em vão. Numa primeira carta, datada de 17 de setembro de 1703, depois de lhe exprimir o seu profundo reconhecimento, louva com justiça a obra do grande escritor; depois
+
+(1) *Relação da morte de Bossuet, escrita pelo abade Saint-André*. — (2) *Diário do abade Ledieu*, 6 de fevereiro de 1704. Ver também 6 de março do mesmo ano; e 3 e 9 de dezembro de 1703. — (3) *Diário*, 1º de outubro de 1703. — (4) *Relação sobre a morte* etc.
+
+IV
+
+continua: “Desejo de todo o coração que o senhor possa continuar ainda por grande número de anos a ensinar aos cristãos o que mais lhes importa saber, e o que a maioria menos sabe, isto é, o modo como se deve ler e entender o Novo Testamento. Pois confesso-lhe que, tendo-o lido até agora com bastante cuidado, e tendo procurado os comentadores mais capazes de me fazer penetrar o seu sentido, ainda não tinha encontrado nenhum que parecesse ter compreendido que o mais importante, em relação à fé, é entender as profecias que nele são referidas e conhecer bem o seu verdadeiro sentido em relação ao Messias. Longe de explicar as dificuldades que nelas se encontram, nem sequer parece que lhes tenham prestado a menor atenção; testemunha a de Isaías: *Ecce Virgo concipiet* etc. Propus uma dificuldade sobre isso a uma infinidade de pessoas, e ninguém ma pôde resolver; permita-me que lha proponha em termos de escola... Esta dificuldade, ei-la em duas palavras: o profeta Isaías prediz que o Messias nascerá de uma virgem; ora, os judeus criam que Jesus Cristo nascera de uma mulher casada; logo, a profecia de Isaías não podia fazer os judeus reconhecerem Jesus Cristo como o Messias.” Eis tudo o que a primeira carta do Sr. de Valincour contém de importante. Não se julgou necessário publicá-la na íntegra, como as outras.
+
+Em sua resposta, Bossuet louva “o santo costume que levava os leigos e até as mulheres a consultar os doutores sobre a inteligência das Escrituras”: costume verdadeiramente santo, que nos pouparia tantos libelos ditados pela ignorância; em seguida explica uma das características mais maravilhosas do Messias, a única que os homens jamais ousaram reivindicar, a prerrogativa de ter nascido de uma virgem: desde o princípio, é verdade, esse sinal profético não marcava Jesus Cristo com o selo divino aos olhares prevenidos; mas foi sempre se cercando de um brilho mais vivo; e quando a virgindade de Maria foi proclamada por todo o universo, mostrou visivelmente aos judeus o celeste Emanuel.
+
+Estas reflexões não satisfizeram plenamente o Sr. de Valincour. Em duas novas cartas, que se poderão ler mais adiante na íntegra, diz mais ou menos isto: O *Ecce virgo concipiet* pode revelar o Messias, concedo, aos cristãos que conhecem as suas características, a sua doutrina e os seus milagres; mas na objeção trata-se dos judeus, principalmente, unicamente dos judeus; pois bem, digo que essa profecia, longe de os esclarecer, lhes punha uma venda nos olhos, porque criam, repito, que Jesus Cristo nascera de um legítimo matrimônio. Bossuet retomou a pena para dissipar inteiramente essas nuvens. Em duas cartas dirigidas ao secretário da marinha, desenvolve a economia da Providência nas provas da religião; mostra as profecias luminosas projetando o seu brilho sobre as profecias mais obscuras, e as obras do
+
+V
+
+Redentor iluminando como um sol radiante as sombras da Escritura.
+
+Eis os fatos e as circunstâncias que provocaram as três cartas de Bossuet; eis os pensamentos e as reflexões que formam as três partes da sua obra; eis a ideia primeira e como que a origem da sua explicação do oráculo profético sobre o parto virginal.
+
+*Explicação do salmo* 21. — Bossuet ainda não tinha terminado a exposição de Isaías quando empreendeu outro trabalho de exegese sagrada. Durante a sua carreira apostólica, havia comentado, em várias conferências, o salmo 21; durante o seu longo martírio, contemplava, com ainda mais compaixão e mais amor, a pintura profética das inefáveis dores do Abandonado na cruz. Exclamava muitas vezes com Davi: “Meu Deus, meu Deus, voltai para mim os vossos olhares; por que me abandonastes (1)?” — “Era essa a sua devoção favorita”, diz o seu secretário; “era essa a sua preparação contínua para a morte (2).” Quis comunicar aos outros as verdades comoventes e os ternos sentimentos que havia haurido na profecia da cruz. O abade Ledieu no-lo mostra trabalhando no meio dos sofrimentos. “Há sete ou oito dias, diz ele na data de 16 de novembro de 1703, ele dita reflexões sobre o salmo 21. Fez o prefácio em 15 de janeiro de 1704, e corrigiu a obra de 23 a 28 do mesmo mês (3).”
+
+As consolações que encontrava nas profecias, as súplicas de seus amigos, que lhe pediam o fruto das suas meditações, decidiram-no a publicar o seu comentário. O impressor já tinha o manuscrito havia oito dias; mas Bossuet o retirou em 11 de fevereiro de 1704, para lhe fazer novas correções e submetê-lo ao Dr. Pirot. Começou a rever as provas no dia 18; as últimas caíam-lhe das mãos! A impressão terminou em 11 de março, e Bossuet morreu em 12 de abril de 1704, com 77 anos de idade.
+
+O plano da obra é dos mais simples. Depois do prefácio, o autor dá o salmo 21 em duas versões francesas, feitas uma sobre São Jerônimo, a outra sobre os Setenta e a *Vulgata*. Depois disso, para lançar mais clareza sobre o texto, divide-o em duas partes: a primeira anunciando o abandono e os sofrimentos do Crucificado, a segunda predizendo a sua ressurreição e a sua glória. Em seguida mostra que as características traçadas no Cântico divino convêm a Jesus Cristo; e termina com reflexões comoventes sobre o seu abandono.
+
+O comentário do salmo 21 apareceu com o de Isaías, num pequeno in-18. Era impossível, ao que parece, enganar-se na
+
+(1) Salmo 21:2. — (2) *Diário*, 1º e 16 de novembro de 1703. — (3) *Diário*, nas datas indicadas. Bossuet só recebia de suas obras certo número de exemplares. Desta vez o editor, Anisson, diretor da Imprensa Real, não quis dar nenhum. Bossuet comprou 400 à sua custa.
+
+VI
+
+reprodução tipográfica destas duas obras; pois tinha-se diante dos olhos não um manuscrito carregado de rasuras, mas um livro admiravelmente impresso, de uma correção perfeita, elaborado sob os olhos do autor. No entanto, as edições posteriores a 1704 afastam-se muitas vezes da edição príncipe; dizem, por exemplo: “Et ce que j'ai écrit (1)”, por: “Et en particulier ce que j'ai écrit.” — “C'est-à-dire (2)”, por: “C'était-à-dire.” — “.....Dont on a dit *qu'il a été conçu du Saint-Esprit, et qu'il est né d'une vierge* (3)”, por: “.....Qu'il a été conçu du Saint-Esprit et né d'une vierge.” — “Permettrait (4)”, por: “Permettait.” — “Squelette (5)”, por: “Squelet.” — “Fait parler (6)”, por: “Fit parler.” — “Qu'ils semblaient (7)”, por: “Ils semblaient.” — Eis uma frase inteira:[^2]
+
+[^2]: *Nota do tradutor:* As variantes curtas ficam em francês porque dizem respeito à letra do texto de Bossuet (tempo verbal, grafia, construção) e se perderiam na tradução: “e o que escrevi” por “e em particular o que escrevi”; “isto é” pela forma arcaica *c'était-à-dire*; “permitiria” por “permitia”; *squelette* (“esqueleto”) pela grafia antiga *squelet*; “faz falar” por “fez falar”. A frase inteira que se segue é traduzida, pois as suas diferenças passam para o português.
+
+Edições comerciais.
+
+“Vamos ver Jesus Cristo abandonado por dentro e por fora, à crueldade de seus inimigos: por dentro, às suas próprias paixões,... isto é, a uma tristeza mortal, aos seus pavores, ao seu espanto incrível:... tais são as chagas de Jesus Cristo, muito mais duras e, por assim dizer, mais insuportáveis que as de suas mãos (8).”
+
+Edição original.
+
+Vamos ver Jesus Cristo abandonado por dentro e por fora: por fora, à crueldade de seus inimigos; por dentro, às suas próprias paixões,... isto é, a uma tristeza mortal, aos seus pavores, ao seu espanto incrível:... tais são as chagas interiores de Jesus Cristo, muito mais duras e, por assim dizer, mais insuportáveis que as de suas mãos e de seus pés.
+
+## III.
+
+*O Apocalipse com uma explicação*. — Quando o pai da Reforma arvorou publicamente a bandeira da revolta, anunciou que o Papa era o Anticristo, a Igreja romana a prostituta da Babilônia, e o culto católico a idolatria pagã; Jesus Cristo ia derrubar esse andaime de erros, de crimes e de abominações pelo sopro da sua boca, isto é, pela eloquência e pelas orações do próprio Lutero. Pois “a minha oração, dizia ele, é um baluarte invencível, mais poderoso que o diabo”; e ainda: “Todos os mosteiros são devastados pela minha pena e pela minha palavra, e se publica que eu sozinho fiz mais mal ao Papa do que lhe poderia ter feito qualquer rei com todas as forças do seu reino (9).”
+
+Deste lado do Reno, o sínodo de Gap, em 1603, recolheu os disparates de Lutero para fazer deles outros tantos artigos de fé. O bom senso e o pudor protestavam em vão até no seio da Reforma: em
+
+(1) Edição de Versalhes, vol. III, p. 4, lin. 6. A edição de Versalhes foi copiada servilmente por todas as que lhe são posteriores; é citada aqui por ser a mais conhecida. — (2) *Ibid.*, p. 7, lin. 22. — (3) *Ibid.*, p. 17. — (4) *Ibid.*, p. 34. — (5) *Ibid.*, 54 e 57. — (6) *Ibid.*, 56. — (7) *Ibid.*, 69. — (8) *Ibid.*, 46. — (9) *Epist. ad Georg. Duc. Sax.*, tom. II, p. 491; tom. VIII, p. 507.
+
+VII
+
+1624, num escrito que apareceu em Sedan com o título de *Cumprimento das profecias*, o ministro Dumoulin pretendeu mostrar a prostituta romana e o Papa anticristo no *Apocalipse*. Mais tarde, em 1686, apareceu um sonhador da mesma cepa, que foi ainda mais longe nessas loucuras, conservando à sua obra o título que se acaba de ler; homem de espírito vivo e de imaginação mais ardente ainda, Jurieu, neto de Dumoulin segundo Bossuet, sobrinho segundo outros, não se contentou em blasfemar; quis profetizar, anunciando a ruína próxima do papismo: “Eis o tempo, dizia ele;..... os reis e os povos da terra vão devorar a carne da besta e queimá-la em fogo lento, despojar a meretriz e arrancar-lhe os ornamentos, derrubar Babilônia de alto a baixo e reduzi-la a cinzas.” E como não crer nessas revelações? Daniel as autorizava, São Paulo as confirmava, o Apocalipse as traçava com todas as letras; que digo? os fatos atestavam a inspiração do homem de Deus: havia anunciado, dizia-se, o feliz acontecimento que devia exaltar a Reforma na Inglaterra; e a revolução de 1688 veio elevar o príncipe de Orange ao trono dos Stuarts. Então os protestantes de toda a Europa, mas sobretudo da Holanda, gritaram milagre; e o fanatismo, alastrando-se pouco a pouco como uma epidemia funesta, gerou no povo, e sobretudo entre as mulheres, uma multidão de profetas semelhantes a Jurieu.
+
+Tantas desordens e tantos arrebatamentos, um ultraje tão sangrento feito à Igreja, um atentado tão criminoso cometido contra um Livro sagrado, tudo isso excitou o zelo do prelado, que velava constantemente na brecha pela defesa da religião. Já havia abalado profundamente, na *História das variações*, o sistema ímpio que faz da santidade a abominação, do Vigário de Jesus Cristo o ministro de Satanás; mas quis solapá-lo pela base de um só golpe: suspendeu as *Advertências aos protestantes* para escrever um comentário contínuo do *Apocalipse*. Nesta obra estabelece o ponto seguinte: O *Apocalipse* já está cumprido numa de suas partes mais importantes. Com efeito, a cidade idólatra, ébria do sangue dos mártires, é substituída pela cidade santa; um império de justiça e de caridade estabeleceu-se sobre as ruínas do império que se havia engordado com a substância dos povos; ora, a cidade idólatra e perseguidora, eis a prostituta; o desmembramento do Império Romano sob Alarico, eis a queda de Babilônia. Nesta interpretação tão simples, tão natural, tão claramente fundada no texto sagrado, que é feito dos sonhos dos fanáticos protestantes?
+
+Se se quiser conhecer o princípio seguido pelo autor, ei-lo: “Uma profecia, diz ele, só é perfeitamente compreendida quando o que ela prediz já aconteceu; é, pois, só a sequência dos acontecimentos registrados na história que pode desvendar o sentido desses misteriosos oráculos. Não está nos desígnios de Deus que sejam perfeitamente entendidos enquanto
+
+VII
+
+se cumprem; ao contrário, às vezes é do seu desígnio que não o sejam então.” Em consequência, Bossuet só leva as suas investigações ao passado. É verdade que um sentido nem sempre é bastante vasto para abranger a extensão das revelações proféticas; fatos já cumpridos podem figurar fatos que ainda se devem cumprir. Assim, o *Apocalipse* encerra os segredos do futuro, quem o duvida? Mas o douto exegeta, com essa modéstia que tão bem assenta ao gênio, declara-os “inacessíveis às suas fracas luzes. O futuro, continua ele, quase sempre se volta de modo muito diferente do que pensamos, e as próprias coisas que Deus revelou a seu respeito acontecem de maneiras que jamais teríamos previsto. Que não me perguntem, pois, nada sobre o futuro.” Por que nem todos os autores tiveram a mesma reserva? Poderiam citar-se às centenas os profetas protestantes que fixaram a queda de Roma em épocas já longe de nós no passado.
+
+Depois de mostrar a excelência do *Apocalipse* no prefácio, Bossuet divide o Livro divino em três partes: a primeira contém as advertências; a segunda, as predições; a terceira, as consolações e as promessas.
+
+Jurieu publicou o *Cumprimento das profecias* em 1686; a sua voga profética atingiu o apogeu em 1688: Bossuet deu a lume o comentário do *Apocalipse* em 1689.
+
+No mesmo ano, na revisão que fez de algumas de suas obras, Bossuet indicou, no fim das *Advertências aos protestantes*, grande número de correções e vários acréscimos que deviam ser feitos no seu *Apocalipse*. Reproduzimos tudo isso no texto, assinalando as passagens acrescentadas.

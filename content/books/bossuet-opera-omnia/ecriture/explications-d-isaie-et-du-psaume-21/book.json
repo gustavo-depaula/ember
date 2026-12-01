@@ -18,13 +18,19 @@
   },
   "composed": "1690",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/explications-d-isaie-et-du-psaume-21",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1862
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,37 +47,43 @@
     {
       "id": "remarques-historiques",
       "title": {
-        "fr-FR": "Remarques historiques"
+        "fr-FR": "Remarques historiques",
+        "pt-BR": "Observações históricas"
       }
     },
     {
       "id": "isaie",
       "title": {
-        "fr-FR": "Explication de la prophétie d’Isaïe sur l’enfantement de la sainte Vierge"
+        "fr-FR": "Explication de la prophétie d’Isaïe sur l’enfantement de la sainte Vierge",
+        "pt-BR": "Explicação da profecia de Isaías sobre o parto da Santíssima Virgem"
       },
       "children": [
         {
           "id": "lettre-0",
           "title": {
-            "fr-FR": "Explication de la prophétie d’Isaïe sur l’enfantement de la sainte Vierge"
+            "fr-FR": "Explication de la prophétie d’Isaïe sur l’enfantement de la sainte Vierge",
+            "pt-BR": "Explicação da profecia de Isaías sobre o parto da Santíssima Virgem"
           }
         },
         {
           "id": "lettre-001",
           "title": {
-            "fr-FR": "Premiere lettre"
+            "fr-FR": "Premiere lettre",
+            "pt-BR": "Primeira carta"
           }
         },
         {
           "id": "lettre-002",
           "title": {
-            "fr-FR": "Seconde lettre"
+            "fr-FR": "Seconde lettre",
+            "pt-BR": "Segunda carta"
           }
         },
         {
           "id": "lettre-003",
           "title": {
-            "fr-FR": "Troisieme lettre"
+            "fr-FR": "Troisieme lettre",
+            "pt-BR": "Terceira carta"
           }
         }
       ]
@@ -79,73 +91,85 @@
     {
       "id": "psaume-21",
       "title": {
-        "fr-FR": "Explication littérale du psaume XXI sur la Passion et le délaissement de Notre-Seigneur"
+        "fr-FR": "Explication littérale du psaume XXI sur la Passion et le délaissement de Notre-Seigneur",
+        "pt-BR": "Explicação literal do salmo 21 sobre a Paixão e o abandono de Nosso Senhor"
       },
       "children": [
         {
           "id": "section-001",
           "title": {
-            "fr-FR": "§ I. Remarques préliminaires, où l'on présuppose quelques vérités constantes"
+            "fr-FR": "§ I. Remarques préliminaires, où l'on présuppose quelques vérités constantes",
+            "pt-BR": "§ I. Observações preliminares, em que se pressupõem algumas verdades constantes"
           }
         },
         {
           "id": "section-002",
           "title": {
-            "fr-FR": "§ II. On met aux fidèles la clef de la prophétie à la main"
+            "fr-FR": "§ II. On met aux fidèles la clef de la prophétie à la main",
+            "pt-BR": "§ II. Põe-se nas mãos dos fiéis a chave da profecia"
           }
         },
         {
           "id": "section-003",
           "title": {
-            "fr-FR": "§ III. On va au-devant de quelques objections"
+            "fr-FR": "§ III. On va au-devant de quelques objections",
+            "pt-BR": "§ III. Antecipam-se algumas objeções"
           }
         },
         {
           "id": "section-004",
           "title": {
-            "fr-FR": "Traduction du psaume xxi selon l'hébreu et les septante"
+            "fr-FR": "Traduction du psaume xxi selon l'hébreu et les septante",
+            "pt-BR": "Tradução do salmo 21 segundo o hebraico e os Setenta"
           }
         },
         {
           "id": "section-005",
           "title": {
-            "fr-FR": "§ IV"
+            "fr-FR": "§ IV",
+            "pt-BR": "§ IV"
           }
         },
         {
           "id": "section-006",
           "title": {
-            "fr-FR": "§ V. Observations sur les textes"
+            "fr-FR": "§ V. Observations sur les textes",
+            "pt-BR": "§ V. Observações sobre os textos"
           }
         },
         {
           "id": "section-007",
           "title": {
-            "fr-FR": "§ VI. Explication du Psaume XXI selon saint Jérôme, et sa division en deux parties"
+            "fr-FR": "§ VI. Explication du Psaume XXI selon saint Jérôme, et sa division en deux parties",
+            "pt-BR": "§ VI. Explicação do salmo 21 segundo São Jerônimo, e sua divisão em duas partes"
           }
         },
         {
           "id": "section-008",
           "title": {
-            "fr-FR": "§ VII. Première partie du Psaume, où est exprimé le délaissement de Jésus-Christ"
+            "fr-FR": "§ VII. Première partie du Psaume, où est exprimé le délaissement de Jésus-Christ",
+            "pt-BR": "§ VII. Primeira parte do salmo, em que se exprime o abandono de Jesus Cristo"
           }
         },
         {
           "id": "section-009",
           "title": {
-            "fr-FR": "§ viii. Seconde partie du Psaume: Jésus-Christ invoque Dieu de nouveau: à ce coup il est écouté: il ressuscite et convertit les Gentils"
+            "fr-FR": "§ viii. Seconde partie du Psaume: Jésus-Christ invoque Dieu de nouveau: à ce coup il est écouté: il ressuscite et convertit les Gentils",
+            "pt-BR": "§ VIII. Segunda parte do salmo: Jesus Cristo invoca Deus de novo; desta vez é atendido; ressuscita e converte os gentios"
           }
         },
         {
           "id": "section-010",
           "title": {
-            "fr-FR": "§ IX. Différence des Septante d'avec l'hébreu"
+            "fr-FR": "§ IX. Différence des Septante d'avec l'hébreu",
+            "pt-BR": "§ IX. Diferença entre os Setenta e o hebraico"
           }
         },
         {
           "id": "section-011",
           "title": {
-            "fr-FR": "§ X. Réflexion sur le délaissement de Jésus-Christ"
+            "fr-FR": "§ X. Réflexion sur le délaissement de Jésus-Christ",
+            "pt-BR": "§ X. Reflexão sobre o abandono de Jesus Cristo"
           }
         }
       ]
