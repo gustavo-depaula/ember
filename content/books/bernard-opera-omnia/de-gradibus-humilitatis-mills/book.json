@@ -16,13 +16,19 @@
   },
   "composed": "1124",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bernard/de-gradibus-humilitatis",
   "editions": {
     "en-US": {
       "translator": "Barton R. V. Mills",
       "year": 1929
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,61 +45,71 @@
     {
       "id": "pars-1",
       "title": {
-        "en-US": "Part I. The Twelve Degrees of Humility"
+        "en-US": "Part I. The Twelve Degrees of Humility",
+        "pt-BR": "Parte I. Os doze graus da humildade"
       },
       "children": [
         {
           "id": "c01",
           "title": {
-            "en-US": "Chapter I. The search for Truth — Christ the goal and the road"
+            "en-US": "Chapter I. The search for Truth — Christ the goal and the road",
+            "pt-BR": "Capítulo I. A busca da Verdade — Cristo, a meta e o caminho"
           }
         },
         {
           "id": "c02",
           "title": {
-            "en-US": "Chapter II. The ladder of humility, foreshadowed by that which Jacob saw in his vision. The refreshment provided by Christ — humility, love, and contemplation — of which love is the central course, as on Solomon's table"
+            "en-US": "Chapter II. The ladder of humility, foreshadowed by that which Jacob saw in his vision. The refreshment provided by Christ — humility, love, and contemplation — of which love is the central course, as on Solomon's table",
+            "pt-BR": "Capítulo II. A escada da humildade, prefigurada pela que Jacó viu em sua visão. O alimento oferecido por Cristo — humildade, caridade e contemplação —, do qual a caridade é o prato do meio, como na mesa de Salomão"
           }
         },
         {
           "id": "c03",
           "title": {
-            "en-US": "Chapter III. The process by which the road of humility leads to the attainment of Truth. The three degrees of Truth. The teaching of Christ about these. Discussion of the difficulty involved in the statement that He learned compassion through suffering"
+            "en-US": "Chapter III. The process by which the road of humility leads to the attainment of Truth. The three degrees of Truth. The teaching of Christ about these. Discussion of the difficulty involved in the statement that He learned compassion through suffering",
+            "pt-BR": "Capítulo III. O processo pelo qual o caminho da humildade conduz à conquista da Verdade. Os três graus da Verdade. O ensinamento de Cristo sobre eles. Discussão da dificuldade que envolve a afirmação de que Ele aprendeu a compaixão pelo sofrimento"
           }
         },
         {
           "id": "c04",
           "title": {
-            "en-US": "Chapter IV. The first degree of Truth — self-scrutiny — reveals to us our own evil case"
+            "en-US": "Chapter IV. The first degree of Truth — self-scrutiny — reveals to us our own evil case",
+            "pt-BR": "Capítulo IV. O primeiro grau da Verdade — o exame de si mesmo — revela-nos a nossa própria miséria"
           }
         },
         {
           "id": "c05",
           "title": {
-            "en-US": "Chapter V. The second degree of Truth — -wherein consciousness of our own shortcomings makes us merciful to those of other people"
+            "en-US": "Chapter V. The second degree of Truth — -wherein consciousness of our own shortcomings makes us merciful to those of other people",
+            "pt-BR": "Capítulo V. O segundo grau da Verdade — em que a consciência das nossas próprias faltas nos torna misericordiosos para com as dos outros"
           }
         },
         {
           "id": "c06",
           "title": {
-            "en-US": "Chapter VI. The third, degree of Truth — the clearing of the spiritual sight, so that it may gaze on holy and heavenly things"
+            "en-US": "Chapter VI. The third, degree of Truth — the clearing of the spiritual sight, so that it may gaze on holy and heavenly things",
+            "pt-BR": "Capítulo VI. O terceiro grau da Verdade — a purificação da vista espiritual, para que possa contemplar as coisas santas e celestes"
           }
         },
         {
           "id": "c07",
           "title": {
-            "en-US": "Chapter VII. The -work of the Persons of the Holy Trinity in leading men through the three degrees of Truth"
+            "en-US": "Chapter VII. The -work of the Persons of the Holy Trinity in leading men through the three degrees of Truth",
+            "pt-BR": "Capítulo VII. A obra das Pessoas da Santíssima Trindade em conduzir os homens pelos três graus da Verdade"
           }
         },
         {
           "id": "c08",
           "title": {
-            "en-US": "Chapter VIII. The same sequence is seen in the 'rapture' of St. Paul to the third heaven"
+            "en-US": "Chapter VIII. The same sequence is seen in the 'rapture' of St. Paul to the third heaven",
+            "pt-BR": "Capítulo VIII. A mesma sequência aparece no “arrebatamento” de São Paulo ao terceiro céu"
           }
         },
         {
           "id": "c09",
           "title": {
-            "en-US": "Chapter IX. The writer sighs regretfully over his own shortcomings in the search for Truth"
+            "en-US": "Chapter IX. The writer sighs regretfully over his own shortcomings in the search for Truth",
+            "pt-BR": "Capítulo IX. O autor lamenta, suspirando, as suas próprias faltas na busca da Verdade"
           }
         }
       ]
@@ -101,85 +117,99 @@
     {
       "id": "pars-2",
       "title": {
-        "en-US": "Part II. The Twelve Degrees of Pride"
+        "en-US": "Part II. The Twelve Degrees of Pride",
+        "pt-BR": "Parte II. Os doze graus da soberba"
       },
       "children": [
         {
           "id": "c10",
           "title": {
-            "en-US": "Chapter X. The first degree — Curiosity — tine opposite of modesty — especially of the eyes"
+            "en-US": "Chapter X. The first degree — Curiosity — tine opposite of modesty — especially of the eyes",
+            "pt-BR": "Capítulo X. O primeiro grau — a curiosidade — o oposto da modéstia, sobretudo dos olhos"
           }
         },
         {
           "id": "c11",
           "title": {
-            "en-US": "Chapter XI. The second degree — Levity of mind. (The opposite of the eleventh degree of humility — short and sensible speech in a subdued tone.) For the monk who is careless about himself and unduly inquisitive about other people, looks"
+            "en-US": "Chapter XI. The second degree — Levity of mind. (The opposite of the eleventh degree of humility — short and sensible speech in a subdued tone.) For the monk who is careless about himself and unduly inquisitive about other people, looks",
+            "pt-BR": "Capítulo XI. O segundo grau — a leviandade de espírito. (O oposto do undécimo grau da humildade — falar pouco e com sensatez, em voz moderada.)"
           }
         },
         {
           "id": "c12",
           "title": {
-            "en-US": "Chapter XII. The third degree — Unseasonable merriment. (The opposite of the tenth degree of humility — refraining from frequent and light laughter.) It is characteristic of the proud that they always look out for pleasure and shun sadness, in accord-"
+            "en-US": "Chapter XII. The third degree — Unseasonable merriment. (The opposite of the tenth degree of humility — refraining from frequent and light laughter.) It is characteristic of the proud that they always look out for pleasure and shun sadness, in accord-",
+            "pt-BR": "Capítulo XII. O terceiro grau — a alegria fora de propósito. (O oposto do décimo grau da humildade — abster-se do riso frequente e fácil.)"
           }
         },
         {
           "id": "c13",
           "title": {
-            "en-US": "Chapter XIII. The fourth degree — Boastfulness. (The opposite of the ninth degree of humility. Reticence until questioned.) But when vanity increases, and the bladder begins to be inflated, it becomes necessary to loosen the belt and allow a larger outlet for the"
+            "en-US": "Chapter XIII. The fourth degree — Boastfulness. (The opposite of the ninth degree of humility. Reticence until questioned.) But when vanity increases, and the bladder begins to be inflated, it becomes necessary to loosen the belt and allow a larger outlet for the",
+            "pt-BR": "Capítulo XIII. O quarto grau — a jactância. (O oposto do nono grau da humildade — o silêncio até ser interrogado.)"
           }
         },
         {
           "id": "c14",
           "title": {
-            "en-US": "Chapter XIV. The fifth degree — Eccentricity. (The opposite of the eighth degree of humility, observance of the general rule of the monastery.) A man who prides himself on being better than his fellow-men thinks it a disgrace if he does not"
+            "en-US": "Chapter XIV. The fifth degree — Eccentricity. (The opposite of the eighth degree of humility, observance of the general rule of the monastery.) A man who prides himself on being better than his fellow-men thinks it a disgrace if he does not",
+            "pt-BR": "Capítulo XIV. O quinto grau — a singularidade. (O oposto do oitavo grau da humildade — a observância da regra comum do mosteiro.)"
           }
         },
         {
           "id": "c15",
           "title": {
-            "en-US": "Chapter XV. Sixth degree — Conceit. (The opposite of the seventh degree of humility — belief and acknowledgment of one's inferiority to others.) He believes what he hears, praises his own action,1 and pays no attention to the motive. He"
+            "en-US": "Chapter XV. Sixth degree — Conceit. (The opposite of the seventh degree of humility — belief and acknowledgment of one's inferiority to others.) He believes what he hears, praises his own action,1 and pays no attention to the motive. He",
+            "pt-BR": "Capítulo XV. Sexto grau — a arrogância. (O oposto do sétimo grau da humildade — crer e reconhecer-se inferior aos outros.)"
           }
         },
         {
           "id": "c16",
           "title": {
-            "en-US": "Chapter XVI. Seventh degree — Audacity. (The opposite of the sixth degree of humility — acknowledgment of oneself as unworthy and useless.) For i£ a man thinks himself superior to others, is it likely that he will not push himself in front"
+            "en-US": "Chapter XVI. Seventh degree — Audacity. (The opposite of the sixth degree of humility — acknowledgment of oneself as unworthy and useless.) For i£ a man thinks himself superior to others, is it likely that he will not push himself in front",
+            "pt-BR": "Capítulo XVI. Sétimo grau — a audácia. (O oposto do sexto grau da humildade — reconhecer-se indigno e inútil.)"
           }
         },
         {
           "id": "c17",
           "title": {
-            "en-US": "Chapter XVII. The eighth degree — Defence of wrong-doing. (The opposite of the fifth degree of humility — a humble and straightforward disclosure of sins and evil thoughts.) There are many ways in which defence is made for sin. A man either says 'I did it not' or"
+            "en-US": "Chapter XVII. The eighth degree — Defence of wrong-doing. (The opposite of the fifth degree of humility — a humble and straightforward disclosure of sins and evil thoughts.) There are many ways in which defence is made for sin. A man either says 'I did it not' or",
+            "pt-BR": "Capítulo XVII. O oitavo grau — a defesa dos pecados. (O oposto do quinto grau da humildade — a revelação humilde e sincera dos pecados e maus pensamentos.)"
           }
         },
         {
           "id": "c18",
           "title": {
-            "en-US": "Chapter XVIII. The ninth degree — Dishonest confession. (The oppo- site of the fourth degree of humility, willing endurance of hardship as a matter of obedience.) But although defences of this kind are considered so wrong that they are called by the PropKet evil"
+            "en-US": "Chapter XVIII. The ninth degree — Dishonest confession. (The oppo- site of the fourth degree of humility, willing endurance of hardship as a matter of obedience.) But although defences of this kind are considered so wrong that they are called by the PropKet evil",
+            "pt-BR": "Capítulo XVIII. O nono grau — a confissão fingida. (O oposto do quarto grau da humildade — suportar de bom grado as durezas por obediência.)"
           }
         },
         {
           "id": "c19",
           "title": {
-            "en-US": "Chapter XIX. The tenth degree — Rebellion. (The opposite of the third degree of humility — Obedient submission to superiors.) Unless by a merciful intervention of Providence this man quietly accepts the unanimous verdict —"
+            "en-US": "Chapter XIX. The tenth degree — Rebellion. (The opposite of the third degree of humility — Obedient submission to superiors.) Unless by a merciful intervention of Providence this man quietly accepts the unanimous verdict —",
+            "pt-BR": "Capítulo XIX. O décimo grau — a rebelião. (O oposto do terceiro grau da humildade — a submissão obediente aos superiores.)"
           }
         },
         {
           "id": "c20",
           "title": {
-            "en-US": "Chapter XX. Eleventh degree — Freedom to sin. (The opposite of the second degree of humility — Forbearance to press personal desire. ) So after the tenth degree — which has been described as 'rebellion' — the man is at once caught"
+            "en-US": "Chapter XX. Eleventh degree — Freedom to sin. (The opposite of the second degree of humility — Forbearance to press personal desire. ) So after the tenth degree — which has been described as 'rebellion' — the man is at once caught",
+            "pt-BR": "Capítulo XX. Undécimo grau — a liberdade de pecar. (O oposto do segundo grau da humildade — não procurar satisfazer a vontade própria.)"
           }
         },
         {
           "id": "c21",
           "title": {
-            "en-US": "Chapter XXI. Twelfth degree — Habitual sin. (The opposite of the- first degree of humility — constant abstinence from sin for fear of God. ) But when, by the awful judgment of God, his first offences have been unpunished, the pleasure"
+            "en-US": "Chapter XXI. Twelfth degree — Habitual sin. (The opposite of the- first degree of humility — constant abstinence from sin for fear of God. ) But when, by the awful judgment of God, his first offences have been unpunished, the pleasure",
+            "pt-BR": "Capítulo XXI. Duodécimo grau — o hábito de pecar. (O oposto do primeiro grau da humildade — abster-se sempre do pecado por temor de Deus.)"
           }
         },
         {
           "id": "c22",
           "title": {
-            "en-US": "Chapter XXII. To what extent may prayer be offered for the incorrigible, and spiritually dead ?"
+            "en-US": "Chapter XXII. To what extent may prayer be offered for the incorrigible, and spiritually dead ?",
+            "pt-BR": "Capítulo XXII. Até que ponto se pode orar pelos incorrigíveis e espiritualmente mortos?"
           }
         }
       ]
