@@ -6,70 +6,154 @@
           "en-US": "The Prophecy of Simeon",
           "pt-BR": "A Profecia de Simeão"
         },
-        "meditation": {
-          "en-US": "When the holy elder Simeon took the Child Jesus in his arms and announced that He would be a sign of contradiction and that a sword of sorrow would pierce Mary's heart, her joy as Mother was overshadowed by grief. She accepted this prophetic sorrow in union with her Son's redeeming mission.",
-          "pt-BR": "Quando o santo ancião Simeão tomou o Menino Jesus nos braços e anunciou que Ele seria sinal de contradição e que uma espada de dor traspassaria o coração de Maria, a alegria de Mãe foi ofuscada pela tristeza. Ela aceitou essa dor profética em união com a missão redentora de seu Filho."
-        }
+        "gospel": {
+          "en-US": "And Simeon blessed them and said to Mary his mother: Behold this child is set for the fall and for the resurrection of many in Israel and for a sign which shall be contradicted. And thy own soul a sword shall pierce, that, out of many hearts thoughts may be revealed. (Lk 2:34–35)",
+          "pt-BR": "Simeão os abençoou, e disse a Maria, sua mãe: \"Eis que este Menino está posto para ruína e ressurgimento de muitos em Israel, e para ser alvo de contradição. E uma espada trespassará a tua alma! Assim se descobrirão os pensamentos escondidos nos corações de muitos.\" (Lc 2,34–35)"
+        },
+        "reflection": {
+          "en-US": "Mary accepted this prophetic sorrow in union with her Son's redeeming mission.",
+          "pt-BR": "Maria aceitou essa dor profética em união com a missão redentora de seu Filho."
+        },
+        "prayer": {
+          "en-US": "Ah, my blessed Mother, not just one sword, then, but as many swords as my sins have been, have I driven into your heart. Ah, my Lady, it is not you, the innocent one, but I, guilty of so many crimes, who deserve the punishment. But since you have chosen to suffer so much for me, obtain for me through your merits a great sorrow for my sins and patience in bearing the trials of this life, which will always be light compared to what I deserve, for I have so many times merited hell. Amen.",
+          "pt-BR": "Ah Mãe minha bendita, não uma só espada, pois, mas tantas espadas quantos foram os meus pecados, eu acrescentei ao vosso coração. Ah senhora, não a vós inocente, mas a mim réu de tantos delitos se devem as penas. Mas já que vós quisestes padecer tanto por mim, ah, pelos vossos méritos impetrai-me uma grande dor das minhas culpas e paciência em sofrer os trabalhos desta vida, que sempre serão leves para os meus deméritos, pois tantas vezes mereci o inferno. Amém."
+        },
+        "image": "images/1-prophecy.webp",
+        "imageCaption": "Philippe de Champaigne — The Presentation in the Temple (1648)",
+        "imageAttribution": "Public Domain · Wikimedia Commons",
+        "ordinalFem": "Primeira"
       },
       {
         "name": {
           "en-US": "The Flight into Egypt",
           "pt-BR": "A Fuga para o Egito"
         },
-        "meditation": {
-          "en-US": "An angel warns Joseph to flee with Mary and the Child to Egypt to escape Herod's massacre. Mary, far from her homeland, is a refugee carrying God Himself. She trusted in Providence even in exile and uncertainty.",
-          "pt-BR": "Um anjo avisa José para fugir com Maria e o Menino para o Egito a fim de escapar do massacre de Herodes. Maria, longe de sua pátria, é refugiada carregando o próprio Deus. Confiou na Providência mesmo no exílio e na incerteza."
-        }
+        "gospel": {
+          "en-US": "And after they were departed, behold an angel of the Lord appeared in sleep to Joseph, saying: Arise, and take the child and his mother, and fly into Egypt: and be there until I shall tell thee. For it will come to pass that Herod will seek the child to destroy him. Who arose, and took the child and his mother by night, and retired into Egypt: and he was there until the death of Herod: (Mt 2:13–14)",
+          "pt-BR": "Tendo eles partido, eis que um anjo do Senhor apareceu em sonhos a José, e lhe disse: \"Levanta-te, toma o menino e sua mãe, foge para Egipto, e fica lá até que eu te avise, porque Herodes vai procurar o menino para lhe tirar a vida.\" E ele, levantando-se de noite, tomou o menino e sua mãe, e retirou-se para o Egipto. (Mt 2,13–14)"
+        },
+        "reflection": {
+          "en-US": "Far from her homeland, Mary is a refugee carrying God Himself. She trusted in Providence even in exile and uncertainty.",
+          "pt-BR": "Longe de sua pátria, Maria é refugiada carregando o próprio Deus. Confiou na Providência mesmo no exílio e na incerteza."
+        },
+        "prayer": {
+          "en-US": "So then, O Mary, even after your Son died at the hands of men who persecuted him unto death, not even these ungrateful ones have ceased to persecute him with their sins and to continue to afflict you, sorrowful Mother? And one of them, O God, have I also been? Ah, my sweetest Mother, obtain for me tears to weep for so great an ingratitude. And then, by the sufferings you endured on the journey to Egypt, assist me with your help on the journey I am making toward eternity, so that in the end I may come with you to love my persecuted Savior in the homeland of the blessed. Amen.",
+          "pt-BR": "Pois, ó Maria, mesmo depois que o vosso Filho morreu pelas mãos dos homens, que o perseguiram até à morte, nem sequer estes ingratos acabaram de persegui-lo com os seus pecados e de continuar a afligir-vos, Mãe dolorosa? E um destes, oh Deus, fui também eu? Ah mãe minha dulcíssima, impetrai-me lágrimas para chorar tamanha ingratidão. E depois, pelos padecimentos que padecestes na viagem ao Egito, assisti-me com o vosso auxílio na viagem que estou fazendo rumo à eternidade, para que enfim possa ir convosco amar o meu perseguido Salvador na pátria dos bem-aventurados. Amém."
+        },
+        "image": "images/2-flight.webp",
+        "imageCaption": "Adam Elsheimer — The Flight into Egypt (1609)",
+        "imageAttribution": "Public Domain · Wikimedia Commons",
+        "ordinalFem": "Segunda"
       },
       {
         "name": {
           "en-US": "The Loss of Jesus in the Temple",
           "pt-BR": "A Perda de Jesus no Templo"
         },
-        "meditation": {
-          "en-US": "On returning from Jerusalem, Mary and Joseph discover that the twelve-year-old Jesus is not in their company. For three days they search in grief and anxiety, until they find Him in the Temple. This sorrow purified their faith and trust.",
-          "pt-BR": "Ao retornar de Jerusalém, Maria e José descobrem que Jesus, com doze anos, não está em sua companhia. Por três dias buscam com angústia e tristeza, até encontrá-Lo no Templo. Essa dor purificou a fé e a confiança deles."
-        }
+        "gospel": {
+          "en-US": "And it came to pass, that, after three days, they found him in the temple, sitting in the midst of the doctors, hearing them and asking them questions. And all that heard him were astonished at his wisdom and his answers. And seeing him, they wondered. And his mother said to him: Son, why hast thou done so to us? Behold thy father and I have sought thee sorrowing. (Lk 2:46–48)",
+          "pt-BR": "Aconteceu que, três dias depois, o encontraram no templo sentado no meio dos doutores, ouvindo-os e interrogando-os. E todos os que ouviam, estavam maravilhados da sua sabedoria e das suas respostas. Quando o viram, admiraram-se. E sua mãe disse-lhe: \"Filho, porque procedeste assim connosco? Eis que teu pai e eu te procurávamos cheios de aflição.\" (Lc 2,46–48)"
+        },
+        "reflection": {
+          "en-US": "Mary's anguish at the loss of Jesus teaches us to seek Him always and with great love.",
+          "pt-BR": "A angústia de Maria pela perda de Jesus nos ensina a buscá-Lo sempre e com grande amor."
+        },
+        "prayer": {
+          "en-US": "O blessed Virgin, why do you grieve seeking your lost Son? Do you not know where he is? Do you not see that he is in your heart? Do you not know that he feeds among the lilies? You yourself said: *Dilectus meus mihi et ego illi, qui pascitur inter lilia* (Cant. II, 16). These your thoughts and affections — all humble, pure, and holy — are all lilies that invite the divine Spouse to dwell in you.\n\nAh Mary, you sigh for Jesus — you who love nothing but Jesus? Let me sigh for him, and so many sinners who do not love him and who, by offending him, have lost him. My most lovable Mother, if through my fault your Son has not yet returned to my soul, do you bring it about that I may find him. I know well that he lets himself be found by those who seek him: *Bonus est Dominus animae quaerenti illum* (Lam. III, 25). But make me seek him as I ought to seek him. You are the door through which all find Jesus; through you I hope to find him too. Amen.",
+          "pt-BR": "Ó Virgem bendita, por que vos afligis procurando o vosso Filho perdido? Porventura não sabeis onde ele está? Pois não vedes que ele está no vosso coração? Não sabeis que ele se apascenta entre os lírios? Vós mesma dissestes: *Dilectus meus mihi et ego illi, qui pascitur inter lilia* (Ct 2,16). Estes vossos pensamentos e afetos, todos humildes, puros e santos, são todos lírios que chamam a habitar em vós o divino esposo.\n\nAh Maria, vós suspirais por Jesus, vós que não amais senão Jesus? Deixai-o suspirar a mim e a tantos pecadores que não o amam e, ofendendo-o, o perderam. Mãe minha amabilíssima, se por minha falta o vosso Filho ainda não voltou à minha alma, fazei vós que eu o encontre. Bem sei que ele se deixa encontrar de quem o procura: *Bonus est Dominus animae quaerenti illum* (Lm 3,25). Mas fazei vós que eu o procure como devo procurá-lo. Vós sois a porta pela qual todos encontram Jesus; por vós espero encontrá-lo também eu. Amém."
+        },
+        "image": "images/3-loss.webp",
+        "imageCaption": "Philippe de Champaigne — Jesus Found by His Parents in the Temple (1663)",
+        "imageAttribution": "Public Domain · Wikimedia Commons",
+        "ordinalFem": "Terceira"
       },
       {
         "name": {
           "en-US": "Mary Meets Jesus on the Way to Calvary",
           "pt-BR": "Maria Encontra Jesus no Caminho do Calvário"
         },
-        "meditation": {
-          "en-US": "Mary encounters her Son as He carries the Cross through the streets of Jerusalem. Their eyes meet, sharing a love deeper than words. She walks with Him on the way of sorrow, uniting her maternal suffering to His redemptive Passion.",
-          "pt-BR": "Maria encontra seu Filho carregando a Cruz pelas ruas de Jerusalém. Seus olhares se cruzam, partilhando um amor mais profundo que palavras. Ela caminha com Ele no caminho da dor, unindo seu sofrimento materno à Paixão redentora."
-        }
+        "gospel": {
+          "en-US": "And there followed him a great multitude of people and of women, who bewailed and lamented him. (Lk 23:27)",
+          "pt-BR": "Seguia-o uma grande multidão de povo e de mulheres, que batiam no peito, e o lamentavam. (Lc 23,27)"
+        },
+        "reflection": {
+          "en-US": "Mary walks with Him on the way of sorrow, uniting her maternal suffering to His redemptive Passion.",
+          "pt-BR": "Maria caminha com Ele no caminho da dor, unindo seu sofrimento materno à Paixão redentora."
+        },
+        "prayer": {
+          "en-US": "My sorrowful Mother, by the merit of the sorrow you felt in seeing your beloved Jesus led to death, obtain for me the grace to bear with patience the crosses God sends me too. Happy am I if I too can accompany you with my cross until death! You and Jesus, both innocent, carried a very heavy cross; and shall I, a sinner who have deserved hell, refuse mine? Ah, Immaculate Virgin, from you I hope for help to bear my crosses with patience. Amen.",
+          "pt-BR": "Mãe minha dolorosa, pelo mérito daquela dor que sentistes ao ver o vosso amado Jesus conduzido à morte, impetrai-me a graça de levar com paciência também eu aquelas cruzes que Deus me envia. Feliz de mim, se souber eu também acompanhar-vos com a minha cruz até à morte! Vós e Jesus inocentes carregastes uma cruz muito pesada, e eu pecador, que mereci o inferno, recusarei a minha? Ah Virgem imaculada, de vós espero socorro para sofrer com paciência as cruzes. Amém."
+        },
+        "image": "images/4-meeting.webp",
+        "imageCaption": "Bartolomé Esteban Murillo — Christ Bearing the Cross (c. 1665–75)",
+        "imageAttribution": "Public Domain · Wikimedia Commons",
+        "ordinalFem": "Quarta"
       },
       {
         "name": {
           "en-US": "The Crucifixion and Death of Jesus",
           "pt-BR": "A Crucificação e a Morte de Jesus"
         },
-        "meditation": {
-          "en-US": "Mary stands at the foot of the Cross as her Son is crucified. She does not flee; she remains, offering her own soul in union with the sacrifice of Calvary. No human suffering has ever equaled the compassion of the Mother of God at the Cross.",
-          "pt-BR": "Maria fica ao pé da Cruz enquanto seu Filho é crucificado. Ela não foge; permanece, oferecendo sua própria alma em união com o sacrifício do Calvário. Nenhum sofrimento humano jamais igualou a compaixão da Mãe de Deus diante da Cruz."
-        }
+        "gospel": {
+          "en-US": "Now there stood by the cross of Jesus, his mother and his mother's sister, Mary of Cleophas, and Mary Magdalen. When Jesus therefore had seen his mother and the disciple standing whom he loved, he saith to his mother: Woman, behold thy son. After that, he saith to the disciple: Behold thy mother. And from that hour, the disciple took her to his own. (Jn 19:25–27)",
+          "pt-BR": "Junto à cruz de Jesus estavam sua Mãe, a irmã de sua Mãe, Maria, mulher de Cléofas, e Maria Madalena. Jesus, vendo sua Mãe, e, junto dela, o discípulo que amava, disse a sua Mãe: \"Mulher, eis o teu filho.\" Depois disse ao discípulo: \"Eis a tua Mãe.\" E, desta hora por diante, a levou o discípulo para sua casa. (Jo 19,25–27)"
+        },
+        "reflection": {
+          "en-US": "She stood, not collapsed in despair, but upright in suffering love. At Calvary, Mary became Mother of all the redeemed.",
+          "pt-BR": "Ela estava de pé, não prostrada em desespero, mas erguida no amor sofredor. No Calvário, Maria tornou-se Mãe de todos os remidos."
+        },
+        "prayer": {
+          "en-US": "Ah, most sorrowful of all mothers, your Son has died, then — a Son so lovable and who loved you so much? Weep, for you have reason to weep. Who can ever console you? Only this thought can console you: that Jesus by his death has conquered hell, has opened paradise — previously closed — to men, and has won so many souls. From that throne of the cross he shall reign over so many hearts that, conquered by his love, shall serve him with love.\n\nDo not disdain meanwhile, O my Mother, to keep me near to weep with you, since I have more reason than you to weep for the offenses I have committed against him. Ah Mother of Mercy, I first by the death of my Redeemer and then by the merits of your sorrows hope for pardon and for my eternal salvation. Amen.",
+          "pt-BR": "Ah Mãe a mais dolorosa de todas as mães, morreu pois o vosso Filho, filho tão amável e que tanto vos amava? Chorai, que tendes razão de chorar. Quem jamais poderá consolar-vos? Só pode consolar-vos o pensamento de que Jesus com a sua morte venceu o inferno, abriu o paraíso aos homens já fechado, conquistou tantas almas. Naquele trono da cruz ele há de reinar sobre tantos corações que, vencidos pelo seu amor, com amor o servirão.\n\nNão desdenheis entretanto, ó mãe minha, de ter-me perto a chorar convosco, pois eu tenho mais razão que vós de chorar pelas ofensas que lhe fiz. Ah mãe de misericórdia, eu primeiramente pela morte do meu Redentor e depois pelos méritos de vossas dores espero o perdão e a minha eterna salvação. Amém."
+        },
+        "image": "images/5-crucifixion.webp",
+        "imageCaption": "Bartolomé Esteban Murillo — Christ on the Cross (c. 1670)",
+        "imageAttribution": "Public Domain · Wikimedia Commons",
+        "ordinalFem": "Quinta"
       },
       {
         "name": {
           "en-US": "Jesus Is Taken Down from the Cross",
           "pt-BR": "Jesus É Descido da Cruz"
         },
-        "meditation": {
-          "en-US": "When Jesus is taken down from the Cross, His lifeless body is placed in Mary's arms. This moment — the Pietà — is the consummation of all her sorrows. She holds in her arms the same body she bore in her womb, now broken for our salvation.",
-          "pt-BR": "Quando Jesus é descido da Cruz, Seu corpo sem vida é colocado nos braços de Maria. Esse momento — a Pietà — é o cume de todas as suas dores. Ela segura nos braços o mesmo corpo que carregou em seu seio, agora partido por nossa salvação."
-        }
+        "gospel": {
+          "en-US": "And after these things, Joseph of Arimathea (because he was a disciple of Jesus, but secretly for fear of the Jews), besought Pilate that he might take away the body of Jesus. And Pilate gave leave. He came therefore and took away the body of Jesus. (Jn 19:38)",
+          "pt-BR": "Depois disto, José de Arimateia, que era discípulo de Jesus, ainda que oculto por medo dos Judeus, rogou a Pilatos que lhe deixasse levar o corpo de Jesus. Pilatos permitiu-lho. Foi, pois, e tomou o corpo de Jesus. (Jo 19,38)"
+        },
+        "reflection": {
+          "en-US": "She who had wrapped Him in swaddling clothes at Bethlehem now holds His body in her arms. Her love never wavered.",
+          "pt-BR": "Ela, que O envolvera em faixas em Belém, agora segura o seu corpo nos braços. Seu amor nunca vacilou."
+        },
+        "prayer": {
+          "en-US": "O sorrowful Virgin, O soul great in virtue and great also in suffering — since both your virtues and your sorrows spring from that great fire of love you bear for God, while your heart knows how to love nothing but God — ah, Mother, have pity on me, who have not loved God and have so greatly offended him. Your sorrows give me great confidence to hope for pardon. But this is not enough for me; I wish to love my Lord; and who could better obtain this for me than you, who are the Mother of Fair Love? Ah Mary, you console all; console me too. Amen.",
+          "pt-BR": "Ó Virgem dolorosa, ó alma grande nas virtudes e grande também nas dores, pois assim estas como aquelas nascem daquele grande incêndio de amor que tendes a Deus, enquanto o vosso coração não sabe amar senão a Deus. Ah Mãe, tende piedade de mim, que não amei a Deus e tanto o ofendi. As vossas dores me dão grande confiança para esperar o perdão. Mas isto não me basta: eu quero amar o meu Senhor; e quem mais poderá impetrar-mo senão vós, que sois a mãe do belo amor? Ah Maria, vós consolais a todos; consolai-me a mim também. Amém."
+        },
+        "image": "images/6-descent.webp",
+        "imageCaption": "William-Adolphe Bouguereau — Pietà (1876)",
+        "imageAttribution": "Public Domain · Wikimedia Commons",
+        "ordinalFem": "Sexta"
       },
       {
         "name": {
           "en-US": "The Burial of Jesus",
-          "pt-BR": "A Sepultação de Jesus"
+          "pt-BR": "O Sepultamento de Jesus"
         },
-        "meditation": {
-          "en-US": "Mary watches as the body of her Son is wrapped in a shroud and placed in the sealed tomb. She is left in the silence of Holy Saturday — stripped of everything, clinging only to faith and hope. Her perseverance in this darkness is a model for all who suffer.",
-          "pt-BR": "Maria observa enquanto o corpo de seu Filho é envolto em mortalha e colocado no túmulo selado. Ela fica no silêncio do Sábado Santo — despojada de tudo, agarrada apenas à fé e à esperança. Sua perseverança nessa escuridão é modelo para todos que sofrem."
-        }
+        "gospel": {
+          "en-US": "They took therefore the body of Jesus and bound it in linen cloths, with the spices, as the manner of the Jews is to bury. Now there was in the place where he was crucified a garden: and in the garden a new sepulchre, wherein no man yet had been laid. There, therefore, because of the parasceve of the Jews, they laid Jesus: because the sepulchre was nigh at hand. (Jn 19:40–42)",
+          "pt-BR": "Tomaram o corpo de Jesus e envolveram-no em lençóis com aromas, segundo a maneira de sepultar usada entre os Judeus. Ora, no lugar em que Jesus foi crucificado, havia um horto, e no horto um sepulcro novo, em que ninguém ainda tinha sido sepultado. Por ser o dia da Preparação dos Judeus, e o sepulcro estar perto, depositaram lá Jesus. (Jo 19,40–42)"
+        },
+        "reflection": {
+          "en-US": "Mary is left in the silence of Holy Saturday, clinging only to faith and hope.",
+          "pt-BR": "Maria fica no silêncio do Sábado Santo, agarrada apenas à fé e à esperança."
+        },
+        "prayer": {
+          "en-US": "My sorrowful Mother, I do not wish to leave you alone to weep; no, I wish to accompany you with my tears as well. This is the grace I ask of you today: obtain for me a continual memory and tender devotion toward the Passion of Jesus and yours, so that all the days remaining to me of life may serve for nothing else than to weep over the sorrows of you, my Mother, and of my Redeemer. These sorrows I hope will, at the moment of death, give me confidence and strength not to despair at the sight of the offenses I have committed against my Lord. These shall obtain for me pardon, perseverance, and paradise, where I hope then to rejoice with you and sing the infinite mercies of my God for all eternity. So I hope, so may it be. Amen, amen.",
+          "pt-BR": "Mãe minha dolorosa, não vos quero deixar sozinha a chorar, não; eu vos quero acompanhar ainda com as minhas lágrimas. Esta graça hoje vos peço: obtende-me uma memória contínua com uma terna devoção para com a Paixão de Jesus e vossa, para que todos os dias que me restam de vida não me sirvam senão para chorar as dores de vós, mãe minha, e do meu Redentor. Estas dores eu espero que no ponto da morte hão de dar-me confiança e fortaleza para não desesperar-me à vista das ofensas que fiz ao meu Senhor. Estas hão de impetrar-me o perdão, a perseverança, o paraíso, onde espero depois alegrar-me convosco e cantar as misericórdias infinitas do meu Deus por toda a eternidade; assim espero, assim seja. Amém, amém."
+        },
+        "image": "images/7-burial.webp",
+        "imageCaption": "Caravaggio — The Entombment of Christ (c. 1603)",
+        "imageAttribution": "Public Domain · Wikimedia Commons",
+        "ordinalFem": "Sétima"
       }
     ]
   },
@@ -132,7 +216,19 @@
           "type": "heading",
           "text": {
             "en-US": "{{ordinal}} Sorrow: {{name}}",
-            "pt-BR": "{{ordinal}} Dor: {{name}}"
+            "pt-BR": "{{ordinalFem}} Dor: {{name}}"
+          }
+        },
+        {
+          "type": "image",
+          "src": "{{image}}",
+          "caption": {
+            "en-US": "{{imageCaption}}",
+            "pt-BR": "{{imageCaption}}"
+          },
+          "attribution": {
+            "en-US": "{{imageAttribution}}",
+            "pt-BR": "{{imageAttribution}}"
           }
         },
         {
@@ -152,7 +248,24 @@
         },
         {
           "type": "meditation",
-          "text": "{{meditation}}"
+          "text": "{{gospel}}"
+        },
+        {
+          "type": "meditation",
+          "text": "{{reflection}}"
+        },
+        {
+          "type": "collapsible",
+          "title": {
+            "en-US": "Prayer of St. Alphonsus",
+            "pt-BR": "Oração de Santo Afonso"
+          },
+          "sections": [
+            {
+              "type": "meditation",
+              "text": "{{prayer}}"
+            }
+          ]
         },
         {
           "type": "prayer",

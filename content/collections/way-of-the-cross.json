@@ -107,13 +107,6 @@
 				},
 				{
 					"kind": "item",
-					"ref": "practice/seven-sorrows-scriptural",
-					"seeAlso": [
-						"collection/marian"
-					]
-				},
-				{
-					"kind": "item",
 					"ref": "practice/stabat-mater"
 				}
 			]
