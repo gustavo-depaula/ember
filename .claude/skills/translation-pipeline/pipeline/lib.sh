@@ -53,7 +53,7 @@ codexUsed() {
   print $used
 }
 codexOk() { local u=$(codexUsed); [[ -z ${NO_CODEX:-} && -n $u ]] && (( u < ${CODEX_LIMIT:-99} )); }
-# Gemini (agy, Argon high) stands in for Codex's full read while Codex's week is
+# Gemini (agy, Neon high) stands in for Codex's full read while Codex's week is
 # spent: in the Nov 26 planted-error trial it caught 13 of 14 meaning errors,
 # Codex's level. Its week is small (~25 calls spent 9%), so it takes full reads
 # only, never deltas. Usage is read from agy /usage at most every 5 minutes.
@@ -66,7 +66,7 @@ geminiUsed() {
   [[ -s $f ]] && print $(<$f)
 }
 geminiOk() { local u=$(geminiUsed); [[ -z ${NO_GEMINI:-} && -n $u ]] && (( u < ${GEMINI_LIMIT:-95} )); }
-geminiModel=${GEMINI_MODEL:-gemini-4-argon-high}
+geminiModel=${GEMINI_MODEL:-gemini-4-neon-high}
 # Codex translation calls wait under CODEX_GEN_LIMIT (default 97%): at 100% a
 # call fails, and two failures fail the span or send it to a Claude agent session.
 waitForCodex() {
@@ -152,10 +152,14 @@ reviewCall() { # name engine [system-prompt-file]
     claudeCall $sys $run/$name.prompt.md $run/$name.json
   elif [[ $eng == gemini ]]; then
     checkDeadline
-    # The prompt goes in on stdin as one stream-json message: a whole book's
-    # read is past the argv limit. No tools are needed; the sandbox keeps it so.
-    { print "Answer directly in the format the instructions ask for. Do not use any tools, do not read or write files: everything you need is below."; print; cat $sys; print; print -- ---; print; cat $run/$name.prompt.md } > $run/$name.gemini.md
+    # The task goes in as a file the model reads: since Dec 1 agy cuts a message
+    # past ~190 KB (a whole book's read is up to ~500 KB), while a file of any
+    # size is read in full (tested with words planted mid-file). The sandbox
+    # keeps the model from writing anything.
+    { cat $sys; print; print -- ---; print; cat $run/$name.prompt.md } > $run/$name.gemini.md
     mkdir -p $run/gemini-cwd $here/gemini-slots
+    cp $run/$name.gemini.md $run/gemini-cwd/task.md
+    print "The file task.md in the current directory holds your whole task: the instructions, then the material to review. It is long: read all of it, every part, in order, before you answer. Then answer directly in the format the instructions ask for. Do not write or change any file." > $run/$name.gemini.msg
     # At most GEMINI_SLOTS (default 2) reads at once: agy has a five-hour limit too.
     local gs= i
     while [[ -z $gs ]]; do
@@ -166,7 +170,7 @@ reviewCall() { # name engine [system-prompt-file]
       done
       [[ -z $gs ]] && sleep 30
     done
-    python3.13 -c "import json,sys; print(json.dumps({'event':'user','message':{'role':'user','content':open(sys.argv[1]).read()}}))" $run/$name.gemini.md \
+    python3.13 -c "import json,sys; print(json.dumps({'event':'user','message':{'role':'user','content':open(sys.argv[1]).read()}}))" $run/$name.gemini.msg \
       | ( cd $run/gemini-cwd && agy --input-format stream-json --output-format stream-json --model $geminiModel --print-timeout 3600s --sandbox -p= ) > $run/$name.gemini.jsonl 2> $run/$name.log
     python3.13 -c "
 import json,sys
