@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "Benson's Advent sermons preached in Westminster Cathedral (1913): the Catholic faith as a union of apparent contradictions, as in its Lord, God and Man: peace and war, wealth and poverty, sanctity and sin, joy and sorrow, love of God and of man, faith and reason, authority and liberty, corporateness and individualism, meekness and violence, the Seven Words, and life and death.",
-    "pt-BR": "Sermões de Benson (1913): a fé católica como união de contradições aparentes, como em seu Senhor, Deus e Homem: paz e guerra, riqueza e pobreza, santidade e pecado, alegria e tristeza, amor a Deus e ao homem, fé e razão, autoridade e liberdade, espírito de corpo e individualismo, mansidão e violência, as Sete Palavras, vida e morte."
+    "pt-BR": "Sermões de Advento pregados por Benson na Catedral de Westminster (1913): a fé católica como união de contradições aparentes, como em seu Senhor, Deus e Homem: paz e guerra, riqueza e pobreza, santidade e pecado, alegria e tristeza, amor a Deus e ao homem, fé e razão, autoridade e liberdade, espírito de corpo e individualismo, mansidão e violência, as Sete Palavras, vida e morte."
   },
   "composed": 1913,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "benson/paradoxes-of-catholicism",
   "editions": {
     "en-US": {
       "editor": "Robert Hugh Benson (London: Hutchinson, 1913)",
       "year": 1913
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,73 +44,85 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Introductory"
+        "en-US": "Introductory",
+        "pt-BR": "Introdução"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "I. Peace and War"
+        "en-US": "I. Peace and War",
+        "pt-BR": "I. Paz e Guerra"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "II. Wealth and Poverty"
+        "en-US": "II. Wealth and Poverty",
+        "pt-BR": "II. Riqueza e Pobreza"
       }
     },
     {
       "id": "chapter-04",
       "title": {
-        "en-US": "III. Sanctity and Sin"
+        "en-US": "III. Sanctity and Sin",
+        "pt-BR": "III. Santidade e Pecado"
       }
     },
     {
       "id": "chapter-05",
       "title": {
-        "en-US": "IV. Joy and Sorrow"
+        "en-US": "IV. Joy and Sorrow",
+        "pt-BR": "IV. Alegria e Tristeza"
       }
     },
     {
       "id": "chapter-06",
       "title": {
-        "en-US": "V. Love of God and Love of Man"
+        "en-US": "V. Love of God and Love of Man",
+        "pt-BR": "V. Amor a Deus e Amor ao Homem"
       }
     },
     {
       "id": "chapter-07",
       "title": {
-        "en-US": "VI. Faith and Reason"
+        "en-US": "VI. Faith and Reason",
+        "pt-BR": "VI. Fé e Razão"
       }
     },
     {
       "id": "chapter-08",
       "title": {
-        "en-US": "VII. Authority and Liberty"
+        "en-US": "VII. Authority and Liberty",
+        "pt-BR": "VII. Autoridade e Liberdade"
       }
     },
     {
       "id": "chapter-09",
       "title": {
-        "en-US": "VIII. Corporateness and Individualism"
+        "en-US": "VIII. Corporateness and Individualism",
+        "pt-BR": "VIII. Espírito de Corpo e Individualismo"
       }
     },
     {
       "id": "chapter-10",
       "title": {
-        "en-US": "IX. Meekness and Violence"
+        "en-US": "IX. Meekness and Violence",
+        "pt-BR": "IX. Mansidão e Violência"
       }
     },
     {
       "id": "chapter-11",
       "title": {
-        "en-US": "X. The Seven Words"
+        "en-US": "X. The Seven Words",
+        "pt-BR": "X. As Sete Palavras"
       }
     },
     {
       "id": "chapter-12",
       "title": {
-        "en-US": "XI. Life and Death"
+        "en-US": "XI. Life and Death",
+        "pt-BR": "XI. Vida e Morte"
       }
     }
   ]
