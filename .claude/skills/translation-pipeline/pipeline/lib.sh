@@ -57,10 +57,12 @@ codexOk() { local u=$(codexUsed); [[ -z ${NO_CODEX:-} && -n $u ]] && (( u < ${CO
 # spent: in the Nov 26 planted-error trial it caught 13 of 14 meaning errors,
 # Codex's level. Its week is small (~25 calls spent 9%), so it takes full reads
 # only, never deltas. Usage is read from agy /usage at most every 5 minutes.
+# Reads as 100 while agy's five-hour limit is spent (Dec 1: every read then
+# failed and fell back to a Claude full read).
 geminiUsed() {
   local f=$here/gemini-usage
   if [[ ! -s $f ]] || (( $(date +%s) - $(stat -f %m $f) > 300 )); then
-    ( cd /tmp && agy -p /usage 2>/dev/null ) | awk -F'\t' '/^Gemini Models/ && /Weekly/ {sub("%","",$3); print 100-$3; exit}' > $f.new
+    ( cd /tmp && agy -p /usage 2>/dev/null ) | awk -F'\t' '/^Gemini Models/ {sub("%","",$3); if (/Weekly/) w=100-$3; if (/Five Hour/) h=$3} END {if (w != "") print (h != "" && h < 5) ? 100 : w}' > $f.new
     [[ -s $f.new ]] && mv $f.new $f || rm -f $f.new
   fi
   [[ -s $f ]] && print $(<$f)
