@@ -262,12 +262,24 @@ while true; do
   fi
   R2 prompt content/books/$book $run/$name.prompt.md $r $mode ${${(M)mode:#delta}:+$run/changes-$n.json}
   result=
-  for attempt in 1 2; do
+  attempt=1
+  while (( attempt <= 2 )); do
     log "$name: start ($mode, $eng)"
     reviewCall $name $eng
     result=$(R2 apply content/books/$book $run/$name.last.md $r $eng $mode $run/changes-$r.json 2>> $run/$name.log) && break
+    # Gemini out of quota mid-read: wait for Gemini or Codex rather than
+    # spending a Claude full read on it (Dec 1: agy's five-hour limit ran out
+    # under two reads at once, and both books fell back to Claude).
+    if [[ $eng == gemini ]] && grep -q 'quota reached' $run/$name.gemini.jsonl 2>/dev/null; then
+      print 100 > $here/gemini-usage
+      log "$name: gemini quota reached; waiting for Gemini or Codex"
+      while ! codexOk && ! geminiOk; do checkDeadline; sleep 600; done
+      codexOk && eng=codex || eng=gemini
+      continue
+    fi
     log "$name: no usable answer from $eng (attempt $attempt)"
     eng=claude
+    (( attempt++ ))
   done
   [[ -n $result ]] || { log "$name: FAILED"; print FAILED > $run/DONE; return 1; }
   print $mode > $run/$name.mode; print $eng > $run/$name.engine
