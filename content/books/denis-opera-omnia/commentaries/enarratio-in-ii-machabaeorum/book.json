@@ -24,7 +24,8 @@
     }
   ],
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "toc": [
     {
@@ -306,8 +307,17 @@
       ]
     }
   ],
-  "commentsOn": ["2-machabees"],
+  "commentsOn": [
+    "2-machabees"
+  ],
   "arrived": {
     "la": "2026-10-21"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
+    }
   }
 }
