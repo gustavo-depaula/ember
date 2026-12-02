@@ -548,7 +548,9 @@ export function createDesk(env: Env, target: Desk['target']) {
 }
 
 // A run as the page shows it. One that has said nothing for too long is shown as what it is.
-export function asRun(row: Pick<RunRow, 'status' | 'activity' | 'error' | 'updatedAt'>): Run {
+export function asRun(
+  row: Pick<RunRow, 'status' | 'activity' | 'updatedAt'> & { error?: string | null },
+): Run {
   const silent = Date.now() - Date.parse(row.updatedAt) > silentAfterMs
   if (row.status !== 'failed' && silent) {
     return {
