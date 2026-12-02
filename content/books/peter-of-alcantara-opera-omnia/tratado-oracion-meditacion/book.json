@@ -14,12 +14,13 @@
   "description": {
     "es-ES": "El manual de oración mental de san Pedro de Alcántara (c. 1556): siete meditaciones para los días de la semana, siete sobre la pasión, las seis partes de la oración, ocho avisos, y la segunda parte sobre la devoción, sus ayudas, estorbos y tentaciones. Las meditaciones de la primera parte se apoyan en el Libro de la oración y meditación de fray Luis de Granada.",
     "en-US": "St. Peter of Alcántara's handbook of mental prayer (c. 1556): seven meditations for the days of the week, seven on the Passion, the six parts of prayer, eight counsels, and a second part on devotion, its aids, hindrances and temptations. The meditations of Part I draw on Luis de Granada's Libro de la oración y meditación. English: G. S. Hollings's edition (1905), which differs from the Spanish in places (it abridges some meditations and lacks the dedicatory prologue).",
-    "pt-BR": "O manual de oração mental de São Pedro de Alcântara (c. 1556): sete meditações para os dias da semana, sete sobre a Paixão, as seis partes da oração, oito avisos e a segunda parte sobre a devoção, seus auxílios, obstáculos e tentações."
+    "pt-BR": "O manual de oração mental de São Pedro de Alcântara (c. 1556): sete meditações para os dias da semana, sete sobre a Paixão, as seis partes da oração, oito avisos e a segunda parte sobre a devoção, seus auxílios, obstáculos e tentações. As meditações da primeira parte apoiam-se no Livro da oração e meditação de Frei Luís de Granada."
   },
   "composed": "1556",
   "languages": [
     "es-ES",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "peter-of-alcantara/tratado-oracion-meditacion",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "G. S. Hollings (ed., after the 1632 Willoughby translation)",
       "year": 1905
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "es-ES",
+      "year": 2026
     }
   },
   "sources": [
@@ -62,84 +68,96 @@
     {
       "id": "prologo",
       "title": {
-        "es-ES": "Prólogo"
+        "es-ES": "Prólogo",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "parte-1",
       "title": {
         "es-ES": "Primera parte",
-        "en-US": "The First Part"
+        "en-US": "The First Part",
+        "pt-BR": "Primeira parte"
       },
       "children": [
         {
           "id": "p1-c1",
           "title": {
             "es-ES": "Capítulo I. Del fruto que se saca de la oración y meditación",
-            "en-US": "Chapter I. Of the fruit to be derived from prayer and meditation"
+            "en-US": "Chapter I. Of the fruit to be derived from prayer and meditation",
+            "pt-BR": "Capítulo I. Do fruto que se tira da oração e da meditação"
           }
         },
         {
           "id": "p1-c2",
           "title": {
             "es-ES": "Capítulo II. De la materia de la meditación",
-            "en-US": "Chapter II. Of the subject-matter of meditation"
+            "en-US": "Chapter II. Of the subject-matter of meditation",
+            "pt-BR": "Capítulo II. Da matéria da meditação"
           }
         },
         {
           "id": "p1-c2-dias",
           "title": {
             "es-ES": "Las siete meditaciones de la semana",
-            "en-US": "The seven meditations for the days of the week"
+            "en-US": "The seven meditations for the days of the week",
+            "pt-BR": "As sete meditações da semana"
           },
           "children": [
             {
               "id": "p1-c2-lunes",
               "title": {
                 "es-ES": "Meditación del lunes",
-                "en-US": "Meditation for Monday"
+                "en-US": "Meditation for Monday",
+                "pt-BR": "Meditação da segunda-feira"
               }
             },
             {
               "id": "p1-c2-martes",
               "title": {
                 "es-ES": "Meditación del martes",
-                "en-US": "Meditation for Tuesday"
+                "en-US": "Meditation for Tuesday",
+                "pt-BR": "Meditação da terça-feira"
               }
             },
             {
               "id": "p1-c2-miercoles",
               "title": {
                 "es-ES": "Meditación del miércoles",
-                "en-US": "Meditation for Wednesday"
+                "en-US": "Meditation for Wednesday",
+                "pt-BR": "Meditação da quarta-feira"
               }
             },
             {
               "id": "p1-c2-jueves",
               "title": {
                 "es-ES": "Meditación del jueves",
-                "en-US": "Meditation for Thursday"
+                "en-US": "Meditation for Thursday",
+                "pt-BR": "Meditação da quinta-feira"
               }
             },
             {
               "id": "p1-c2-viernes",
               "title": {
                 "es-ES": "Meditación del viernes",
-                "en-US": "Meditation for Friday"
+                "en-US": "Meditation for Friday",
+                "pt-BR": "Meditação da sexta-feira"
               }
             },
             {
               "id": "p1-c2-sabado",
               "title": {
                 "es-ES": "Meditación del sábado",
-                "en-US": "Meditation for Saturday"
+                "en-US": "Meditation for Saturday",
+                "pt-BR": "Meditação do sábado"
               }
             },
             {
               "id": "p1-c2-domingo",
               "title": {
                 "es-ES": "Meditación del domingo",
-                "en-US": "Meditation for Sunday"
+                "en-US": "Meditation for Sunday",
+                "pt-BR": "Meditação do domingo"
               }
             }
           ]
@@ -148,70 +166,80 @@
           "id": "p1-c3",
           "title": {
             "es-ES": "Capítulo III. Del tiempo y fruto de estas meditaciones susodichas",
-            "en-US": "Chapter III. Of the time and fruit of these meditations"
+            "en-US": "Chapter III. Of the time and fruit of these meditations",
+            "pt-BR": "Capítulo III. Do tempo e do fruto destas meditações sobreditas"
           }
         },
         {
           "id": "p1-c4",
           "title": {
             "es-ES": "Capítulo IV. De las otras siete meditaciones de la sagrada pasión y de la manera que habemos de tener en meditarla",
-            "en-US": "Chapter IV. Of the seven other meditations on the Sacred Passion, and of the way in which we have to meditate"
+            "en-US": "Chapter IV. Of the seven other meditations on the Sacred Passion, and of the way in which we have to meditate",
+            "pt-BR": "Capítulo IV. Das outras sete meditações da sagrada paixão e do modo que havemos de ter em meditá-la"
           }
         },
         {
           "id": "p1-c4-dias",
           "title": {
             "es-ES": "Las siete meditaciones de la pasión",
-            "en-US": "The seven meditations on the Sacred Passion"
+            "en-US": "The seven meditations on the Sacred Passion",
+            "pt-BR": "As sete meditações da paixão"
           },
           "children": [
             {
               "id": "p1-c4-lunes",
               "title": {
                 "es-ES": "Meditación del lunes",
-                "en-US": "Meditation for Monday"
+                "en-US": "Meditation for Monday",
+                "pt-BR": "Meditação da segunda-feira"
               }
             },
             {
               "id": "p1-c4-martes",
               "title": {
                 "es-ES": "Meditación del martes",
-                "en-US": "Meditation for Tuesday"
+                "en-US": "Meditation for Tuesday",
+                "pt-BR": "Meditação da terça-feira"
               }
             },
             {
               "id": "p1-c4-miercoles",
               "title": {
                 "es-ES": "Meditación del miércoles",
-                "en-US": "Meditation for Wednesday"
+                "en-US": "Meditation for Wednesday",
+                "pt-BR": "Meditação da quarta-feira"
               }
             },
             {
               "id": "p1-c4-jueves",
               "title": {
                 "es-ES": "Meditación del jueves",
-                "en-US": "Meditation for Thursday"
+                "en-US": "Meditation for Thursday",
+                "pt-BR": "Meditação da quinta-feira"
               }
             },
             {
               "id": "p1-c4-viernes",
               "title": {
                 "es-ES": "Meditación del viernes",
-                "en-US": "Meditation for Friday"
+                "en-US": "Meditation for Friday",
+                "pt-BR": "Meditação da sexta-feira"
               }
             },
             {
               "id": "p1-c4-sabado",
               "title": {
                 "es-ES": "Meditación del sábado",
-                "en-US": "Meditation for Saturday"
+                "en-US": "Meditation for Saturday",
+                "pt-BR": "Meditação do sábado"
               }
             },
             {
               "id": "p1-c4-domingo",
               "title": {
                 "es-ES": "Meditación del domingo",
-                "en-US": "Meditation for Sunday"
+                "en-US": "Meditation for Sunday",
+                "pt-BR": "Meditação do domingo"
               }
             }
           ]
@@ -220,56 +248,64 @@
           "id": "p1-c5",
           "title": {
             "es-ES": "Capítulo V. De seis cosas que pueden entrevenir en el ejercicio de la oración",
-            "en-US": "Chapter V. Six things which may help in the exercise of prayer"
+            "en-US": "Chapter V. Six things which may help in the exercise of prayer",
+            "pt-BR": "Capítulo V. De seis coisas que podem intervir no exercício da oração"
           }
         },
         {
           "id": "p1-c6",
           "title": {
             "es-ES": "Capítulo VI. De la preparación que se requiere para antes de la oración",
-            "en-US": "Chapter VI. Of the previous preparation"
+            "en-US": "Chapter VI. Of the previous preparation",
+            "pt-BR": "Capítulo VI. Da preparação que se requer antes da oração"
           }
         },
         {
           "id": "p1-c7",
           "title": {
             "es-ES": "Capítulo VII. De la lección",
-            "en-US": "Chapter VII. Of the reading"
+            "en-US": "Chapter VII. Of the reading",
+            "pt-BR": "Capítulo VII. Da leitura"
           }
         },
         {
           "id": "p1-c8",
           "title": {
             "es-ES": "Capítulo VIII. De la meditación",
-            "en-US": "Chapter VIII. Of meditation"
+            "en-US": "Chapter VIII. Of meditation",
+            "pt-BR": "Capítulo VIII. Da meditação"
           }
         },
         {
           "id": "p1-c9",
           "title": {
             "es-ES": "Capítulo IX. Del hacimiento de gracias",
-            "en-US": "Chapter IX. Of the thanksgiving"
+            "en-US": "Chapter IX. Of the thanksgiving",
+            "pt-BR": "Capítulo IX. Da ação de graças"
           }
         },
         {
           "id": "p1-c10",
           "title": {
             "es-ES": "Capítulo X. Del ofrecimiento",
-            "en-US": "Chapter X. Of the offering of ourselves"
+            "en-US": "Chapter X. Of the offering of ourselves",
+            "pt-BR": "Capítulo X. Do oferecimento"
           }
         },
         {
           "id": "p1-c11",
           "title": {
             "es-ES": "Capítulo XI. De la petición",
-            "en-US": "Chapter XI. Of petition"
+            "en-US": "Chapter XI. Of petition",
+            "pt-BR": "Capítulo XI. Da petição"
           }
         },
         {
           "id": "p1-c12",
           "title": {
             "es-ES": "Capítulo XII. De algunos avisos que se deben tener en este santo ejercicio",
-            "en-US": "Chapter XII. Of certain counsels which should be observed in this holy exercise"
+            "en-US": "Chapter XII. Of certain counsels which should be observed in this holy exercise",
+            "pt-BR": "Capítulo XII. De alguns avisos que se devem ter neste santo exercício"
           }
         }
       ]
@@ -278,42 +314,48 @@
       "id": "parte-2",
       "title": {
         "es-ES": "Segunda parte: de la devoción",
-        "en-US": "The Second Part: Of Devotion"
+        "en-US": "The Second Part: Of Devotion",
+        "pt-BR": "Segunda parte: da devoção"
       },
       "children": [
         {
           "id": "p2-c1",
           "title": {
             "es-ES": "Capítulo I. Qué cosa sea devoción",
-            "en-US": "Chapter I. What is devotion"
+            "en-US": "Chapter I. What is devotion",
+            "pt-BR": "Capítulo I. Que coisa é a devoção"
           }
         },
         {
           "id": "p2-c2",
           "title": {
             "es-ES": "Capítulo II. De nueve cosas que ayudan a alcanzar la devoción",
-            "en-US": "Chapter II. Nine means of help to attain devotion"
+            "en-US": "Chapter II. Nine means of help to attain devotion",
+            "pt-BR": "Capítulo II. De nove coisas que ajudam a alcançar a devoção"
           }
         },
         {
           "id": "p2-c3",
           "title": {
             "es-ES": "Capítulo III. De diez cosas que impiden la devoción",
-            "en-US": "Chapter III. Ten hindrances to devotion"
+            "en-US": "Chapter III. Ten hindrances to devotion",
+            "pt-BR": "Capítulo III. De dez coisas que impedem a devoção"
           }
         },
         {
           "id": "p2-c4",
           "title": {
             "es-ES": "Capítulo IV. De las tentaciones más comunes que suelen fatigar a los que se dan a la oración, y de sus remedios",
-            "en-US": "Chapter IV. The temptations which most commonly assail those who give themselves to meditation, and their remedies"
+            "en-US": "Chapter IV. The temptations which most commonly assail those who give themselves to meditation, and their remedies",
+            "pt-BR": "Capítulo IV. Das tentações mais comuns que costumam afligir os que se dão à oração, e de seus remédios"
           }
         },
         {
           "id": "p2-c5",
           "title": {
             "es-ES": "Capítulo V. De algunos avisos necesarios para los que se dan a la oración",
-            "en-US": "Chapter V. Of certain necessary counsels for those who give themselves to prayer"
+            "en-US": "Chapter V. Of certain necessary counsels for those who give themselves to prayer",
+            "pt-BR": "Capítulo V. De alguns avisos necessários para os que se dão à oração"
           }
         }
       ]
