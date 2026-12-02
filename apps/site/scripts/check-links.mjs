@@ -36,10 +36,18 @@ function isThere(url) {
 }
 
 // A build limited to some books (EMBER_SITE_BOOKS, EMBER_SITE_PLAN) links to chapters it did not build.
-const partial =
-  !!process.env.EMBER_SITE_BOOKS ||
-  (!!process.env.EMBER_SITE_PLAN && JSON.parse(readFileSync(process.env.EMBER_SITE_PLAN, 'utf-8')).partial)
+const plan = process.env.EMBER_SITE_PLAN
+  ? JSON.parse(readFileSync(process.env.EMBER_SITE_PLAN, 'utf-8'))
+  : undefined
+const partial = !!process.env.EMBER_SITE_BOOKS || !!plan?.partial
 const bookLink = /^\/(pt\/livros|books)\/[^/]+\//
+// A planned build leaves the pages it did not render as published, and names them.
+const kept = new Set(
+  plan && existsSync(plan.keptPagesFile)
+    ? readFileSync(plan.keptPagesFile, 'utf-8').split('\n')
+    : [],
+)
+const isKept = (url) => kept.has(`${decodeURIComponent(url.split(/[?#]/)[0]).replace(/^\/|\/$/g, '')}/index.html`)
 
 const broken = new Map()
 let pages = 0
@@ -50,7 +58,7 @@ for (const file of htmlFiles(dist)) {
   for (const match of html.matchAll(/(?:href|src)="(\/[^"/][^"]*|\/)"/g)) {
     links++
     const url = match[1]
-    if (!isThere(url) && !(partial && bookLink.test(url))) {
+    if (!isThere(url) && !(partial && bookLink.test(url)) && !isKept(url)) {
       const list = broken.get(url) ?? []
       if (list.length < 3) list.push(file.slice(dist.length))
       broken.set(url, list)

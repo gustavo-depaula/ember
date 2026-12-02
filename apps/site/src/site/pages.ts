@@ -1,6 +1,7 @@
 // Every page of the site, as data. The catch-all route builds from this list,
 // and so do the sitemap and each page's hreflang links, so a page cannot exist
 // without being reachable and declared.
+import { createHash } from 'node:crypto'
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname } from 'node:path'
 import { getEntry } from '@/content/contentIndex'
@@ -282,22 +283,57 @@ export function listPages(): Promise<PageEntry[]> {
   return cached
 }
 
+// The page groups a deploy can leave as published, each a function of the inputs
+// digested for it, which all carry the build day: the window of dated pages moves
+// daily, and the first build of a day renders every group afresh.
+const groupOf = (page: Page): string | undefined => {
+  if (['mass', 'latinMass', 'office', 'calendarMonth', 'calendarDay'].includes(page.view))
+    return 'liturgy'
+  if (page.view === 'place' || page.view === 'church') return 'massTimes'
+  return undefined
+}
+
+async function groupDigests(code: string, liturgyInputs: string): Promise<Record<string, string>> {
+  const digest = (...parts: string[]) =>
+    createHash('sha256')
+      .update(JSON.stringify([code, isoDate(today), ...parts]))
+      .digest('hex')
+  return {
+    liturgy: digest(liturgyInputs),
+    // The places are grouped from the churches by code, so the churches are the input.
+    massTimes: digest(JSON.stringify((await directory()).map((country) => country.churches))),
+  }
+}
+
 // EMBER_SITE_PLAN (written by scripts/plan-build.mjs) names the books whose text
 // changed since the published build. A chapter page is a function of its book's
-// manifest and the site code, so the others are left as published: they stay in
-// this list, so the sitemap and hreflang links remain whole, but are not rendered,
-// and their paths are written out for the upload to keep them in the bucket.
+// manifest and the site code, so the others are left as published, as is a group
+// of pages whose inputs are those of the published build (`groupOf`). Pages left
+// as published stay in this list, so the sitemap and hreflang links remain whole,
+// but are not rendered, and their paths are written out for the upload to keep
+// them in the bucket.
 export async function pagesToRender(): Promise<PageEntry[]> {
   const all = await listPages()
   const planFile = process.env.EMBER_SITE_PLAN
   if (!planFile) return all
   const plan = JSON.parse(readFileSync(planFile, 'utf-8')) as {
+    code: string
     changedBooks: string[]
+    groups: Record<string, string>
+    liturgyInputs: string
     keptPagesFile: string
+    groupsFile: string
   }
   const changed = new Set(plan.changedBooks)
-  const isKept = ({ page }: PageEntry) => page.view === 'chapter' && !changed.has(page.id)
+  const digests = await groupDigests(plan.code, plan.liturgyInputs)
+  const unchangedGroups = new Set(
+    Object.keys(digests).filter((group) => plan.groups[group] === digests[group]),
+  )
+  console.log(`[plan] page groups left as published: ${[...unchangedGroups].join(', ') || 'none'}`)
+  const isKept = ({ page }: PageEntry) =>
+    (page.view === 'chapter' && !changed.has(page.id)) || unchangedGroups.has(groupOf(page) ?? '')
   mkdirSync(dirname(plan.keptPagesFile), { recursive: true })
+  writeFileSync(plan.groupsFile, JSON.stringify(digests))
   writeFileSync(
     plan.keptPagesFile,
     all
