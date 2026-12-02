@@ -1,0 +1,47 @@
+{
+  "id": "mental_prayer_bees",
+  "kind": "devotion",
+  "order": 72,
+  "name": {
+    "en-US": "The Bees of St. Francis de Sales",
+    "pt-BR": "As Abelhas de São Francisco de Sales"
+  },
+  "patronOf": {
+    "en-US": "Lingering where the text gives honey",
+    "pt-BR": "Demorar-se onde o texto dá mel"
+  },
+  "prayerExcerpt": {
+    "en-US": "St. Francis de Sales says that we should imitate the bees, which linger on a flower while they find honey there, and only then fly on to another.",
+    "pt-BR": "São Francisco de Sales diz que devemos imitar as abelhas, que se demoram numa flor enquanto acham mel, e só depois voam para outra."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/mental-prayer"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "The man about thirty-five: a square, open face, a broad forehead, a short straight nose, round brown eyes lifted in thought, thick straight brows, a short neat dark-blond beard and moustache, wavy dark-blond hair. A layman in a waistcoat and shirtsleeves, not a saint, no halo.",
+    "basis": "St. Francis de Sales's image of the bee that stays on a flower while it finds honey (Introduction to the Devout Life), which St. Alphonsus gives for reading in meditation.",
+    "excerpt": "content/practices/mental-prayer/flow.json, St. Alphonsus's counsel on reading in meditation (its second sentence; verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Ember, Mental Prayer (content/practices/mental-prayer)",
+        "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/mental-prayer"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

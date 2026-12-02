@@ -1,0 +1,47 @@
+{
+  "id": "mental_prayer_lamplight",
+  "kind": "devotion",
+  "order": 73,
+  "name": {
+    "en-US": "Meditation by Lamplight",
+    "pt-BR": "Meditação à Luz da Lamparina"
+  },
+  "patronOf": {
+    "en-US": "Asking light for the meditation",
+    "pt-BR": "Pedindo luz para a meditação"
+  },
+  "prayerExcerpt": {
+    "en-US": "My God, for the love of Jesus and Mary, enlighten me in this meditation, that I may draw profit from it.",
+    "pt-BR": "Meu Deus, pelo amor de Jesus e Maria, esclarecei-me nesta meditação, para que tire proveito dela."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/mental-prayer"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "The young woman about twenty: a narrow oval face, a high forehead, a long fine nose, large dark eyes lifted, straight dark brows, a small pointed chin, black hair in a simple low knot.",
+    "basis": "The prayer for light that opens St. Alphonsus's meditation, and his counsel to meditate with a book, 'at least in the beginning'.",
+    "excerpt": "content/practices/mental-prayer/flow.json, the third preparatory act (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Ember, Mental Prayer (content/practices/mental-prayer)",
+        "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/mental-prayer"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

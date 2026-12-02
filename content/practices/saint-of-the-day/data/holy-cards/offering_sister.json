@@ -1,0 +1,47 @@
+{
+  "id": "offering_sister",
+  "kind": "devotion",
+  "order": 66,
+  "name": {
+    "en-US": "The Nursing Sister's Morning Offering",
+    "pt-BR": "O Oferecimento da Irmã Enfermeira"
+  },
+  "patronOf": {
+    "en-US": "A day of service in the Heart of Jesus",
+    "pt-BR": "Um dia de serviço no Coração de Jesus"
+  },
+  "prayerExcerpt": {
+    "en-US": "Sacred Heart of Jesus, I trust in Thee.",
+    "pt-BR": "Sagrado Coração de Jesus, eu confio em Vós."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/morning-offering"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "The sister about forty: a round, open face with full cheeks, a small upturned nose, gentle hazel eyes lowered, softly arched light brows, a small kind mouth; her hair hidden under the cornette. The old man: a long gaunt face with a white stubble and sunken kindly eyes.",
+    "basis": "The aspiration of the Sacred Heart offering, prayed by the nursing sisters of the nineteenth-century hospitals at the start of their day.",
+    "excerpt": "content/practices/morning-offering-sacred-heart/flow.json, the closing aspiration (its Amen left off; verbatim otherwise)",
+    "sources": [
+      {
+        "title": "Ember, Morning Offering to the Sacred Heart (content/practices/morning-offering-sacred-heart)",
+        "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/morning-offering-sacred-heart"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "mental_prayer_home",
+  "kind": "devotion",
+  "order": 75,
+  "name": {
+    "en-US": "Prayer at Home",
+    "pt-BR": "Oração em Casa"
+  },
+  "patronOf": {
+    "en-US": "Prayer in dryness and in a busy day",
+    "pt-BR": "A oração na aridez e num dia cheio"
+  },
+  "prayerExcerpt": {
+    "en-US": "My God, help me. Lord, have pity on me. My Jesus, mercy!",
+    "pt-BR": "Meu Deus, socorrei-me. Senhor, tende compaixão de mim. Meu Jesus, misericórdia!"
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/mental-prayer"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "The man about thirty-two: a broad, round-jawed face, a wide low forehead, a short snub nose, small kind eyes closed, thick dark brows, a dark stubble, curly black hair. Weary but peaceful.",
+    "basis": "St. Alphonsus wrote his method for 'merchants, mothers, working men', and gives this short prayer for great dryness: 'even if you did nothing more, the prayer would be excellent'.",
+    "excerpt": "content/practices/mental-prayer/flow.json, St. Alphonsus's prayer for great dryness (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Ember, Mental Prayer (content/practices/mental-prayer)",
+        "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/mental-prayer"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

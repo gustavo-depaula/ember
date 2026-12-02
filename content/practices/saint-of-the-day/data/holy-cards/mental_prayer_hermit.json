@@ -1,0 +1,47 @@
+{
+  "id": "mental_prayer_hermit",
+  "kind": "devotion",
+  "order": 74,
+  "name": {
+    "en-US": "The Hermit's Prayer",
+    "pt-BR": "A Oração do Eremita"
+  },
+  "patronOf": {
+    "en-US": "Contrition, itself an act of love",
+    "pt-BR": "A contrição, ela mesma um ato de amor"
+  },
+  "prayerExcerpt": {
+    "en-US": "Infinite Goodness, it grieves me to have offended You.",
+    "pt-BR": "Bondade infinita, pesa-me de Vos ter ofendido."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/mental-prayer"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "The hermit about seventy-five: a long, thin, triangular face, a high bald forehead, a long hooked nose, deep-set eyes closed, bushy white brows, sunken cheeks, a long thin white beard to the chest, wisps of white hair at the temples. A different face from every bearded elder of the set: thin and bony, not broad.",
+    "basis": "The act of contrition St. Alphonsus gives among the affections of meditation, 'which is itself an act of love'; the hermit is the old figure of the life of prayer.",
+    "excerpt": "content/practices/mental-prayer/flow.json, the short act of contrition (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Ember, Mental Prayer (content/practices/mental-prayer)",
+        "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/mental-prayer"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

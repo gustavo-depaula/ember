@@ -1,0 +1,47 @@
+{
+  "id": "mental_prayer_soldier",
+  "kind": "devotion",
+  "order": 76,
+  "name": {
+    "en-US": "The Soldier's Resolution",
+    "pt-BR": "A Resolução do Soldado"
+  },
+  "patronOf": {
+    "en-US": "A particular resolution, cost what it may",
+    "pt-BR": "Uma resolução particular, custe o que custar"
+  },
+  "prayerExcerpt": {
+    "en-US": "My God, I offer You the resolutions I have just taken with Your grace, and I am determined to carry them out, cost what it may.",
+    "pt-BR": "Meu Deus, eu Vos ofereço as resoluções que com a vossa graça acabo de tomar, e resolvido estou a executá-las, custe o que custar."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/mental-prayer"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "The officer about twenty-five: a lean rectangular face, a broad straight brow, a straight strong nose, steady blue eyes looking at the crucifix, level brows, a firm closed mouth, a square cleft chin, clean-shaven, short wavy chestnut hair. NOT St. Ignatius: young and beardless.",
+    "basis": "The particular resolution with which St. Alphonsus says never to end mental prayer, and the concluding act that offers it; the soldier recalls the Ignatian school of prayer, from a soldier's conversion.",
+    "excerpt": "content/practices/mental-prayer/flow.json, the second concluding act (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Ember, Mental Prayer (content/practices/mental-prayer)",
+        "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/mental-prayer"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

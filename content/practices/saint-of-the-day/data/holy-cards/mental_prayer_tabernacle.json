@@ -1,0 +1,47 @@
+{
+  "id": "mental_prayer_tabernacle",
+  "kind": "devotion",
+  "order": 71,
+  "name": {
+    "en-US": "Prayer before the Tabernacle",
+    "pt-BR": "Oração diante do Sacrário"
+  },
+  "patronOf": {
+    "en-US": "Affections: speaking to God",
+    "pt-BR": "Os afetos: falar com Deus"
+  },
+  "prayerExcerpt": {
+    "en-US": "My God, I love You above all things.",
+    "pt-BR": "Meu Deus, eu Vos amo sobre todas as coisas."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/mental-prayer"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "The woman about fifty-five: a broad heart-shaped face with high wide cheekbones, a short straight nose, wide-set calm grey eyes lifted, light arched brows, a small mouth with a faint smile, a softly rounded chin, greying fair hair under the mantilla.",
+    "basis": "The affections that are the first fruit of mental prayer, above all acts of love; made before the Blessed Sacrament reserved in a parish church, as St. Alphonsus counselled.",
+    "excerpt": "content/practices/mental-prayer/flow.json, the act of love among the affections (its first sentence; verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Ember, Mental Prayer (content/practices/mental-prayer)",
+        "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/mental-prayer"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

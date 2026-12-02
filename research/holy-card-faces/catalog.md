@@ -21,9 +21,9 @@ Every card the collection should hold, by what is on the card. How cards are rec
 | Seasons (including the 4 Ember Days) | 19 | 19 |
 | Parts of the Mass | 49 | 49 |
 | Liturgical objects and vestments | 24 | 24 |
-| Devotions (given by keeping them) | 31 | 20 |
+| Devotions (given by keeping them) | 31 | 31 |
 
-≈ 663 cards, 652 done. Some entries are one card for several saints (Philip & James, Simon & Jude, Cornelius & Cyprian).
+≈ 663 cards, 663 done. Some entries are one card for several saints (Philip & James, Simon & Jude, Cornelius & Cyprian).
 
 ## Saints
 
@@ -672,19 +672,19 @@ Cards a devotion gives, one after another, for keeping it on 20 of 30 days in th
 - [x] A Child's Morning Offering · *O Oferecimento de uma Criança* — `offering_child`
 - [x] The Farmer's Morning Offering · *O Oferecimento do Lavrador* — `offering_farmer`
 - [x] The Smith's Morning Offering · *O Oferecimento do Ferreiro* — `offering_smith`
-- [ ] The Student's Morning Offering · *O Oferecimento do Estudante*
-- [ ] A Mother's Morning Offering · *O Oferecimento de uma Mãe*
-- [ ] The Priest's Morning Offering · *O Oferecimento do Sacerdote*
-- [ ] The Nursing Sister's Morning Offering · *O Oferecimento da Irmã Enfermeira*
+- [x] The Student's Morning Offering · *O Oferecimento do Estudante* — `offering_student`
+- [x] A Mother's Morning Offering · *O Oferecimento de uma Mãe* — `offering_mother`
+- [x] The Priest's Morning Offering · *O Oferecimento do Sacerdote* — `offering_priest`
+- [x] The Nursing Sister's Morning Offering · *O Oferecimento da Irmã Enfermeira* — `offering_sister`
 
 **Mental Prayer** (`mental-prayer`)
-- [ ] Prayer in the Cell · *Oração na Cela*
-- [ ] Prayer before the Tabernacle · *Oração diante do Sacrário*
-- [ ] The Bees of St. Francis de Sales · *As Abelhas de São Francisco de Sales*
-- [ ] Meditation by Lamplight · *Meditação à Luz da Lamparina*
-- [ ] The Hermit's Prayer · *A Oração do Eremita*
-- [ ] Prayer at Home · *Oração em Casa*
-- [ ] The Soldier's Resolution · *A Resolução do Soldado*
+- [x] Prayer in the Cell · *Oração na Cela* — `mental_prayer_cell`
+- [x] Prayer before the Tabernacle · *Oração diante do Sacrário* — `mental_prayer_tabernacle`
+- [x] The Bees of St. Francis de Sales · *As Abelhas de São Francisco de Sales* — `mental_prayer_bees`
+- [x] Meditation by Lamplight · *Meditação à Luz da Lamparina* — `mental_prayer_lamplight`
+- [x] The Hermit's Prayer · *A Oração do Eremita* — `mental_prayer_hermit`
+- [x] Prayer at Home · *Oração em Casa* — `mental_prayer_home`
+- [x] The Soldier's Resolution · *A Resolução do Soldado* — `mental_prayer_soldier`
 
 **One card each**
 - [x] The Stations of the Cross · *A Via-Sacra* (`stations-cross`) — `stations_cross`

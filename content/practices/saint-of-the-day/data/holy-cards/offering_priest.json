@@ -1,0 +1,47 @@
+{
+  "id": "offering_priest",
+  "kind": "devotion",
+  "order": 65,
+  "name": {
+    "en-US": "The Priest's Morning Offering",
+    "pt-BR": "O Oferecimento do Sacerdote"
+  },
+  "patronOf": {
+    "en-US": "The day joined to the Mass",
+    "pt-BR": "O dia unido à Missa"
+  },
+  "prayerExcerpt": {
+    "en-US": "O Jesus, through the Immaculate Heart of Mary, I offer Thee my prayers, works, joys, and sufferings of this day, in union with the Holy Sacrifice of the Mass throughout the world.",
+    "pt-BR": "Ofereço-Vos, ó meu Deus, em união com o Santíssimo Coração de Jesus, por meio do Coração Imaculado de Maria, as orações, obras, sofrimentos e alegrias deste dia."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/morning-offering"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "The priest about thirty: a lean heart-shaped face, a broad brow narrowing to a pointed chin, a fine long nose, deep-set grey eyes lowered, thin arched brows, a thin closed mouth, clean-shaven, short brown hair with a small tonsure.",
+    "basis": "The Apostleship of Prayer's offering (Fr. Gautrelet, S.J., 1844) joins the day to 'the Holy Sacrifice of the Mass throughout the world'; a priest's vesting prayers follow it in the sacristy before Mass.",
+    "excerpt": "content/practices/offering-to-sacred-heart/flow.json (the Apostleship of Prayer's offering, the morning-offering-sacred-heart form): its first sentence in English; in Portuguese, the Brazilian Oferecimento do dia's first clause, ended with a full stop (verbatim otherwise)",
+    "sources": [
+      {
+        "title": "Ember, Morning Offering to the Sacred Heart (content/practices/offering-to-sacred-heart)",
+        "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/offering-to-sacred-heart"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

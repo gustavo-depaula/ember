@@ -1,0 +1,47 @@
+{
+  "id": "offering_student",
+  "kind": "devotion",
+  "order": 63,
+  "name": {
+    "en-US": "The Student's Morning Offering",
+    "pt-BR": "O Oferecimento do Estudante"
+  },
+  "patronOf": {
+    "en-US": "Study begun with thanksgiving",
+    "pt-BR": "O estudo começado com ação de graças"
+  },
+  "prayerExcerpt": {
+    "en-US": "I give You thanks for having created me, made me a Christian, and preserved me this night.",
+    "pt-BR": "Eu vos dou graças por me haverdes criado, feito cristão e conservado nesta noite."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/morning-offering"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "The boy about thirteen: a slender oval face, a high forehead, a fine straight nose, dark eyes closed under straight dark brows, a firm small chin, thick straight black hair neatly parted.",
+    "basis": "The morning offering's thanksgiving 'for having created me, made me a Christian, and preserved me this night', the prayer the catechisms set first in a schoolchild's day.",
+    "excerpt": "content/practices/morning-offering/flow.json, the offering's second sentence (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Ember, Morning Offering (content/practices/morning-offering)",
+        "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/morning-offering"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

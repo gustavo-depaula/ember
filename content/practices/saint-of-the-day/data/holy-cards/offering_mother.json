@@ -1,0 +1,47 @@
+{
+  "id": "offering_mother",
+  "kind": "devotion",
+  "order": 64,
+  "name": {
+    "en-US": "A Mother's Morning Offering",
+    "pt-BR": "O Oferecimento de uma Mãe"
+  },
+  "patronOf": {
+    "en-US": "A household entrusted to God",
+    "pt-BR": "Uma casa confiada a Deus"
+  },
+  "prayerExcerpt": {
+    "en-US": "Humbly I beseech You, in the name of Jesus and through the intercession of Mary: preserve me from all evil.",
+    "pt-BR": "Humildemente vos peço, em nome de Jesus e pela intercessão de Maria: preservai-me de todo o mal."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/morning-offering"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "The mother about thirty: a long, gentle face with a broad smooth forehead, a slightly aquiline nose, large dark eyes half-closed, softly arched black brows, high cheekbones, a full closed mouth; long dark-brown hair loose over her shoulders. Not Our Lady: no veil, no halo.",
+    "basis": "The morning offering's last petition, 'preserve me from all evil', made at a home altar of the kind kept in Catholic houses, with the Sacred Heart enthroned.",
+    "excerpt": "content/practices/morning-offering/flow.json, the offering's last sentence before Amen (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Ember, Morning Offering (content/practices/morning-offering)",
+        "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/morning-offering"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "mental_prayer_cell",
+  "kind": "devotion",
+  "order": 70,
+  "name": {
+    "en-US": "Prayer in the Cell",
+    "pt-BR": "Oração na Cela"
+  },
+  "patronOf": {
+    "en-US": "Placing oneself in the presence of God",
+    "pt-BR": "Pôr-se na presença de Deus"
+  },
+  "prayerExcerpt": {
+    "en-US": "My God, I believe that You are here present, and I adore You with all my heart.",
+    "pt-BR": "Meu Deus, eu creio que estais aqui presente e Vos adoro com todo o meu afeto."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/mental-prayer"
+        ]
+      }
+    ],
+    "cards": [
+      "mental_prayer_tabernacle",
+      "mental_prayer_bees",
+      "mental_prayer_lamplight",
+      "mental_prayer_hermit",
+      "mental_prayer_home",
+      "mental_prayer_soldier"
+    ]
+  },
+  "meta": {
+    "face": "The monk about forty-five: a long narrow face with a high domed forehead, a long straight nose, deep-set dark eyes fixed on the crucifix, hollow cheeks, a strong angular jaw, clean-shaven, the head shaven with a narrow ring of short dark hair.",
+    "basis": "Mental prayer's first act, placing oneself in God's presence (St. Alphonsus's method, content/practices/mental-prayer), drawn in the solitude of a Carthusian cell, where mental prayer is the life.",
+    "excerpt": "content/practices/mental-prayer/flow.json, the first preparatory act (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Ember, Mental Prayer (content/practices/mental-prayer)",
+        "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/mental-prayer"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}
