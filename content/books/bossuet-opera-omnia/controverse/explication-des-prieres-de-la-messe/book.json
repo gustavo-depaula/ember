@@ -18,13 +18,19 @@
   },
   "composed": "1689",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/explication-des-prieres-de-la-messe",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "explication",
       "title": {
-        "fr-FR": "Explication de quelques difficultés sur les prières de la messe, à un nouveau catholique"
+        "fr-FR": "Explication de quelques difficultés sur les prières de la messe, à un nouveau catholique",
+        "pt-BR": "Explicação de algumas dificuldades sobre as orações da missa, a um novo católico"
       }
     }
   ]
