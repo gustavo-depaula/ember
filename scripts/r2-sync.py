@@ -13,6 +13,13 @@ MD5 against the object's ETag). Files matching --last go up after everything
 else, so a page or a catalog never points at something that is not there yet;
 --delete removes what the directory no longer has, after the uploads.
 
+--manifest KEY keeps the list of what the sync left in the bucket at KEY, and
+the next sync compares against it instead of listing the bucket, which takes a
+minute or more at this size. The manifest is removed before the bucket is
+touched and written again at the end, so a sync that fails partway leaves none
+and the next one lists the bucket. --full lists the bucket even so, which also
+repairs a manifest that something else's writes have made wrong.
+
 Standard library only: the deploy runs this on a bare runner, and signing an
 S3 request is less code than installing a client.
 """
@@ -22,6 +29,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import fnmatch
+import gzip
 import hashlib
 import hmac
 import http.client
@@ -235,6 +243,8 @@ def main() -> None:
     ap.add_argument("--delete", action="store_true", help="remove objects the directory lacks")
     ap.add_argument("--last", action="append", default=[], help="glob of keys to upload after the rest")
     ap.add_argument("--exclude", action="append", default=[], help="glob of relative paths to leave alone")
+    ap.add_argument("--manifest", help="bucket key of the list of what this sync left in the bucket")
+    ap.add_argument("--full", action="store_true", help="list the bucket even when a manifest exists")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
@@ -263,9 +273,15 @@ def main() -> None:
     prefix = prefix + "/" if prefix else ""
 
     started = time.time()
+    saved = None
+    if args.manifest and not args.full and args.manifest in bucket.list(args.manifest):
+        listed = json.loads(gzip.decompress(bucket.request("GET", args.manifest)))
+        saved = {key: (size, etag) for key, (size, etag) in listed.items()}
     with ThreadPoolExecutor(2) as pool:
         remote_future = (
-            pool.submit(bucket.list_except, args.exclude)
+            pool.submit(lambda: saved)
+            if saved is not None
+            else pool.submit(bucket.list_except, args.exclude)
             if args.exclude and not prefix
             else pool.submit(bucket.list, prefix)
         )
@@ -313,7 +329,7 @@ def main() -> None:
     last = [k for k in uploads if is_last(k)]
     size = sum(local[k].stat().st_size for k in uploads)
     print(
-        f"[r2-sync] {len(local)} local, {len(remote)} in bucket: "
+        f"[r2-sync] {len(local)} local, {len(remote)} in {'manifest' if saved is not None else 'bucket'}: "
         f"{len(uploads)} to upload ({size / 1e6:.1f} MB), {len(deletes)} to delete "
         f"({time.time() - started:.0f}s to compare)",
         flush=True,
@@ -336,10 +352,26 @@ def main() -> None:
             if done % 5000 == 0:
                 print(f"[r2-sync] {done}/{len(uploads)} uploaded", flush=True)
 
+    if args.manifest:
+        bucket.request("DELETE", args.manifest)
     with ThreadPoolExecutor(WORKERS) as pool:
         list(pool.map(put, first))
         list(pool.map(put, last))
         list(pool.map(lambda key: bucket.request("DELETE", key), deletes))
+    if args.manifest:
+        # What is in the bucket now: what was there and was not deleted, then this
+        # directory's files as just uploaded or confirmed. A blob needs no checksum.
+        def entry(key: str) -> tuple[str, tuple[int, str]]:
+            path = local[key]
+            return key, (path.stat().st_size, "" if CONTENT_ADDRESSED.search(key) else md5(path))
+
+        after = {k: v for k, v in remote.items() if k not in excluded}
+        for key in deletes:
+            after.pop(key, None)
+        with ThreadPoolExecutor(os.cpu_count() or 4) as pool:
+            after.update(pool.map(entry, local))
+        body = gzip.compress(json.dumps(after, separators=(",", ":")).encode())
+        bucket.request("PUT", args.manifest, body=body, headers={"content-type": "application/gzip"})
     print(f"[r2-sync] done in {time.time() - started:.0f}s", flush=True)
 
 

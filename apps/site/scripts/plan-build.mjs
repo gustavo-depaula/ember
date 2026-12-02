@@ -27,6 +27,19 @@ function codeDigest() {
     .digest('hex')
 }
 
+// Everything the dated liturgy pages (Mass, Office, calendar) are made of besides the
+// code: all content but the books, which they never show, and the corpus builder.
+// A book's translation, the usual commit, leaves these pages as they were.
+function liturgyInputs() {
+  const content = execFileSync('git', ['ls-tree', 'HEAD', 'content/'], { encoding: 'utf-8' })
+    .split('\n')
+    .filter((line) => line && !line.endsWith('\tcontent/books'))
+  const builder = execFileSync('git', ['rev-parse', 'HEAD:scripts'], { encoding: 'utf-8' }).trim()
+  return createHash('sha256')
+    .update(JSON.stringify([content, builder]))
+    .digest('hex')
+}
+
 const bookHashes = (catalogFile) =>
   Object.fromEntries(
     Object.entries(readJson(catalogFile).items)
@@ -53,8 +66,11 @@ if (command === 'plan') {
       partial: !!changedBooks,
       changedBooks: changedBooks ?? Object.keys(books),
       cards: state?.code === code ? state.cards : {},
+      groups: state?.code === code ? (state.groups ?? {}) : {},
+      liturgyInputs: liturgyInputs(),
       keptPagesFile: join(base, 'kept-pages.txt'),
       cardsFile: join(base, 'cards.json'),
+      groupsFile: join(base, 'groups.json'),
     }),
   )
   console.log(
@@ -71,6 +87,7 @@ if (command === 'plan') {
       code: plan.code,
       books: bookHashes(catalogFile),
       cards: readJson(plan.cardsFile),
+      groups: existsSync(plan.groupsFile) ? readJson(plan.groupsFile) : {},
     }),
   )
 } else {
