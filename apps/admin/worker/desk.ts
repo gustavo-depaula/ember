@@ -181,20 +181,39 @@ export function createDesk(env: Env, target: Desk['target']) {
   // Name search over the whole directory, nearest the given church first. A church found this way
   // can be changed like a neighbour once a resolution or a saved review names it.
   async function search(churchId: string, query: string): Promise<OtherChurch[]> {
-    const match = toPrefixMatchQuery(query)
     const [[row]] = await d1.query(`SELECT * FROM church WHERE id = ${lit(churchId)}`)
-    if (!row || !match) return []
+    if (!row) return []
     const from = fromRow(churchTable, row)
-    const { lat, lng } = from
-    const k = Math.cos((lat * Math.PI) / 180) ** 2
+    return (await searchNear(from, query, churchId)).map(({ church }) => asOther(from)(church))
+  }
+
+  // The same search from a point, for a place that is not a church of ours (one Lírio Católico
+  // added). With no point, by how well the name matches alone.
+  async function searchNear(
+    point: { lat: number; lng: number } | undefined,
+    query: string,
+    except?: string,
+  ): Promise<Array<{ church: Church; distanceKm?: number }>> {
+    const match = toPrefixMatchQuery(query)
+    if (!match) return []
     // The equirectangular square, as the public search ranks: D1 may lack SQLite's math functions.
+    const order = (() => {
+      if (!point) return 'rank'
+      const { lat, lng } = point
+      const k = Math.cos((lat * Math.PI) / 180) ** 2
+      return `((c.lat - ${lat}) * (c.lat - ${lat}) + (c.lng - ${lng}) * (c.lng - ${lng}) * ${k}), rank`
+    })()
     const [rows] = await d1.query(
       `SELECT c.* FROM church c JOIN church_fts ON church_fts.rowid = c.rowid
-       WHERE church_fts MATCH ${lit(match)} AND c.id != ${lit(churchId)}
-       ORDER BY ((c.lat - ${lat}) * (c.lat - ${lat}) + (c.lng - ${lng}) * (c.lng - ${lng}) * ${k}), rank
+       WHERE church_fts MATCH ${lit(match)} AND c.id != ${lit(except ?? '')}
+       ORDER BY ${order}
        LIMIT ${searchLimit}`,
     )
-    return rows.map((found) => asOther(from)(fromRow(churchTable, found)))
+    return rows.map((found) => {
+      const church = fromRow(churchTable, found)
+      const km = point && haversineKm(point.lat, point.lng, church.lat, church.lng)
+      return { church, distanceKm: km === undefined ? undefined : Math.round(km * 100) / 100 }
+    })
   }
 
   // A bulletin photo. Undefined when the suggestion names an attachment that was never uploaded.
@@ -513,6 +532,7 @@ export function createDesk(env: Env, target: Desk['target']) {
     load,
     photoResponse,
     search,
+    searchNear,
     progress,
     review: reviewOne,
     reviewAll,
@@ -528,7 +548,7 @@ export function createDesk(env: Env, target: Desk['target']) {
 }
 
 // A run as the page shows it. One that has said nothing for too long is shown as what it is.
-function asRun(row: RunRow): Run {
+export function asRun(row: Pick<RunRow, 'status' | 'activity' | 'error' | 'updatedAt'>): Run {
   const silent = Date.now() - Date.parse(row.updatedAt) > silentAfterMs
   if (row.status !== 'failed' && silent) {
     return {

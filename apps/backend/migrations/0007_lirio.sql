@@ -14,7 +14,9 @@ CREATE TABLE `lirio_item` (
 	`after` text,
 	`created_at` text NOT NULL,
 	`settled_at` text,
-	`change_id` text
+	`change_id` text,
+	`review` text,
+	`run` text
 );
 --> statement-breakpoint
 CREATE INDEX `lirio_item_status_idx` ON `lirio_item` (`status`,`lirio_id`);

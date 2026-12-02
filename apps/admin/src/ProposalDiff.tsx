@@ -171,10 +171,14 @@ export function ProposalDiff({
   item,
   draft,
   setDraft,
+  extend = true,
 }: {
   item: Case
   draft: Draft
   setDraft: (draft: Draft) => void
+  // Whether the moderator can reach further churches from here (the Lírio desk's drafts are about
+  // one church).
+  extend?: boolean
 }) {
   const search = useSearch()
   const [query, setQuery] = useState('')
@@ -278,7 +282,7 @@ export function ProposalDiff({
           </div>
         ))}
 
-        {item.church ? (
+        {item.church && extend ? (
           <div className="add-church">
             <select
               value=""

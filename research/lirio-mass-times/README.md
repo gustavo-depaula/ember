@@ -26,8 +26,11 @@ His download (`app_dados/horario_missa.zip`) is `uf/<UF>.json`, one record per c
 
 The admin panel's Lírio desk (`/lirio`) does the weekly work: download his zip in a browser (his
 site sits behind a Cloudflare bot check) and upload it there. Every church whose `atualizado` moved
-since the previous upload waits with his changes ticked against our church; the page and its
-reasoning live in `apps/admin/src/lirio/` and `apps/backend/src/lib/lirio.ts`.
+since the previous upload waits with his changes ticked against our church. Claude can review each
+one (or all at once) in the desk's reviewer container: it checks the parish's own pages, reads what
+his grid can't say from his notes, and drafts the change to ours for approval. The page and its
+reasoning live in `apps/admin/src/lirio/`, `apps/admin/worker/lirio.ts` and
+`apps/backend/src/lib/lirio.ts`.
 
 `seed.py` wrote the desk's starting state from this folder's first extraction: his 2026-10-29
 download as the copy the first upload is compared with, and his hand edits since his bulk import

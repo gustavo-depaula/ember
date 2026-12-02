@@ -107,8 +107,21 @@ export function proposalJsonSchema(): unknown {
   return schema
 }
 
+// A review of one change Lírio Católico made in his directory (the admin panel's Lírio desk): the
+// same record-after-the-change, about one church only, with no suggestions to rule on. `sameAs` is
+// the church of ours that a church he added already is.
+export const lirioProposalSchema = proposalSchema
+  .omit({ verdicts: true, related: true })
+  .extend({ sameAs: z.string().optional() })
+
+export function lirioProposalJsonSchema(): unknown {
+  const { $schema, ...schema } = z.toJSONSchema(lirioProposalSchema)
+  return schema
+}
+
 export type RecordChange = z.infer<typeof recordSchema>
 export type CreatedChurch = z.infer<typeof createdChurchSchema>
 export type ProposedService = z.infer<typeof proposedServiceSchema>
 export type Resolution = z.infer<typeof resolutionSchema>
 export type Proposal = z.infer<typeof proposalSchema>
+export type LirioProposal = z.infer<typeof lirioProposalSchema>

@@ -222,6 +222,9 @@ export const lirioItem = sqliteTable(
     createdAt: text('created_at').notNull(),
     settledAt: text('settled_at'),
     changeId: text('change_id'), // the moderation_change an applied item wrote
+    // Claude's draft for the item, and the review run under way (worker/lirio.ts: LirioReview, LirioRun).
+    review: text('review', { mode: 'json' }).$type<Record<string, unknown>>(),
+    run: text('run', { mode: 'json' }).$type<Record<string, unknown>>(),
   },
   (t) => [index('lirio_item_status_idx').on(t.status, t.lirioId)],
 )

@@ -1,4 +1,8 @@
-import type { Resolution } from '@ember/api/src/moderation'
+import {
+  lirioProposalJsonSchema,
+  lirioProposalSchema,
+  type Resolution,
+} from '@ember/api/src/moderation'
 import { church as churchTable, lirioItem } from '@ember/api/src/schema'
 import {
   boundingBox,
@@ -8,8 +12,11 @@ import {
 } from '@ember/backend/src/lib/geo'
 import { changeState, type LirioRecord, lirioChanges } from '@ember/backend/src/lib/lirio'
 import { createD1, fromRow, lit, type Row } from './d1'
-import type { DeskApi } from './desk'
-import type { LirioDesk, LirioItem, Seen } from './types'
+import { asRun, type DeskApi, issues, message } from './desk'
+import type { Env } from './env'
+import { lirioBriefVersion, lirioCaseFile, lirioPrompt, refinePrompt, revisePrompt } from './prompt'
+import { type ReviewJob, reviewer } from './reviewer'
+import type { LirioDesk, LirioItem, LirioProgress, LirioReview, Run, Seen } from './types'
 
 // The Lírio desk. Lírio Católico's directory grew from the same scrape as ours; each week the
 // moderator downloads his copy and uploads it here. Every church of his whose `atualizado` moved
@@ -27,8 +34,23 @@ const anchorKm = 60
 const nearbyLimit = 6
 // Statements per D1 batch when an upload writes many rows.
 const batchSize = 200
+// How the reviewer's runs for this desk are told apart from the moderation desk's when they report.
+export const lirioRunPrefix = 'lirio-'
 
-export function createLirio(env: { DB: D1Database }, target: LirioDesk['target'], desk: DeskApi) {
+// A review run as `lirio_item.run` holds it.
+type RunRecord = {
+  id: string
+  status: Run['status']
+  activity: string[]
+  error?: string
+  updatedAt: string
+}
+
+export function createLirio(
+  env: Pick<Env, 'DB' | 'REVIEWER' | 'MODERATION_MODEL'>,
+  target: LirioDesk['target'],
+  desk: DeskApi,
+) {
   const d1 = createD1(env.DB)
 
   async function load(): Promise<LirioDesk> {
@@ -49,6 +71,15 @@ export function createLirio(env: { DB: D1Database }, target: LirioDesk['target']
       `SELECT * FROM church WHERE id IN (${ids.map(lit).join(', ') || "''"})`,
     )
     const churches = new Map(churchRows.map((row) => [row.id as string, fromRow(churchTable, row)]))
+    // A church of ours Claude says one he added already is, wherever it stands.
+    const named = items.flatMap((item) => {
+      const sameAs = (item.review as LirioReview | null)?.proposal.sameAs
+      return !item.churchId && sameAs ? [sameAs] : []
+    })
+    const [namedRows] = await d1.query(
+      `SELECT * FROM church WHERE id IN (${named.map(lit).join(', ') || "''"})`,
+    )
+    const namedById = new Map(namedRows.map((row) => [row.id as string, fromRow(churchTable, row)]))
 
     // For a church of his we can't name: ours around where he puts it.
     const unplaced = items.filter((item) => {
@@ -95,6 +126,12 @@ export function createLirio(env: { DB: D1Database }, target: LirioDesk['target']
           : []
         // An edit he took back leaves nothing to decide.
         if (after && changes.length === 0) return []
+        const review = (item.review as LirioReview | null) ?? undefined
+        const close = nearby.get(item.id) ?? []
+        const sameAs = review?.proposal.sameAs
+        const claimed =
+          sameAs && !close.some((n) => n.church.id === sameAs) && namedById.get(sameAs)
+        const place = after ?? before
         return [
           {
             id: item.id,
@@ -103,8 +140,25 @@ export function createLirio(env: { DB: D1Database }, target: LirioDesk['target']
             before,
             after,
             church,
-            nearby: nearby.get(item.id) ?? [],
+            nearby: claimed
+              ? [
+                  ...close,
+                  {
+                    church: claimed,
+                    distanceKm:
+                      Math.round(
+                        haversineKm(place?.lat ?? 0, place?.lng ?? 0, claimed.lat, claimed.lng) *
+                          100,
+                      ) / 100,
+                  },
+                ]
+              : close,
             changes,
+            review: review && {
+              ...review,
+              outdated: review.brief !== lirioBriefVersion || review.edit !== after?.atualizado,
+            },
+            run: item.run ? asRun(item.run as RunRecord) : undefined,
           },
         ]
       }),
@@ -230,8 +284,10 @@ export function createLirio(env: { DB: D1Database }, target: LirioDesk['target']
   // creates it beside the nearest church of ours, whose country and timezone it takes.
   async function apply(
     id: string,
-    body: { resolution: Resolution; seen: Seen },
+    body: { resolution: Resolution; seen: Seen; churchId?: string },
   ): Promise<LirioDesk> {
+    // A church he added that turned out to be one of ours (Claude's `sameAs`): matched, then changed.
+    if (body.churchId && !(await pendingItem(id)).churchId) await match(id, body.churchId)
     const found = await pendingItem(id)
     const created = body.resolution.created?.[0]
     const anchor = found.churchId ? undefined : created && (await nearest(created.lat, created.lng))
@@ -283,8 +339,174 @@ export function createLirio(env: { DB: D1Database }, target: LirioDesk['target']
     ])
   }
 
-  return { load, upload, match, apply, skip }
+  // Have Claude draft (or, given an instruction, redraft) what one item should do to ours. Hands the
+  // item to the moderation desk's reviewer and returns; the draft arrives through `finish`.
+  async function review(id: string, instruction?: string) {
+    const item = (await load()).items.find((candidate) => candidate.id === id)
+    if (!item) throw new Error('That change is no longer waiting. Refresh.')
+    if (item.run && item.run.status !== 'failed') return
+    const runId = `${lirioRunPrefix}${crypto.randomUUID()}`
+    await writeRun(id, { id: runId, status: 'queued', activity: [], updatedAt: now() })
+    try {
+      const prior = instruction ? item.review : undefined
+      const job: ReviewJob = {
+        id: runId,
+        churchId: `lirio-${item.id}`,
+        files: [{ name: 'case.json', text: lirioCaseFile(item, new Date()) }],
+        prompt: (() => {
+          if (!instruction) return lirioPrompt
+          if (prior) return revisePrompt(prior.proposal, instruction, lirioPrompt)
+          return `${lirioPrompt}\n\nThe moderator adds:\n\n${instruction}`
+        })(),
+        resume: prior
+          ? { sessionId: prior.sessionId, prompt: refinePrompt(instruction ?? '') }
+          : undefined,
+        schema: lirioProposalJsonSchema(),
+        model: env.MODERATION_MODEL || undefined,
+      }
+      const response = await reviewer(env as Env).fetch('http://reviewer/runs', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(job),
+      })
+      if (!response.ok) throw new Error(`The reviewer refused the item: ${await response.text()}`)
+    } catch (error) {
+      await updateRun(runId, { status: 'failed', error: message(error) })
+    }
+  }
+
+  // Every waiting item without a current draft.
+  async function reviewAll() {
+    for (const item of (await load()).items) {
+      if (!item.review || item.review.outdated) await review(item.id)
+    }
+  }
+
+  async function stop(id: string) {
+    const [[row]] = await d1.query(`SELECT run FROM lirio_item WHERE id = ${lit(id)}`)
+    const run = row?.run ? (JSON.parse(row.run as string) as RunRecord) : undefined
+    if (!run) return
+    await d1.execute([`UPDATE lirio_item SET run = NULL WHERE id = ${lit(id)}`])
+    if (run.status !== 'failed') {
+      await reviewer(env as Env).fetch(`http://reviewer/runs/${run.id}`, { method: 'DELETE' })
+    }
+  }
+
+  async function progress(): Promise<LirioProgress> {
+    const [rows] = await d1.query(
+      `SELECT id, run, json_extract(review, '$.reviewedAt') AS reviewed_at FROM lirio_item
+       WHERE status = 'pending' AND (run IS NOT NULL OR review IS NOT NULL)`,
+    )
+    return {
+      runs: Object.fromEntries(
+        rows.flatMap((row) =>
+          row.run ? [[row.id, asRun(JSON.parse(row.run as string) as RunRecord)]] : [],
+        ),
+      ),
+      reviewedAt: Object.fromEntries(
+        rows.flatMap((row) => (row.reviewed_at ? [[row.id, row.reviewed_at]] : [])),
+      ),
+    }
+  }
+
+  // The item a run is about, and the run as stored.
+  async function byRun(runId: string) {
+    const [[row]] = await d1.query(
+      `SELECT * FROM lirio_item WHERE json_extract(run, '$.id') = ${lit(runId)}`,
+    )
+    if (!row) return undefined
+    return { item: fromRow(lirioItem, row), run: JSON.parse(row.run as string) as RunRecord }
+  }
+
+  // What the reviewer says while a run is under way. False once the run is no longer wanted.
+  async function report(runId: string, lines: string[]): Promise<boolean> {
+    const found = await byRun(runId)
+    if (!found || found.run.status === 'failed') return false
+    await updateRun(runId, {
+      status: 'running',
+      activity: [...found.run.activity, ...lines],
+      updatedAt: now(),
+    })
+    return true
+  }
+
+  // How a run ended: with Claude's draft, or with why there is none.
+  async function finish(
+    runId: string,
+    result: { output?: unknown; sessionId?: string; costUsd?: number; error?: string },
+  ) {
+    const found = await byRun(runId)
+    if (!found) return
+    const parsed = lirioProposalSchema.safeParse(result.output)
+    const error = (() => {
+      if (result.error) return result.error
+      if (!result.sessionId) return 'The reviewer returned no session.'
+      if (!parsed.success) return `Claude's draft doesn't fit the record: ${issues(parsed.error)}`
+      return undefined
+    })()
+    if (error || !parsed.success || !result.sessionId) {
+      await updateRun(runId, { status: 'failed', error: error ?? 'The review failed.' })
+      return
+    }
+    const review: LirioReview = {
+      proposal: parsed.data,
+      sessionId: result.sessionId,
+      reviewedAt: now(),
+      costUsd: result.costUsd,
+      brief: lirioBriefVersion,
+      edit: (found.item.after as LirioRecord | null)?.atualizado,
+    }
+    await d1.execute([
+      `UPDATE lirio_item SET review = ${json(review)}, run = NULL WHERE id = ${lit(found.item.id)}`,
+    ])
+  }
+
+  // Claude's directory search, from our church or from where he puts his.
+  async function searchFor(runId: string, query: string) {
+    const found = await byRun(runId)
+    if (!found) throw new Error('This review was stopped.')
+    const { item } = found
+    const [[ours]] = item.churchId
+      ? await d1.query(`SELECT lat, lng FROM church WHERE id = ${lit(item.churchId)}`)
+      : [[]]
+    const record = (item.after ?? item.before) as LirioRecord | null
+    const point = (() => {
+      if (ours) return { lat: ours.lat as number, lng: ours.lng as number }
+      if (record?.lat !== undefined && record.lng !== undefined)
+        return { lat: record.lat, lng: record.lng }
+      return undefined
+    })()
+    return desk.searchNear(point, query, item.churchId ?? undefined)
+  }
+
+  async function writeRun(id: string, run: RunRecord) {
+    await d1.execute([`UPDATE lirio_item SET run = ${json(run)} WHERE id = ${lit(id)}`])
+  }
+
+  // By run id, so a late report from a run that was stopped and started again changes nothing.
+  async function updateRun(runId: string, set: Partial<RunRecord>) {
+    const found = await byRun(runId)
+    if (!found) return
+    await writeRun(found.item.id, { ...found.run, ...set })
+  }
+
+  return {
+    load,
+    upload,
+    match,
+    apply,
+    skip,
+    review,
+    reviewAll,
+    stop,
+    progress,
+    report,
+    finish,
+    searchFor,
+  }
 }
+
+const now = () => new Date().toISOString()
 
 // A JSON column's literal; NULL for a record that isn't there.
 function json(value: unknown): string {

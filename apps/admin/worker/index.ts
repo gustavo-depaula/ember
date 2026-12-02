@@ -117,15 +117,36 @@ app.post('/lirio/items/:id/match', async (c) => {
 })
 
 app.post('/lirio/items/:id/apply', async (c) => {
-  const { resolution, seen } = await c.req.json<Body>()
+  const { resolution, seen, churchId } = await c.req.json<Body & { churchId?: string }>()
   const parsed = resolutionSchema.safeParse(resolution)
   if (!parsed.success) throw new Error(issues(parsed.error))
   return c.json(
     await lirio(c).apply(c.req.param('id'), {
       resolution: parsed.data,
       seen: (seen ?? {}) as Seen,
+      churchId: churchId || undefined,
     }),
   )
+})
+
+// Claude's drafts for his changes, through the same reviewer as the desk's. Like /progress, the
+// poll reads D1 alone.
+app.get('/lirio/progress', async (c) => c.json(await lirio(c).progress()))
+
+app.post('/lirio/items/:id/review', async (c) => {
+  const { instruction } = await c.req.json<{ instruction?: string }>()
+  await lirio(c).review(c.req.param('id'), instruction?.trim() || undefined)
+  return c.json(await lirio(c).progress())
+})
+
+app.post('/lirio/items/:id/stop', async (c) => {
+  await lirio(c).stop(c.req.param('id'))
+  return c.json(await lirio(c).progress())
+})
+
+app.post('/lirio/review-all', async (c) => {
+  await lirio(c).reviewAll()
+  return c.json(await lirio(c).progress())
 })
 
 app.post('/lirio/items/:id/skip', async (c) => c.json(await lirio(c).skip(c.req.param('id'))))

@@ -1,4 +1,4 @@
-import type { Proposal, Resolution } from '@ember/api/src/moderation'
+import type { LirioProposal, Proposal, Resolution } from '@ember/api/src/moderation'
 import type { Church } from '@ember/api/src/schema'
 import type { ChangeState, LirioChange, LirioRecord } from '@ember/backend/src/lib/lirio'
 
@@ -361,6 +361,25 @@ export type LirioItem = {
   church?: Church
   nearby: Array<{ church: Church; distanceKm: number }>
   changes: Array<LirioChange & { state: ChangeState }>
+  review?: LirioReview
+  run?: Run
+}
+
+// Claude's draft for a Lírio item, and which of his edits it read: a later download moves the item
+// on, and the draft with it out of date.
+export type LirioReview = {
+  proposal: LirioProposal
+  sessionId: string
+  reviewedAt: string
+  costUsd?: number
+  brief: number
+  edit?: string
+  outdated?: boolean
+}
+
+export type LirioProgress = {
+  runs: Record<string, Run>
+  reviewedAt: Record<string, string>
 }
 
 export type LirioDesk = {

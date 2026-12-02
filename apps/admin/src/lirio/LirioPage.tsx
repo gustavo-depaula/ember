@@ -8,8 +8,20 @@ import {
   toRecordChange,
 } from '@ember/backend/src/lib/lirio'
 import { useEffect, useState } from 'react'
-import type { LirioItem } from '../../worker/types'
-import { useApplyLirio, useLirio, useMatch, useSkip, useUpload } from './api'
+import type { Case, LirioItem } from '../../worker/types'
+import { timeAgo } from '../App'
+import { countChanges, type Draft, proposalDraft, toResolution } from '../draft'
+import { ProposalDiff } from '../ProposalDiff'
+import {
+  useApplyLirio,
+  useLirio,
+  useMatch,
+  useReviewAllLirio,
+  useReviewLirio,
+  useSkip,
+  useStopLirio,
+  useUpload,
+} from './api'
 
 // The Lírio desk: each church Lírio Católico changed since the last upload, his changes beside our
 // church as it stands. A change is ticked when it would do something to ours; the rest say why not.
@@ -92,6 +104,7 @@ const placeOf = (record: LirioRecord | undefined) =>
 export function LirioPage() {
   const lirio = useLirio()
   const upload = useUpload()
+  const reviewAll = useReviewAllLirio()
   const [shown, setShown] = useState<Shown>('changed')
   const [selected, setSelected] = useState<string>()
   const [caseOpen, setCaseOpen] = useState(false)
@@ -121,6 +134,9 @@ export function LirioPage() {
   }
   const { data } = lirio
   const count = (kind: Shown) => items.filter((item) => kindOf(item) === kind).length
+  const unreviewed = items.filter(
+    (item) => (!item.review || item.review.outdated) && !(item.run && item.run.status !== 'failed'),
+  ).length
 
   return (
     <div className={`desk${caseOpen && current ? ' desk--case' : ''}`}>
@@ -135,7 +151,19 @@ export function LirioPage() {
             : 'No download yet'}
         </span>
         <span className="spacer" />
-        {upload.error ? <span className="error">{upload.error.message}</span> : null}
+        {upload.error || reviewAll.error ? (
+          <span className="error">{(upload.error ?? reviewAll.error)?.message}</span>
+        ) : null}
+        {unreviewed ? (
+          <button
+            type="button"
+            disabled={reviewAll.isPending}
+            title="Claude drafts each waiting change it hasn't read yet, checking the parish's own pages"
+            onClick={() => reviewAll.mutate()}
+          >
+            Review {unreviewed} with Claude
+          </button>
+        ) : null}
         {upload.data && !upload.isPending ? (
           <span className="muted">{upload.data.report}</span>
         ) : null}
@@ -188,6 +216,7 @@ export function LirioPage() {
                   {ready ? `${ready} to carry over` : 'nothing new for ours'}
                 </span>
               ) : null}
+              <ClaudeChip item={item} />
             </button>
           )
         })}
@@ -211,6 +240,7 @@ export function LirioPage() {
 function LirioCase({ item, onBack }: { item: LirioItem; onBack: () => void }) {
   const record = item.after ?? item.before
   const skip = useSkip()
+  const proposal = item.review?.proposal
   return (
     <div className="case-scroll">
       <button type="button" className="link back" onClick={onBack}>
@@ -225,11 +255,16 @@ function LirioCase({ item, onBack }: { item: LirioItem; onBack: () => void }) {
           {item.church ? ` · ours: ${item.church.id}` : ''}
         </p>
       </div>
-      {(() => {
-        if (!item.after) return <Removed item={item} />
-        if (!item.church) return <Added item={item} record={item.after} />
-        return <Changed item={item} church={item.church} />
-      })()}
+      <ClaudeRead item={item} />
+      {proposal ? <ClaudeDraft key={item.review?.reviewedAt} item={item} /> : null}
+      <details className="by-hand" open={!proposal}>
+        <summary>{proposal ? 'Or pick from his changes by hand' : 'His changes'}</summary>
+        {(() => {
+          if (!item.after) return <Removed item={item} />
+          if (!item.church) return <Added item={item} record={item.after} />
+          return <Changed item={item} church={item.church} />
+        })()}
+      </details>
       <div className="lirio-actions">
         {skip.error ? <span className="error">{skip.error.message}</span> : null}
         <button type="button" disabled={skip.isPending} onClick={() => skip.mutate(item.id)}>
@@ -237,6 +272,230 @@ function LirioCase({ item, onBack }: { item: LirioItem; onBack: () => void }) {
         </button>
       </div>
     </div>
+  )
+}
+
+function ClaudeChip({ item }: { item: LirioItem }) {
+  if (item.run && item.run.status !== 'failed') {
+    return (
+      <span className="chip chip--idle">
+        <span className="pulse" /> Claude
+      </span>
+    )
+  }
+  if (item.run?.status === 'failed') return <span className="chip chip--warn">Claude failed</span>
+  const proposal = item.review?.proposal
+  if (!proposal) return null
+  return (
+    <span className={`chip chip--${proposal.confidence === 'high' ? 'good' : 'warn'}`}>
+      Claude · {proposal.confidence}
+      {item.review?.outdated ? ' · out of date' : ''}
+    </span>
+  )
+}
+
+// Claude's read of his change: what it is doing, or what it concluded and from where.
+function ClaudeRead({ item }: { item: LirioItem }) {
+  const review = useReviewLirio()
+  const stop = useStopLirio()
+  const [asking, setAsking] = useState(false)
+  const [instruction, setInstruction] = useState('')
+  const proposal = item.review?.proposal
+  const run = item.run
+  const active = run !== undefined && run.status !== 'failed'
+  const ask = (text?: string) =>
+    review.mutate(
+      { id: item.id, instruction: text },
+      {
+        onSuccess: () => {
+          setInstruction('')
+          setAsking(false)
+        },
+      },
+    )
+
+  return (
+    <section>
+      <h3>Claude’s read</h3>
+      <div className="card claude">
+        <div className="claude-text">
+          {active ? (
+            <>
+              <p className="meta">
+                <span className="pulse" />{' '}
+                {run.status === 'queued' ? 'Waiting its turn…' : 'Working…'}
+                <button type="button" className="link" onClick={() => stop.mutate(item.id)}>
+                  Stop
+                </button>
+              </p>
+              <ol className="activity">
+                {run.activity.map((line, index) => (
+                  // biome-ignore lint/suspicious/noArrayIndexKey: an append-only log
+                  <li key={index}>{line}</li>
+                ))}
+              </ol>
+            </>
+          ) : null}
+          {run?.status === 'failed' ? <p className="error">{run.error}</p> : null}
+          {proposal && !active ? (
+            <>
+              {item.review?.outdated ? (
+                <p className="question">
+                  He edited this church again since, or the brief changed: this read is out of date.
+                </p>
+              ) : null}
+              <p className="summary">{proposal.summary}</p>
+              <p className="meta">
+                <span className={`chip chip--${proposal.confidence === 'high' ? 'good' : 'warn'}`}>
+                  {proposal.confidence} confidence
+                </span>{' '}
+                reviewed {timeAgo(item.review?.reviewedAt ?? '')}
+              </p>
+              {proposal.question ? <p className="question">{proposal.question}</p> : null}
+              <p>{proposal.reasoning}</p>
+              <details>
+                <summary>Where it looked ({proposal.evidence.length})</summary>
+                <ul className="evidence">
+                  {proposal.evidence.map((evidence) => (
+                    <li key={evidence.source + evidence.says}>
+                      <strong>{evidence.source}</strong>: {evidence.says}
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            </>
+          ) : null}
+          {!proposal && !run ? (
+            <p className="muted">
+              Claude hasn’t read this change yet. It will check the parish’s own pages, read what
+              his grid can’t say from his notes, and draft the change to ours for you to approve.
+            </p>
+          ) : null}
+        </div>
+        {active ? null : (
+          <div className="ask">
+            {asking || !proposal ? (
+              <textarea
+                rows={2}
+                value={instruction}
+                placeholder={
+                  proposal
+                    ? 'What should be different? (“the Instagram post from March is the current one”)'
+                    : 'Anything Claude should know first (optional)'
+                }
+                onChange={(event) => setInstruction(event.target.value)}
+              />
+            ) : null}
+            {proposal && asking ? (
+              <button
+                type="button"
+                className="primary"
+                disabled={!instruction.trim() || review.isPending}
+                onClick={() => ask(instruction)}
+              >
+                Send to Claude
+              </button>
+            ) : null}
+            {proposal && !asking ? (
+              <button type="button" onClick={() => setAsking(true)}>
+                Ask for something different
+              </button>
+            ) : null}
+            <button
+              type="button"
+              className={proposal ? 'link' : 'primary'}
+              disabled={review.isPending}
+              onClick={() => ask(proposal ? undefined : instruction)}
+            >
+              {proposal ? 'Review again from scratch' : 'Review with Claude'}
+            </button>
+            {review.error ? <span className="error">{review.error.message}</span> : null}
+          </div>
+        )}
+      </div>
+    </section>
+  )
+}
+
+// The item as the moderation desk's draft tools read a case: our church (or the one Claude says a
+// church he added already is), the churches near his, and Claude's draft with nothing to rule on.
+function asCase(item: LirioItem): Case {
+  const review = item.review
+  const sameAs = review?.proposal.sameAs
+  const church = item.church ?? item.nearby.find((n) => n.church.id === sameAs)?.church
+  return {
+    churchId: church?.id ?? `lirio-${item.id}`,
+    church,
+    others: item.nearby
+      .filter((n) => n.church.id !== church?.id)
+      .map((n) => ({ ...n, sameParish: false })),
+    suggestions: [],
+    verifications: 0,
+    review: review && {
+      proposal: { ...review.proposal, verdicts: [] },
+      sessionId: review.sessionId,
+      suggestionIds: [],
+      reviewedAt: review.reviewedAt,
+      brief: review.brief,
+    },
+  }
+}
+
+// What Claude's draft would change, each line droppable, and the button that applies it.
+function ClaudeDraft({ item }: { item: LirioItem }) {
+  const apply = useApplyLirio()
+  const asked = asCase(item)
+  const [draft, setDraft] = useState<Draft>(() => proposalDraft(asked))
+  const changes = countChanges(asked, draft)
+  const sameAs = item.church ? undefined : asked.church
+  const named = item.review?.proposal.sameAs
+
+  return (
+    <>
+      {sameAs ? (
+        <p className="question">
+          Claude says this is ours: <strong>{sameAs.longName ?? sameAs.name}</strong>
+          {sameAs.address ? `, ${sameAs.address}` : ''}. Applying matches his church to it.
+        </p>
+      ) : null}
+      {named && !item.church && !sameAs ? (
+        <p className="error">
+          Claude named {named} as ours, but no church of ours has that id. Match it by hand below.
+        </p>
+      ) : null}
+      {asked.church || draft.created.length ? (
+        <ProposalDiff item={asked} draft={draft} setDraft={setDraft} extend={false} />
+      ) : null}
+      <div className="lirio-actions">
+        {apply.error ? <span className="error">{apply.error.message}</span> : null}
+        <button type="button" className="link" onClick={() => setDraft(proposalDraft(asked))}>
+          Back to Claude’s draft
+        </button>
+        <button
+          type="button"
+          className="primary"
+          disabled={!changes.any || apply.isPending}
+          onClick={() =>
+            apply.mutate({
+              item,
+              resolution: toResolution(asked, draft),
+              churchId: sameAs?.id,
+            })
+          }
+        >
+          {(() => {
+            if (apply.isPending) return 'Applying…'
+            if (!changes.any) return 'Claude proposes no change'
+            const parts = [
+              changes.schedule ? `${changes.schedule} schedule` : '',
+              changes.details ? `${changes.details} detail` : '',
+              changes.created ? `${changes.created} new church` : '',
+            ].filter(Boolean)
+            return `Apply Claude’s draft · ${parts.join(' · ')}`
+          })()}
+        </button>
+      </div>
+    </>
   )
 }
 

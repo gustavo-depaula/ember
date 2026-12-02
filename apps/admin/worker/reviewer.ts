@@ -1,6 +1,7 @@
 import { Container, getContainer, type OutboundHandler } from '@cloudflare/containers'
 import { createDesk, message } from './desk'
 import type { Env } from './env'
+import { createLirio, lirioRunPrefix } from './lirio'
 
 // The box that runs the Claude Code CLI (reviewer/: a small queue in front of `claude -p`). A
 // Worker cannot run a command-line program, so reviews happen here.
@@ -76,13 +77,16 @@ export function reviewer(env: Env) {
 const json = (data: unknown, status = 200) => Response.json(data, { status })
 
 // The reviewer's three calls home: what a run is doing, how it ended, and a directory search.
+// Each goes to the desk that started the run.
 const desk: OutboundHandler<Env> = async (request, env) => {
   const match = /^\/runs\/([^/]+)\/(activity|done|search)$/.exec(new URL(request.url).pathname)
   if (request.method !== 'POST' || !match) return json({ error: 'No such route.' }, 404)
   const [, id, what] = match
   try {
     const body = (await request.json()) as Record<string, unknown>
-    const api = createDesk(env, 'remote')
+    const moderation = createDesk(env, 'remote')
+    // A run for the Lírio desk reports to it; it writes through the moderation desk all the same.
+    const api = id.startsWith(lirioRunPrefix) ? createLirio(env, 'remote', moderation) : moderation
     if (what === 'activity') {
       const wanted = await api.report(id, (body.lines as string[] | undefined) ?? [])
       return wanted ? json({ ok: true }) : json({ error: 'This review was stopped.' }, 410)
