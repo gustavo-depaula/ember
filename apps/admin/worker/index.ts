@@ -1,9 +1,14 @@
 import { resolutionSchema } from '@ember/api/src/moderation'
+import { ensureSchema } from '@ember/relay/src/schema'
 import {
   accountDetail,
   accountsOverview,
   type Db,
+  type Done,
+  deleteAccount,
   findAccounts,
+  purgeAccount,
+  removeDevice,
   resolveAccount,
   restoreAccount,
 } from '@ember/relay/src/support'
@@ -111,6 +116,15 @@ app.get('/usage/:tab', async (c) => {
 // Accounts, read from the relay's tables (@ember/relay/src/support, which `pnpm accounts` runs too).
 // Nothing here can open an account: that takes the offline recovery key, on the command line.
 const relayDb = (c: { env: Env }) => c.env.RELAY as unknown as Db
+// The relay adds its columns on its first request after a deploy; this desk may be deployed first.
+app.use('/accounts/*', async (c, next) => {
+  await ensureSchema(c.env.RELAY)
+  await next()
+})
+app.use('/accounts', async (c, next) => {
+  await ensureSchema(c.env.RELAY)
+  await next()
+})
 app.get('/accounts/overview', async (c) => c.json(await accountsOverview(relayDb(c))))
 app.get('/accounts', async (c) => c.json(await findAccounts(relayDb(c), c.req.query('q') ?? '')))
 app.get('/accounts/:id', async (c) => {
@@ -118,13 +132,31 @@ app.get('/accounts/:id', async (c) => {
   const detail = id ? await accountDetail(relayDb(c), id) : undefined
   return detail ? c.json(detail) : c.json({ error: `No account ${c.req.param('id')}` }, 404)
 })
-app.post('/accounts/:id/restore', async (c) => {
+// The changes the desk can make, each at the owner's request; every one answers { done, reason? }.
+async function act(
+  c: { env: Env; req: { param(name: 'id'): string } },
+  change: (db: Db, id: string) => Promise<Done>,
+) {
   const id = await resolveAccount(relayDb(c), c.req.param('id'))
-  const result = id
-    ? await restoreAccount(relayDb(c), id)
-    : { restored: false, reason: 'No such account.' }
-  return c.json(result, result.restored ? 200 : 409)
-})
+  return id ? change(relayDb(c), id) : ({ done: false, reason: 'No such account.' } as Done)
+}
+const answer = (c: { json: (body: Done, status: 200 | 409) => Response }, result: Done) =>
+  c.json(result, result.done ? 200 : 409)
+
+app.post('/accounts/:id/restore', async (c) =>
+  answer(
+    c,
+    await act(c, async (db, id) => {
+      const result = await restoreAccount(db, id)
+      return result.restored ? { done: true } : { done: false, reason: result.reason }
+    }),
+  ),
+)
+app.post('/accounts/:id/delete', async (c) => answer(c, await act(c, deleteAccount)))
+app.post('/accounts/:id/purge', async (c) => answer(c, await act(c, purgeAccount)))
+app.post('/accounts/:id/devices/:device/remove', async (c) =>
+  answer(c, await act(c, (db, id) => removeDevice(db, id, c.req.param('device')))),
+)
 
 app.all('*', (c) => c.json({ error: `No route for ${c.req.method} ${c.req.path}` }, 404))
 

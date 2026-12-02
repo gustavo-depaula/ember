@@ -34,7 +34,7 @@ pnpm build:corpus           # content/ → _site/hearth/v2 (app tests need this)
 pnpm hearth                 # build + serve the corpus on :4100 for the dev app
 pnpm validate-flows         # validate practice flow JSON
 pnpm admin                  # admin panel on :4210 via `wrangler dev` (needs Docker; local D1 shared with apps/backend)
-pnpm accounts <command>     # sync-account support: find, show, inspect, merge, answer, restore (skill: account-support)
+pnpm accounts <command>     # sync-account support: find, show, inspect, merge, answer, restore, delete, purge, remove-device (skill: account-support)
 pnpm --filter @ember/site dev    # website on :4321 (needs build:corpus); `build` + `preview` for the static site
 pnpm biome check --write .  # format + lint
 ```

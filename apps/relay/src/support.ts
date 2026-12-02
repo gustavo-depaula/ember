@@ -48,6 +48,11 @@ export type DeviceSummary = {
   /** Events this device stored in the account. */
   events: number
   bytes: number
+  /**
+   * Events other devices stored that this one has not confirmed it holds: 0 is up to date.
+   * Absent until the device first pulls under a relay that keeps receipts.
+   */
+  behind?: number
 }
 
 export type AccountDetail = AccountSummary & {
@@ -168,7 +173,9 @@ export async function accountDetail(db: Db, id: string): Promise<AccountDetail |
   const { results: devices } = await db
     .prepare(
       `SELECT d.id, d.created_at, d.seen_at, d.removed_at,
-          count(e.seq) AS events, coalesce(sum(length(e.body)), 0) AS bytes
+          count(e.seq) AS events, coalesce(sum(length(e.body)), 0) AS bytes,
+          CASE WHEN d.pulled IS NULL THEN NULL ELSE (SELECT count(*) FROM events o
+            WHERE o.account = d.account AND o.device != d.id AND o.seq > d.pulled) END AS behind
         FROM devices d LEFT JOIN events e ON e.account = d.account AND e.device = d.id
         WHERE d.account = ? GROUP BY d.id ORDER BY d.created_at`,
     )
@@ -180,6 +187,7 @@ export async function accountDetail(db: Db, id: string): Promise<AccountDetail |
       removed_at: number | null
       events: number
       bytes: number
+      behind: number | null
     }>()
   const contact = [account.email?.trim().toLowerCase(), account.phone?.replace(/\D/g, '')]
   const siblings =
@@ -205,6 +213,7 @@ export async function accountDetail(db: Db, id: string): Promise<AccountDetail |
       removedAt: orUndefined(d.removed_at),
       events: d.events,
       bytes: d.bytes,
+      behind: orUndefined(d.behind),
     })),
     siblings,
   }
@@ -283,22 +292,91 @@ export async function restoreAccount(db: Db, id: string, now = Date.now()): Prom
   return { restored: true }
 }
 
-/**
- * Purges accounts deleted more than `graceDays` ago: their events, devices, details and recovery
- * copy. What stays is the bare fact of the deletion, which still tells a device that comes back
- * to erase itself. Safe to run again; the relay runs it nightly.
- */
-export async function purgeDeleted(db: Db, now = Date.now()): Promise<void> {
-  const due = `SELECT id FROM accounts WHERE deleted_at IS NOT NULL AND deleted_at <= ?1 AND auth_hash != ''`
-  const line = now - graceMs
-  await db.batch([
-    db.prepare(`DELETE FROM events WHERE account IN (${due})`).bind(line),
-    db.prepare(`DELETE FROM devices WHERE account IN (${due})`).bind(line),
+// What purging leaves of an account: the bare fact of its deletion, which still tells a device
+// that comes back to erase itself.
+function purge(db: Db, which: string, value: unknown) {
+  return db.batch([
+    db.prepare(`DELETE FROM events WHERE account IN (${which})`).bind(value),
+    db.prepare(`DELETE FROM devices WHERE account IN (${which})`).bind(value),
     db
       .prepare(
         `UPDATE accounts SET auth_hash = '', bytes = 0, name = NULL, email = NULL, phone = NULL,
-          birthday = NULL, news = 0, recovery = NULL WHERE id IN (${due})`,
+          birthday = NULL, news = 0, recovery = NULL WHERE id IN (${which})`,
       )
-      .bind(line),
+      .bind(value),
   ])
+}
+
+/**
+ * Purges accounts deleted more than `graceDays` ago: their events, devices, details and recovery
+ * copy. Safe to run again; the relay runs it nightly.
+ */
+export async function purgeDeleted(db: Db, now = Date.now()): Promise<void> {
+  await purge(
+    db,
+    `SELECT id FROM accounts WHERE deleted_at IS NOT NULL AND deleted_at <= ?1 AND auth_hash != ''`,
+    now - graceMs,
+  )
+}
+
+export type Done = { done: true } | { done: false; reason: string }
+
+/**
+ * Deletes an account at its owner's request, as Delete my account does in the app: its devices
+ * are told and erase themselves, and its data is purged after the grace period (restorable until
+ * then). For someone who has lost every device and writes in.
+ */
+export async function deleteAccount(db: Db, id: string, now = Date.now()): Promise<Done> {
+  const row = await db
+    .prepare('SELECT deleted_at FROM accounts WHERE id = ?')
+    .bind(id)
+    .first<{ deleted_at: number | null }>()
+  if (!row) return { done: false, reason: 'No such account.' }
+  if (row.deleted_at) return { done: false, reason: 'The account is already deleted.' }
+  await db.prepare('UPDATE accounts SET deleted_at = ? WHERE id = ?').bind(now, id).run()
+  return { done: true }
+}
+
+/**
+ * Purges an account now, without the grace period, for an owner who asks that their data be gone
+ * at once. It cannot be undone. An account not yet deleted is deleted too, so its devices still
+ * erase themselves.
+ */
+export async function purgeAccount(db: Db, id: string, now = Date.now()): Promise<Done> {
+  const row = await db
+    .prepare(`SELECT auth_hash != '' AS kept FROM accounts WHERE id = ?`)
+    .bind(id)
+    .first<{ kept: number }>()
+  if (!row) return { done: false, reason: 'No such account.' }
+  if (!row.kept) return { done: false, reason: 'The account is already purged.' }
+  await db
+    .prepare('UPDATE accounts SET deleted_at = coalesce(deleted_at, ?) WHERE id = ?')
+    .bind(now, id)
+    .run()
+  await purge(db, 'SELECT ?1', id)
+  return { done: true }
+}
+
+/**
+ * Removes one device, as Remove does from another device in the app: the relay turns it away, and
+ * it erases itself the next time it opens Ember. For a phone lost or stolen whose owner writes in.
+ * What it already synced stays in the account.
+ */
+export async function removeDevice(
+  db: Db,
+  id: string,
+  device: string,
+  now = Date.now(),
+): Promise<Done> {
+  const row = await db
+    .prepare('SELECT removed_at FROM devices WHERE account = ? AND id = ?')
+    .bind(id, device)
+    .first<{ removed_at: number | null }>()
+  if (!row) return { done: false, reason: 'The account has no such device.' }
+  if (row.removed_at) return { done: false, reason: 'The device is already removed.' }
+  await db
+    .prepare('UPDATE devices SET removed_at = ? WHERE account = ? AND id = ?')
+    .bind(now, id, device)
+    .run()
+  return { done: true }
 }

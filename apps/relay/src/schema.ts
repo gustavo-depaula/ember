@@ -61,6 +61,8 @@ export const tables = [
 const added = [
   ['analytics', 'hour', 'INTEGER'],
   ['analytics', 'build', 'TEXT'],
+  // How far each device has confirmed it holds the account's log (app.ts, pulling).
+  ['devices', 'pulled', 'INTEGER'],
 ]
 
 async function addColumns(db: D1Database): Promise<void> {

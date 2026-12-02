@@ -5,9 +5,12 @@ import type { AccountView, PairingState, Pulled } from '../src/protocol'
 import {
   accountDetail,
   accountsOverview,
+  deleteAccount,
   findAccounts,
   graceDays,
+  purgeAccount,
   purgeDeleted,
+  removeDevice,
   restoreAccount,
 } from '../src/support'
 
@@ -160,6 +163,64 @@ describe('an account', () => {
     expect(events).toEqual({ n: 0 })
     expect(await restoreAccount(env.DB, a.id)).toMatchObject({ restored: false })
     expect((await call(`/accounts/${a.id}/events`, 'GET', undefined, a.one)).status).toBe(410)
+  })
+
+  it('keeps a receipt of how far each device holds the log', async () => {
+    const a = await account('receipt')
+    const two = secretOf('receipt-two')
+    await call(`/accounts/${a.id}/devices`, 'POST', { id: 'device-two', token: two }, a.auth)
+    const behind = async () =>
+      Object.fromEntries(
+        ((await accountDetail(env.DB, a.id))?.deviceList ?? []).map((d) => [d.id, d.behind]),
+      )
+
+    // Not yet asked: no receipt.
+    expect(await behind()).toEqual({ 'device-one': undefined, 'device-two': undefined })
+    await call(
+      `/accounts/${a.id}/events`,
+      'POST',
+      {
+        events: [
+          [key(1), 'one'],
+          [key(2), 'two'],
+        ],
+      },
+      a.one,
+    )
+    const first = await pull(a.id, two)
+    expect(await behind()).toMatchObject({ 'device-two': 2 })
+    // The next ask is from where it stored the last answer: it has both.
+    await pull(a.id, two, first.position)
+    expect(await behind()).toMatchObject({ 'device-two': 0 })
+    // Its own events are never counted against it.
+    await pull(a.id, a.one)
+    expect(await behind()).toMatchObject({ 'device-one': 0 })
+  })
+
+  it('is deleted, purged or has a device removed at its owner’s request', async () => {
+    const a = await account('request')
+    await call(
+      `/accounts/${a.id}/devices`,
+      'POST',
+      { id: 'stolen-phone', token: secretOf('stolen') },
+      a.auth,
+    )
+    expect(await removeDevice(env.DB, a.id, 'stolen-phone')).toEqual({ done: true })
+    expect(
+      (await call(`/accounts/${a.id}/events`, 'GET', undefined, secretOf('stolen'))).status,
+    ).toBe(410)
+    expect((await call(`/accounts/${a.id}/events`, 'GET', undefined, a.one)).status).toBe(200)
+    expect(await removeDevice(env.DB, a.id, 'stolen-phone')).toMatchObject({ done: false })
+
+    await call(`/accounts/${a.id}/events`, 'POST', { events: [[key(1), 'one']] }, a.one)
+    expect(await deleteAccount(env.DB, a.id)).toEqual({ done: true })
+    expect((await call(`/accounts/${a.id}/events`, 'GET', undefined, a.one)).status).toBe(410)
+    expect(await accountDetail(env.DB, a.id)).toMatchObject({ events: 1 })
+
+    expect(await purgeAccount(env.DB, a.id)).toEqual({ done: true })
+    expect(await accountDetail(env.DB, a.id)).toMatchObject({ events: 0, deviceList: [] })
+    expect(await restoreAccount(env.DB, a.id)).toMatchObject({ restored: false })
+    expect(await purgeAccount(env.DB, a.id)).toMatchObject({ done: false })
   })
 
   it('is found by its email, phone or id, beside the other accounts of the same person', async () => {

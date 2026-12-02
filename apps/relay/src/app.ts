@@ -25,7 +25,8 @@ type RateLimitBinding = { limit(options: { key: string }): Promise<{ success: bo
 export type Env = { DB: D1Database; LIMITER: RateLimitBinding; PAIRING_LIMITER: RateLimitBinding }
 
 type AccountRow = { id: string; auth_hash: string; format: number; bytes: number }
-type Vars = { account: AccountRow; device: string }
+// `pulled`: how far the device had confirmed it holds the log, as of this request.
+type Vars = { account: AccountRow; device: string; pulled: number | null }
 
 // Room for years of daily use; a log that outgrows it is something else.
 const accountCapBytes = 50_000_000
@@ -137,10 +138,10 @@ const app = new Hono<{ Bindings: Env; Variables: Vars }>()
     if (c.req.path.endsWith('/devices') && c.req.method === 'POST') return next()
     const account = c.get('account')
     const device = await c.env.DB.prepare(
-      'SELECT id, seen_at, removed_at FROM devices WHERE account = ? AND token_hash = ?',
+      'SELECT id, seen_at, removed_at, pulled FROM devices WHERE account = ? AND token_hash = ?',
     )
       .bind(account.id, await sha256(bearer(c.req.header('Authorization'))))
-      .first<{ id: string; seen_at: number; removed_at: number | null }>()
+      .first<{ id: string; seen_at: number; removed_at: number | null; pulled: number | null }>()
     if (!device) return c.json({}, 401)
     if (device.removed_at) return c.json(gone('device'), 410)
 
@@ -159,6 +160,7 @@ const app = new Hono<{ Bindings: Env; Variables: Vars }>()
         .run()
     }
     c.set('device', device.id)
+    c.set('pulled', device.pulled)
     await next()
   })
 
@@ -261,6 +263,15 @@ const app = new Hono<{ Bindings: Env; Variables: Vars }>()
   .get('/accounts/:account/events', async (c) => {
     const account = c.get('account')
     const after = Number(c.req.query('after') ?? 0) || 0
+    // A device asks from where it has stored everything up to, so `after` is a receipt: what
+    // support reads to tell whether a device has what the account holds. Written only as it
+    // moves, which is when there was something new.
+    const received = c.get('pulled')
+    if (received === null || after > received) {
+      await c.env.DB.prepare('UPDATE devices SET pulled = ? WHERE account = ? AND id = ?')
+        .bind(after, account.id, c.get('device'))
+        .run()
+    }
     // Read together, so the head is never ahead of a row this page missed.
     const [page, head] = await c.env.DB.batch([
       c.env.DB.prepare(

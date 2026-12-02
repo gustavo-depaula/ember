@@ -1,4 +1,9 @@
-import type { AccountDetail, AccountSummary, AccountsOverview } from '@ember/relay/src/support'
+import type {
+  AccountDetail,
+  AccountSummary,
+  AccountsOverview,
+  DeviceSummary,
+} from '@ember/relay/src/support'
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { type ReactNode, useEffect, useState } from 'react'
 import { Tile } from '../usage/parts'
@@ -284,7 +289,6 @@ function Detail({ id, open }: { id: string; open: (id: string) => void }) {
             {a.events} events, {size(a.bytes)}
           </Fact>
         </dl>
-        {a.purgeAt ? <Restore id={a.id} /> : null}
       </section>
 
       <section>
@@ -302,6 +306,8 @@ function Detail({ id, open }: { id: string; open: (id: string) => void }) {
               <th className="num">Last seen</th>
               <th className="num">Removed</th>
               <th className="num">Events stored</th>
+              <th>Has the account’s</th>
+              <th />
             </tr>
           </thead>
           <tbody>
@@ -316,11 +322,29 @@ function Detail({ id, open }: { id: string; open: (id: string) => void }) {
                 <td className="num">
                   {d.events} <span className="muted">· {size(d.bytes)}</span>
                 </td>
+                <td>
+                  <Received device={d} />
+                </td>
+                <td>
+                  {d.removedAt || a.deletedAt ? null : (
+                    <Action
+                      compact
+                      path={`/api/accounts/${a.id}/devices/${encodeURIComponent(d.id)}/remove`}
+                      label="Remove…"
+                      verb="Remove"
+                      does="Erases Ember on it the next time it opens; what it synced stays."
+                    />
+                  )}
+                </td>
               </tr>
             ))}
           </tbody>
         </table>
-        <p className="muted">Last seen is updated at most once an hour.</p>
+        <p className="muted">
+          Last seen is updated at most once an hour. “Has the account’s” is the device’s own
+          receipt: how much of what the other devices stored it has confirmed it holds, as of its
+          last sync.
+        </p>
       </section>
 
       <section>
@@ -361,6 +385,8 @@ function Detail({ id, open }: { id: string; open: (id: string) => void }) {
         )}
         <Command what="Everything above, as text">{`pnpm accounts show ${short}`}</Command>
       </section>
+
+      <Requests account={a} />
     </>
   )
 }
@@ -397,13 +423,26 @@ function Command({ what, children }: { what: string; children: string }) {
   )
 }
 
-// Two presses: the first says what restoring does, the second does it.
-function Restore({ id }: { id: string }) {
+// What the desk changes, each at the owner's request. Two presses: the first says what the change
+// does, the second makes it.
+function Action({
+  path,
+  label,
+  does,
+  verb,
+  compact,
+}: {
+  path: string
+  label: string
+  does: ReactNode
+  verb: string
+  compact?: boolean
+}) {
   const client = useQueryClient()
   const [asked, setAsked] = useState(false)
-  const restore = useMutation({
+  const change = useMutation({
     mutationFn: async () => {
-      const response = await fetch(`/api/accounts/${id}/restore`, {
+      const response = await fetch(path, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: '{}',
@@ -411,24 +450,23 @@ function Restore({ id }: { id: string }) {
       const data = await response.json()
       if (!response.ok) throw new Error(data.reason ?? data.error ?? response.statusText)
     },
-    onSuccess: () => client.invalidateQueries({ queryKey: ['accounts'] }),
+    onSuccess: () => {
+      setAsked(false)
+      client.invalidateQueries({ queryKey: ['accounts'] })
+    },
   })
   return (
-    <div className="account-restore">
+    <div className={compact ? 'account-action account-action--compact' : 'account-action'}>
       {asked ? (
         <>
-          <span>
-            The account serves its devices again, with all it held. Its devices that were told it
-            was deleted have erased themselves; the owner brings one back by pairing, with{' '}
-            <code>pnpm accounts answer</code>.
-          </span>
+          <span>{does}</span>
           <button
             type="button"
             className="primary"
-            disabled={restore.isPending}
-            onClick={() => restore.mutate()}
+            disabled={change.isPending}
+            onClick={() => change.mutate()}
           >
-            Restore it
+            {verb}
           </button>
           <button type="button" onClick={() => setAsked(false)}>
             Cancel
@@ -436,10 +474,62 @@ function Restore({ id }: { id: string }) {
         </>
       ) : (
         <button type="button" onClick={() => setAsked(true)}>
-          Restore…
+          {label}
         </button>
       )}
-      {restore.error ? <span className="error">{restore.error.message}</span> : null}
+      {change.error ? <span className="error">{change.error.message}</span> : null}
     </div>
+  )
+}
+
+function Requests({ account: a }: { account: AccountDetail }) {
+  const base = `/api/accounts/${a.id}`
+  const purged = a.deletedAt !== undefined && a.purgeAt === undefined
+  if (purged) return null
+  return (
+    <section>
+      <h2>At the owner’s request</h2>
+      <p className="lede">
+        For someone who writes in and cannot do it from a device of their own. Make sure the email
+        or phone is theirs first.
+      </p>
+      {a.purgeAt ? (
+        <Action
+          path={`${base}/restore`}
+          label="Restore…"
+          verb="Restore it"
+          does={
+            <>
+              The account serves its devices again, with all it held. Its devices that were told it
+              was deleted have erased themselves; the owner brings one back by pairing, with{' '}
+              <code>pnpm accounts answer</code>.
+            </>
+          }
+        />
+      ) : (
+        <Action
+          path={`${base}/delete`}
+          label="Delete…"
+          verb="Delete it"
+          does="As Delete my account in the app: every device is told and erases itself the next time it opens Ember. The data is purged in 30 days and can be restored until then."
+        />
+      )}
+      <Action
+        path={`${base}/purge`}
+        label="Purge now…"
+        verb="Erase it for good"
+        does="Erases the events, devices, details and recovery copy now, without the 30 days. It cannot be undone. Its devices still erase themselves when they next ask."
+      />
+    </section>
+  )
+}
+
+function Received({ device }: { device: DeviceSummary }) {
+  if (device.removedAt) return null
+  if (device.behind === undefined) return <span className="muted">no receipt yet</span>
+  return device.behind ? (
+    <span className="chip chip--warn">{device.behind} behind</span>
+  ) : (
+    <span className="chip chip--good">up to date</span>
   )
 }

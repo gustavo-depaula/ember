@@ -12,6 +12,11 @@
 //   answer <code> --account <account> --confirm <check>   hands the account over
 //   restore <account>                          undoes a deletion, within the grace period
 //
+// At the owner's request, when they cannot do it from a device of their own:
+//   delete <account>                           as Delete my account: purged after the grace period
+//   purge <account> --yes                      erased now, for good
+//   remove-device <account> <device>           a lost or stolen phone erases itself when next opened
+//
 // Options: --json (find, show, inspect), --local[=sqlite file] (the `wrangler dev` copy instead of
 // the deployed database), --relay <url> (where merge and answer talk to; with --local, the local
 // relay), --key <file> (the recovery key; default ~/ember-recovery-key.txt or
@@ -34,8 +39,11 @@ import {
   type AccountSummary,
   accountDetail,
   type Db,
+  deleteAccount,
   findAccounts,
   graceDays,
+  purgeAccount,
+  removeDevice,
   resolveAccount,
   restoreAccount,
 } from '../src/support.ts'
@@ -65,6 +73,7 @@ const { values: options, positionals } = parseArgs({
     push: { type: 'boolean' },
     account: { type: 'string' },
     confirm: { type: 'string' },
+    yes: { type: 'boolean' },
   },
   // `--local` alone means the default local copy.
   args: process.argv.slice(2).map((arg) => (arg === '--local' ? '--local=' : arg)),
@@ -234,7 +243,12 @@ const commands: Record<string, () => Promise<void>> = {
     console.log(`\nDevices (${size(detail.bytes)} stored)`)
     for (const d of detail.deviceList) {
       const state = d.removedAt ? `removed ${day(d.removedAt)}` : `last seen ${day(d.seenAt)}`
-      console.log(`  ${d.id}  added ${day(d.createdAt)}  ${state}  ${d.events} events`)
+      const has = (() => {
+        if (d.removedAt) return ''
+        if (d.behind === undefined) return '  (no receipt yet)'
+        return d.behind ? `  ${d.behind} events behind` : '  up to date'
+      })()
+      console.log(`  ${d.id}  added ${day(d.createdAt)}  ${state}  ${d.events} events${has}`)
     }
     if (detail.siblings.length) {
       console.log('\nThe same email or phone on other accounts')
@@ -360,12 +374,44 @@ const commands: Record<string, () => Promise<void>> = {
       `Restored ${short(id)}. Its devices that erased themselves join again by pairing (answer).`,
     )
   },
+
+  // At the owner's request, when they cannot do it from a device of their own.
+  async delete() {
+    const id = await accountId(rest[0])
+    const result = await deleteAccount(await database(), id)
+    if (!result.done) fail(result.reason)
+    console.log(
+      `Deleted ${short(id)}. Its devices erase themselves when they next ask; its data is purged in ${graceDays} days (restore until then).`,
+    )
+  },
+
+  async purge() {
+    const id = await accountId(rest[0])
+    if (!options.yes) {
+      fail(
+        `This erases ${short(id)} now, for good: its events, devices, details and recovery copy. Add --yes to do it.`,
+      )
+    }
+    const result = await purgeAccount(await database(), id)
+    if (!result.done) fail(result.reason)
+    console.log(`Purged ${short(id)}. Only the fact that it was deleted remains.`)
+  },
+
+  async 'remove-device'() {
+    const id = await accountId(rest[0])
+    const device = rest[1] ?? fail('remove-device <account> <device id>')
+    const result = await removeDevice(await database(), id, device)
+    if (!result.done) fail(result.reason)
+    console.log(
+      `Removed ${device}. It erases Ember's data the next time it opens Ember; what it synced stays in the account.`,
+    )
+  },
 }
 
 const run = commands[command ?? '']
 if (!run) {
   console.error(
-    `pnpm accounts find | show | inspect | merge | answer | restore  (deleted accounts are kept ${graceDays} days)`,
+    `pnpm accounts find | show | inspect | merge | answer | restore | delete | purge | remove-device  (deleted accounts are kept ${graceDays} days)`,
   )
   process.exit(1)
 }

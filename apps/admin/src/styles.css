@@ -1503,7 +1503,7 @@ button.reject:not(:disabled) {
   margin: 2px 0 0;
 }
 
-.account-restore {
+.account-action {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -1511,9 +1511,24 @@ button.reject:not(:disabled) {
   margin-top: 16px;
 }
 
-.account-restore span {
+.account-action span {
   flex: 1 1 320px;
   color: var(--text-2);
+}
+
+.account-action--compact {
+  margin-top: 0;
+  justify-content: flex-end;
+}
+
+.account-action--compact button {
+  padding: 3px 10px;
+  font-size: 12px;
+}
+
+.account-action--compact span {
+  flex: 1 1 200px;
+  font-size: 12px;
 }
 
 .command {
