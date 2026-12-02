@@ -41,6 +41,10 @@
       {
         "date": "2026-12-02",
         "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      },
+      {
+        "date": "2026-12-02",
+        "note": "The row of beds redrawn with edit-region.sh: the beds merged and did not recede to one point (the owner's review)."
       }
     ]
   }

@@ -41,6 +41,10 @@
       {
         "date": "2026-12-02",
         "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      },
+      {
+        "date": "2026-12-02",
+        "note": "The cradle redrawn with edit-region.sh: it ran into the bed behind it, out of perspective (the owner's review)."
       }
     ]
   }
