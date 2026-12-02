@@ -19,7 +19,8 @@
   "composed": 1687,
   "languages": [
     "fr-FR",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "fenelon/education-des-filles",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "Thomas Frognall Dibdin",
       "year": 1805
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,97 +61,111 @@
       "id": "chapitre-01",
       "title": {
         "fr-FR": "Chapitre I. De l’importance de l’éducation des filles",
-        "en-US": "Chapter I. On the Importance of the Education of Daughters"
+        "en-US": "Chapter I. On the Importance of the Education of Daughters",
+        "pt-BR": "Capítulo I. Da importância da educação das meninas"
       }
     },
     {
       "id": "chapitre-02",
       "title": {
         "fr-FR": "Chapitre II. Inconvéniens des éducations ordinaires",
-        "en-US": "Chapter II. Errors in the Ordinary Mode of Education"
+        "en-US": "Chapter II. Errors in the Ordinary Mode of Education",
+        "pt-BR": "Capítulo II. Inconvenientes das educações comuns"
       }
     },
     {
       "id": "chapitre-03",
       "title": {
         "fr-FR": "Chapitre III. Quels sont les premiers fondemens de l’éducation",
-        "en-US": "Chapter III. Of the First Foundations of Education"
+        "en-US": "Chapter III. Of the First Foundations of Education",
+        "pt-BR": "Capítulo III. Quais são os primeiros fundamentos da educação"
       }
     },
     {
       "id": "chapitre-04",
       "title": {
         "fr-FR": "Chapitre IV. Imitation à craindre",
-        "en-US": "Chapter IV. The Danger of Imitation"
+        "en-US": "Chapter IV. The Danger of Imitation",
+        "pt-BR": "Capítulo IV. Imitação a temer"
       }
     },
     {
       "id": "chapitre-05",
       "title": {
         "fr-FR": "Chapitre V. Instructions indirectes : il ne faut pas presser les enfans",
-        "en-US": "Chapter V. Indirect Instructions: we should not be too urgent with Children"
+        "en-US": "Chapter V. Indirect Instructions: we should not be too urgent with Children",
+        "pt-BR": "Capítulo V. Instruções indiretas: não se devem apressar as crianças"
       }
     },
     {
       "id": "chapitre-06",
       "title": {
         "fr-FR": "Chapitre VI. De l’usage des histoires pour les enfans",
-        "en-US": "Chapter VI. Of the Use of History for Children"
+        "en-US": "Chapter VI. Of the Use of History for Children",
+        "pt-BR": "Capítulo VI. Do uso das histórias para as crianças"
       }
     },
     {
       "id": "chapitre-07",
       "title": {
         "fr-FR": "Chapitre VII. Comment il faut faire entrer dans l’esprit des enfans les premiers principes de la religion",
-        "en-US": "Chapter VII. Of Inculcating Principles of Religion in the Minds of Children"
+        "en-US": "Chapter VII. Of Inculcating Principles of Religion in the Minds of Children",
+        "pt-BR": "Capítulo VII. Como fazer entrar no espírito das crianças os primeiros princípios da religião"
       }
     },
     {
       "id": "chapitre-08",
       "title": {
         "fr-FR": "Chapitre VIII. Instruction sur le Décalogue, sur les Sacremens et sur la Prière",
-        "en-US": "Chapter VIII. On Religious Studies.*[^7]"
+        "en-US": "Chapter VIII. On Religious Studies.*[^7]",
+        "pt-BR": "Capítulo VIII. Instrução sobre o Decálogo, sobre os Sacramentos e sobre a Oração"
       }
     },
     {
       "id": "chapitre-09",
       "title": {
         "fr-FR": "Chapitre IX. Remarques sur plusieurs défauts des enfans",
-        "en-US": "Chapter IX. Remarks on Ordinary Defects among Girls"
+        "en-US": "Chapter IX. Remarks on Ordinary Defects among Girls",
+        "pt-BR": "Capítulo IX. Observações sobre vários defeitos das crianças"
       }
     },
     {
       "id": "chapitre-10",
       "title": {
         "fr-FR": "Chapitre X. De la vanité de la beauté et des ajustemens",
-        "en-US": "Chapter X. The Vanity of Beauty and Dress"
+        "en-US": "Chapter X. The Vanity of Beauty and Dress",
+        "pt-BR": "Capítulo X. Da vaidade da beleza e dos enfeites"
       }
     },
     {
       "id": "chapitre-11",
       "title": {
         "fr-FR": "Chapitre XI. Instruction des femmes sur leurs devoirs",
-        "en-US": "Chapter XI. Instruction of Women in their Duties"
+        "en-US": "Chapter XI. Instruction of Women in their Duties",
+        "pt-BR": "Capítulo XI. Instrução das mulheres sobre os seus deveres"
       }
     },
     {
       "id": "chapitre-12",
       "title": {
         "fr-FR": "Chapitre XII. Suite des devoirs des femmes",
-        "en-US": "Chapter XII. Continuation of the Duties of Women"
+        "en-US": "Chapter XII. Continuation of the Duties of Women",
+        "pt-BR": "Capítulo XII. Continuação dos deveres das mulheres"
       }
     },
     {
       "id": "chapitre-13",
       "title": {
         "fr-FR": "Chapitre XIII. Des gouvernantes",
-        "en-US": "Chapter XIII. Of Governesses"
+        "en-US": "Chapter XIII. Of Governesses",
+        "pt-BR": "Capítulo XIII. Das governantas"
       }
     },
     {
       "id": "avis-a-une-dame",
       "title": {
-        "fr-FR": "Avis à une dame de qualité sur l’éducation de sa fille"
+        "fr-FR": "Avis à une dame de qualité sur l’éducation de sa fille",
+        "pt-BR": "Aviso a uma dama de qualidade sobre a educação de sua filha"
       }
     }
   ]
