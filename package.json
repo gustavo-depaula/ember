@@ -8,6 +8,7 @@
     "dev": "turbo dev",
     "workshop": "pnpm --filter @ember/workshop run dev",
     "admin": "pnpm --filter @ember/admin run dev",
+    "accounts": "node apps/relay/scripts/accounts.ts",
     "start": "pnpm --filter @ember/app run start",
     "start:https": "caddy run --config Caddyfile.dev",
     "ios": "pnpm --filter @ember/app run ios",

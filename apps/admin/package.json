@@ -14,6 +14,7 @@
     "@cloudflare/containers": "^0.3.7",
     "@ember/api": "workspace:*",
     "@ember/backend": "workspace:*",
+    "@ember/relay": "workspace:*",
     "@tanstack/react-query": "^5.95.2",
     "drizzle-orm": "^0.45.2",
     "hono": "^4.12.25",

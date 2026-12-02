@@ -1,4 +1,12 @@
 import { resolutionSchema } from '@ember/api/src/moderation'
+import {
+  accountDetail,
+  accountsOverview,
+  type Db,
+  findAccounts,
+  resolveAccount,
+  restoreAccount,
+} from '@ember/relay/src/support'
 import { Hono } from 'hono'
 import { identify } from './access'
 import { createDesk, issues, message } from './desk'
@@ -98,6 +106,24 @@ app.get('/usage/:tab', async (c) => {
       language: c.req.query('language') ?? '',
     }),
   )
+})
+
+// Accounts, read from the relay's tables (@ember/relay/src/support, which `pnpm accounts` runs too).
+// Nothing here can open an account: that takes the offline recovery key, on the command line.
+const relayDb = (c: { env: Env }) => c.env.RELAY as unknown as Db
+app.get('/accounts/overview', async (c) => c.json(await accountsOverview(relayDb(c))))
+app.get('/accounts', async (c) => c.json(await findAccounts(relayDb(c), c.req.query('q') ?? '')))
+app.get('/accounts/:id', async (c) => {
+  const id = await resolveAccount(relayDb(c), c.req.param('id'))
+  const detail = id ? await accountDetail(relayDb(c), id) : undefined
+  return detail ? c.json(detail) : c.json({ error: `No account ${c.req.param('id')}` }, 404)
+})
+app.post('/accounts/:id/restore', async (c) => {
+  const id = await resolveAccount(relayDb(c), c.req.param('id'))
+  const result = id
+    ? await restoreAccount(relayDb(c), id)
+    : { restored: false, reason: 'No such account.' }
+  return c.json(result, result.restored ? 200 : 409)
 })
 
 app.all('*', (c) => c.json({ error: `No route for ${c.req.method} ${c.req.path}` }, 404))

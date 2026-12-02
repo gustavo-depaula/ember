@@ -6,9 +6,12 @@
   "triggers": { "crons": ["17 4 * * *"] },
   "compatibility_date": "2026-06-01",
   "observability": { "enabled": true },
-  // No database_id: the first deploy creates the database and binds it. The Worker makes its own
-  // tables (src/schema.ts), so there is no migration step to run against it.
-  "d1_databases": [{ "binding": "DB", "database_name": "ember-relay" }],
+  // The Worker makes its own tables (src/schema.ts), so there is no migration step to run against
+  // it. The id is the one the admin desk binds as RELAY, so that locally, with the same
+  // --persist-to, the relay and the desk share one copy.
+  "d1_databases": [
+    { "binding": "DB", "database_name": "ember-relay", "database_id": "6c2767ab-fa31-4043-96b1-53ac9c254e96" }
+  ],
   "ratelimits": [
     // Everyday traffic of one device: a pull a minute, a push after each change.
     { "name": "LIMITER", "namespace_id": "2001", "simple": { "limit": 120, "period": 60 } },

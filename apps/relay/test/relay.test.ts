@@ -2,6 +2,14 @@ import { env } from 'cloudflare:test'
 import { describe, expect, it } from 'vitest'
 import app from '../src/app'
 import type { AccountView, PairingState, Pulled } from '../src/protocol'
+import {
+  accountDetail,
+  accountsOverview,
+  findAccounts,
+  graceDays,
+  purgeDeleted,
+  restoreAccount,
+} from '../src/support'
 
 const secretOf = (name: string) => name.padEnd(40, '-')
 
@@ -116,7 +124,7 @@ describe('an account', () => {
     expect(view.devices.map((d) => d.id)).toEqual(['device-one'])
   })
 
-  it('once deleted, keeps nothing and tells every device so', async () => {
+  it('once deleted, tells every device so, can be restored for a while, then keeps nothing', async () => {
     const a = await account('delete')
     await call(
       `/accounts/${a.id}/profile`,
@@ -130,6 +138,18 @@ describe('an account', () => {
     const after = await call(`/accounts/${a.id}/events`, 'GET', undefined, a.one)
     expect(after.status).toBe(410)
     expect(await after.json()).toEqual({ gone: 'account' })
+
+    // Restored within the grace period, it serves its devices again with all it held.
+    const deletedAt = Date.now()
+    expect(await restoreAccount(env.DB, a.id)).toEqual({ restored: true })
+    expect((await pull(a.id, a.one)).bodies).toEqual([])
+    expect(await accountDetail(env.DB, a.id)).toMatchObject({ events: 1, recoverable: true })
+
+    // Deleted again and left past it, it is purged, and can no longer be restored.
+    await call(`/accounts/${a.id}`, 'DELETE', undefined, a.one)
+    await purgeDeleted(env.DB, deletedAt + (graceDays - 1) * 86_400_000)
+    expect(await accountDetail(env.DB, a.id)).toMatchObject({ events: 1 })
+    await purgeDeleted(env.DB, Date.now() + graceDays * 86_400_000)
     const kept = await env.DB.prepare('SELECT name, email, recovery FROM accounts WHERE id = ?')
       .bind(a.id)
       .first()
@@ -138,6 +158,37 @@ describe('an account', () => {
       .bind(a.id)
       .first()
     expect(events).toEqual({ n: 0 })
+    expect(await restoreAccount(env.DB, a.id)).toMatchObject({ restored: false })
+    expect((await call(`/accounts/${a.id}/events`, 'GET', undefined, a.one)).status).toBe(410)
+  })
+
+  it('is found by its email, phone or id, beside the other accounts of the same person', async () => {
+    const first = await account('person-1')
+    const second = await account('person-2')
+    await call(
+      `/accounts/${first.id}/profile`,
+      'PUT',
+      { email: 'Jo@Example.org', phone: '+55 (11) 5555-0199', recovery: 'sealed' },
+      first.one,
+    )
+    await call(
+      `/accounts/${second.id}/profile`,
+      'PUT',
+      { email: ' jo@example.org', recovery: null },
+      second.one,
+    )
+    const ids = (found: { id: string }[]) => found.map((a) => a.id).sort()
+    expect(ids(await findAccounts(env.DB, 'jo@example'))).toEqual([first.id, second.id])
+    expect(ids(await findAccounts(env.DB, '11 5555 0199'))).toEqual([first.id])
+    expect(ids(await findAccounts(env.DB, 'account-person-2'))).toEqual([second.id])
+
+    const detail = await accountDetail(env.DB, second.id)
+    expect(detail?.siblings.map((a) => a.id)).toEqual([first.id])
+    expect(detail?.deviceList).toMatchObject([{ id: 'device-one', events: 0 }])
+
+    const overview = await accountsOverview(env.DB)
+    expect(overview.shared.find((g) => g.contact === 'jo@example.org')?.accounts).toHaveLength(2)
+    expect(overview.unrecoverable.map((a) => a.id)).toContain(second.id)
   })
 
   it('keeps a recovery copy only beside a way to reach its owner', async () => {

@@ -289,18 +289,14 @@ const app = new Hono<{ Bindings: Env; Variables: Vars }>()
     return c.json({})
   })
 
-  // Deleting an account leaves only the fact that it was deleted, which is
-  // what tells its other devices to erase themselves.
+  // Deleting an account ends it at once: from now on every device of it is
+  // told so, and erases itself. What it held is purged `graceDays` later
+  // (purgeDeleted, nightly), so a deletion made by mistake can be undone on
+  // its owner's request (restoreAccount, from the admin desk).
   .delete('/accounts/:account', async (c) => {
-    const account = c.get('account').id
-    await c.env.DB.batch([
-      c.env.DB.prepare('DELETE FROM events WHERE account = ?').bind(account),
-      c.env.DB.prepare('DELETE FROM devices WHERE account = ?').bind(account),
-      c.env.DB.prepare(
-        `UPDATE accounts SET deleted_at = ?, auth_hash = '', bytes = 0, name = NULL, email = NULL,
-          phone = NULL, birthday = NULL, news = 0, recovery = NULL WHERE id = ?`,
-      ).bind(Date.now(), account),
-    ])
+    await c.env.DB.prepare('UPDATE accounts SET deleted_at = ? WHERE id = ?')
+      .bind(Date.now(), c.get('account').id)
+      .run()
     return c.json({})
   })
 

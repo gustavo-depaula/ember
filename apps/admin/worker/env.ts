@@ -2,7 +2,8 @@ import type { Reviewer } from './reviewer'
 
 export type Env = {
   DB: D1Database
-  // The relay's database (apps/relay), read for the usage desk only.
+  // The relay's database (apps/relay): read by the usage desk and the accounts desk, which also
+  // restores a deleted account within its grace period.
   RELAY: D1Database
   ASSETS: Fetcher
   REVIEWER: DurableObjectNamespace<Reviewer>
