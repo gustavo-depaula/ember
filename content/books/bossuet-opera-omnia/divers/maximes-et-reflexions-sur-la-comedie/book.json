@@ -14,17 +14,23 @@
   "description": {
     "fr-FR": "Le traité de 1694 par lequel Bossuet répond à la Dissertation du P. Caffaro en faveur de la comédie : ce que le théâtre fait des passions, l’autorité des lois, des Pères, de saint Thomas, de Platon et d’Aristote, la profanation des fêtes et du jeûne. Édition Lachat (1864), tome XXVII.",
     "en-US": "The treatise of 1694 in which Bossuet answers Father Caffaro’s Dissertation in favour of the theatre: what the stage does with the passions, and the authority of the laws, the Fathers, Saint Thomas, Plato and Aristotle, and the profanation of feasts and fasts. Lachat edition (1864), volume XXVII.",
-    "pt-BR": "O tratado de 1694 em que Bossuet responde à Dissertação do pe. Caffaro em favor da comédia: o que o teatro faz com as paixões, a autoridade das leis, dos Padres, de são Tomás, de Platão e de Aristóteles, a profanação das festas e do jejum. Edição Lachat (1864), tomo XXVII."
+    "pt-BR": "O tratado de 1694 em que Bossuet responde à Dissertação do pe. Caffaro em favor da comédia: o que o teatro faz com as paixões, a autoridade das leis, dos Padres, de São Tomás, de Platão e de Aristóteles, a profanação das festas e do jejum. Edição Lachat (1864), tomo XXVII."
   },
   "composed": "1694",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/maximes-et-reflexions-sur-la-comedie",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,211 +47,246 @@
     {
       "id": "c001",
       "title": {
-        "fr-FR": "I. Occasion et dessein de ce traité : nouvelle Dissertation en faveur de la comédie"
+        "fr-FR": "I. Occasion et dessein de ce traité : nouvelle Dissertation en faveur de la comédie",
+        "pt-BR": "I. Ocasião e propósito deste tratado: nova Dissertação em favor da comédia"
       }
     },
     {
       "id": "c002",
       "title": {
-        "fr-FR": "II. A quoi il faut réduire cette question"
+        "fr-FR": "II. A quoi il faut réduire cette question",
+        "pt-BR": "II. A que se deve reduzir esta questão"
       }
     },
     {
       "id": "c003",
       "title": {
-        "fr-FR": "III. Si la comédie d'aujourd'hui est au-si honnête que le prétend l'auteur de la Dissertation"
+        "fr-FR": "III. Si la comédie d'aujourd'hui est au-si honnête que le prétend l'auteur de la Dissertation",
+        "pt-BR": "III. Se a comédia de hoje é tão honesta quanto pretende o autor da Dissertação"
       }
     },
     {
       "id": "c004",
       "title": {
-        "fr-FR": "IV. S'il est vrai que la représentation des passions agréables ne les excite que par accident"
+        "fr-FR": "IV. S'il est vrai que la représentation des passions agréables ne les excite que par accident",
+        "pt-BR": "IV. Se é verdade que a representação das paixões agradáveis só as excita por acidente"
       }
     },
     {
       "id": "c005",
       "title": {
-        "fr-FR": "V. Si la comédie d'aujourd'hui purifie l'amour sensuel, eu le faisant aboutir au mariage"
+        "fr-FR": "V. Si la comédie d'aujourd'hui purifie l'amour sensuel, eu le faisant aboutir au mariage",
+        "pt-BR": "V. Se a comédia de hoje purifica o amor sensual, fazendo-o terminar no casamento"
       }
     },
     {
       "id": "c006",
       "title": {
-        "fr-FR": "VI. Ce que c'est que les mariages du théâtre"
+        "fr-FR": "VI. Ce que c'est que les mariages du théâtre",
+        "pt-BR": "VI. O que são os casamentos do teatro"
       }
     },
     {
       "id": "c007",
       "title": {
-        "fr-FR": "VII. Paroles de l'auteur, et l'avantage qu'il tire des confessions"
+        "fr-FR": "VII. Paroles de l'auteur, et l'avantage qu'il tire des confessions",
+        "pt-BR": "VII. Palavras do autor, e a vantagem que tira das confissões"
       }
     },
     {
       "id": "c008",
       "title": {
-        "fr-FR": "VIII. Crimes publics et cachés dans la comédie. Dispositions dangereuses et imperceptibles : la concupiscence répandue dans tous les sens"
+        "fr-FR": "VIII. Crimes publics et cachés dans la comédie. Dispositions dangereuses et imperceptibles : la concupiscence répandue dans tous les sens",
+        "pt-BR": "VIII. Crimes públicos e ocultos na comédia. Disposições perigosas e imperceptíveis: a concupiscência espalhada por todos os sentidos"
       }
     },
     {
       "id": "c009",
       "title": {
-        "fr-FR": "IX. Qu'il faut craindre en assistant aux comédies, non-seulement le mal qu'on y fait, niais encore le scandale qu'on y donne"
+        "fr-FR": "IX. Qu'il faut craindre en assistant aux comédies, non-seulement le mal qu'on y fait, niais encore le scandale qu'on y donne",
+        "pt-BR": "IX. Que, ao assistir às comédias, se deve temer não só o mal que nelas se faz, mas também o escândalo que nelas se dá"
       }
     },
     {
       "id": "c010",
       "title": {
-        "fr-FR": "X. Différence des périls qu'on cherche et de ceux qu'on ne peut éviter"
+        "fr-FR": "X. Différence des périls qu'on cherche et de ceux qu'on ne peut éviter",
+        "pt-BR": "X. Diferença entre os perigos que se buscam e os que não se podem evitar"
       }
     },
     {
       "id": "c011",
       "title": {
-        "fr-FR": "XI. Si on a raison d'alléguer les lois en faveur de la comédie"
+        "fr-FR": "XI. Si on a raison d'alléguer les lois en faveur de la comédie",
+        "pt-BR": "XI. Se há razão para alegar as leis em favor da comédia"
       }
     },
     {
       "id": "c012",
       "title": {
-        "fr-FR": "XII. De l'autorité des Pères"
+        "fr-FR": "XII. De l'autorité des Pères",
+        "pt-BR": "XII. Da autoridade dos Padres"
       }
     },
     {
       "id": "c013",
       "title": {
-        "fr-FR": "XIII. Si l'on peut excuser les laïques qui assistent à la comédie, sous le prétexte des canons qui la défendent spécialement aux ecclésiastiques. Canon mémorable du Conc. III de Tours"
+        "fr-FR": "XIII. Si l'on peut excuser les laïques qui assistent à la comédie, sous le prétexte des canons qui la défendent spécialement aux ecclésiastiques. Canon mémorable du Conc. III de Tours",
+        "pt-BR": "XIII. Se se podem desculpar os leigos que assistem à comédia, sob o pretexto dos cânones que a proíbem especialmente aos eclesiásticos. Cânon memorável do III Concílio de Tours"
       }
     },
     {
       "id": "c014",
       "title": {
-        "fr-FR": "XIV. Réponse à l'objection qu'il faut trouver du relâchement à l'esprit humain : que celui qu'on lui veut donner par la représentation des passions est réprouvé même par les philosophes : beaux principes de Platon"
+        "fr-FR": "XIV. Réponse à l'objection qu'il faut trouver du relâchement à l'esprit humain : que celui qu'on lui veut donner par la représentation des passions est réprouvé même par les philosophes : beaux principes de Platon",
+        "pt-BR": "XIV. Resposta à objeção de que é preciso encontrar descanso para o espírito humano: que aquele que se lhe quer dar pela representação das paixões é reprovado até pelos filósofos: belos princípios de Platão"
       }
     },
     {
       "id": "c015",
       "title": {
-        "fr-FR": "XV. La tragédie ancienne, quoique plus grave que la nôtre, condamnée par les principes de ce philosophe"
+        "fr-FR": "XV. La tragédie ancienne, quoique plus grave que la nôtre, condamnée par les principes de ce philosophe",
+        "pt-BR": "XV. A tragédia antiga, embora mais grave que a nossa, condenada pelos princípios desse filósofo"
       }
     },
     {
       "id": "c016",
       "title": {
-        "fr-FR": "XVI. Les pièces comiques et lisibles rejetées par les principes du même Platon"
+        "fr-FR": "XVI. Les pièces comiques et lisibles rejetées par les principes du même Platon",
+        "pt-BR": "XVI. As peças cômicas e risíveis rejeitadas pelos princípios do mesmo Platão"
       }
     },
     {
       "id": "c017",
       "title": {
-        "fr-FR": "XVII. Que les femmes ne montaient pas sur l'ancien théâtre"
+        "fr-FR": "XVII. Que les femmes ne montaient pas sur l'ancien théâtre",
+        "pt-BR": "XVII. Que as mulheres não subiam ao palco do teatro antigo"
       }
     },
     {
       "id": "c018",
       "title": {
-        "fr-FR": "XVIII. Sentiment d'Aristote"
+        "fr-FR": "XVIII. Sentiment d'Aristote",
+        "pt-BR": "XVIII. Opinião de Aristóteles"
       }
     },
     {
       "id": "c019",
       "title": {
-        "fr-FR": "XIX. Autre principe de Platon sur cette matière"
+        "fr-FR": "XIX. Autre principe de Platon sur cette matière",
+        "pt-BR": "XIX. Outro princípio de Platão sobre esta matéria"
       }
     },
     {
       "id": "c020",
       "title": {
-        "fr-FR": "XX. Silence de l'Ecriture sur les spectacles : il n'y en avait point parmi les Juifs : comment ils sont condamnés dans les saintes Ecritures : passages de saint Jean et de saint Paul"
+        "fr-FR": "XX. Silence de l'Ecriture sur les spectacles : il n'y en avait point parmi les Juifs : comment ils sont condamnés dans les saintes Ecritures : passages de saint Jean et de saint Paul",
+        "pt-BR": "XX. Silêncio da Escritura sobre os espetáculos: não os havia entre os judeus: como são condenados nas Sagradas Escrituras: passagens de São João e de São Paulo"
       }
     },
     {
       "id": "c021",
       "title": {
-        "fr-FR": "XXI. Réflexion sur le Cantique des Cantiques et sur le chant de l'Eglise"
+        "fr-FR": "XXI. Réflexion sur le Cantique des Cantiques et sur le chant de l'Eglise",
+        "pt-BR": "XXI. Reflexão sobre o Cântico dos Cânticos e sobre o canto da Igreja"
       }
     },
     {
       "id": "c022",
       "title": {
-        "fr-FR": "XXII. On vient à saint Thomas : exposition de la doctrine de ce Saint"
+        "fr-FR": "XXII. On vient à saint Thomas : exposition de la doctrine de ce Saint",
+        "pt-BR": "XXII. Chega-se a São Tomás: exposição da doutrina deste santo"
       }
     },
     {
       "id": "c023",
       "title": {
-        "fr-FR": "XXIII. Première et seconde réflexion sur la doctrine de saint Thomas"
+        "fr-FR": "XXIII. Première et seconde réflexion sur la doctrine de saint Thomas",
+        "pt-BR": "XXIII. Primeira e segunda reflexão sobre a doutrina de São Tomás"
       }
     },
     {
       "id": "c024",
       "title": {
-        "fr-FR": "XXIV. Troisième réflexion sur la doctrine de saint Thomas : passage de ce saint docteur contre les bouffonneries"
+        "fr-FR": "XXIV. Troisième réflexion sur la doctrine de saint Thomas : passage de ce saint docteur contre les bouffonneries",
+        "pt-BR": "XXIV. Terceira reflexão sobre a doutrina de São Tomás: passagem desse santo doutor contra as bufonarias"
       }
     },
     {
       "id": "c025",
       "title": {
-        "fr-FR": "XXV. Quatrième, cinquième et sixième réflexion : passage exprès de saint Thomas, et conciliation de ses sentiments"
+        "fr-FR": "XXV. Quatrième, cinquième et sixième réflexion : passage exprès de saint Thomas, et conciliation de ses sentiments",
+        "pt-BR": "XXV. Quarta, quinta e sexta reflexão: passagem expressa de São Tomás, e conciliação de suas opiniões"
       }
     },
     {
       "id": "c026",
       "title": {
-        "fr-FR": "XXVI. Sentiment de saint Antonin"
+        "fr-FR": "XXVI. Sentiment de saint Antonin",
+        "pt-BR": "XXVI. Opinião de Santo Antonino"
       }
     },
     {
       "id": "c027",
       "title": {
-        "fr-FR": "XXVII. Profanation de la sainteté des fêtes et du jeûne introduite par l'auteur : ses paroles sur le jeûne"
+        "fr-FR": "XXVII. Profanation de la sainteté des fêtes et du jeûne introduite par l'auteur : ses paroles sur le jeûne",
+        "pt-BR": "XXVII. Profanação da santidade das festas e do jejum introduzida pelo autor: suas palavras sobre o jejum"
       }
     },
     {
       "id": "c028",
       "title": {
-        "fr-FR": "XXVIII. Doctrine de l'Ecriture et de l'Eglise sur le jeûne"
+        "fr-FR": "XXVIII. Doctrine de l'Ecriture et de l'Eglise sur le jeûne",
+        "pt-BR": "XXVIII. Doutrina da Escritura e da Igreja sobre o jejum"
       }
     },
     {
       "id": "c029",
       "title": {
-        "fr-FR": "XXIX. Nouvel abus de la doctrine de saint Thomas"
+        "fr-FR": "XXIX. Nouvel abus de la doctrine de saint Thomas",
+        "pt-BR": "XXIX. Novo abuso da doutrina de São Tomás"
       }
     },
     {
       "id": "c030",
       "title": {
-        "fr-FR": "XXX. Profanation du dimanche : étrange explication du précepte de la sanctification des fêtes"
+        "fr-FR": "XXX. Profanation du dimanche : étrange explication du précepte de la sanctification des fêtes",
+        "pt-BR": "XXX. Profanação do domingo: estranha explicação do preceito da santificação das festas"
       }
     },
     {
       "id": "c031",
       "title": {
-        "fr-FR": "XXXI. Réflexions sur la vertu qu'Aristote et saint Thomas après lui ont appelée *Eutrapelia* : Aristote est combattu par saint Chrysostome sur un passage de saint Paul"
+        "fr-FR": "XXXI. Réflexions sur la vertu qu'Aristote et saint Thomas après lui ont appelée *Eutrapelia* : Aristote est combattu par saint Chrysostome sur un passage de saint Paul",
+        "pt-BR": "XXXI. Reflexões sobre a virtude que Aristóteles, e depois dele São Tomás, chamaram *Eutrapelia*: Aristóteles é combatido por São Crisóstomo a propósito de uma passagem de São Paulo"
       }
     },
     {
       "id": "c032",
       "title": {
-        "fr-FR": "XXXII. Passages de saint Ambroise et de saint Jérôme sur les discours qui font rire"
+        "fr-FR": "XXXII. Passages de saint Ambroise et de saint Jérôme sur les discours qui font rire",
+        "pt-BR": "XXXII. Passagens de Santo Ambrósio e de São Jerônimo sobre os discursos que fazem rir"
       }
     },
     {
       "id": "c033",
       "title": {
-        "fr-FR": "XXXIII. Passages de saint Basile sur le sérieux de la vie chrétienne"
+        "fr-FR": "XXXIII. Passages de saint Basile sur le sérieux de la vie chrétienne",
+        "pt-BR": "XXXIII. Passagens de São Basílio sobre a seriedade da vida cristã"
       }
     },
     {
       "id": "c034",
       "title": {
-        "fr-FR": "XXXIV. Conséquence de la doctrine précédente"
+        "fr-FR": "XXXIV. Conséquence de la doctrine précédente",
+        "pt-BR": "XXXIV. Consequência da doutrina precedente"
       }
     },
     {
       "id": "c035",
       "title": {
-        "fr-FR": "XXXV. Conclusion de tout ce discours"
+        "fr-FR": "XXXV. Conclusion de tout ce discours",
+        "pt-BR": "XXXV. Conclusão de todo este discurso"
       }
     }
   ]
