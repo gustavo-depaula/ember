@@ -5,8 +5,9 @@ import type { ThankYou } from '../worker/types'
 const notes = {
   pt: {
     subject: (church: string) => `Sua correção dos horários — ${church}`,
+    // "da"/"do" depends on the church's name (a Catedral, o Mosteiro), so the name stands alone.
     opening: (church: string) =>
-      `Olá,\n\nObrigado por nos escrever sobre os horários da ${church}.`,
+      `Olá,\n\nObrigado por nos escrever sobre os horários de Missa — ${church}.`,
     accepted:
       'Conferimos, e a sua correção já está no Ember para todos que procuram a Missa por lá.',
     duplicate:
