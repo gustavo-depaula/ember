@@ -43,7 +43,10 @@ export type Counts = {
     opened?: string
     at?: string
   }
-  church_opened: { church: string; from: 'map' | 'list' | 'search' | 'saved' | 'log' }
+  church_opened: {
+    church: string
+    from: 'map' | 'list' | 'search' | 'saved' | 'log' | 'contributions'
+  }
   church_action: { church: string; action: string }
   church_verified: { church: string }
   church_correction: { church: string; kind: string }
@@ -74,7 +77,7 @@ export type Counts = {
   // name), what failed (a query's first key, a content source), the screen, an
   // HTTP status, and for a crash, the update that crashed.
   error: {
-    where: 'query' | 'mutation' | 'uncaught' | 'fatal'
+    where: 'query' | 'mutation' | 'uncaught' | 'fatal' | 'task'
     kind: string
     source?: string
     route?: string

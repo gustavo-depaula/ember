@@ -69,6 +69,19 @@ export type StoredHistoryEntry = HistoryEntry & {
   sharedAt?: string
 }
 
+// A settled correction whose sender asked to hear back, until the desk has written to them.
+export type ThankYou = {
+  id: string
+  churchId: string
+  churchName: string
+  status: 'accepted' | 'rejected' | 'duplicate'
+  reviewedAt: string
+  kind: string
+  comment?: string
+  email: string
+  language: 'en' | 'pt'
+}
+
 export type Desk = {
   target: 'remote' | 'local'
   loadedAt: string
@@ -76,6 +89,8 @@ export type Desk = {
   history: HistoryEntry[]
   // Applied resolutions that changed a church and still stand, newest first.
   log: StoredHistoryEntry[]
+  // Oldest settled first, so whoever has waited longest is written to first.
+  thanks: ThankYou[]
 }
 
 // What the page polls while a review is under way: every run, by church, and when each church's

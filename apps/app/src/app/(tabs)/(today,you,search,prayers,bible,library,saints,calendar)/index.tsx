@@ -28,6 +28,7 @@ import {
   useTodayPlan,
 } from '@/features/home'
 import { ContinueRow } from '@/features/library'
+import { ContributionsSheet } from '@/features/mass-times'
 import { MissedDaysSheet } from '@/features/plan-of-life'
 import { usePlanFidelity } from '@/features/plan-of-life/useRuleRecord'
 import { ViewedDayContext } from '@/hooks/useToday'
@@ -169,6 +170,7 @@ function HomePage({ onSelectDate }: { onSelectDate: (date: string | undefined) =
       <TodayPlanSheet plan={plan} />
       <FidelitySheet fidelity={fidelity} weeks={fidelityWeeks} />
       <MissedDaysSheet />
+      <ContributionsSheet />
       <AppStoreSheet />
     </View>
   )

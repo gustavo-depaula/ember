@@ -86,6 +86,27 @@ describe('POST /churches/:id/corrections', () => {
     expect(row?.service_id).toBe('svc-1')
   })
 
+  it('keeps where the sender wants to hear back, and refuses an address that is none', async () => {
+    const contact = { email: 'ana@example.com', language: 'pt' }
+    const res = await postJson(`/churches/${churchId}/corrections`, {
+      kind: 'note',
+      comment: 'Sem Missa às 7h',
+      contact,
+    })
+    const { id } = (await res.json()) as { id: string }
+    const row = await env.DB.prepare('SELECT payload FROM correction WHERE id = ?')
+      .bind(id)
+      .first<{ payload: string }>()
+    expect(JSON.parse(row?.payload ?? '{}').contact).toEqual(contact)
+
+    const bad = await postJson(`/churches/${churchId}/corrections`, {
+      kind: 'note',
+      comment: 'x',
+      contact: { email: 'not an address', language: 'pt' },
+    })
+    expect(bad.status).toBe(400)
+  })
+
   it('rejects a malformed payload (Zod 400)', async () => {
     const res = await postJson(`/churches/${churchId}/corrections`, { kind: 'note' }) // missing required comment
     expect(res.status).toBe(400)
@@ -119,5 +140,40 @@ describe('POST /churches/:id/corrections/attachments', () => {
       env,
     )
     expect(res.status).toBe(400)
+  })
+})
+
+describe('GET /corrections', () => {
+  it("tells a sender how their corrections were settled, and nothing of anyone else's", async () => {
+    const send = async () =>
+      (
+        (await (
+          await postJson(`/churches/${churchId}/corrections`, { kind: 'note', comment: 'x' })
+        ).json()) as { id: string }
+      ).id
+    const [mine, settled, others] = [await send(), await send(), await send()]
+    await env.DB.prepare(
+      "UPDATE correction SET status = 'accepted', reviewed_at = '2026-12-01T10:00:00.000Z' WHERE id = ?",
+    )
+      .bind(settled)
+      .run()
+
+    const res = await app.request(`/corrections?ids=${mine},${settled},unknown`, {}, env)
+    expect(res.status).toBe(200)
+    expect(res.headers.get('Cache-Control')).toBe('no-store')
+    const { corrections } = (await res.json()) as {
+      corrections: Array<{ id: string; status: string; reviewedAt?: string }>
+    }
+    expect(corrections.sort((a, b) => a.id.localeCompare(b.id))).toEqual(
+      [
+        { id: mine, churchId, status: 'pending' },
+        { id: settled, churchId, status: 'accepted', reviewedAt: '2026-12-01T10:00:00.000Z' },
+      ].sort((a, b) => a.id.localeCompare(b.id)),
+    )
+    expect(corrections.some((c) => c.id === others)).toBe(false)
+  })
+
+  it('asks for at least one id', async () => {
+    expect((await app.request('/corrections?ids=', {}, env)).status).toBe(400)
   })
 })

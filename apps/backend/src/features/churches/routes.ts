@@ -68,5 +68,8 @@ export const churchesRouter = new Hono<{ Bindings: Env }>()
     const db = createDb(c.env.DB)
     const detail = await churchDetail(db, c.req.param('id'))
     if (!detail) return c.json({ error: 'not_found' }, 404)
+    // The page says when the times were last confirmed: a visitor who just confirmed them and opens
+    // the church again must not read a copy from before. The app keeps it in memory meanwhile.
+    c.header('Cache-Control', 'no-cache')
     return c.json(detail)
   })

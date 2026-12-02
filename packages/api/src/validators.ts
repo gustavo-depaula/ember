@@ -113,8 +113,24 @@ export const tileQuerySchema = z.object({
 
 export const verificationsQuerySchema = z.object({ limit, offset })
 
+// Corrections looked up by the ids their senders were given: an id is all it takes, so only the
+// sender (who holds it) learns how theirs was settled.
+export const correctionsQuerySchema = z.object({
+  ids: z
+    .string()
+    .transform((value) => [...new Set(value.split(',').filter(Boolean))])
+    .pipe(z.array(z.string().max(64)).min(1).max(100))
+    .describe('Comma-separated correction ids, as POST /churches/{id}/corrections returned them'),
+})
+
 const comment = z.string().trim().min(1).max(2000)
 const attachmentKeys = z.array(z.string().max(256)).max(10)
+// Where the sender wants to hear how their correction was settled, and in which language. Kept in
+// the payload only until the desk has written back (apps/admin), then removed.
+const contact = z.object({
+  email: z.email().max(254).describe('Where to write once the correction is settled'),
+  language: z.enum(['en', 'pt']).describe('The language to write in'),
+})
 // Note: the caller's identity (IP + optional `X-Client-Id` header) is folded into the fingerprint
 // server-side — it is NOT part of any request body.
 
@@ -160,30 +176,35 @@ export const correctionBodySchema = z.discriminatedUnion('kind', [
     changes: serviceChanges,
     comment: comment.optional(),
     attachmentKeys: attachmentKeys.optional(),
+    contact: contact.optional(),
   }),
   z.object({
     kind: z.literal('edit_church'),
     changes: churchChangesSchema,
     comment: comment.optional(),
     attachmentKeys: attachmentKeys.optional(),
+    contact: contact.optional(),
   }),
   z.object({
     kind: z.literal('add_service'),
     changes: serviceChanges.extend({ kind: z.string(), rrule: z.string(), startTime: z.string() }),
     comment: comment.optional(),
     attachmentKeys: attachmentKeys.optional(),
+    contact: contact.optional(),
   }),
   z.object({
     kind: z.literal('flag_closed'),
     serviceId: z.string().optional(),
     comment: comment.optional(),
     attachmentKeys: attachmentKeys.optional(),
+    contact: contact.optional(),
   }),
   z.object({
     kind: z.literal('note'),
     serviceId: z.string().optional(),
     comment, // free text required for a bare note
     attachmentKeys: attachmentKeys.optional(),
+    contact: contact.optional(),
   }),
 ])
 
@@ -199,4 +220,5 @@ export type ChurchIndexQuery = z.infer<typeof churchIndexQuerySchema>
 export type NearQuery = z.infer<typeof nearQuerySchema>
 export type ChurchesQuery = z.infer<typeof churchesQuerySchema>
 export type CorrectionBody = z.infer<typeof correctionBodySchema>
+export type CorrectionsQuery = z.infer<typeof correctionsQuerySchema>
 export type VerifyBody = z.infer<typeof verifyBodySchema>

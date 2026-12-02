@@ -56,18 +56,22 @@ export async function notifyCorrection(
   const name = [church?.name ?? churchId, church?.city].filter(Boolean).join(', ')
   const what = asked(body, services)
   const photos = body.attachmentKeys?.length ?? 0
+  const extras = [
+    ...(photos ? [photos === 1 ? 'With a photo' : `With ${photos} photos`] : []),
+    ...(body.contact ? ['Wants to hear back'] : []),
+  ].join(' · ')
   const link = `${desk}?church=${encodeURIComponent(churchId)}`
 
   const html = `<div style="font:16px/1.5 Georgia,serif;color:#2c2418;max-width:560px">
 <p style="margin:0 0 8px">${escaped(what)}</p>
 ${body.comment ? `<p style="margin:0 0 8px;color:#6b5d4f">“${escaped(body.comment)}”</p>` : ''}
-${photos ? `<p style="margin:0 0 8px;font:13px sans-serif;color:#9a8d7f">${photos === 1 ? 'With a photo' : `With ${photos} photos`}</p>` : ''}
+${extras ? `<p style="margin:0 0 8px;font:13px sans-serif;color:#9a8d7f">${extras}</p>` : ''}
 <p style="margin:12px 0 0"><a href="${link}" style="color:#6b1d2a">Review on the desk</a></p>
 </div>`
   const text = [
     what,
     ...(body.comment ? [`“${body.comment}”`] : []),
-    ...(photos ? [photos === 1 ? 'With a photo' : `With ${photos} photos`] : []),
+    ...(extras ? [extras] : []),
     '',
     link,
   ].join('\n')

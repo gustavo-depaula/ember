@@ -15,7 +15,7 @@ const churches = [
 ]
 
 async function seed() {
-  await resetTables('verification_event', 'correction', 'church')
+  await resetTables('moderation_change', 'verification_event', 'correction', 'church')
   for (const c of churches) {
     // Only Saint Mary has a TLM, embedded as JSON; used to prove kind/rite service-filtering.
     const services =
@@ -305,6 +305,59 @@ describe('GET /churches/:id', () => {
     expect((await detail('st-mary-a')).parish).toBeUndefined()
   })
 
+  it('says when the times were last confirmed, and last corrected from the desk', async () => {
+    const row = (await env.DB.prepare("SELECT * FROM church WHERE id = 'st-mary-a'").first()) as {
+      name: string
+    }
+    const mary = { id: 'st-mary-a', name: row.name, services: [] as unknown[] }
+    const log = (at: string, before: object, after: object, undoneAt: string | null = null) =>
+      env.DB.prepare(
+        'INSERT INTO moderation_change (id, church_id, church_name, applied_at, summary, records, resolution, undone_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+      )
+        .bind(
+          at,
+          'st-mary-a',
+          'Saint Mary',
+          at,
+          '',
+          JSON.stringify([{ before, after }]),
+          '{}',
+          undoneAt,
+        )
+        .run()
+    const stamp = {
+      lastVerifiedAt: '2026-11-20T00:00:00.000Z',
+      updatedAt: '2026-11-20T00:00:00.000Z',
+    }
+    // A real change, a later review that only confirmed the record, and a still later change undone.
+    await log('2026-11-01T00:00:00.000Z', mary, { ...mary, services: [{ id: 'x' }] })
+    await log('2026-11-20T00:00:00.000Z', mary, { ...mary, ...stamp, verifiedSource: 'moderator' })
+    await log(
+      '2026-11-25T00:00:00.000Z',
+      mary,
+      { ...mary, name: 'Wrong' },
+      '2026-11-26T00:00:00.000Z',
+    )
+    for (const at of ['2026-11-28T09:00:00.000Z', '2026-11-29T09:00:00.000Z']) {
+      await env.DB.prepare(
+        "INSERT INTO verification_event (id, church_id, fingerprint, created_at) VALUES (?, 'st-mary-a', 'f', ?)",
+      )
+        .bind(at, at)
+        .run()
+    }
+
+    type Fresh = { lastConfirmedAt?: string; lastCorrectedAt?: string }
+    const detail = async (id: string) =>
+      (await (await app.request(`/churches/${id}`, {}, env)).json()) as Fresh
+    expect(await detail('st-mary-a')).toMatchObject({
+      lastConfirmedAt: '2026-11-29T09:00:00.000Z',
+      lastCorrectedAt: '2026-11-01T00:00:00.000Z',
+    })
+    const untouched = await detail('st-peter-c')
+    expect(untouched.lastConfirmedAt).toBeUndefined()
+    expect(untouched.lastCorrectedAt).toBeUndefined()
+  })
+
   it('404s an unknown church', async () => {
     const res = await app.request('/churches/nope', {}, env)
     expect(res.status).toBe(404)
@@ -351,12 +404,17 @@ describe('GET /churches/index', () => {
 describe('browser access', () => {
   it('lets any origin read, and lets a read be cached', async () => {
     const res = await app.request(
-      '/churches/st-mary-a',
+      '/churches?q=mary',
       { headers: { Origin: 'https://example.org' } },
       env,
     )
     expect(res.headers.get('Access-Control-Allow-Origin')).toBe('*')
     expect(res.headers.get('Cache-Control')).toBe('public, max-age=300')
+  })
+
+  it('has a church read again, so a visitor sees their own confirmation', async () => {
+    const res = await app.request('/churches/st-mary-a', {}, env)
+    expect(res.headers.get('Cache-Control')).toBe('no-cache')
   })
 
   it('does not mark an error cacheable', async () => {

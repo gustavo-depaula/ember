@@ -116,6 +116,9 @@ export async function deleteAccount(): Promise<void> {
   await resetDatabase()
 }
 
+/** The cache key of the account as the relay holds it, per device signed in. */
+export const accountViewKey = (device: string) => ['account-view', device]
+
 export function loadAccountView(): Promise<AccountView> {
   const account = signedIn()
   return relay.view(accountKeys(account.secret).account, account.token)

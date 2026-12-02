@@ -1,37 +1,50 @@
 import type { CorrectionBody } from '@ember/api'
+import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { Image } from 'expo-image'
 import { Camera, X } from 'lucide-react-native'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Input, useTheme, XStack, YStack } from 'tamagui'
 import { AnimatedCheckbox, AnimatedPressable, confirm, Typography } from '@/components'
+import { useSync } from '@/features/sync'
+import { accountViewKey, loadAccountView } from '@/features/sync/account'
 import { lightTap, selectionTick, successBuzz } from '@/lib/haptics'
-import { useSubmitCorrection, useUploadAttachment, useVerifyChurch } from '@/lib/mass-times'
+import { useUploadAttachment, useVerifyChurch } from '@/lib/mass-times'
 import { track } from '@/lib/usage'
 import { pickCorrectionPhotos } from '../attachments'
+import { loadContactEmail } from '../contributions'
+import { useSendCorrection } from '../useContributions'
 import { ChipButton } from './ChipButton'
 import { SectionLabel } from './SheetType'
 import { useSheetLift } from './sheetLift'
 
 const maxPhotos = 10
+// Enough to catch a slip of the thumb; the backend checks it properly.
+const looksLikeEmail = (text: string) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(text)
 
 // Crowd-correction on the detail screen: confirm the times are right (verify), or open an inline form
 // to report what's wrong (a free-text note, a photo of the parish bulletin, or flag the church as
 // permanently closed). Inline rather than a modal — the app favors in-place disclosure over overlays.
-export function ChurchFeedback({ churchId }: { churchId: string }) {
-  const { t } = useTranslation()
+export function ChurchFeedback({ churchId, churchName }: { churchId: string; churchName: string }) {
+  const { t, i18n } = useTranslation()
   const theme = useTheme()
   const verify = useVerifyChurch(churchId)
-  const correction = useSubmitCorrection(churchId)
+  const correction = useSendCorrection({ id: churchId, name: churchName })
   const upload = useUploadAttachment(churchId)
   const [editing, setEditing] = useState(false)
   const liftSheet = useSheetLift()
   const [comment, setComment] = useState('')
   const [closed, setClosed] = useState(false)
   const [photos, setPhotos] = useState<{ key: string; uri: string }[]>([])
+  const offered = useContactEmail(editing)
+  const [typed, setTyped] = useState<string>()
+  const shownEmail = typed ?? offered ?? ''
+  const address = shownEmail.trim()
 
   const [uploading, setUploading] = useState(false)
-  const canSubmit = (closed || comment.trim().length > 0) && !correction.isPending && !uploading
+  const emailOk = address === '' || looksLikeEmail(address)
+  const canSubmit =
+    (closed || comment.trim().length > 0) && emailOk && !correction.isPending && !uploading
   const toggleClosed = () => {
     void selectionTick()
     setClosed((v) => !v)
@@ -69,18 +82,19 @@ export function ChurchFeedback({ churchId }: { churchId: string }) {
     const text = comment.trim()
     const keys = photos.map((p) => p.key)
     const attachmentKeys = keys.length ? keys : undefined
+    const contact: CorrectionBody['contact'] = address
+      ? { email: address, language: i18n.language.startsWith('pt') ? 'pt' : 'en' }
+      : undefined
     const body: CorrectionBody = closed
-      ? { kind: 'flag_closed', comment: text || undefined, attachmentKeys }
-      : { kind: 'note', comment: text, attachmentKeys }
-    correction.mutate(body, {
-      onSuccess: () => {
-        void successBuzz()
-        track('church_correction', { church: churchId, kind: body.kind })
-        setEditing(false)
-        setComment('')
-        setClosed(false)
-        setPhotos([])
-      },
+      ? { kind: 'flag_closed', comment: text || undefined, attachmentKeys, contact }
+      : { kind: 'note', comment: text, attachmentKeys, contact }
+    correction.send(body, address, () => {
+      void successBuzz()
+      track('church_correction', { church: churchId, kind: body.kind })
+      setEditing(false)
+      setComment('')
+      setClosed(false)
+      setPhotos([])
     })
   }
 
@@ -88,7 +102,9 @@ export function ChurchFeedback({ churchId }: { churchId: string }) {
     return (
       <YStack gap="$sm">
         <SectionLabel>{t('massTimes.feedbackTitle')}</SectionLabel>
-        <Typography variant="annotation">{t('massTimes.correctionThanks')}</Typography>
+        <Typography variant="annotation">
+          {t(address ? 'massTimes.correctionThanksWrite' : 'massTimes.correctionThanks')}
+        </Typography>
       </YStack>
     )
   }
@@ -167,6 +183,24 @@ export function ChurchFeedback({ churchId }: { churchId: string }) {
             ) : null}
           </XStack>
 
+          <YStack gap="$xs">
+            <Input
+              value={shownEmail}
+              onChangeText={setTyped}
+              placeholder={t('massTimes.contactPlaceholder')}
+              keyboardType="email-address"
+              autoCapitalize="none"
+              autoCorrect={false}
+              autoComplete="email"
+              textContentType="emailAddress"
+              accessibilityLabel={t('massTimes.contactPlaceholder')}
+              height={52}
+            />
+            <Typography variant="caption" color={emailOk ? undefined : '$colorDestructive'}>
+              {t(emailOk ? 'massTimes.contactHint' : 'massTimes.contactInvalid')}
+            </Typography>
+          </YStack>
+
           <XStack alignItems="center" gap="$sm">
             <AnimatedCheckbox
               checked={closed}
@@ -206,5 +240,27 @@ function RemoveBadge() {
     >
       <X size={12} color={theme.colorSecondary?.val} />
     </XStack>
+  )
+}
+
+// The address to offer on the form: the last one left here (a cleared field stays clear), or else
+// the account's own.
+function useContactEmail(editing: boolean): string | undefined {
+  const account = useSync((s) => s.account)
+  const client = useQueryClient()
+  return (
+    useQuery({
+      queryKey: ['mass-times-contact', account?.device],
+      enabled: editing,
+      queryFn: async () => {
+        const saved = await loadContactEmail()
+        if (saved !== undefined || !account) return saved ?? null
+        const view = await client.fetchQuery({
+          queryKey: accountViewKey(account.device),
+          queryFn: loadAccountView,
+        })
+        return view.profile.email ?? null
+      },
+    }).data ?? undefined
   )
 }

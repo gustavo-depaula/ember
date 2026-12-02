@@ -6,6 +6,7 @@ import { Linking, Platform } from 'react-native'
 import { useTheme, XStack, YStack } from 'tamagui'
 import { confirm, Skeleton, Typography } from '@/components'
 import { lightTap } from '@/lib/haptics'
+import { formatLocalized, getDateLocale } from '@/lib/i18n/dateLocale'
 import type { ChurchDetail as ChurchDetailData } from '@/lib/mass-times'
 import {
   nextService,
@@ -14,6 +15,7 @@ import {
   wallClockNow,
   weeklySchedule,
 } from '@/lib/mass-times'
+import { formatSoftRelative } from '@/lib/softRelative'
 import { track } from '@/lib/usage'
 import {
   dayLabel,
@@ -24,6 +26,7 @@ import {
   serviceKindOrder,
   weekdayName,
 } from '../format'
+import { freshness } from '../freshness'
 import { ActionTile } from './ActionTile'
 import { CheckIn } from './CheckIn'
 import { ChurchFeedback } from './ChurchFeedback'
@@ -32,9 +35,6 @@ import { QueryError } from './QueryError'
 import { clockFigures, Hairline, SectionLabel, SmallCaps } from './SheetType'
 
 type IconComponent = typeof Phone
-
-// Verification older than this reads as a warning — much of the directory was imported years ago.
-const staleAfterMs = 2 * 365 * 86_400_000
 
 export function ChurchDetail({ churchId }: { churchId: string }) {
   const { t, i18n } = useTranslation()
@@ -55,7 +55,6 @@ export function ChurchDetail({ churchId }: { churchId: string }) {
   const next = nextService(data.services, { timezone: data.timezone, kind: 'mass', now })
   const underway = serviceUnderway(data.services, { timezone: data.timezone, now })
   const where = [data.address, data.city, data.region].filter(Boolean).join(' · ')
-  const verified = data.lastVerifiedAt ? new Date(data.lastVerifiedAt) : undefined
 
   return (
     <YStack gap={28}>
@@ -106,6 +105,7 @@ export function ChurchDetail({ churchId }: { churchId: string }) {
             </Typography>
           </XStack>
         ) : null}
+        <FreshnessLines church={data} />
       </YStack>
 
       <CheckIn
@@ -122,22 +122,7 @@ export function ChurchDetail({ churchId }: { churchId: string }) {
 
       <ParishTexts church={data} />
 
-      <ChurchFeedback churchId={data.id} />
-
-      {verified ? (
-        <Typography variant="caption">
-          {t('massTimes.lastVerified', {
-            date: verified.toLocaleDateString(locale, {
-              year: 'numeric',
-              month: 'long',
-              day: 'numeric',
-            }),
-          })}
-          {Date.now() - verified.getTime() > staleAfterMs
-            ? ` — ${t('massTimes.mayBeOutdated')}`
-            : ''}
-        </Typography>
-      ) : null}
+      <ChurchFeedback churchId={data.id} churchName={data.name} />
     </YStack>
   )
 }
@@ -338,4 +323,45 @@ function directionsUrl(lat: number, lng: number, name: string): string {
     ios: `http://maps.apple.com/?ll=${lat},${lng}&q=${label}`,
     default: `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`,
   })
+}
+
+// How far to trust the times, read before them: when a visitor last confirmed them and when the
+// desk last corrected them, or, past 60 days of neither, that they may be out of date.
+function FreshnessLines({ church }: { church: ChurchDetailData }) {
+  const { t } = useTranslation()
+  const state = freshness(church, new Date())
+  const ago = (date: Date) =>
+    formatSoftRelative(date, {
+      locale: getDateLocale(),
+      justNow: t('common.justNow'),
+      aMomentAgo: t('common.aMomentAgo'),
+    })
+  const day = (date: Date) => formatLocalized(date, 'PPP')
+
+  if (state.state === 'stale') {
+    return (
+      <YStack paddingTop="$xs" gap={2}>
+        <Typography variant="annotation" fontSize="$2" color="$colorBurgundy">
+          {state.checkedAt
+            ? t('massTimes.freshness.staleSince', { date: day(state.checkedAt) })
+            : t('massTimes.freshness.neverChecked')}
+        </Typography>
+        <Typography variant="caption">{t('massTimes.freshness.nudge')}</Typography>
+      </YStack>
+    )
+  }
+  return (
+    <YStack paddingTop="$xs" gap={2}>
+      {state.confirmedAt ? (
+        <Typography variant="caption">
+          ✓ {t('massTimes.freshness.confirmed', { when: ago(state.confirmedAt) })}
+        </Typography>
+      ) : null}
+      {state.correctedAt ? (
+        <Typography variant="caption">
+          ✎ {t('massTimes.freshness.corrected', { date: day(state.correctedAt) })}
+        </Typography>
+      ) : null}
+    </YStack>
+  )
 }

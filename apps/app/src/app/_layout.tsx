@@ -52,6 +52,8 @@ import {
 } from '@/content/resolver'
 import { foldMergedPractices } from '@/db/canonicalizePracticeIds'
 import { useDbInit } from '@/db/client'
+// Defines the background check of Mass-times outcomes, which a background launch runs without React.
+import '@/features/mass-times/outcomeChecks'
 import { useNeedsOnboarding } from '@/features/onboarding/gate'
 import { rehydratePinned } from '@/features/pinning/pinningManager'
 import { straightenPlanOnce } from '@/features/plan-of-life/straighten'

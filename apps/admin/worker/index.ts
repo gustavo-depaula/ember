@@ -151,6 +151,8 @@ app.post('/lirio/review-all', async (c) => {
 
 app.post('/lirio/items/:id/skip', async (c) => c.json(await lirio(c).skip(c.req.param('id'))))
 
+app.post('/thanks/:id/done', async (c) => c.json(await desk(c).thanked(c.req.param('id'))))
+
 // The digest as it would go out this week, to read before it is sent, and a way to send it now.
 app.get('/usage/digest', async (c) => c.html((await buildDigest(c.env)).html))
 app.post('/usage/digest', async (c) => c.json(await sendDigest(c.env)))

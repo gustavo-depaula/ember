@@ -3,6 +3,7 @@ import { cors } from 'hono/cors'
 import { changesRouter } from './features/changes/routes'
 import { churchesRouter } from './features/churches/routes'
 import { correctionsRouter } from './features/corrections/routes'
+import { outcomesRouter } from './features/outcomes/routes'
 
 // The rate-limit binding shape (Workers Rate Limiting). Declared locally so we don't depend on the
 // generated `worker-configuration.d.ts`.
@@ -45,6 +46,7 @@ const app = new Hono<{ Bindings: Env }>()
   .route('/churches', churchesRouter)
   .route('/churches', correctionsRouter)
   .route('/changes', changesRouter)
+  .route('/corrections', outcomesRouter)
 
 // Type-only export consumed by the frontend `hc` client (erased at build — no runtime crosses).
 export type AppType = typeof app

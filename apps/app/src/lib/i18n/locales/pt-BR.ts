@@ -2190,6 +2190,7 @@ export default {
     openFailed: 'Não foi possível abrir a App Store',
   },
   a11y: {
+    openChurch: 'Abrir {{name}}',
     onboardingChoose: 'Escolher: {{name}}',
     onboardingHour: '{{hour}}, {{state}}',
     onboardingHourOn: 'no plano',
@@ -2746,6 +2747,40 @@ export default {
     submit: 'Enviar',
     cancel: 'Cancelar',
     correctionThanks: 'Obrigado — vamos analisar sua sugestão.',
+    correctionThanksWrite:
+      'Obrigado — vamos analisar sua sugestão e escrever contando o resultado.',
+    contactPlaceholder: 'Seu e-mail (opcional)',
+    contactHint: 'Para avisarmos quando sua sugestão for analisada. Não usamos para mais nada.',
+    contactInvalid: 'Esse e-mail não parece certo.',
+    freshness: {
+      confirmed: 'Confirmado por um visitante {{when}}',
+      corrected: 'Corrigido em {{date}}',
+      staleSince: 'Última verificação em {{date}} — pode estar desatualizado',
+      neverChecked: 'Nunca confirmado — pode estar desatualizado',
+      nudge: 'Esteve lá há pouco? Confirme os horários abaixo.',
+    },
+    contributions: {
+      title: 'Minhas contribuições',
+      subtitle: 'Suas sugestões de horários de Missa e o que foi feito delas',
+      empty: 'As sugestões que você enviar sobre horários de Missa aparecerão aqui.',
+      sentOn: 'Enviada em {{date}}',
+      new_one: '{{count}} nova',
+      new_other: '{{count}} novas',
+      thanksLabel: 'Horários de Missa',
+      thanksTitle: 'Obrigado!',
+      thanksLede_one:
+        'Sua sugestão foi analisada. Deus lhe pague por ajudar outros a encontrar a Missa.',
+      thanksLede_other:
+        'Suas sugestões foram analisadas. Deus lhe pague por ajudar outros a encontrar a Missa.',
+      amen: 'Amém',
+      notificationTitle: 'Sua sugestão para {{church}}',
+      outcome: {
+        pending: 'Aguardando análise',
+        accepted: 'Aplicada — os horários foram atualizados',
+        duplicate: 'Alguém já havia enviado — está aplicada',
+        rejected: 'Não conseguimos confirmar desta vez',
+      },
+    },
     addPhoto: 'Adicionar fotos',
     photoUploading: 'Enviando…',
     checkIn: 'Fazer check-in',
@@ -2809,7 +2844,6 @@ export default {
     ordinalMasc: { '1': '1º', '2': '2º', '3': '3º', '4': '4º', '5': '5º', '-1': 'Último' },
     monthlyRule: '{{weekdays}} do mês',
     seasonalRule: '{{days}} em {{months}}',
-    mayBeOutdated: 'pode estar desatualizado',
   },
   onboarding: {
     reason: {

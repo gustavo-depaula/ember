@@ -2,8 +2,10 @@ export type {
   Bbox,
   ChurchDetail,
   Cluster,
+  CorrectionOutcome,
   NearbyChurch,
 } from './client'
+export { fetchOutcomes } from './client'
 export {
   churchesAround,
   useChurch,

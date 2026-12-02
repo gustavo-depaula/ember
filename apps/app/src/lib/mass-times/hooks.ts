@@ -4,6 +4,7 @@ import { useEffect, useMemo } from 'react'
 import { clearCacheOlderThan, getCachedWithAge, setCache } from '@/db/repositories'
 import {
   type Bbox,
+  type ChurchDetail,
   fetchChurch,
   fetchTile,
   searchChurches,
@@ -22,6 +23,8 @@ import {
   type Tile,
   tilePath,
 } from './tiles'
+
+const churchKey = (id: string | undefined) => ['mass-times', 'church', id]
 
 // Directory data is slow-changing; cache generously and let pinned favorites / details share it.
 const staleTime = 5 * 60 * 1000
@@ -117,7 +120,7 @@ export function useMapView(bbox: Bbox, pxPerDeg: number, kind?: ServiceKind, rea
 
 export function useChurch(id: string | undefined) {
   return useQuery({
-    queryKey: ['mass-times', 'church', id],
+    queryKey: churchKey(id),
     queryFn: () => fetchChurch(id as string),
     enabled: !!id,
     staleTime,
@@ -145,8 +148,17 @@ export function useChurchSearch(
 
 // Crowd-correction writes. The stable client id is resolved per call (cached after first read).
 export function useVerifyChurch(id: string) {
+  const client = useQueryClient()
   return useMutation({
     mutationFn: async () => verifyChurch(id, await getClientId()),
+    // The page says when the times were last confirmed: now, without waiting out the cached read.
+    // A repeat inside the window was this person's earlier confirmation, already shown.
+    onSuccess: ({ deduped }) => {
+      if (deduped) return
+      client.setQueryData<ChurchDetail>(churchKey(id), (church) =>
+        church ? { ...church, lastConfirmedAt: new Date().toISOString() } : church,
+      )
+    },
   })
 }
 

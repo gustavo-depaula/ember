@@ -4,6 +4,7 @@ import { useDesk, useRefresh, useReviewAll, useUndo } from './api'
 import { CasePane } from './CasePane'
 import { ChangeLog } from './ChangeLog'
 import { type Draft, proposalDraft } from './draft'
+import { Thanks } from './Thanks'
 
 // Whether Claude's draft still covers exactly the suggestions that are waiting, and was written
 // under the brief the desk gives today.
@@ -43,9 +44,11 @@ export function App() {
   )
   // A phone shows one pane at a time: the queue, then the church picked from it.
   const [caseOpen, setCaseOpen] = useState(selected !== undefined)
-  const [logOpen, setLogOpen] = useState(false)
+  // The change log or the people to thank, in place of a church.
+  const [aside, setAside] = useState<'log' | 'thanks'>()
+  const toggle = (pane: 'log' | 'thanks') => setAside(aside === pane ? undefined : pane)
   const open = (churchId: string) => {
-    setLogOpen(false)
+    setAside(undefined)
     setSelected(churchId)
     setCaseOpen(true)
   }
@@ -87,7 +90,7 @@ export function App() {
   const draftKey = current ? `${current.churchId}|${current.review?.reviewedAt ?? ''}` : ''
 
   return (
-    <div className={`desk${logOpen || (caseOpen && current) ? ' desk--case' : ''}`}>
+    <div className={`desk${aside || (caseOpen && current) ? ' desk--case' : ''}`}>
       <header className="top">
         <h1>Mass times desk</h1>
         <span className={`target target--${desk.data.target}`}>
@@ -108,9 +111,14 @@ export function App() {
         >
           {unreviewed ? `Have Claude review ${unreviewed}` : 'All reviewed'}
         </button>
-        <button type="button" onClick={() => setLogOpen(!logOpen)}>
+        {desk.data.thanks.length || aside === 'thanks' ? (
+          <button type="button" onClick={() => toggle('thanks')}>
+            {aside === 'thanks' ? 'Back to the queue' : `To thank · ${desk.data.thanks.length}`}
+          </button>
+        ) : null}
+        <button type="button" onClick={() => toggle('log')}>
           {(() => {
-            if (logOpen) return 'Back to the queue'
+            if (aside === 'log') return 'Back to the queue'
             const unsent = desk.data.log.filter((entry) => !entry.sharedAt).length
             return unsent ? `Change log · ${unsent} to send` : 'Change log'
           })()}
@@ -127,7 +135,7 @@ export function App() {
             <button
               type="button"
               key={item.churchId}
-              className={`queue-item${item === current && !logOpen ? ' queue-item--current' : ''}`}
+              className={`queue-item${item === current && !aside ? ' queue-item--current' : ''}`}
               onClick={() => open(item.churchId)}
             >
               <span className="queue-name">{item.church?.name ?? item.churchId}</span>
@@ -146,7 +154,9 @@ export function App() {
 
       <main className="case">
         {(() => {
-          if (logOpen) return <ChangeLog desk={desk.data} onBack={() => setLogOpen(false)} />
+          const back = () => setAside(undefined)
+          if (aside === 'log') return <ChangeLog desk={desk.data} onBack={back} />
+          if (aside === 'thanks') return <Thanks desk={desk.data} onBack={back} />
           if (!current) {
             return <Splash>Nothing is waiting. The directory is as people last saw it.</Splash>
           }

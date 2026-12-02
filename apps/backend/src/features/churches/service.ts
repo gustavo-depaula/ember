@@ -25,6 +25,8 @@ import {
   churchKin,
   type IndexPage,
   kinOfMany,
+  lastConfirmations,
+  standingResolutions,
   storedCellCounts,
   type TileChurch,
   type ViewportFilter,
@@ -65,31 +67,76 @@ export type ChurchDetail = Church & {
   links: NonNullable<Church['links']>
   parish?: ChurchKin
   chapels: ChurchKin[]
+  // How fresh the times are, as the church page tells it: the last "times are correct", and the
+  // last time the desk changed the church.
+  lastConfirmedAt?: string
+  lastCorrectedAt?: string
 }
 
 export async function churchDetail(db: Db, id: string): Promise<ChurchDetail | undefined> {
   const c = await churchById(db, id)
   if (!c) return undefined
+  const [kin, freshness] = await Promise.all([churchKin(db, c), freshnessOf(db, [id])])
   return {
     ...c,
     services: c.services ?? [],
     texts: c.texts ?? [],
     links: c.links ?? [],
-    ...(await churchKin(db, c)),
+    ...kin,
+    ...freshness.get(id),
   }
 }
 
 /** A page of the directory with each church whole, as `churchDetail` gives one. */
 export async function churchIndexDetails(db: Db, page: IndexPage): Promise<ChurchDetail[]> {
   const churches = await churchIndexFullPage(db, page)
-  const kin = await kinOfMany(db, churches)
+  const ids = churches.map((c) => c.id)
+  const [kin, freshness] = await Promise.all([kinOfMany(db, churches), freshnessOf(db, ids)])
   return churches.map((c) => ({
     ...c,
     services: c.services ?? [],
     texts: c.texts ?? [],
     links: c.links ?? [],
     ...(kin.get(c.id) ?? { chapels: [] }),
+    ...freshness.get(c.id),
   }))
+}
+
+type Freshness = Pick<ChurchDetail, 'lastConfirmedAt' | 'lastCorrectedAt'>
+
+// Each church's last "times are correct", and the last resolution that changed it.
+async function freshnessOf(db: Db, ids: string[]): Promise<Map<string, Freshness>> {
+  if (ids.length === 0) return new Map()
+  const [confirmed, resolutions] = await Promise.all([
+    lastConfirmations(db, ids),
+    standingResolutions(db, ids),
+  ])
+  return new Map(
+    ids.map((id) => [
+      id,
+      {
+        lastConfirmedAt: confirmed.get(id),
+        lastCorrectedAt: resolutions.find(
+          ({ before, after }) => after.id === id && changed(before, after),
+        )?.appliedAt,
+      },
+    ]),
+  )
+}
+
+// What a resolution stamps on every church it reviews, changed or not.
+const reviewStamps = new Set(['lastVerifiedAt', 'verifiedSource', 'updatedAt'])
+
+// Did a resolution change the church itself? One that only confirmed what was on record moves its
+// review stamps and nothing else; one that created it changed everything.
+function changed(before: Church | undefined, after: Church): boolean {
+  if (!before) return true
+  return Object.keys(after).some(
+    (key) =>
+      !reviewStamps.has(key) &&
+      JSON.stringify(before[key as keyof Church] ?? null) !==
+        JSON.stringify(after[key as keyof Church] ?? null),
+  )
 }
 
 // A one-church cluster names its church, so the map can show it as that church's pin.

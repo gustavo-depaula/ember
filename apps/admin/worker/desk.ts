@@ -24,6 +24,7 @@ import type {
   Seen,
   StoredHistoryEntry,
   Suggestion,
+  ThankYou,
 } from './types'
 
 // The moderation desk: the pending queue as read from D1, Claude's draft for each church, and the
@@ -54,7 +55,7 @@ export function createDesk(env: Env, target: Desk['target']) {
   async function load(): Promise<Desk> {
     const pending = "SELECT church_id FROM correction WHERE status = 'pending'"
     const since = new Date(Date.now() - 30 * 24 * 60 * 60 * 1000).toISOString()
-    const [[corrections, churches, verifications, senders], reviews, runs, changes] =
+    const [[corrections, churches, verifications, senders, thanks], reviews, runs, changes] =
       await Promise.all([
         d1.query(
           "SELECT * FROM correction WHERE status = 'pending' ORDER BY created_at",
@@ -64,6 +65,12 @@ export function createDesk(env: Env, target: Desk['target']) {
           `SELECT fingerprint, status, COUNT(*) AS n FROM correction
            WHERE fingerprint IN (SELECT fingerprint FROM correction WHERE status = 'pending')
            GROUP BY fingerprint, status`,
+          `SELECT correction.id, correction.church_id, correction.status, correction.reviewed_at,
+             correction.kind, correction.payload, church.name AS church_name
+           FROM correction LEFT JOIN church ON church.id = correction.church_id
+           WHERE correction.status != 'pending'
+             AND json_extract(correction.payload, '$.contact') IS NOT NULL
+           ORDER BY correction.reviewed_at`,
         ),
         store.reviews(),
         store.runs(),
@@ -118,6 +125,23 @@ export function createDesk(env: Env, target: Desk['target']) {
         .slice(0, 30)
         .map(({ records, resolution, basis, sharedAt, ...entry }) => entry),
       log: changes.filter((entry) => entry.records.length > 0 && !entry.undoneAt),
+      thanks: thanks.map((row) => {
+        const payload = JSON.parse(row.payload as string) as {
+          comment?: string
+          contact: { email: string; language: 'en' | 'pt' }
+        }
+        return {
+          id: row.id as string,
+          churchId: row.church_id as string,
+          churchName: (row.church_name as string | null) ?? (row.church_id as string),
+          status: row.status as ThankYou['status'],
+          reviewedAt: row.reviewed_at as string,
+          kind: row.kind as string,
+          comment: payload.comment,
+          email: payload.contact.email,
+          language: payload.contact.language,
+        }
+      }),
     }
   }
 
@@ -527,9 +551,19 @@ export function createDesk(env: Env, target: Desk['target']) {
     return load()
   }
 
+  // The sender has been written to: their address goes, as the form promised it would.
+  async function thanked(correctionId: string): Promise<Desk> {
+    await d1.execute([
+      `UPDATE correction SET payload = json_remove(payload, '$.contact')
+       WHERE id = ${lit(correctionId)} AND status != 'pending'`,
+    ])
+    return load()
+  }
+
   return {
     target,
     load,
+    thanked,
     photoResponse,
     search,
     searchNear,

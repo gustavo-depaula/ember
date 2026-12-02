@@ -14,6 +14,7 @@ import type { DeviceState } from '@/db/events/state'
 import { getDateLocale } from '@/lib/i18n/dateLocale'
 
 import {
+  accountViewKey,
   canKeepRecoveryCopy,
   deleteAccount,
   keepOnlyHere,
@@ -108,7 +109,7 @@ function StatusLine() {
 function SignedIn({ account }: { account: Account }) {
   const { t } = useTranslation()
   const router = useRouter()
-  const view = useQuery({ queryKey: ['account-view', account.device], queryFn: loadAccountView })
+  const view = useQuery({ queryKey: accountViewKey(account.device), queryFn: loadAccountView })
 
   return (
     <YStack gap="$lg">
@@ -307,7 +308,7 @@ function AboutYou({
     (reachable && canKeepRecoveryCopy && keepCopy !== recoverable)
   const save = useMutation({
     mutationFn: () => saveProfile(draft, keepCopy),
-    onSuccess: () => queryClient.invalidateQueries({ queryKey: ['account-view', account.device] }),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: accountViewKey(account.device) }),
   })
 
   return (

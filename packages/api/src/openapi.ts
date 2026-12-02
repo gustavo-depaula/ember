@@ -13,6 +13,7 @@ import {
   churchesQuerySchema,
   churchIndexQuerySchema,
   correctionBodySchema,
+  correctionsQuerySchema,
   nearQuerySchema,
   tileParamSchema,
   tileQuerySchema,
@@ -341,9 +342,29 @@ export function openApiDocument(serverUrl: string, lang: 'en' | 'pt' = 'en') {
             200: json({
               allOf: [
                 ref('Church'),
-                object({ parish: ref('ChurchKin'), chapels: arrayOf(ref('ChurchKin')) }, [
-                  'chapels',
-                ]),
+                object(
+                  {
+                    parish: ref('ChurchKin'),
+                    chapels: arrayOf(ref('ChurchKin')),
+                    lastConfirmedAt: {
+                      type: 'string',
+                      format: 'date-time',
+                      description: l(
+                        'When someone last confirmed the times on record',
+                        'Quando alguém confirmou pela última vez os horários registrados',
+                      ),
+                    },
+                    lastCorrectedAt: {
+                      type: 'string',
+                      format: 'date-time',
+                      description: l(
+                        'When a moderator last changed this church, as the change log shows',
+                        'Quando um moderador alterou esta igreja pela última vez, como mostra o registro de mudanças',
+                      ),
+                    },
+                  },
+                  ['chapels'],
+                ),
               ],
             }),
             404: json(
@@ -440,6 +461,38 @@ export function openApiDocument(serverUrl: string, lang: 'en' | 'pt' = 'en') {
             201: json(object({ id: { type: 'string' } }), l('Queued', 'Na fila')),
             400: invalid,
             429: rateLimited,
+          },
+        },
+      },
+      '/corrections': {
+        get: {
+          tags: ['Suggestions'],
+          summary: l('How corrections were settled', 'Como as correções foram resolvidas'),
+          description: l(
+            'The corrections with these ids, as a moderator left them: still `pending`, `accepted`, `rejected` or a `duplicate`. Only the sender holds a correction’s id, so this is how they learn what came of it.',
+            'As correções com estes ids, como um moderador as deixou: ainda `pending`, `accepted`, `rejected` ou `duplicate`. Só quem enviou tem o id de uma correção, e é assim que fica sabendo o que aconteceu com ela.',
+          ),
+          parameters: parameters('query', correctionsQuerySchema),
+          responses: {
+            200: json(
+              object({
+                corrections: arrayOf(
+                  object(
+                    {
+                      id: { type: 'string' },
+                      churchId: { type: 'string' },
+                      status: {
+                        type: 'string',
+                        enum: ['pending', 'accepted', 'rejected', 'duplicate'],
+                      },
+                      reviewedAt: { type: 'string', format: 'date-time' },
+                    },
+                    ['id', 'churchId', 'status'],
+                  ),
+                ),
+              }),
+            ),
+            400: invalid,
           },
         },
       },

@@ -43,7 +43,8 @@ async function openDb() {
   await replayAll()
 }
 
-function openDbOnce(): Promise<void> {
+/** Opens the database if this runtime hasn't yet: a background task runs without the root layout. */
+export function openDbOnce(): Promise<void> {
   opening ??= openDb().catch((err) => {
     // A failed open is not remembered, so the next mount tries again.
     opening = undefined

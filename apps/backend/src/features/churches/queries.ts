@@ -1,6 +1,18 @@
 import type { Church } from '@ember/api'
-import { church, churchCell, verificationEvent } from '@ember/api'
-import { and, asc, count, desc, eq, getTableColumns, gt, inArray, type SQL, sql } from 'drizzle-orm'
+import { church, churchCell, moderationChange, verificationEvent } from '@ember/api'
+import {
+  and,
+  asc,
+  count,
+  desc,
+  eq,
+  getTableColumns,
+  gt,
+  inArray,
+  isNull,
+  type SQL,
+  sql,
+} from 'drizzle-orm'
 import type { Db } from '../../db'
 import { toPrefixMatchQuery } from '../../lib/fts'
 import { type Bbox, prefixRanges } from '../../lib/geo'
@@ -218,16 +230,17 @@ export async function churchKin(
 // D1 binds at most 100 parameters to a statement.
 const boundLimit = 90
 
+const chunks = <T>(items: T[]) =>
+  Array.from({ length: Math.ceil(items.length / boundLimit) }, (_, i) =>
+    items.slice(i * boundLimit, (i + 1) * boundLimit),
+  )
+
 /** `churchKin` for many churches, a statement per hundred ids rather than two per church. */
 export async function kinOfMany(
   db: Db,
   churches: Pick<Church, 'id' | 'parishId'>[],
 ): Promise<Map<string, { parish?: ChurchKin; chapels: ChurchKin[] }>> {
   const kin = { id: church.id, name: church.name, parishId: church.parishId }
-  const chunks = <T>(items: T[]) =>
-    Array.from({ length: Math.ceil(items.length / boundLimit) }, (_, i) =>
-      items.slice(i * boundLimit, (i + 1) * boundLimit),
-    )
   const parishIds = [...new Set(churches.flatMap((c) => (c.parishId ? [c.parishId] : [])))]
   const [parishes, chapels] = await Promise.all([
     Promise.all(
@@ -268,6 +281,67 @@ export function verificationsForChurch(
     .orderBy(desc(verificationEvent.createdAt))
     .limit(page.limit)
     .offset(page.offset)
+}
+
+// When someone last tapped "times are correct", for each of these churches that has a tap.
+export async function lastConfirmations(db: Db, ids: string[]): Promise<Map<string, string>> {
+  const rows = (
+    await Promise.all(
+      chunks(ids).map((part) =>
+        db
+          .select({
+            churchId: verificationEvent.churchId,
+            at: sql<string>`max(${verificationEvent.createdAt})`,
+          })
+          .from(verificationEvent)
+          .where(inArray(verificationEvent.churchId, part))
+          .groupBy(verificationEvent.churchId),
+      ),
+    )
+  ).flat()
+  return new Map(rows.map((row) => [row.churchId, row.at]))
+}
+
+// The desk's resolutions that touched any of these churches and still stand, newest first: each
+// touched church's record before and after it.
+export async function standingResolutions(
+  db: Db,
+  ids: string[],
+): Promise<Array<{ appliedAt: string; before?: Church; after: Church }>> {
+  const wanted = new Set(ids)
+  const rows = (
+    await Promise.all(
+      chunks(ids).map((part) =>
+        db
+          .select({ appliedAt: moderationChange.appliedAt, records: moderationChange.records })
+          .from(moderationChange)
+          .where(
+            and(
+              isNull(moderationChange.undoneAt),
+              sql`exists (select 1 from json_each(${moderationChange.records}) where json_extract(value, '$.after.id') in (${sql.join(
+                part.map((id) => sql`${id}`),
+                sql`, `,
+              )}))`,
+            ),
+          ),
+      ),
+    )
+  ).flat()
+  // A resolution reaching churches in two chunks comes back once from each.
+  const seen = new Set<string>()
+  return rows
+    .sort((a, b) => b.appliedAt.localeCompare(a.appliedAt))
+    .flatMap(({ appliedAt, records }) =>
+      records
+        .filter((record) => wanted.has(record.after.id))
+        .filter((record) => {
+          const key = `${appliedAt}|${record.after.id}`
+          if (seen.has(key)) return false
+          seen.add(key)
+          return true
+        })
+        .map((record) => ({ appliedAt, ...record })),
+    )
 }
 
 // FTS5 name search → church ids; the caller hydrates full rows. The virtual table isn't in the

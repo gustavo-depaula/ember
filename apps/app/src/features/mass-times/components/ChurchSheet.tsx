@@ -45,17 +45,24 @@ export function ChurchSheet({
   filter,
   onFilter,
   onRegionChange,
+  initialChurch,
 }: {
   nearby: MassTimesNearby
   locale: string
   filter: MassFilter
   onFilter: (filter: MassFilter) => void
   onRegionChange?: (region: CameraIdle) => void
+  /** A church a link from elsewhere in the app names, opened as it arrives. */
+  initialChurch?: { church: Selected; from: OpenedFrom }
 }) {
   // One mode at a time: browse/search, a selected church's detail, or the check-in log. A discriminated
   // union (not two booleans) keeps the three exclusive and carries the selected church with the detail.
-  const [view, setView] = useState<SheetView>({ kind: 'browse' })
-  const [detent, setDetent] = useState<SheetDetent>('peek')
+  // A linked church starts open rather than rising: a spring started as the screen is pushed is
+  // lost on Android, leaving the detail at the peek.
+  const [view, setView] = useState<SheetView>(() =>
+    initialChurch ? { kind: 'detail', church: initialChurch.church } : { kind: 'browse' },
+  )
+  const [detent, setDetent] = useState<SheetDetent>(initialChurch ? 'half' : 'peek')
   const [query, setQuery] = useState('')
 
   const openDetail = (church: Selected, from: OpenedFrom) => {
@@ -64,6 +71,11 @@ export function ChurchSheet({
     setDetent('half') // lift the sheet so the detail is visible
   }
   const browse = () => setView({ kind: 'browse' })
+  const linkedId = initialChurch?.church.id
+  // biome-ignore lint/correctness/useExhaustiveDependencies: opens once per church the link names
+  useEffect(() => {
+    if (initialChurch) openDetail(initialChurch.church, initialChurch.from)
+  }, [linkedId])
 
   // Authoritative coordinates for the map to focus, resolved from the detail query (shares the cache
   // with the detail pane — no extra round-trip). This makes every selection source recenter the map,

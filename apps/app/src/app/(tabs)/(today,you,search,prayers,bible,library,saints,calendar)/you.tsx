@@ -13,6 +13,7 @@ import {
   useWidthClass,
 } from '@/components'
 import { LibraryFeed } from '@/features/library'
+import { unseenOutcomes, useContributions } from '@/features/mass-times'
 import { ChronicleDayRow } from '@/features/memoria'
 import { FootLink, RuleOfLifeSections, YouMasthead } from '@/features/plan-of-life'
 import { useChronicle } from '@/features/plan-of-life/useRuleRecord'
@@ -37,6 +38,9 @@ function YouPage() {
   // With room the week's chronicle stands beside the rule and the shelf
   // instead of beneath them.
   const { expanded } = useWidthClass()
+  // Mass-times corrections sent from here, once there are any.
+  const contributions = useContributions().data ?? []
+  const unseen = unseenOutcomes(contributions).length
 
   const chronicleSection = (
     <YStack>
@@ -51,6 +55,17 @@ function YouPage() {
         </Typography>
       )}
       <FootLink label={t('you.chronicleSeeAll')} chevron onPress={() => router.push('/memoria')} />
+      {contributions.length ? (
+        <FootLink
+          label={
+            unseen
+              ? `${t('massTimes.contributions.title')} · ${t('massTimes.contributions.new', { count: unseen })}`
+              : t('massTimes.contributions.title')
+          }
+          chevron
+          onPress={() => router.push('/mass-times/contributions')}
+        />
+      ) : null}
     </YStack>
   )
 

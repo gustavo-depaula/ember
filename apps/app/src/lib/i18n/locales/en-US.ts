@@ -2185,6 +2185,7 @@ export default {
     openFailed: 'Couldn’t open the App Store',
   },
   a11y: {
+    openChurch: 'Open {{name}}',
     onboardingChoose: 'Choose: {{name}}',
     onboardingHour: '{{hour}}, {{state}}',
     onboardingHourOn: 'in the plan',
@@ -2739,6 +2740,39 @@ export default {
     submit: 'Submit',
     cancel: 'Cancel',
     correctionThanks: 'Thank you — we’ll review your suggestion.',
+    correctionThanksWrite:
+      'Thank you — we’ll review your suggestion and write to tell you how it went.',
+    contactPlaceholder: 'Your email (optional)',
+    contactHint: 'To hear back once your suggestion is reviewed. Used for nothing else.',
+    contactInvalid: 'That email doesn’t look right.',
+    freshness: {
+      confirmed: 'Confirmed by a visitor {{when}}',
+      corrected: 'Corrected {{date}}',
+      staleSince: 'Last checked {{date}} — may be out of date',
+      neverChecked: 'Never confirmed — may be out of date',
+      nudge: 'Been there lately? Confirm the times below.',
+    },
+    contributions: {
+      title: 'My contributions',
+      subtitle: 'Your Mass-times suggestions and what came of them',
+      empty: 'Suggestions you send about Mass times will appear here.',
+      sentOn: 'Sent {{date}}',
+      new_one: '{{count}} new',
+      new_other: '{{count}} new',
+      thanksLabel: 'Mass times',
+      thanksTitle: 'Thank you!',
+      thanksLede_one: 'Your suggestion was reviewed. God reward you for helping others find Mass.',
+      thanksLede_other:
+        'Your suggestions were reviewed. God reward you for helping others find Mass.',
+      amen: 'Amen',
+      notificationTitle: 'Your suggestion for {{church}}',
+      outcome: {
+        pending: 'Waiting for review',
+        accepted: 'Applied — the times are updated',
+        duplicate: 'Someone had already sent this — it’s applied',
+        rejected: 'We couldn’t confirm it this time',
+      },
+    },
     addPhoto: 'Add photos',
     photoUploading: 'Uploading…',
     checkIn: 'Check in here',
@@ -2803,7 +2837,6 @@ export default {
     ordinalMasc: { '1': '1st', '2': '2nd', '3': '3rd', '4': '4th', '5': '5th', '-1': 'Last' },
     monthlyRule: '{{weekdays}} of the month',
     seasonalRule: '{{days}} in {{months}}',
-    mayBeOutdated: 'may be out of date',
   },
   onboarding: {
     reason: {

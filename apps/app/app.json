@@ -82,6 +82,7 @@
         }
       ],
       "expo-image",
+      "expo-background-task",
       "expo-localization",
       [
         "expo-location",

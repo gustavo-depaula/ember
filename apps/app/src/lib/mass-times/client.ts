@@ -33,6 +33,17 @@ export type ChurchDetail = Church & {
   services: Service[]
   texts: ChurchText[]
   links: ChurchLink[]
+  // The last "times are correct", and the last time the desk changed the church.
+  lastConfirmedAt?: string
+  lastCorrectedAt?: string
+}
+
+// How the desk left a correction: still waiting, or settled one of three ways.
+export type CorrectionOutcome = {
+  id: string
+  churchId: string
+  status: 'pending' | 'accepted' | 'rejected' | 'duplicate'
+  reviewedAt?: string
 }
 
 export type Bbox = { minLng: number; minLat: number; maxLng: number; maxLat: number }
@@ -77,6 +88,14 @@ export async function searchChurches(
 
 export function fetchChurch(id: string): Promise<ChurchDetail> {
   return getJson<ChurchDetail>(`/churches/${id}`)
+}
+
+// The outcomes of corrections this install sent, by the ids the backend gave it.
+export async function fetchOutcomes(ids: string[]): Promise<CorrectionOutcome[]> {
+  const { corrections } = await getJson<{ corrections: CorrectionOutcome[] }>('/corrections', {
+    ids: ids.join(','),
+  })
+  return corrections
 }
 
 export function verifyChurch(id: string, clientId: string): Promise<{ deduped: boolean }> {

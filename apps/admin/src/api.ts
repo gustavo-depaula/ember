@@ -130,6 +130,10 @@ export function useMarkShared() {
   })
 }
 
+export function useThanked() {
+  return useDeskMutation<string>((id) => call<Desk>(`/thanks/${encodeURIComponent(id)}/done`, {}))
+}
+
 export function useReview() {
   return useRunMutation(({ churchId, instruction }: { churchId: string; instruction?: string }) =>
     call<Progress>(`/cases/${encodeURIComponent(churchId)}/review`, { instruction }),

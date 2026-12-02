@@ -1,4 +1,4 @@
-import { useRouter } from 'expo-router'
+import { useLocalSearchParams, useRouter } from 'expo-router'
 import { ChevronLeft } from 'lucide-react-native'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -19,6 +19,8 @@ import {
 export default function MassTimesScreen() {
   const { t, i18n } = useTranslation()
   const router = useRouter()
+  // A link that names a church (from "My contributions") opens it.
+  const { church, name } = useLocalSearchParams<{ church?: string; name?: string }>()
   const theme = useTheme()
   const isDark = useThemeName().startsWith('dark')
   const insets = useSafeAreaInsets()
@@ -45,6 +47,9 @@ export default function MassTimesScreen() {
         filter={filter}
         onFilter={setFilter}
         onRegionChange={setRegion}
+        initialChurch={
+          church ? { church: { id: church, name: name ?? '' }, from: 'contributions' } : undefined
+        }
       />
 
       <YStack position="absolute" top={insets.top + 8} left="$md">
