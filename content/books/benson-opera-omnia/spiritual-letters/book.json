@@ -15,13 +15,19 @@
   },
   "composed": 1915,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "benson/spiritual-letters",
   "editions": {
     "en-US": {
       "editor": "Robert Hugh Benson (London: Longmans, Green, 1915)",
       "year": 1915
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,43 +44,50 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "I. Anglican Letters"
+        "en-US": "I. Anglican Letters",
+        "pt-BR": "I. Cartas Anglicanas"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "II. Early Catholic Letters"
+        "en-US": "II. Early Catholic Letters",
+        "pt-BR": "II. Primeiras Cartas Católicas"
       }
     },
     {
       "id": "chapter-04",
       "title": {
-        "en-US": "III. Letters from Rome"
+        "en-US": "III. Letters from Rome",
+        "pt-BR": "III. Cartas de Roma"
       }
     },
     {
       "id": "chapter-05",
       "title": {
-        "en-US": "IV. Letters of Spiritual Direction"
+        "en-US": "IV. Letters of Spiritual Direction",
+        "pt-BR": "IV. Cartas de Direção Espiritual"
       }
     },
     {
       "id": "chapter-06",
       "title": {
-        "en-US": "V. To One Beginning a Literary Career"
+        "en-US": "V. To One Beginning a Literary Career",
+        "pt-BR": "V. A Quem Inicia uma Carreira Literária"
       }
     },
     {
       "id": "chapter-07",
       "title": {
-        "en-US": "VI. To One Entering Religion"
+        "en-US": "VI. To One Entering Religion",
+        "pt-BR": "VI. A Quem Entra na Vida Religiosa"
       }
     }
   ]
