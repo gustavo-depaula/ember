@@ -28,7 +28,7 @@
     ]
   },
   "meta": {
-    "face": "The mother about thirty: a long, gentle face with a broad smooth forehead, a slightly aquiline nose, large dark eyes half-closed, softly arched black brows, high cheekbones, a full closed mouth; long dark-brown hair loose over her shoulders. Not Our Lady: no veil, no halo.",
+    "face": "The mother about thirty: a long, gentle face with a broad smooth forehead, a slightly aquiline nose, large dark eyes half-closed, softly arched black brows, high cheekbones, a full closed mouth; dark-brown hair in a simple low braid. Not Our Lady: no veil, no halo, plain dress. The boy about five: a round face with full cheeks, a small straight nose, eyes closed with long lashes, a soft open mouth, short straight light-brown hair. The girl about three: a smaller, rounder face, rosy cheeks, a tiny button nose, eyes closed, a small pursed mouth, dark curls spread on the pillow.",
     "basis": "The morning offering's last petition, 'preserve me from all evil', made at a home altar of the kind kept in Catholic houses, with the Sacred Heart enthroned.",
     "excerpt": "content/practices/morning-offering/flow.json, the offering's last sentence before Amen (verbatim in both languages)",
     "sources": [
@@ -49,6 +49,10 @@
       {
         "date": "2026-12-02",
         "note": "Regenerated with a simpler room (one bed, no cradle): the cradle stayed out of perspective after a redraw (the owner's review)."
+      },
+      {
+        "date": "2026-12-02",
+        "note": "Regenerated again: the children were badly drawn (the owner's review). The children are now described one by one, and the mother wears plain brown and grey so she does not read as Our Lady."
       }
     ]
   }
