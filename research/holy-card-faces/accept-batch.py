@@ -31,6 +31,8 @@ for c in batch["cards"]:
         **({"lifeChapter": c["lifeChapter"]} if "lifeChapter" in c else {}),
         **({"reflection": False} if c.get("reflection") is False else {}),
         **({"proper": c["proper"]} if "proper" in c else {}),
+        **({"encyclopedia": c["encyclopedia"]} if "encyclopedia" in c else {}),
+        **({"related": c["related"]} if "related" in c else {}),
         "meta": {
             "face": c.get("face", "-"),
             "basis": c["basis"],

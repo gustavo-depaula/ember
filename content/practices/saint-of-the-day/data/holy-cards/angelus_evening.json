@@ -1,0 +1,47 @@
+{
+  "id": "angelus_evening",
+  "kind": "devotion",
+  "order": 22,
+  "name": {
+    "en-US": "The Angelus at Evening",
+    "pt-BR": "O Angelus ao Entardecer"
+  },
+  "patronOf": {
+    "en-US": "The evening bell of the Incarnation",
+    "pt-BR": "O sino da tarde da Encarnação"
+  },
+  "prayerExcerpt": {
+    "en-US": "And the Word was made flesh, and dwelt among us.",
+    "pt-BR": "E o Verbo se fez carne, e habitou entre nós."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/angelus"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "The shepherd about eighteen: a lean, long face in profile, a fine straight nose, a strong chin, eyes closed, dark hair cut short, beardless.",
+    "basis": "The evening bell, the oldest of the three, at which the faithful said the Hail Mary in memory of the Incarnation; the third versicle, at which all bow.",
+    "excerpt": "content/practices/angelus/flow.json, the third versicle and response (joined into one sentence, the response's capital lowered; verbatim otherwise)",
+    "sources": [
+      {
+        "title": "Catholic Encyclopedia, 'Angelus' (the evening bell first)",
+        "url": "https://www.newadvent.org/cathen/01486b.htm"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

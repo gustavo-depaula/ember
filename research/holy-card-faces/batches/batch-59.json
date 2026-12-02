@@ -1,0 +1,229 @@
+{
+  "batch": 59,
+  "date": "2026-12-02",
+  "dossier": "dossiers/batch-59.md",
+  "cards": [
+    {
+      "id": "stations_cross",
+      "letter": "S",
+      "kind": "devotion",
+      "order": 30,
+      "name": { "en-US": "The Stations of the Cross", "pt-BR": "A Via-Sacra" },
+      "patronOf": { "en-US": "Following Christ on the way to Calvary", "pt-BR": "Seguindo Cristo no caminho do Calvário" },
+      "prayerExcerpt": {
+        "en-US": "We adore You, O Christ, and we praise You, because by Your holy Cross You have redeemed the world.",
+        "pt-BR": "Nós Vos adoramos, ó Cristo, e Vos bendizemos, porque pela Vossa santa Cruz remistes o mundo."
+      },
+      "excerptSource": "content/practices/stations-cross/flow.json, the versicle and response said at every station (joined into one sentence, the response's capital lowered; verbatim otherwise)",
+      "subject": "The Way of the Cross prayed in a parish church in Lent. The view looks down a side aisle of a stone Gothic church: along its wall, at regular intervals, hang the painted relief Stations of the Cross in gilt frames, each with a small plain wooden cross above it, receding into the distance. At the nearest station (Jesus meets His Mother), a priest in black cassock, white lace surplice and purple stole stands reading from a small book, flanked by two altar boys in red cassocks and surplices holding tall lit candles, and a third holding the processional crucifix raised between them. The faithful follow in a small crowd behind and kneel on the stone floor toward the station: men in dark coats with caps in hand, women in black lace mantillas, an old woman with a cane, a small boy beside his mother. Statues in the nave are veiled in purple cloth for Passiontide. Soft grey-violet light from tall lancet windows. Figures small to middling in the scene, seen mostly from behind and in profile. Keep everything inside the arched window, ending above the bottom vine band. No lettering, no numerals on the stations.",
+      "face": "-",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on anyone (they are ordinary faithful)",
+      "box": "purple",
+      "refs": ["exaltation_cross", "annunciation", "anne"],
+      "basis": "The Way of the Cross as the Church prays it in Lent: fourteen stations, each surmounted by a wooden cross (the cross, not the picture, is what is blessed), visited in turn by a priest with a cross-bearer and two acolytes while the faithful follow; the versicle 'Adoramus te, Christe' at each station. Passiontide veiling of images follows the Roman custom before the Second Vatican Council.",
+      "sources": [
+        { "title": "Catholic Encyclopedia, 'Way of the Cross' (the wooden crosses, the procession, the versicle)", "url": "https://www.newadvent.org/cathen/15569a.htm" },
+        { "title": "Ember, Stations of the Cross (content/practices/stations-cross/flow.json)", "url": "https://github.com/gustavo-depaula/ember/blob/main/content/practices/stations-cross/flow.json" }
+      ],
+      "encyclopedia": "15569a",
+      "catalogMatch": "The Stations of the Cross"
+    },
+    {
+      "id": "seven_sorrows_chaplet",
+      "letter": "C",
+      "kind": "devotion",
+      "order": 40,
+      "name": { "en-US": "The Chaplet of the Seven Sorrows", "pt-BR": "A Coroa das Sete Dores" },
+      "patronOf": { "en-US": "Keeping Our Lady company in her sorrows", "pt-BR": "Fazendo companhia a Nossa Senhora em suas dores" },
+      "prayerExcerpt": { "en-US": "Pray for us, Virgin most sorrowful.", "pt-BR": "Rogai por nós, ó Virgem dolorosíssima." },
+      "excerptSource": "content/practices/seven-sorrows/flow.json, the closing versicle (verbatim in both languages)",
+      "subject": "A young woman praying the Chaplet of the Seven Sorrows in a dim side chapel of Our Lady of Sorrows, at evening. She kneels at a low carved wooden altar rail on the left, seen in three-quarter view from behind and to the side, her head bowed and covered with a dark-blue shawl, a long chaplet of BLACK beads in her joined hands and falling over the rail: seven groups of seven beads, each group separated by a small oval silver medal, so the seven medals show clearly along the strand. Before her, raised on a small altar of white marble with a lace cloth, stands a polychrome statue of the Mother of Sorrows, half life-size, in a black velvet mantle edged in gold over a white veil, her hands clasped at her breast holding a white lace handkerchief, her face turned up in grief, a silver crown of seven stars; NO swords and no heart shown on the statue. Seven tall white candles burn before the statue, and a vase of white lilies and purple irises. Behind, a dark-red damask wall and a small round window with violet light. Quiet, intimate, compassionate. The woman's face is barely seen. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "-",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on the kneeling woman; the statue has only its silver crown of stars",
+      "box": "purple",
+      "refs": ["exaltation_cross", "annunciation", "anne"],
+      "basis": "The Servite chaplet of the Seven Dolours: seven sets of seven Hail Marys, the sets divided by medals of the sorrows. The statue follows the Spanish and Portuguese Dolorosa (black mantle, handkerchief, crown) without the seven swords, so the card does not repeat Our Lady of Sorrows (our_lady_sorrows), whose emblem is the pierced heart.",
+      "sources": [
+        { "title": "Ember, Chaplet of the Seven Sorrows (content/practices/seven-sorrows/flow.json)", "url": "https://github.com/gustavo-depaula/ember/blob/main/content/practices/seven-sorrows/flow.json" }
+      ],
+      "catalogMatch": "The Chaplet of the Seven Sorrows"
+    },
+    {
+      "id": "holy_hour",
+      "letter": "H",
+      "kind": "devotion",
+      "order": 50,
+      "name": { "en-US": "The Holy Hour", "pt-BR": "A Hora Santa" },
+      "patronOf": { "en-US": "Watching one hour with Our Lord", "pt-BR": "Vigiando uma hora com Nosso Senhor" },
+      "prayerExcerpt": { "en-US": "Could you not watch one hour with me?", "pt-BR": "Não pudestes vigiar uma hora comigo?" },
+      "excerptSource": "content/practices/holy-hour/manifest.json description, Christ's words at Gethsemane (Mt 26:40; verbatim in both languages)",
+      "subject": "Adoration of the Blessed Sacrament at night in a quiet church. At the centre, raised on the white-and-gold high altar under a small canopy, a tall golden sunburst MONSTRANCE holding the white Host, its rays catching the light, surrounded by many tall lit candles in two tiers and white lilies; a white humeral veil folded on the altar step. A red sanctuary lamp hangs in the foreground to one side. In the dark nave, seen from behind and in profile, a few adorers keep watch apart from one another: a young priest in black cassock kneeling at a wooden prie-dieu in the aisle, a working man in a worn jacket kneeling upright on the bare floor with his cap beside him, an old woman in a black shawl seated with a rosary, and a young woman kneeling in a pew. The only light comes from the altar: warm gold on the monstrance, deep blue shadows in the nave, a few stars through a high window. Hushed, still, adoring. Figures small in the scene. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "-",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on anyone (they are ordinary faithful)",
+      "box": "red",
+      "refs": ["exaltation_cross", "annunciation", "anne"],
+      "basis": "The Holy Hour answers Christ's word to the sleeping apostles (Mt 26:40), kept by St. Margaret Mary's Thursday hour and by adoration before the exposed Blessed Sacrament: a monstrance enthroned with candles, the sanctuary lamp, the faithful in silent watch. No card of the set shows adoration.",
+      "sources": [
+        { "title": "Ember, Holy Hour (content/practices/holy-hour/manifest.json)", "url": "https://github.com/gustavo-depaula/ember/blob/main/content/practices/holy-hour/manifest.json" }
+      ],
+      "catalogMatch": "The Holy Hour"
+    },
+    {
+      "id": "rosary_family",
+      "letter": "F",
+      "kind": "devotion",
+      "order": 10,
+      "name": { "en-US": "The Family Rosary", "pt-BR": "O Terço em Família" },
+      "patronOf": { "en-US": "The Rosary prayed at home", "pt-BR": "O Terço rezado em casa" },
+      "prayerExcerpt": { "en-US": "Hail Mary, full of grace, the Lord is with thee.", "pt-BR": "Ave Maria, cheia de graça, o Senhor é convosco." },
+      "excerptSource": "content/practices/hail-mary (the Hail Mary of the Rosary), its first sentence (verbatim in both languages)",
+      "subject": "A family praying the Rosary together in the evening in a simple farmhouse room. They kneel around a scrubbed wooden table on which stands an oil lamp, its warm light the only light, and a small painted statue of Our Lady with two little candles and a sprig of flowers. The father, a sturdy man in shirtsleeves and waistcoat, kneels upright at the head, leading the prayer; the mother, in a dark dress and white apron, kneels beside him; an aged grandmother sits in a rush chair, her beads in her lap; three children kneel along the near side, a boy of about ten, a girl of seven with a braid, and a little one leaning against the mother; every one holds a rosary, the beads catching the lamplight. Whitewashed walls, a crucifix and a small picture of the Sacred Heart above the table, a dresser with plates, a window showing a deep-blue evening sky with the first star. Warm, peaceful, devout. Figures middling in the scene. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "Ordinary, gently idealised country people, each a different face: the father about forty, broad square face, short dark-brown hair, a trimmed dark moustache, eyes lowered; the mother about thirty-five, oval face, chestnut hair in a low bun, a straight nose, eyes on her beads; the grandmother about seventy-five, a round wrinkled kindly face under a black kerchief, small eyes nearly closed; the children round-cheeked, the boy with fair cropped hair, the girl with brown braids, both looking at the statue.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on anyone (they are ordinary faithful)",
+      "box": "blue",
+      "refs": ["joseph_worker", "anne", "annunciation"],
+      "basis": "The Rosary as the prayer of the home, led by the father, which the popes from Leo XIII to Pius XII urged on every family. A nineteenth-century country interior, like the set's other scenes.",
+      "sources": [
+        { "title": "Catholic Encyclopedia, 'The Rosary'", "url": "https://www.newadvent.org/cathen/13184b.htm" },
+        { "title": "Ember, Holy Rosary (content/practices/rosary)", "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/rosary" }
+      ],
+      "encyclopedia": "13184b",
+      "catalogMatch": "The Family Rosary"
+    },
+    {
+      "id": "rosary_beads",
+      "letter": "B",
+      "kind": "devotion",
+      "order": 11,
+      "name": { "en-US": "The Beads of the Rosary", "pt-BR": "As Contas do Rosário" },
+      "patronOf": { "en-US": "A crown of roses for Our Lady", "pt-BR": "Uma coroa de rosas para Nossa Senhora" },
+      "prayerExcerpt": {
+        "en-US": "Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus.",
+        "pt-BR": "Bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus."
+      },
+      "excerptSource": "content/practices/hail-mary, its second sentence (verbatim in both languages)",
+      "subject": "A still life of a rosary. On a ledge of pale stone inside the medallion lies an open old prayer book with gilt-edged pages (blank, no legible text), and draped over it and spilling onto the ledge a five-decade rosary of deep-red garnet beads strung on gold links: the five decades of ten small beads clearly counted, each separated by one larger bead, joined at a small oval gold medal of Our Lady, and ending in a gold crucifix with the figure of Christ. Beside the book lie three fresh roses, one white, one red and one golden-yellow (the joyful, sorrowful and glorious mysteries), and a few loose rose petals. Soft light from above. An illuminated still life.",
+      "face": "-",
+      "frame": "instead of the arched window, a centred gold-edged QUATREFOIL medallion on a deep blue ground scattered with small gold stars, holding the still life; no halo, no figures",
+      "box": "blue",
+      "refs": ["chalice", "altar_bells", "roman_missal"],
+      "basis": "The rosary as a 'crown of roses' (rosarium, a rose garden): five decades of ten Aves, each opened by an Our Father bead, and the white, red and gold roses that the old manuals give for the joyful, sorrowful and glorious mysteries. Drawn in the frame of the set's object cards.",
+      "sources": [
+        { "title": "Catholic Encyclopedia, 'The Rosary' (the name rosarium, the decades)", "url": "https://www.newadvent.org/cathen/13184b.htm" }
+      ],
+      "catalogMatch": "The Beads of the Rosary"
+    },
+    {
+      "id": "rosary_last_hour",
+      "letter": "H",
+      "kind": "devotion",
+      "order": 12,
+      "name": { "en-US": "The Rosary at the Last Hour", "pt-BR": "O Terço na Última Hora" },
+      "patronOf": { "en-US": "Our Lady's help at the hour of death", "pt-BR": "O socorro de Nossa Senhora na hora da morte" },
+      "prayerExcerpt": {
+        "en-US": "Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death.",
+        "pt-BR": "Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa morte."
+      },
+      "excerptSource": "content/practices/hail-mary, its third sentence (verbatim in both languages)",
+      "subject": "An old man at peace on his deathbed, his family praying the Rosary around him. He lies propped on white pillows in a simple wooden bed with a white coverlet, his hands folded on his breast holding a small wooden crucifix with his rosary wound through his fingers. At the bedside kneels his elderly wife, her beads in her hands, her head bowed against the coverlet; his grown son and daughter kneel behind her, praying; a young priest in surplice and purple stole stands at the head of the bed, his hand raised in blessing. On the bedside table a lit blessed candle, a small bowl of holy water with a sprig of box, and a glass. Above the bed hangs a picture of Our Lady. Through the window, a calm golden sunset. Peaceful, hopeful, not grim: a holy death. Figures middling in the scene. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The dying man about eighty: a long, thin, peaceful face, a high bald forehead with thin white hair at the sides, a fine aquiline nose, eyes half-closed and lifted toward the picture of Our Lady, hollow cheeks, a short white beard, a faint serene smile. His wife about seventy-five: a round, soft, lined face under a white cap. The priest young and beardless, with dark hair. Each a different face.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on anyone (they are ordinary faithful)",
+      "box": "blue",
+      "refs": ["joseph", "anne", "annunciation"],
+      "basis": "'Now and at the hour of our death': the Rosary prayed at a deathbed, with the blessed candle, holy water and the priest's blessing of the old Ritual's visitation of the dying.",
+      "sources": [
+        { "title": "Catholic Encyclopedia, 'The Rosary'", "url": "https://www.newadvent.org/cathen/13184b.htm" }
+      ],
+      "catalogMatch": "The Rosary at the Last Hour"
+    },
+    {
+      "id": "rosary_pilgrims",
+      "letter": "P",
+      "kind": "devotion",
+      "order": 13,
+      "name": { "en-US": "The Pilgrims' Rosary", "pt-BR": "O Rosário dos Peregrinos" },
+      "patronOf": { "en-US": "Praying the way to Our Lady's shrine", "pt-BR": "Rezando o caminho até o santuário de Nossa Senhora" },
+      "prayerExcerpt": {
+        "en-US": "Hail, Holy Queen, Mother of mercy, our life, our sweetness, and our hope.",
+        "pt-BR": "Salve, Rainha, Mãe de misericórdia, vida, doçura e esperança nossa, salve!"
+      },
+      "excerptSource": "content/practices/hail-holy-queen, its first sentence, which closes the Rosary (verbatim in both languages)",
+      "subject": "A pilgrimage on foot to a shrine of Our Lady, the pilgrims praying the Rosary as they walk. A winding white country road climbs through green hills and vineyards toward a small white church with a bell tower on a hilltop in the distance. Along the road comes a procession of country pilgrims, two by two, rosaries in their hands: at the front a young man carries a tall pole with a painted banner of Our Lady (an image only, no lettering); behind him a Dominican friar in white habit and black cappa leads the prayer; then men with staffs and hats, women in shawls and kerchiefs, a mother carrying a small child, an old man leaning on a stick. Morning light, a clear sky with a few white clouds. Figures small to middling, receding along the road. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "-",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on anyone (they are ordinary faithful)",
+      "box": "blue",
+      "refs": ["exaltation_cross", "annunciation", "anne"],
+      "basis": "Pilgrimages to Marian shrines on foot, the Rosary prayed aloud along the way, led by a friar of the order that preached the Rosary.",
+      "sources": [
+        { "title": "Catholic Encyclopedia, 'The Rosary'", "url": "https://www.newadvent.org/cathen/13184b.htm" }
+      ],
+      "catalogMatch": "The Pilgrims' Rosary"
+    },
+    {
+      "id": "rosary_sea",
+      "letter": "S",
+      "kind": "devotion",
+      "order": 14,
+      "name": { "en-US": "The Rosary at Sea", "pt-BR": "O Terço no Mar" },
+      "patronOf": { "en-US": "Our Lady, Star of the Sea", "pt-BR": "Nossa Senhora, Estrela do Mar" },
+      "prayerExcerpt": {
+        "en-US": "Turn then, most gracious advocate, thine eyes of mercy toward us.",
+        "pt-BR": "Eia, pois, advogada nossa, esses vossos olhos misericordiosos a nós volvei."
+      },
+      "excerptSource": "content/practices/hail-holy-queen, its fourth sentence (verbatim in both languages)",
+      "subject": "Fishermen praying the Rosary in their boat at dusk on a heaving sea. A wooden fishing boat with a patched reddish-brown sail rides the waves under a dark, clearing sky; nets heaped in the bow. Four fishermen in oilskins and knitted caps kneel or sit in the boat, rosaries wound in their rough hands, their faces lifted toward the sky; the oldest, white-bearded, holds the tiller with one hand and his beads with the other. Above them, through a break in the storm clouds, a single bright eight-pointed STAR shines, its light falling on the water like a path; on a distant headland, a small white chapel with a lit window. The waves calm toward the light. Figures middling. Keep the boat and the sea inside the arched window, ending above the bottom vine band.",
+      "face": "Weathered, gently idealised fishermen, each a different face: the old helmsman about seventy with a long weathered face, a broad nose, deep-set pale eyes, a full white beard; a man of forty with a square face, a black moustache, heavy brows; a lean young man of twenty, beardless, with a sharp nose and fair curls; a stocky man of fifty, round-faced, with a grey stubble.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on anyone (they are ordinary faithful)",
+      "box": "blue",
+      "refs": ["peter", "andrew", "annunciation"],
+      "basis": "Our Lady as Stella Maris, invoked by seafarers, and the Rosary of fishing villages; the sea of the Salve Regina's 'valley of tears'.",
+      "sources": [
+        { "title": "Catholic Encyclopedia, 'The Rosary'", "url": "https://www.newadvent.org/cathen/13184b.htm" }
+      ],
+      "catalogMatch": "The Rosary at Sea"
+    },
+    {
+      "id": "rosary_cloister",
+      "letter": "C",
+      "kind": "devotion",
+      "order": 15,
+      "name": { "en-US": "The Rosary in the Cloister", "pt-BR": "O Rosário no Claustro" },
+      "patronOf": { "en-US": "The Psalter of Our Lady", "pt-BR": "O Saltério de Nossa Senhora" },
+      "prayerExcerpt": {
+        "en-US": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to heaven, especially those most in need of thy mercy.",
+        "pt-BR": "Ó meu Jesus, perdoai-nos, livrai-nos do fogo do inferno, levai as almas todas para o céu, principalmente aquelas que mais precisarem da vossa misericórdia."
+      },
+      "excerptSource": "content/practices/fatima-prayer, said after each decade of the Rosary (verbatim in both languages)",
+      "subject": "Dominican nuns praying the Rosary as they walk slowly in procession around a sunlit cloister. A Romanesque cloister walk of round arches on paired columns opens onto a garden with a stone well in its centre, rose bushes in bloom (white and red), and box hedges. Along the walk come the nuns in single file, in white habits, black veils and white wimples, each with a long rosary hanging from her belt and the beads moving through her fingers, eyes lowered; at the corner of the walk, a statue of Our Lady holding the Child and a rosary stands on a pedestal in a niche, with a few roses laid at her feet. Afternoon light making long arch shadows on the floor. Figures small to middling. Serene, ordered, prayerful. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "-",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on anyone (they are ordinary religious); the statue of Our Lady has a small gold halo",
+      "box": "blue",
+      "refs": ["exaltation_cross", "annunciation", "anne"],
+      "basis": "The Rosary as 'Our Lady's Psalter', the hundred and fifty Aves of the laity and the religious, kept above all in Dominican houses; the Fatima prayer after each decade as the Rosary is prayed now.",
+      "sources": [
+        { "title": "Catholic Encyclopedia, 'The Rosary' (the Psalter of Our Lady)", "url": "https://www.newadvent.org/cathen/13184b.htm" }
+      ],
+      "catalogMatch": "The Rosary in the Cloister"
+    },
+    {
+      "id": "rosary_first",
+      "letter": "F",
+      "kind": "devotion",
+      "order": 16,
+      "name": { "en-US": "The First Rosary", "pt-BR": "O Primeiro Terço" },
+      "patronOf": { "en-US": "The Rosary handed down", "pt-BR": "O Terço passado de geração em geração" },
+      "prayerExcerpt": { "en-US": "O clement, O loving, O sweet Virgin Mary.", "pt-BR": "Ó clemente, ó piedosa, ó doce sempre Virgem Maria." },
+      "excerptSource": "content/practices/hail-holy-queen, its last sentence (verbatim in both languages)",
+      "subject": "A grandmother teaching her small granddaughter to pray the Rosary, on a garden bench beside a cottage. The grandmother sits on a weathered wooden bench under a flowering pear tree, in a dark-blue dress and white kerchief, guiding the child's small fingers on the first bead of a little rosary of pale-blue glass beads; her own worn wooden rosary hangs from her wrist. The girl, about five, in a simple pink dress and white pinafore, sits close against her, counting the bead with great seriousness. Near them, on a small wall shrine set into the cottage wall, a painted figure of Our Lady with a jar of daisies. Hollyhocks, a cat asleep in the sun, a picket gate. Soft afternoon light. Tender, simple, joyful. Figures middling in the scene. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The grandmother about seventy: a soft, round, heart-shaped face with fine wrinkles, small bright kind eyes, a small nose, a gentle smile, grey hair under the kerchief. The girl about five: a round face, full rosy cheeks, a small button nose, large brown eyes fixed on the bead, light-brown curls tied with a ribbon.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on anyone (they are ordinary faithful)",
+      "box": "blue",
+      "refs": ["anne", "joseph_worker", "annunciation"],
+      "basis": "The Rosary as it is mostly learnt: from a grandmother or a mother, bead by bead.",
+      "sources": [
+        { "title": "Catholic Encyclopedia, 'The Rosary'", "url": "https://www.newadvent.org/cathen/13184b.htm" }
+      ],
+      "catalogMatch": "The First Rosary"
+    }
+  ]
+}

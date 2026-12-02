@@ -1,0 +1,47 @@
+{
+  "id": "offering_smith",
+  "kind": "devotion",
+  "order": 62,
+  "name": {
+    "en-US": "The Smith's Morning Offering",
+    "pt-BR": "O Oferecimento do Ferreiro"
+  },
+  "patronOf": {
+    "en-US": "Every work done for love of God",
+    "pt-BR": "Toda obra feita por amor de Deus"
+  },
+  "prayerExcerpt": {
+    "en-US": "May everything be for Your love.",
+    "pt-BR": "Seja tudo por vosso amor."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/morning-offering"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "The smith about thirty-five: a long rectangular face, a broad high forehead, a slightly crooked strong nose, deep-set dark eyes lowered, a heavy jaw, a short black beard and close-cropped black hair, a faint scar on one cheekbone.",
+    "basis": "'May everything be for Your love': the morning offering as the dedication of manual work, after St. Joseph the Worker.",
+    "excerpt": "content/practices/morning-offering/flow.json, the offering's fourth sentence (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Ember, Morning Offering (content/practices/morning-offering)",
+        "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/morning-offering"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

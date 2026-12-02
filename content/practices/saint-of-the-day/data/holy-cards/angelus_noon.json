@@ -1,0 +1,61 @@
+{
+  "id": "angelus_noon",
+  "kind": "devotion",
+  "order": 20,
+  "name": {
+    "en-US": "The Angelus at Noon",
+    "pt-BR": "O Angelus ao Meio-Dia"
+  },
+  "patronOf": {
+    "en-US": "The work of the day stopped for the Incarnation",
+    "pt-BR": "O trabalho do dia parado pela Encarnação"
+  },
+  "prayerExcerpt": {
+    "en-US": "The Angel of the Lord declared unto Mary, and she conceived of the Holy Spirit.",
+    "pt-BR": "O Anjo do Senhor anunciou a Maria, e ela concebeu do Espírito Santo."
+  },
+  "encyclopedia": "01486b",
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/angelus"
+        ]
+      }
+    ],
+    "cards": [
+      "angelus_home",
+      "angelus_evening",
+      "angelus_town",
+      "angelus_bell",
+      "regina_caeli_children",
+      "regina_caeli_cloister",
+      "annunciation"
+    ]
+  },
+  "meta": {
+    "face": "Gently idealised country people, each a different face: the man about forty with a long weathered face, a strong straight nose, a short brown beard, eyes closed; the young woman about twenty with a round face, full cheeks, a small nose, dark lashes lowered; the old man about seventy with a gaunt face, high cheekbones, a long white moustache; the children round-faced, the boy with tousled fair hair, the girl with dark braids.",
+    "basis": "The Angelus rung three times a day; Callixtus III's midday bell (1456), which made the field and the workshop stop at noon. The Angelus, its versicles and its bell, as content/practices/angelus records them.",
+    "excerpt": "content/practices/angelus/flow.json, the first versicle and response (joined into one sentence, the response's capital lowered; verbatim otherwise)",
+    "sources": [
+      {
+        "title": "Catholic Encyclopedia, 'Angelus' (the three bells; Callixtus III's noon bell)",
+        "url": "https://www.newadvent.org/cathen/01486b.htm"
+      },
+      {
+        "title": "Ember, Angelus (content/practices/angelus)",
+        "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/angelus"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

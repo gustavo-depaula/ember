@@ -1,0 +1,61 @@
+{
+  "id": "rosary_family",
+  "kind": "devotion",
+  "order": 10,
+  "name": {
+    "en-US": "The Family Rosary",
+    "pt-BR": "O Terço em Família"
+  },
+  "patronOf": {
+    "en-US": "The Rosary prayed at home",
+    "pt-BR": "O Terço rezado em casa"
+  },
+  "prayerExcerpt": {
+    "en-US": "Hail Mary, full of grace, the Lord is with thee.",
+    "pt-BR": "Ave Maria, cheia de graça, o Senhor é convosco."
+  },
+  "encyclopedia": "13184b",
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/rosary"
+        ]
+      }
+    ],
+    "cards": [
+      "rosary_beads",
+      "rosary_last_hour",
+      "rosary_pilgrims",
+      "rosary_sea",
+      "rosary_cloister",
+      "rosary_first",
+      "our_lady_rosary"
+    ]
+  },
+  "meta": {
+    "face": "Ordinary, gently idealised country people, each a different face: the father about forty, broad square face, short dark-brown hair, a trimmed dark moustache, eyes lowered; the mother about thirty-five, oval face, chestnut hair in a low bun, a straight nose, eyes on her beads; the grandmother about seventy-five, a round wrinkled kindly face under a black kerchief, small eyes nearly closed; the children round-cheeked, the boy with fair cropped hair, the girl with brown braids, both looking at the statue.",
+    "basis": "The Rosary as the prayer of the home, led by the father, which the popes from Leo XIII to Pius XII urged on every family. A nineteenth-century country interior, like the set's other scenes.",
+    "excerpt": "content/practices/hail-mary (the Hail Mary of the Rosary), its first sentence (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Catholic Encyclopedia, 'The Rosary'",
+        "url": "https://www.newadvent.org/cathen/13184b.htm"
+      },
+      {
+        "title": "Ember, Holy Rosary (content/practices/rosary)",
+        "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/rosary"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

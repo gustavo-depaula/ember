@@ -1,0 +1,554 @@
+{
+  "batch": 61,
+  "date": "2026-12-02",
+  "dossier": "dossiers/batch-59.md",
+  "cards": [
+    {
+      "id": "offering_student",
+      "letter": "O",
+      "kind": "devotion",
+      "order": 63,
+      "name": {
+        "en-US": "The Student's Morning Offering",
+        "pt-BR": "O Oferecimento do Estudante"
+      },
+      "patronOf": {
+        "en-US": "Study begun with thanksgiving",
+        "pt-BR": "O estudo começado com ação de graças"
+      },
+      "prayerExcerpt": {
+        "en-US": "I give You thanks for having created me, made me a Christian, and preserved me this night.",
+        "pt-BR": "Eu vos dou graças por me haverdes criado, feito cristão e conservado nesta noite."
+      },
+      "excerptSource": "content/practices/morning-offering/flow.json, the offering's second sentence (verbatim in both languages)",
+      "subject": "A schoolboy kneeling at his bedside at dawn to make his morning offering before school. In a plain boarding-school dormitory cubicle with a narrow iron bed neatly made, he kneels on the bare boards in his school uniform (dark jacket, white collar), hands joined on the blanket, head bowed; his strapped bundle of books and a slate lie on the chair beside him, his cap on top. On the wall above the bed a small crucifix and a holy picture of Our Lady pinned beside it. A tall window lets in the pale rose light of sunrise over the roofs of a town and a college chapel's bell tower. Earnest, fresh, recollected. The boy middling, in three-quarter view. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The boy about thirteen: a slender oval face, a high forehead, a fine straight nose, dark eyes closed under straight dark brows, a firm small chin, thick straight black hair neatly parted.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on the boy (he is one of the faithful)",
+      "box": "red",
+      "refs": [
+        "joseph_worker",
+        "anne",
+        "annunciation"
+      ],
+      "basis": "The morning offering's thanksgiving 'for having created me, made me a Christian, and preserved me this night', the prayer the catechisms set first in a schoolchild's day.",
+      "sources": [
+        {
+          "title": "Ember, Morning Offering (content/practices/morning-offering)",
+          "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/morning-offering"
+        }
+      ],
+      "catalogMatch": "The Student's Morning Offering",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/morning-offering"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "offering_mother",
+      "letter": "O",
+      "kind": "devotion",
+      "order": 64,
+      "name": {
+        "en-US": "A Mother's Morning Offering",
+        "pt-BR": "O Oferecimento de uma Mãe"
+      },
+      "patronOf": {
+        "en-US": "A household entrusted to God",
+        "pt-BR": "Uma casa confiada a Deus"
+      },
+      "prayerExcerpt": {
+        "en-US": "Humbly I beseech You, in the name of Jesus and through the intercession of Mary: preserve me from all evil.",
+        "pt-BR": "Humildemente vos peço, em nome de Jesus e pela intercessão de Maria: preservai-me de todo o mal."
+      },
+      "excerptSource": "content/practices/morning-offering/flow.json, the offering's last sentence before Amen (verbatim in both languages)",
+      "subject": "A mother making her morning offering at dawn beside her sleeping children. In a small bedroom lit by the first grey-gold light, she kneels at a little home altar on a corner shelf, a white cloth on it with a small statue of the Sacred Heart, a statue of Our Lady, a vigil light in a red glass and a sprig of rosemary; her hands are joined, her head bowed. Behind her, two small children sleep in one wooden bed under a patchwork quilt and a baby in a cradle. Her shawl around her shoulders, her hair loose for the night, a candle-end on the floor. Through a lace-curtained window, the sky turning rose. Tender, protective, quiet. The mother middling, in three-quarter view from the side. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The mother about thirty: a long, gentle face with a broad smooth forehead, a slightly aquiline nose, large dark eyes half-closed, softly arched black brows, high cheekbones, a full closed mouth; long dark-brown hair loose over her shoulders. Not Our Lady: no veil, no halo.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on anyone (they are ordinary faithful)",
+      "box": "red",
+      "refs": [
+        "anne",
+        "joseph_worker",
+        "annunciation"
+      ],
+      "basis": "The morning offering's last petition, 'preserve me from all evil', made at a home altar of the kind kept in Catholic houses, with the Sacred Heart enthroned.",
+      "sources": [
+        {
+          "title": "Ember, Morning Offering (content/practices/morning-offering)",
+          "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/morning-offering"
+        }
+      ],
+      "catalogMatch": "A Mother's Morning Offering",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/morning-offering"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "offering_priest",
+      "letter": "O",
+      "kind": "devotion",
+      "order": 65,
+      "name": {
+        "en-US": "The Priest's Morning Offering",
+        "pt-BR": "O Oferecimento do Sacerdote"
+      },
+      "patronOf": {
+        "en-US": "The day joined to the Mass",
+        "pt-BR": "O dia unido à Missa"
+      },
+      "prayerExcerpt": {
+        "en-US": "O Jesus, through the Immaculate Heart of Mary, I offer Thee my prayers, works, joys, and sufferings of this day, in union with the Holy Sacrifice of the Mass throughout the world.",
+        "pt-BR": "Ofereço-Vos, ó meu Deus, em união com o Santíssimo Coração de Jesus, por meio do Coração Imaculado de Maria, as orações, obras, sofrimentos e alegrias deste dia."
+      },
+      "excerptSource": "content/practices/offering-to-sacred-heart/flow.json (the Apostleship of Prayer's offering, the morning-offering-sacred-heart form): its first sentence in English; in Portuguese, the Brazilian Oferecimento do dia's first clause, ended with a full stop (verbatim otherwise)",
+      "subject": "A young priest making his morning offering in the sacristy at dawn before his Mass. In a panelled sacristy, the vestments for Mass are laid out in order on the broad vesting chest: a white chasuble with a gold cross, the stole, maniple, cincture, alb and amice; the chalice stands veiled beside them. The priest, in black cassock, kneels at a wooden prie-dieu before a crucifix and a picture of the Sacred Heart on the panelled wall, his hands joined, his breviary closed on the rest. Through a tall window, the rising sun lights the room in long gold bars; a server boy in cassock lights a taper at the door. Recollected, expectant. The priest middling, in three-quarter view from the side. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The priest about thirty: a lean heart-shaped face, a broad brow narrowing to a pointed chin, a fine long nose, deep-set grey eyes lowered, thin arched brows, a thin closed mouth, clean-shaven, short brown hair with a small tonsure.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on anyone (they are ordinary faithful)",
+      "box": "red",
+      "refs": [
+        "joseph_worker",
+        "anne",
+        "annunciation"
+      ],
+      "basis": "The Apostleship of Prayer's offering (Fr. Gautrelet, S.J., 1844) joins the day to 'the Holy Sacrifice of the Mass throughout the world'; a priest's vesting prayers follow it in the sacristy before Mass.",
+      "sources": [
+        {
+          "title": "Ember, Morning Offering to the Sacred Heart (content/practices/offering-to-sacred-heart)",
+          "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/offering-to-sacred-heart"
+        }
+      ],
+      "catalogMatch": "The Priest's Morning Offering",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/morning-offering"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "offering_sister",
+      "letter": "O",
+      "kind": "devotion",
+      "order": 66,
+      "name": {
+        "en-US": "The Nursing Sister's Morning Offering",
+        "pt-BR": "O Oferecimento da Irmã Enfermeira"
+      },
+      "patronOf": {
+        "en-US": "A day of service in the Heart of Jesus",
+        "pt-BR": "Um dia de serviço no Coração de Jesus"
+      },
+      "prayerExcerpt": {
+        "en-US": "Sacred Heart of Jesus, I trust in Thee.",
+        "pt-BR": "Sagrado Coração de Jesus, eu confio em Vós."
+      },
+      "excerptSource": "content/practices/morning-offering-sacred-heart/flow.json, the closing aspiration (its Amen left off; verbatim otherwise)",
+      "subject": "A nursing sister making her morning offering at dawn in a hospital ward. At the end of a long whitewashed ward with rows of white iron beds where patients sleep, a sister of charity in a grey-blue habit, white apron and a wide white starched cornette kneels before a small wall shrine of the Sacred Heart with a red vigil lamp, a basin and folded linens on the table beside her; her hands are joined, her head bowed. Tall windows along the ward let in the first gold light of morning across the beds. An old man in one bed has raised his head to watch her, his hands joined too. Calm, merciful, devoted. The sister middling, in three-quarter view from behind and the side. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The sister about forty: a round, open face with full cheeks, a small upturned nose, gentle hazel eyes lowered, softly arched light brows, a small kind mouth; her hair hidden under the cornette. The old man: a long gaunt face with a white stubble and sunken kindly eyes.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on anyone (they are ordinary faithful)",
+      "box": "red",
+      "refs": [
+        "anne",
+        "joseph_worker",
+        "annunciation"
+      ],
+      "basis": "The aspiration of the Sacred Heart offering, prayed by the nursing sisters of the nineteenth-century hospitals at the start of their day.",
+      "sources": [
+        {
+          "title": "Ember, Morning Offering to the Sacred Heart (content/practices/morning-offering-sacred-heart)",
+          "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/morning-offering-sacred-heart"
+        }
+      ],
+      "catalogMatch": "The Nursing Sister's Morning Offering",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/morning-offering"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mental_prayer_cell",
+      "letter": "P",
+      "kind": "devotion",
+      "order": 70,
+      "name": {
+        "en-US": "Prayer in the Cell",
+        "pt-BR": "Oração na Cela"
+      },
+      "patronOf": {
+        "en-US": "Placing oneself in the presence of God",
+        "pt-BR": "Pôr-se na presença de Deus"
+      },
+      "prayerExcerpt": {
+        "en-US": "My God, I believe that You are here present, and I adore You with all my heart.",
+        "pt-BR": "Meu Deus, eu creio que estais aqui presente e Vos adoro com todo o meu afeto."
+      },
+      "excerptSource": "content/practices/mental-prayer/flow.json, the first preparatory act (verbatim in both languages)",
+      "subject": "A monk in silent mental prayer in his bare cell at early morning. A whitewashed stone cell with a small deep-set window; a plain wooden bed, a stool, a shelf with three books, an hourglass. The monk, in a white Carthusian habit with its hood down, kneels at a simple wooden prie-dieu before a large plain wooden crucifix on the wall, his hands joined against his lips, his eyes on the crucifix. A shaft of early light from the window falls across the floor and his shoulders. Utter silence, simplicity, recollection. The monk middling, in three-quarter view. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The monk about forty-five: a long narrow face with a high domed forehead, a long straight nose, deep-set dark eyes fixed on the crucifix, hollow cheeks, a strong angular jaw, clean-shaven, the head shaven with a narrow ring of short dark hair.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on him (he is one of the faithful)",
+      "box": "green",
+      "refs": [
+        "joseph_worker",
+        "anne",
+        "annunciation"
+      ],
+      "basis": "Mental prayer's first act, placing oneself in God's presence (St. Alphonsus's method, content/practices/mental-prayer), drawn in the solitude of a Carthusian cell, where mental prayer is the life.",
+      "sources": [
+        {
+          "title": "Ember, Mental Prayer (content/practices/mental-prayer)",
+          "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/mental-prayer"
+        }
+      ],
+      "catalogMatch": "Prayer in the Cell",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/mental-prayer"
+            ]
+          }
+        ],
+        "cards": [
+          "mental_prayer_tabernacle",
+          "mental_prayer_bees",
+          "mental_prayer_lamplight",
+          "mental_prayer_hermit",
+          "mental_prayer_home",
+          "mental_prayer_soldier"
+        ]
+      }
+    },
+    {
+      "id": "mental_prayer_tabernacle",
+      "letter": "P",
+      "kind": "devotion",
+      "order": 71,
+      "name": {
+        "en-US": "Prayer before the Tabernacle",
+        "pt-BR": "Oração diante do Sacrário"
+      },
+      "patronOf": {
+        "en-US": "Affections: speaking to God",
+        "pt-BR": "Os afetos: falar com Deus"
+      },
+      "prayerExcerpt": {
+        "en-US": "My God, I love You above all things.",
+        "pt-BR": "Meu Deus, eu Vos amo sobre todas as coisas."
+      },
+      "excerptSource": "content/practices/mental-prayer/flow.json, the act of love among the affections (its first sentence; verbatim in both languages)",
+      "subject": "A woman alone in a quiet parish church at midday, in mental prayer before the tabernacle. The empty church: rows of dark wooden pews, a side altar with a small gilded tabernacle under a white veil, a red sanctuary lamp burning beside it, two vases of white flowers. She sits upright at the end of a front pew, a closed small book in her lap, her hands resting on it, her face lifted toward the tabernacle with quiet attention; a black lace mantilla on her head, a grey coat, a shopping basket set down at her feet. Coloured light from a stained-glass window falls in soft patches across the pews. Still, intimate, unhurried. The woman middling, in profile. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The woman about fifty-five: a broad heart-shaped face with high wide cheekbones, a short straight nose, wide-set calm grey eyes lifted, light arched brows, a small mouth with a faint smile, a softly rounded chin, greying fair hair under the mantilla.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on her (she is one of the faithful)",
+      "box": "green",
+      "refs": [
+        "anne",
+        "joseph_worker",
+        "annunciation"
+      ],
+      "basis": "The affections that are the first fruit of mental prayer, above all acts of love; made before the Blessed Sacrament reserved in a parish church, as St. Alphonsus counselled.",
+      "sources": [
+        {
+          "title": "Ember, Mental Prayer (content/practices/mental-prayer)",
+          "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/mental-prayer"
+        }
+      ],
+      "catalogMatch": "Prayer before the Tabernacle",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/mental-prayer"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mental_prayer_bees",
+      "letter": "B",
+      "kind": "devotion",
+      "order": 72,
+      "name": {
+        "en-US": "The Bees of St. Francis de Sales",
+        "pt-BR": "As Abelhas de São Francisco de Sales"
+      },
+      "patronOf": {
+        "en-US": "Lingering where the text gives honey",
+        "pt-BR": "Demorar-se onde o texto dá mel"
+      },
+      "prayerExcerpt": {
+        "en-US": "St. Francis de Sales says that we should imitate the bees, which linger on a flower while they find honey there, and only then fly on to another.",
+        "pt-BR": "São Francisco de Sales diz que devemos imitar as abelhas, que se demoram numa flor enquanto acham mel, e só depois voam para outra."
+      },
+      "excerptSource": "content/practices/mental-prayer/flow.json, St. Alphonsus's counsel on reading in meditation (its second sentence; verbatim in both languages)",
+      "subject": "A man in meditation with an open book in a flowering garden at morning, bees at the flowers around him. Under an old apple tree he sits on a stone bench, an open book on his knee (blank pages, no legible text), his finger resting on a line, his eyes lifted from it in thought, his other hand on his breast. All around are beds of lavender, roses and foxgloves, and nearby stand three straw beehive skeps on a wooden stand; golden bees hover over the flowers, one resting on a rose by his hand. A low garden wall, a gate, a church tower beyond. Fresh morning light, dew. Peaceful, attentive, sweet. The man middling, in three-quarter view. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The man about thirty-five: a square, open face, a broad forehead, a short straight nose, round brown eyes lifted in thought, thick straight brows, a short neat dark-blond beard and moustache, wavy dark-blond hair. A layman in a waistcoat and shirtsleeves, not a saint, no halo.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on him (he is one of the faithful)",
+      "box": "green",
+      "refs": [
+        "joseph_worker",
+        "anne",
+        "annunciation"
+      ],
+      "basis": "St. Francis de Sales's image of the bee that stays on a flower while it finds honey (Introduction to the Devout Life), which St. Alphonsus gives for reading in meditation.",
+      "sources": [
+        {
+          "title": "Ember, Mental Prayer (content/practices/mental-prayer)",
+          "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/mental-prayer"
+        }
+      ],
+      "catalogMatch": "The Bees of St. Francis de Sales",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/mental-prayer"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mental_prayer_lamplight",
+      "letter": "M",
+      "kind": "devotion",
+      "order": 73,
+      "name": {
+        "en-US": "Meditation by Lamplight",
+        "pt-BR": "Meditação à Luz da Lamparina"
+      },
+      "patronOf": {
+        "en-US": "Asking light for the meditation",
+        "pt-BR": "Pedindo luz para a meditação"
+      },
+      "prayerExcerpt": {
+        "en-US": "My God, for the love of Jesus and Mary, enlighten me in this meditation, that I may draw profit from it.",
+        "pt-BR": "Meu Deus, pelo amor de Jesus e Maria, esclarecei-me nesta meditação, para que tire proveito dela."
+      },
+      "excerptSource": "content/practices/mental-prayer/flow.json, the third preparatory act (verbatim in both languages)",
+      "subject": "A young woman student meditating on the Gospel by lamplight before dawn. At a small writing desk under a sloping attic ceiling, an oil lamp with a green glass shade casts a warm circle of light on an open book of the Gospels (blank pages, no legible text) and a small notebook with a pen. She sits with her elbows on the desk and her hands folded under her chin, her eyes lifted from the page toward a small crucifix on the wall above the desk, as if listening. The rest of the room is deep blue shadow: a narrow bed, a few books on a shelf, the window dark blue with stars, the first pale line of dawn at its bottom. Quiet, luminous, intent. The woman middling, in three-quarter view. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The young woman about twenty: a narrow oval face, a high forehead, a long fine nose, large dark eyes lifted, straight dark brows, a small pointed chin, black hair in a simple low knot.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on her (she is one of the faithful)",
+      "box": "green",
+      "refs": [
+        "anne",
+        "joseph_worker",
+        "annunciation"
+      ],
+      "basis": "The prayer for light that opens St. Alphonsus's meditation, and his counsel to meditate with a book, 'at least in the beginning'.",
+      "sources": [
+        {
+          "title": "Ember, Mental Prayer (content/practices/mental-prayer)",
+          "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/mental-prayer"
+        }
+      ],
+      "catalogMatch": "Meditation by Lamplight",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/mental-prayer"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mental_prayer_hermit",
+      "letter": "H",
+      "kind": "devotion",
+      "order": 74,
+      "name": {
+        "en-US": "The Hermit's Prayer",
+        "pt-BR": "A Oração do Eremita"
+      },
+      "patronOf": {
+        "en-US": "Contrition, itself an act of love",
+        "pt-BR": "A contrição, ela mesma um ato de amor"
+      },
+      "prayerExcerpt": {
+        "en-US": "Infinite Goodness, it grieves me to have offended You.",
+        "pt-BR": "Bondade infinita, pesa-me de Vos ter ofendido."
+      },
+      "excerptSource": "content/practices/mental-prayer/flow.json, the short act of contrition (verbatim in both languages)",
+      "subject": "An old hermit in contrite prayer at the mouth of his cave in a rocky wilderness at sunset. He kneels on a flat rock before a rough cross of two branches bound with cord and planted in a cleft, his hands crossed on his breast, his head bowed low; a skull-less, simple scene: beside him a water gourd, an open book on a stone, a staff. The cave mouth behind him is overhung with ivy; below stretches a vast valley of rocks and pines, distant blue mountains, a river catching the last light, and a sky of amber and violet with the evening star. Solitary, humble, penitent but serene. The hermit middling in a wide landscape. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The hermit about seventy-five: a long, thin, triangular face, a high bald forehead, a long hooked nose, deep-set eyes closed, bushy white brows, sunken cheeks, a long thin white beard to the chest, wisps of white hair at the temples. A different face from every bearded elder of the set: thin and bony, not broad.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on him (he is an unnamed hermit)",
+      "box": "green",
+      "refs": [
+        "joseph_worker",
+        "anne",
+        "annunciation"
+      ],
+      "basis": "The act of contrition St. Alphonsus gives among the affections of meditation, 'which is itself an act of love'; the hermit is the old figure of the life of prayer.",
+      "sources": [
+        {
+          "title": "Ember, Mental Prayer (content/practices/mental-prayer)",
+          "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/mental-prayer"
+        }
+      ],
+      "catalogMatch": "The Hermit's Prayer",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/mental-prayer"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mental_prayer_home",
+      "letter": "P",
+      "kind": "devotion",
+      "order": 75,
+      "name": {
+        "en-US": "Prayer at Home",
+        "pt-BR": "Oração em Casa"
+      },
+      "patronOf": {
+        "en-US": "Prayer in dryness and in a busy day",
+        "pt-BR": "A oração na aridez e num dia cheio"
+      },
+      "prayerExcerpt": {
+        "en-US": "My God, help me. Lord, have pity on me. My Jesus, mercy!",
+        "pt-BR": "Meu Deus, socorrei-me. Senhor, tende compaixão de mim. Meu Jesus, misericórdia!"
+      },
+      "excerptSource": "content/practices/mental-prayer/flow.json, St. Alphonsus's prayer for great dryness (verbatim in both languages)",
+      "subject": "A tired young father keeping his quarter of an hour of mental prayer at home in the evening, while the house is quiet. In a modest sitting room lit by one lamp, he sits in a worn armchair by the dying fire, still in his work clothes with his jacket off and sleeves rolled, his elbows on his knees, his head bowed into his joined hands, a small closed prayer book on the arm of the chair. On the mantel a crucifix, a clock, a photograph-like small painted portrait of his family, and a candle. Through the half-open door, a glimpse of children asleep in the next room. Weariness offered, humble perseverance. The man middling, in three-quarter view. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The man about thirty-two: a broad, round-jawed face, a wide low forehead, a short snub nose, small kind eyes closed, thick dark brows, a dark stubble, curly black hair. Weary but peaceful.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on him (he is one of the faithful)",
+      "box": "green",
+      "refs": [
+        "joseph_worker",
+        "anne",
+        "annunciation"
+      ],
+      "basis": "St. Alphonsus wrote his method for 'merchants, mothers, working men', and gives this short prayer for great dryness: 'even if you did nothing more, the prayer would be excellent'.",
+      "sources": [
+        {
+          "title": "Ember, Mental Prayer (content/practices/mental-prayer)",
+          "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/mental-prayer"
+        }
+      ],
+      "catalogMatch": "Prayer at Home",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/mental-prayer"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mental_prayer_soldier",
+      "letter": "R",
+      "kind": "devotion",
+      "order": 76,
+      "name": {
+        "en-US": "The Soldier's Resolution",
+        "pt-BR": "A Resolução do Soldado"
+      },
+      "patronOf": {
+        "en-US": "A particular resolution, cost what it may",
+        "pt-BR": "Uma resolução particular, custe o que custar"
+      },
+      "prayerExcerpt": {
+        "en-US": "My God, I offer You the resolutions I have just taken with Your grace, and I am determined to carry them out, cost what it may.",
+        "pt-BR": "Meu Deus, eu Vos ofereço as resoluções que com a vossa graça acabo de tomar, e resolvido estou a executá-las, custe o que custar."
+      },
+      "excerptSource": "content/practices/mental-prayer/flow.json, the second concluding act (verbatim in both languages)",
+      "subject": "A young cavalry officer ending his morning meditation in his tent in camp at dawn. Inside a canvas field tent, he kneels on a folded blanket before a small brass crucifix set on a camp chest beside his folded map and a closed book, his sword and plumed helmet laid down beside him, his hands joined firmly, his head raised with resolve; he wears a dark-blue tunic with gold buttons. Through the open tent flap, dawn over the encampment: rows of white tents, picketed horses, a sentry, smoke from a cookfire, a pink and gold sky. Resolute, manly, recollected. The officer middling, in three-quarter view. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The officer about twenty-five: a lean rectangular face, a broad straight brow, a straight strong nose, steady blue eyes looking at the crucifix, level brows, a firm closed mouth, a square cleft chin, clean-shaven, short wavy chestnut hair. NOT St. Ignatius: young and beardless.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on him (he is one of the faithful)",
+      "box": "green",
+      "refs": [
+        "joseph_worker",
+        "anne",
+        "annunciation"
+      ],
+      "basis": "The particular resolution with which St. Alphonsus says never to end mental prayer, and the concluding act that offers it; the soldier recalls the Ignatian school of prayer, from a soldier's conversion.",
+      "sources": [
+        {
+          "title": "Ember, Mental Prayer (content/practices/mental-prayer)",
+          "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/mental-prayer"
+        }
+      ],
+      "catalogMatch": "The Soldier's Resolution",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/mental-prayer"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

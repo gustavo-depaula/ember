@@ -1,5 +1,6 @@
 {
 	"id": "morning-offering",
+	"holyCard": ["offering_child", "offering_farmer", "offering_smith", "offering_student", "offering_mother", "offering_priest", "offering_sister"],
 	"dayPrayer": "offering",
 	"form": "prayer",
 	"icon": "sunrise",

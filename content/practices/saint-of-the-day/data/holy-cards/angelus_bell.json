@@ -1,0 +1,47 @@
+{
+  "id": "angelus_bell",
+  "kind": "devotion",
+  "order": 24,
+  "name": {
+    "en-US": "The Angelus Bell",
+    "pt-BR": "O Sino do Angelus"
+  },
+  "patronOf": {
+    "en-US": "Three times three strokes, morning, noon and night",
+    "pt-BR": "Três vezes três badaladas, manhã, meio-dia e noite"
+  },
+  "prayerExcerpt": {
+    "en-US": "Pour forth, we beseech Thee, O Lord, Thy grace into our hearts.",
+    "pt-BR": "Infundi, Senhor, nós Vos pedimos, em nossas almas a vossa graça."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/angelus"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "The sacristan about seventy: a round, kindly, ruddy face, a broad nose, bright small eyes lifted toward the bell, bushy white eyebrows, clean-shaven, a fringe of white hair around a bald crown.",
+    "basis": "The Angelus bell, rung three strokes at each versicle and then nine (or a longer peal) at morning, noon and evening; the collect 'Gratiam tuam'.",
+    "excerpt": "content/practices/angelus/flow.json, the collect's first clause (ended with a full stop; verbatim otherwise)",
+    "sources": [
+      {
+        "title": "Catholic Encyclopedia, 'Angelus' (the ringing of the bell)",
+        "url": "https://www.newadvent.org/cathen/01486b.htm"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

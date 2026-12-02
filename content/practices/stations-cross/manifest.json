@@ -1,5 +1,6 @@
 {
 	"id": "stations-cross",
+	"holyCard": ["stations_cross"],
 	"alternativeTo": {
 		"id": "stations-cross",
 		"label": {

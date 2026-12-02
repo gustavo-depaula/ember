@@ -1,5 +1,6 @@
 {
 	"id": "rosary",
+	"holyCard": ["rosary_family", "rosary_beads", "rosary_last_hour", "rosary_pilgrims", "rosary_sea", "rosary_cloister", "rosary_first"],
 	"dayPrayer": "rosary",
 	"alternativeTo": {
 		"id": "rosary",

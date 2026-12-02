@@ -21,8 +21,9 @@ Every card the collection should hold, by what is on the card. How cards are rec
 | Seasons (including the 4 Ember Days) | 19 | 19 |
 | Parts of the Mass | 49 | 49 |
 | Liturgical objects and vestments | 24 | 24 |
+| Devotions (given by keeping them) | 31 | 20 |
 
-≈ 632 cards, 632 done. Some entries are one card for several saints (Philip & James, Simon & Jude, Cornelius & Cyprian).
+≈ 663 cards, 652 done. Some entries are one card for several saints (Philip & James, Simon & Jude, Cornelius & Cyprian).
 
 ## Saints
 
@@ -644,3 +645,48 @@ The cards above are named after the parts of the new Mass and drawn in the tradi
 **Vessels and linens** — [x] Chalice — `chalice` · [x] Paten — `paten` · [x] Ciborium — `ciborium` · [x] Cruets — `cruets` · [x] Lavabo — `lavabo` · [x] Corporal — `corporal` · [x] Purificator — `purificator` · [x] Pall — `pall`
 **Other** — [x] Thurible and boat — `thurible` · [x] Aspergillum — `aspergillum` · [x] Altar bells — `altar_bells`
 **Vestments** — [x] Amice — `amice` · [x] Alb — `alb` · [x] Cincture — `cincture` · [x] Stole — `stole` · [x] Chasuble — `chasuble` · [x] Dalmatic — `dalmatic`
+
+## Devotions
+
+Cards a devotion gives, one after another, for keeping it on 20 of 30 days in the plan (the lineage door): the practice's manifest names them in `holyCard`, and its forms count toward it. The Holy Face and the Undoer of Knots, devotion cards given by their novenas, are listed above with Our Lord and Our Lady.
+
+**The Rosary** (`rosary`)
+- [x] The Family Rosary · *O Terço em Família* — `rosary_family`
+- [x] The Beads of the Rosary · *As Contas do Rosário* — `rosary_beads`
+- [x] The Rosary at the Last Hour · *O Terço na Última Hora* — `rosary_last_hour`
+- [x] The Pilgrims' Rosary · *O Rosário dos Peregrinos* — `rosary_pilgrims`
+- [x] The Rosary at Sea · *O Terço no Mar* — `rosary_sea`
+- [x] The Rosary in the Cloister · *O Rosário no Claustro* — `rosary_cloister`
+- [x] The First Rosary · *O Primeiro Terço* — `rosary_first`
+
+**The Angelus** (`angelus`)
+- [x] The Angelus at Noon · *O Angelus ao Meio-Dia* — `angelus_noon`
+- [x] The Angelus at Home · *O Angelus em Casa* — `angelus_home`
+- [x] The Angelus at Evening · *O Angelus ao Entardecer* — `angelus_evening`
+- [x] The Angelus in the Town · *O Angelus na Cidade* — `angelus_town`
+- [x] The Angelus Bell · *O Sino do Angelus* — `angelus_bell`
+- [x] Regina Caeli · *Rainha do Céu* — `regina_caeli_children`
+- [x] Regina Caeli in the Cloister · *Rainha do Céu no Claustro* — `regina_caeli_cloister`
+
+**The Morning Offering** (`morning-offering`)
+- [x] A Child's Morning Offering · *O Oferecimento de uma Criança* — `offering_child`
+- [x] The Farmer's Morning Offering · *O Oferecimento do Lavrador* — `offering_farmer`
+- [x] The Smith's Morning Offering · *O Oferecimento do Ferreiro* — `offering_smith`
+- [ ] The Student's Morning Offering · *O Oferecimento do Estudante*
+- [ ] A Mother's Morning Offering · *O Oferecimento de uma Mãe*
+- [ ] The Priest's Morning Offering · *O Oferecimento do Sacerdote*
+- [ ] The Nursing Sister's Morning Offering · *O Oferecimento da Irmã Enfermeira*
+
+**Mental Prayer** (`mental-prayer`)
+- [ ] Prayer in the Cell · *Oração na Cela*
+- [ ] Prayer before the Tabernacle · *Oração diante do Sacrário*
+- [ ] The Bees of St. Francis de Sales · *As Abelhas de São Francisco de Sales*
+- [ ] Meditation by Lamplight · *Meditação à Luz da Lamparina*
+- [ ] The Hermit's Prayer · *A Oração do Eremita*
+- [ ] Prayer at Home · *Oração em Casa*
+- [ ] The Soldier's Resolution · *A Resolução do Soldado*
+
+**One card each**
+- [x] The Stations of the Cross · *A Via-Sacra* (`stations-cross`) — `stations_cross`
+- [x] The Chaplet of the Seven Sorrows · *A Coroa das Sete Dores* (`seven-sorrows`) — `seven_sorrows_chaplet`
+- [x] The Holy Hour · *A Hora Santa* (`holy-hour`) — `holy_hour`

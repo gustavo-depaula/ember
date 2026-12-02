@@ -1,5 +1,6 @@
 {
 	"id": "mental-prayer",
+	"holyCard": ["mental_prayer_cell", "mental_prayer_tabernacle", "mental_prayer_bees", "mental_prayer_lamplight", "mental_prayer_hermit", "mental_prayer_home", "mental_prayer_soldier"],
 	"icon": "prayer",
 	"alternativeTo": {
 		"id": "mental-prayer",

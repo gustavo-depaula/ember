@@ -1,0 +1,56 @@
+{
+  "id": "offering_child",
+  "kind": "devotion",
+  "order": 60,
+  "name": {
+    "en-US": "A Child's Morning Offering",
+    "pt-BR": "O Oferecimento de uma Criança"
+  },
+  "patronOf": {
+    "en-US": "The day given to God at waking",
+    "pt-BR": "O dia entregue a Deus ao acordar"
+  },
+  "prayerExcerpt": {
+    "en-US": "O my God, I adore You and I love You with all my heart.",
+    "pt-BR": "Ó meu Deus, eu vos adoro e vos amo de todo o meu coração."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/morning-offering"
+        ]
+      }
+    ],
+    "cards": [
+      "offering_farmer",
+      "offering_smith",
+      "offering_student",
+      "offering_mother",
+      "offering_priest",
+      "offering_sister",
+      "sacred_heart"
+    ]
+  },
+  "meta": {
+    "face": "The girl about six: a round face with full rosy cheeks, a high rounded forehead, a tiny upturned nose, large dark-brown eyes lifted to the picture, a small solemn mouth, tousled light-brown hair to her shoulders.",
+    "basis": "The classic morning offering 'O my God, I adore You', taught in the catechisms of the Latin and Lusophone world as a child's first prayer of the day, made kneeling after the Sign of the Cross.",
+    "excerpt": "content/practices/morning-offering/flow.json, the offering's first sentence (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Ember, Morning Offering (content/practices/morning-offering)",
+        "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/morning-offering"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

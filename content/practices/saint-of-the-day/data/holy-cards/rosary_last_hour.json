@@ -1,0 +1,47 @@
+{
+  "id": "rosary_last_hour",
+  "kind": "devotion",
+  "order": 12,
+  "name": {
+    "en-US": "The Rosary at the Last Hour",
+    "pt-BR": "O Terço na Última Hora"
+  },
+  "patronOf": {
+    "en-US": "Our Lady's help at the hour of death",
+    "pt-BR": "O socorro de Nossa Senhora na hora da morte"
+  },
+  "prayerExcerpt": {
+    "en-US": "Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death.",
+    "pt-BR": "Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa morte."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/rosary"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "The dying man about eighty: a long, thin, peaceful face, a high bald forehead with thin white hair at the sides, a fine aquiline nose, eyes half-closed and lifted toward the picture of Our Lady, hollow cheeks, a short white beard, a faint serene smile. His wife about seventy-five: a round, soft, lined face under a white cap. The priest young and beardless, with dark hair. Each a different face.",
+    "basis": "'Now and at the hour of our death': the Rosary prayed at a deathbed, with the blessed candle, holy water and the priest's blessing of the old Ritual's visitation of the dying.",
+    "excerpt": "content/practices/hail-mary, its third sentence (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Catholic Encyclopedia, 'The Rosary'",
+        "url": "https://www.newadvent.org/cathen/13184b.htm"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

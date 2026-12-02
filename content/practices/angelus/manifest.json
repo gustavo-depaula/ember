@@ -1,5 +1,6 @@
 {
 	"id": "angelus",
+	"holyCard": ["angelus_noon", "angelus_home", "angelus_evening", "angelus_town", "angelus_bell", "regina_caeli_children", "regina_caeli_cloister"],
 	"dayPrayer": "midday",
 	"icon": "bell",
 	"source": {

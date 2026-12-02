@@ -28,6 +28,7 @@ Every card of `research/holy-card-faces/catalog.md`, made 10 at a time; each bat
 | 43 | vitus: St. Vitus alone (15 Jun), the line batch 30 skipped. His chapter is linked, but the excerpt is the Common of Martyrs, not the chapter's reflection, which turns on Crescentia |
 | 44–51 | Seasons and Ember Days (19), parts of the Mass (29), objects and vestments (24), in catalog order, 10 at a time |
 | 56–58 | Parts of the traditional Latin Mass the 29 Mass-part cards leave out, beside them (56: the foot of the altar to the Memento of the living; 57: the Memento of the dead to the Leonine Prayers), and the Consecration made four cards (58). The whole Mass section runs in the order of the traditional Mass (`dossiers/batch-56.md`) |
+| 59–61 | Devotions: the Stations of the Cross, the Seven Sorrows and the Holy Hour, one card each; the Rosary, the Angelus, the Morning Offering and Mental Prayer, seven cards each, given one after another for keeping the devotion (`dossiers/batch-59.md`) |
 
 The order behind the table:
 

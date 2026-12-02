@@ -1,0 +1,47 @@
+{
+  "id": "regina_caeli_cloister",
+  "kind": "devotion",
+  "order": 26,
+  "name": {
+    "en-US": "Regina Caeli in the Cloister",
+    "pt-BR": "Rainha do Céu no Claustro"
+  },
+  "patronOf": {
+    "en-US": "The Easter joy of Our Lady",
+    "pt-BR": "A alegria pascal de Nossa Senhora"
+  },
+  "prayerExcerpt": {
+    "en-US": "Rejoice and be glad, O Virgin Mary, alleluia. For the Lord is truly risen, alleluia.",
+    "pt-BR": "Exultai e alegrai-vos, ó Virgem Maria, aleluia. Porque o Senhor ressuscitou verdadeiramente, aleluia."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/angelus"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "-",
+    "basis": "The Regina Caeli is the Marian antiphon of the Office from Easter to Pentecost, sung in choir, before it took the Angelus's place among the faithful.",
+    "excerpt": "content/practices/angelus/flow.json, the Regina Caeli's versicle and response (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Catholic Encyclopedia, 'Angelus'",
+        "url": "https://www.newadvent.org/cathen/01486b.htm"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

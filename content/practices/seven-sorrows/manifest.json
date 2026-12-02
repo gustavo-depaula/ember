@@ -1,5 +1,6 @@
 {
 	"id": "seven-sorrows",
+	"holyCard": ["seven_sorrows_chaplet"],
 	"icon": "mary",
 	"name": {
 		"en-US": "Chaplet of the Seven Sorrows",

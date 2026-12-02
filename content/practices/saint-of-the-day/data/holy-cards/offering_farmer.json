@@ -1,0 +1,47 @@
+{
+  "id": "offering_farmer",
+  "kind": "devotion",
+  "order": 61,
+  "name": {
+    "en-US": "The Farmer's Morning Offering",
+    "pt-BR": "O Oferecimento do Lavrador"
+  },
+  "patronOf": {
+    "en-US": "The day's work offered at sunrise",
+    "pt-BR": "O trabalho do dia oferecido ao nascer do sol"
+  },
+  "prayerExcerpt": {
+    "en-US": "I offer You all my thoughts, all my words, and all my works.",
+    "pt-BR": "Eu vos ofereço todos os meus pensamentos, todas as minhas palavras e obras."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/morning-offering"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "The farmer about fifty: a broad, square, sun-browned face, a wide flat nose, deep-set eyes closed, heavy dark brows, strong cheekbones, a full grizzled black-and-grey beard cut short, thick greying hair.",
+    "basis": "The morning offering that gives God 'all my thoughts, all my words, and all my works': the day's labour sanctified from its first hour.",
+    "excerpt": "content/practices/morning-offering/flow.json, the offering's third sentence (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Ember, Morning Offering (content/practices/morning-offering)",
+        "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/morning-offering"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

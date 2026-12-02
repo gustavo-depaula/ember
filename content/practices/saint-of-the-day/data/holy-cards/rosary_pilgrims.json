@@ -1,0 +1,47 @@
+{
+  "id": "rosary_pilgrims",
+  "kind": "devotion",
+  "order": 13,
+  "name": {
+    "en-US": "The Pilgrims' Rosary",
+    "pt-BR": "O Rosário dos Peregrinos"
+  },
+  "patronOf": {
+    "en-US": "Praying the way to Our Lady's shrine",
+    "pt-BR": "Rezando o caminho até o santuário de Nossa Senhora"
+  },
+  "prayerExcerpt": {
+    "en-US": "Hail, Holy Queen, Mother of mercy, our life, our sweetness, and our hope.",
+    "pt-BR": "Salve, Rainha, Mãe de misericórdia, vida, doçura e esperança nossa, salve!"
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/rosary"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "-",
+    "basis": "Pilgrimages to Marian shrines on foot, the Rosary prayed aloud along the way, led by a friar of the order that preached the Rosary.",
+    "excerpt": "content/practices/hail-holy-queen, its first sentence, which closes the Rosary (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Catholic Encyclopedia, 'The Rosary'",
+        "url": "https://www.newadvent.org/cathen/13184b.htm"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

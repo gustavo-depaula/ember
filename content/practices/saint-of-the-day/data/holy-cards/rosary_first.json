@@ -1,0 +1,47 @@
+{
+  "id": "rosary_first",
+  "kind": "devotion",
+  "order": 16,
+  "name": {
+    "en-US": "The First Rosary",
+    "pt-BR": "O Primeiro Terço"
+  },
+  "patronOf": {
+    "en-US": "The Rosary handed down",
+    "pt-BR": "O Terço passado de geração em geração"
+  },
+  "prayerExcerpt": {
+    "en-US": "O clement, O loving, O sweet Virgin Mary.",
+    "pt-BR": "Ó clemente, ó piedosa, ó doce sempre Virgem Maria."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/rosary"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "The grandmother about seventy: a soft, round, heart-shaped face with fine wrinkles, small bright kind eyes, a small nose, a gentle smile, grey hair under the kerchief. The girl about five: a round face, full rosy cheeks, a small button nose, large brown eyes fixed on the bead, light-brown curls tied with a ribbon.",
+    "basis": "The Rosary as it is mostly learnt: from a grandmother or a mother, bead by bead.",
+    "excerpt": "content/practices/hail-holy-queen, its last sentence (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Catholic Encyclopedia, 'The Rosary'",
+        "url": "https://www.newadvent.org/cathen/13184b.htm"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

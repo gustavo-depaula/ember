@@ -1,0 +1,50 @@
+{
+  "id": "seven_sorrows_chaplet",
+  "kind": "devotion",
+  "order": 40,
+  "name": {
+    "en-US": "The Chaplet of the Seven Sorrows",
+    "pt-BR": "A Coroa das Sete Dores"
+  },
+  "patronOf": {
+    "en-US": "Keeping Our Lady company in her sorrows",
+    "pt-BR": "Fazendo companhia a Nossa Senhora em suas dores"
+  },
+  "prayerExcerpt": {
+    "en-US": "Pray for us, Virgin most sorrowful.",
+    "pt-BR": "Rogai por nós, ó Virgem dolorosíssima."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/seven-sorrows"
+        ]
+      }
+    ],
+    "cards": [
+      "our_lady_sorrows"
+    ]
+  },
+  "meta": {
+    "face": "-",
+    "basis": "The Servite chaplet of the Seven Dolours: seven sets of seven Hail Marys, the sets divided by medals of the sorrows. The statue follows the Spanish and Portuguese Dolorosa (black mantle, handkerchief, crown) without the seven swords, so the card does not repeat Our Lady of Sorrows (our_lady_sorrows), whose emblem is the pierced heart.",
+    "excerpt": "content/practices/seven-sorrows/flow.json, the closing versicle (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Ember, Chaplet of the Seven Sorrows (content/practices/seven-sorrows/flow.json)",
+        "url": "https://github.com/gustavo-depaula/ember/blob/main/content/practices/seven-sorrows/flow.json"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

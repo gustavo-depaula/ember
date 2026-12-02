@@ -1,0 +1,47 @@
+{
+  "id": "rosary_cloister",
+  "kind": "devotion",
+  "order": 15,
+  "name": {
+    "en-US": "The Rosary in the Cloister",
+    "pt-BR": "O Rosário no Claustro"
+  },
+  "patronOf": {
+    "en-US": "The Psalter of Our Lady",
+    "pt-BR": "O Saltério de Nossa Senhora"
+  },
+  "prayerExcerpt": {
+    "en-US": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to heaven, especially those most in need of thy mercy.",
+    "pt-BR": "Ó meu Jesus, perdoai-nos, livrai-nos do fogo do inferno, levai as almas todas para o céu, principalmente aquelas que mais precisarem da vossa misericórdia."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/rosary"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "-",
+    "basis": "The Rosary as 'Our Lady's Psalter', the hundred and fifty Aves of the laity and the religious, kept above all in Dominican houses; the Fatima prayer after each decade as the Rosary is prayed now.",
+    "excerpt": "content/practices/fatima-prayer, said after each decade of the Rosary (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Catholic Encyclopedia, 'The Rosary' (the Psalter of Our Lady)",
+        "url": "https://www.newadvent.org/cathen/13184b.htm"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "rosary_sea",
+  "kind": "devotion",
+  "order": 14,
+  "name": {
+    "en-US": "The Rosary at Sea",
+    "pt-BR": "O Terço no Mar"
+  },
+  "patronOf": {
+    "en-US": "Our Lady, Star of the Sea",
+    "pt-BR": "Nossa Senhora, Estrela do Mar"
+  },
+  "prayerExcerpt": {
+    "en-US": "Turn then, most gracious advocate, thine eyes of mercy toward us.",
+    "pt-BR": "Eia, pois, advogada nossa, esses vossos olhos misericordiosos a nós volvei."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/rosary"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "Weathered, gently idealised fishermen, each a different face: the old helmsman about seventy with a long weathered face, a broad nose, deep-set pale eyes, a full white beard; a man of forty with a square face, a black moustache, heavy brows; a lean young man of twenty, beardless, with a sharp nose and fair curls; a stocky man of fifty, round-faced, with a grey stubble.",
+    "basis": "Our Lady as Stella Maris, invoked by seafarers, and the Rosary of fishing villages; the sea of the Salve Regina's 'valley of tears'.",
+    "excerpt": "content/practices/hail-holy-queen, its fourth sentence (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Catholic Encyclopedia, 'The Rosary'",
+        "url": "https://www.newadvent.org/cathen/13184b.htm"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

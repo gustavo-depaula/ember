@@ -1,0 +1,47 @@
+{
+  "id": "rosary_beads",
+  "kind": "devotion",
+  "order": 11,
+  "name": {
+    "en-US": "The Beads of the Rosary",
+    "pt-BR": "As Contas do Rosário"
+  },
+  "patronOf": {
+    "en-US": "A crown of roses for Our Lady",
+    "pt-BR": "Uma coroa de rosas para Nossa Senhora"
+  },
+  "prayerExcerpt": {
+    "en-US": "Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus.",
+    "pt-BR": "Bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/rosary"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "-",
+    "basis": "The rosary as a 'crown of roses' (rosarium, a rose garden): five decades of ten Aves, each opened by an Our Father bead, and the white, red and gold roses that the old manuals give for the joyful, sorrowful and glorious mysteries. Drawn in the frame of the set's object cards.",
+    "excerpt": "content/practices/hail-mary, its second sentence (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Catholic Encyclopedia, 'The Rosary' (the name rosarium, the decades)",
+        "url": "https://www.newadvent.org/cathen/13184b.htm"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

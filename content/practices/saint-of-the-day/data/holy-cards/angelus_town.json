@@ -1,0 +1,47 @@
+{
+  "id": "angelus_town",
+  "kind": "devotion",
+  "order": 23,
+  "name": {
+    "en-US": "The Angelus in the Town",
+    "pt-BR": "O Angelus na Cidade"
+  },
+  "patronOf": {
+    "en-US": "The market falls silent at the bell",
+    "pt-BR": "A feira se cala ao som do sino"
+  },
+  "prayerExcerpt": {
+    "en-US": "Pray for us, O holy Mother of God, that we may be made worthy of the promises of Christ.",
+    "pt-BR": "Rogai por nós, Santa Mãe de Deus, para que sejamos dignos das promessas de Cristo."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/angelus"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "-",
+    "basis": "The Angelus as a public prayer of Catholic towns, when the noon bell stopped the market; the closing versicle.",
+    "excerpt": "content/practices/angelus/flow.json, the closing versicle and response (joined into one sentence, the response's capital lowered; verbatim otherwise)",
+    "sources": [
+      {
+        "title": "Catholic Encyclopedia, 'Angelus'",
+        "url": "https://www.newadvent.org/cathen/01486b.htm"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "regina_caeli_children",
+  "kind": "devotion",
+  "order": 25,
+  "name": {
+    "en-US": "Regina Caeli",
+    "pt-BR": "Rainha do Céu"
+  },
+  "patronOf": {
+    "en-US": "The Angelus of Eastertide",
+    "pt-BR": "O Angelus do Tempo Pascal"
+  },
+  "prayerExcerpt": {
+    "en-US": "Queen of Heaven, rejoice, alleluia.",
+    "pt-BR": "Rainha do Céu, alegrai-vos, aleluia."
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/angelus"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "face": "Children each with a different face: a girl of eleven with a heart-shaped face, a pointed chin, large grey eyes, long fair hair under a wreath; a boy of nine with a square face, freckles, a snub nose, brown hair; a girl of five with a round face, rosy cheeks, black curls; a boy of seven with an oval face, dark eyes, straight dark fringe; a girl of eight with a long face, auburn plaits.",
+    "basis": "From Easter to Pentecost the Regina Caeli takes the Angelus's place, said standing, as a sign of the Resurrection's joy (Benedict XIV, 1742).",
+    "excerpt": "content/practices/angelus/flow.json, the Regina Caeli said in its place in Eastertide, its first line (verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Catholic Encyclopedia, 'Angelus' (the Regina Caeli in paschal time)",
+        "url": "https://www.newadvent.org/cathen/01486b.htm"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

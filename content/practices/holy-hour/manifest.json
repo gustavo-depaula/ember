@@ -1,5 +1,6 @@
 {
   "id": "holy-hour",
+  "holyCard": ["holy_hour"],
   "icon": "eucharist",
   "name": {
     "en-US": "Holy Hour",

@@ -1,0 +1,56 @@
+{
+  "id": "stations_cross",
+  "kind": "devotion",
+  "order": 30,
+  "name": {
+    "en-US": "The Stations of the Cross",
+    "pt-BR": "A Via-Sacra"
+  },
+  "patronOf": {
+    "en-US": "Following Christ on the way to Calvary",
+    "pt-BR": "Seguindo Cristo no caminho do Calvário"
+  },
+  "prayerExcerpt": {
+    "en-US": "We adore You, O Christ, and we praise You, because by Your holy Cross You have redeemed the world.",
+    "pt-BR": "Nós Vos adoramos, ó Cristo, e Vos bendizemos, porque pela Vossa santa Cruz remistes o mundo."
+  },
+  "encyclopedia": "15569a",
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/stations-cross"
+        ]
+      }
+    ],
+    "cards": [
+      "carrying_cross",
+      "crucifixion"
+    ]
+  },
+  "meta": {
+    "face": "-",
+    "basis": "The Way of the Cross as the Church prays it in Lent: fourteen stations, each surmounted by a wooden cross (the cross, not the picture, is what is blessed), visited in turn by a priest with a cross-bearer and two acolytes while the faithful follow; the versicle 'Adoramus te, Christe' at each station. Passiontide veiling of images follows the Roman custom before the Second Vatican Council.",
+    "excerpt": "content/practices/stations-cross/flow.json, the versicle and response said at every station (joined into one sentence, the response's capital lowered; verbatim otherwise)",
+    "sources": [
+      {
+        "title": "Catholic Encyclopedia, 'Way of the Cross' (the wooden crosses, the procession, the versicle)",
+        "url": "https://www.newadvent.org/cathen/15569a.htm"
+      },
+      {
+        "title": "Ember, Stations of the Cross (content/practices/stations-cross/flow.json)",
+        "url": "https://github.com/gustavo-depaula/ember/blob/main/content/practices/stations-cross/flow.json"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

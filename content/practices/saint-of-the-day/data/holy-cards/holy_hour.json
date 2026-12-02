@@ -1,0 +1,50 @@
+{
+  "id": "holy_hour",
+  "kind": "devotion",
+  "order": 50,
+  "name": {
+    "en-US": "The Holy Hour",
+    "pt-BR": "A Hora Santa"
+  },
+  "patronOf": {
+    "en-US": "Watching one hour with Our Lord",
+    "pt-BR": "Vigiando uma hora com Nosso Senhor"
+  },
+  "prayerExcerpt": {
+    "en-US": "Could you not watch one hour with me?",
+    "pt-BR": "Não pudestes vigiar uma hora comigo?"
+  },
+  "related": {
+    "pray": [
+      {
+        "title": {
+          "en-US": "Devotions",
+          "pt-BR": "Devoções"
+        },
+        "refs": [
+          "practice/holy-hour"
+        ]
+      }
+    ],
+    "cards": [
+      "corpus_christi"
+    ]
+  },
+  "meta": {
+    "face": "-",
+    "basis": "The Holy Hour answers Christ's word to the sleeping apostles (Mt 26:40), kept by St. Margaret Mary's Thursday hour and by adoration before the exposed Blessed Sacrament: a monstrance enthroned with candles, the sanctuary lamp, the faithful in silent watch. No card of the set shows adoration.",
+    "excerpt": "content/practices/holy-hour/manifest.json description, Christ's words at Gethsemane (Mt 26:40; verbatim in both languages)",
+    "sources": [
+      {
+        "title": "Ember, Holy Hour (content/practices/holy-hour/manifest.json)",
+        "url": "https://github.com/gustavo-depaula/ember/blob/main/content/practices/holy-hour/manifest.json"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "note": "New card, generated with new-card.sh from dossiers/batch-59.md."
+      }
+    ]
+  }
+}

@@ -1,0 +1,520 @@
+{
+  "batch": 60,
+  "date": "2026-12-02",
+  "dossier": "dossiers/batch-59.md",
+  "cards": [
+    {
+      "id": "angelus_noon",
+      "letter": "A",
+      "kind": "devotion",
+      "order": 20,
+      "name": {
+        "en-US": "The Angelus at Noon",
+        "pt-BR": "O Angelus ao Meio-Dia"
+      },
+      "patronOf": {
+        "en-US": "The work of the day stopped for the Incarnation",
+        "pt-BR": "O trabalho do dia parado pela Encarnação"
+      },
+      "prayerExcerpt": {
+        "en-US": "The Angel of the Lord declared unto Mary, and she conceived of the Holy Spirit.",
+        "pt-BR": "O Anjo do Senhor anunciou a Maria, e ela concebeu do Espírito Santo."
+      },
+      "excerptSource": "content/practices/angelus/flow.json, the first versicle and response (joined into one sentence, the response's capital lowered; verbatim otherwise)",
+      "subject": "Harvesters in a wheat field pausing for the noon Angelus. A golden wheat field under a high summer sun, part of it cut and bound in sheaves; at the far edge of the field, over a line of trees, the stone bell tower of a village church, its bell visibly swinging. In the foreground a group of five reapers has stopped work and stands with bowed heads: a broad-shouldered man holding his straw hat to his chest, his scythe stuck upright in the stubble beside him; a young woman in a red kerchief and white blouse with her hands joined over her sickle; an old man leaning on his rake, head bowed; a boy beside him copying the gesture; a girl with a water jug at her feet. A hay cart with a patient ox waits behind them. Bright, warm, still. Figures middling in the scene, in profile and three-quarter. Keep everything inside the arched window, ending above the bottom vine band. Not a copy of any famous painting: an original composition.",
+      "face": "Gently idealised country people, each a different face: the man about forty with a long weathered face, a strong straight nose, a short brown beard, eyes closed; the young woman about twenty with a round face, full cheeks, a small nose, dark lashes lowered; the old man about seventy with a gaunt face, high cheekbones, a long white moustache; the children round-faced, the boy with tousled fair hair, the girl with dark braids.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on anyone (they are ordinary faithful)",
+      "box": "blue",
+      "refs": [
+        "joseph_worker",
+        "anne",
+        "annunciation"
+      ],
+      "basis": "The Angelus rung three times a day; Callixtus III's midday bell (1456), which made the field and the workshop stop at noon. The Angelus, its versicles and its bell, as content/practices/angelus records them.",
+      "sources": [
+        {
+          "title": "Catholic Encyclopedia, 'Angelus' (the three bells; Callixtus III's noon bell)",
+          "url": "https://www.newadvent.org/cathen/01486b.htm"
+        },
+        {
+          "title": "Ember, Angelus (content/practices/angelus)",
+          "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/angelus"
+        }
+      ],
+      "encyclopedia": "01486b",
+      "catalogMatch": "The Angelus at Noon",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/angelus"
+            ]
+          }
+        ],
+        "cards": [
+          "angelus_home",
+          "angelus_evening",
+          "angelus_town",
+          "angelus_bell",
+          "regina_caeli_children",
+          "regina_caeli_cloister",
+          "annunciation"
+        ]
+      }
+    },
+    {
+      "id": "angelus_home",
+      "letter": "B",
+      "kind": "devotion",
+      "order": 21,
+      "name": {
+        "en-US": "The Angelus at Home",
+        "pt-BR": "O Angelus em Casa"
+      },
+      "patronOf": {
+        "en-US": "Our Lady's yes, said again at home",
+        "pt-BR": "O sim de Nossa Senhora, repetido em casa"
+      },
+      "prayerExcerpt": {
+        "en-US": "Behold the handmaid of the Lord, be it done unto me according to Thy word.",
+        "pt-BR": "Eis aqui a serva do Senhor, faça-se em mim segundo a Vossa palavra."
+      },
+      "excerptSource": "content/practices/angelus/flow.json, the second versicle and response (joined into one sentence, the response's capital lowered; verbatim otherwise)",
+      "subject": "A young mother pausing for the Angelus at home. In a simple sunlit cottage kitchen, she has stopped kneading bread at a wooden table dusted with flour and stands by the open window, her floury hands joined at her breast, her head bowed; her baby sleeps in a wooden cradle beside her, and a small boy of four has climbed onto a stool at the window to look out. Through the window, over a garden of sunflowers and a low wall, the bell tower of the village church. On the windowsill a jug of white lilies; on the wall a small picture of the Annunciation and a palm cross. Warm noon light pouring in through the window, white curtains stirring. Tender, homely, quiet. Figures middling. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The mother about twenty-five: a soft oval face with a high smooth forehead, a straight small nose, gently arched brown brows, eyes lowered, softly rounded cheeks, a small closed mouth; chestnut hair gathered in a loose knot under a white cap. NOT Our Lady: an ordinary young mother, no veil, no halo. The boy: a round face, a snub nose, wide blue eyes, fair curls.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on anyone (they are ordinary faithful)",
+      "box": "blue",
+      "refs": [
+        "anne",
+        "joseph_worker",
+        "annunciation"
+      ],
+      "basis": "The Angelus said where the bell finds one, at home as in the field: the second versicle, Our Lady's fiat.",
+      "sources": [
+        {
+          "title": "Catholic Encyclopedia, 'Angelus'",
+          "url": "https://www.newadvent.org/cathen/01486b.htm"
+        }
+      ],
+      "catalogMatch": "The Angelus at Home",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/angelus"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "angelus_evening",
+      "letter": "E",
+      "kind": "devotion",
+      "order": 22,
+      "name": {
+        "en-US": "The Angelus at Evening",
+        "pt-BR": "O Angelus ao Entardecer"
+      },
+      "patronOf": {
+        "en-US": "The evening bell of the Incarnation",
+        "pt-BR": "O sino da tarde da Encarnação"
+      },
+      "prayerExcerpt": {
+        "en-US": "And the Word was made flesh, and dwelt among us.",
+        "pt-BR": "E o Verbo se fez carne, e habitou entre nós."
+      },
+      "excerptSource": "content/practices/angelus/flow.json, the third versicle and response (joined into one sentence, the response's capital lowered; verbatim otherwise)",
+      "subject": "A shepherd at the evening Angelus on a hillside at sunset. A young shepherd in a brown homespun cloak and a broad-brimmed hat held in his hand kneels on one knee on the grassy slope, his crook laid on the ground, his head bowed deeply; his sheepdog sits beside him, and his small flock grazes around him, their fleeces gilded by the low sun. Below, in a valley, a village with a church spire, a thread of smoke from the chimneys. The sky glows rose and gold, with the evening star already bright above the spire. Long shadows across the hill. Peaceful, reverent, golden. Figure small to middling in a wide landscape. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The shepherd about eighteen: a lean, long face in profile, a fine straight nose, a strong chin, eyes closed, dark hair cut short, beardless.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on anyone (they are ordinary faithful)",
+      "box": "blue",
+      "refs": [
+        "joseph_worker",
+        "anne",
+        "annunciation"
+      ],
+      "basis": "The evening bell, the oldest of the three, at which the faithful said the Hail Mary in memory of the Incarnation; the third versicle, at which all bow.",
+      "sources": [
+        {
+          "title": "Catholic Encyclopedia, 'Angelus' (the evening bell first)",
+          "url": "https://www.newadvent.org/cathen/01486b.htm"
+        }
+      ],
+      "catalogMatch": "The Angelus at Evening",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/angelus"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "angelus_town",
+      "letter": "T",
+      "kind": "devotion",
+      "order": 23,
+      "name": {
+        "en-US": "The Angelus in the Town",
+        "pt-BR": "O Angelus na Cidade"
+      },
+      "patronOf": {
+        "en-US": "The market falls silent at the bell",
+        "pt-BR": "A feira se cala ao som do sino"
+      },
+      "prayerExcerpt": {
+        "en-US": "Pray for us, O holy Mother of God, that we may be made worthy of the promises of Christ.",
+        "pt-BR": "Rogai por nós, Santa Mãe de Deus, para que sejamos dignos das promessas de Cristo."
+      },
+      "excerptSource": "content/practices/angelus/flow.json, the closing versicle and response (joined into one sentence, the response's capital lowered; verbatim otherwise)",
+      "subject": "A small nineteenth-century town square stopping for the noon Angelus. A cobbled square with a stone fountain, market stalls under striped awnings heaped with fruit and vegetables, and on one side the baroque façade of the parish church with its bell swinging in the tower. Everyone has stopped where they stand: a market woman behind her stall with her hands joined, a gentleman in a frock coat holding his top hat to his chest, a carter on his cart with his cap off, two schoolchildren with satchels, a young priest in cassock and biretta pausing on the church steps, a policeman saluting. Pigeons rise from the fountain. Bright noon light, blue sky. Figures small, many, all turned toward the church or with heads bowed. Keep everything inside the arched window, ending above the bottom vine band. No lettering on the stalls.",
+      "face": "-",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on anyone (they are ordinary faithful)",
+      "box": "blue",
+      "refs": [
+        "exaltation_cross",
+        "annunciation",
+        "anne"
+      ],
+      "basis": "The Angelus as a public prayer of Catholic towns, when the noon bell stopped the market; the closing versicle.",
+      "sources": [
+        {
+          "title": "Catholic Encyclopedia, 'Angelus'",
+          "url": "https://www.newadvent.org/cathen/01486b.htm"
+        }
+      ],
+      "catalogMatch": "The Angelus in the Town",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/angelus"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "angelus_bell",
+      "letter": "B",
+      "kind": "devotion",
+      "order": 24,
+      "name": {
+        "en-US": "The Angelus Bell",
+        "pt-BR": "O Sino do Angelus"
+      },
+      "patronOf": {
+        "en-US": "Three times three strokes, morning, noon and night",
+        "pt-BR": "Três vezes três badaladas, manhã, meio-dia e noite"
+      },
+      "prayerExcerpt": {
+        "en-US": "Pour forth, we beseech Thee, O Lord, Thy grace into our hearts.",
+        "pt-BR": "Infundi, Senhor, nós Vos pedimos, em nossas almas a vossa graça."
+      },
+      "excerptSource": "content/practices/angelus/flow.json, the collect's first clause (ended with a full stop; verbatim otherwise)",
+      "subject": "An old sacristan ringing the Angelus at dawn in a church bell tower. Inside the wooden belfry, a great bronze bell hangs from a massive oak beam, swinging; the old sacristan, in a black cassock with a worn leather belt, pulls the thick rope with both hands, his eyes lifted. Through the open arches of the tower, a wide view of a sleeping valley at sunrise: mist over the fields, a river, distant hills, the sky pale gold and rose, swallows flying. A ladder, a lantern hung on a nail. Fresh, early, joyful. The sacristan middling in the scene, the bell large. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The sacristan about seventy: a round, kindly, ruddy face, a broad nose, bright small eyes lifted toward the bell, bushy white eyebrows, clean-shaven, a fringe of white hair around a bald crown.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on anyone (he is one of the faithful)",
+      "box": "blue",
+      "refs": [
+        "joseph",
+        "anne",
+        "annunciation"
+      ],
+      "basis": "The Angelus bell, rung three strokes at each versicle and then nine (or a longer peal) at morning, noon and evening; the collect 'Gratiam tuam'.",
+      "sources": [
+        {
+          "title": "Catholic Encyclopedia, 'Angelus' (the ringing of the bell)",
+          "url": "https://www.newadvent.org/cathen/01486b.htm"
+        }
+      ],
+      "catalogMatch": "The Angelus Bell",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/angelus"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regina_caeli_children",
+      "letter": "R",
+      "kind": "devotion",
+      "order": 25,
+      "name": {
+        "en-US": "Regina Caeli",
+        "pt-BR": "Rainha do Céu"
+      },
+      "patronOf": {
+        "en-US": "The Angelus of Eastertide",
+        "pt-BR": "O Angelus do Tempo Pascal"
+      },
+      "prayerExcerpt": {
+        "en-US": "Queen of Heaven, rejoice, alleluia.",
+        "pt-BR": "Rainha do Céu, alegrai-vos, aleluia."
+      },
+      "excerptSource": "content/practices/angelus/flow.json, the Regina Caeli said in its place in Eastertide, its first line (verbatim in both languages)",
+      "subject": "Children praying the Regina Caeli, standing, in a blossoming orchard in Eastertide. In a spring orchard of white and pink blossoming apple trees, five village children in their Sunday clothes stand in a half-circle before a small wayside shrine: a stone niche on a post holding a painted statue of Our Lady crowned, decked with fresh garlands of flowers and a little white Easter banner with a red cross. The children stand upright and joyful, hands joined, singing, faces lifted to the statue; the smallest girl holds up a posy of primroses; an older girl carries a basket of flowers. Lambs in the grass, blossom petals drifting, a clear blue morning sky, a church tower beyond the orchard. Joyful, fresh, Easter light. Figures middling. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "Children each with a different face: a girl of eleven with a heart-shaped face, a pointed chin, large grey eyes, long fair hair under a wreath; a boy of nine with a square face, freckles, a snub nose, brown hair; a girl of five with a round face, rosy cheeks, black curls; a boy of seven with an oval face, dark eyes, straight dark fringe; a girl of eight with a long face, auburn plaits.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on the children; the statue of Our Lady has a small gold halo",
+      "box": "blue",
+      "refs": [
+        "anne",
+        "joseph_worker",
+        "annunciation"
+      ],
+      "basis": "From Easter to Pentecost the Regina Caeli takes the Angelus's place, said standing, as a sign of the Resurrection's joy (Benedict XIV, 1742).",
+      "sources": [
+        {
+          "title": "Catholic Encyclopedia, 'Angelus' (the Regina Caeli in paschal time)",
+          "url": "https://www.newadvent.org/cathen/01486b.htm"
+        }
+      ],
+      "catalogMatch": "Regina Caeli ·",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/angelus"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regina_caeli_cloister",
+      "letter": "R",
+      "kind": "devotion",
+      "order": 26,
+      "name": {
+        "en-US": "Regina Caeli in the Cloister",
+        "pt-BR": "Rainha do Céu no Claustro"
+      },
+      "patronOf": {
+        "en-US": "The Easter joy of Our Lady",
+        "pt-BR": "A alegria pascal de Nossa Senhora"
+      },
+      "prayerExcerpt": {
+        "en-US": "Rejoice and be glad, O Virgin Mary, alleluia. For the Lord is truly risen, alleluia.",
+        "pt-BR": "Exultai e alegrai-vos, ó Virgem Maria, aleluia. Porque o Senhor ressuscitou verdadeiramente, aleluia."
+      },
+      "excerptSource": "content/practices/angelus/flow.json, the Regina Caeli's versicle and response (verbatim in both languages)",
+      "subject": "Benedictine monks standing in their cloister garth at the Regina Caeli on an Easter morning. A Romanesque cloister of round arches on slender columns around a green garth full of spring flowers, white narcissi and blue irises; at one side, on a carved stone pedestal under a small canopy, a painted statue of the Virgin crowned as Queen of Heaven, holding the Child, decked with white lilies and candles. A line of monks in black habits and cowls stands before her, upright, faces lifted, singing, hands hidden in their sleeves; the abbot at their head with his pectoral cross and crozier. Above, the bells of the abbey tower; doves on the cloister roof; bright early sunlight streaming across the arches. Radiant, joyful, ordered. Figures small to middling. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "-",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on the monks; the statue of Our Lady has a small gold halo",
+      "box": "blue",
+      "refs": [
+        "exaltation_cross",
+        "annunciation",
+        "anne"
+      ],
+      "basis": "The Regina Caeli is the Marian antiphon of the Office from Easter to Pentecost, sung in choir, before it took the Angelus's place among the faithful.",
+      "sources": [
+        {
+          "title": "Catholic Encyclopedia, 'Angelus'",
+          "url": "https://www.newadvent.org/cathen/01486b.htm"
+        }
+      ],
+      "catalogMatch": "Regina Caeli in the Cloister",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/angelus"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "offering_child",
+      "letter": "O",
+      "kind": "devotion",
+      "order": 60,
+      "name": {
+        "en-US": "A Child's Morning Offering",
+        "pt-BR": "O Oferecimento de uma Criança"
+      },
+      "patronOf": {
+        "en-US": "The day given to God at waking",
+        "pt-BR": "O dia entregue a Deus ao acordar"
+      },
+      "prayerExcerpt": {
+        "en-US": "O my God, I adore You and I love You with all my heart.",
+        "pt-BR": "Ó meu Deus, eu vos adoro e vos amo de todo o meu coração."
+      },
+      "excerptSource": "content/practices/morning-offering/flow.json, the offering's first sentence (verbatim in both languages)",
+      "subject": "A little girl kneeling on her bed at dawn to make her morning offering. In a small whitewashed attic bedroom, she kneels in her long white nightgown on a patchwork quilt, hands joined, facing a small picture of the Sacred Heart of Jesus hung on the wall above the bed with a sprig of palm tucked behind it and a little holy-water stoup beside it. Through a round dormer window the first rays of sunrise fall across her and the bed. A rag doll lies on the pillow; her shoes stand side by side on the floor. Pure, fresh, tender. The girl middling in the scene, in three-quarter view. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The girl about six: a round face with full rosy cheeks, a high rounded forehead, a tiny upturned nose, large dark-brown eyes lifted to the picture, a small solemn mouth, tousled light-brown hair to her shoulders.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on the child",
+      "box": "red",
+      "refs": [
+        "anne",
+        "joseph_worker",
+        "annunciation"
+      ],
+      "basis": "The classic morning offering 'O my God, I adore You', taught in the catechisms of the Latin and Lusophone world as a child's first prayer of the day, made kneeling after the Sign of the Cross.",
+      "sources": [
+        {
+          "title": "Ember, Morning Offering (content/practices/morning-offering)",
+          "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/morning-offering"
+        }
+      ],
+      "catalogMatch": "A Child's Morning Offering",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/morning-offering"
+            ]
+          }
+        ],
+        "cards": [
+          "offering_farmer",
+          "offering_smith",
+          "offering_student",
+          "offering_mother",
+          "offering_priest",
+          "offering_sister",
+          "sacred_heart"
+        ]
+      }
+    },
+    {
+      "id": "offering_farmer",
+      "letter": "O",
+      "kind": "devotion",
+      "order": 61,
+      "name": {
+        "en-US": "The Farmer's Morning Offering",
+        "pt-BR": "O Oferecimento do Lavrador"
+      },
+      "patronOf": {
+        "en-US": "The day's work offered at sunrise",
+        "pt-BR": "O trabalho do dia oferecido ao nascer do sol"
+      },
+      "prayerExcerpt": {
+        "en-US": "I offer You all my thoughts, all my words, and all my works.",
+        "pt-BR": "Eu vos ofereço todos os meus pensamentos, todas as minhas palavras e obras."
+      },
+      "excerptSource": "content/practices/morning-offering/flow.json, the offering's third sentence (verbatim in both languages)",
+      "subject": "A farmer making his morning offering at the edge of his field at sunrise. He kneels on one knee at the end of a freshly ploughed furrow beside his plough and a pair of patient white oxen still in their yoke, his felt hat in his hand at his chest, his head bowed. Beside the field gate stands a weathered wooden wayside cross with a small tin roof, a wreath of wild flowers hung on it. The sun rises over low hills, spilling gold across the dark ploughed earth; morning mist in the hollows; a lark rising. Humble, strong, quiet. The farmer middling, in three-quarter view. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The farmer about fifty: a broad, square, sun-browned face, a wide flat nose, deep-set eyes closed, heavy dark brows, strong cheekbones, a full grizzled black-and-grey beard cut short, thick greying hair.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on him (he is one of the faithful)",
+      "box": "red",
+      "refs": [
+        "joseph_worker",
+        "anne",
+        "annunciation"
+      ],
+      "basis": "The morning offering that gives God 'all my thoughts, all my words, and all my works': the day's labour sanctified from its first hour.",
+      "sources": [
+        {
+          "title": "Ember, Morning Offering (content/practices/morning-offering)",
+          "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/morning-offering"
+        }
+      ],
+      "catalogMatch": "The Farmer's Morning Offering",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/morning-offering"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "offering_smith",
+      "letter": "O",
+      "kind": "devotion",
+      "order": 62,
+      "name": {
+        "en-US": "The Smith's Morning Offering",
+        "pt-BR": "O Oferecimento do Ferreiro"
+      },
+      "patronOf": {
+        "en-US": "Every work done for love of God",
+        "pt-BR": "Toda obra feita por amor de Deus"
+      },
+      "prayerExcerpt": {
+        "en-US": "May everything be for Your love.",
+        "pt-BR": "Seja tudo por vosso amor."
+      },
+      "excerptSource": "content/practices/morning-offering/flow.json, the offering's fourth sentence (verbatim in both languages)",
+      "subject": "A village blacksmith making his morning offering before lighting his forge. In the dim smithy at dawn, the forge still cold and dark, he stands at his anvil in a leather apron over a rough linen shirt with rolled sleeves, his heavy hammer resting on the anvil, his hands joined over it and his head bowed. On the soot-dark wall above the bench a small crucifix and a picture of St. Joseph hang beside the racks of tongs and horseshoes. Through the open double door, the pale dawn light of the village street and a horse waiting to be shod. Strength at rest, recollected. The smith middling in the scene, in three-quarter view. Keep everything inside the arched window, ending above the bottom vine band.",
+      "face": "The smith about thirty-five: a long rectangular face, a broad high forehead, a slightly crooked strong nose, deep-set dark eyes lowered, a heavy jaw, a short black beard and close-cropped black hair, a faint scar on one cheekbone.",
+      "frame": "an inner arched, gold-edged window holding the scene; no halo on him (he is one of the faithful)",
+      "box": "red",
+      "refs": [
+        "joseph_worker",
+        "anne",
+        "annunciation"
+      ],
+      "basis": "'May everything be for Your love': the morning offering as the dedication of manual work, after St. Joseph the Worker.",
+      "sources": [
+        {
+          "title": "Ember, Morning Offering (content/practices/morning-offering)",
+          "url": "https://github.com/gustavo-depaula/ember/tree/main/content/practices/morning-offering"
+        }
+      ],
+      "catalogMatch": "The Smith's Morning Offering",
+      "related": {
+        "pray": [
+          {
+            "title": {
+              "en-US": "Devotions",
+              "pt-BR": "Devoções"
+            },
+            "refs": [
+              "practice/morning-offering"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
