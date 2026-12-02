@@ -18,13 +18,19 @@
   },
   "composed": "1693",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/remarques-sur-dupin-et-la-mystique-cite",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,31 +47,36 @@
     {
       "id": "memoire-dupin",
       "title": {
-        "fr-FR": "Mémoire sur ce qui est à corriger dans la nouvelle bibliothèque des auteurs ecclésiastiques de M. Dupin"
+        "fr-FR": "Mémoire sur ce qui est à corriger dans la nouvelle bibliothèque des auteurs ecclésiastiques de M. Dupin",
+        "pt-BR": "Memória sobre o que se deve corrigir na nova biblioteca dos autores eclesiásticos do Sr. Dupin"
       }
     },
     {
       "id": "conciles-ephese-chalcedoine",
       "title": {
-        "fr-FR": "Remarques sur l’histoire des conciles d’Éphèse et de Chalcédoine, de M. Dupin"
+        "fr-FR": "Remarques sur l’histoire des conciles d’Éphèse et de Chalcédoine, de M. Dupin",
+        "pt-BR": "Observações sobre a história dos concílios de Éfeso e de Calcedônia, do Sr. Dupin"
       }
     },
     {
       "id": "dupin-3",
       "title": {
-        "fr-FR": "Remarques sur Dupin, chapitre III"
+        "fr-FR": "Remarques sur Dupin, chapitre III",
+        "pt-BR": "Observações sobre Dupin, capítulo III"
       }
     },
     {
       "id": "dupin-4",
       "title": {
-        "fr-FR": "Remarques sur Dupin, chapitre IV"
+        "fr-FR": "Remarques sur Dupin, chapitre IV",
+        "pt-BR": "Observações sobre Dupin, capítulo IV"
       }
     },
     {
       "id": "mystique-cite",
       "title": {
-        "fr-FR": "Remarques sur le livre intitulé La Mystique Cité de Dieu"
+        "fr-FR": "Remarques sur le livre intitulé La Mystique Cité de Dieu",
+        "pt-BR": "Observações sobre o livro intitulado A Mística Cidade de Deus"
       }
     }
   ]
