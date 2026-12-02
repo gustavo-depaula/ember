@@ -15,13 +15,19 @@
   },
   "composed": 1728,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "challoner/think-well-ont",
   "editions": {
     "en-US": {
       "editor": "Bp. Richard Challoner (1801 edition, as transcribed on Wikisource)",
       "year": 1801
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,205 +44,239 @@
     {
       "id": "directions",
       "title": {
-        "en-US": "Directions for the Use of the Considerations"
+        "en-US": "Directions for the Use of the Considerations",
+        "pt-BR": "Instruções para o uso das considerações"
       }
     },
     {
       "id": "day-01",
       "title": {
-        "en-US": "The First Day: On the Necessity of Consideration"
+        "en-US": "The First Day: On the Necessity of Consideration",
+        "pt-BR": "Primeiro Dia: Sobre a necessidade da consideração"
       }
     },
     {
       "id": "day-02",
       "title": {
-        "en-US": "The Second Day: On the end of our creation"
+        "en-US": "The Second Day: On the end of our creation",
+        "pt-BR": "Segundo Dia: Sobre o fim da nossa criação"
       }
     },
     {
       "id": "day-03",
       "title": {
-        "en-US": "The Third Day: On the benefits of God"
+        "en-US": "The Third Day: On the benefits of God",
+        "pt-BR": "Terceiro Dia: Sobre os benefícios de Deus"
       }
     },
     {
       "id": "day-04",
       "title": {
-        "en-US": "The Fourth Day: On the dignity and obligations of a Christian"
+        "en-US": "The Fourth Day: On the dignity and obligations of a Christian",
+        "pt-BR": "Quarto Dia: Sobre a dignidade e as obrigações de um cristão"
       }
     },
     {
       "id": "day-05",
       "title": {
-        "en-US": "The Fifth Day: On the Vanity of the world"
+        "en-US": "The Fifth Day: On the Vanity of the world",
+        "pt-BR": "Quinto Dia: Sobre a vaidade do mundo"
       }
     },
     {
       "id": "day-06",
       "title": {
-        "en-US": "The Sixth Day: On the happiness of serving God"
+        "en-US": "The Sixth Day: On the happiness of serving God",
+        "pt-BR": "Sexto Dia: Sobre a felicidade de servir a Deus"
       }
     },
     {
       "id": "day-07",
       "title": {
-        "en-US": "The Seventh Day: On death"
+        "en-US": "The Seventh Day: On death",
+        "pt-BR": "Sétimo Dia: Sobre a morte"
       }
     },
     {
       "id": "day-08",
       "title": {
-        "en-US": "The Eighth Day: On the sentiments we shall have at the hour of our death"
+        "en-US": "The Eighth Day: On the sentiments we shall have at the hour of our death",
+        "pt-BR": "Oitavo Dia: Sobre os sentimentos que teremos na hora da nossa morte"
       }
     },
     {
       "id": "day-09",
       "title": {
-        "en-US": "The Ninth Day: On the particular judgment after death"
+        "en-US": "The Ninth Day: On the particular judgment after death",
+        "pt-BR": "Nono Dia: Sobre o juízo particular depois da morte"
       }
     },
     {
       "id": "day-10",
       "title": {
-        "en-US": "The Tenth Day: On the great accounting day"
+        "en-US": "The Tenth Day: On the great accounting day",
+        "pt-BR": "Décimo Dia: Sobre o grande dia das contas"
       }
     },
     {
       "id": "day-11",
       "title": {
-        "en-US": "The Eleventh Day: On the general judgment"
+        "en-US": "The Eleventh Day: On the general judgment",
+        "pt-BR": "Décimo Primeiro Dia: Sobre o juízo geral"
       }
     },
     {
       "id": "day-12",
       "title": {
-        "en-US": "The Twelfth Day: On the last sentence of the good and bad"
+        "en-US": "The Twelfth Day: On the last sentence of the good and bad",
+        "pt-BR": "Décimo Segundo Dia: Sobre a última sentença dos bons e dos maus"
       }
     },
     {
       "id": "day-13",
       "title": {
-        "en-US": "The Thirteenth Day: On hell"
+        "en-US": "The Thirteenth Day: On hell",
+        "pt-BR": "Décimo Terceiro Dia: Sobre o inferno"
       }
     },
     {
       "id": "day-14",
       "title": {
-        "en-US": "The Fourteenth Day: On the exterior pains of hell"
+        "en-US": "The Fourteenth Day: On the exterior pains of hell",
+        "pt-BR": "Décimo Quarto Dia: Sobre as penas exteriores do inferno"
       }
     },
     {
       "id": "day-15",
       "title": {
-        "en-US": "The Fifteenth Day: On the interior pains of hell"
+        "en-US": "The Fifteenth Day: On the interior pains of hell",
+        "pt-BR": "Décimo Quinto Dia: Sobre as penas interiores do inferno"
       }
     },
     {
       "id": "day-16",
       "title": {
-        "en-US": "The Sixteenth Day: On a miserable eternity"
+        "en-US": "The Sixteenth Day: On a miserable eternity",
+        "pt-BR": "Décimo Sexto Dia: Sobre uma eternidade miserável"
       }
     },
     {
       "id": "day-17",
       "title": {
-        "en-US": "The Seventeenth Day: On heaven"
+        "en-US": "The Seventeenth Day: On heaven",
+        "pt-BR": "Décimo Sétimo Dia: Sobre o céu"
       }
     },
     {
       "id": "day-18",
       "title": {
-        "en-US": "The Eighteenth Day: On the small Number of the Elect"
+        "en-US": "The Eighteenth Day: On the small Number of the Elect",
+        "pt-BR": "Décimo Oitavo Dia: Sobre o pequeno número dos eleitos"
       }
     },
     {
       "id": "day-19",
       "title": {
-        "en-US": "The Nineteenth Day: On mortal sin"
+        "en-US": "The Nineteenth Day: On mortal sin",
+        "pt-BR": "Décimo Nono Dia: Sobre o pecado mortal"
       }
     },
     {
       "id": "day-20",
       "title": {
-        "en-US": "The Twentieth Day: On the relapsing sinner"
+        "en-US": "The Twentieth Day: On the relapsing sinner",
+        "pt-BR": "Vigésimo Dia: Sobre o pecador reincidente"
       }
     },
     {
       "id": "day-21",
       "title": {
-        "en-US": "The Twenty-first Day: On doing penance for our sins"
+        "en-US": "The Twenty-first Day: On doing penance for our sins",
+        "pt-BR": "Vigésimo Primeiro Dia: Sobre fazer penitência pelos nossos pecados"
       }
     },
     {
       "id": "day-22",
       "title": {
-        "en-US": "The Twenty-second Day: Against delay of repentance"
+        "en-US": "The Twenty-second Day: Against delay of repentance",
+        "pt-BR": "Vigésimo Segundo Dia: Contra a demora do arrependimento"
       }
     },
     {
       "id": "day-23",
       "title": {
-        "en-US": "The Twenty-third Day: On time and eternity"
+        "en-US": "The Twenty-third Day: On time and eternity",
+        "pt-BR": "Vigésimo Terceiro Dia: Sobre o tempo e a eternidade"
       }
     },
     {
       "id": "day-24",
       "title": {
-        "en-US": "The Twenty-fourth Day: On the presence of God"
+        "en-US": "The Twenty-fourth Day: On the presence of God",
+        "pt-BR": "Vigésimo Quarto Dia: Sobre a presença de Deus"
       }
     },
     {
       "id": "day-25",
       "title": {
-        "en-US": "The Twenty-fifth Day"
+        "en-US": "The Twenty-fifth Day",
+        "pt-BR": "Vigésimo Quinto Dia"
       }
     },
     {
       "id": "day-26",
       "title": {
-        "en-US": "The Twenty-sixth Day: On our Saviour in the court of Caiphas"
+        "en-US": "The Twenty-sixth Day: On our Saviour in the court of Caiphas",
+        "pt-BR": "Vigésimo Sexto Dia: Sobre o nosso Salvador no tribunal de Caifás"
       }
     },
     {
       "id": "day-27",
       "title": {
-        "en-US": "The Twenty-seventh Day: Our Saviour is brought before Pilate and Herod"
+        "en-US": "The Twenty-seventh Day: Our Saviour is brought before Pilate and Herod",
+        "pt-BR": "Vigésimo Sétimo Dia: O nosso Salvador é levado perante Pilatos e Herodes"
       }
     },
     {
       "id": "day-28",
       "title": {
-        "en-US": "The Twenty-eighth Day: Our Saviour is scouraged at the Pillar and crowned with Thorns"
+        "en-US": "The Twenty-eighth Day: Our Saviour is scouraged at the Pillar and crowned with Thorns",
+        "pt-BR": "Vigésimo Oitavo Dia: O nosso Salvador é flagelado na coluna e coroado de espinhos"
       }
     },
     {
       "id": "day-29",
       "title": {
-        "en-US": "The Twenty-ninth Day: Our Saviour carries his Cross, and is nailed to it"
+        "en-US": "The Twenty-ninth Day: Our Saviour carries his Cross, and is nailed to it",
+        "pt-BR": "Vigésimo Nono Dia: O nosso Salvador carrega a sua cruz e é pregado nela"
       }
     },
     {
       "id": "day-30",
       "title": {
-        "en-US": "The Thirtieth Day: Our Saviour on the cross"
+        "en-US": "The Thirtieth Day: Our Saviour on the cross",
+        "pt-BR": "Trigésimo Dia: O nosso Salvador na cruz"
       }
     },
     {
       "id": "day-31",
       "title": {
-        "en-US": "The Thirty-first Day: On the Death of our Saviour"
+        "en-US": "The Thirty-first Day: On the Death of our Saviour",
+        "pt-BR": "Trigésimo Primeiro Dia: Sobre a morte do nosso Salvador"
       }
     },
     {
       "id": "rules",
       "title": {
-        "en-US": "Rules for a Christian Life"
+        "en-US": "Rules for a Christian Life",
+        "pt-BR": "Regras para a vida cristã"
       }
     },
     {
       "id": "life-of-faith",
       "title": {
-        "en-US": "The Life of Faith"
+        "en-US": "The Life of Faith",
+        "pt-BR": "A vida de fé"
       }
     }
   ]
