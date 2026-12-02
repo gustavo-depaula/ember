@@ -1391,6 +1391,7 @@ export default {
         church: 'The Church',
         season: 'The Liturgical Year',
         rosary: 'Mysteries of the Rosary',
+        devotion: 'Devotions',
         mass: 'The Mass',
         object: 'Objects and Vestments',
       },
@@ -1453,6 +1454,9 @@ export default {
       novenaBegins: 'Begins {{date}}',
       novenaAnyDays: 'Any {{count}} days in a row',
       novenaFromToday: 'Begun today, it ends {{date}}',
+      lineage: '{{name}}: pray it on {{needed}} of {{window}} days in your plan',
+      lineageSoFar: '{{done}} of {{needed}} kept toward the next card',
+      lineageAdd: 'Add it to your plan to begin',
       prayDay: 'Pray day {{day}}',
       seasonSundays: 'Go to Mass every Sunday of {{season}}',
       seasonWeekdays: 'Go to Mass on {{needed}} of the {{total}} weekdays of {{season}}',
@@ -1485,6 +1489,7 @@ export default {
         prayedDay: 'Received for a day of prayer · {{date}}',
         starter: 'A first holy card · {{date}}',
         novena: 'A novena prayed · {{date}}',
+        lineage: 'A devotion kept · {{date}}',
         other: 'Received · {{date}}',
       },
       // How it was won, written on the envelope's flap.
@@ -1494,6 +1499,7 @@ export default {
         prayedDay: 'Received for a day of prayer',
         starter: 'A first holy card',
         novena: 'Received in a novena',
+        lineage: 'Received for a devotion kept',
         other: 'Received',
       },
       openBy: {

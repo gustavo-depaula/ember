@@ -242,7 +242,10 @@ export type PracticeManifest = {
   holyCardStarters?: string[]
   // A novena: the holy card it gives once finished (its saint or feast), or the
   // cards to pick one from for a novena to several (Sts. Peter and Paul). A
-  // generic novena ("any saint") names none.
+  // generic novena ("any saint") names none. A devotion that is not a program
+  // (the Rosary, the Angelus): the cards it gives one after another, each for
+  // 20 of 30 days kept in the plan; set on its form group's primary, it counts
+  // every form.
   holyCard?: string | string[]
   alternativeTo?: AlternativeToRef
   // Its languages (`LanguageTraits`): the one it is prayed in by tradition,

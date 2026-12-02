@@ -1,14 +1,16 @@
-import type { Act, EmberSeason } from '@ember/holy-cards'
-import { format } from 'date-fns'
+import type { Act, EmberSeason, Occurrence } from '@ember/holy-cards'
+import { addDays, format } from 'date-fns'
 
 import { canonicalize, getEntry } from '@/content/contentIndex'
 import type { DayPrayer, LiturgicalAct, PracticeManifest } from '@/content/manifestTypes'
 import { getManifest } from '@/content/resolver'
-import { type EventStoreState, resolveCompletions } from '@/db/events'
+import { type EventStoreState, resolveCompletions, type SlotState } from '@/db/events'
 import type { Completion } from '@/db/schema'
 import { isBackfill, prayedIdOf } from '@/features/plan-of-life/completion'
 import { programFinishedOn, programRounds } from '@/features/plan-of-life/program'
 import { parseSchedule } from '@/features/plan-of-life/schedule'
+import { isSlotApplicableOnDate } from '@/features/plan-of-life/utils'
+import type { LiturgicalSeason } from '@/lib/liturgical'
 
 /** Whether praying `practiceId` is attending Mass or praying the Office. */
 function catalogActOf(practiceId: string): LiturgicalAct | undefined {
@@ -120,7 +122,10 @@ export function novenaActs(
  * checklist, or on a day the date scrubber went back to — counts as the others
  * do; a day a program filled in after missing it doesn't.
  */
-export function daysKept(plan: Plan, practiceId: string): Set<string> {
+export function daysKept(
+  plan: Pick<Plan, 'completions' | 'completionsByPractice'>,
+  practiceId: string,
+): Set<string> {
   return new Set(
     resolveCompletions(plan.completionsByPractice.get(practiceId), plan.completions)
       .filter((c) => !isBackfill(c))
@@ -160,4 +165,53 @@ export function roundActs(
     }
   }
   return { acts, cards }
+}
+
+/**
+ * The plan's devotions that give holy cards one after another (a lineage: the
+ * Rosary, the Angelus…), with each day their slots scheduled, kept or not. A
+ * form counts toward its group's primary, whose manifest names the cards.
+ * Days count from the first the devotion was prayed; today counts once kept.
+ * The day's calendar isn't to hand, so a holy-days-of-obligation slot
+ * schedules nothing here; the season is, and keeps a Lent-only slot to Lent.
+ */
+export function lineageOccurrences(
+  plan: Pick<Plan, 'slots' | 'completions' | 'completionsByPractice'>,
+  today: Date,
+  seasonOf: (day: Date) => LiturgicalSeason,
+  manifestOf: (practiceId: string) => PracticeManifest | undefined = getManifest,
+): { occurrences: Occurrence[]; lineages: Record<string, string[]> } {
+  const lineages: Record<string, string[]> = {}
+  const slots = new Map<string, SlotState[]>()
+  const kept = new Map<string, Set<string>>()
+  for (const slot of plan.slots.values()) {
+    if (!slot.enabled) continue
+    const manifest = manifestOf(slot.practice_id)
+    if (!manifest || manifest.program) continue
+    const owner = manifest.alternativeTo?.id ?? slot.practice_id
+    const cards = manifestOf(owner)?.holyCard
+    if (!cards) continue
+    lineages[owner] = [cards].flat()
+    slots.set(owner, [...(slots.get(owner) ?? []), slot])
+    const days = kept.get(owner) ?? new Set<string>()
+    for (const d of daysKept(plan, slot.practice_id)) days.add(d)
+    kept.set(owner, days)
+  }
+
+  const todayStr = format(today, 'yyyy-MM-dd')
+  const occurrences: Occurrence[] = []
+  for (const [owner, ownSlots] of slots) {
+    const days = kept.get(owner) ?? new Set<string>()
+    const first = [...days].sort()[0]
+    if (!first) continue
+    for (let d = new Date(`${first}T00:00:00`); ; d = addDays(d, 1)) {
+      const date = format(d, 'yyyy-MM-dd')
+      const isKept = days.has(date)
+      if (date > todayStr || (date === todayStr && !isKept)) break
+      const ctx = { season: seasonOf(d) }
+      if (isKept || ownSlots.some((s) => isSlotApplicableOnDate(s, date, ctx)))
+        occurrences.push({ practice: owner, date, kept: isKept })
+    }
+  }
+  return { occurrences, lineages }
 }

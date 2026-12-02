@@ -57,14 +57,21 @@ export type ContentShelf = { title?: string; refs: string[] }
  * Saints ranks them, then the cards of the year, the Rosary and the Mass, each
  * on the shelf of its kind.
  */
-export const albumShelves = [...holyCardShelves, 'season', 'rosary', 'mass', 'object'] as const
+export const albumShelves = [
+  ...holyCardShelves,
+  'season',
+  'rosary',
+  'devotion',
+  'mass',
+  'object',
+] as const
 export type AlbumShelf = (typeof albumShelves)[number]
 
 export function shelfOf(card: HolyCard): AlbumShelf {
   if (card.shelf) return card.shelf
   if (card.kind === 'season' || card.kind === 'rosary' || card.kind === 'mass') return card.kind
-  if (card.kind === 'object') return 'object'
-  // A feast or devotion not yet shelved: most are Our Lord's.
+  if (card.kind === 'object' || card.kind === 'devotion') return card.kind
+  // A feast not yet shelved: most are Our Lord's.
   return card.kind ? 'lord' : 'laity'
 }
 

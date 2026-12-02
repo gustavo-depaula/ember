@@ -1,4 +1,4 @@
-import type { Copy, Season, Way } from '@ember/holy-cards'
+import { type Copy, lineageProgress, type Season, type Way } from '@ember/holy-cards'
 import { addDays, differenceInCalendarDays, format, parseISO } from 'date-fns'
 import { useRouter } from 'expo-router'
 import type { TFunction } from 'i18next'
@@ -19,8 +19,9 @@ import { programRounds, traditionalStart } from '@/features/plan-of-life/program
 import { practiceHref } from '@/features/practices/practiceHref'
 import { useToday } from '@/hooks/useToday'
 import i18n, { localizeContent } from '@/lib/i18n'
+import { getLiturgicalSeason } from '@/lib/liturgical'
 import { useOfTransfers } from '@/lib/missal/useOfTransfers'
-import { dayPrayers, dayPrayersByDate, roundDaysKept } from '../acts'
+import { dayPrayers, dayPrayersByDate, lineageOccurrences, roundDaysKept } from '../acts'
 import { howWon } from '../redeem/envelopeText'
 import type { ReceiveWay } from '../useWaysToReceive'
 
@@ -67,6 +68,9 @@ export function ReceiveChapter({
       <YStack borderTopWidth={1} borderTopColor="$borderColor">
         {ways.map((way) => {
           if (way.door === 'novena') return <NovenaRow key={way.novena} novena={way.novena} />
+          if (way.door === 'lineage') {
+            return <LineageRow key={way.practice} practice={way.practice} />
+          }
           if (way.door === 'emberDays') {
             return way.practice ? (
               <RoundRow key={way.door} practice={way.practice} round={way.ember} />
@@ -158,6 +162,54 @@ function NovenaRow({ novena }: { novena: string }) {
         when={when}
         soon={!!underWay}
         progress={underWay ? { total, done: progress.completionCount } : undefined}
+        opens
+      />
+    </AnimatedPressable>
+  )
+}
+
+/**
+ * A devotion that gives its cards one after another: the days kept toward the
+ * next, when it is in the plan, or the invitation to add it; a tap opens it.
+ */
+function LineageRow({ practice }: { practice: string }) {
+  const { t } = useTranslation()
+  const transfers = useOfTransfers()
+  const router = useRouter()
+  const today = useToday()
+  const plan = useEventStore(
+    useShallow((s) => ({
+      slots: s.slots,
+      completions: s.completions,
+      completionsByPractice: s.completionsByPractice,
+    })),
+  )
+  const { occurrences, lineages } = useMemo(
+    () => lineageOccurrences(plan, today, (d) => getLiturgicalSeason(d, 'of', transfers)),
+    [plan, today, transfers],
+  )
+  const manifest = getManifest(practice)
+  if (!manifest) return null
+  const name = localizeContent(manifest.name)
+  const { kept, needed, window } = lineageProgress(occurrences, practice)
+  const inPlan = practice in lineages
+  const title = t('saints.receive.lineage', { name, needed, window })
+  return (
+    <AnimatedPressable
+      onPress={() => router.push(practiceHref(practice))}
+      accessibilityRole="link"
+      accessibilityLabel={title}
+    >
+      <Row
+        glyph="beads"
+        title={title}
+        when={
+          inPlan
+            ? t('saints.receive.lineageSoFar', { done: kept, needed })
+            : t('saints.receive.lineageAdd')
+        }
+        progress={inPlan ? { total: needed, done: kept } : undefined}
+        soon={inPlan && kept > 0}
         opens
       />
     </AnimatedPressable>

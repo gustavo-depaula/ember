@@ -44,11 +44,14 @@ export function useWaysToReceive(saint: SaintEntry): ReceiveWay[] | undefined {
     const novenas: Record<string, string[]> = {}
     const rounds: Record<string, string> = {}
     const roundPractice: Record<string, string> = {}
+    const lineages: Record<string, string[]> = {}
     for (const ref of saint.pray.flatMap((s) => s.refs)) {
       const id = bareId(ref)
       const manifest = getManifest(id)
       const cards = [manifest?.holyCard ?? []].flat()
       if (manifest?.program && cards.includes(saint.id)) novenas[id] = cards
+      // A devotion that gives its cards one after another, kept on 20 of 30 days.
+      if (manifest && !manifest.program && cards.includes(saint.id)) lineages[id] = cards
       // A program dated by a rule names the card each of its rounds gives.
       for (const [round, card] of Object.entries(manifest?.program?.holyCard ?? {})) {
         if (card !== saint.id) continue
@@ -56,7 +59,7 @@ export function useWaysToReceive(saint: SaintEntry): ReceiveWay[] | undefined {
         roundPractice[round] = id
       }
     }
-    const catalog = holyCardCatalog(holyCards.cards, holyCards.starters, novenas, rounds)
+    const catalog = holyCardCatalog(holyCards.cards, holyCards.starters, novenas, rounds, lineages)
     return waysToReceive(saint.id, {
       catalog,
       calendar: { statics, regions, transfers },

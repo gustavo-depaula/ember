@@ -20,10 +20,11 @@ import { useEventStore } from '@/db/events'
 import { getPreference, recordHolyCardCopy, setPreference } from '@/db/repositories'
 import { useCompletionRange } from '@/features/plan-of-life/completion'
 import { getToday, useToday, useViewedDay } from '@/hooks/useToday'
+import { getLiturgicalSeason } from '@/lib/liturgical'
 import { loadMissalCalendar } from '@/lib/missal/loaders'
 import { useOfRegions, useOfTransfers } from '@/lib/missal/useOfTransfers'
 
-import { liturgicalActs, novenaActs, prayedDayActs, roundActs } from './acts'
+import { lineageOccurrences, liturgicalActs, novenaActs, prayedDayActs, roundActs } from './acts'
 import { type HolyCard, useHolyCardCatalog } from './useHolyCards'
 
 const sinceKey = 'holy-cards.since'
@@ -57,6 +58,8 @@ export function holyCardCatalog(
   novenas: Record<string, string[]>,
   // The cards a program dated by a rule gives, by round: the Ember days' four, by season.
   rounds: Record<string, string> = {},
+  // A devotion → the cards it gives one after another, kept on 20 of 30 days.
+  lineages: Record<string, string[]> = {},
 ): Catalog {
   const drawn = new Set(cards.map((c) => c.id))
   const ifDrawn = (id: string) => (drawn.has(id) ? id : undefined)
@@ -81,10 +84,13 @@ export function holyCardCatalog(
     novenas: Object.fromEntries(
       Object.entries(novenas).map(([novena, cards]) => [novena, cards.filter((c) => drawn.has(c))]),
     ),
-    // Nothing in the app yet records finishing a book or a practice's lineage,
-    // so those doors stay shut.
+    // Nothing in the app yet records finishing a book, so that door stays shut.
     books: {},
-    lineages: {},
+    lineages: Object.fromEntries(
+      Object.entries(lineages)
+        .map(([practice, cards]) => [practice, cards.filter((c) => drawn.has(c))] as const)
+        .filter(([, cards]) => cards.length > 0),
+    ),
     starters: starters.filter((id) => drawn.has(id)),
   }
 }
@@ -136,6 +142,11 @@ function useHolyCardInput(): { input: EngineInput; today: string; viewed: string
   const novenas = useMemo(() => novenaActs(plan, day), [plan, today])
   // biome-ignore lint/correctness/useExhaustiveDependencies: `today` keys the day; `day` is read from the closure
   const rounds = useMemo(() => roundActs(plan, day), [plan, today])
+  // biome-ignore lint/correctness/useExhaustiveDependencies: `today` keys the day; `day` is read from the closure
+  const lineages = useMemo(
+    () => lineageOccurrences(plan, day, (d) => getLiturgicalSeason(d, 'of', transfers)),
+    [plan, today, transfers],
+  )
   const acts = useMemo(
     () => [
       ...liturgicalActs(completions),
@@ -148,16 +159,23 @@ function useHolyCardInput(): { input: EngineInput; today: string; viewed: string
   const catalog = useMemo(
     () =>
       holyCards &&
-      holyCardCatalog(holyCards.cards, holyCards.starters, novenas.cards, rounds.cards),
-    [holyCards, novenas, rounds],
+      holyCardCatalog(
+        holyCards.cards,
+        holyCards.starters,
+        novenas.cards,
+        rounds.cards,
+        lineages.lineages,
+      ),
+    [holyCards, novenas, rounds, lineages],
   )
 
   return useMemo(() => {
     if (!statics || !catalog || !since) return undefined
     const calendar = { statics, regions, transfers }
-    const input = { acts, occurrences: [], calendar, catalog, firstOpened: since }
+    const occurrences = lineages.occurrences
+    const input = { acts, occurrences, calendar, catalog, firstOpened: since }
     return { input, today, viewed }
-  }, [statics, regions, transfers, catalog, since, acts, today, viewed])
+  }, [statics, regions, transfers, catalog, since, acts, lineages, today, viewed])
 }
 
 /**

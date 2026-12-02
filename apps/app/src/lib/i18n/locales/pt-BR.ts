@@ -1395,6 +1395,7 @@ export default {
         church: 'A Igreja',
         season: 'O Ano Litúrgico',
         rosary: 'Mistérios do Rosário',
+        devotion: 'Devoções',
         mass: 'A Missa',
         object: 'Objetos e paramentos',
       },
@@ -1456,6 +1457,9 @@ export default {
       novenaDay: 'Dia {{day}} de {{total}}',
       novenaBegins: 'Começa {{date}}',
       novenaAnyDays: 'Quaisquer {{count}} dias seguidos',
+      lineage: '{{name}}: reze em {{needed}} de {{window}} dias do seu plano',
+      lineageSoFar: '{{done}} de {{needed}} guardados rumo ao próximo santinho',
+      lineageAdd: 'Acrescente-o ao seu plano para começar',
       novenaFromToday: 'Começada hoje, termina {{date}}',
       prayDay: 'Rezar o dia {{day}}',
       seasonSundays: 'Ir à Missa em todos os domingos {{season}}',
@@ -1489,6 +1493,7 @@ export default {
         prayedDay: 'Recebido por um dia de oração · {{date}}',
         starter: 'Um primeiro santinho · {{date}}',
         novena: 'Uma novena rezada · {{date}}',
+        lineage: 'Uma devoção guardada · {{date}}',
         other: 'Recebido · {{date}}',
       },
       // How it was won, written on the envelope's flap.
@@ -1498,6 +1503,7 @@ export default {
         prayedDay: 'Recebido por um dia de oração',
         starter: 'Um primeiro santinho',
         novena: 'Recebido numa novena',
+        lineage: 'Recebido por uma devoção guardada',
         other: 'Recebido',
       },
       openBy: {

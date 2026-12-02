@@ -230,27 +230,46 @@ export const lineageRule: Rule = ({ occurrences, catalog }) => {
   }
   return [...byPractice].flatMap(([practice, list]) => {
     const lineage = catalog.lineages[practice]
-    const days = list.sort((a, b) => ascending(a.date, b.date))
-    const grants: Grant[] = []
-    let from = 0
-    let kept = 0
-    for (let i = 0; i < days.length; i++) {
-      if (days[i].kept) kept++
-      const leaving = i - lineageWindow
-      if (leaving >= from && days[leaving].kept) kept--
-      if (kept < lineageKept) continue
-      const card = lineage[grants.length % lineage.length]
-      const date = days[i].date
-      grants.push({
-        ...weekGrant(`lineage:${practice}:${date}`, date, card),
-        door: 'lineage',
-        practice,
-      })
-      from = i + 1
-      kept = 0
-    }
-    return grants
+    return walkLineage(list).won.map((date, n) => ({
+      ...weekGrant(`lineage:${practice}:${date}`, date, lineage[n % lineage.length]),
+      door: 'lineage' as const,
+      practice,
+    }))
   })
+}
+
+/**
+ * A practice's scheduled days, walked oldest first: the days a card was won,
+ * and the days kept since the last of them, within the window still open.
+ */
+function walkLineage(occurrences: EngineInput['occurrences']): { won: IsoDate[]; kept: number } {
+  const days = [...occurrences].sort((a, b) => ascending(a.date, b.date))
+  const won: IsoDate[] = []
+  let from = 0
+  let kept = 0
+  for (let i = 0; i < days.length; i++) {
+    if (days[i].kept) kept++
+    const leaving = i - lineageWindow
+    if (leaving >= from && days[leaving].kept) kept--
+    if (kept < lineageKept) continue
+    won.push(days[i].date)
+    from = i + 1
+    kept = 0
+  }
+  return { won, kept }
+}
+
+/**
+ * How far a practice has come toward its lineage's next card: the scheduled
+ * days kept in the window still open, of the `needed` within `window`, and how
+ * many cards it has given. Mirrors `lineageRule`.
+ */
+export function lineageProgress(
+  occurrences: EngineInput['occurrences'],
+  practice: string,
+): { kept: number; needed: number; window: number; won: number } {
+  const { won, kept } = walkLineage(occurrences.filter((o) => o.practice === practice))
+  return { kept, needed: lineageKept, window: lineageWindow, won: won.length }
 }
 
 /** Two different starter cards, picked from the pool, with no window. */
