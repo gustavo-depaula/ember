@@ -45,6 +45,10 @@
       {
         "date": "2026-12-02",
         "note": "The row of beds redrawn with edit-region.sh: the beds merged and did not recede to one point (the owner's review)."
+      },
+      {
+        "date": "2026-12-02",
+        "note": "Regenerated with two beds only, square to the view: the row of beds stayed out of perspective after a redraw (the owner's review)."
       }
     ]
   }

@@ -45,6 +45,10 @@
       {
         "date": "2026-12-02",
         "note": "The cradle redrawn with edit-region.sh: it ran into the bed behind it, out of perspective (the owner's review)."
+      },
+      {
+        "date": "2026-12-02",
+        "note": "Regenerated with a simpler room (one bed, no cradle): the cradle stayed out of perspective after a redraw (the owner's review)."
       }
     ]
   }
