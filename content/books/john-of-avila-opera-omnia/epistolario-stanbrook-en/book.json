@@ -16,13 +16,19 @@
   },
   "composed": "1535–1569",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "john-of-avila/epistolario",
   "editions": {
     "en-US": {
       "translator": "Benedictines of Stanbrook Abbey",
       "year": 1904
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,151 +45,176 @@
     {
       "id": "l006",
       "title": {
-        "en-US": "Letter 6. To a priest, on due preparation for saying Mass"
+        "en-US": "Letter 6. To a priest, on due preparation for saying Mass",
+        "pt-BR": "Carta 6. A um sacerdote, sobre a devida preparação para celebrar a Missa"
       }
     },
     {
       "id": "l019",
       "title": {
-        "en-US": "Letter 19. To a lady who had asked what charity was"
+        "en-US": "Letter 19. To a lady who had asked what charity was",
+        "pt-BR": "Carta 19. A uma senhora que perguntara o que era a caridade"
       }
     },
     {
       "id": "l024",
       "title": {
-        "en-US": "Letter 24. To a young lady about to consecrate herself by vow to our Lord"
+        "en-US": "Letter 24. To a young lady about to consecrate herself by vow to our Lord",
+        "pt-BR": "Carta 24. A uma jovem prestes a consagrar-se por voto a nosso Senhor"
       }
     },
     {
       "id": "l030",
       "title": {
-        "en-US": "Letter 30. To a lady, on the feast of the Epiphany"
+        "en-US": "Letter 30. To a lady, on the feast of the Epiphany",
+        "pt-BR": "Carta 30. A uma senhora, na festa da Epifania"
       }
     },
     {
       "id": "l034",
       "title": {
-        "en-US": "Letter 34. To a young lady, on making ready to receive the new-born Jesus"
+        "en-US": "Letter 34. To a young lady, on making ready to receive the new-born Jesus",
+        "pt-BR": "Carta 34. A uma jovem, sobre a preparação para receber Jesus recém-nascido"
       }
     },
     {
       "id": "l035",
       "title": {
-        "en-US": "Letter 35. To a lady, on confidence in God"
+        "en-US": "Letter 35. To a lady, on confidence in God",
+        "pt-BR": "Carta 35. A uma senhora, sobre a confiança em Deus"
       }
     },
     {
       "id": "l040",
       "title": {
-        "en-US": "Letter 40. To some friends undergoing persecution"
+        "en-US": "Letter 40. To some friends undergoing persecution",
+        "pt-BR": "Carta 40. A uns amigos que sofriam perseguição"
       }
     },
     {
       "id": "l043",
       "title": {
-        "en-US": "Letter 43. To one of his disciples, teaching him how to lead a good life"
+        "en-US": "Letter 43. To one of his disciples, teaching him how to lead a good life",
+        "pt-BR": "Carta 43. A um de seus discípulos, ensinando-lhe a levar uma vida boa"
       }
     },
     {
       "id": "l051",
       "title": {
-        "en-US": "Letter 51. To a friend, on the management of a household"
+        "en-US": "Letter 51. To a friend, on the management of a household",
+        "pt-BR": "Carta 51. A um amigo, sobre o governo de uma casa"
       }
     },
     {
       "id": "l056",
       "title": {
-        "en-US": "Letter 56. To console a young lady in great affliction"
+        "en-US": "Letter 56. To console a young lady in great affliction",
+        "pt-BR": "Carta 56. Para consolar uma jovem em grande aflição"
       }
     },
     {
       "id": "l066",
       "title": {
-        "en-US": "Letter 66. To a lady, on what constitutes true holiness"
+        "en-US": "Letter 66. To a lady, on what constitutes true holiness",
+        "pt-BR": "Carta 66. A uma senhora, sobre aquilo em que consiste a verdadeira santidade"
       }
     },
     {
       "id": "l078",
       "title": {
-        "en-US": "Letter 78. To an invalid lady"
+        "en-US": "Letter 78. To an invalid lady",
+        "pt-BR": "Carta 78. A uma senhora enferma"
       }
     },
     {
       "id": "l081",
       "title": {
-        "en-US": "Letter 81. On scruples, to a lady"
+        "en-US": "Letter 81. On scruples, to a lady",
+        "pt-BR": "Carta 81. Sobre os escrúpulos, a uma senhora"
       }
     },
     {
       "id": "l082",
       "title": {
-        "en-US": "Letter 82. To a dying Jesuit, one of his disciples"
+        "en-US": "Letter 82. To a dying Jesuit, one of his disciples",
+        "pt-BR": "Carta 82. A um jesuíta moribundo, um de seus discípulos"
       }
     },
     {
       "id": "l083",
       "title": {
-        "en-US": "Letter 83. To St. Teresa of Jesus, on her account of her spiritual life"
+        "en-US": "Letter 83. To St. Teresa of Jesus, on her account of her spiritual life",
+        "pt-BR": "Carta 83. A Santa Teresa de Jesus, sobre o relato de sua vida espiritual"
       }
     },
     {
       "id": "b035",
       "title": {
-        "en-US": "Letter, Sala Balust no. 35. To a lady, on the feast of Pentecost"
+        "en-US": "Letter, Sala Balust no. 35. To a lady, on the feast of Pentecost",
+        "pt-BR": "Carta, n.º 35 de Sala Balust. A uma senhora, na festa de Pentecostes"
       }
     },
     {
       "id": "b088",
       "title": {
-        "en-US": "Letter, Sala Balust no. 88. To console a lady grieving for the absence of her son"
+        "en-US": "Letter, Sala Balust no. 88. To console a lady grieving for the absence of her son",
+        "pt-BR": "Carta, n.º 88 de Sala Balust. Para consolar uma senhora entristecida pela ausência do filho"
       }
     },
     {
       "id": "b106",
       "title": {
-        "en-US": "Letter, Sala Balust no. 106. To a widow, consoling her for the death of her husband"
+        "en-US": "Letter, Sala Balust no. 106. To a widow, consoling her for the death of her husband",
+        "pt-BR": "Carta, n.º 106 de Sala Balust. A uma viúva, consolando-a pela morte do marido"
       }
     },
     {
       "id": "b137",
       "title": {
-        "en-US": "Letter, Sala Balust no. 137. On preparation for death"
+        "en-US": "Letter, Sala Balust no. 137. On preparation for death",
+        "pt-BR": "Carta, n.º 137 de Sala Balust. Sobre a preparação para a morte"
       }
     },
     {
       "id": "b138",
       "title": {
-        "en-US": "Letter, Sala Balust no. 138. To a friend, on tepidity"
+        "en-US": "Letter, Sala Balust no. 138. To a friend, on tepidity",
+        "pt-BR": "Carta, n.º 138 de Sala Balust. A um amigo, sobre a tibieza"
       }
     },
     {
       "id": "b144",
       "title": {
-        "en-US": "Letter, Sala Balust no. 144. To a gentleman who was ill"
+        "en-US": "Letter, Sala Balust no. 144. To a gentleman who was ill",
+        "pt-BR": "Carta, n.º 144 de Sala Balust. A um cavalheiro enfermo"
       }
     },
     {
       "id": "u02",
       "title": {
-        "en-US": "Letter, number unidentified. To Don Diego de Guzmán and Dr. Loarte, on their entering the Society of Jesus"
+        "en-US": "Letter, number unidentified. To Don Diego de Guzmán and Dr. Loarte, on their entering the Society of Jesus",
+        "pt-BR": "Carta, número não identificado. A Dom Diego de Guzmán e ao Doutor Loarte, por sua entrada na Companhia de Jesus"
       }
     },
     {
       "id": "u16",
       "title": {
-        "en-US": "Letter, number unidentified. To a lady of rank, encouraging her to serve God"
+        "en-US": "Letter, number unidentified. To a lady of rank, encouraging her to serve God",
+        "pt-BR": "Carta, número não identificado. A uma senhora de alta condição, animando-a a servir a Deus"
       }
     },
     {
       "id": "u23",
       "title": {
-        "en-US": "Letter, number unidentified. To a devout person, on humility, pride and the perfect love of God"
+        "en-US": "Letter, number unidentified. To a devout person, on humility, pride and the perfect love of God",
+        "pt-BR": "Carta, número não identificado. A uma pessoa devota, sobre a humildade, a soberba e o perfeito amor de Deus"
       }
     },
     {
       "id": "u25",
       "title": {
-        "en-US": "Letter, number unidentified. To a lady, on the feasts of Pentecost and Corpus Christi"
+        "en-US": "Letter, number unidentified. To a lady, on the feasts of Pentecost and Corpus Christi",
+        "pt-BR": "Carta, número não identificado. A uma senhora, nas festas de Pentecostes e de Corpus Christi"
       }
     }
   ]
