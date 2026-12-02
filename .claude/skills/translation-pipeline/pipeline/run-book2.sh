@@ -244,6 +244,9 @@ while true; do
   elif (( codexFull == 0 )) && codexOk; then eng=codex
   elif (( codexFull == 0 )) && geminiOk; then eng=gemini
   elif [[ $mode == full ]] && codexOk; then eng=codex
+  # Later full reads go to Gemini too while it has quota, sparing Claude's week
+  # for translation (Dec 1: Gemini sat idle with half its week left).
+  elif [[ $mode == full ]] && geminiOk; then eng=gemini
   elif [[ $(<$run/review-$n.engine) == claude ]] && codexOk; then eng=codex
   else eng=claude; fi
   # A delta read waiting on Claude's quota goes to Codex instead: Codex books
