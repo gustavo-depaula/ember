@@ -1181,6 +1181,10 @@ def build_books(b: Builder, authors: dict[str, str]) -> None:
 
         chapters_by_lang: dict[str, dict[str, dict]] = {}
         chapter_paths: dict[str, dict[str, tuple[str, bool]]] = {}
+        # A language translated for Ember (the translate-book skill and the pt-BR
+        # pipeline, both by language model) keeps its translation journal beside its
+        # chapters; a published edition has none. The website keeps these out of search.
+        machine_translated: list[str] = []
         for sub in sorted(d.iterdir()):
             # Skip non-language dirs: assets, editorial scratch (`_review`, etc.),
             # and nested book roots. A leading `_` marks a non-content directory.
@@ -1191,6 +1195,8 @@ def build_books(b: Builder, authors: dict[str, str]) -> None:
                 and not (sub / "book.json").is_file()
             ):
                 lang = sub.name
+                if (sub / "translation-journal.md").is_file():
+                    machine_translated.append(lang)
                 for ff in sorted(sub.glob("*.md")):
                     chap_id = ff.stem
                     if chap_id in NON_CHAPTER_STEMS:
@@ -1222,6 +1228,7 @@ def build_books(b: Builder, authors: dict[str, str]) -> None:
             "chapters_by_lang": chapters_by_lang,
             "chapter_paths": chapter_paths,
             "images": images,
+            "machine_translated": machine_translated,
         })
 
     # Build search indexes in parallel — each book is independent. Results are
@@ -1290,6 +1297,8 @@ def build_books(b: Builder, authors: dict[str, str]) -> None:
             item_manifest["images"] = p["images"]
         if search_index_refs:
             item_manifest["searchIndex"] = search_index_refs
+        if p["machine_translated"]:
+            item_manifest["machineTranslated"] = p["machine_translated"]
 
         ih, isize = b.write_json_blob(item_manifest)
         catalog_entry = {"kind": "book", "hash": ih, "size": isize}

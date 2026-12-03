@@ -197,6 +197,8 @@ export type ChapterPage = {
   position?: { index: number; total: number }
   previous?: Crumb
   next?: Crumb
+  /** The chapter is shown in a translation made for Ember by language model. */
+  machineTranslated: boolean
 }
 
 export async function loadChapterPage(
@@ -247,6 +249,7 @@ export async function loadChapterPage(
     author: book.author ? localizeContent(book.author) : undefined,
     title: titleOf(node),
     lang,
+    machineTranslated: book.machineTranslated?.includes(lang) ?? false,
     html,
     toc: node.children?.length ? tocItems(ctx, node.children, split, path.length) : [],
     trail: [
