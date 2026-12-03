@@ -16,16 +16,18 @@ interface Props {
   todayBase?: string
   /** Whether a neighbouring day has a page. Defaults to the liturgy window. */
   has?: (date: Date) => boolean
+  /** The page's heading names the day (`DayHeading`): only the neighbours are shown here. */
+  dateInHeading?: boolean
 }
 
-const { locale, date, to, todayBase, has = inLiturgyWindow } = Astro.props
+const { locale, date, to, todayBase, has = inLiturgyWindow, dateInHeading } = Astro.props
 const previous = addDays(date, -1)
 const next = addDays(date, 1)
 ---
 
 <nav class="day-nav" data-today-base={todayBase} data-date={isoDate(date)}>
   {has(previous) ? <a href={to(previous)} rel="prev">← {shortDate(previous, locale)}</a> : <span />}
-  <time datetime={isoDate(date)}>{longDate(date, locale)}</time>
+  {dateInHeading ? <span /> : <time datetime={isoDate(date)}>{longDate(date, locale)}</time>}
   {has(next) ? <a href={to(next)} rel="next">{shortDate(next, locale)} →</a> : <span />}
 </nav>
 

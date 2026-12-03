@@ -1,6 +1,7 @@
 ---
 import Celebrations from '~/components/Celebrations.astro'
 import DayNav from '~/components/DayNav.astro'
+import DayHeading from '~/components/DayHeading.astro'
 import SaintCard from '~/components/SaintCard.astro'
 import Base from '~/layouts/Base.astro'
 import { bibleRefFor } from '~/lib/citations'
@@ -66,8 +67,8 @@ const details = of.obligations.details.map((d) => (d as Record<string, string | 
       <p class="t-kicker" style="padding-top:28px">
         <a href={href.calendarMonth(locale, date.getFullYear(), date.getMonth() + 1)}>{monthName(date.getFullYear(), date.getMonth() + 1, locale)}</a>
       </p>
-      <h1 style="padding-top:6px">{principal?.title ?? of.dayName}</h1>
-      <DayNav locale={locale} date={date} to={(d) => href.calendarDay(locale, d)} has={hasDay} />
+      <DayHeading locale={locale} date={date} style="padding-top:6px">{principal?.title ?? of.dayName}</DayHeading>
+      <DayNav locale={locale} date={date} to={(d) => href.calendarDay(locale, d)} has={hasDay} dateInHeading />
     </header>
 
     <div class="stack-xl body">
