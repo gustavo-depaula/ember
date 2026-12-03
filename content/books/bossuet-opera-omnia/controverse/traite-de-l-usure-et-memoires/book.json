@@ -18,13 +18,19 @@
   },
   "composed": "1700",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/traite-de-l-usure-et-memoires",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1866
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,13 +47,15 @@
     {
       "id": "traite-de-l-usure",
       "title": {
-        "fr-FR": "Traité de l’usure"
+        "fr-FR": "Traité de l’usure",
+        "pt-BR": "Tratado da usura"
       }
     },
     {
       "id": "memoires-sur-l-impression",
       "title": {
-        "fr-FR": "Mémoires au sujet de l’impression des ouvrages de doctrine"
+        "fr-FR": "Mémoires au sujet de l’impression des ouvrages de doctrine",
+        "pt-BR": "Memórias sobre a impressão das obras de doutrina"
       }
     }
   ]
