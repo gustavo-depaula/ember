@@ -1,0 +1,9 @@
+# Capítulo X. Da soberba da vida, que é a terceira espécie de concupiscência reprovada por São João.
+
+Embora a curiosidade e a ostentação de que acabamos de falar pareçam ser ramos da soberba, pertencem antes à vaidade. A vaidade é algo mais exterior e superficial: tudo nela se reduz à ostentação, que referimos à concupiscência dos olhos. A curiosidade não tem outro fim senão fazer admirar um vão saber e, por aí, distinguir-se dos outros homens. A ostentação das riquezas vem ainda da mesma fonte e não busca senão dar-se uma vã distinção. A soberba é uma depravação mais profunda: por ela o homem, entregue a si mesmo, olha-se a si mesmo como seu Deus, pelo excesso do seu amor-próprio. “Ser soberbo, diz Santo Agostinho, é, deixando o bem e o princípio comum ao qual todos devíamos estar unidos, que não é outro senão Deus, fazer-se a si mesmo o seu bem e o seu princípio ou o seu autor[^2]”, isto é, fazer-se o seu Deus: *Relicto communi, cui omnes debent hærere, principio, sibi ipsi fieri atque esse principium*.
+
+[^2]: *Nota do tradutor:* Santo Agostinho, *A Cidade de Deus*, XIV, 13. A transcrição perdeu a nota que a edição Lachat dá a esta citação.
+
+Foi este vício que se insinuou no fundo das nossas entranhas à palavra da serpente, que nos dizia na pessoa de Eva: “Sereis como deuses[^1]”; e engolimos este veneno mortal quando sucumbimos a essa tentação. Ele penetrou até a medula dos nossos ossos, e toda a nossa alma está infectada por ele. Eis em geral o que é esta terceira concupiscência, que São João chama “a soberba”; e acrescenta: “a soberba da vida”, porque toda a vida está corrompida por ela; é como o vício radical de onde pululam todos os outros vícios: mostra-se em todas as nossas ações. Mas o que há de mais mortal é que ela é o mais secreto, assim como o mais perigoso, alimento do nosso coração.
+
+[^1]: Gênesis 3:5.

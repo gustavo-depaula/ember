@@ -1,0 +1,33 @@
+# Capítulo VII. De onde vem em nós a carne de pecado, isto é, a concupiscência da carne.
+
+Quando São Paulo falou da nossa carne como de uma carne de pecado, parece ter querido explicar esta palavra do Salvador: “Tudo o que nasceu da carne é carne, e tudo o que nasceu do espírito é espírito: não te admires, pois, se te digo que deveis nascer de novo[^1].”
+
+Esta palavra nos reconduz à instituição primitiva da nossa natureza: “Deus fez o homem reto”, diz o Sábio[^2]; e essa retidão consistia em que, estando o espírito perfeitamente submetido a Deus, o corpo também estava perfeitamente submetido ao espírito. Assim, tudo estava em ordem; e é a essa ordem que chamamos a justiça e a retidão original. Como não havia pecado, não havia pena; pela mesma razão não havia morte, pois a morte foi estabelecida como pena do pecado; havia menos ainda vergonha: Deus nada tinha posto senão de bom, de decoroso, de honesto no nosso corpo, assim como na nossa alma: a obra de Deus subsistia por inteiro: “Estavam nus um e outro, diz a Escritura, e não se envergonhavam[^3].”
+
+Mas, logo que desobedeceram a Deus, escondem-se: “Ouvi a vossa voz, diz Adão, e escondi-me” no bosque, “porque estava nu.” E Deus lhe diz: “Quem te fez saber que estavas nu, senão que comeste do fruto que eu te tinha proibido[^4]?” O corpo deixou de ser submisso assim que o espírito foi desobediente: o homem já não foi senhor dos seus movimentos, e a revolta dos sentidos fez o homem conhecer a sua nudez: “os seus olhos se abriram: cobriram-se e fizeram para si como que um cinto de folhas de figueira[^5].” A Escritura não desdenha assinalar tanto a forma como a matéria desta nova veste, para nos fazer ver que não se vestiram dela para se proteger do frio ou do calor, nem da inclemência do ar: houve para isso outra causa mais secreta, que a Escritura envolve nestas palavras para poupar os ouvidos e o pudor do gênero humano, e nos fazer entender, sem o dizer, onde a rebelião mais se fazia sentir. Este resguardo da Escritura nos descobre tanto mais a nossa vergonha quanto ela parece não ousar descobri-la, por receio de nos causar demasiada confusão. Desde então, as paixões da carne, por um justo castigo de Deus, tornaram-se vitoriosas e tirânicas: o homem foi mergulhado no prazer dos sentidos: “E, em vez de ser espiritual mesmo na carne, como devia ser, diz Santo Agostinho, pela sua imortalidade e pela perfeita submissão do corpo ao espírito, tornou-se carnal mesmo no espírito”: *Qui futurus erat etiam carne spiritalis, factus est etiam mente carnalis*[^6]. Caiu-se de um excesso em outro: o homem inteiro foi entregue ao mal: “Deus viu que a malícia dos homens era grande sobre a terra, e que todo o pensamento do coração humano a todo momento se voltava para o mal[^7].”
+
+Mas em que se mostrava mais este desregramento? Vamos à fonte, e encontraremos que a ocasião de uma expressão tão forte da Escritura, e a causa de toda esta desordem, está claramente assinalada nestas palavras que a precedem: “Os filhos de Deus viram que as filhas dos homens eram belas, e uniram-se a elas[^8]” (por uma nova transgressão do mandamento de Deus, que os quisera manter separados, por receio de que as filhas dos homens arrastassem os seus filhos à corrupção). Toda a desordem veio da carne e do império dos sentidos, que sempre prevaleciam sobre a razão. Esta desordem começou nos nossos primeiros pais: dela nascemos, e este ardor desmedido tornou-se o princípio do nosso nascimento e da nossa corrupção ao mesmo tempo. Por ele estamos unidos a Adão rebelde, a Adão pecador: somos manchados naquele em quem estávamos todos como na fonte do nosso ser. As nossas paixões insensatas não se declaram de uma vez; mas o germe que as produz todas está em nós desde a nossa origem. A nossa vida começa pelos sentidos: que somos nós na infância, por assim dizer, senão corpo e carne?
+
+Mas vamos ainda mais longe: encontrar-nos-emos, de certo modo, ainda mais corpo e carne no seio de nossas mães; e desde o momento da nossa concepção, quando, sem nenhum exercício da vista nem do ouvido, que são, de todos os sentidos, os que mais podem despertar um pouco a nossa razão, estávamos sem raciocínio, sem inteligência, pura massa de carne, sem nenhum conhecimento de nós mesmos, nem nenhum pensamento senão os que estão tão unidos ao movimento do sangue que mal os podemos ainda distinguir dele. É, pois, isto que leva o Salvador a dizer que somos todos carne, enquanto nascemos pela carne[^9]: a razão está oprimida e como extinta naqueles que nos geram; não temos o menor uso da razão no começo e durante os primeiros anos do nosso ser; logo que ela começa a despontar, todos os vícios se declaram pouco a pouco; quando o seu exercício começa a tornar-se mais perfeito, os grandes desregramentos da sensualidade começam ao mesmo tempo a declarar-se. É, pois, isto que se chama a carne de pecado.
+
+Entregues ao corpo e todos corpo desde a nossa concepção, essa primeira impressão faz que permaneçamos sempre escravos dele. Que esforço não é preciso fazer para conseguirmos distinguir a nossa alma do nosso corpo? Quantos há entre nós que nunca chegam a conhecer ou a sentir essa distinção? E mesmo aqueles que saem um pouco dessa massa de carne e dela separam a sua alma, não voltariam a mergulhar nela sempre, como que naturalmente, se não fizessem esforços contínuos para impedir a sua imaginação de dominar; e não só de dominar, mas ainda de fazer tudo, e até de ser tudo em nós? Somos, pois, inteiramente corpo, e nunca seríamos outra coisa se, pela graça de Jesus Cristo, não renascêssemos do espírito.
+
+Vejamos um pouco o que é a natureza humana nesse resto imenso de povos selvagens que só têm espírito para o seu corpo, e nos quais, por assim dizer, o que há de mais puro é respirar. E os povos mais civilizados e mais polidos saem por isso da carne e do sangue? Como sairiam, se há tão poucos cristãos que saem? De que conversa, de que se ocupa a nossa juventude, nessa idade em que se tem o pudor por opróbrio? Que lamentam os velhos, quando deploram os anos que se foram; e que é que desejam continuamente fazer voltar, se pudessem, com a juventude, senão os prazeres dos sentidos? Que somos nós, pois, senão carne e sangue? E quanto devemos odiar o mundo e tudo o que está no mundo, segundo o preceito de São João, já que é tão verdadeiro o que diz este apóstolo: “Que tudo o que está no mundo é a concupiscência da carne!”
+
+[^1]: João 3:6-7.
+
+[^2]: Eclesiastes 7:30.
+
+[^3]: Gênesis 2:25.
+
+[^4]: Gênesis 3:10-11.
+
+[^5]: *Ibid.*, 7.
+
+[^6]: *A Cidade de Deus*, liv. XIV, cap. XV, n. 1, t. VII, col. 366.
+
+[^7]: Gênesis 6:5.
+
+[^8]: *Ibid.*, 2.
+
+[^9]: João 3:6.
