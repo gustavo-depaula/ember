@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "The Oecumenical Council and the Infallibility of the Roman Pontiff (1869): a pastoral letter to the clergy of Westminster on the effect of the coming Vatican Council, the opportuneness of defining papal infallibility, the tradition of that doctrine from Chalcedon through the Gallican period, and two certain effects of the Council, with a postscript on Mgr Maret.",
-    "pt-BR": "O Concílio Ecumênico e a Infalibilidade do Romano Pontífice (1869): carta pastoral ao clero de Westminster sobre o efeito do Concílio Vaticano que se aproximava, a oportunidade de definir a infalibilidade papal, a tradição dessa doutrina de Calcedónia ao período galicano e dois efeitos certos do Concílio, com um post-scriptum sobre Mons. Maret."
+    "pt-BR": "O Concílio Ecumênico e a Infalibilidade do Romano Pontífice (1869): carta pastoral ao clero de Westminster sobre o efeito do Concílio Vaticano que se aproximava, a oportunidade de definir a infalibilidade papal, a tradição dessa doutrina de Calcedônia ao período galicano e dois efeitos certos do Concílio, com um post-scriptum sobre Mons. Maret."
   },
   "composed": 1869,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "manning/oecumenical-council-infallibility",
   "editions": {
     "en-US": {
       "editor": "Henry Edward Manning (London: Longmans, Green and Co., 1869)",
       "year": 1869
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,31 +44,36 @@
     {
       "id": "chapter-1",
       "title": {
-        "en-US": "Chapter I"
+        "en-US": "Chapter I",
+        "pt-BR": "Capítulo I"
       }
     },
     {
       "id": "chapter-2",
       "title": {
-        "en-US": "Chapter II"
+        "en-US": "Chapter II",
+        "pt-BR": "Capítulo II"
       }
     },
     {
       "id": "chapter-3",
       "title": {
-        "en-US": "Chapter III"
+        "en-US": "Chapter III",
+        "pt-BR": "Capítulo III"
       }
     },
     {
       "id": "chapter-4",
       "title": {
-        "en-US": "Chapter IV"
+        "en-US": "Chapter IV",
+        "pt-BR": "Capítulo IV"
       }
     },
     {
       "id": "postscript",
       "title": {
-        "en-US": "Postscript. Mgr Maret on the General Council"
+        "en-US": "Postscript. Mgr Maret on the General Council",
+        "pt-BR": "Post-scriptum. Mons. Maret sobre o Concílio Geral"
       }
     }
   ]
