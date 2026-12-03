@@ -21,7 +21,11 @@ active() {
     e=codex; [[ -f $d/engine ]] && e=$(<$d/engine)
     # A book waiting on Claude's quota (its review reads) spends no Codex: it
     # does not hold a slot, or Claude's weekly cap idles the Codex pool (Nov 19).
-    [[ $e == $engine && ! -f $d/DONE ]] && ! tail -1 $d/status 2> /dev/null | grep -q 'quota: session' && (( n++ ))
+    # In the Codex pool that includes a review queued for one of Claude's slots,
+    # which logs no quota line (Dec 3: 125 such books held the pool at 15 calls).
+    local wait='quota: session'
+    [[ $engine == codex ]] && wait='quota: session|start \((full|delta), claude\)$'
+    [[ $e == $engine && ! -f $d/DONE ]] && ! tail -1 $d/status 2> /dev/null | grep -qE "$wait" && (( n++ ))
   done
   print $n
 }
