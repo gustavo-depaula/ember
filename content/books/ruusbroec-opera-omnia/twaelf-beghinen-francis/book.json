@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "The first part (sixteen chapters) of Ruusbroec's last work, translated from the Flemish text of 1863 by John Francis (1913) with his preface, summary and notes. The chapter division is Surius', not David's, so this is its own edition of the work.",
-    "pt-BR": "A primeira parte da última obra de Ruusbroec, traduzida do texto flamengo de 1863 por John Francis (1913), com prefácio, resumo e notas."
+    "pt-BR": "A primeira parte (dezesseis capítulos) da última obra de Ruusbroec, traduzida do texto flamengo de 1863 por John Francis (1913), com prefácio, resumo e notas. A divisão em capítulos é a de Surius, não a de David, de modo que esta é uma edição própria da obra."
   },
   "composed": "c. 1370-1381",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "ruusbroec/twaelf-beghinen",
   "editions": {
     "en-US": {
       "translator": "John Francis",
       "year": 1913
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,133 +44,155 @@
     {
       "id": "introduction",
       "title": {
-        "en-US": "Preface, Introduction and Summary"
+        "en-US": "Preface, Introduction and Summary",
+        "pt-BR": "Prefácio, Introdução e Resumo"
       }
     },
     {
       "id": "c01",
       "title": {
-        "en-US": "Chapter I: Showeth twelve different notions of the Loue of Jesus, on the part of the Twelve Beguines"
+        "en-US": "Chapter I: Showeth twelve different notions of the Loue of Jesus, on the part of the Twelve Beguines",
+        "pt-BR": "Capítulo I: Mostra doze diferentes concepções do Amor de Jesus, da parte das Doze Beguinas"
       }
     },
     {
       "id": "c02",
       "title": {
-        "en-US": "Chapter II: Showeth the manner of the True Lovers of God"
+        "en-US": "Chapter II: Showeth the manner of the True Lovers of God",
+        "pt-BR": "Capítulo II: Mostra a maneira dos verdadeiros Amantes de Deus"
       }
     },
     {
       "id": "c03",
       "title": {
-        "en-US": "Chapter III: Showeth the preparation required of him who wil/eth to receive the Holy Sacrament"
+        "en-US": "Chapter III: Showeth the preparation required of him who wil/eth to receive the Holy Sacrament",
+        "pt-BR": "Capítulo III: Mostra a preparação exigida de quem deseja receber o Santo Sacramento"
       }
     },
     {
       "id": "c04",
       "title": {
-        "en-US": "Chapter IV: Showeth God's answer to the Soul that is hungry for His Sacrament"
+        "en-US": "Chapter IV: Showeth God's answer to the Soul that is hungry for His Sacrament",
+        "pt-BR": "Capítulo IV: Mostra a resposta de Deus à Alma faminta do Seu Sacramento"
       }
     },
     {
       "id": "c05",
       "title": {
-        "en-US": "Chapter V: Showeth in what manner the Soul maketh answer to her God"
+        "en-US": "Chapter V: Showeth in what manner the Soul maketh answer to her God",
+        "pt-BR": "Capítulo V: Mostra de que maneira a Alma responde ao seu Deus"
       }
     },
     {
       "id": "c06",
       "title": {
-        "en-US": "Chapter VI: Showeth a diuersity of hindrances from true Contemplation"
+        "en-US": "Chapter VI: Showeth a diuersity of hindrances from true Contemplation",
+        "pt-BR": "Capítulo VI: Mostra diversos impedimentos à verdadeira Contemplação"
       }
     },
     {
       "id": "c07",
       "title": {
-        "en-US": "Chapter VII: Showeth the means of coming unto the Same"
+        "en-US": "Chapter VII: Showeth the means of coming unto the Same",
+        "pt-BR": "Capítulo VII: Mostra os meios de chegar a ela"
       }
     },
     {
       "id": "c08",
       "title": {
-        "en-US": "Chapter VIII: Showeth the Nature of true Contemplation"
+        "en-US": "Chapter VIII: Showeth the Nature of true Contemplation",
+        "pt-BR": "Capítulo VIII: Mostra a natureza da verdadeira Contemplação"
       }
     },
     {
       "id": "c09-p1",
       "title": {
-        "en-US": "Chapter IX, Part 1: Showeth how one cometh to see the Light and to hear the Truth of God That speaketh to the Soul"
+        "en-US": "Chapter IX, Part 1: Showeth how one cometh to see the Light and to hear the Truth of God That speaketh to the Soul",
+        "pt-BR": "Capítulo IX, Parte 1: Mostra como se chega a ver a Luz e a ouvir a Verdade de Deus que fala à Alma"
       }
     },
     {
       "id": "c09-p2",
       "title": {
-        "en-US": "Chapter IX, Part 2: Showeth in what manner one cometh, thereafter, to hear the Voice of Our Lord Jesus Christ"
+        "en-US": "Chapter IX, Part 2: Showeth in what manner one cometh, thereafter, to hear the Voice of Our Lord Jesus Christ",
+        "pt-BR": "Capítulo IX, Parte 2: Mostra de que maneira se chega, depois, a ouvir a Voz de Nosso Senhor Jesus Cristo"
       }
     },
     {
       "id": "c10-p1",
       "title": {
-        "en-US": "Chapter X, Part 1: Showeth the answer of the louing Soul unto her Lord"
+        "en-US": "Chapter X, Part 1: Showeth the answer of the louing Soul unto her Lord",
+        "pt-BR": "Capítulo X, Parte 1: Mostra a resposta da Alma amorosa ao seu Senhor"
       }
     },
     {
       "id": "c10-p2",
       "title": {
-        "en-US": "Chapter X, Part 2: Showeth forth the First Mode of true Contemplation"
+        "en-US": "Chapter X, Part 2: Showeth forth the First Mode of true Contemplation",
+        "pt-BR": "Capítulo X, Parte 2: Expõe o Primeiro Modo da verdadeira Contemplação"
       }
     },
     {
       "id": "c11",
       "title": {
-        "en-US": "Chapter XI: Showeth forth the Second Mode of true Contemplation"
+        "en-US": "Chapter XI: Showeth forth the Second Mode of true Contemplation",
+        "pt-BR": "Capítulo XI: Expõe o Segundo Modo da verdadeira Contemplação"
       }
     },
     {
       "id": "c12",
       "title": {
-        "en-US": "Chapter XII: Showeth forth the Third Mode of true Contemplation"
+        "en-US": "Chapter XII: Showeth forth the Third Mode of true Contemplation",
+        "pt-BR": "Capítulo XII: Expõe o Terceiro Modo da verdadeira Contemplação"
       }
     },
     {
       "id": "c13",
       "title": {
-        "en-US": "Chapter XIII: Showeth forth the Fourth Mode of true Contemplation"
+        "en-US": "Chapter XIII: Showeth forth the Fourth Mode of true Contemplation",
+        "pt-BR": "Capítulo XIII: Expõe o Quarto Modo da verdadeira Contemplação"
       }
     },
     {
       "id": "c14-p1",
       "title": {
-        "en-US": "Chapter XIV, Part 1: Telleth of the Four Modes of Loving, and showeth forth the -first Three Modes thereof"
+        "en-US": "Chapter XIV, Part 1: Telleth of the Four Modes of Loving, and showeth forth the -first Three Modes thereof",
+        "pt-BR": "Capítulo XIV, Parte 1: Fala dos Quatro Modos de Amar e expõe os três primeiros"
       }
     },
     {
       "id": "c14-p2",
       "title": {
-        "en-US": "Chapter XIV, Part 2: Showeth forth the Fourth Mode of Loving"
+        "en-US": "Chapter XIV, Part 2: Showeth forth the Fourth Mode of Loving",
+        "pt-BR": "Capítulo XIV, Parte 2: Expõe o Quarto Modo de Amar"
       }
     },
     {
       "id": "c15",
       "title": {
-        "en-US": "Chapter XV: Showeth forth the operation of the Spirit of God within us"
+        "en-US": "Chapter XV: Showeth forth the operation of the Spirit of God within us",
+        "pt-BR": "Capítulo XV: Expõe a operação do Espírito de Deus em nós"
       }
     },
     {
       "id": "c16-p1",
       "title": {
-        "en-US": "Chapter XVI, Part 1: Further telleth of the six Points wherein is the highest communion between God and man, and showeth forth the first four Points"
+        "en-US": "Chapter XVI, Part 1: Further telleth of the six Points wherein is the highest communion between God and man, and showeth forth the first four Points",
+        "pt-BR": "Capítulo XVI, Parte 1: Fala ainda dos seis Pontos em que está a mais alta comunhão entre Deus e o homem, e expõe os quatro primeiros Pontos"
       }
     },
     {
       "id": "c16-p2",
       "title": {
-        "en-US": "Chapter XVI, Part 2: Showeth forth the fifth and sixth Points"
+        "en-US": "Chapter XVI, Part 2: Showeth forth the fifth and sixth Points",
+        "pt-BR": "Capítulo XVI, Parte 2: Expõe o quinto e o sexto Pontos"
       }
     },
     {
       "id": "notes",
       "title": {
-        "en-US": "Notes"
+        "en-US": "Notes",
+        "pt-BR": "Notas"
       }
     }
   ]
