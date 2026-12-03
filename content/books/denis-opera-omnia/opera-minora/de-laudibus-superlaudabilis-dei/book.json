@@ -24,7 +24,8 @@
     }
   ],
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "toc": [
     {
@@ -32,7 +33,7 @@
       "title": {
         "la": "Laus Dei ut bonus",
         "en-US": "Laus Dei ut bonus",
-        "pt-BR": "Laus Dei ut bonus"
+        "pt-BR": "Louvor de Deus como bom"
       }
     },
     {
@@ -40,7 +41,7 @@
       "title": {
         "la": "Laus Dei ut ens",
         "en-US": "Laus Dei ut ens",
-        "pt-BR": "Laus Dei ut ens"
+        "pt-BR": "Louvor de Deus como ente"
       }
     },
     {
@@ -48,7 +49,7 @@
       "title": {
         "la": "Laus Dei ut vivens",
         "en-US": "Laus Dei ut vivens",
-        "pt-BR": "Laus Dei ut vivens"
+        "pt-BR": "Louvor de Deus como vivente"
       }
     },
     {
@@ -56,7 +57,7 @@
       "title": {
         "la": "Laus Dei ut sapiens",
         "en-US": "Laus Dei ut sapiens",
-        "pt-BR": "Laus Dei ut sapiens"
+        "pt-BR": "Louvor de Deus como sábio"
       }
     },
     {
@@ -64,7 +65,7 @@
       "title": {
         "la": "Laus Dei ut omnipotens",
         "en-US": "Laus Dei ut omnipotens",
-        "pt-BR": "Laus Dei ut omnipotens"
+        "pt-BR": "Louvor de Deus como onipotente"
       }
     },
     {
@@ -72,7 +73,7 @@
       "title": {
         "la": "Laus Dei ut pulcher",
         "en-US": "Laus Dei ut pulcher",
-        "pt-BR": "Laus Dei ut pulcher"
+        "pt-BR": "Louvor de Deus como belo"
       }
     },
     {
@@ -80,7 +81,7 @@
       "title": {
         "la": "Laus Dei ut felix",
         "en-US": "Laus Dei ut felix",
-        "pt-BR": "Laus Dei ut felix"
+        "pt-BR": "Louvor de Deus como feliz"
       }
     },
     {
@@ -88,7 +89,7 @@
       "title": {
         "la": "Laus Dei ut sanctus",
         "en-US": "Laus Dei ut sanctus",
-        "pt-BR": "Laus Dei ut sanctus"
+        "pt-BR": "Louvor de Deus como santo"
       }
     },
     {
@@ -96,7 +97,7 @@
       "title": {
         "la": "Laus Dei ut amans",
         "en-US": "Laus Dei ut amans",
-        "pt-BR": "Laus Dei ut amans"
+        "pt-BR": "Louvor de Deus como amante"
       }
     },
     {
@@ -104,7 +105,7 @@
       "title": {
         "la": "Laus Dei ut æternus",
         "en-US": "Laus Dei ut æternus",
-        "pt-BR": "Laus Dei ut æternus"
+        "pt-BR": "Louvor de Deus como eterno"
       }
     },
     {
@@ -112,7 +113,7 @@
       "title": {
         "la": "Laus Dei ut dulcis",
         "en-US": "Laus Dei ut dulcis",
-        "pt-BR": "Laus Dei ut dulcis"
+        "pt-BR": "Louvor de Deus como doce"
       }
     },
     {
@@ -120,7 +121,7 @@
       "title": {
         "la": "Laus Dei patris",
         "en-US": "Laus Dei patris",
-        "pt-BR": "Laus Dei patris"
+        "pt-BR": "Louvor de Deus Pai"
       }
     },
     {
@@ -128,7 +129,7 @@
       "title": {
         "la": "Laus filii Dei",
         "en-US": "Laus filii Dei",
-        "pt-BR": "Laus filii Dei"
+        "pt-BR": "Louvor do Filho de Deus"
       }
     },
     {
@@ -136,7 +137,7 @@
       "title": {
         "la": "Laus Spiritus Sancti",
         "en-US": "Laus Spiritus Sancti",
-        "pt-BR": "Laus Spiritus Sancti"
+        "pt-BR": "Louvor do Espírito Santo"
       }
     },
     {
@@ -144,7 +145,7 @@
       "title": {
         "la": "Laus verbi incarnati",
         "en-US": "Laus verbi incarnati",
-        "pt-BR": "Laus verbi incarnati"
+        "pt-BR": "Louvor do Verbo encarnado"
       }
     },
     {
@@ -152,7 +153,7 @@
       "title": {
         "la": "Laus Dei de perfectione humanitatis",
         "en-US": "Laus Dei de perfectione humanitatis",
-        "pt-BR": "Laus Dei de perfectione humanitatis"
+        "pt-BR": "Louvor de Deus pela perfeição da humanidade"
       }
     },
     {
@@ -160,7 +161,7 @@
       "title": {
         "la": "Laus Dei de sapientia Christi",
         "en-US": "Laus Dei de sapientia Christi",
-        "pt-BR": "Laus Dei de sapientia Christi"
+        "pt-BR": "Louvor de Deus pela sabedoria de Cristo"
       }
     },
     {
@@ -168,7 +169,7 @@
       "title": {
         "la": "Laus Dei ex evangelio, de Christi",
         "en-US": "Laus Dei ex evangelio, de Christi",
-        "pt-BR": "Laus Dei ex evangelio, de Christi"
+        "pt-BR": "Louvor de Deus tirado do Evangelho, sobre Cristo"
       }
     },
     {
@@ -176,7 +177,7 @@
       "title": {
         "la": "Laus Dei ex evangelio, de Christi",
         "en-US": "Laus Dei ex evangelio, de Christi",
-        "pt-BR": "Laus Dei ex evangelio, de Christi"
+        "pt-BR": "Louvor de Deus tirado do Evangelho, sobre Cristo"
       }
     },
     {
@@ -184,7 +185,7 @@
       "title": {
         "la": "Laus Dei ex evangelio, de diversis",
         "en-US": "Laus Dei ex evangelio, de diversis",
-        "pt-BR": "Laus Dei ex evangelio, de diversis"
+        "pt-BR": "Louvor de Deus tirado do Evangelho, sobre diversos milagres de Cristo"
       }
     },
     {
@@ -192,7 +193,7 @@
       "title": {
         "la": "Laus Dei ex evangelio, de sermone",
         "en-US": "Laus Dei ex evangelio, de sermone",
-        "pt-BR": "Laus Dei ex evangelio, de sermone"
+        "pt-BR": "Louvor de Deus tirado do Evangelho, sobre o sermão"
       }
     },
     {
@@ -200,7 +201,7 @@
       "title": {
         "la": "Laus Dei ex evangelio, de Christi divinitate",
         "en-US": "Laus Dei ex evangelio, de Christi divinitate",
-        "pt-BR": "Laus Dei ex evangelio, de Christi divinitate"
+        "pt-BR": "Louvor de Deus tirado do Evangelho, sobre a divindade de Cristo"
       }
     },
     {
@@ -208,7 +209,7 @@
       "title": {
         "la": "Laus Dei ex evangelio, de dictis factisque Christi",
         "en-US": "Laus Dei ex evangelio, de dictis factisque Christi",
-        "pt-BR": "Laus Dei ex evangelio, de dictis factisque Christi"
+        "pt-BR": "Louvor de Deus tirado do Evangelho, sobre os ditos e feitos de Cristo"
       }
     },
     {
@@ -216,7 +217,7 @@
       "title": {
         "la": "Laus Dei ex evangelio, de alta Christi doctrina",
         "en-US": "Laus Dei ex evangelio, de alta Christi doctrina",
-        "pt-BR": "Laus Dei ex evangelio, de alta Christi doctrina"
+        "pt-BR": "Louvor de Deus tirado do Evangelho, sobre a alta doutrina de Cristo"
       }
     },
     {
@@ -224,7 +225,7 @@
       "title": {
         "la": "Laus Dei ex evangelio, de variis Christi documentis",
         "en-US": "Laus Dei ex evangelio, de variis Christi documentis",
-        "pt-BR": "Laus Dei ex evangelio, de variis Christi documentis"
+        "pt-BR": "Louvor de Deus tirado do Evangelho, sobre vários ensinamentos de Cristo"
       }
     },
     {
@@ -232,7 +233,7 @@
       "title": {
         "la": "Laus Dei ex evangelio, de futuro judicio",
         "en-US": "Laus Dei ex evangelio, de futuro judicio",
-        "pt-BR": "Laus Dei ex evangelio, de futuro judicio"
+        "pt-BR": "Louvor de Deus tirado do Evangelho, sobre o juízo futuro"
       }
     },
     {
@@ -240,7 +241,7 @@
       "title": {
         "la": "Laus Dei ex evangelio, de cœna Domini",
         "en-US": "Laus Dei ex evangelio, de cœna Domini",
-        "pt-BR": "Laus Dei ex evangelio, de cœna Domini"
+        "pt-BR": "Louvor de Deus tirado do Evangelho, sobre a ceia do Senhor"
       }
     },
     {
@@ -248,7 +249,7 @@
       "title": {
         "la": "Laus Dei ex evangelio, de sermone",
         "en-US": "Laus Dei ex evangelio, de sermone",
-        "pt-BR": "Laus Dei ex evangelio, de sermone"
+        "pt-BR": "Louvor de Deus tirado do Evangelho, sobre o sermão"
       }
     },
     {
@@ -256,7 +257,7 @@
       "title": {
         "la": "Laus Dei ex evangelio, de eodem",
         "en-US": "Laus Dei ex evangelio, de eodem",
-        "pt-BR": "Laus Dei ex evangelio, de eodem"
+        "pt-BR": "Louvor de Deus tirado do Evangelho, sobre o mesmo"
       }
     },
     {
@@ -264,7 +265,7 @@
       "title": {
         "la": "Laus Dei ex evangelio, de passione",
         "en-US": "Laus Dei ex evangelio, de passione",
-        "pt-BR": "Laus Dei ex evangelio, de passione"
+        "pt-BR": "Louvor de Deus tirado do Evangelho, sobre a paixão"
       }
     },
     {
@@ -272,7 +273,7 @@
       "title": {
         "la": "Laus Dei ex evangelio, de Christi resurrectione",
         "en-US": "Laus Dei ex evangelio, de Christi resurrectione",
-        "pt-BR": "Laus Dei ex evangelio, de Christi resurrectione"
+        "pt-BR": "Louvor de Deus tirado do Evangelho, sobre a ressurreição de Cristo"
       }
     },
     {
@@ -280,7 +281,7 @@
       "title": {
         "la": "Laus Dei ex epistola pauli ad romanos",
         "en-US": "Laus Dei ex epistola pauli ad romanos",
-        "pt-BR": "Laus Dei ex epistola pauli ad romanos"
+        "pt-BR": "Louvor de Deus tirado da epístola de Paulo aos Romanos"
       }
     },
     {
@@ -288,7 +289,7 @@
       "title": {
         "la": "Laus Dei ex epistola secunda pauli",
         "en-US": "Laus Dei ex epistola secunda pauli",
-        "pt-BR": "Laus Dei ex epistola secunda pauli"
+        "pt-BR": "Louvor de Deus tirado da segunda epístola de Paulo"
       }
     },
     {
@@ -296,7 +297,7 @@
       "title": {
         "la": "Laus Dei ex epistola pauli apostoli",
         "en-US": "Laus Dei ex epistola pauli apostoli",
-        "pt-BR": "Laus Dei ex epistola pauli apostoli"
+        "pt-BR": "Louvor de Deus tirado da epístola do apóstolo Paulo"
       }
     },
     {
@@ -304,7 +305,7 @@
       "title": {
         "la": "Laus Dei ex secunda pauli ad",
         "en-US": "Laus Dei ex secunda pauli ad",
-        "pt-BR": "Laus Dei ex secunda pauli ad"
+        "pt-BR": "Louvor de Deus tirado da segunda de Paulo aos"
       }
     },
     {
@@ -312,7 +313,7 @@
       "title": {
         "la": "Laus Dei ex prima pauli ad timotheum",
         "en-US": "Laus Dei ex prima pauli ad timotheum",
-        "pt-BR": "Laus Dei ex prima pauli ad timotheum"
+        "pt-BR": "Louvor de Deus tirado da primeira de Paulo a Timóteo"
       }
     },
     {
@@ -320,7 +321,7 @@
       "title": {
         "la": "Laus Dei ex secunda pauli ad timotheum",
         "en-US": "Laus Dei ex secunda pauli ad timotheum",
-        "pt-BR": "Laus Dei ex secunda pauli ad timotheum"
+        "pt-BR": "Louvor de Deus tirado da segunda de Paulo a Timóteo"
       }
     },
     {
@@ -328,7 +329,7 @@
       "title": {
         "la": "Laus Dei ex pauli ad titum epistola",
         "en-US": "Laus Dei ex pauli ad titum epistola",
-        "pt-BR": "Laus Dei ex pauli ad titum epistola"
+        "pt-BR": "Louvor de Deus tirado da epístola de Paulo a Tito"
       }
     },
     {
@@ -336,7 +337,7 @@
       "title": {
         "la": "Laus Dei ex canonica jacobi apostoli",
         "en-US": "Laus Dei ex canonica jacobi apostoli",
-        "pt-BR": "Laus Dei ex canonica jacobi apostoli"
+        "pt-BR": "Louvor de Deus tirado da epístola canônica do apóstolo Tiago"
       }
     },
     {
@@ -344,7 +345,7 @@
       "title": {
         "la": "Laus Dei ex prima canonica petri apostoli",
         "en-US": "Laus Dei ex prima canonica petri apostoli",
-        "pt-BR": "Laus Dei ex prima canonica petri apostoli"
+        "pt-BR": "Louvor de Deus tirado da primeira epístola canônica do apóstolo Pedro"
       }
     },
     {
@@ -352,7 +353,7 @@
       "title": {
         "la": "Laus Dei ex secunda et tertia joannis",
         "en-US": "Laus Dei ex secunda et tertia joannis",
-        "pt-BR": "Laus Dei ex secunda et tertia joannis"
+        "pt-BR": "Louvor de Deus tirado da segunda e da terceira de João"
       }
     },
     {
@@ -360,7 +361,7 @@
       "title": {
         "la": "Laus Dei ex canonica judæ",
         "en-US": "Laus Dei ex canonica judæ",
-        "pt-BR": "Laus Dei ex canonica judæ"
+        "pt-BR": "Louvor de Deus tirado da epístola canônica de Judas"
       }
     },
     {
@@ -368,7 +369,7 @@
       "title": {
         "la": "Laus Dei ex actibus apostolorum",
         "en-US": "Laus Dei ex actibus apostolorum",
-        "pt-BR": "Laus Dei ex actibus apostolorum"
+        "pt-BR": "Louvor de Deus tirado dos Atos dos Apóstolos"
       }
     },
     {
@@ -376,7 +377,7 @@
       "title": {
         "la": "Laus Dei ex apocalypsi joannis apostoli",
         "en-US": "Laus Dei ex apocalypsi joannis apostoli",
-        "pt-BR": "Laus Dei ex apocalypsi joannis apostoli"
+        "pt-BR": "Louvor de Deus tirado do Apocalipse do apóstolo João"
       }
     },
     {
@@ -384,7 +385,7 @@
       "title": {
         "la": "Laus Dei de eodem",
         "en-US": "Laus Dei de eodem",
-        "pt-BR": "Laus Dei de eodem"
+        "pt-BR": "Louvor de Deus pelo mesmo"
       }
     },
     {
@@ -392,7 +393,7 @@
       "title": {
         "la": "Laus Dei de angelicis spiritibus",
         "en-US": "Laus Dei de angelicis spiritibus",
-        "pt-BR": "Laus Dei de angelicis spiritibus"
+        "pt-BR": "Louvor de Deus pelos espíritos angélicos"
       }
     },
     {
@@ -400,7 +401,7 @@
       "title": {
         "la": "Laus Dei de cherubim",
         "en-US": "Laus Dei de cherubim",
-        "pt-BR": "Laus Dei de cherubim"
+        "pt-BR": "Louvor de Deus pelos Querubins"
       }
     },
     {
@@ -408,7 +409,7 @@
       "title": {
         "la": "Laus Dei de thronis",
         "en-US": "Laus Dei de thronis",
-        "pt-BR": "Laus Dei de thronis"
+        "pt-BR": "Louvor de Deus pelos Tronos"
       }
     },
     {
@@ -416,7 +417,7 @@
       "title": {
         "la": "Laus Dei de ordine potestatum",
         "en-US": "Laus Dei de ordine potestatum",
-        "pt-BR": "Laus Dei de ordine potestatum"
+        "pt-BR": "Louvor de Deus pela ordem das Potestades"
       }
     },
     {
@@ -424,7 +425,7 @@
       "title": {
         "la": "Laus Dei de ordine principatuum",
         "en-US": "Laus Dei de ordine principatuum",
-        "pt-BR": "Laus Dei de ordine principatuum"
+        "pt-BR": "Louvor de Deus pela ordem dos Principados"
       }
     },
     {
@@ -432,7 +433,7 @@
       "title": {
         "la": "Laus Dei de ordine archangelorum",
         "en-US": "Laus Dei de ordine archangelorum",
-        "pt-BR": "Laus Dei de ordine archangelorum"
+        "pt-BR": "Louvor de Deus pela ordem dos Arcanjos"
       }
     },
     {
@@ -440,7 +441,7 @@
       "title": {
         "la": "Laus Dei de ordine angelorum",
         "en-US": "Laus Dei de ordine angelorum",
-        "pt-BR": "Laus Dei de ordine angelorum"
+        "pt-BR": "Louvor de Deus pela ordem dos Anjos"
       }
     },
     {
@@ -448,7 +449,7 @@
       "title": {
         "la": "Laus Dei de ejus dignatione ad nos",
         "en-US": "Laus Dei de ejus dignatione ad nos",
-        "pt-BR": "Laus Dei de ejus dignatione ad nos"
+        "pt-BR": "Louvor de Deus pela sua condescendência para conosco"
       }
     },
     {
@@ -456,7 +457,7 @@
       "title": {
         "la": "Laus Dei de hierarchiis communiter",
         "en-US": "Laus Dei de hierarchiis communiter",
-        "pt-BR": "Laus Dei de hierarchiis communiter"
+        "pt-BR": "Louvor de Deus pelas hierarquias em comum"
       }
     },
     {
@@ -464,7 +465,7 @@
       "title": {
         "la": "Laus Dei de gradibus hominum",
         "en-US": "Laus Dei de gradibus hominum",
-        "pt-BR": "Laus Dei de gradibus hominum"
+        "pt-BR": "Louvor de Deus pelos graus dos homens"
       }
     },
     {
@@ -472,7 +473,7 @@
       "title": {
         "la": "Laus Dei de numero et ordine",
         "en-US": "Laus Dei de numero et ordine",
-        "pt-BR": "Laus Dei de numero et ordine"
+        "pt-BR": "Louvor de Deus pelo número e pela ordem"
       }
     },
     {
@@ -480,7 +481,7 @@
       "title": {
         "la": "Laus Dei de elementis et mundi",
         "en-US": "Laus Dei de elementis et mundi",
-        "pt-BR": "Laus Dei de elementis et mundi"
+        "pt-BR": "Louvor de Deus pelos elementos e pela disposição do mundo"
       }
     },
     {
@@ -488,7 +489,7 @@
       "title": {
         "la": "Laus Dei de impressionibus aeris",
         "en-US": "Laus Dei de impressionibus aeris",
-        "pt-BR": "Laus Dei de impressionibus aeris"
+        "pt-BR": "Louvor de Deus pelos fenômenos do ar"
       }
     },
     {
@@ -496,11 +497,18 @@
       "title": {
         "la": "Laus Dei de consummatione mundi",
         "en-US": "Laus Dei de consummatione mundi",
-        "pt-BR": "Laus Dei de consummatione mundi"
+        "pt-BR": "Louvor de Deus pela consumação do mundo"
       }
     }
   ],
   "arrived": {
     "la": "2026-10-21"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
+    }
   }
 }
