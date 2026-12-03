@@ -12,17 +12,23 @@
   },
   "description": {
     "en-US": "Francis Meres's 1598 English version of Louis of Granada's seven short meditations for the days of the week (prologue, then Monday to Sunday), with the volume's exposition of Psalm 51 and a prayer on the name of Jesus. It follows the Latin and French redactions, not a single chapter of the Spanish Manual, so it is its own book.",
-    "pt-BR": "A versão inglesa de Francis Meres (1598) das sete meditações para os dias da semana de Luís de Granada, com uma exposição do Salmo 51."
+    "pt-BR": "A versão inglesa de Francis Meres (1598) das sete meditações breves de Luís de Granada para os dias da semana (prólogo e depois de segunda-feira a domingo), com a exposição do Salmo 51 que acompanha o volume e uma oração do nome de Jesus. Segue as redações latina e francesa, e não um só capítulo do Manual espanhol; por isso é um livro à parte."
   },
   "composed": "1554",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "louis-of-granada/manual-y-opusculos",
   "editions": {
     "en-US": {
       "translator": "Francis Meres (1598)",
       "year": 1598
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,73 +45,85 @@
     {
       "id": "c001",
       "title": {
-        "en-US": "Dedication"
+        "en-US": "Dedication",
+        "pt-BR": "Dedicatória"
       }
     },
     {
       "id": "c002",
       "title": {
-        "en-US": "The Prologue, and a Brief Manner of Meditation"
+        "en-US": "The Prologue, and a Brief Manner of Meditation",
+        "pt-BR": "O prólogo e um breve modo de meditação"
       }
     },
     {
       "id": "c003",
       "title": {
-        "en-US": "The First Meditation, for Monday"
+        "en-US": "The First Meditation, for Monday",
+        "pt-BR": "A primeira meditação, para segunda-feira"
       }
     },
     {
       "id": "c004",
       "title": {
-        "en-US": "The second Meditation for Tuesday: of sin, and what discommodities come by it"
+        "en-US": "The second Meditation for Tuesday: of sin, and what discommodities come by it",
+        "pt-BR": "A segunda meditação, para terça-feira: do pecado e dos males que dele vêm"
       }
     },
     {
       "id": "c005",
       "title": {
-        "en-US": "The third Meditation for Wednesday: howe dangerous it is to deferre repentance"
+        "en-US": "The third Meditation for Wednesday: howe dangerous it is to deferre repentance",
+        "pt-BR": "A terceira meditação, para quarta-feira: quão perigoso é adiar o arrependimento"
       }
     },
     {
       "id": "c006",
       "title": {
-        "en-US": "The fourth Meditation, for Thursday: of the contempt of the world, and with what hatred, and…"
+        "en-US": "The fourth Meditation, for Thursday: of the contempt of the world, and with what hatred, and…",
+        "pt-BR": "A quarta meditação, para quinta-feira: do desprezo do mundo, e com que ódio e…"
       }
     },
     {
       "id": "c007",
       "title": {
-        "en-US": "The fift Meditation, for Friday: of the vanitie of the glory, and magnificence of this world"
+        "en-US": "The fift Meditation, for Friday: of the vanitie of the glory, and magnificence of this world",
+        "pt-BR": "A quinta meditação, para sexta-feira: da vaidade da glória e da magnificência deste mundo"
       }
     },
     {
       "id": "c008",
       "title": {
-        "en-US": "The sixt Meditation for Saterday: howe death is to be feared: and that a Christian ought so to…"
+        "en-US": "The sixt Meditation for Saterday: howe death is to be feared: and that a Christian ought so to…",
+        "pt-BR": "A sexta meditação, para sábado: como se há de temer a morte, e que o cristão deve assim…"
       }
     },
     {
       "id": "c009",
       "title": {
-        "en-US": "The seauenth Meditation for Sonday: of the ioyes of the blessed in heauen, and of the paynes of the…"
+        "en-US": "The seauenth Meditation for Sonday: of the ioyes of the blessed in heauen, and of the paynes of the…",
+        "pt-BR": "A sétima meditação, para domingo: das alegrias dos bem-aventurados no céu e das penas dos…"
       }
     },
     {
       "id": "c010",
       "title": {
-        "en-US": "Dedication to the Lady Judith Kinaston"
+        "en-US": "Dedication to the Lady Judith Kinaston",
+        "pt-BR": "Dedicatória à senhora Judith Kinaston"
       }
     },
     {
       "id": "c011",
       "title": {
-        "en-US": "An Exposition upon the Fifty-first Psalm"
+        "en-US": "An Exposition upon the Fifty-first Psalm",
+        "pt-BR": "Exposição sobre o Salmo cinquenta e um"
       }
     },
     {
       "id": "c012",
       "title": {
-        "en-US": "A most deuout Prayer of the name of Iesus"
+        "en-US": "A most deuout Prayer of the name of Iesus",
+        "pt-BR": "Uma devotíssima oração do nome de Jesus"
       }
     }
   ]
