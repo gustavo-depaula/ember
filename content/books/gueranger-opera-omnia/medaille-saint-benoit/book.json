@@ -18,13 +18,19 @@
   },
   "composed": "1862",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "gueranger/medaille-saint-benoit",
   "editions": {
     "fr-FR": {
       "editor": "Oudin (Poitiers / Paris)",
       "year": 1862
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,109 +47,127 @@
     {
       "id": "preface",
       "title": {
-        "fr-FR": "Préface"
+        "fr-FR": "Préface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "01",
       "title": {
-        "fr-FR": "§ I. De l’image de la croix représentée sur la médaille"
+        "fr-FR": "§ I. De l’image de la croix représentée sur la médaille",
+        "pt-BR": "§ I. Da imagem da cruz representada na medalha"
       }
     },
     {
       "id": "02",
       "title": {
-        "fr-FR": "§ II. De l’image de saint Benoît représentée sur la médaille"
+        "fr-FR": "§ II. De l’image de saint Benoît représentée sur la médaille",
+        "pt-BR": "§ II. Da imagem de São Bento representada na medalha"
       }
     },
     {
       "id": "03",
       "title": {
-        "fr-FR": "§ III. Des caractères qui se lisent sur la médaille"
+        "fr-FR": "§ III. Des caractères qui se lisent sur la médaille",
+        "pt-BR": "§ III. Dos caracteres que se leem na medalha"
       }
     },
     {
       "id": "04",
       "title": {
-        "fr-FR": "§ IV. Origine de la médaille de saint Benoît"
+        "fr-FR": "§ IV. Origine de la médaille de saint Benoît",
+        "pt-BR": "§ IV. Origem da medalha de São Bento"
       }
     },
     {
       "id": "05",
       "title": {
-        "fr-FR": "§ V. Usage de la médaille de saint Benoît"
+        "fr-FR": "§ V. Usage de la médaille de saint Benoît",
+        "pt-BR": "§ V. Uso da medalha de São Bento"
       }
     },
     {
       "id": "06",
       "title": {
-        "fr-FR": "§ VI. Effets merveilleux de la médaille de saint Benoît au XVIIe siècle"
+        "fr-FR": "§ VI. Effets merveilleux de la médaille de saint Benoît au XVIIe siècle",
+        "pt-BR": "§ VI. Efeitos maravilhosos da medalha de São Bento no século XVII"
       }
     },
     {
       "id": "07",
       "title": {
-        "fr-FR": "§ VII. Effets de la médaille de saint Benoît au XIXe siècle. — guérisons obtenues"
+        "fr-FR": "§ VII. Effets de la médaille de saint Benoît au XIXe siècle. — guérisons obtenues",
+        "pt-BR": "§ VII. Efeitos da medalha de São Bento no século XIX. — curas obtidas"
       }
     },
     {
       "id": "08",
       "title": {
-        "fr-FR": "§ VIII. Grâces spirituelles"
+        "fr-FR": "§ VIII. Grâces spirituelles",
+        "pt-BR": "§ VIII. Graças espirituais"
       }
     },
     {
       "id": "09",
       "title": {
-        "fr-FR": "§ IX. Protection contre les embuches des démons"
+        "fr-FR": "§ IX. Protection contre les embuches des démons",
+        "pt-BR": "§ IX. Proteção contra as ciladas dos demônios"
       }
     },
     {
       "id": "10",
       "title": {
-        "fr-FR": "§ X. Préservation dans les dangers"
+        "fr-FR": "§ X. Préservation dans les dangers",
+        "pt-BR": "§ X. Preservação nos perigos"
       }
     },
     {
       "id": "11",
       "title": {
-        "fr-FR": "§ XI. Secours aux animaux utiles à l’homme, et influence sur les conditions naturelles"
+        "fr-FR": "§ XI. Secours aux animaux utiles à l’homme, et influence sur les conditions naturelles",
+        "pt-BR": "§ XI. Socorro aos animais úteis ao homem, e influência sobre as condições naturais"
       }
     },
     {
       "id": "12",
       "title": {
-        "fr-FR": "§ XII. La médaille de saint Benoît dans les pays de missions"
+        "fr-FR": "§ XII. La médaille de saint Benoît dans les pays de missions",
+        "pt-BR": "§ XII. A medalha de São Bento nos países de missão"
       }
     },
     {
       "id": "13",
       "title": {
-        "fr-FR": "§ XIII. Approbation de la médaille de saint Benoît par le Siège apostolique"
+        "fr-FR": "§ XIII. Approbation de la médaille de saint Benoît par le Siège apostolique",
+        "pt-BR": "§ XIII. Aprovação da medalha de São Bento pela Sé Apostólica"
       }
     },
     {
       "id": "14",
       "title": {
-        "fr-FR": "§ XIV. Conséquences du bref de Benoît XIV relativement à la médaille de saint Benoît"
+        "fr-FR": "§ XIV. Conséquences du bref de Benoît XIV relativement à la médaille de saint Benoît",
+        "pt-BR": "§ XIV. Consequências do breve de Bento XIV relativamente à medalha de São Bento"
       }
     },
     {
       "id": "15",
       "title": {
-        "fr-FR": "§ XV. Détail des indulgences attachées à la médaille de saint Benoît, selon le bref de Benoît XIV"
+        "fr-FR": "§ XV. Détail des indulgences attachées à la médaille de saint Benoît, selon le bref de Benoît XIV",
+        "pt-BR": "§ XV. Pormenor das indulgências anexas à medalha de São Bento, segundo o breve de Bento XIV"
       }
     },
     {
       "id": "16",
       "title": {
-        "fr-FR": "§ XVI. Rite a employer pour la bénédiction de la médaille de saint Benoît"
+        "fr-FR": "§ XVI. Rite a employer pour la bénédiction de la médaille de saint Benoît",
+        "pt-BR": "§ XVI. Rito a empregar para a bênção da medalha de São Bento"
       }
     },
     {
       "id": "17",
       "title": {
-        "fr-FR": "§ XVII. De la dévotion envers saint Benoît"
+        "fr-FR": "§ XVII. De la dévotion envers saint Benoît",
+        "pt-BR": "§ XVII. Da devoção a São Bento"
       }
     }
   ]
