@@ -1,6 +1,7 @@
 import type { ProposedService } from './moderation'
 import {
   bulletinOrder,
+  celebrationLabels,
   describeService,
   diffSchedule,
   type Lang,
@@ -29,6 +30,7 @@ const words = {
     confirmed: 'Confirmed',
     by: 'by the Ember Mass-times directory',
     serviceFields: {
+      celebration: 'held as',
       rite: 'rite',
       language: 'language',
       locationNote: 'place',
@@ -83,6 +85,7 @@ const words = {
     confirmed: 'Confirmado em',
     by: 'pelo diretório de horários de Missa do Ember',
     serviceFields: {
+      celebration: 'celebrada como',
       rite: 'rito',
       language: 'idioma',
       locationNote: 'local',
@@ -159,7 +162,15 @@ export type ChangedChurch = {
   schedule: Array<{ kind: string; label: string; times: string[] }>
 }
 
-const serviceFields = ['rite', 'language', 'locationNote', 'note', 'exdate', 'rdate'] as const
+const serviceFields = [
+  'celebration',
+  'rite',
+  'language',
+  'locationNote',
+  'note',
+  'exdate',
+  'rdate',
+] as const
 
 // A service whose days and times stayed put changed in something its schedule line doesn't
 // show, so each side names it: "Dom 09:00 · rito: nenhum" → "Dom 09:00 · rito: Novus Ordo".
@@ -172,6 +183,8 @@ function withServiceFields(
   const t = words[lang]
   const shown = (key: (typeof serviceFields)[number]) => {
     const value = service[key]
+    if (key === 'celebration')
+      return value ? celebrationLabels[lang][value as 'word' | 'either'] : t.kinds.mass
     if (!value) return t.none
     return key === 'rite' ? (riteLabels[value] ?? value) : value
   }

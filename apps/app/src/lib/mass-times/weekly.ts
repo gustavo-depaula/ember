@@ -5,14 +5,28 @@
 
 import type { Service, ServiceKind } from '@ember/api'
 
+type Celebration = NonNullable<Service['celebration']>
+
 // Day of week, 0 = Sunday (Date.getUTCDay order).
 const byDayCodes = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA']
 
-export type WeeklyDay = { dow: number; times: string[] }
+// `celebrations` marks the times that may be, or always are, a Celebration of the Word.
+export type WeeklyDay = { dow: number; times: string[]; celebrations: Record<string, Celebration> }
 
 export type OtherRule =
-  | { kind: 'monthly'; weekdays: Array<{ n: number; dow: number }>; startTime: string }
-  | { kind: 'seasonal'; dows: number[]; months: number[]; startTime: string }
+  | {
+      kind: 'monthly'
+      weekdays: Array<{ n: number; dow: number }>
+      startTime: string
+      celebration?: Celebration
+    }
+  | {
+      kind: 'seasonal'
+      dows: number[]
+      months: number[]
+      startTime: string
+      celebration?: Celebration
+    }
 
 export type WeeklySchedule = { days: WeeklyDay[]; other: OtherRule[] }
 
@@ -24,6 +38,7 @@ function parts(rrule: string): Record<string, string> {
 
 export function weeklySchedule(services: Service[], kind: ServiceKind): WeeklySchedule {
   const times = new Map<number, Set<string>>()
+  const marks = new Map<number, Record<string, Celebration>>()
   const other: OtherRule[] = []
 
   for (const service of services) {
@@ -37,7 +52,13 @@ export function weeklySchedule(services: Service[], kind: ServiceKind): WeeklySc
         const dow = match ? byDayCodes.indexOf(match[2]) : -1
         return match && dow >= 0 ? [{ n: Number(match[1]), dow }] : []
       })
-      if (weekdays.length) other.push({ kind: 'monthly', weekdays, startTime: service.startTime })
+      if (weekdays.length)
+        other.push({
+          kind: 'monthly',
+          weekdays,
+          startTime: service.startTime,
+          celebration: service.celebration,
+        })
       continue
     }
 
@@ -45,19 +66,32 @@ export function weeklySchedule(services: Service[], kind: ServiceKind): WeeklySc
     const dows = byDay.map((code) => byDayCodes.indexOf(code)).filter((d) => d >= 0)
     if (rule.BYMONTH) {
       const months = rule.BYMONTH.split(',').map(Number)
-      other.push({ kind: 'seasonal', dows, months, startTime: service.startTime })
+      other.push({
+        kind: 'seasonal',
+        dows,
+        months,
+        startTime: service.startTime,
+        celebration: service.celebration,
+      })
       continue
     }
     for (const dow of dows) {
       const day = times.get(dow) ?? new Set<string>()
       day.add(service.startTime)
       times.set(dow, day)
+      if (service.celebration) {
+        marks.set(dow, { ...marks.get(dow), [service.startTime]: service.celebration })
+      }
     }
   }
 
   const days = [...times.entries()]
     .sort(([a], [b]) => a - b)
-    .map(([dow, set]) => ({ dow, times: [...set].sort(byClock) }))
+    .map(([dow, set]) => ({
+      dow,
+      times: [...set].sort(byClock),
+      celebrations: marks.get(dow) ?? {},
+    }))
   return { days, other }
 }
 

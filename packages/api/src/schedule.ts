@@ -31,6 +31,12 @@ export const kindLabels: Record<string, string> = {
   adoration: 'Adoration',
 }
 
+// What a Mass slot may be held as instead, in the desk's words and in a change message's.
+export const celebrationLabels: Record<Lang, Record<'word' | 'either', string>> = {
+  en: { word: 'Celebration of the Word', either: 'Mass or Celebration of the Word' },
+  pt: { word: 'Celebração da Palavra', either: 'Missa ou Celebração da Palavra' },
+}
+
 // The rites a Mass can be tagged with, as a moderator reads them. An unknown value shows as it is.
 export const riteLabels: Record<string, string> = {
   latin_novus_ordo: 'Novus Ordo',
@@ -46,6 +52,7 @@ export const riteLabels: Record<string, string> = {
 
 export const serviceContent = [
   'kind',
+  'celebration',
   'rite',
   'language',
   'rrule',
