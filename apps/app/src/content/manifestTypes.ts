@@ -346,6 +346,8 @@ export type BookEntry = {
   // Stemmed inverted index per language, fetched on first in-book search.
   // See scripts/build-corpus.py:build_search_index_for_book for the shape.
   searchIndex?: Record<string, BlobRef>
+  /** Languages translated for Ember by language model rather than taken from a published edition. */
+  machineTranslated?: string[]
 }
 
 export type DataItemManifest = {

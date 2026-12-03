@@ -30,6 +30,9 @@ const breadcrumbs = [
   ...page.trail.flatMap((crumb) => (crumb.href ? [{ name: crumb.title, path: crumb.href }] : [])),
   { name: page.title, path: alternates[locale] ?? Astro.url.pathname },
 ]
+// A translation made by language model stays readable but out of search: Google's advice
+// for text produced at scale is to keep it out of its index, and it judges the whole site
+// by what it has indexed.
 const bodyLang = htmlLang[page.lang as Locale] ?? page.lang.split('-')[0]
 ---
 
@@ -40,7 +43,7 @@ const bodyLang = htmlLang[page.lang as Locale] ?? page.lang.split('-')[0]
   alternates={alternates}
   section="books"
   ogType="article"
-  noindex={chaptersIndexedElsewhere.has(id)}
+  noindex={chaptersIndexedElsewhere.has(id) || page.machineTranslated}
   breadcrumbs={breadcrumbs}
   jsonLd={{
     '@context': 'https://schema.org',
