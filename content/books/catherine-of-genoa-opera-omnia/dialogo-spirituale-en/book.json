@@ -18,13 +18,19 @@
   },
   "composed": "1551",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "catherine-of-genoa/dialogo-spirituale",
   "editions": {
     "en-US": {
       "translator": "Anonymous (Catholic Publication Society, introduction by I. T. Hecker)",
       "year": 1874
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,277 +47,323 @@
     {
       "id": "intro",
       "title": {
-        "en-US": "Argument of the Spiritual Dialogue"
+        "en-US": "Argument of the Spiritual Dialogue",
+        "pt-BR": "Argumento do Diálogo espiritual"
       }
     },
     {
       "id": "p1c01",
       "title": {
-        "en-US": "Part I, Chapter I. The soul and the body propose to travel in company, and to take self-love for a third party."
+        "en-US": "Part I, Chapter I. The soul and the body propose to travel in company, and to take self-love for a third party.",
+        "pt-BR": "Parte I, Capítulo I. A alma e o corpo propõem-se viajar juntos e tomar o amor-próprio por terceiro."
       }
     },
     {
       "id": "p1c02",
       "title": {
-        "en-US": "Part I, Chapter II. The Soul and the Body take their turns, in which each enjoys itself according to its wishes and tastes."
+        "en-US": "Part I, Chapter II. The Soul and the Body take their turns, in which each enjoys itself according to its wishes and tastes.",
+        "pt-BR": "Parte I, Capítulo II. A Alma e o Corpo cumprem os seus turnos, nos quais cada um se deleita segundo os seus desejos e gostos."
       }
     },
     {
       "id": "p1c03",
       "title": {
-        "en-US": "Part I, Chapter III. How Self-Love blames both the Soul and the Body, and wishes to rule them himself.--The Soul complains, and the Body, adhering to Self-Love, demands what its needs require."
+        "en-US": "Part I, Chapter III. How Self-Love blames both the Soul and the Body, and wishes to rule them himself.--The Soul complains, and the Body, adhering to Self-Love, demands what its needs require.",
+        "pt-BR": "Parte I, Capítulo III. Como o Amor-próprio censura tanto a Alma como o Corpo e quer ele mesmo governá-los. — A Alma se queixa, e o Corpo, aderindo ao Amor-próprio, reclama o que as suas necessidades exigem."
       }
     },
     {
       "id": "p1c04",
       "title": {
-        "en-US": "Part I, Chapter IV. The Soul, the Body, and Self-Love pursue their journey, during which the Soul cannot complete her whole week, and the Body encroaches upon it.--The Soul allows herself to be persuaded by Self-Love under pretext of the necessities of her two companions.--The Soul laments her condition and proposes not to take her turn again."
+        "en-US": "Part I, Chapter IV. The Soul, the Body, and Self-Love pursue their journey, during which the Soul cannot complete her whole week, and the Body encroaches upon it.--The Soul allows herself to be persuaded by Self-Love under pretext of the necessities of her two companions.--The Soul laments her condition and proposes not to take her turn again.",
+        "pt-BR": "Parte I, Capítulo IV. A Alma, o Corpo e o Amor-próprio prosseguem a sua viagem, durante a qual a Alma não consegue completar a sua semana inteira, e o Corpo a invade. — A Alma deixa-se persuadir pelo Amor-próprio sob pretexto das necessidades de seus dois companheiros. — A Alma lamenta a sua condição e propõe-se não tomar mais a sua vez."
       }
     },
     {
       "id": "p1c05",
       "title": {
-        "en-US": "Part I, Chapter V. The Soul yields to the allurements of the Body and of Self-Love, and falls into the depths of sin.--Of the little satisfaction she takes in earthly things, and the trifles that are sufficient to content the Body.--Of the troubles of the Soul."
+        "en-US": "Part I, Chapter V. The Soul yields to the allurements of the Body and of Self-Love, and falls into the depths of sin.--Of the little satisfaction she takes in earthly things, and the trifles that are sufficient to content the Body.--Of the troubles of the Soul.",
+        "pt-BR": "Parte I, Capítulo V. A Alma cede aos atrativos do Corpo e do Amor-próprio e cai no abismo do pecado. — Da pouca satisfação que encontra nas coisas terrenas e das ninharias que bastam para contentar o Corpo. — Das aflições da Alma."
       }
     },
     {
       "id": "p1c06",
       "title": {
-        "en-US": "Part I, Chapter VI. How the Soul discourses further with Self-Love, proposing a new mode of action.--Of the nature of Self-Love.--Of the little required to satisfy the desires of the Body.--How the Soul falls into misery and despair."
+        "en-US": "Part I, Chapter VI. How the Soul discourses further with Self-Love, proposing a new mode of action.--Of the nature of Self-Love.--Of the little required to satisfy the desires of the Body.--How the Soul falls into misery and despair.",
+        "pt-BR": "Parte I, Capítulo VI. Como a Alma discorre ainda com o Amor-próprio, propondo um novo modo de agir. — Da natureza do Amor-próprio. — Do pouco que basta para satisfazer os desejos do Corpo. — Como a Alma cai na miséria e no desespero."
       }
     },
     {
       "id": "p1c07",
       "title": {
-        "en-US": "Part I, Chapter VII. Of the light which God gave to the Soul to discover all her faults, and the state into which she had sunk.--Of her submission, confidence, and conversion."
+        "en-US": "Part I, Chapter VII. Of the light which God gave to the Soul to discover all her faults, and the state into which she had sunk.--Of her submission, confidence, and conversion.",
+        "pt-BR": "Parte I, Capítulo VII. Da luz que Deus deu à Alma para descobrir todas as suas faltas e o estado em que caíra. — Da sua submissão, confiança e conversão."
       }
     },
     {
       "id": "p1c08",
       "title": {
-        "en-US": "Part I, Chapter VIII. Of many illuminations received by the Soul, and of the pure love of God.--Of conscience, and the remorse which God awakens in it."
+        "en-US": "Part I, Chapter VIII. Of many illuminations received by the Soul, and of the pure love of God.--Of conscience, and the remorse which God awakens in it.",
+        "pt-BR": "Parte I, Capítulo VIII. De muitas iluminações recebidas pela Alma e do puro amor de Deus. — Da consciência e do remorso que Deus nela desperta."
       }
     },
     {
       "id": "p1c09",
       "title": {
-        "en-US": "Part I, Chapter IX. The Soul speaks to Self-Love and the Body of the truth she had seen, and tells them that she should be lost if she followed them.--She warns them of her purpose to do to them what they had designed to do to her, namely, to subject them to herself.--Of the disgust they felt at this."
+        "en-US": "Part I, Chapter IX. The Soul speaks to Self-Love and the Body of the truth she had seen, and tells them that she should be lost if she followed them.--She warns them of her purpose to do to them what they had designed to do to her, namely, to subject them to herself.--Of the disgust they felt at this.",
+        "pt-BR": "Parte I, Capítulo IX. A Alma fala ao Amor-próprio e ao Corpo da verdade que vira e diz-lhes que estaria perdida se os seguisse. — Adverte-os do seu propósito de lhes fazer o que eles tinham planejado fazer-lhe, a saber, sujeitá-los a si. — Do desgosto que sentiram com isso."
       }
     },
     {
       "id": "p1c10",
       "title": {
-        "en-US": "Part I, Chapter X. Of the view which the Soul has of the goodness and providence of God.--Of her faults and imperfections.--Of her esteem of herself and hatred of her Humanity."
+        "en-US": "Part I, Chapter X. Of the view which the Soul has of the goodness and providence of God.--Of her faults and imperfections.--Of her esteem of herself and hatred of her Humanity.",
+        "pt-BR": "Parte I, Capítulo X. Da visão que a Alma tem da bondade e da providência de Deus. — Das suas faltas e imperfeições. — Da estima que tem de si mesma e do ódio à sua Humanidade."
       }
     },
     {
       "id": "p1c11",
       "title": {
-        "en-US": "Part I, Chapter XI. How the Soul turns to God and perceives her own sinfulness, and also what she would have become had she continued her former course.--Almost in despair she bewails her offences.--Of the confidence with which our Lord inspires her, appearing to her spirit; and of the wound she receives."
+        "en-US": "Part I, Chapter XI. How the Soul turns to God and perceives her own sinfulness, and also what she would have become had she continued her former course.--Almost in despair she bewails her offences.--Of the confidence with which our Lord inspires her, appearing to her spirit; and of the wound she receives.",
+        "pt-BR": "Parte I, Capítulo XI. Como a Alma se volta para Deus e percebe a sua própria pecaminosidade, e também o que teria sido dela se tivesse continuado no seu caminho anterior. — Quase em desespero, chora as suas ofensas. — Da confiança que nosso Senhor lhe inspira, aparecendo-lhe ao espírito; e da ferida que recebe."
       }
     },
     {
       "id": "p1c12",
       "title": {
-        "en-US": "Part I, Chapter XII. How God once more manifested to the Soul the love with which he had suffered for her.--She sees the malice of man and the pure love of God.--Of the offering, which she makes of herself to God, and of the wound she receives.--Of the five fountains of Jesus.--Of his constant and jealous watchfulness."
+        "en-US": "Part I, Chapter XII. How God once more manifested to the Soul the love with which he had suffered for her.--She sees the malice of man and the pure love of God.--Of the offering, which she makes of herself to God, and of the wound she receives.--Of the five fountains of Jesus.--Of his constant and jealous watchfulness.",
+        "pt-BR": "Parte I, Capítulo XII. Como Deus manifestou mais uma vez à Alma o amor com que sofrera por ela. — Ela vê a malícia do homem e o puro amor de Deus. — Da oferta que faz de si mesma a Deus e da ferida que recebe. — Das cinco fontes de Jesus. — Da sua constante e zelosa vigilância."
       }
     },
     {
       "id": "p1c13",
       "title": {
-        "en-US": "Part I, Chapter XIII. Of the instinct which led her to cast off every superfluous thing, and even that appear necessary.--Of her instinct for prayer and her mortification."
+        "en-US": "Part I, Chapter XIII. Of the instinct which led her to cast off every superfluous thing, and even that appear necessary.--Of her instinct for prayer and her mortification.",
+        "pt-BR": "Parte I, Capítulo XIII. Do instinto que a levou a despojar-se de toda coisa supérflua, e até do que parecia necessário. — Do seu instinto de oração e da sua mortificação."
       }
     },
     {
       "id": "p1c14",
       "title": {
-        "en-US": "Part I, Chapter XIV. Of the words that passed between the Spirit and Humanity.--Of the complaints made by Humanity against the fervor of the Spirit which she thought she could endure no longer."
+        "en-US": "Part I, Chapter XIV. Of the words that passed between the Spirit and Humanity.--Of the complaints made by Humanity against the fervor of the Spirit which she thought she could endure no longer.",
+        "pt-BR": "Parte I, Capítulo XIV. Das palavras trocadas entre o Espírito e a Humanidade. — Das queixas da Humanidade contra o fervor do Espírito, que ela julgava não poder suportar mais."
       }
     },
     {
       "id": "p1c15",
       "title": {
-        "en-US": "Part I, Chapter XV. Humanity complains that the Spirit does not keep its promises and the Spirit defends itself against this charge.--Of the perils of spiritual delights under the semblance of good, and how they are more dangerous than bodily pleasures, which are evidently contrary to the Spirit.--Of the threats of the Spirit against its Humanity."
+        "en-US": "Part I, Chapter XV. Humanity complains that the Spirit does not keep its promises and the Spirit defends itself against this charge.--Of the perils of spiritual delights under the semblance of good, and how they are more dangerous than bodily pleasures, which are evidently contrary to the Spirit.--Of the threats of the Spirit against its Humanity.",
+        "pt-BR": "Parte I, Capítulo XV. A Humanidade se queixa de que o Espírito não cumpre as suas promessas, e o Espírito se defende dessa acusação. — Dos perigos das delícias espirituais sob aparência de bem, e como são mais perigosas do que os prazeres corporais, que são evidentemente contrários ao Espírito. — Das ameaças do Espírito contra a sua Humanidade."
       }
     },
     {
       "id": "p1c16",
       "title": {
-        "en-US": "Part I, Chapter XVI. Humanity prays the Spirit to act justly and with equity, reminding her that she had been the first to sin and that the body had been merely the instrument.--The Spirit proves the contrary, and shows who has been the cause of their fall.--The Spirit demonstrates also the necessity of purification here, and that it is better to suffer for a thousand years in this world than one hour in purgatory."
+        "en-US": "Part I, Chapter XVI. Humanity prays the Spirit to act justly and with equity, reminding her that she had been the first to sin and that the body had been merely the instrument.--The Spirit proves the contrary, and shows who has been the cause of their fall.--The Spirit demonstrates also the necessity of purification here, and that it is better to suffer for a thousand years in this world than one hour in purgatory.",
+        "pt-BR": "Parte I, Capítulo XVI. A Humanidade pede ao Espírito que proceda com justiça e equidade, lembrando-lhe que fora ele o primeiro a pecar e que o corpo fora apenas o instrumento. — O Espírito prova o contrário e mostra quem foi a causa da sua queda. — O Espírito demonstra também a necessidade da purificação aqui e que é melhor sofrer mil anos neste mundo do que uma hora no purgatório."
       }
     },
     {
       "id": "p1c17",
       "title": {
-        "en-US": "Part I, Chapter XVII. God pours into and diffuses throughout the soul a divine sweetness, whereat she complains, not desiring any proof of love.--God, notwithstanding, leaves her plunged in a sea of divine love.--He gives her, also, a vision of pure Love, and another of Self-Love and of her own evil inclinations."
+        "en-US": "Part I, Chapter XVII. God pours into and diffuses throughout the soul a divine sweetness, whereat she complains, not desiring any proof of love.--God, notwithstanding, leaves her plunged in a sea of divine love.--He gives her, also, a vision of pure Love, and another of Self-Love and of her own evil inclinations.",
+        "pt-BR": "Parte I, Capítulo XVII. Deus derrama e difunde por toda a alma uma doçura divina, da qual ela se queixa, não desejando prova alguma de amor. — Deus, não obstante, a deixa mergulhada num mar de amor divino. — Dá-lhe também uma visão do puro Amor e outra do Amor-próprio e de suas próprias más inclinações."
       }
     },
     {
       "id": "p1c18",
       "title": {
-        "en-US": "Part I, Chapter XVIII. Humanity laments and asks for something to do.--The Spirit consents and enjoins upon it that it should be obedient to all things, stopping at nothing for any pleasure or displeasure that it might feel therein.--Of the rules he wishes to observe; and of the prohibition he imposes upon it of forming no particular friendships."
+        "en-US": "Part I, Chapter XVIII. Humanity laments and asks for something to do.--The Spirit consents and enjoins upon it that it should be obedient to all things, stopping at nothing for any pleasure or displeasure that it might feel therein.--Of the rules he wishes to observe; and of the prohibition he imposes upon it of forming no particular friendships.",
+        "pt-BR": "Parte I, Capítulo XVIII. A Humanidade se lamenta e pede algo que fazer. — O Espírito consente e ordena-lhe que seja obediente em todas as coisas, sem se deter diante de prazer ou desprazer algum que nelas sinta. — Das regras que ele quer observar e da proibição que lhe impõe de formar amizades particulares."
       }
     },
     {
       "id": "p1c19",
       "title": {
-        "en-US": "Part I, Chapter XIX. Of the poverty in which the Spirit compelled Humanity to live.--How she was obliged to visit the poor and sick.--Of the suffering she found among them.--Of the oppression and interior distress which she experienced."
+        "en-US": "Part I, Chapter XIX. Of the poverty in which the Spirit compelled Humanity to live.--How she was obliged to visit the poor and sick.--Of the suffering she found among them.--Of the oppression and interior distress which she experienced.",
+        "pt-BR": "Parte I, Capítulo XIX. Da pobreza em que o Espírito obrigou a Humanidade a viver. — Como ela foi obrigada a visitar os pobres e os doentes. — Do sofrimento que encontrou entre eles. — Da opressão e da aflição interior que experimentou."
       }
     },
     {
       "id": "p1c20",
       "title": {
-        "en-US": "Part I, Chapter XX. Humanity having tried both exterior suffering and interior distress, the Spirit allows her to choose between them."
+        "en-US": "Part I, Chapter XX. Humanity having tried both exterior suffering and interior distress, the Spirit allows her to choose between them.",
+        "pt-BR": "Parte I, Capítulo XX. Tendo a Humanidade provado tanto o sofrimento exterior como a aflição interior, o Espírito lhe permite escolher entre eles."
       }
     },
     {
       "id": "p1c21",
       "title": {
-        "en-US": "Part I, Chapter XXI. The Spirit brings Humanity to consent to take up her abode in a hospital, where she served the sick in the humblest manner, doing everything that she was ordered to do.--When she became accustomed to whatever she naturally most abhorred, she was made directress of the hospital, and was gifted with the prudence necessary for this office.--How the burning flame of love ever increased within her."
+        "en-US": "Part I, Chapter XXI. The Spirit brings Humanity to consent to take up her abode in a hospital, where she served the sick in the humblest manner, doing everything that she was ordered to do.--When she became accustomed to whatever she naturally most abhorred, she was made directress of the hospital, and was gifted with the prudence necessary for this office.--How the burning flame of love ever increased within her.",
+        "pt-BR": "Parte I, Capítulo XXI. O Espírito leva a Humanidade a consentir em fixar morada num hospital, onde serviu os doentes da maneira mais humilde, fazendo tudo o que lhe mandavam fazer. — Quando se habituou a tudo o que naturalmente mais abominava, foi feita diretora do hospital e dotada da prudência necessária para esse ofício. — Como a chama ardente do amor crescia sempre dentro dela."
       }
     },
     {
       "id": "p2c01",
       "title": {
-        "en-US": "Part II, Chapter I. Of a new love which God poured into her heart, by which he drew her Spirit to himself.--The Soul follows it, so that her powers are absorbed and lost in this love, and the Body, being subject to the Soul, becomes bewildered and changed from its natural condition."
+        "en-US": "Part II, Chapter I. Of a new love which God poured into her heart, by which he drew her Spirit to himself.--The Soul follows it, so that her powers are absorbed and lost in this love, and the Body, being subject to the Soul, becomes bewildered and changed from its natural condition.",
+        "pt-BR": "Parte II, Capítulo I. De um novo amor que Deus derramou em seu coração, pelo qual atraiu a si o seu Espírito. — A Alma o segue, de modo que as suas potências ficam absorvidas e perdidas nesse amor, e o Corpo, estando sujeito à Alma, fica atordoado e mudado da sua condição natural."
       }
     },
     {
       "id": "p2c02",
       "title": {
-        "en-US": "Part II, Chapter II. In what manner God keeps the Soul occupied in his love.--Of the weakness of the body and of the support it receives from creatures.--Of the extreme sufferings of Humanity, which it bemoans without complaining, being interiorly conformed to the will of God.--And how purgatory in this life is severe and sweet and full of mercy."
+        "en-US": "Part II, Chapter II. In what manner God keeps the Soul occupied in his love.--Of the weakness of the body and of the support it receives from creatures.--Of the extreme sufferings of Humanity, which it bemoans without complaining, being interiorly conformed to the will of God.--And how purgatory in this life is severe and sweet and full of mercy.",
+        "pt-BR": "Parte II, Capítulo II. De que maneira Deus mantém a Alma ocupada no seu amor. — Da fraqueza do corpo e do amparo que recebe das criaturas. — Dos extremos sofrimentos da Humanidade, que ela lamenta sem se queixar, estando interiormente conformada à vontade de Deus. — E como o purgatório nesta vida é severo e doce e cheio de misericórdia."
       }
     },
     {
       "id": "p2c03",
       "title": {
-        "en-US": "Part II, Chapter III. Humanity, thus menaced, desires to know the cause.--This is promised her.--God, while seeking men, draws them by different means and inspirations.--Of her continual sorrow. How, in her affliction, she calls upon God to relieve her by one ray of his love.--When she comes to understand the grace God has given her, she is pierced by a new dart of love.--Of her confession and contrition."
+        "en-US": "Part II, Chapter III. Humanity, thus menaced, desires to know the cause.--This is promised her.--God, while seeking men, draws them by different means and inspirations.--Of her continual sorrow. How, in her affliction, she calls upon God to relieve her by one ray of his love.--When she comes to understand the grace God has given her, she is pierced by a new dart of love.--Of her confession and contrition.",
+        "pt-BR": "Parte II, Capítulo III. A Humanidade, assim ameaçada, deseja saber a causa. — Isso lhe é prometido. — Deus, ao buscar os homens, atrai-os por diferentes meios e inspirações. — Da sua contínua dor. Como, em sua aflição, ela clama a Deus que a alivie com um raio do seu amor. — Quando chega a compreender a graça que Deus lhe deu, é traspassada por um novo dardo de amor. — Da sua confissão e contrição."
       }
     },
     {
       "id": "p2c04",
       "title": {
-        "en-US": "Part II, Chapter IV. God sends into that heart another ray of love, which, diffusing itself, fills the soul and revives the body.--There is nothing but exceeding love and joy, until this love, which is wholly from God, has completed its work."
+        "en-US": "Part II, Chapter IV. God sends into that heart another ray of love, which, diffusing itself, fills the soul and revives the body.--There is nothing but exceeding love and joy, until this love, which is wholly from God, has completed its work.",
+        "pt-BR": "Parte II, Capítulo IV. Deus envia àquele coração outro raio de amor, que, difundindo-se, enche a alma e reanima o corpo. — Não há senão amor e alegria imensos, até que esse amor, que é todo de Deus, tenha completado a sua obra."
       }
     },
     {
       "id": "p2c05",
       "title": {
-        "en-US": "Part II, Chapter V. The Soul asks concerning this love.--Our Lord in part answers her and discourses to her upon its greatness, nature, properties, causes and effects."
+        "en-US": "Part II, Chapter V. The Soul asks concerning this love.--Our Lord in part answers her and discourses to her upon its greatness, nature, properties, causes and effects.",
+        "pt-BR": "Parte II, Capítulo V. A Alma pergunta acerca desse amor. — Nosso Senhor lhe responde em parte e discorre com ela sobre a sua grandeza, natureza, propriedades, causas e efeitos."
       }
     },
     {
       "id": "p2c06",
       "title": {
-        "en-US": "Part II, Chapter VI. God reveals to the Soul that the body is to be purgatory for her in this world.--How necessary it is that man should deny himself and become wholly lost in God.--Of the misery of man when he occupies himself with aught beside, since he has no time but the present to acquire a treasure of merit."
+        "en-US": "Part II, Chapter VI. God reveals to the Soul that the body is to be purgatory for her in this world.--How necessary it is that man should deny himself and become wholly lost in God.--Of the misery of man when he occupies himself with aught beside, since he has no time but the present to acquire a treasure of merit.",
+        "pt-BR": "Parte II, Capítulo VI. Deus revela à Alma que o corpo há de ser para ela o purgatório neste mundo. — Quão necessário é que o homem se negue a si mesmo e se perca inteiramente em Deus. — Da miséria do homem quando se ocupa de qualquer outra coisa, pois não tem senão o tempo presente para adquirir um tesouro de méritos."
       }
     },
     {
       "id": "p2c07",
       "title": {
-        "en-US": "Part II, Chapter VII. The Soul, confirmed in virtue, begins to rest in her Lord.--God permits her to see that loving operations whereby, through his great goodness alone, he had liberated her.--The Soul, perceiving her own miseries, burns with a continual flame and is unable to speak or thing of aught besides."
+        "en-US": "Part II, Chapter VII. The Soul, confirmed in virtue, begins to rest in her Lord.--God permits her to see that loving operations whereby, through his great goodness alone, he had liberated her.--The Soul, perceiving her own miseries, burns with a continual flame and is unable to speak or thing of aught besides.",
+        "pt-BR": "Parte II, Capítulo VII. A Alma, confirmada na virtude, começa a repousar em seu Senhor. — Deus lhe permite ver as operações amorosas pelas quais, só por sua grande bondade, a libertara. — A Alma, percebendo as suas próprias misérias, arde numa chama contínua e não consegue falar nem pensar em outra coisa."
       }
     },
     {
       "id": "p2c08",
       "title": {
-        "en-US": "Part II, Chapter VIII. Our Lord makes known to the Soul that she had merited nothing, having employed in purifying herself the time which was given her to increase in grace and glory.--Also he shows her that without his help she could have done nothing."
+        "en-US": "Part II, Chapter VIII. Our Lord makes known to the Soul that she had merited nothing, having employed in purifying herself the time which was given her to increase in grace and glory.--Also he shows her that without his help she could have done nothing.",
+        "pt-BR": "Parte II, Capítulo VIII. Nosso Senhor dá a conhecer à Alma que ela nada merecera, tendo empregado em se purificar o tempo que lhe fora dado para crescer em graça e glória. — Mostra-lhe também que sem o seu auxílio ela nada poderia ter feito."
       }
     },
     {
       "id": "p2c09",
       "title": {
-        "en-US": "Part II, Chapter IX. The Spirit, seeing the Soul brought to the gates of divine love, resolves to subject both Soul and Body to severe suffering.--He tells the Soul that he will separate himself from her, and that in order to recover her first purity, she must pass through many trials."
+        "en-US": "Part II, Chapter IX. The Spirit, seeing the Soul brought to the gates of divine love, resolves to subject both Soul and Body to severe suffering.--He tells the Soul that he will separate himself from her, and that in order to recover her first purity, she must pass through many trials.",
+        "pt-BR": "Parte II, Capítulo IX. O Espírito, vendo a Alma levada às portas do amor divino, resolve sujeitar tanto a Alma como o Corpo a severos sofrimentos. — Diz à Alma que se separará dela e que, para recuperar a sua primeira pureza, ela deverá passar por muitas provações."
       }
     },
     {
       "id": "p2c10",
       "title": {
-        "en-US": "Part II, Chapter X. The Soul discovers that she must make satisfaction voluntarily, and it seems to her that she is abandoned by God.--She calls upon others for help.--How Humanity, by whom she had been threatened, is put to the proof.--Of the sufferings of the Body when deprived of communications with the Spirit."
+        "en-US": "Part II, Chapter X. The Soul discovers that she must make satisfaction voluntarily, and it seems to her that she is abandoned by God.--She calls upon others for help.--How Humanity, by whom she had been threatened, is put to the proof.--Of the sufferings of the Body when deprived of communications with the Spirit.",
+        "pt-BR": "Parte II, Capítulo X. A Alma descobre que deve dar satisfação voluntariamente, e parece-lhe que está abandonada por Deus. — Pede auxílio a outros. — Como a Humanidade, pela qual fora ameaçada, é posta à prova. — Dos sofrimentos do Corpo quando privado das comunicações com o Espírito."
       }
     },
     {
       "id": "p2c11",
       "title": {
-        "en-US": "Part II, Chapter XI. Of the brightness of eternal glory, and of the strength imparted to Humanity by a glimpse of it.--How God draws the Spirit to himself, so that it may be wholly occupied in him.--Of its sufferings.--What it is to live on earth while the Spirit is in heaven, and through what sufferings one must pass in order to escape purgatory."
+        "en-US": "Part II, Chapter XI. Of the brightness of eternal glory, and of the strength imparted to Humanity by a glimpse of it.--How God draws the Spirit to himself, so that it may be wholly occupied in him.--Of its sufferings.--What it is to live on earth while the Spirit is in heaven, and through what sufferings one must pass in order to escape purgatory.",
+        "pt-BR": "Parte II, Capítulo XI. Do esplendor da glória eterna e da força comunicada à Humanidade por um vislumbre dela. — Como Deus atrai a si o Espírito, para que se ocupe inteiramente nele. — Dos seus sofrimentos. — O que é viver na terra enquanto o Espírito está no céu, e por que sofrimentos se deve passar para escapar ao purgatório."
       }
     },
     {
       "id": "p3c01",
       "title": {
-        "en-US": "Part III, Chapter I. The Soul inquires of God the reason of his great love for man, who is so opposed to him; and also what is man, for whom he cares so much."
+        "en-US": "Part III, Chapter I. The Soul inquires of God the reason of his great love for man, who is so opposed to him; and also what is man, for whom he cares so much.",
+        "pt-BR": "Parte III, Capítulo I. A Alma pergunta a Deus a razão do seu grande amor pelo homem, que lhe é tão contrário; e também o que é o homem, de quem ele tanto cuida."
       }
     },
     {
       "id": "p3c02",
       "title": {
-        "en-US": "Part III, Chapter II. Exclamations of the Soul.--Our Lord demands the cause of her surprise, and questions her concerning her enjoyment in the company of spiritual persons, and of the pleasing conversations held with them."
+        "en-US": "Part III, Chapter II. Exclamations of the Soul.--Our Lord demands the cause of her surprise, and questions her concerning her enjoyment in the company of spiritual persons, and of the pleasing conversations held with them.",
+        "pt-BR": "Parte III, Capítulo II. Exclamações da Alma. — Nosso Senhor pergunta-lhe a causa da sua surpresa e interroga-a sobre o gosto que acha na companhia de pessoas espirituais e nas agradáveis conversas que mantém com elas."
       }
     },
     {
       "id": "p3c03",
       "title": {
-        "en-US": "Part III, Chapter III. The Soul discovers that what she had been doing, as if for God, proceeded truly from Self-Love.--She is filled with astonishment at the sight of pure love, and inquires concerning its nature.--Our Lord answers her that she could not understand it, and that he himself, being love, can be comprehended only in his effects."
+        "en-US": "Part III, Chapter III. The Soul discovers that what she had been doing, as if for God, proceeded truly from Self-Love.--She is filled with astonishment at the sight of pure love, and inquires concerning its nature.--Our Lord answers her that she could not understand it, and that he himself, being love, can be comprehended only in his effects.",
+        "pt-BR": "Parte III, Capítulo III. A Alma descobre que o que vinha fazendo, como que por Deus, procedia na verdade do Amor-próprio. — Enche-se de assombro à vista do puro amor e pergunta acerca da sua natureza. — Nosso Senhor responde-lhe que ela não o poderia compreender e que ele mesmo, sendo amor, só pode ser compreendido nos seus efeitos."
       }
     },
     {
       "id": "p3c04",
       "title": {
-        "en-US": "Part III, Chapter IV. That he whose heart is pure knows the love of God.--How that love works secretly, subtly, and without exterior occupation.--Some of its effects.--Exclamations of the Soul upon this love.--Of its properties."
+        "en-US": "Part III, Chapter IV. That he whose heart is pure knows the love of God.--How that love works secretly, subtly, and without exterior occupation.--Some of its effects.--Exclamations of the Soul upon this love.--Of its properties.",
+        "pt-BR": "Parte III, Capítulo IV. Que aquele cujo coração é puro conhece o amor de Deus. — Como esse amor opera em segredo, sutilmente e sem ocupação exterior. — Alguns dos seus efeitos. — Exclamações da Alma sobre esse amor. — Das suas propriedades."
       }
     },
     {
       "id": "p3c05",
       "title": {
-        "en-US": "Part III, Chapter V. Other effects of love.--What it accomplishes at its will.--The work is all its own.--Of works wrought through love, in love, and by love, with some explanation of them."
+        "en-US": "Part III, Chapter V. Other effects of love.--What it accomplishes at its will.--The work is all its own.--Of works wrought through love, in love, and by love, with some explanation of them.",
+        "pt-BR": "Parte III, Capítulo V. Outros efeitos do amor. — O que ele realiza a seu bel-prazer. — A obra é toda sua. — Das obras feitas por meio do amor, no amor e pelo amor, com alguma explicação delas."
       }
     },
     {
       "id": "p3c06",
       "title": {
-        "en-US": "Part III, Chapter VI. The Soul asks various questions of our Lord.--What the martyrs have suffered for this love.--That charity is the shortest and most secure road to salvation, and that without it the Soul would rather cast itself into a thousand hells than enter the presence of God."
+        "en-US": "Part III, Chapter VI. The Soul asks various questions of our Lord.--What the martyrs have suffered for this love.--That charity is the shortest and most secure road to salvation, and that without it the Soul would rather cast itself into a thousand hells than enter the presence of God.",
+        "pt-BR": "Parte III, Capítulo VI. A Alma faz várias perguntas a nosso Senhor. — O que os mártires sofreram por esse amor. — Que a caridade é o caminho mais curto e mais seguro para a salvação, e que sem ela a Alma preferiria lançar-se em mil infernos a entrar na presença de Deus."
       }
     },
     {
       "id": "p3c07",
       "title": {
-        "en-US": "Part III, Chapter VII. Our Lord questions the Soul concerning the love she feels and on what he has said to her.--The Soul responds according to her ability, but cannot express the intensity of her love.--She asks our Lord how the loving Soul can live on earth, and concerning her condition."
+        "en-US": "Part III, Chapter VII. Our Lord questions the Soul concerning the love she feels and on what he has said to her.--The Soul responds according to her ability, but cannot express the intensity of her love.--She asks our Lord how the loving Soul can live on earth, and concerning her condition.",
+        "pt-BR": "Parte III, Capítulo VII. Nosso Senhor interroga a Alma acerca do amor que ela sente e do que ele lhe disse. — A Alma responde segundo a sua capacidade, mas não consegue exprimir a intensidade do seu amor. — Pergunta a nosso Senhor como a Alma amante pode viver na terra, e acerca da sua condição."
       }
     },
     {
       "id": "p3c08",
       "title": {
-        "en-US": "Part III, Chapter VIII. Of the condition of the loving Soul.--How God delays imparting to her the knowledge of her defects, since she could not endure it.--She has no repose so long as she suspects the existence of any fault by which her Spirit is hindered of its satisfaction."
+        "en-US": "Part III, Chapter VIII. Of the condition of the loving Soul.--How God delays imparting to her the knowledge of her defects, since she could not endure it.--She has no repose so long as she suspects the existence of any fault by which her Spirit is hindered of its satisfaction.",
+        "pt-BR": "Parte III, Capítulo VIII. Da condição da Alma amante. — Como Deus adia dar-lhe o conhecimento dos seus defeitos, pois ela não o poderia suportar. — Ela não tem repouso enquanto suspeita da existência de alguma falta pela qual o seu Espírito seja impedido de se satisfazer."
       }
     },
     {
       "id": "p3c09",
       "title": {
-        "en-US": "Part III, Chapter IX. Of the condition of the Body, and in what suffering Humanity found itself, living as though dead.--How God provided for it.--Of the joy experienced by the Soul in the interchange of love, and how she is left like one dead when deprived of it."
+        "en-US": "Part III, Chapter IX. Of the condition of the Body, and in what suffering Humanity found itself, living as though dead.--How God provided for it.--Of the joy experienced by the Soul in the interchange of love, and how she is left like one dead when deprived of it.",
+        "pt-BR": "Parte III, Capítulo IX. Da condição do Corpo e do sofrimento em que se achava a Humanidade, vivendo como se estivesse morta. — Como Deus proveu a ela. — Da alegria que a Alma experimenta no intercâmbio de amor, e como fica como morta quando dele privada."
       }
     },
     {
       "id": "p3c10",
       "title": {
-        "en-US": "Part III, Chapter X. How the Soul, the heart, and the Spirit of this creature are devoid of form, and employed in an occupation which cannot be known by their means.--That the heart becomes the tabernacle of God, into which he infuses many graces and consolations, which produce admirable fruits.--That few creatures are led by this road.--Of the nudity of the Spirit and of its union with God."
+        "en-US": "Part III, Chapter X. How the Soul, the heart, and the Spirit of this creature are devoid of form, and employed in an occupation which cannot be known by their means.--That the heart becomes the tabernacle of God, into which he infuses many graces and consolations, which produce admirable fruits.--That few creatures are led by this road.--Of the nudity of the Spirit and of its union with God.",
+        "pt-BR": "Parte III, Capítulo X. Como a Alma, o coração e o Espírito desta criatura estão desprovidos de forma e empregados numa ocupação que não pode ser conhecida por meio deles. — Que o coração se torna o tabernáculo de Deus, no qual ele infunde muitas graças e consolações, que produzem frutos admiráveis. — Que poucas criaturas são conduzidas por este caminho. — Da nudez do Espírito e da sua união com Deus."
       }
     },
     {
       "id": "p3c11",
       "title": {
-        "en-US": "Part III, Chapter XI. Of the secret means used by God for the purification of man.--Of the loving care he takes of him.--How he sweetly leads him by love, and does not allow him to work for his own advantage.--That true nakedness of spirit cannot be expressed by words."
+        "en-US": "Part III, Chapter XI. Of the secret means used by God for the purification of man.--Of the loving care he takes of him.--How he sweetly leads him by love, and does not allow him to work for his own advantage.--That true nakedness of spirit cannot be expressed by words.",
+        "pt-BR": "Parte III, Capítulo XI. Dos meios secretos usados por Deus para a purificação do homem. — Do cuidado amoroso que tem dele. — Como o conduz docemente pelo amor e não permite que trabalhe para o seu próprio proveito. — Que a verdadeira nudez de espírito não pode ser expressa por palavras."
       }
     },
     {
       "id": "p3c12",
       "title": {
-        "en-US": "Part III, Chapter XII. Exclamations of the Soul upon the blindness which creatures offer to the love of God.--Of the secret operations of God in man, arousing and admonishing him with love.--The Soul inquires concerning this work, and desires to know what grace is, and what is the ray of love."
+        "en-US": "Part III, Chapter XII. Exclamations of the Soul upon the blindness which creatures offer to the love of God.--Of the secret operations of God in man, arousing and admonishing him with love.--The Soul inquires concerning this work, and desires to know what grace is, and what is the ray of love.",
+        "pt-BR": "Parte III, Capítulo XII. Exclamações da Alma sobre a cegueira que as criaturas opõem ao amor de Deus. — Das operações secretas de Deus no homem, despertando-o e admoestando-o com amor. — A Alma pergunta acerca dessa obra e deseja saber o que é a graça e o que é o raio de amor."
       }
     },
     {
       "id": "p3c13",
       "title": {
-        "en-US": "Part III, Chapter XIII. That love cannot be comprehended, and that the heart filled with it lives content.--Of the great mercy which God shows man in this life.--That his justice becomes apparent at the moment when the Soul leaves the body and passes to its destined place.--That the Soul can find repose in God only."
+        "en-US": "Part III, Chapter XIII. That love cannot be comprehended, and that the heart filled with it lives content.--Of the great mercy which God shows man in this life.--That his justice becomes apparent at the moment when the Soul leaves the body and passes to its destined place.--That the Soul can find repose in God only.",
+        "pt-BR": "Parte III, Capítulo XIII. Que o amor não pode ser compreendido e que o coração cheio dele vive contente. — Da grande misericórdia que Deus mostra ao homem nesta vida. — Que a sua justiça se manifesta no momento em que a Alma deixa o corpo e passa ao lugar que lhe é destinado. — Que a Alma só pode achar repouso em Deus."
       }
     }
   ]
