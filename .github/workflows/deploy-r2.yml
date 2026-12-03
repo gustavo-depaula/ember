@@ -125,7 +125,11 @@ jobs:
         run: |
           python3 scripts/r2-sync.py _site --exclude 'hearth/*' --exclude '_build/*' --last '*.html' \
             --delete --keep-list .deploy/kept-pages.txt \
-            --manifest _build/site-manifest.json.gz $R2_FULL
+            --manifest _build/site-manifest.json.gz --changed .deploy/changed.txt $R2_FULL
           node apps/site/scripts/plan-build.mjs state _site/hearth/v2/catalog.json \
             .deploy/plan.json .deploy/site-state.json
           python3 scripts/r2-sync.py --put _build/site-state.json .deploy/site-state.json
+
+      # Bing and the other IndexNow engines hear of the changed pages now, not at their next crawl.
+      - name: Announce changed pages
+        run: node apps/site/scripts/indexnow.mjs _site .deploy/changed.txt
