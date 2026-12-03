@@ -18,13 +18,19 @@
   },
   "composed": "1858",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "gueranger/jansenisme",
   "editions": {
     "fr-FR": {
       "editor": "Revue de l’Anjou et du Maine (Angers, Cosnier et Lachèse)",
       "year": 1858
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,31 +47,36 @@
     {
       "id": "1-article",
       "title": {
-        "fr-FR": "Premier article"
+        "fr-FR": "Premier article",
+        "pt-BR": "Primeiro artigo"
       }
     },
     {
       "id": "2-article",
       "title": {
-        "fr-FR": "Deuxième article"
+        "fr-FR": "Deuxième article",
+        "pt-BR": "Segundo artigo"
       }
     },
     {
       "id": "3-article",
       "title": {
-        "fr-FR": "Troisième et dernier article"
+        "fr-FR": "Troisième et dernier article",
+        "pt-BR": "Terceiro e último artigo"
       }
     },
     {
       "id": "4-chronique-polemique",
       "title": {
-        "fr-FR": "Chronique : polémique"
+        "fr-FR": "Chronique : polémique",
+        "pt-BR": "Crônica: polêmica"
       }
     },
     {
       "id": "5-chronique-bernier",
       "title": {
-        "fr-FR": "Chronique : réponses à l’abbé Bernier"
+        "fr-FR": "Chronique : réponses à l’abbé Bernier",
+        "pt-BR": "Crônica: respostas ao abade Bernier"
       }
     }
   ]

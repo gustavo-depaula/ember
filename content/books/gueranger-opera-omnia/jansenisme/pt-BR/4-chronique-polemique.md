@@ -1,0 +1,35 @@
+# Crônica: polêmica
+
+O abade Bernier dirige-nos a seguinte carta:
+
+Ao Sr. diretor da *Revue de l’Anjou et du Maine*.
+
+Senhor Diretor,
+
+Introduziram-se, na nota que o senhor juntou ao meu artigo em resposta ao Rev. Pe. abade de Solesmes, algumas inexatidões, imputáveis a preocupações que puseram em falta a sua memória. Peço à sua justiça uma simples retificação dos fatos e, para isso, a publicação, no próximo número da sua Revista, das particularidades seguintes, que afirmo da maneira mais positiva, porque delas guardo uma lembrança tão clara e precisa quanto possível:
+
+1.º Quando o encontrei fortuitamente, no decorrer do mês de agosto último, na saída da rua Chaperonnière, o senhor perguntou-me se eu não lhe daria algum artigo para a sua Revista; era a segunda vez que me honrava com semelhante pedido. Respondi-lhe que nada tinha a oferecer-lhe, senão um trabalho já antigo sobre o jansenismo, que, para entrar na especialidade da sua Revista, precisaria de alguns acréscimos relativos a Henri Arnauld. O senhor convidou-me a dar-lhe esse complemento e a entregá-lo.
+
+2.º Poucos dias depois, o senhor estava às vésperas da sua partida para as férias. Fui, não oferecer-lhe um artigo, mas entregar-lhe um artigo que eu lhe propusera, a pedido reiterado da sua parte.
+
+3.º Li-lhe o manuscrito. O senhor sugeriu-me a ideia de uma modificação num ponto acessório; adotei a sua ideia e completei-a no seu sentido. O senhor não pediu nenhuma outra modificação e não mostrou a menor hesitação quanto à admissão e à inserção do artigo.
+
+4.º O senhor reservou-se o direito, muito natural, de juntar ao texto, se o julgasse oportuno, algumas notas, para declinar a solidariedade com as asserções a que não lhe conviesse parecer associar-se; mas não houve uma só palavra, no decorrer da nossa conversa, que me pudesse fazer adivinhar que, ao aceitar o meu artigo, o senhor se reservava o direito de combatê-lo, de refutá-lo, como diz, na própria coletânea cujas portas lhe abria; nada, absolutamente nada, foi de natureza a fazer-me pressentir esta lamentável controvérsia, na qual cedi de antemão a honra da última palavra a quem quer que a ambicione, mas que a ninguém será dado encerrar a contento dos espíritos judiciosos antes de ter citado, discutido e comparado os diversos monumentos da história do jansenismo.
+
+Receba, Senhor, etc. BERNIER, cônego.
+
+Se nos tivéssemos deixado dominar por uma preocupação a ponto de cometer uma injustiça ou um erro grave, julgaríamos nada ter de melhor a fazer do que confessar os nossos erros e repará-los. Esse dever não nos parece penoso de cumprir para com quem quer que seja; em todo caso, não poderia haver hesitação da nossa parte diante de um eclesiástico tão honrado como o abade Bernier. Mas passamos várias vezes pelo crivo da consciência todas as expressões contidas na nossa nota de 1.º de março, e não encontramos uma só que justificasse a reclamação que se acaba de ler. Mais ainda: procuramos em vão, na própria carta do abade Bernier, a indicação das inexatidões de que se queixa.
+
+Que dissemos, com efeito? Que o Sr. Bernier viera propor-nos um estudo sobre o jansenismo, e que tínhamos aceitado esse trabalho porque a doutrina da Igreja nele estava sãmente exposta, mas sem dissimular ao autor que os nossos sentimentos não estavam de acordo com os seus a respeito de certos fatos sobre os quais as opiniões são livres.
+
+Ora, nada disso é contestado. O Sr. Bernier apenas faz questão de observar: 1.º que, se nos apresentou o seu artigo sobre o jansenismo, foi porque lhe tínhamos pedido várias vezes que escrevesse na Revista; 2.º que, embora nos reservássemos o direito de declinar a responsabilidade de algumas passagens desse artigo, não lhe tínhamos manifestado a intenção de refutá-las.
+
+Essas duas observações são perfeitamente exatas, e não sentimos repugnância alguma em torná-las públicas. O Sr. Bernier foi um dos redatores mais justamente estimados da antiga Revue de l’Anjou. É um escritor sério e instruído, e todos aqui ainda se lembram da sua encantadora e espirituosa notícia sobre o Colégio de Beaupreau. É, pois, muito natural que, ao assumir a direção da Revue de l’Anjou et du Maine, tenhamos tido por honra assegurar-nos a sua colaboração. Mas teremos contraído, só por isso, o compromisso implícito de não combater nenhuma das opiniões que lhe deixamos a liberdade de exprimir na nossa coletânea? Afirmá-lo seria exigir de nós uma abdicação sem dignidade e de todo insólita na imprensa.
+
+O abade Bernier estabelece entre o direito de declinar a responsabilidade de um artigo e o de refutá-lo uma distinção que não podemos admitir. Se o diretor de um jornal ou de uma revista pode declarar que não partilha uma opinião à qual, contudo, dá publicidade, pode evidentemente, e sem explicação prévia, apresentar todas as provas que julgar necessárias em apoio da sua discordância. A única obrigação que lhe é imposta é evitar toda palavra ofensiva ou injuriosa: nunca pensamos em eximir-nos dela.
+
+Há pouco tempo, o Rev. Pe. Dom Guéranger, num dos seus artigos sobre o Naturalismo, emitiu um juízo que pareceu contestável ao Univers. Não somente esse jornal declarou que não o adotava, mas anunciou ainda que daria a conhecer em que a sua doutrina difere da tese do douto beneditino. Não pensamos que o Rev. Pe. abade de Solesmes tenha levantado a menor queixa a esse respeito.
+
+Qual é o objetivo da carta do Sr. Bernier? Provar que não é responsável pela controvérsia travada? Que o Sr. Bernier não tenha tido o desígnio de suscitar uma polêmica, cremo-lo sem dificuldade. Ninguém, porém, lhe ditou as páginas que a provocaram, nem o obrigou a entregá-las à impressão. Ao publicá-las, fosse qual fosse o nosso sentimento pessoal, expunha-se a ser contraditado, aqui ou alhures, pouco importa. Podia ainda, talvez, responder ao Rev. Pe. abade de Solesmes de modo a ter a honra da última palavra e tornar inútil qualquer protesto da nossa parte. A responsabilidade do debate recai, pois, bem realmente sobre ele. Mas, confessamo-lo de bom grado, recai também sobre nós. É verdade que não achamos o fardo pesado demais, porque, a nosso ver, o perigo está muito menos na discussão em si mesma do que nas asserções sustentadas pelo Sr. Bernier. – Por que, objetar-nos-ão, se as julgais perigosas, consentistes em difundi-las? – Já o dissemos: porque pertencem ao domínio livre. Mas pensamos que convinha pôr ao lado delas apreciações que cremos mais justas, e, repetimo-lo, teríamos tentado cumprir essa tarefa se o Rev. Pe. Dom Guéranger não se tivesse encarregado dela.
+
+A discussão prossegue, fecunda em ensinamentos, e faltam-lhe apenas algumas páginas para ficar esgotada: os leitores julgarão, e “os espíritos judiciosos” reconhecerão de que lado “os diversos monumentos da história do jansenismo” foram mais bem estudados. Resta-nos apenas exprimir um voto: que o abade Bernier, a quem a Revista está aberta hoje como o estava ontem, permaneça para conosco nos sentimentos de afetuosa estima que sempre nos testemunhou. Quanto a nós, nada poderia alterar o respeito que o seu caráter nos inspira.
