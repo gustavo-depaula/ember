@@ -9,7 +9,7 @@ import { churchById, countryName, nearestChurches, placeOf } from '~/lib/massTim
 import { stateAbbreviation } from '~/lib/massTimes/places'
 import { weekLine } from '~/lib/massTimes/summary'
 import { makeT } from '~/lib/massTimes/t'
-import { churchHtml } from '~/lib/massTimes/view'
+import { churchHtml, churchLede } from '~/lib/massTimes/view'
 import { href } from '~/routes'
 
 interface Props {
@@ -32,7 +32,6 @@ const church = {
 const { country, region, city, neighbourhood } = await placeOf(found)
 const name = church.longName ?? church.name
 const where = [church.city, church.region].filter(Boolean).join(', ')
-const html = churchHtml(church, { t, locale, churchHref: (other) => href.church(locale, other) })
 // The title is the church as it is searched, "Paróquia São José, Goiânia (GO)"; the description
 // leads with its times, which is what the searcher came for.
 const abbreviation = region && stateAbbreviation(country.code, region.slug)
@@ -47,6 +46,8 @@ const description = [
 ]
   .filter(Boolean)
   .join(' ')
+const lede = churchLede(church, { name, where: shortWhere, week: masses, locale, appHref: href.landing(locale) })
+const html = churchHtml(church, { t, locale, lede, churchHref: (other) => href.church(locale, other) })
 const nearby = nearestChurches(found, region?.churches ?? country.churches)
 
 const trail = [

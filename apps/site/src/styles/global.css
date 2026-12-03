@@ -1996,6 +1996,27 @@ main {
   line-height: 24px;
 }
 
+/* A church page's opening: the week's Masses in a sentence, then where they come from. */
+.mt-answer {
+  margin-top: var(--space-md);
+  font-size: 19px;
+  line-height: 28px;
+  text-wrap: pretty;
+}
+
+.mt-provenance {
+  margin-top: var(--space-xs);
+  font-size: 14px;
+  line-height: 20px;
+  font-style: italic;
+  color: var(--color-secondary);
+}
+
+.mt-provenance a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .mt-next {
   display: flex;
   align-items: baseline;
