@@ -18,13 +18,19 @@
   },
   "composed": "1686",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/ecrits-pour-les-nouveaux-catholiques",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,73 +47,85 @@
     {
       "id": "lettre-pastorale",
       "title": {
-        "fr-FR": "Lettre pastorale aux nouveaux catholiques de son diocèse, pour les exhorter à faire leurs Pâques"
+        "fr-FR": "Lettre pastorale aux nouveaux catholiques de son diocèse, pour les exhorter à faire leurs Pâques",
+        "pt-BR": "Carta pastoral aos novos católicos da sua diocese, para exortá-los a cumprir a Páscoa"
       }
     },
     {
       "id": "adoration-de-la-croix",
       "title": {
-        "fr-FR": "Lettre à un protestant converti, sur l’adoration de la croix"
+        "fr-FR": "Lettre à un protestant converti, sur l’adoration de la croix",
+        "pt-BR": "Carta a um protestante convertido, sobre a adoração da cruz"
       }
     },
     {
       "id": "reglement",
       "title": {
-        "fr-FR": "Règlement pour les filles de la propagation de la foi, établies en la ville de Metz"
+        "fr-FR": "Règlement pour les filles de la propagation de la foi, établies en la ville de Metz",
+        "pt-BR": "Regra para as Filhas da Propagação da Fé, estabelecidas na cidade de Metz"
       },
       "children": [
         {
           "id": "reglement-chap-001",
           "title": {
-            "fr-FR": "Préface"
+            "fr-FR": "Préface",
+            "pt-BR": "Prefácio"
           }
         },
         {
           "id": "reglement-chap-002",
           "title": {
-            "fr-FR": "Chapitre Premier. Quel est rétablissement de ce séminaire, et des personnes qui doivent y être reçues"
+            "fr-FR": "Chapitre Premier. Quel est rétablissement de ce séminaire, et des personnes qui doivent y être reçues",
+            "pt-BR": "Capítulo primeiro. Qual é o estabelecimento deste seminário, e das pessoas que nele devem ser recebidas"
           }
         },
         {
           "id": "reglement-chap-003",
           "title": {
-            "fr-FR": "Chapitre II. Des vertus principales qui doivent être pratiquées dans le séminaire"
+            "fr-FR": "Chapitre II. Des vertus principales qui doivent être pratiquées dans le séminaire",
+            "pt-BR": "Capítulo II. Das virtudes principais que devem ser praticadas no seminário"
           }
         },
         {
           "id": "reglement-chap-004",
           "title": {
-            "fr-FR": "Chapitre III. Pratiques de dévotion, et occupations de charité ordinaires dans la maison"
+            "fr-FR": "Chapitre III. Pratiques de dévotion, et occupations de charité ordinaires dans la maison",
+            "pt-BR": "Capítulo III. Práticas de devoção e ocupações de caridade ordinárias na casa"
           }
         },
         {
           "id": "reglement-chap-005",
           "title": {
-            "fr-FR": "Chapitre IV. Du gouvernement du séminaire, et de la police qui y sera gardée"
+            "fr-FR": "Chapitre IV. Du gouvernement du séminaire, et de la police qui y sera gardée",
+            "pt-BR": "Capítulo IV. Do governo do seminário e da ordem que nele se guardará"
           }
         },
         {
           "id": "reglement-chap-006",
           "title": {
-            "fr-FR": "Chapitre V. Du travail, ensemble du silence et de l'amour de la retraite"
+            "fr-FR": "Chapitre V. Du travail, ensemble du silence et de l'amour de la retraite",
+            "pt-BR": "Capítulo V. Do trabalho, juntamente com o silêncio e o amor ao recolhimento"
           }
         },
         {
           "id": "reglement-chap-007",
           "title": {
-            "fr-FR": "Chapitre VI. Des lieux réguliers et des officières de la maison"
+            "fr-FR": "Chapitre VI. Des lieux réguliers et des officières de la maison",
+            "pt-BR": "Capítulo VI. Dos lugares regulares e das oficiais da casa"
           }
         },
         {
           "id": "reglement-chap-008",
           "title": {
-            "fr-FR": "Chapitre VII Et Dernier. Distribution des heures du jour, suivant le précédent Règlement"
+            "fr-FR": "Chapitre VII Et Dernier. Distribution des heures du jour, suivant le précédent Règlement",
+            "pt-BR": "Capítulo VII e último. Distribuição das horas do dia, segundo a Regra precedente"
           }
         },
         {
           "id": "reglement-chap-009",
           "title": {
-            "fr-FR": "Instruction"
+            "fr-FR": "Instruction",
+            "pt-BR": "Instrução"
           }
         }
       ]
