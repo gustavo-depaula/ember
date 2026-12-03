@@ -1,0 +1,27 @@
+# Não hão de ser as boas mulheres rueiras, visitadoras e vagabundas, mas hão de amar muito o recolhimento e acostumar-se a ficar em casa.
+
+> *Rodeou todos os cantos da sua casa,* *e não comeu o pão de balde.*
+
+> PROVÉRBIOS
+
+Quer dizer que, ao levantar-se, a mulher há de prover a todas as coisas da sua casa e pôr nelas ordem, e que não há de fazer o que muitas das de agora fazem: umas, mal põem os pés no chão, ou antes de os porem, estando ainda na cama, tratam logo do desjejum, como se tivessem passado a noite cavando. Outras sentam-se com o seu espelho à obra da sua pintura, e ficam nela cravadas três ou quatro horas, e passa o meio-dia, e vem o marido comer e não há coisa posta em ordem. E fala Salomão aqui desta diligência, não porque não tivesse falado dela antes, mas para deixá-la, com o repetir, mais firme na memória, como coisa importante, e como quem conhecia das mulheres quão mal se habituam ao cuidado e quão inclinadas são ao regalo. E di-lo também porque, dizendo à mulher que rodeie a sua casa, lhe quer ensinar o espaço por onde a mulher há de mover os pés, e os lugares por onde há de andar, e, como se disséssemos, o campo da sua carreira, que é a sua própria casa, e não as ruas, nem as praças, nem as hortas, nem as casas alheias. “Rodeou, diz, os cantos da sua casa”; para que se entenda que o seu andar há de ser em sua casa, e que há de estar sempre presente em todos os cantos dela, e que, porque há de estar sempre ali presente, por isso não há de andar fora nunca; e que, porque os seus pés são para rodear os seus cantos, entenda que não os tem para rodear os campos e as ruas. Não dissemos acima que o fim para que Deus ordenou a mulher e a deu por companhia ao marido foi para que lhe guardasse a casa, e para que o que ele ganhasse nos ofícios e contratações de fora, trazido para casa, a mulher o tivesse em guarda e fosse como a sua chave? Pois, se é por ofício natural guarda da casa, como se permite que seja rueira e visitadora e vagabunda? Que diz São Paulo ao seu discípulo Tito que ensine às mulheres casadas? “Que sejam prudentes, diz, e que sejam honestas e que amem os seus maridos, e que tenham cuidado das suas casas[^130].” Onde dizemos “que tenham cuidado das suas casas”, o original diz assim: “E que sejam guardas da sua casa.” Por que deu Deus às mulheres as forças fracas e os membros moles, senão porque as criou, não para serem estafetas, mas para estarem sentadas no seu canto?
+
+A mulher rueira perverte o seu natural próprio. E, como os peixes, enquanto estão dentro da água, discorrem por ela e andam e voam ligeiros, mas, se por acaso os tiram dali, ficam sem se poder mexer, assim a boa mulher, quanto há de ser pronta e ligeira das suas portas para dentro, tanto se há de ter por coxa e entrevada para fora delas. E, pois Deus não as dotou nem do engenho que pedem os negócios maiores, nem das forças que são necessárias para a guerra e o campo, meçam-se pelo que são e contentem-se com o que é da sua sorte, e entendam na sua casa e andem nela, pois Deus as fez só para ela. Os chineses, ao nascerem as meninas, torcem-lhes os pés, para que, quando forem mulheres, não os tenham para sair fora, e porque, para andar em sua casa, aqueles pés torcidos lhes bastam. Como os homens são para o público, assim as mulheres para o recolhimento; e, como é dos homens o falar e o sair à luz, assim é delas o encerrar-se e encobrir-se.
+
+Até na igreja, aonde as levam a necessidade da religião e o serviço de Deus, quer São Paulo[^131] que estejam tão cobertas que mal os homens as vejam; e consentirá que por seu capricho voem pelas praças e ruas, fazendo alarde de si? Que há de fazer fora da sua casa a que não tem nenhuma das partes que pedem as coisas que fora dela se tratam? Forçoso é que, como a experiência ensina, pois não têm saber para os negócios de substância, tratem, quando saem, de ninharias e miudezas; e forçoso é que, pois não é do seu ofício nem do seu natural fazer o que pede valor, façam o ofício contrário. E assim é que as que, encerradas e ocupadas em suas casas, as melhoram, andando fora delas as destroem. E as que, andando pelos seus cantos, ganhariam as vontades e edificariam as consciências dos seus maridos, visitando as ruas corrompem os corações alheios e amolecem as almas dos que as veem, elas que, por serem moles, foram feitas para a sombra e para o segredo das suas paredes. E, se é próprio da mulher má vaguear pelas ruas, como Salomão o diz nos *Provérbios*[^132], bem se segue que há de ser propriedade da boa sair poucas vezes em público. Diz bem um personagem do poeta Menandro[^133]:
+
+> “À boa mulher é próprio e bom estar continuamente na sua morada, pois o vaguear por fora é das vis.”
+
+E não pensem por isso que não serão conhecidas ou estimadas se guardarem a sua casa, porque, ao contrário, nenhuma coisa há que tanto as faça prezar como o assistir nela ao seu ofício; como de Teano, a pitagórica[^1008], que, sendo perguntada por outra como viria a ser assinalada e nomeada, escrevem que respondeu[^134]: fiando e tecendo e tendo conta do seu canto. Porque sempre às que assim o fazem lhes sucede o que logo se segue. Isto é:
+
+[^1008]: *Nota do tradutor:* Teano, mulher da escola de Pitágoras, a quem a tradição antiga atribui sentenças e cartas sobre a vida doméstica.
+
+[^130]: Tito 2:4, 5.
+
+[^131]: 1 Coríntios 11.
+
+[^132]: Cap. 7, v. 10.
+
+[^133]: Apud Stobæum, serm. LXXIV.
+
+[^134]: Sophocles in Phrixo.

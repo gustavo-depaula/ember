@@ -13,13 +13,19 @@
   },
   "composed": "1583",
   "languages": [
-    "es-ES"
+    "es-ES",
+    "pt-BR"
   ],
   "work": "luis-de-leon/perfecta-casada",
   "editions": {
     "es-ES": {
       "editor": "Montaner y Simón, Barcelona (edición ilustrada)",
       "year": 1898
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "es-ES",
+      "year": 2026
     }
   },
   "sources": [
@@ -40,133 +46,155 @@
     {
       "id": "introduccion",
       "title": {
-        "es-ES": "En que se habla de las leyes y condiciones del estado del matrimonio, y de la estrecha obligación que corre á la casada de emplearse en el cumplimiento dellas."
+        "es-ES": "En que se habla de las leyes y condiciones del estado del matrimonio, y de la estrecha obligación que corre á la casada de emplearse en el cumplimiento dellas.",
+        "pt-BR": "Em que se fala das leis e condições do estado do matrimônio, e da estreita obrigação que cabe à casada de se empregar no cumprimento delas."
       }
     },
     {
       "id": "cap-01",
       "title": {
-        "es-ES": "Algunas advertencias del autor para entrar á tratar de la materia."
+        "es-ES": "Algunas advertencias del autor para entrar á tratar de la materia.",
+        "pt-BR": "Algumas advertências do autor para entrar a tratar da matéria."
       }
     },
     {
       "id": "cap-02",
       "title": {
-        "es-ES": "Cuánto es menester para que una mujer sea perfecta, y lo que debe procurarlo ser la que es casada."
+        "es-ES": "Cuánto es menester para que una mujer sea perfecta, y lo que debe procurarlo ser la que es casada.",
+        "pt-BR": "Quanto é necessário para que uma mulher seja perfeita, e quanto deve procurar sê-lo a que é casada."
       }
     },
     {
       "id": "cap-03",
       "title": {
-        "es-ES": "Qué confianza ha de engendrar la buena mujer en el pecho del marido, y de cómo pertenece al oficio de la casada la guarda de la hacienda, que consiste en que no sea gastadora."
+        "es-ES": "Qué confianza ha de engendrar la buena mujer en el pecho del marido, y de cómo pertenece al oficio de la casada la guarda de la hacienda, que consiste en que no sea gastadora.",
+        "pt-BR": "Que confiança há de gerar a boa mulher no peito do marido, e de como pertence ao ofício da casada a guarda dos bens, que consiste em não ser gastadora."
       }
     },
     {
       "id": "cap-04",
       "title": {
-        "es-ES": "De la obligación que tienen los casados de amarse y descansarse en los trabajos mutuamente."
+        "es-ES": "De la obligación que tienen los casados de amarse y descansarse en los trabajos mutuamente.",
+        "pt-BR": "Da obrigação que têm os casados de se amarem e de se aliviarem mutuamente nos trabalhos."
       }
     },
     {
       "id": "cap-05",
       "title": {
-        "es-ES": "Por qué se vale el Espíritu Santo de la mujer de un labrador para dechado de las perfectas casadas; y cómo todas ellas, por más ricas y nobles que sean, deben trabajar y ser hacendosas."
+        "es-ES": "Por qué se vale el Espíritu Santo de la mujer de un labrador para dechado de las perfectas casadas; y cómo todas ellas, por más ricas y nobles que sean, deben trabajar y ser hacendosas.",
+        "pt-BR": "Por que o Espírito Santo se vale da mulher de um lavrador como modelo das perfeitas casadas; e como todas elas, por mais ricas e nobres que sejam, devem trabalhar e ser diligentes."
       }
     },
     {
       "id": "cap-06",
       "title": {
-        "es-ES": "Declárase qué es ser mujer casera, y del modo que debe acrescentar la hacienda."
+        "es-ES": "Declárase qué es ser mujer casera, y del modo que debe acrescentar la hacienda.",
+        "pt-BR": "Declara-se o que é ser mulher caseira, e de que modo deve acrescentar os bens."
       }
     },
     {
       "id": "cap-07",
       "title": {
-        "es-ES": "Pondérase la obligación de madrugar en las casadas, y se persuade á ello con una hermosa descripción de las delicias que suele traer consigo la mañana. Avísase también que el levantarse temprano de la cama ha de ser para arreglar á los criados y proveer á la familia."
+        "es-ES": "Pondérase la obligación de madrugar en las casadas, y se persuade á ello con una hermosa descripción de las delicias que suele traer consigo la mañana. Avísase también que el levantarse temprano de la cama ha de ser para arreglar á los criados y proveer á la familia.",
+        "pt-BR": "Pondera-se a obrigação que têm as casadas de madrugar, e persuade-se a isso com uma formosa descrição das delícias que a manhã costuma trazer consigo. Adverte-se também que o levantar-se cedo da cama há de ser para pôr em ordem os criados e prover à família."
       }
     },
     {
       "id": "cap-08",
       "title": {
-        "es-ES": "La perfecta casada no sólo ha de cuidar de abastecer su casa y conservar lo que el marido adquiere, sino que ha de adelantar también la hacienda."
+        "es-ES": "La perfecta casada no sólo ha de cuidar de abastecer su casa y conservar lo que el marido adquiere, sino que ha de adelantar también la hacienda.",
+        "pt-BR": "A perfeita casada não só há de cuidar de abastecer a sua casa e conservar o que o marido adquire, mas há de fazer prosperar também os bens."
       }
     },
     {
       "id": "cap-09",
       "title": {
-        "es-ES": "Cuánto debe evitar la mujer buena el ocio, y de los vicios y malas resultas que de él nacen."
+        "es-ES": "Cuánto debe evitar la mujer buena el ocio, y de los vicios y malas resultas que de él nacen.",
+        "pt-BR": "Quanto a boa mulher deve evitar o ócio, e dos vícios e maus efeitos que dele nascem."
       }
     },
     {
       "id": "cap-10",
       "title": {
-        "es-ES": "Ha de ser la perfecta casada piadosa con los pobres y necesitados; pero debe ir con cuidado en ver á quién admite en casa y favorece."
+        "es-ES": "Ha de ser la perfecta casada piadosa con los pobres y necesitados; pero debe ir con cuidado en ver á quién admite en casa y favorece.",
+        "pt-BR": "Há de ser a perfeita casada compassiva com os pobres e necessitados; mas deve ter cuidado em ver a quem admite em casa e favorece."
       }
     },
     {
       "id": "cap-11",
       "title": {
-        "es-ES": "Del buen trato y apacible condición con que se deben portar las señoras con sus sirvientas y criadas."
+        "es-ES": "Del buen trato y apacible condición con que se deben portar las señoras con sus sirvientas y criadas.",
+        "pt-BR": "Do bom trato e da condição afável com que as senhoras devem portar-se com as suas servas e criadas."
       }
     },
     {
       "id": "cap-12",
       "title": {
-        "es-ES": "De cómo el traje y la manera de vestir de la perfecta casada ha de ser conforme á lo que pide la honestidad y la razón. Aféase el uso de los afeites, y condénanse las galas y atavíos, no sólo con razones tomadas de la misma naturaleza de las cosas, sino también con dichos y sentencias de los Padres de la Iglesia y autoridades de la Sagrada Escritura."
+        "es-ES": "De cómo el traje y la manera de vestir de la perfecta casada ha de ser conforme á lo que pide la honestidad y la razón. Aféase el uso de los afeites, y condénanse las galas y atavíos, no sólo con razones tomadas de la misma naturaleza de las cosas, sino también con dichos y sentencias de los Padres de la Iglesia y autoridades de la Sagrada Escritura.",
+        "pt-BR": "De como o traje e a maneira de vestir da perfeita casada hão de ser conformes ao que pedem a honestidade e a razão. Reprova-se o uso dos cosméticos, e condenam-se as galas e atavios, não só com razões tiradas da própria natureza das coisas, mas também com ditos e sentenças dos Padres da Igreja e autoridades da Sagrada Escritura."
       }
     },
     {
       "id": "cap-13",
       "title": {
-        "es-ES": "La buena mujer ha de ser dicha, gloria, feliz suerte y bendición de su marido."
+        "es-ES": "La buena mujer ha de ser dicha, gloria, feliz suerte y bendición de su marido.",
+        "pt-BR": "A boa mulher há de ser ventura, glória, feliz sorte e bênção do seu marido."
       }
     },
     {
       "id": "cap-14",
       "title": {
-        "es-ES": "La industria y cuidado de la buena casada han de llegar, no sólo á lo que basta en su casa, sino aun á lo que sobra."
+        "es-ES": "La industria y cuidado de la buena casada han de llegar, no sólo á lo que basta en su casa, sino aun á lo que sobra.",
+        "pt-BR": "A indústria e o cuidado da boa casada hão de chegar não só ao que basta em sua casa, mas ainda ao que sobra."
       }
     },
     {
       "id": "cap-15",
       "title": {
-        "es-ES": "De la templanza y medio que ha de observar la perfecta mujer en su condición y trato."
+        "es-ES": "De la templanza y medio que ha de observar la perfecta mujer en su condición y trato.",
+        "pt-BR": "Da temperança e da medida que a perfeita mulher há de guardar na sua condição e trato."
       }
     },
     {
       "id": "cap-16",
       "title": {
-        "es-ES": "Cuánto importa que las mujeres no hablen mucho y que sean apacibles y de condición suave."
+        "es-ES": "Cuánto importa que las mujeres no hablen mucho y que sean apacibles y de condición suave.",
+        "pt-BR": "Quanto importa que as mulheres não falem muito e que sejam afáveis e de condição suave."
       }
     },
     {
       "id": "cap-17",
       "title": {
-        "es-ES": "No han de ser las buenas mujeres callejeras, visitadoras y vagabundas, sino que han de amar mucho el retiro y se han de acostumbrar á estarse en casa."
+        "es-ES": "No han de ser las buenas mujeres callejeras, visitadoras y vagabundas, sino que han de amar mucho el retiro y se han de acostumbrar á estarse en casa.",
+        "pt-BR": "Não hão de ser as boas mulheres rueiras, visitadoras e vagabundas, mas hão de amar muito o recolhimento e acostumar-se a ficar em casa."
       }
     },
     {
       "id": "cap-18",
       "title": {
-        "es-ES": "De cómo pertenece al oficio de la perfecta casada hacer bueno al marido, y de la obligación que tiene la que es madre de criar por sí á los hijos."
+        "es-ES": "De cómo pertenece al oficio de la perfecta casada hacer bueno al marido, y de la obligación que tiene la que es madre de criar por sí á los hijos.",
+        "pt-BR": "De como pertence ao ofício da perfeita casada fazer bom o marido, e da obrigação que tem a que é mãe de criar ela mesma os filhos."
       }
     },
     {
       "id": "cap-19",
       "title": {
-        "es-ES": "Qué alabanzas merece la perfecta casada, y cómo para serlo es menester que esté adornada de muchas perfecciones."
+        "es-ES": "Qué alabanzas merece la perfecta casada, y cómo para serlo es menester que esté adornada de muchas perfecciones.",
+        "pt-BR": "Que louvores merece a perfeita casada, e como para sê-lo é necessário que esteja adornada de muitas perfeições."
       }
     },
     {
       "id": "cap-20",
       "title": {
-        "es-ES": "De cómo la mujer que es buena ha de cuidar de ir limpia y aseada para mostrar así su ánimo compuesto y concertado, que ha de procurar adornar principalmente con el temor santo de Dios."
+        "es-ES": "De cómo la mujer que es buena ha de cuidar de ir limpia y aseada para mostrar así su ánimo compuesto y concertado, que ha de procurar adornar principalmente con el temor santo de Dios.",
+        "pt-BR": "De como a mulher que é boa há de cuidar de andar limpa e asseada para mostrar assim o seu ânimo composto e ordenado, que há de procurar adornar principalmente com o santo temor de Deus."
       }
     },
     {
       "id": "cap-21",
       "title": {
-        "es-ES": "Del premio y galardón que tiene Dios aparejado para la perfecta casada, no sólo en la otra vida, sino aun en este mundo."
+        "es-ES": "Del premio y galardón que tiene Dios aparejado para la perfecta casada, no sólo en la otra vida, sino aun en este mundo.",
+        "pt-BR": "Do prêmio e galardão que Deus tem preparado para a perfeita casada, não só na outra vida, mas ainda neste mundo."
       }
     }
   ]

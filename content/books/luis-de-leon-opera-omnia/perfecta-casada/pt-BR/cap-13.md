@@ -1,0 +1,11 @@
+# A boa mulher há de ser ventura, glória, feliz sorte e bênção do seu marido.
+
+> *Assinalado nas portas* *o seu marido, quando se assentar* *com os governadores do povo.*
+
+> PROVÉRBIOS
+
+Nas portas da cidade ficavam antigamente as praças, e nas praças estavam os tribunais e os assentos dos juízes e dos que se juntavam para deliberar sobre o bom governo e regimento do povo. Diz, pois, que nas praças e lugares públicos, e onde quer que se faça junta de homens principais, o homem cuja mulher for como a que aqui se descreve será por ela conhecido, assinalado e prezado entre todos. E diz isto Salomão, ou em Salomão o Espírito Santo, não só para mostrar quanto vale a virtude da boa mulher, pois dá honra a si mesma e enobrece o seu marido, mas para lhe ensinar, nesta virtude da perfeita casada de que vamos falando, qual é o sumo dela e a raia até onde há de chegar, que é ser coroa e luz e bênção e alteza do seu marido; pois é assim que todos conhecem, cantam e reverenciam, e têm por ditoso e bem-aventurado aquele a quem coube esta boa sorte: por um lado, por lhe ter cabido, porque não há joia nem possessão tão prezada nem tão invejada como a boa mulher; e, por outro, por ter merecido que lhe coubesse; porque, assim como este bem é precioso e raro, e dom propriamente dado por Deus, assim não o alcançam de Deus senão os que, temendo-o e servindo-o, o merecem com assinalada virtude. Assim o testifica o próprio Deus no *Eclesiástico*[^119]: “Boa sorte é a mulher boa, e é parte do bom prêmio dos que servem a Deus, e será dada ao homem pelas suas boas obras.” De sorte que quem tem boa mulher é estimado por ditoso em tê-la e por virtuoso em ter merecido tê-la. Donde se entende que, em muitos, a falta deste bem é por culpa deles. Porque, na verdade, o homem vicioso e dissoluto, e de condição *avessa*[^120] e retorcida, que joga os seus bens, e é um leão em sua casa, e segue a rédea solta a desonestidade, não espere nem queira ter boa mulher; porque nem a merece, nem Deus lhe quer tão mal a ela que a queira juntar a companhia tão má, e porque ele mesmo, com o seu mau exemplo e vida desvairada, a estraga e corrompe. Mas Salomão torna ao caseiro da mulher, e diz:
+
+[^119]: Eclesiástico 26:3.
+
+[^120]: Mal inclinada.
