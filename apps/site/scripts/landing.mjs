@@ -6,10 +6,15 @@
 // which it names relative to the root, are named from the root.
 //   node scripts/landing.mjs <index.html> <site dir>
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { join } from 'node:path'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
 
 const site = process.env.EMBER_SITE_URL ?? 'https://ember.dpgu.me'
 const analyticsToken = process.env.EMBER_SITE_ANALYTICS_TOKEN
+const { expo } = JSON.parse(
+  readFileSync(join(dirname(fileURLToPath(import.meta.url)), '../../app/app.json'), 'utf-8'),
+)
+const stores = [expo.ios.appStoreUrl, expo.android.playStoreUrl]
 
 /** Where each language's copy is published. */
 export const landingPaths = { en: '/app/', pt: '/pt/app/' }
@@ -27,17 +32,17 @@ const heads = {
   en: {
     lang: 'en',
     locale: 'en_US',
-    title: 'Ember — Catholic prayer',
+    title: 'Ember — Free Catholic prayer app',
     description:
-      'Pray the Rosary, the Mass and the Hours. Keep a plan of life. Read the saints. A Catholic prayer app in English and Brazilian Portuguese.',
+      'A free Catholic prayer app for iPhone and Android: pray the Rosary, the Mass and the Hours, keep a plan of life, read the saints. In English and Brazilian Portuguese.',
     card: 'Pray the Rosary, the Mass and the Hours. Keep a plan of life. Read the saints. Free on iPhone and Android.',
   },
   pt: {
     lang: 'pt-BR',
     locale: 'pt_BR',
-    title: 'Ember — Oração católica',
+    title: 'Ember — Aplicativo católico de oração gratuito',
     description:
-      'Reze o Terço, a Missa e a Liturgia das Horas. Guarde um plano de vida. Leia os santos. Um aplicativo de oração católica em português e inglês.',
+      'Um aplicativo católico de oração gratuito para iPhone e Android: reze o Terço, a Missa e a Liturgia das Horas, guarde um plano de vida, leia os santos. Em português e inglês.',
     card: 'Reze o Terço, a Missa e a Liturgia das Horas. Guarde um plano de vida. Leia os santos. Grátis no iPhone e no Android.',
   },
 }
@@ -67,6 +72,20 @@ function head(lang) {
     '<meta property="og:image:height" content="630">',
     `<meta property="og:locale" content="${h.locale}">`,
     '<meta name="twitter:card" content="summary_large_image">',
+    `<script type="application/ld+json">${JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'MobileApplication',
+      name: 'Ember',
+      description: h.description,
+      url,
+      image,
+      inLanguage: ['en', 'pt-BR'],
+      operatingSystem: 'iOS, Android',
+      applicationCategory: 'LifestyleApplication',
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+      installUrl: stores,
+      sameAs: stores,
+    }).replace(/</g, '\\u003c')}</script>`,
     ...(analyticsToken
       ? [
           `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${analyticsToken}"}'></script>`,
