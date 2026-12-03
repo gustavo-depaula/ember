@@ -15,13 +15,19 @@
   },
   "composed": 1907,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "benson/papers-of-a-pariah",
   "editions": {
     "en-US": {
       "editor": "Robert Hugh Benson (London: Smith, Elder, 1907)",
       "year": 1907
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,85 +44,99 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "At a Requiem"
+        "en-US": "At a Requiem",
+        "pt-BR": "Num Réquiem"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "On the Dulness of Irreligious People"
+        "en-US": "On the Dulness of Irreligious People",
+        "pt-BR": "Sobre a insipidez das pessoas irreligiosas"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "Intellectual Slavery"
+        "en-US": "Intellectual Slavery",
+        "pt-BR": "Escravidão intelectual"
       }
     },
     {
       "id": "chapter-04",
       "title": {
-        "en-US": "A Father in God"
+        "en-US": "A Father in God",
+        "pt-BR": "Um pai em Deus"
       }
     },
     {
       "id": "chapter-05",
       "title": {
-        "en-US": "The Sense of the Supernatural"
+        "en-US": "The Sense of the Supernatural",
+        "pt-BR": "O sentido do sobrenatural"
       }
     },
     {
       "id": "chapter-06",
       "title": {
-        "en-US": "The Mystical Sense"
+        "en-US": "The Mystical Sense",
+        "pt-BR": "O sentido místico"
       }
     },
     {
       "id": "chapter-07",
       "title": {
-        "en-US": "Holy Week"
+        "en-US": "Holy Week",
+        "pt-BR": "A Semana Santa"
       }
     },
     {
       "id": "chapter-08",
       "title": {
-        "en-US": "On the Dance as a Religious Exercise"
+        "en-US": "On the Dance as a Religious Exercise",
+        "pt-BR": "Sobre a dança como exercício religioso"
       }
     },
     {
       "id": "chapter-09",
       "title": {
-        "en-US": "Religious Persecution"
+        "en-US": "Religious Persecution",
+        "pt-BR": "A perseguição religiosa"
       }
     },
     {
       "id": "chapter-10",
       "title": {
-        "en-US": "Science and Faith"
+        "en-US": "Science and Faith",
+        "pt-BR": "Ciência e fé"
       }
     },
     {
       "id": "chapter-11",
       "title": {
-        "en-US": "Low Mass"
+        "en-US": "Low Mass",
+        "pt-BR": "A Missa rezada"
       }
     },
     {
       "id": "chapter-12",
       "title": {
-        "en-US": "Benediction"
+        "en-US": "Benediction",
+        "pt-BR": "A Bênção do Santíssimo"
       }
     },
     {
       "id": "chapter-13",
       "title": {
-        "en-US": "The Personality of the Church"
+        "en-US": "The Personality of the Church",
+        "pt-BR": "A personalidade da Igreja"
       }
     },
     {
       "id": "chapter-14",
       "title": {
-        "en-US": "Death"
+        "en-US": "Death",
+        "pt-BR": "A morte"
       }
     }
   ]
