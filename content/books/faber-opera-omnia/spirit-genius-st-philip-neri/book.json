@@ -15,13 +15,19 @@
   },
   "composed": 1850,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "faber/spirit-genius-st-philip-neri",
   "editions": {
     "en-US": {
       "editor": "Frederick William Faber (London: Henry Lucas, 1850)",
       "year": 1850
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,19 +44,22 @@
     {
       "id": "lecture-1",
       "title": {
-        "en-US": "Lecture I. St. Philip a Portrait of Jesus"
+        "en-US": "Lecture I. St. Philip a Portrait of Jesus",
+        "pt-BR": "Conferência I. São Filipe, Retrato de Jesus"
       }
     },
     {
       "id": "lecture-2",
       "title": {
-        "en-US": "Lecture II. St. Philip the Representative Saint of Modern Times"
+        "en-US": "Lecture II. St. Philip the Representative Saint of Modern Times",
+        "pt-BR": "Conferência II. São Filipe, o Santo Representativo dos Tempos Modernos"
       }
     },
     {
       "id": "lecture-3",
       "title": {
-        "en-US": "Lecture III. St. Philip in England"
+        "en-US": "Lecture III. St. Philip in England",
+        "pt-BR": "Conferência III. São Filipe na Inglaterra"
       }
     }
   ]
