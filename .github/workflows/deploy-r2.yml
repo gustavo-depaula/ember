@@ -131,5 +131,8 @@ jobs:
           python3 scripts/r2-sync.py --put _build/site-state.json .deploy/site-state.json
 
       # Bing and the other IndexNow engines hear of the changed pages now, not at their next crawl.
+      # The site is already live by this step, so a refused or unreachable IndexNow leaves the
+      # deploy green and shows as a failed step to look at; the crawlers still find the pages.
       - name: Announce changed pages
+        continue-on-error: true
         run: node apps/site/scripts/indexnow.mjs _site .deploy/changed.txt
