@@ -15,13 +15,19 @@
   },
   "composed": 1906,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "benson/richard-raynal-solitary",
   "editions": {
     "en-US": {
       "editor": "Robert Hugh Benson (London: Isbister, 1906)",
       "year": 1906
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,55 +44,64 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "How Sir John visited Master Hermit: and found him in contemplation"
+        "en-US": "How Sir John visited Master Hermit: and found him in contemplation",
+        "pt-BR": "Como Sir John visitou Mestre Eremita: e o encontrou em contemplação"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "How Master Richard fared: how he heard Mass in Saint Pancras' Church:"
+        "en-US": "How Master Richard fared: how he heard Mass in Saint Pancras' Church:",
+        "pt-BR": "Como se houve Mestre Richard: como ouviu Missa na igreja de São Pancrácio:"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "How Master Richard saw the King in Westminster Hall: and of the Mass at"
+        "en-US": "How Master Richard saw the King in Westminster Hall: and of the Mass at",
+        "pt-BR": "Como Mestre Richard viu o Rei em Westminster Hall: e da Missa no"
       }
     },
     {
       "id": "chapter-04",
       "title": {
-        "en-US": "How Master Richard cried out in Westminster Hall: and of his coming to"
+        "en-US": "How Master Richard cried out in Westminster Hall: and of his coming to",
+        "pt-BR": "Como Mestre Richard clamou em Westminster Hall: e da sua chegada a"
       }
     },
     {
       "id": "chapter-05",
       "title": {
-        "en-US": "How Master Richard took his meat: and of Master Lieutenant's whipping"
+        "en-US": "How Master Richard took his meat: and of Master Lieutenant's whipping",
+        "pt-BR": "Como Mestre Richard tomou o seu alimento: e do açoite de Mestre Tenente"
       }
     },
     {
       "id": "chapter-06",
       "title": {
-        "en-US": "How Sir John went again to the cell: and of what he saw there"
+        "en-US": "How Sir John went again to the cell: and of what he saw there",
+        "pt-BR": "Como Sir John voltou à cela: e do que viu ali"
       }
     },
     {
       "id": "chapter-07",
       "title": {
-        "en-US": "How one came to Master Priest: how Master Priest came to the King's"
+        "en-US": "How one came to Master Priest: how Master Priest came to the King's",
+        "pt-BR": "Como alguém veio a Mestre Padre: como Mestre Padre foi ter com o Rei"
       }
     },
     {
       "id": "chapter-08",
       "title": {
-        "en-US": "How Master Richard went to God"
+        "en-US": "How Master Richard went to God",
+        "pt-BR": "Como Mestre Richard foi para Deus"
       }
     },
     {
       "id": "chapter-09",
       "title": {
-        "en-US": "How lovely are Thy tabernacles: O Lord of"
+        "en-US": "How lovely are Thy tabernacles: O Lord of",
+        "pt-BR": "Quão amáveis são os vossos tabernáculos: ó Senhor dos"
       }
     }
   ]
