@@ -18,13 +18,19 @@
   },
   "composed": "1830",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "gueranger/considerations-liturgie",
   "editions": {
     "fr-FR": {
       "editor": "Mémorial catholique (Paris)",
       "year": 1830
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,49 +47,57 @@
     {
       "id": "1-article-1",
       "title": {
-        "fr-FR": "Premier article (28 février 1830)"
+        "fr-FR": "Premier article (28 février 1830)",
+        "pt-BR": "Primeiro artigo (28 de fevereiro de 1830)"
       }
     },
     {
       "id": "2-article-2",
       "title": {
-        "fr-FR": "Deuxième article (31 mars 1830)"
+        "fr-FR": "Deuxième article (31 mars 1830)",
+        "pt-BR": "Segundo artigo (31 de março de 1830)"
       }
     },
     {
       "id": "3-article-3",
       "title": {
-        "fr-FR": "Troisième article (31 mai 1830)"
+        "fr-FR": "Troisième article (31 mai 1830)",
+        "pt-BR": "Terceiro artigo (31 de maio de 1830)"
       }
     },
     {
       "id": "4-polemique-liturgies-diocesaines",
       "title": {
-        "fr-FR": "Polémique sur l’usage des liturgies diocésaines en France (2-9 juin 1830)"
+        "fr-FR": "Polémique sur l’usage des liturgies diocésaines en France (2-9 juin 1830)",
+        "pt-BR": "Polêmica sobre o uso das liturgias diocesanas na França (2-9 de junho de 1830)"
       }
     },
     {
       "id": "5-defense",
       "title": {
-        "fr-FR": "Défense des Considérations sur la liturgie catholique (15 juin 1830)"
+        "fr-FR": "Défense des Considérations sur la liturgie catholique (15 juin 1830)",
+        "pt-BR": "Defesa das Considerações sobre a liturgia católica (15 de junho de 1830)"
       }
     },
     {
       "id": "6-sur-une-reponse",
       "title": {
-        "fr-FR": "Sur une réponse de l’auteur des Considérations (3 juillet 1830)"
+        "fr-FR": "Sur une réponse de l’auteur des Considérations (3 juillet 1830)",
+        "pt-BR": "Sobre uma resposta do autor das Considerações (3 de julho de 1830)"
       }
     },
     {
       "id": "7-nouvelle-defense",
       "title": {
-        "fr-FR": "Nouvelle défense des Considérations sur la liturgie catholique (15 juillet 1830)"
+        "fr-FR": "Nouvelle défense des Considérations sur la liturgie catholique (15 juillet 1830)",
+        "pt-BR": "Nova defesa das Considerações sobre a liturgia católica (15 de julho de 1830)"
       }
     },
     {
       "id": "8-article-4",
       "title": {
-        "fr-FR": "Quatrième article (31 juillet 1830)"
+        "fr-FR": "Quatrième article (31 juillet 1830)",
+        "pt-BR": "Quarto artigo (31 de julho de 1830)"
       }
     }
   ]
