@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro'
+import { landingModified } from '~/lib/lastmod'
 import { htmlLang } from '~/lib/locale'
 import { type SitemapFile, sitemapFiles } from '~/lib/sitemap'
 
@@ -21,13 +22,18 @@ export const GET: APIRoute = ({ props, site }) => {
               )
               .join('')
           : ''
-      return `<url><loc>${abs(entry.path)}</loc>${links}</url>`
+      const lastmod = entry.lastmod ? `<lastmod>${entry.lastmod}</lastmod>` : ''
+      return `<url><loc>${abs(entry.path)}</loc>${lastmod}${links}</url>`
     })
     .join('')
   // The page that presents the app is published beside this build, not by it.
+  const landingDate = landingModified()
+  const landingLastmod = landingDate ? `<lastmod>${landingDate}</lastmod>` : ''
   const landing =
     (props as { file: SitemapFile }).file.name === 'pages'
-      ? ['/app/', '/pt/app/'].map((path) => `<url><loc>${abs(path)}</loc></url>`).join('')
+      ? ['/app/', '/pt/app/']
+          .map((path) => `<url><loc>${abs(path)}</loc>${landingLastmod}</url>`)
+          .join('')
       : ''
   return new Response(
     `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${landing}${urls}</urlset>`,

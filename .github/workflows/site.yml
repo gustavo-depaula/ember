@@ -21,9 +21,14 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # A partial clone, so the history the sitemap dates pages by comes without its files.
       - uses: actions/checkout@v4
         with:
           submodules: true
+          filter: blob:none
+
+      - name: Fetch the history
+        run: git fetch --unshallow --filter=blob:none origin
 
       - uses: pnpm/action-setup@v4
 

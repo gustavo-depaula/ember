@@ -85,6 +85,11 @@ jobs:
             /*
             !/content/saints/*.png
 
+      # The sitemap dates each page by the last commit to touch its content: the
+      # history's commits and trees, without their files, are a few megabytes.
+      - name: Fetch the history
+        run: git fetch --unshallow --filter=blob:none origin
+
       - uses: ./.github/actions/build-corpus
 
       - uses: pnpm/action-setup@v4
