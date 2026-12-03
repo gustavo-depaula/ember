@@ -18,13 +18,19 @@
   },
   "composed": 1516,
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "more/utopia",
   "editions": {
     "la": {
       "editor": "Thomas More (Louvain: Thierry Martens, 1516), text as given by The Latin Library",
       "year": 1516
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -49,31 +55,36 @@
         {
           "id": "sectio-01",
           "title": {
-            "la": "Prooemium"
+            "la": "Prooemium",
+            "pt-BR": "Proêmio"
           }
         },
         {
           "id": "sectio-02",
           "title": {
-            "la": "Homo peregrinans Raphael Hythlodaeus"
+            "la": "Homo peregrinans Raphael Hythlodaeus",
+            "pt-BR": "O viajante Rafael Hitlodeu"
           }
         },
         {
           "id": "sectio-03",
           "title": {
-            "la": "Peregrinationes Raphaelis"
+            "la": "Peregrinationes Raphaelis",
+            "pt-BR": "As viagens de Rafael"
           }
         },
         {
           "id": "sectio-04",
           "title": {
-            "la": "De Cardinalis Ioannis Mortoni conuiuione"
+            "la": "De Cardinalis Ioannis Mortoni conuiuione",
+            "pt-BR": "O banquete do cardeal João Morton"
           }
         },
         {
           "id": "sectio-05",
           "title": {
-            "la": "De optimo statu reipublicae"
+            "la": "De optimo statu reipublicae",
+            "pt-BR": "Do melhor estado da república"
           }
         }
       ]
@@ -89,79 +100,92 @@
         {
           "id": "sectio-06",
           "title": {
-            "la": "Raphaelis sermo pomeridianus"
+            "la": "Raphaelis sermo pomeridianus",
+            "pt-BR": "O discurso vespertino de Rafael"
           }
         },
         {
           "id": "sectio-07",
           "title": {
-            "la": "De Utopiensium insula"
+            "la": "De Utopiensium insula",
+            "pt-BR": "Da ilha dos utopienses"
           }
         },
         {
           "id": "sectio-08",
           "title": {
-            "la": "De urbibus, ac nominatim de Amauroto"
+            "la": "De urbibus, ac nominatim de Amauroto",
+            "pt-BR": "Das cidades, e em particular de Amaurota"
           }
         },
         {
           "id": "sectio-09",
           "title": {
-            "la": "De magistratibus"
+            "la": "De magistratibus",
+            "pt-BR": "Dos magistrados"
           }
         },
         {
           "id": "sectio-10",
           "title": {
-            "la": "De artificiis"
+            "la": "De artificiis",
+            "pt-BR": "Dos ofícios"
           }
         },
         {
           "id": "sectio-11",
           "title": {
-            "la": "De commerciis mutuis"
+            "la": "De commerciis mutuis",
+            "pt-BR": "Das relações mútuas"
           }
         },
         {
           "id": "sectio-12",
           "title": {
-            "la": "De peregrinatione Utopiensium"
+            "la": "De peregrinatione Utopiensium",
+            "pt-BR": "Das viagens dos utopienses"
           }
         },
         {
           "id": "sectio-13",
           "title": {
-            "la": "De aequatione ubertatis"
+            "la": "De aequatione ubertatis",
+            "pt-BR": "Da repartição igual da abundância"
           }
         },
         {
           "id": "sectio-14",
           "title": {
-            "la": "De educatione et artibus"
+            "la": "De educatione et artibus",
+            "pt-BR": "Da educação e das artes"
           }
         },
         {
           "id": "sectio-15",
           "title": {
-            "la": "De legibus Utopiensium"
+            "la": "De legibus Utopiensium",
+            "pt-BR": "Das leis dos utopienses"
           }
         },
         {
           "id": "sectio-16",
           "title": {
-            "la": "De re militari"
+            "la": "De re militari",
+            "pt-BR": "Da arte militar"
           }
         },
         {
           "id": "sectio-17",
           "title": {
-            "la": "De religionibus Utopiensium"
+            "la": "De religionibus Utopiensium",
+            "pt-BR": "Das religiões dos utopienses"
           }
         },
         {
           "id": "sectio-18",
           "title": {
-            "la": "Laus reipublicae Utopiensis"
+            "la": "Laus reipublicae Utopiensis",
+            "pt-BR": "Elogio da república utopiense"
           }
         }
       ]
