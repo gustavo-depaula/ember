@@ -10,8 +10,6 @@ After breakfast, Algy had come up and sat on the bed — which was annoying; and
 
 The oculist had arrived about noon; and when Nevill heard the tread of his feet on the threshold and Aunt Anna's genial, " May we come in? " for a moment, the ironical ill-humour with which he had deliberately tried to hide his interior apprehensiveness, had deserted him.
 
-S50 INITIATION
-
 He felt very helpless and rather frightened; because, really a good deal depended on what this new man said. He had gathered that, generally, from Aunt Anna's remarks: and yet he was not sure how she had conveyed it.
 
 There followed a very uncomfortable quarter of an hour. The oculist first asked him a number of questions; and then proceeded, as Nevill would have said, to " pull him about." He had to sit very upright, with pillows packed behind him, and to open his eyes wide. There followed disconcerting flashes of light; the grip of rather cold, dry fingers about his temples; palms of hands laid on his forehead. Aunt Anna was in the room, too, all the while; and he did not like this: it made him feel rather like a child. There then followed some more questions; and then a little silence.
