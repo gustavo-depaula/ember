@@ -14,17 +14,23 @@
   "description": {
     "la": "Explanatio Apocalypsis libris tribus, cum epistola ad Eusebium (Hwaetberhtum) et epigrammate de Ioanne.",
     "en-US": "Bede's three-book exposition of the Apocalypse of St. John, written for Abbot Eusebius (Hwaetberht) of Wearmouth-Jarrow, following Primasius and Tyconius and reading the book as the history of the Church. Latin text of Migne (PL 91-93); no public-domain English translation is known.",
-    "pt-BR": "A exposição de Beda ao Apocalipse de São João, em três livros, escrita para o abade Eusébio (Hwaetberht) de Wearmouth-Jarrow, seguindo Primásio e Ticônio e lendo o livro como história da Igreja."
+    "pt-BR": "A exposição de Beda sobre o Apocalipse de São João, em três livros, escrita para o abade Eusébio (Hwaetberht) de Wearmouth-Jarrow, seguindo Primásio e Ticônio e lendo o livro como história da Igreja."
   },
   "composed": "c. 703-716",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bede/explanatio-apocalypsis",
   "editions": {
     "la": {
       "editor": "Migne, Patrologia Latina 91-93 (1862-1863), after Giles (1843-44)",
       "year": 1862
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -45,28 +51,32 @@
       "id": "u01",
       "title": {
         "la": "Praefatio",
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "u02",
       "title": {
         "la": "Liber I",
-        "en-US": "Book I"
+        "en-US": "Book I",
+        "pt-BR": "Livro I"
       }
     },
     {
       "id": "u03",
       "title": {
         "la": "Liber II",
-        "en-US": "Book II"
+        "en-US": "Book II",
+        "pt-BR": "Livro II"
       }
     },
     {
       "id": "u04",
       "title": {
         "la": "Liber III",
-        "en-US": "Book III"
+        "en-US": "Book III",
+        "pt-BR": "Livro III"
       }
     }
   ]
