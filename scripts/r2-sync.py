@@ -20,6 +20,10 @@ touched and written again at the end, so a sync that fails partway leaves none
 and the next one lists the bucket. --full lists the bucket even so, which also
 repairs a manifest that something else's writes have made wrong.
 
+--changed FILE writes what the sync uploaded (`+ path`) and deleted (`- path`),
+relative to the directory, once it has succeeded: the website's deploy tells
+search engines of those pages (apps/site/scripts/indexnow.mjs).
+
 Standard library only: the deploy runs this on a bare runner, and signing an
 S3 request is less code than installing a client.
 """
@@ -245,6 +249,7 @@ def main() -> None:
     ap.add_argument("--exclude", action="append", default=[], help="glob of relative paths to leave alone")
     ap.add_argument("--manifest", help="bucket key of the list of what this sync left in the bucket")
     ap.add_argument("--full", action="store_true", help="list the bucket even when a manifest exists")
+    ap.add_argument("--changed", type=Path, help="file to list what was uploaded and deleted in")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
@@ -372,6 +377,11 @@ def main() -> None:
             after.update(pool.map(entry, local))
         body = gzip.compress(json.dumps(after, separators=(",", ":")).encode())
         bucket.request("PUT", args.manifest, body=body, headers={"content-type": "application/gzip"})
+    if args.changed:
+        args.changed.write_text(
+            "".join(f"+ {k[len(prefix):]}\n" for k in uploads) + "".join(f"- {k[len(prefix):]}\n" for k in deletes),
+            encoding="utf-8",
+        )
     print(f"[r2-sync] done in {time.time() - started:.0f}s", flush=True)
 
 
