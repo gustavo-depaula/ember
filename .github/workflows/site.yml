@@ -56,5 +56,8 @@ jobs:
         env:
           EMBER_SITE_BOOKS: kempis-imitation-of-christ,morrow-my-catholic-faith,pictorial-lives-of-saints
 
+      # The same books: the checker then forgives links to the library it did not build.
       - name: Check links
         run: pnpm --filter @ember/site run check:links
+        env:
+          EMBER_SITE_BOOKS: kempis-imitation-of-christ,morrow-my-catholic-faith,pictorial-lives-of-saints
