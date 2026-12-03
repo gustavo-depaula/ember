@@ -18,13 +18,19 @@
   },
   "composed": "c. 1127",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "hugh/didascalicon",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 176)",
       "year": 1854
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,85 +47,99 @@
     {
       "id": "g01",
       "title": {
-        "la": "Liber primus - de studio legendi"
+        "la": "Liber primus - de studio legendi",
+        "pt-BR": "Livro primeiro – Sobre a arte de ler"
       },
       "children": [
         {
           "id": "c001",
           "title": {
-            "la": "Caput I. Duo esse praecipua, quibus ad scientiam quisque instruitur; et quae sit operis hujus materia."
+            "la": "Caput I. Duo esse praecipua, quibus ad scientiam quisque instruitur; et quae sit operis hujus materia.",
+            "pt-BR": "Capítulo I. Que são duas as coisas principais com que cada um se instrui na ciência; e qual é a matéria desta obra."
           }
         },
         {
           "id": "c002",
           "title": {
-            "la": "Caput II. De origine artium, et animae perfectione."
+            "la": "Caput II. De origine artium, et animae perfectione.",
+            "pt-BR": "Capítulo II. Sobre a origem das artes e a perfeição da alma."
           }
         },
         {
           "id": "c003",
           "title": {
-            "la": "Caput III. Quod studium sapientiae philosophia sit."
+            "la": "Caput III. Quod studium sapientiae philosophia sit.",
+            "pt-BR": "Capítulo III. Que o estudo da sabedoria é a filosofia."
           }
         },
         {
           "id": "c004",
           "title": {
-            "la": "Caput IV. Triplicem esse vim animae, et solum hominem ratione praeditum."
+            "la": "Caput IV. Triplicem esse vim animae, et solum hominem ratione praeditum.",
+            "pt-BR": "Capítulo IV. Que é tríplice a força da alma, e que só o homem é dotado de razão."
           }
         },
         {
           "id": "c005",
           "title": {
-            "la": "Caput V. Quae res ad philosophiam pertineant."
+            "la": "Caput V. Quae res ad philosophiam pertineant.",
+            "pt-BR": "Capítulo V. Que coisas pertencem à filosofia."
           }
         },
         {
           "id": "c006",
           "title": {
-            "la": "Caput VI. De ortu theoricae, practicae, mechanicae."
+            "la": "Caput VI. De ortu theoricae, practicae, mechanicae.",
+            "pt-BR": "Capítulo VI. Sobre a origem da teórica, da prática e da mecânica."
           }
         },
         {
           "id": "c007",
           "title": {
-            "la": "Caput VII. De tribus rerum differentiis."
+            "la": "Caput VII. De tribus rerum differentiis.",
+            "pt-BR": "Capítulo VII. Sobre as três diferenças das coisas."
           }
         },
         {
           "id": "c008",
           "title": {
-            "la": "Caput VIII. De mundo superlunari et sublunari."
+            "la": "Caput VIII. De mundo superlunari et sublunari.",
+            "pt-BR": "Capítulo VIII. Sobre o mundo supralunar e o sublunar."
           }
         },
         {
           "id": "c009",
           "title": {
-            "la": "Caput IX. In quo homo similis sit Deo."
+            "la": "Caput IX. In quo homo similis sit Deo.",
+            "pt-BR": "Capítulo IX. Em que o homem é semelhante a Deus."
           }
         },
         {
           "id": "c010",
           "title": {
-            "la": "Caput X. De triplicibus operibus."
+            "la": "Caput X. De triplicibus operibus.",
+            "pt-BR": "Capítulo X. Sobre as três espécies de obras."
           }
         },
         {
           "id": "c011",
           "title": {
-            "la": "Caput XI. Quid sit natura."
+            "la": "Caput XI. Quid sit natura.",
+            "pt-BR": "Capítulo XI. O que é a natureza."
           }
         },
         {
           "id": "c012",
           "title": {
-            "la": "Caput XII. De ortu logicae"
+            "la": "Caput XII. De ortu logicae",
+            "pt-BR": "Capítulo XII. Sobre a origem da lógica"
           }
         },
         {
           "id": "c013",
           "title": {
-            "la": "Caput XIII. Epilogus supradictorum."
+            "la": "Caput XIII. Epilogus supradictorum.",
+            "pt-BR": "Capítulo XIII. Epílogo do que se disse acima."
           }
         }
       ]
@@ -127,193 +147,225 @@
     {
       "id": "g02",
       "title": {
-        "la": "Liber secundus"
+        "la": "Liber secundus",
+        "pt-BR": "Livro segundo"
       },
       "children": [
         {
           "id": "c014",
           "title": {
-            "la": "Caput I. De discretione artium."
+            "la": "Caput I. De discretione artium.",
+            "pt-BR": "Capítulo I. Sobre a distinção das artes."
           }
         },
         {
           "id": "c015",
           "title": {
-            "la": "Caput II. In quas partes dividatur philosophia."
+            "la": "Caput II. In quas partes dividatur philosophia.",
+            "pt-BR": "Capítulo II. Em que partes se divide a filosofia."
           }
         },
         {
           "id": "c016",
           "title": {
-            "la": "Caput III. De theologia."
+            "la": "Caput III. De theologia.",
+            "pt-BR": "Capítulo III. Sobre a teologia."
           }
         },
         {
           "id": "c017",
           "title": {
-            "la": "Caput IV. De mathematica."
+            "la": "Caput IV. De mathematica.",
+            "pt-BR": "Capítulo IV. Sobre a matemática."
           }
         },
         {
           "id": "c018",
           "title": {
-            "la": "Caput V. De quaternario animae."
+            "la": "Caput V. De quaternario animae.",
+            "pt-BR": "Capítulo V. Sobre o quaternário da alma."
           }
         },
         {
           "id": "c019",
           "title": {
-            "la": "Caput VI. De quaternario corporis."
+            "la": "Caput VI. De quaternario corporis.",
+            "pt-BR": "Capítulo VI. Sobre o quaternário do corpo."
           }
         },
         {
           "id": "c020",
           "title": {
-            "la": "Caput VII. De quadrivio."
+            "la": "Caput VII. De quadrivio.",
+            "pt-BR": "Capítulo VII. Sobre o quadrívio."
           }
         },
         {
           "id": "c021",
           "title": {
-            "la": "Caput VIII. De arithmetica."
+            "la": "Caput VIII. De arithmetica.",
+            "pt-BR": "Capítulo VIII. Sobre a aritmética."
           }
         },
         {
           "id": "c022",
           "title": {
-            "la": "Caput IX. De musica."
+            "la": "Caput IX. De musica.",
+            "pt-BR": "Capítulo IX. Sobre a música."
           }
         },
         {
           "id": "c023",
           "title": {
-            "la": "Caput X. De Geometria."
+            "la": "Caput X. De Geometria.",
+            "pt-BR": "Capítulo X. Sobre a geometria."
           }
         },
         {
           "id": "c024",
           "title": {
-            "la": "Caput XI. De astronomia."
+            "la": "Caput XI. De astronomia.",
+            "pt-BR": "Capítulo XI. Sobre a astronomia."
           }
         },
         {
           "id": "c025",
           "title": {
-            "la": "Caput XII. De arithmetica."
+            "la": "Caput XII. De arithmetica.",
+            "pt-BR": "Capítulo XII. Sobre a aritmética."
           }
         },
         {
           "id": "c026",
           "title": {
-            "la": "Caput XIII. De musica triplici."
+            "la": "Caput XIII. De musica triplici.",
+            "pt-BR": "Capítulo XIII. Sobre a tríplice música."
           }
         },
         {
           "id": "c027",
           "title": {
-            "la": "Caput XIV. De geometria."
+            "la": "Caput XIV. De geometria.",
+            "pt-BR": "Capítulo XIV. Sobre a geometria."
           }
         },
         {
           "id": "c028",
           "title": {
-            "la": "Caput XV. De astronomia."
+            "la": "Caput XV. De astronomia.",
+            "pt-BR": "Capítulo XV. Sobre a astronomia."
           }
         },
         {
           "id": "c029",
           "title": {
-            "la": "Caput XVI. Diffinitio quadrivii."
+            "la": "Caput XVI. Diffinitio quadrivii.",
+            "pt-BR": "Capítulo XVI. Definição do quadrívio."
           }
         },
         {
           "id": "c030",
           "title": {
-            "la": "Caput XVII. De physica."
+            "la": "Caput XVII. De physica.",
+            "pt-BR": "Capítulo XVII. Sobre a física."
           }
         },
         {
           "id": "c031",
           "title": {
-            "la": "Caput XVIII. Quid sit proprium uniuscujusque artis."
+            "la": "Caput XVIII. Quid sit proprium uniuscujusque artis.",
+            "pt-BR": "Capítulo XVIII. O que é próprio de cada arte."
           }
         },
         {
           "id": "c032",
           "title": {
-            "la": "Caput XIX. Collatio supradictorum, et divisio theoricae."
+            "la": "Caput XIX. Collatio supradictorum, et divisio theoricae.",
+            "pt-BR": "Capítulo XIX. Confronto do que se disse acima, e divisão da teórica."
           }
         },
         {
           "id": "c033",
           "title": {
-            "la": "Caput XX. Divisio practicae."
+            "la": "Caput XX. Divisio practicae.",
+            "pt-BR": "Capítulo XX. Divisão da prática."
           }
         },
         {
           "id": "c034",
           "title": {
-            "la": "Caput XXI. Divisio mechanicae in septem scientias."
+            "la": "Caput XXI. Divisio mechanicae in septem scientias.",
+            "pt-BR": "Capítulo XXI. Divisão da mecânica em sete ciências."
           }
         },
         {
           "id": "c035",
           "title": {
-            "la": "Caput XXII. De lanificio."
+            "la": "Caput XXII. De lanificio.",
+            "pt-BR": "Capítulo XXII. Sobre o lanifício."
           }
         },
         {
           "id": "c036",
           "title": {
-            "la": "Caput XXIII. De armatura et fabrili."
+            "la": "Caput XXIII. De armatura et fabrili.",
+            "pt-BR": "Capítulo XXIII. Sobre a armadura e a arte fabril."
           }
         },
         {
           "id": "c037",
           "title": {
-            "la": "Caput XXIV. De navigatione."
+            "la": "Caput XXIV. De navigatione.",
+            "pt-BR": "Capítulo XXIV. Sobre a navegação."
           }
         },
         {
           "id": "c038",
           "title": {
-            "la": "Caput XXV. De agricultura."
+            "la": "Caput XXV. De agricultura.",
+            "pt-BR": "Capítulo XXV. Sobre a agricultura."
           }
         },
         {
           "id": "c039",
           "title": {
-            "la": "Caput XXVI. De venatione."
+            "la": "Caput XXVI. De venatione.",
+            "pt-BR": "Capítulo XXVI. Sobre a caça."
           }
         },
         {
           "id": "c040",
           "title": {
-            "la": "Caput XXVII. De medicina."
+            "la": "Caput XXVII. De medicina.",
+            "pt-BR": "Capítulo XXVII. Sobre a medicina."
           }
         },
         {
           "id": "c041",
           "title": {
-            "la": "Caput XXVIII. De theatrica scientia."
+            "la": "Caput XXVIII. De theatrica scientia.",
+            "pt-BR": "Capítulo XXVIII. Sobre a ciência teatral."
           }
         },
         {
           "id": "c042",
           "title": {
-            "la": "Caput XXIX. De logica quae est quarta pars philosophiae; et de grammatica."
+            "la": "Caput XXIX. De logica quae est quarta pars philosophiae; et de grammatica.",
+            "pt-BR": "Capítulo XXIX. Sobre a lógica, que é a quarta parte da filosofia; e sobre a gramática."
           }
         },
         {
           "id": "c043",
           "title": {
-            "la": "Caput XXX. De grammaticae divisione."
+            "la": "Caput XXX. De grammaticae divisione.",
+            "pt-BR": "Capítulo XXX. Sobre a divisão da gramática."
           }
         },
         {
           "id": "c044",
           "title": {
-            "la": "Caput XXXI, De ratione disserendi."
+            "la": "Caput XXXI, De ratione disserendi.",
+            "pt-BR": "Capítulo XXXI. Sobre a arte de discorrer."
           }
         }
       ]
@@ -321,127 +373,148 @@
     {
       "id": "g03",
       "title": {
-        "la": "Liber tertius"
+        "la": "Liber tertius",
+        "pt-BR": "Livro terceiro"
       },
       "children": [
         {
           "id": "c045",
           "title": {
-            "la": "Caput I. De disciplina et ejus divisione."
+            "la": "Caput I. De disciplina et ejus divisione.",
+            "pt-BR": "Capítulo I. Sobre a disciplina e a sua divisão."
           }
         },
         {
           "id": "c046",
           "title": {
-            "la": "Caput II. De auctoribus artium."
+            "la": "Caput II. De auctoribus artium.",
+            "pt-BR": "Capítulo II. Sobre os autores das artes."
           }
         },
         {
           "id": "c047",
           "title": {
-            "la": "Caput III. Quae artes praecipue legendae sint."
+            "la": "Caput III. Quae artes praecipue legendae sint.",
+            "pt-BR": "Capítulo III. Que artes se devem ler principalmente."
           }
         },
         {
           "id": "c048",
           "title": {
-            "la": "Caput IV. De duobus generibus scripturarum."
+            "la": "Caput IV. De duobus generibus scripturarum.",
+            "pt-BR": "Capítulo IV. Sobre os dois gêneros de escritos."
           }
         },
         {
           "id": "c049",
           "title": {
-            "la": "Caput V. De artium cohaerentia."
+            "la": "Caput V. De artium cohaerentia.",
+            "pt-BR": "Capítulo V. Sobre a coerência das artes."
           }
         },
         {
           "id": "c050",
           "title": {
-            "la": "Caput VI. Unicuique arti quod est tribuendum esse."
+            "la": "Caput VI. Unicuique arti quod est tribuendum esse.",
+            "pt-BR": "Capítulo VI. Que se deve atribuir a cada arte o que lhe é próprio."
           }
         },
         {
           "id": "c051",
           "title": {
-            "la": "Caput VII. Quid sit necessarium studentibus."
+            "la": "Caput VII. Quid sit necessarium studentibus.",
+            "pt-BR": "Capítulo VII. O que é necessário aos estudantes."
           }
         },
         {
           "id": "c052",
           "title": {
-            "la": "Caput VIII. De ingenio et memoria, quae duo pertinent ad naturam."
+            "la": "Caput VIII. De ingenio et memoria, quae duo pertinent ad naturam.",
+            "pt-BR": "Capítulo VIII. Sobre o engenho e a memória, que pertencem à natureza."
           }
         },
         {
           "id": "c053",
           "title": {
-            "la": "Caput IX. De ordine legendi."
+            "la": "Caput IX. De ordine legendi.",
+            "pt-BR": "Capítulo IX. Sobre a ordem da leitura."
           }
         },
         {
           "id": "c054",
           "title": {
-            "la": "Caput X. De modo legendi."
+            "la": "Caput X. De modo legendi.",
+            "pt-BR": "Capítulo X. Sobre o modo de ler."
           }
         },
         {
           "id": "c055",
           "title": {
-            "la": "Caput XI. De meditatione."
+            "la": "Caput XI. De meditatione.",
+            "pt-BR": "Capítulo XI. Sobre a meditação."
           }
         },
         {
           "id": "c056",
           "title": {
-            "la": "Caput XII. De memoria."
+            "la": "Caput XII. De memoria.",
+            "pt-BR": "Capítulo XII. Sobre a memória."
           }
         },
         {
           "id": "c057",
           "title": {
-            "la": "Caput XIII. De disciplina."
+            "la": "Caput XIII. De disciplina.",
+            "pt-BR": "Capítulo XIII. Sobre a disciplina."
           }
         },
         {
           "id": "c058",
           "title": {
-            "la": "Caput XIV. De humilitate."
+            "la": "Caput XIV. De humilitate.",
+            "pt-BR": "Capítulo XIV. Sobre a humildade."
           }
         },
         {
           "id": "c059",
           "title": {
-            "la": "Caput XV. De studio quaerendi."
+            "la": "Caput XV. De studio quaerendi.",
+            "pt-BR": "Capítulo XV. Sobre o empenho em buscar."
           }
         },
         {
           "id": "c060",
           "title": {
-            "la": "Caput XVI. De quatuor reliquis praeceptis."
+            "la": "Caput XVI. De quatuor reliquis praeceptis.",
+            "pt-BR": "Capítulo XVI. Sobre os quatro preceitos restantes."
           }
         },
         {
           "id": "c061",
           "title": {
-            "la": "Caput XVII. De quiete."
+            "la": "Caput XVII. De quiete.",
+            "pt-BR": "Capítulo XVII. Sobre a quietude."
           }
         },
         {
           "id": "c062",
           "title": {
-            "la": "Caput XVIII. De scrutinio."
+            "la": "Caput XVIII. De scrutinio.",
+            "pt-BR": "Capítulo XVIII. Sobre o escrutínio."
           }
         },
         {
           "id": "c063",
           "title": {
-            "la": "Caput XIX. De parcitate."
+            "la": "Caput XIX. De parcitate.",
+            "pt-BR": "Capítulo XIX. Sobre a parcimônia."
           }
         },
         {
           "id": "c064",
           "title": {
-            "la": "Caput XX. De exsilio."
+            "la": "Caput XX. De exsilio.",
+            "pt-BR": "Capítulo XX. Sobre o exílio."
           }
         }
       ]
@@ -449,103 +522,120 @@
     {
       "id": "g04",
       "title": {
-        "la": "Liber quartus"
+        "la": "Liber quartus",
+        "pt-BR": "Livro quarto"
       },
       "children": [
         {
           "id": "c065",
           "title": {
-            "la": "Caput I. De studio divinarum Scripturarum."
+            "la": "Caput I. De studio divinarum Scripturarum.",
+            "pt-BR": "Capítulo I. Sobre o estudo das divinas Escrituras."
           }
         },
         {
           "id": "c066",
           "title": {
-            "la": "Caput II. De ordine et numero librorum."
+            "la": "Caput II. De ordine et numero librorum.",
+            "pt-BR": "Capítulo II. Sobre a ordem e o número dos livros."
           }
         },
         {
           "id": "c067",
           "title": {
-            "la": "Caput III. De auctoribus divinorum librorum."
+            "la": "Caput III. De auctoribus divinorum librorum.",
+            "pt-BR": "Capítulo III. Sobre os autores dos livros divinos."
           }
         },
         {
           "id": "c068",
           "title": {
-            "la": "Caput IV. De bibliotheca."
+            "la": "Caput IV. De bibliotheca.",
+            "pt-BR": "Capítulo IV. Sobre a biblioteca."
           }
         },
         {
           "id": "c069",
           "title": {
-            "la": "Caput V. De Interpretibus."
+            "la": "Caput V. De Interpretibus.",
+            "pt-BR": "Capítulo V. Sobre os tradutores."
           }
         },
         {
           "id": "c070",
           "title": {
-            "la": "Caput VI. De auctoribus Novi Testamenti."
+            "la": "Caput VI. De auctoribus Novi Testamenti.",
+            "pt-BR": "Capítulo VI. Sobre os autores do Novo Testamento."
           }
         },
         {
           "id": "c071",
           "title": {
-            "la": "Caput VII. Caetera esse apocrypha et quid sit apocryphum."
+            "la": "Caput VII. Caetera esse apocrypha et quid sit apocryphum.",
+            "pt-BR": "Capítulo VII. Que os demais são apócrifos, e o que é apócrifo."
           }
         },
         {
           "id": "c072",
           "title": {
-            "la": "Caput VIII. Ratio divinorum librorum."
+            "la": "Caput VIII. Ratio divinorum librorum.",
+            "pt-BR": "Capítulo VIII. A razão dos livros divinos."
           }
         },
         {
           "id": "c073",
           "title": {
-            "la": "Caput IX. De Novo Testamento."
+            "la": "Caput IX. De Novo Testamento.",
+            "pt-BR": "Capítulo IX. Sobre o Novo Testamento."
           }
         },
         {
           "id": "c074",
           "title": {
-            "la": "Caput X. De canonibus Evangeliorum."
+            "la": "Caput X. De canonibus Evangeliorum.",
+            "pt-BR": "Capítulo X. Sobre os cânones dos Evangelhos."
           }
         },
         {
           "id": "c075",
           "title": {
-            "la": "Caput XI. De canonibus conciliorum."
+            "la": "Caput XI. De canonibus conciliorum.",
+            "pt-BR": "Capítulo XI. Sobre os cânones dos concílios."
           }
         },
         {
           "id": "c076",
           "title": {
-            "la": "Caput XII. Quatuor esse principales synodos."
+            "la": "Caput XII. Quatuor esse principales synodos.",
+            "pt-BR": "Capítulo XII. Que são quatro os sínodos principais."
           }
         },
         {
           "id": "c077",
           "title": {
-            "la": "Caput XIII. Qui bibliothecas fecerunt."
+            "la": "Caput XIII. Qui bibliothecas fecerunt.",
+            "pt-BR": "Capítulo XIII. Quem fez bibliotecas."
           }
         },
         {
           "id": "c078",
           "title": {
-            "la": "Caput XIV. Quae scripturae sunt authenticae."
+            "la": "Caput XIV. Quae scripturae sunt authenticae.",
+            "pt-BR": "Capítulo XIV. Que escritos são autênticos."
           }
         },
         {
           "id": "c079",
           "title": {
-            "la": "Caput XV. Quae sint apocryphae scripturae."
+            "la": "Caput XV. Quae sint apocryphae scripturae.",
+            "pt-BR": "Capítulo XV. Que escritos são apócrifos."
           }
         },
         {
           "id": "c080",
           "title": {
-            "la": "Caput XVI. Quaedam etymologiae dictionum ad lectionem pertinentium."
+            "la": "Caput XVI. Quaedam etymologiae dictionum ad lectionem pertinentium.",
+            "pt-BR": "Capítulo XVI. Algumas etimologias de palavras pertinentes à leitura."
           }
         }
       ]
@@ -553,67 +643,78 @@
     {
       "id": "g05",
       "title": {
-        "la": "Liber quintus"
+        "la": "Liber quintus",
+        "pt-BR": "Livro quinto"
       },
       "children": [
         {
           "id": "c081",
           "title": {
-            "la": "Caput I. De quibusdam sacrae Scripturae proprietatibus praemonitio."
+            "la": "Caput I. De quibusdam sacrae Scripturae proprietatibus praemonitio.",
+            "pt-BR": "Capítulo I. Advertência prévia sobre algumas propriedades da sagrada Escritura."
           }
         },
         {
           "id": "c082",
           "title": {
-            "la": "Caput II. De triplici intelligentia."
+            "la": "Caput II. De triplici intelligentia.",
+            "pt-BR": "Capítulo II. Sobre a tríplice inteligência."
           }
         },
         {
           "id": "c083",
           "title": {
-            "la": "Caput III. Quod res etiam significent in divina Scriptura."
+            "la": "Caput III. Quod res etiam significent in divina Scriptura.",
+            "pt-BR": "Capítulo III. Que também as coisas significam na divina Escritura."
           }
         },
         {
           "id": "c084",
           "title": {
-            "la": "Caput IV. De septem regulis."
+            "la": "Caput IV. De septem regulis.",
+            "pt-BR": "Capítulo IV. Sobre as sete regras."
           }
         },
         {
           "id": "c085",
           "title": {
-            "la": "Caput V. Quid studium impediat."
+            "la": "Caput V. Quid studium impediat.",
+            "pt-BR": "Capítulo V. O que impede o estudo."
           }
         },
         {
           "id": "c086",
           "title": {
-            "la": "Caput VI. Qui sit fructus divinae lectionis."
+            "la": "Caput VI. Qui sit fructus divinae lectionis.",
+            "pt-BR": "Capítulo VI. Qual é o fruto da leitura divina."
           }
         },
         {
           "id": "c087",
           "title": {
-            "la": "Caput VII. Quomodo legenda sit Scriptura divina ad correctionem morum."
+            "la": "Caput VII. Quomodo legenda sit Scriptura divina ad correctionem morum.",
+            "pt-BR": "Capítulo VII. Como se deve ler a Escritura divina para a correção dos costumes."
           }
         },
         {
           "id": "c088",
           "title": {
-            "la": "Caput VIII. Lectionem esse incipientum, opus perfectorum, et quid monacho competat"
+            "la": "Caput VIII. Lectionem esse incipientum, opus perfectorum, et quid monacho competat",
+            "pt-BR": "Capítulo VIII. Que a leitura é dos principiantes, a obra dos perfeitos, e o que convém ao monge"
           }
         },
         {
           "id": "c089",
           "title": {
-            "la": "Caput IX. De quinque gradibus, quibus exercetur vita justorum."
+            "la": "Caput IX. De quinque gradibus, quibus exercetur vita justorum.",
+            "pt-BR": "Capítulo IX. Sobre os cinco degraus em que se exercita a vida dos justos."
           }
         },
         {
           "id": "c090",
           "title": {
-            "la": "Caput X. De tribus generibus legentium seu lectorum."
+            "la": "Caput X. De tribus generibus legentium seu lectorum.",
+            "pt-BR": "Capítulo X. Sobre os três gêneros dos que leem, ou leitores."
           }
         }
       ]
@@ -621,97 +722,113 @@
     {
       "id": "g06",
       "title": {
-        "la": "Liber sextus"
+        "la": "Liber sextus",
+        "pt-BR": "Livro sexto"
       },
       "children": [
         {
           "id": "c091",
           "title": {
-            "la": "Caput I. Quomodo legenda sit sacra Scriptura a quaerentibus scientiam in ea."
+            "la": "Caput I. Quomodo legenda sit sacra Scriptura a quaerentibus scientiam in ea.",
+            "pt-BR": "Capítulo I. Como devem ler a sagrada Escritura os que nela buscam a ciência."
           }
         },
         {
           "id": "c092",
           "title": {
-            "la": "Caput II. De ordine qui est in disciplinis."
+            "la": "Caput II. De ordine qui est in disciplinis.",
+            "pt-BR": "Capítulo II. Sobre a ordem que há nas disciplinas."
           }
         },
         {
           "id": "c093",
           "title": {
-            "la": "Caput III. De historia, et libris in ea legendis."
+            "la": "Caput III. De historia, et libris in ea legendis.",
+            "pt-BR": "Capítulo III. Sobre a história e os livros que nela se devem ler."
           }
         },
         {
           "id": "c094",
           "title": {
-            "la": "Caput IV. De allegoria."
+            "la": "Caput IV. De allegoria.",
+            "pt-BR": "Capítulo IV. Sobre a alegoria."
           }
         },
         {
           "id": "c095",
           "title": {
-            "la": "Caput V. De tropologia et moralitate."
+            "la": "Caput V. De tropologia et moralitate.",
+            "pt-BR": "Capítulo V. Sobre a tropologia e a moralidade."
           }
         },
         {
           "id": "c096",
           "title": {
-            "la": "Caput VI. De ordine librorum."
+            "la": "Caput VI. De ordine librorum.",
+            "pt-BR": "Capítulo VI. Sobre a ordem dos livros."
           }
         },
         {
           "id": "c097",
           "title": {
-            "la": "Caput VII. De ordine narrationis."
+            "la": "Caput VII. De ordine narrationis.",
+            "pt-BR": "Capítulo VII. Sobre a ordem da narração."
           }
         },
         {
           "id": "c098",
           "title": {
-            "la": "Caput VIII. De ordine expositionis."
+            "la": "Caput VIII. De ordine expositionis.",
+            "pt-BR": "Capítulo VIII. Sobre a ordem da exposição."
           }
         },
         {
           "id": "c099",
           "title": {
-            "la": "Caput IX. De littera."
+            "la": "Caput IX. De littera.",
+            "pt-BR": "Capítulo IX. Sobre a letra."
           }
         },
         {
           "id": "c100",
           "title": {
-            "la": "Caput X. De sensu."
+            "la": "Caput X. De sensu.",
+            "pt-BR": "Capítulo X. Sobre o sentido."
           }
         },
         {
           "id": "c101",
           "title": {
-            "la": "Caput XI. De sententia."
+            "la": "Caput XI. De sententia.",
+            "pt-BR": "Capítulo XI. Sobre a sentença."
           }
         },
         {
           "id": "c102",
           "title": {
-            "la": "Caput XII. De modo legendi."
+            "la": "Caput XII. De modo legendi.",
+            "pt-BR": "Capítulo XII. Sobre o modo de ler."
           }
         },
         {
           "id": "c103",
           "title": {
-            "la": "Caput XIII. De meditatione cur nunc sit praetermittendum."
+            "la": "Caput XIII. De meditatione cur nunc sit praetermittendum.",
+            "pt-BR": "Capítulo XIII. Por que se deve agora deixar de lado a meditação."
           }
         },
         {
           "id": "c104",
           "title": {
-            "la": "Caput XIV. Diffinitio trium remediorum philosophiam concernentium contra totidem mala, et de philosophiae altera divisione."
+            "la": "Caput XIV. Diffinitio trium remediorum philosophiam concernentium contra totidem mala, et de philosophiae altera divisione.",
+            "pt-BR": "Capítulo XIV. Definição dos três remédios que dizem respeito à filosofia contra outros tantos males, e sobre outra divisão da filosofia."
           }
         },
         {
           "id": "c105",
           "title": {
-            "la": "Caput XV. De magica et partibus ejus."
+            "la": "Caput XV. De magica et partibus ejus.",
+            "pt-BR": "Capítulo XV. Sobre a magia e as suas partes."
           }
         }
       ]
