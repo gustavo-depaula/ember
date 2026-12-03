@@ -1,5 +1,6 @@
 ---
 import DayNav from '~/components/DayNav.astro'
+import DayHeading from '~/components/DayHeading.astro'
 import Primitives from '~/components/Primitives.astro'
 import Outline from '~/components/Outline.astro'
 import RailTools from '~/components/RailTools.astro'
@@ -51,9 +52,9 @@ const description = pt
     <article>
     <header class="title-page">
       <div class="cross-rule" aria-hidden="true">✠</div>
-      <h1>{heading}</h1>
+      <DayHeading locale={locale} date={date}>{heading}</DayHeading>
       <p class="variant">{pt ? 'Forma extraordinária · Missal de 1962' : 'Extraordinary Form · 1962 Missal'}</p>
-      <DayNav locale={locale} date={date} to={(d) => href.latinMass(locale, d)} todayBase={isToday ? href.latinMass(locale) : undefined} />
+      <DayNav locale={locale} date={date} to={(d) => href.latinMass(locale, d)} todayBase={isToday ? href.latinMass(locale) : undefined} dateInHeading />
     </header>
 
     <section class="stack-sm day">

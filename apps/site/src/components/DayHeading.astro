@@ -1,0 +1,25 @@
+---
+// The H1 of a page that exists once per day, with the day under its name: a search engine and
+// an assistant asked for "today's" Mass or saint read the date from the heading.
+import { longDate } from '~/lib/dates'
+import type { Locale } from '~/lib/locale'
+import { isoDate } from '~/routes'
+
+interface Props {
+  locale: Locale
+  date: Date
+  style?: string
+}
+
+const { locale, date, style } = Astro.props
+---
+
+<h1 style={style}><slot />{" "}<time class="date" datetime={isoDate(date)}>{longDate(date, locale)}</time></h1>
+
+<style>
+  .date {
+    display: block;
+    margin-bottom: 10px;
+    font-family: var(--font-body);
+  }
+</style>
