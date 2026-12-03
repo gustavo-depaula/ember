@@ -18,13 +18,19 @@
   },
   "composed": "1507-1551",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "catherine-of-genoa/vita",
   "editions": {
     "en-US": {
       "translator": "Anonymous (Catholic Publication Society, introduction by I. T. Hecker)",
       "year": 1874
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,259 +47,302 @@
     {
       "id": "intro",
       "title": {
-        "en-US": "Introduction (Hecker)"
+        "en-US": "Introduction (Hecker)",
+        "pt-BR": "Introdução (Hecker)"
       }
     },
     {
       "id": "c01",
       "title": {
-        "en-US": "Chapter I. Of the parents and ancestors of the blessed Catherine, and how at eight years of age she began to do penance; her gift of prayer, and of her desire to enter into religion, and her marriage against her will."
+        "en-US": "Chapter I. Of the parents and ancestors of the blessed Catherine, and how at eight years of age she began to do penance; her gift of prayer, and of her desire to enter into religion, and her marriage against her will.",
+        "pt-BR": "Capítulo I. Dos pais e antepassados da bem-aventurada Catarina, e de como aos oito anos começou a fazer penitência; do seu dom de oração, do seu desejo de entrar em religião e do seu casamento contra a vontade."
       }
     },
     {
       "id": "c02",
       "title": {
-        "en-US": "Chapter II. She is wounded with divine love in the presence of her confessor. Manifestations of the love of God and of her own offences. The Lord appears to her carrying his cross, and she is taken up three degrees toward God."
+        "en-US": "Chapter II. She is wounded with divine love in the presence of her confessor. Manifestations of the love of God and of her own offences. The Lord appears to her carrying his cross, and she is taken up three degrees toward God.",
+        "pt-BR": "Capítulo II. É ferida pelo amor divino diante de seu confessor. Manifestações do amor de Deus e de suas próprias ofensas. O Senhor lhe aparece carregando a cruz, e ela é elevada três graus em direção a Deus."
       }
     },
     {
       "id": "c03",
       "title": {
-        "en-US": "Chapter III. How the desire was given her to receive holy communion, and of its precious effects in her; of her sufferings when she did not receive, and how it seemed to her that she had lost faith, and walked by sight."
+        "en-US": "Chapter III. How the desire was given her to receive holy communion, and of its precious effects in her; of her sufferings when she did not receive, and how it seemed to her that she had lost faith, and walked by sight.",
+        "pt-BR": "Capítulo III. Como lhe foi dado o desejo de receber a santa comunhão, e de seus preciosos efeitos nela; de seus sofrimentos quando não comungava, e de como lhe parecia ter perdido a fé e caminhar pela visão."
       }
     },
     {
       "id": "c04",
       "title": {
-        "en-US": "Chapter IV. How she was unable to take food during Lent and Advent, being sustained by the Blessed Sacrament"
+        "en-US": "Chapter IV. How she was unable to take food during Lent and Advent, being sustained by the Blessed Sacrament",
+        "pt-BR": "Capítulo IV. Como não podia tomar alimento na Quaresma e no Advento, sustentada pelo Santíssimo Sacramento"
       }
     },
     {
       "id": "c05",
       "title": {
-        "en-US": "Chapter V. Of her great penances and mortifications"
+        "en-US": "Chapter V. Of her great penances and mortifications",
+        "pt-BR": "Capítulo V. De suas grandes penitências e mortificações"
       }
     },
     {
       "id": "c06",
       "title": {
-        "en-US": "Chapter VI. How she was withdrawn by God from the use of her senses. Of three rules given her by the Lord, and of certain words chosen from the Our Father and Hail Mary, and from the whole of the Holy Scripture."
+        "en-US": "Chapter VI. How she was withdrawn by God from the use of her senses. Of three rules given her by the Lord, and of certain words chosen from the Our Father and Hail Mary, and from the whole of the Holy Scripture.",
+        "pt-BR": "Capítulo VI. Como foi retirada por Deus do uso dos sentidos. De três regras que o Senhor lhe deu, e de certas palavras escolhidas do Pai-Nosso e da Ave-Maria e de toda a Sagrada Escritura."
       }
     },
     {
       "id": "c07",
       "title": {
-        "en-US": "Chapter VII. How even her humanity was affected by the burning fire of this love; how much she desired to die, and took delight in hearing masses, bells, and offices, for the dead."
+        "en-US": "Chapter VII. How even her humanity was affected by the burning fire of this love; how much she desired to die, and took delight in hearing masses, bells, and offices, for the dead.",
+        "pt-BR": "Capítulo VII. Como até sua humanidade foi atingida pelo fogo ardente deste amor; quanto desejava morrer, e como se deleitava em ouvir missas, sinos e ofícios pelos mortos."
       }
     },
     {
       "id": "c08",
       "title": {
-        "en-US": "Chapter VIII. How the Saint devoted herself to pious works, and served in a hospital."
+        "en-US": "Chapter VIII. How the Saint devoted herself to pious works, and served in a hospital.",
+        "pt-BR": "Capítulo VIII. Como a Santa se dedicou a obras piedosas e serviu num hospital."
       }
     },
     {
       "id": "c09",
       "title": {
-        "en-US": "Chapter IX. Of her wonderful knowledge of God and of herself."
+        "en-US": "Chapter IX. Of her wonderful knowledge of God and of herself.",
+        "pt-BR": "Capítulo IX. De seu admirável conhecimento de Deus e de si mesma."
       }
     },
     {
       "id": "c10",
       "title": {
-        "en-US": "Chapter X. How impossible it was for vain-glory to enter the mind of this holy creature. Of the light which hatred of self gave her, and of the value of our own actions."
+        "en-US": "Chapter X. How impossible it was for vain-glory to enter the mind of this holy creature. Of the light which hatred of self gave her, and of the value of our own actions.",
+        "pt-BR": "Capítulo X. Quão impossível era que a vanglória entrasse na mente desta santa criatura. Da luz que lhe deu o ódio de si mesma, e do valor de nossas próprias ações."
       }
     },
     {
       "id": "c11",
       "title": {
-        "en-US": "Chapter XI. Of the revelation she had concerning purity of conscience, and of the opposition of sin to God."
+        "en-US": "Chapter XI. Of the revelation she had concerning purity of conscience, and of the opposition of sin to God.",
+        "pt-BR": "Capítulo XI. Da revelação que teve acerca da pureza de consciência, e da oposição do pecado a Deus."
       }
     },
     {
       "id": "c12",
       "title": {
-        "en-US": "Chapter XII. Of the great and solicitous care which God operates in divers ways in order to attract the soul to himself, so that he seems to be in a manner our servant.--Of the blindness of man.--Of the many ways in which he is deceived by his own self-will."
+        "en-US": "Chapter XII. Of the great and solicitous care which God operates in divers ways in order to attract the soul to himself, so that he seems to be in a manner our servant.--Of the blindness of man.--Of the many ways in which he is deceived by his own self-will.",
+        "pt-BR": "Capítulo XII. Do grande e solícito cuidado que Deus emprega de diversos modos para atrair a alma a si, de modo que parece ser de certa forma nosso servo. — Da cegueira do homem. — Dos muitos modos como é enganado por sua própria vontade."
       }
     },
     {
       "id": "c13",
       "title": {
-        "en-US": "Chapter XIII. How she sees the source of goodness is in God, and how creatures participate in it."
+        "en-US": "Chapter XIII. How she sees the source of goodness is in God, and how creatures participate in it.",
+        "pt-BR": "Capítulo XIII. Como vê que a fonte da bondade está em Deus, e como as criaturas dela participam."
       }
     },
     {
       "id": "c14",
       "title": {
-        "en-US": "Chapter XIV. How she was entirely transformed in God, and hated to say me or mine.--What pride is.--Of the error of man who seeks for plenty and happiness on earth, where they cannot be found.--What a misfortune it is to be without love."
+        "en-US": "Chapter XIV. How she was entirely transformed in God, and hated to say me or mine.--What pride is.--Of the error of man who seeks for plenty and happiness on earth, where they cannot be found.--What a misfortune it is to be without love.",
+        "pt-BR": "Capítulo XIV. Como foi inteiramente transformada em Deus, e detestava dizer eu ou meu. — O que é a soberba. — Do erro do homem que busca abundância e felicidade na terra, onde não se podem encontrar. — Que desgraça é estar sem amor."
       }
     },
     {
       "id": "c15",
       "title": {
-        "en-US": "Chapter XV. How contrary to pure love is even the slightest imperfection.--Of the many means by which God ministers to our salvation.--At the point of death we shall esteem the opposition made to the divine inspirations as worse than hell itself."
+        "en-US": "Chapter XV. How contrary to pure love is even the slightest imperfection.--Of the many means by which God ministers to our salvation.--At the point of death we shall esteem the opposition made to the divine inspirations as worse than hell itself.",
+        "pt-BR": "Capítulo XV. Quão contrária ao puro amor é mesmo a menor imperfeição. — Dos muitos meios pelos quais Deus provê à nossa salvação. — Na hora da morte, estimaremos a oposição feita às inspirações divinas como pior que o próprio inferno."
       }
     },
     {
       "id": "c16",
       "title": {
-        "en-US": "Chapter XVI. That she understood her own nothingness, and therefore would not speak about herself.--Of her great faith in God.--How willful and malicious we are in ourselves, and how necessary it is to abandon all to God."
+        "en-US": "Chapter XVI. That she understood her own nothingness, and therefore would not speak about herself.--Of her great faith in God.--How willful and malicious we are in ourselves, and how necessary it is to abandon all to God.",
+        "pt-BR": "Capítulo XVI. Que compreendia o próprio nada e por isso não queria falar de si. — De sua grande fé em Deus. — Quão voluntariosos e maliciosos somos em nós mesmos, e quão necessário é abandonar tudo a Deus."
       }
     },
     {
       "id": "c17",
       "title": {
-        "en-US": "Chapter XVII. In what manner God deals with one who corresponds with him.--And how the saint abhorred spiritual delights, and how God cast around her the chain of pure love."
+        "en-US": "Chapter XVII. In what manner God deals with one who corresponds with him.--And how the saint abhorred spiritual delights, and how God cast around her the chain of pure love.",
+        "pt-BR": "Capítulo XVII. De que modo Deus trata quem lhe corresponde. — E como a santa aborrecia os deleites espirituais, e como Deus lançou em torno dela a cadeia do puro amor."
       }
     },
     {
       "id": "c18",
       "title": {
-        "en-US": "Chapter XVIII. How she did not desire love for God or in God, nor to have any medium between herself and God.--She could not see how love could be increased in her.--Of the peace of the soul transformed in God."
+        "en-US": "Chapter XVIII. How she did not desire love for God or in God, nor to have any medium between herself and God.--She could not see how love could be increased in her.--Of the peace of the soul transformed in God.",
+        "pt-BR": "Capítulo XVIII. Como não desejava amor por Deus nem em Deus, nem ter algum meio entre si e Deus. — Não podia ver como o amor pudesse crescer nela. — Da paz da alma transformada em Deus."
       }
     },
     {
       "id": "c19",
       "title": {
-        "en-US": "Chapter XIX. Of her earnest answer to a Friar Preacher who told her how much better he was prepared than herself for the divine love.--Nothing can hinder divine love, neither can it be deceived.--Also of its various conditions."
+        "en-US": "Chapter XIX. Of her earnest answer to a Friar Preacher who told her how much better he was prepared than herself for the divine love.--Nothing can hinder divine love, neither can it be deceived.--Also of its various conditions.",
+        "pt-BR": "Capítulo XIX. De sua resposta enérgica a um frade pregador que lhe dizia quanto mais preparado estava do que ela para o amor divino. — Nada pode impedir o amor divino, nem ele pode ser enganado. — E também de suas várias condições."
       }
     },
     {
       "id": "c20",
       "title": {
-        "en-US": "Chapter XX. That God does not wish man to serve him through self-interest or through fear, but only through faith and love, and therefore he sweetly attracts his will.--The saint did not desire grace or mercy, but only justice.--That pure love fears nothing but sin."
+        "en-US": "Chapter XX. That God does not wish man to serve him through self-interest or through fear, but only through faith and love, and therefore he sweetly attracts his will.--The saint did not desire grace or mercy, but only justice.--That pure love fears nothing but sin.",
+        "pt-BR": "Capítulo XX. Que Deus não quer que o homem o sirva por interesse próprio ou por temor, mas só por fé e amor, e por isso atrai suavemente a sua vontade. — A santa não desejava graça nem misericórdia, mas só justiça. — Que o puro amor nada teme senão o pecado."
       }
     },
     {
       "id": "c21",
       "title": {
-        "en-US": "Chapter XXI. How she was disposed toward God and toward her neighbor.--What pure and simple love is."
+        "en-US": "Chapter XXI. How she was disposed toward God and toward her neighbor.--What pure and simple love is.",
+        "pt-BR": "Capítulo XXI. Como estava disposta para com Deus e para com o próximo. — O que é o amor puro e simples."
       }
     },
     {
       "id": "c22",
       "title": {
-        "en-US": "Chapter XXII. Of her vocation, which was like that of St. Paul.--That she was freed from suffering by her great love.--How terrible is man without grace.--How great is the stain of even one slight defect, and still more that of a sin."
+        "en-US": "Chapter XXII. Of her vocation, which was like that of St. Paul.--That she was freed from suffering by her great love.--How terrible is man without grace.--How great is the stain of even one slight defect, and still more that of a sin.",
+        "pt-BR": "Capítulo XXII. De sua vocação, que foi como a de São Paulo. — Que foi livrada do sofrimento por seu grande amor. — Quão terrível é o homem sem a graça. — Quão grande é a mancha de um só defeito leve, e mais ainda a de um pecado."
       }
     },
     {
       "id": "c23",
       "title": {
-        "en-US": "Chapter XXIII. Of self-love and of divine love, and of their conditions."
+        "en-US": "Chapter XXIII. Of self-love and of divine love, and of their conditions.",
+        "pt-BR": "Capítulo XXIII. Do amor-próprio e do amor divino, e de suas condições."
       }
     },
     {
       "id": "c24",
       "title": {
-        "en-US": "Chapter XXIV. Concerning the three ways which God takes to purify the creature."
+        "en-US": "Chapter XXIV. Concerning the three ways which God takes to purify the creature.",
+        "pt-BR": "Capítulo XXIV. Dos três caminhos que Deus toma para purificar a criatura."
       }
     },
     {
       "id": "c25",
       "title": {
-        "en-US": "Chapter XXV. The manner in which the saint was medically treated for bodily infirmity, when her suffering was from spiritual fire, and of other accidents that befell her."
+        "en-US": "Chapter XXV. The manner in which the saint was medically treated for bodily infirmity, when her suffering was from spiritual fire, and of other accidents that befell her.",
+        "pt-BR": "Capítulo XXV. Como a santa foi tratada pelos médicos de uma enfermidade corporal, quando seu sofrimento vinha do fogo espiritual, e de outros acidentes que lhe sobrevieram."
       }
     },
     {
       "id": "c26",
       "title": {
-        "en-US": "Chapter XXVI. Of the three things to which she could not consent, and of those which she could not refrain from desiring."
+        "en-US": "Chapter XXVI. Of the three things to which she could not consent, and of those which she could not refrain from desiring.",
+        "pt-BR": "Capítulo XXVI. Das três coisas com que não podia consentir, e das que não podia deixar de desejar."
       }
     },
     {
       "id": "c27",
       "title": {
-        "en-US": "Chapter XXVII. Of the sweetness of the divine precepts, and the advantage of temporal adversity."
+        "en-US": "Chapter XXVII. Of the sweetness of the divine precepts, and the advantage of temporal adversity.",
+        "pt-BR": "Capítulo XXVII. Da suavidade dos preceitos divinos e da vantagem da adversidade temporal."
       }
     },
     {
       "id": "c28",
       "title": {
-        "en-US": "Chapter XXVIII. The process of annihilation of man in God illustrated by the figure of the eating of bread.--Of her interior and exterior."
+        "en-US": "Chapter XXVIII. The process of annihilation of man in God illustrated by the figure of the eating of bread.--Of her interior and exterior.",
+        "pt-BR": "Capítulo XXVIII. O processo da aniquilação do homem em Deus ilustrado pela figura do comer o pão. — De seu interior e exterior."
       }
     },
     {
       "id": "c29",
       "title": {
-        "en-US": "Chapter XXIX. The saint urged to give an idea of her state."
+        "en-US": "Chapter XXIX. The saint urged to give an idea of her state.",
+        "pt-BR": "Capítulo XXIX. A santa é instada a dar uma ideia de seu estado."
       }
     },
     {
       "id": "c30",
       "title": {
-        "en-US": "Chapter XXX. Of her compunction for having desired death, every desire being an imperfection.--She relates her conversion to one of her spiritual children."
+        "en-US": "Chapter XXX. Of her compunction for having desired death, every desire being an imperfection.--She relates her conversion to one of her spiritual children.",
+        "pt-BR": "Capítulo XXX. De sua compunção por ter desejado a morte, sendo todo desejo uma imperfeição. — Ela narra sua conversão a um de seus filhos espirituais."
       }
     },
     {
       "id": "c31",
       "title": {
-        "en-US": "Chapter XXXI. How the saint left the whole care of herself to Love; and what means Love employed to purify her from her imperfections."
+        "en-US": "Chapter XXXI. How the saint left the whole care of herself to Love; and what means Love employed to purify her from her imperfections.",
+        "pt-BR": "Capítulo XXXI. Como a santa deixou todo o cuidado de si ao Amor; e que meios o Amor empregou para purificá-la de suas imperfeições."
       }
     },
     {
       "id": "c32",
       "title": {
-        "en-US": "Chapter XXXII. How well regulated was the saint in all things.--Of the opposition of her spirit to humanity, and how humanity tormented her."
+        "en-US": "Chapter XXXII. How well regulated was the saint in all things.--Of the opposition of her spirit to humanity, and how humanity tormented her.",
+        "pt-BR": "Capítulo XXXII. Quão bem regrada era a santa em todas as coisas. — Da oposição de seu espírito à humanidade, e de como a humanidade a atormentava."
       }
     },
     {
       "id": "c33",
       "title": {
-        "en-US": "Chapter XXXIII. How an evil spirit, that had possession of one of her spiritual daughters, named her Catherine Serafina."
+        "en-US": "Chapter XXXIII. How an evil spirit, that had possession of one of her spiritual daughters, named her Catherine Serafina.",
+        "pt-BR": "Capítulo XXXIII. Como um espírito maligno, que possuía uma de suas filhas espirituais, a chamou Catarina Serafina."
       }
     },
     {
       "id": "c34",
       "title": {
-        "en-US": "Chapter XXXIV. How God gave the saint a confessor in her extreme need, who understood her and greatly consoled her."
+        "en-US": "Chapter XXXIV. How God gave the saint a confessor in her extreme need, who understood her and greatly consoled her.",
+        "pt-BR": "Capítulo XXXIV. Como Deus deu à santa, em sua extrema necessidade, um confessor que a compreendia e muito a consolou."
       }
     },
     {
       "id": "c35",
       "title": {
-        "en-US": "Chapter XXXV. Treatment of the saint by her husband, and how she obtained salvation of his soul from God, and also that of Sister Tommasa Fiesca, her companion."
+        "en-US": "Chapter XXXV. Treatment of the saint by her husband, and how she obtained salvation of his soul from God, and also that of Sister Tommasa Fiesca, her companion.",
+        "pt-BR": "Capítulo XXXV. O tratamento que a santa recebeu do marido, e como obteve de Deus a salvação da alma dele, e também a da irmã Tommasa Fiesca, sua companheira."
       }
     },
     {
       "id": "c36",
       "title": {
-        "en-US": "Chapter XXXVI. How a person, hopelessly ill, was cured by the prayers of the saint."
+        "en-US": "Chapter XXXVI. How a person, hopelessly ill, was cured by the prayers of the saint.",
+        "pt-BR": "Capítulo XXXVI. Como uma pessoa desenganada foi curada pelas orações da santa."
       }
     },
     {
       "id": "c37",
       "title": {
-        "en-US": "Chapter XXXVII. Continuing an account of her extraordinary way of life, and her wonderful condition for some time before her death."
+        "en-US": "Chapter XXXVII. Continuing an account of her extraordinary way of life, and her wonderful condition for some time before her death.",
+        "pt-BR": "Capítulo XXXVII. Continuação do relato de seu extraordinário modo de vida e de sua admirável condição durante algum tempo antes da morte."
       }
     },
     {
       "id": "c38",
       "title": {
-        "en-US": "Chapter XXXVIII. How the sufferings she was to endure were revealed to her in spirit; and how dreadful they were to her humanity.--Seeing an image of the woman of Samaria, she asked of God that water.--Of a difference that arose between the spirit and humanity, and of other wonderful things."
+        "en-US": "Chapter XXXVIII. How the sufferings she was to endure were revealed to her in spirit; and how dreadful they were to her humanity.--Seeing an image of the woman of Samaria, she asked of God that water.--Of a difference that arose between the spirit and humanity, and of other wonderful things.",
+        "pt-BR": "Capítulo XXXVIII. Como lhe foram revelados em espírito os sofrimentos que havia de padecer, e quão terríveis eram para sua humanidade. — Vendo uma imagem da samaritana, pediu a Deus aquela água. — De uma divergência que surgiu entre o espírito e a humanidade, e de outras coisas admiráveis."
       }
     },
     {
       "id": "c39",
       "title": {
-        "en-US": "Chapter XXXIX. How the spirit deprived her of her confessor, who concealed himself where he could witness her peace of mind in the midst of these tortures.--She had visions of angels.--Of the experiments tried by various physicians.--Of one who had come from England.--Of further divine operations."
+        "en-US": "Chapter XXXIX. How the spirit deprived her of her confessor, who concealed himself where he could witness her peace of mind in the midst of these tortures.--She had visions of angels.--Of the experiments tried by various physicians.--Of one who had come from England.--Of further divine operations.",
+        "pt-BR": "Capítulo XXXIX. Como o espírito a privou de seu confessor, que se escondeu de onde pudesse testemunhar sua paz interior no meio destas torturas. — Teve visões de anjos. — Das experiências tentadas por vários médicos. — De um que viera da Inglaterra. — De outras operações divinas."
       }
     },
     {
       "id": "c40",
       "title": {
-        "en-US": "Chapter XL. Of the many visions which the saint beheld in her last days.--Of her acute sufferings.--How she could taste nothing but the blessed sacrament, and suffered in herself the pains of the passion of our Lord."
+        "en-US": "Chapter XL. Of the many visions which the saint beheld in her last days.--Of her acute sufferings.--How she could taste nothing but the blessed sacrament, and suffered in herself the pains of the passion of our Lord.",
+        "pt-BR": "Capítulo XL. Das muitas visões que a santa contemplou em seus últimos dias. — De seus agudos sofrimentos. — Como não podia provar nada senão o Santíssimo Sacramento, e padeceu em si as dores da paixão de nosso Senhor."
       }
     },
     {
       "id": "c41",
       "title": {
-        "en-US": "Chapter XLI. In what manner, and at what time, she passed from this life to the Lord.--Many persons saw that blessed soul, under different forms, and in different ways, unite itself with God.--What happened to her confessor when he was celebrating the Mass of the Martyrs."
+        "en-US": "Chapter XLI. In what manner, and at what time, she passed from this life to the Lord.--Many persons saw that blessed soul, under different forms, and in different ways, unite itself with God.--What happened to her confessor when he was celebrating the Mass of the Martyrs.",
+        "pt-BR": "Capítulo XLI. De que modo e em que hora passou desta vida ao Senhor. — Muitas pessoas viram aquela alma bendita, sob diferentes formas e de diferentes modos, unir-se a Deus. — O que aconteceu a seu confessor quando celebrava a Missa dos Mártires."
       }
     },
     {
       "id": "c42",
       "title": {
-        "en-US": "Chapter XLII. Of her burial, and how the body was preserved in the midst of great moisture and putrefaction.--How many prayers were granted by her intercession, and a person restored to health.--Of the order she gave to have her heart opened, which was not done."
+        "en-US": "Chapter XLII. Of her burial, and how the body was preserved in the midst of great moisture and putrefaction.--How many prayers were granted by her intercession, and a person restored to health.--Of the order she gave to have her heart opened, which was not done.",
+        "pt-BR": "Capítulo XLII. De seu sepultamento, e como o corpo se conservou em meio a grande umidade e putrefação. — Quantas orações foram atendidas por sua intercessão, e uma pessoa restituída à saúde. — Da ordem que deu de lhe abrirem o coração, o que não se fez."
       }
     }
   ]
