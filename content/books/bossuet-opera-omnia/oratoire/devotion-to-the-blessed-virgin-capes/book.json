@@ -15,13 +15,19 @@
   },
   "composed": 1690,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bossuet/sermons-marials",
   "editions": {
     "en-US": {
       "editor": "F. M. Capes, with an introduction by W. T. Gordon (London: Longmans, Green, 1899)",
       "year": 1899
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,67 +44,78 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Introduction by William T. Gordon"
+        "en-US": "Introduction by William T. Gordon",
+        "pt-BR": "Introdução de William T. Gordon"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "I. On the Grounds of Devotion to the Blessed Virgin and the Saints"
+        "en-US": "I. On the Grounds of Devotion to the Blessed Virgin and the Saints",
+        "pt-BR": "I. Sobre os fundamentos da devoção à Santíssima Virgem e aos Santos"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "II. The Blessed Virgin's Conception"
+        "en-US": "II. The Blessed Virgin's Conception",
+        "pt-BR": "II. A Conceição da Santíssima Virgem"
       }
     },
     {
       "id": "chapter-04",
       "title": {
-        "en-US": "III. Mary a Foreshadowing of Christ"
+        "en-US": "III. Mary a Foreshadowing of Christ",
+        "pt-BR": "III. Maria, prefiguração de Cristo"
       }
     },
     {
       "id": "chapter-05",
       "title": {
-        "en-US": "IV. The Blessed Virgin's Nativity"
+        "en-US": "IV. The Blessed Virgin's Nativity",
+        "pt-BR": "IV. A Natividade da Santíssima Virgem"
       }
     },
     {
       "id": "chapter-06",
       "title": {
-        "en-US": "V. The Feast of the Annunciation"
+        "en-US": "V. The Feast of the Annunciation",
+        "pt-BR": "V. A festa da Anunciação"
       }
     },
     {
       "id": "chapter-07",
       "title": {
-        "en-US": "VI. The Feast of the Visitation"
+        "en-US": "VI. The Feast of the Visitation",
+        "pt-BR": "VI. A festa da Visitação"
       }
     },
     {
       "id": "chapter-08",
       "title": {
-        "en-US": "VII. The Hiddenness and Poverty of Jesus and Mary"
+        "en-US": "VII. The Hiddenness and Poverty of Jesus and Mary",
+        "pt-BR": "VII. A vida oculta e a pobreza de Jesus e Maria"
       }
     },
     {
       "id": "chapter-09",
       "title": {
-        "en-US": "VIII. The Blessed Virgin's Compassion"
+        "en-US": "VIII. The Blessed Virgin's Compassion",
+        "pt-BR": "VIII. A Compaixão da Santíssima Virgem"
       }
     },
     {
       "id": "chapter-10",
       "title": {
-        "en-US": "IX. The Assumption of Mary"
+        "en-US": "IX. The Assumption of Mary",
+        "pt-BR": "IX. A Assunção de Maria"
       }
     },
     {
       "id": "chapter-11",
       "title": {
-        "en-US": "Note to Sermon II: On Mary's Conception"
+        "en-US": "Note to Sermon II: On Mary's Conception",
+        "pt-BR": "Nota ao Sermão II: sobre a Conceição de Maria"
       }
     }
   ]
