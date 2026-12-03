@@ -171,8 +171,8 @@ const ledeStrings = {
       `${name}${where ? `, em ${where},` : ''} tem Missa ${week}.`,
     none: (name: string, where: string) =>
       `${name}${where ? `, em ${where}` : ''}: horários de Missa ainda não listados.`,
-    import: (date: string) =>
-      `Horários de ${date}, importados de um diretório público de paróquias.`,
+    // Imported times carry their date only: the owner chose not to name the directory.
+    dated: (date: string) => `Horários de ${date}.`,
     moderator: (date: string) => `Horários conferidos em ${date} por um moderador do Ember.`,
     report: [
       'Mudou algo? Sugira a correção no ',
@@ -185,7 +185,7 @@ const ledeStrings = {
       `Masses at ${name}${where ? `, ${where}` : ''}: ${week}.`,
     none: (name: string, where: string) =>
       `We do not have the Mass times of ${name}${where ? `, ${where}` : ''} yet.`,
-    import: (date: string) => `Times as of ${date}, imported from a public directory of parishes.`,
+    dated: (date: string) => `Times as of ${date}.`,
     moderator: (date: string) => `Times checked on ${date} by an Ember moderator.`,
     report: [
       'Something changed? Suggest a correction in the ',
@@ -197,7 +197,7 @@ const ledeStrings = {
 
 /**
  * What a searcher came for, first: the church, where it is and its Mass times in one sentence,
- * then how fresh they are, where they come from and how to correct them.
+ * then how fresh they are, who checked them if a moderator did, and how to correct them.
  */
 export function churchLede(
   church: ChurchDetail,
@@ -220,7 +220,7 @@ export function churchLede(
   const source = (() => {
     if (!date) return ''
     if (church.verifiedSource === 'moderator') return s.moderator(date)
-    return s.import(date)
+    return s.dated(date)
   })()
   const [before, link, after] = s.report
   return `<p class="mt-answer">${esc(answer)}</p><p class="mt-provenance">${source ? `${esc(source)} ` : ''}${esc(before)}<a href="${esc(appHref)}">${esc(link)}</a>${esc(after)}</p>`
