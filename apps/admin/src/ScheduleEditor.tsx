@@ -1,6 +1,7 @@
 import type { ProposedService } from '@ember/api/src/moderation'
 import {
   asProposed,
+  celebrationLabels,
   dayCodes,
   describeRule,
   describeTime,
@@ -108,7 +109,8 @@ function Line({
 }) {
   const service = row.state === 'removed' ? row.before : row.service
   const rite = service.rite && (riteLabels[service.rite] ?? service.rite)
-  const details = [service.language, rite, service.locationNote, service.note]
+  const held = service.celebration && celebrationLabels.en[service.celebration]
+  const details = [held, service.language, rite, service.locationNote, service.note]
     .filter(Boolean)
     .join(' · ')
 
@@ -217,6 +219,23 @@ function ServiceForm({
           ))}
         </select>
       </label>
+      {service.kind === 'mass' ? (
+        <label>
+          Held as
+          <select
+            value={service.celebration ?? ''}
+            onChange={(event) =>
+              onChange({
+                celebration: (event.target.value || undefined) as ProposedService['celebration'],
+              })
+            }
+          >
+            <option value="">Mass</option>
+            <option value="either">{celebrationLabels.en.either}</option>
+            <option value="word">{celebrationLabels.en.word}</option>
+          </select>
+        </label>
+      ) : null}
       {text('language', 'Language')}
       {text('rite', 'Rite')}
       {text('locationNote', 'Where')}

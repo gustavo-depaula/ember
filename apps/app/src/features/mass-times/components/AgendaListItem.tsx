@@ -3,7 +3,7 @@ import { YStack } from 'tamagui'
 import { Typography } from '@/components'
 import type { NearbyChurch } from '@/lib/mass-times'
 import { type AgendaRow, catchStatus, clockOf, type TravelMode } from '../agenda'
-import { daysAway, formatDistanceKm, formatTimeOfDay } from '../format'
+import { celebrationNote, daysAway, formatDistanceKm, formatTimeOfDay } from '../format'
 import { ChurchRow } from './ChurchRow'
 import { clockFigures, SmallCaps, timeColumnWidth } from './SheetType'
 
@@ -28,6 +28,7 @@ export function AgendaListItem({
   const status = mode ? catchStatus(row, mode) : undefined
   const missed = status?.status === 'tooLate' || status?.status === 'started'
   const where = church.address ?? church.city
+  const celebration = celebrationNote(upcoming.service.celebration, t)
 
   const statusText = (() => {
     if (!status) return undefined
@@ -89,6 +90,11 @@ export function AgendaListItem({
       {where ? (
         <Typography variant="annotation" numberOfLines={1}>
           {where}
+        </Typography>
+      ) : null}
+      {celebration ? (
+        <Typography variant="annotation" color="$colorBurgundy" numberOfLines={1}>
+          {celebration}
         </Typography>
       ) : null}
       {statusText ? (

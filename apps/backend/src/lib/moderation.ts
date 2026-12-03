@@ -27,6 +27,7 @@ function toSql(query: Statement): string {
 
 const serviceContent = [
   'kind',
+  'celebration',
   'rite',
   'language',
   'rrule',

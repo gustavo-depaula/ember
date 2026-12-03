@@ -2086,6 +2086,19 @@ main {
   font-variant-numeric: lining-nums tabular-nums;
 }
 
+/* A Mass slot that may be, or always is, a Celebration of the Word. */
+.mt-week-note {
+  margin: 6px 0 0;
+  font-size: 14px;
+  font-style: italic;
+  color: var(--color-secondary);
+}
+
+.mt-note {
+  font-size: 15px;
+  color: var(--color-burgundy);
+}
+
 .mt-listed {
   display: flex;
   flex-direction: column;

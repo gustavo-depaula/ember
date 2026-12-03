@@ -19,6 +19,14 @@ import type { Proposal, Resolution } from './moderation'
 export const serviceSchema = z.object({
   id: z.string(),
   kind: z.string().describe('mass | confession | adoration'),
+  // A Mass slot where a Celebration of the Word (Celebração da Palavra) is held instead, always or
+  // when no priest comes. Which one only shows on arrival, so there is no date to record it by.
+  celebration: z
+    .enum(['word', 'either'])
+    .optional()
+    .describe(
+      'Mass only: word (always a Celebration of the Word) | either (Mass or one); absent = Mass',
+    ),
   rite: z
     .string()
     .optional()

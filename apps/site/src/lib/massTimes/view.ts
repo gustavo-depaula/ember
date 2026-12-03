@@ -4,6 +4,8 @@
 import type { Church, ChurchLink, ChurchText, Service, ServiceKind } from '@ember/api'
 import type { TFunction } from 'i18next'
 import {
+  celebrationMark,
+  celebrationNote,
   dayLabel,
   describeOtherRule,
   formatDistanceKm,
@@ -82,7 +84,7 @@ export function churchRowHtml(church: ListedChurch, ctx: ViewContext): string {
     church.distanceKm === undefined
       ? ''
       : `<span class="mt-dist">${formatDistanceKm(church.distanceKm, locale)}</span>`
-  return `<a class="mt-row" href="${esc(ctx.churchHref(church.id))}"><span class="mt-when">${time}</span><span class="mt-body"><span class="mt-name"><span>${esc(church.longName ?? church.name)}</span>${distance}</span><span class="mt-place">${esc(place(church))}</span></span></a>`
+  return `<a class="mt-row" href="${esc(ctx.churchHref(church.id))}"><span class="mt-when">${time}</span><span class="mt-body"><span class="mt-name"><span>${esc(church.longName ?? church.name)}</span>${distance}</span><span class="mt-place">${esc(place(church))}</span>${next?.service.celebration ? `<span class="mt-note">${esc(celebrationNote(next.service.celebration, tf(t)) ?? '')}</span>` : ''}</span></a>`
 }
 
 function weeklyHtml(
@@ -98,17 +100,31 @@ function weeklyHtml(
     .map(
       (day) =>
         `<div class="mt-week-row${day.dow === today ? ' today' : ''}"><span class="mt-week-day">${esc(weekdayName(day.dow, locale))}</span><span class="mt-week-times">${day.times
-          .map((time) => `<time>${formatTimeOfDay(time)}</time>`)
+          .map(
+            (time) =>
+              `<time>${formatTimeOfDay(time)}${day.celebrations[time] ? celebrationMark[day.celebrations[time]] : ''}</time>`,
+          )
           .join('')}</span></div>`,
     )
     .join('')
   const other = schedule.other
     .map(
       (rule) =>
-        `<div class="mt-week-row other"><span class="mt-week-day">${esc(describeOtherRule(rule, tf(t), locale))}</span><span class="mt-week-times"><time>${formatTimeOfDay(rule.startTime)}</time></span></div>`,
+        `<div class="mt-week-row other"><span class="mt-week-day">${esc(describeOtherRule(rule, tf(t), locale))}</span><span class="mt-week-times"><time>${formatTimeOfDay(rule.startTime)}${rule.celebration ? celebrationMark[rule.celebration] : ''}</time></span></div>`,
     )
     .join('')
-  return `<section class="mt-section"><h2 class="mt-label">${esc(t(sectionLabel[kind]))}</h2>${days}${other}</section>`
+  const notes = (['either', 'word'] as const)
+    .filter(
+      (celebration) =>
+        schedule.days.some((day) => Object.values(day.celebrations).includes(celebration)) ||
+        schedule.other.some((rule) => rule.celebration === celebration),
+    )
+    .map(
+      (celebration) =>
+        `<p class="mt-week-note">${celebrationMark[celebration]} ${esc(celebrationNote(celebration, tf(t)) ?? '')}</p>`,
+    )
+    .join('')
+  return `<section class="mt-section"><h2 class="mt-label">${esc(t(sectionLabel[kind]))}</h2>${days}${other}${notes}</section>`
 }
 
 const linkLabels: Record<string, string> = {
@@ -122,7 +138,7 @@ export function churchHtml(church: ChurchDetail, ctx: ViewContext): string {
     ? nextService(church.services, { timezone: church.timezone, kind: 'mass', now })
     : undefined
   const nextHtml = next
-    ? `<p class="mt-next"><span class="mt-next-time">${formatTimeOfDay(next.service.startTime)}</span><span class="mt-next-label">${esc(t('massTimes.nextMass'))} · ${esc(dayLabel(next.occurrence.date, now, tf(t), locale))}</span></p>`
+    ? `<p class="mt-next"><span class="mt-next-time">${formatTimeOfDay(next.service.startTime)}</span><span class="mt-next-label">${esc(t('massTimes.nextMass'))} · ${esc(dayLabel(next.occurrence.date, now, tf(t), locale))}${next.service.celebration ? ` · ${esc(celebrationNote(next.service.celebration, tf(t)) ?? '')}` : ''}</span></p>`
     : ''
   const contacts = [
     `<a href="https://www.google.com/maps/search/?api=1&query=${church.lat},${church.lng}" rel="noopener">${esc(t('massTimes.directions'))}</a>`,

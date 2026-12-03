@@ -4,7 +4,7 @@ import type { Case, LirioItem } from './types'
 // Raise this when the brief changes what a review can propose (as when it learned about chapels,
 // then about rites, then about churches outside the parish), so drafts written under the old one are shown as out of date instead of
 // passing for current.
-export const briefVersion = 4
+export const briefVersion = 5
 
 // How a proposal describes a church and its schedule, and how it classifies rites: the same for
 // every brief.
@@ -12,6 +12,7 @@ const recordRules = `The record:
 - \`services\` is the schedule, one entry per pattern and time. \`rrule\` is an iCal RRULE holding ONE pattern (FREQ=WEEKLY;BYDAY=SU, FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR, FREQ=MONTHLY;BYDAY=1FR). \`startTime\` and \`endTime\` are 24-hour HH:MM on the church's own clock. Two times on one day are two entries. \`kind\` is mass, confession or adoration. \`language\` (ISO 639) follows the church's other Masses unless the evidence says otherwise.
 - When the schedule changes, return \`services\` as the WHOLE schedule afterwards: copy each untouched entry exactly, with its \`id\`; keep the \`id\` on an entry you modify; give a new entry no \`id\`. Omit \`services\` when the schedule does not change. \`texts\` and \`links\` work the same way.
 - \`texts\` are free-text schedule notes shown beside the structured times. If one would contradict the schedule you propose, rewrite or drop it.
+- A Mass entry's \`celebration\` says when a Celebração da Palavra (a Celebration of the Word, led by lay ministers when no priest comes) is held in that slot instead. Leave it off for a Mass. Set "word" when the parish lists the slot as a Celebração da Palavra every time, and "either" when the same slot is sometimes a Mass and sometimes a Celebração (a calendar or posts showing both at that time). This happens in city parishes as well as chapels, and the faithful usually learn which it is only on arrival, so never work the dates into a pattern of Masses and Celebrações: one entry with "either" is the record of it. A slot that is only ever a Celebração stays among the Masses with "word", not left out.
 - \`fields\` holds only the church fields that change (for a confirmed permanent closure, status: "closed"). An empty string clears a field. Use {} when none change.
 
 Rite and affiliation:
@@ -118,7 +119,7 @@ export function caseFile(item: Case, photos: Map<string, string>, today: Date): 
 }
 
 // The Lírio desk's brief (worker/lirio.ts). Raise its version as the desk's.
-export const lirioBriefVersion = 1
+export const lirioBriefVersion = 2
 
 export const lirioPrompt = `You are reviewing one change that Lírio Católico, another Brazilian Catholic directory, made to a church in his listing. His directory and Ember's grew from the same scraped data; he and Ember have each corrected it since. A moderator will read your proposal for Ember's record and approve, edit or discard it; nothing you return is applied on its own.
 
