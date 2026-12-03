@@ -18,13 +18,19 @@
   },
   "composed": "1691",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/defense-de-l-histoire-des-variations",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "defense",
       "title": {
-        "fr-FR": "Défense de l’Histoire des variations contre la réponse de M. Basnage"
+        "fr-FR": "Défense de l’Histoire des variations contre la réponse de M. Basnage",
+        "pt-BR": "Defesa da História das variações contra a resposta do Sr. Basnage"
       }
     }
   ]
