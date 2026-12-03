@@ -103,9 +103,9 @@ genCall() { # system-prompt-file input output.json
         < $out.codex.md > $out.log 2>&1
       [[ -s $out.last.md ]] && break
       # Codex refusing on its rate limit is no verdict on the span: wait and call
-      # again (Dec 3: 56 books failed translation on 429s, two per book).
-      if grep -q '429 Too Many Requests' $out.log; then
-        log "${out:t}: Codex rate limit (429); waiting"
+      # again (Dec 3: ~60 books failed translation on 429s and "model at capacity").
+      if grep -qE '429 Too Many Requests|model is at capacity' $out.log; then
+        log "${out:t}: Codex rate limit or capacity; waiting"
         checkDeadline; sleep $(( 300 + RANDOM % 300 )); waitForCodex; continue
       fi
       netDown $out.log || break
