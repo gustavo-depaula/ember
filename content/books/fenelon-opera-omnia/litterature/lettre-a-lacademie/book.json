@@ -18,20 +18,26 @@
   },
   "composed": "1693–1714",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/lettre-a-lacademie",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvrescomplte06fnuoft",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 6, p. 573–650; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 6, p. 573–650; archive.org OCR (ABBYY). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary; period spelling kept. Residual OCR errors remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -41,31 +47,36 @@
     {
       "id": "01-discours-reception",
       "title": {
-        "fr-FR": "Discours de réception à l’Académie française (1693) et réponse de Bergeret"
+        "fr-FR": "Discours de réception à l’Académie française (1693) et réponse de Bergeret",
+        "pt-BR": "Discurso de recepção na Academia Francesa (1693) e resposta de Bergeret"
       }
     },
     {
       "id": "02-memoire",
       "title": {
-        "fr-FR": "Mémoire sur les occupations de l’Académie française"
+        "fr-FR": "Mémoire sur les occupations de l’Académie française",
+        "pt-BR": "Memorial sobre as ocupações da Academia Francesa"
       }
     },
     {
       "id": "03-lettre-dacier-01",
       "title": {
-        "fr-FR": "Lettre à M. Dacier sur les occupations de l’Académie, partie 1"
+        "fr-FR": "Lettre à M. Dacier sur les occupations de l’Académie, partie 1",
+        "pt-BR": "Carta ao sr. Dacier sobre as ocupações da Academia, parte 1"
       }
     },
     {
       "id": "03-lettre-dacier-02",
       "title": {
-        "fr-FR": "Lettre à M. Dacier sur les occupations de l’Académie, partie 2"
+        "fr-FR": "Lettre à M. Dacier sur les occupations de l’Académie, partie 2",
+        "pt-BR": "Carta ao sr. Dacier sobre as ocupações da Academia, parte 2"
       }
     },
     {
       "id": "03-lettre-dacier-03",
       "title": {
-        "fr-FR": "Lettre à M. Dacier sur les occupations de l’Académie, partie 3"
+        "fr-FR": "Lettre à M. Dacier sur les occupations de l’Académie, partie 3",
+        "pt-BR": "Carta ao sr. Dacier sobre as ocupações da Academia, parte 3"
       }
     }
   ]

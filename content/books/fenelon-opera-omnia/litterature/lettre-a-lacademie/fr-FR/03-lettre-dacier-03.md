@@ -1,462 +1,318 @@
 # Lettre à M. Dacier sur les occupations de l’Académie, partie 3
 
-Si un homme éclairé s’appliquait à écrire sur les règles de l’histoire , il pourroit joindre les
+Si un homme éclairé s’appliquoit à écrire sur les règles de l’histoire, il pourroit joindre les exemples aux préceptes; il pourroit juger des historiens de tous les siècles; il pourroit remarquer qu’un excellent historien est peut-être encore plus rare qu’un grand poète.
 
-1 Cyropœd. lib. i, cap. ti, etc. — ^ ViRi;. .-Eneid. lil). VI , V. 843. — 3 Quint. Ci’RT. lil). m , cap. ii.
+Hérodote, qu’on nomme le père de l’histoire, raconte parfaitement; il a même de la grâce par la variété des matières : mais son ouvrage est plutôt un recueil de relations de divers pays, qu’une histoire qui ait de l’unité avec un véritable ordre.
 
-’* Rome ne sera bienlol plus qu’un maisuii : Romains, retirez-vous U Voies; pourvu que celle maison n’envahie pns aussi Veies. Suit. ISer. n. 39.
+Xénophon n’a fait qu’un journal dans sa Retraite des dix mille : tout y est précis et exact, mais uniforme. Sa Cyropédie est plutôt un roman de philosophie, comme Cicéron l’a cru, qu’une histoire véritable.
 
-est plutôt un recueil de relations de divers pays, qu’une histoire qui ait de l’unité avec un véritable ordre.
+Polybe est habile dans l’art de la guerre et dans la politique; mais il raisonne trop, quoiqu’il raisonne très-bien. Il va au-delà des bornes d’un simple historien : il développe chaque événement dans sa cause; c’est une anatomie exacte. Il montre par une espèce de mécanique qu’un tel peuple doit vaincre un tel autre peuple, et qu’une telle paix faite entre Rome et Carthage ne sauroit durer.
 
-Xéno^hon n’a fait qu’un journal dans sa
+Thucydide et Tite-Live ont de très-belles harangues; mais, selon les apparences, ils les composent au lieu de les rapporter. Il est très-difficile qu’ils les aient trouvées telles dans les originaux du temps. Tite-Live savoit beaucoup moins exactement que Polybe la guerre de son siècle.
 
-LKTTRK SIR I.RS Or.r.ITATlnNS HT-, I/ \<. \l»MII-..
+Salluste a écrit avec une noblesse et une grâce singulières : mais il s’est trop étendu en peintures des mœurs et en portraits des personnes dans deux histoires très-courtes.
 
-Cil
+Tacite montre beaucoup de génie, avec une profonde connoissance des cœurs les plus corrompus : mais il affecte trop une brièveté mystérieuse ; il est trop plein de tours poétiques dans ses descriptions ; il a trop d’esprit ; il raffine trop; il attribue aux plus subtils ressorts de la politique ce qui ne vient souvent que d’un mécompte, que d’une humeur bizarre, que d’un caprice. Les plus grands événemens sont souvent causés par les causes les plus méprisables. C’est la foiblesse , c’est l’habitude , c’est la mauvaise honte , c’est le dépit , c’est le conseil d’un affranchi, qui décide, pendant que Tacite creuse pour découvrir les plus grands raffinemens dans les conseils de l’Empereur. Presque tous les hommes sont médiocres et superficiels pour le mal comme pour le bien. Tibère, l’un des plus méchans hommes que le monde ait vus, étoit plus entraîné par ses craintes, que déterminé par un plan suivi.
 
-Rclraile des lix niilU* : loul \ fsl pircis cl oxacl. mais iinilnnno. Sa (’,Nro[>i’(lii’ t-sl pliitùl un roman do |tliili)si)plut» , conuni’ Cii-ônin l’a eii , qu’une hisloiiv Nrrilaltlc l’ulvl»*’ l’sl lialiilo tlaiis l’ail «le la ^mkm-it l’I dans la |)lili(|ut’ ; mais il raisnunc tr(i|) , i|Ui)iqu’il raisonne trt’s-hii’U. Il \ a au-delà des Itorncs d’im simple historien : il développe chaipie événement (lans sa cause ; e’est nue anattimie exacte. Il montre par une osp«TO de métani(pie qu’un tel peu|)le doil vaincre un ti’l autre jieuple. et (ju’ime telle pai\ laite entre U<ime et (’arllia-re ne sauroit djirer.
+D’Avila se fait lire avec plaisir; mais il parle comme s’il étoit entré dans les conseils les plus secrets. Un seul homme ne peut jamais avoir eu la confiance de tous les partis opposés. De plus, chaque homme avoit quelque secret qu’il n’avoit garde de confier à celui qui a écrit l’histoire. On ne sait la vérité que par morceaux. L’historien qui veut m’apprendre ce que je vois qu’il ne peut pas savoir, me fait douter sur les faits mêmes qu’il sait.
 
-Tluuydide et ’lille-l.iye ont de lrès-l>elles liarau’p’ues; mais, selon les apparences, ils les composent au lieu de les raj)porttM\ Il est trèsdil’iioile qu’ils les aient trouvées telles dans les oriirinaux du temps. Tite-Lire savuit heaucojip njoius exaolomeut que l’ohlte la trueire de son siècle.
+Cette critique des historiens anciens et modernes seroit très-utile et très-agréable, sans blesser aucun auteur vivant.
 
-Salute a écrit avec une noblesse et une grâce singulières : mais il s’est trop étendu en peintures des nueuis et en portraits des personnes dans deux histoires très-courtes.
+## IX. Réponse à une objection sur ces divers projets.
 
-Tacite montre heaucoup de génie, avec une profonde connoissance des cu’urs les plus corrompus : mais il avete trop une brièveté mystérieuse ; il est trop plein de tours poétiques dans ses descriptions ; il a trop d’esprit ; il ralline trop ; il attribue aux plus subtils ressorts de la politique ce qui ne vient souvent que d’un compte , que d’une humeur bizarre , que d’un aiprice. Les plus grands événemens sont souvent causés par les causes les plus méprisables. C’est la foiblesse , c’est l’habitude , c’est la mauvaise honte , c’est le dépit , c’est le conseil d’un aiïranchi, qui déiide, pendant que Tacite creuse pour découvrir les plus grands rallinemens dans les conseils de l’Empereur. l’resolue tous les honuues sont médiocres et superliciels pour le mal connue pour le bien. Tibère, l’un des jdus chans hommes que le monde ait vus, étoit plus entrainé par ses craintes, que déterminé par ini |>lan suivi.
+Voici une objection qu’on ne manquera pas de me faire. L’Académie, dira-t-on, n’adoptera jamais ces divers ouvrages sans les avoir examinés. Or, il n’est guère vraisemblable qu’un auteur, après avoir pris une peine infinie, veuille soumettre tout son ouvrage à la correction d’une nombreuse assemblée, où les avis seront peut-être partagés. Il n’y a donc guère d’apparence que l’Académie adopte ces ouvrages.
 
-D’Avilase fait lire avec plaisir ; mais il parle connue s’il étoit entré dans les con>ils les jdus S4’rets. l’n seul honnnt.’ ne peut jamais avoir eu la conliance de tous les partis opposés. De plus , chafjue homme avoit (piehpie sec-t (pi’il n’avoit garde de conli<’r à celui iii a écrit l’histoire. Hn ne sait la vérité cpie par morceaux. l.’hi>lorien cpii veut m’apprendre ce (|ue je vois» d derues M-roit trè>-utile et très-agreable , s;ins blesser aucun autem* vivant.
+Ma réponse est courte. Je suppose que l’Académie ne les adoptera point. Elle se bornera à inviter les particuliers à ce travail. Chacun d’eux pourra la consulter dans ses assemblées. Par exemple, l’auteur de la Rhétorique y proposera ses doutes sur l’éloquence. MM. les académiciens lui donneront leurs conseils , et les opinions pourront être diverses. L’auteur en profitera selon ses vues , sans se gêner.
 
-IX.
+Les raisonnemens qu’on feroit dans les assemblées sur de telles questions pourroient être rédigés par écrit dans une espèce de journal que M. le secrétaire composeroit sans partialité. Ce journal contiendroit de courtes dissertations, qui perfectionneroient le goût et la critique. Cette occupation rendroit MM. les académiciens assidus aux assemblées. L’éclat et le fruit en seroient grands dans toute l’Europe.
 
-HKHONSK A INF OWKCTION SIR CES IHVKRS PROJFTS,
+## X. Sur les anciens et les modernes.
 
-Voici une objection qu’on ne maniera pas de me faire. I/Aca.lémie, dira-t-ou, n’adoptera jamais ces divers ouviages siens les avoir e\auiinés. (tr, il n’est guère vraisemblable (ju’un auteur, ajtrès avoir pris une [leine intime , veuille soumettre tout son ouvrage à la correction d’une nombreuse assemblée , où les avis seront peul-èhi’ partagés. Il n’y a donc guère d’a|)parce (pie l’Académie arlople ces ouvrages.
+Il est vrai que l’Académie pourroit se trouver souvent partagée sur ces questions : l’amour des anciens dans les uns, et celui des modernes dans les autres , pourroit les empêcher d’être d’accord. Mais je ne suis nullement alarmé d’une guerre civile qui seroit si douce, si polie et si modérée. Il s’agit d’une matière où chacun peut suivre en liberté son goût et ses idées. Cette émulation peut être utile aux lettres. Oserai-je proposer ici ce que je pense là-dessus ?
 
-Ma réponse est courte. .le suppose (pie l’.Académie ne les adoptera point. Lle se bornera à imiter les particuliers à ce travail. (Chacun d’eux piiinia la consulter dans ses assemblées. Far exenq)le, l’auteur de la Rhétorique y proposera .ses doutes sur l’éloquence. MM. les académiciens lui doiuierunt leurs conseils , et les opinions pourront être diverses. L’auteur en profitera selon ses vues , sans se gêner.
+1° Je commence par souhaiter que les modernes surpassent les anciens. Je serois charmé de voir, dans notre siècle et dans notre nation , des orateurs plus véhémens que Démosthène, et des poètes plus sublimes qu’Homère. Le monde, loin d’y perdre, y gagneroit beaucoup. Les anciens ne seroient pas moins excellens qu’ils l’ont toujours été , et les modernes donneroient un nouvel ornement au genre humain. Il resteroit toujours aux anciens la gloire d’avoir commencé , d’avoir montré le chemin aux autres, et de leur avoir donné de quoi enchérir sur eux.
 
-Les raisonnemens qu’on feroit dans les assemblées sur de telles (estions pourroient être rédigés par écrit dans une espèce de journal que M. le secrétaire composent sans partialité. (Séjourna contiendroit de courtes dissertations, qui perfectionneroient le goût et la critique. Celte occupation rendroit MM. les aciidémiciens assidus aux assenddées. L’éclat et le fruit en seroient grands dans toute l’Lurope.
+2° Il y auroit de l’entêtement à juger d’un ouvrage par sa date.
 
-X.
+Et, nisi quæ terris semota, suisque
 
-•eure ce que je vois» •’ fait douter sur les(
+Temporibus defuncta videt, fastidit et odit.....
 
-(pi’il ne peut pas savoir, m faits mêmes qu’il sait.
+Si, quia Græcorum sunt antiquissima quæque
 
-Cette critique des historien» anciens et inorÉMLON. TOME VI.
+Scripta vel optima. . . . . . . . .
 
-Sin LF.S ANCIENS ET LES Modernes.
+Si meliora dies, ut vina, poemata reddit,
 
-Il e>l \rai (pie l’Acidéinie pourroit se trouver stuveut partagée sur ces questions : l’amour (les anciens dans les uns , et celui ile*. modernes dans les autres , pourroit les empêcher d’être d’accord. .Mais je ne suis nullement alarmé d’une guerre civile qui seroit si douce, si p<die et si modérée. Il s’agit d’une matière où chacun jietit suivre en liberté son goût et ses idées. Cette émulation peut être utile aux lettre. ( serai-je proposer ici ce (pie je pense là-des.>.us 1 \" Je (ommence par souhaiter que les modernes surpassent les anciens. .le serois charmé de voir, dans notre siècle et dans notre nation , des orateurs plus véhémens (pie |)émosthène , et des poètes plus sublimes (pi’llomère. Le
+Scire velim pretium chartis quotus arroget annus.....
 
-U dû monde, loin d’y perdre, y gaizncroit beaucoup. Les anciens ne seroient pas moins excellens qu’ils l’ont toujours été , et les modernes donneraient un nouvel ornement an genre humain. Il restent toujours anx anciens la gloire d’avoir commencé , d’avoir montré le chemin aux antres , cl de leur a\oir donné de (jr.oi enchérir sur ciix.
+Qui redit ad fastos, et virtutem æstimat annis,
 
-’-2’^ Il y aurait de reutcteuieiit à juger d’un ouvrage par sa date.
+Miraturque nihil nisi quod Libitina sacravit.....
 
-Et , nisi qii;c terris semota , suisiiue
+Si veteres ita miratur laudatque poetas,
 
-Ti’iiiporibns defunct vidol, i’astidil et odit
+Ut nihil anteferat, nihil illis comparet, errat.....
 
-Si , quia Gi.Torum siiiit aiitiquissiina qua}(iiie
+Quòd si tam Græcis novitas invisa fuisset
 
-Scripta vel oplinia
+Quàm nobis, quid nunc esset vetus? aut quid haberet
 
-Si iiielinra dies, ut viii, poemata roddil,
+Quod legeret tereretque viritim publicus usus [^1]?
 
-Scire vcliin pretium ciiartis quotus .uroget annus
+Si Virgile n’avoit point osé marcher sur les pas d’Homère , si Horace n’avoit pas espéré de suivre de près Pindare, que n’aurions-nous pas perdu ! Homère et Pindare mêmes ne sont point parvenus tout-à-coup à cette haute perfection : ils ont eu sans doute avant eux d’autres poètes qui leur avoient aplani la voie , et qu’ils ont enfin surpassés. Pourquoi les nôtres n’auroient-ils pas la même espérance? Qu’est-ce qu’Horace ne s’est point promis ?
 
-Qui redit ad fastos, et viitulem a-stimat annis,
+Dicam insigne, recens, adhuc
 
-Mirati’que nihil nisi quod l,il)itiiia saciavit
+Indictum ore alio. . . . .
 
-Si veleres ita miratur laudat(pie poetas, l’t nihil antefeiat. uiliil illis eompaict, errât
+Nil parvum, aut humili modo,
 
-Oiu’)d si tani Gr.Tris novitas invia fuisse
+Nil mortale loquar [^2].
 
-Quà nobis, quid nunc. esset velus? aut quid haberet
+Exegi monumentum ære perennius.
 
-Ouod legeret tci’cretquc virum publicus usus ’?
+. . . . . . . . . . .
 
-Si Virgile n’avoit point osé marcher sur les pas d’Homère , si Horace n’avoit pas espéré de suite de près Pindarc, que n’aurions-uous pas perdu ! Homère et Pindare mêmes ne sont point parvenus tout-à-conp à cette haute perfection : ils ont eu sans doute avant eux d’autres poètes qui leur avoient aplani la voie , et qu’ils ont enfin surpassés. Pourquoi les nôtres n’auroientils pas la même espérance? Qu’est-ce qu’Horace ne s’est point promis ?
-
-Dicam insigne , recens , adhuc Dictum ore alio
-
-Nil parvum, aut humili modo, !Sil morale loquar ^.
-
-1 HoRAT. Epist. lib. Il , Epist. i, v. 21-92… . Tout ce qui respire , iraporlunaiil ses yeux , N’obtient de son orgueil que dédaii’.s odieux.
-
-De tout ce qui respire idolâtre imbécile
-
-La Grèce eut, il est vrai , des chantres révérés ,
-
-Plus antiques toujours, toujours plus admirés
-
-Mais aux vers , comme au vin , si le temps donne un prix , Faisons donc une loi pour juyer les écrits ; Sachons précisément quel <loit (Mre leur àgc.
-
-Pour obtenir des droits a notre juste liomniaj’,o
-
-… . Un homme, ennemi (les \ivans ,
-
-Qui juge du mérite en supputant les ans
-
-Ses préjugés souvent trompent son é(iuilé : 11 s’abuse, s’il croit, admirant nosaucétres.
-
-Qu’ils ne peuvent trouver de rivaux ni de maîtres
-
-Contre la nouveauté partageant cette envie. Si la Grèce , moins sage , ciel eu celte manie, Ou seroit aujourd’hui la docte antiquité ? Quels livres charmeroient la triste oisive
-
-? Dvi î Od. lib. m , Od. xxv, v. 7, 8 ; cM 7, \ 8.
-
-Je iliri.i dis hos ’s sublim s , neuNcs, ([u’iine autre In
-
-Exegi nionuinentuni a^re perennis.
-
-Non omnis niiiriar. nniUaqiii’ pars inei ’, elo.
+Non omnis moriar, multaque pars mei [^3], etc.
 
 Pourquoi ne laissera-t-on pas dire de même à Malherbe ?
 
-ApoUiin a portes ouvertes, etc. ^.
+Apollon a portes ouvertes, etc. [^4].
 
-y 3° J’avoue; que l’émulation des modernes seroit dangereuse, si elle se tournôit à mépriser les anciens , et à négliger de les étudier. Le vrai moyen de les vaincre est de i)roliter de tout ce (ju’ils ont d’exquis , et de tâcher de suivre encore plus qu’eux leurs idées sur imitation de la belle nature. Je crierai volontiers à tous les auteurs de notre temps que j’estime et que j’honore le plus :
+3° J’avoue que l’émulation des modernes seroit dangereuse, si elle se tournoit à mépriser les anciens , et à négliger de les étudier. Le vrai moyen de les vaincre est de profiter de tout ce qu’ils ont d’exquis , et de tâcher de suivre encore plus qu’eux leurs idées sur l’imitation de la belle nature. Je crierois volontiers à tous les auteurs de notre temps que j’estime et que j’honore le plus :
 
-Vos , exeinplaria gra^ca Nocturnâ versale manu , versate diurnâ ’.
+Vos, exemplaria græca
+
+Nocturnâ versate manu, versate diurnâ [^5].
 
 Si jamais il vous arrive de vaincre les anciens , c’est à eux-mêmes que vous devrez la gloire de les avoir vaincus.
 
-[ A° Un auteur sage et modeste doit se défier de -foi et des louanges de ses amis les plus estimables. Il est naturel que l’amour-propre le séduise un peu , et que l’amitié pousse un peu au-delà des bornes l’admiration de ses amis pour SCS talens. Oue doit-il donc faire si quelque ami , charmé de ses écrits , lui dit :
+4° Un auteur sage et modeste doit se défier de soi et des louanges de ses amis les plus estimables. Il est naturel que l’amour-propre le séduise un peu , et que l’amitié pousse un peu au-delà des bornes l’admiration de ses amis pour ses talens. Que doit-il donc faire si quelque ami , charmé de ses écrits , lui dit :
 
-Nescio quid majus nascitur Iliade ’*?
+Nescio quid majus nascitur Iliade [^6]?
 
-Il n’en doit pas moins être tenté d’imiter le grand et sage Virgile. Ce poète vouloit en mourant brûler son Enéide qui a instruit et charmé tous les siècles. Quiconque a vu, comme ce poète , d’une vue nette , le grand et le parfait , ne peut se flatter d’y avoir atteint. Rien n’achève de remplir son idée , et de contenter n’a jamais proférées Mes chants n’auront rien de foible, rien de rampant , rien de mortel. Binet,
+Il n’en doit pas moins être tenté d’imiter le grand et sage Virgile. Ce poète vouloit en mourant brûler son Enéide qui a instruit et charmé tous les siècles. Quiconque a vu, comme ce poète , d’une vue nette , le grand et le parfait , ne peut se flatter d’y avoir atteint. Rien n’achève de remplir son idée , et de contenter toute sa délicatesse. Rien n’est ici-bas entièrement parfait :
 
-1 Ibid. Od. XXX, v. 1-6.
+. . . Nihil est ab omni
 
-Le noble monument que j’élève il ma gloire
+Parte beatum [^7].
 
-Durera plus long-temps que le marbre el l’airain….
+Ainsi quiconque a vu le vrai parfait, sent qu’il ne l’a pas égalé; et quiconque se flatte de l’avoir égalé, ne l’a pas vu assez distinctement. On a un esprit borné avec un cœur foible et vain, quand on est bien content de soi et de son ouvrage. L’auteur content de soi est d’ordinaire content tout seul :
 
-D(! moi-même a jamais la (ils noble partie
+Quin sine rivali teque et tua solus amares [^8].
 
-Brave de Pluton le pouvoir odieux ;
+Un tel auteur peut avoir de rares talens; mais il faut qu’il ait plus d’imagination que de jugement et de saine critique. Il faut au contraire, pour former un poète égal aux anciens, qu’il montre un jugement supérieur à l’imagination la plus vive et la plus féconde. Il faut qu’un auteur résiste à tous ses amis, qu’il retouche souvent ce qui a été déjà applaudi, et qu’il se souvienne de cette règle :
 
-Sans mourir tout entier je ([uitterai la vie. I).\iii’.
+Nonumque prematur in annum [^9].
 
-2 Li\. III , Od. XI, à la rein/- Marie de Mcl. v. 141.
+5° Je suis charmé d’un auteur qui s’efforce de vaincre les anciens. Supposé même qu’il ne parvienne pas à les égaler, le public doit louer ses efforts, l’encourager, espérer qu’il pourra atteindre encore plus haut dans la suite, et admirer ce qu’il a déjà d’approchant des anciens modèles :
 
-3 Hdrat. (/(’ Jii. put. v. 268 el 269.
+. . . . . . . . . Feliciter audet [^10].
 
-Les Grecs… . sont nos guides fidèles; Feuillet jouir et nuit ces antiques modèles. Dar.
+Je voudrois que tout le Parnasse le comblât d’éloges :
 
-* Il va naître un chef-d’ieuvie qui doit ellacer l’Iliade.
+Proxima Phœbi
 
-Piioi’i.Ki . lib. Il , Elcj, ail.
+Versibus ille facit [^11]. . . . . .
 
-I-KITIU’; si U l.i;s (ici IWlInNS lii’; I. ACAHK.MIK.
+Pastores, hederâ crescentem ornate poetam [^12].
 
-I\i>.|i>rps, liedfrâ rrpsronli’in ornalc poolani ’.
+Plus un auteur consulte avec défiance de soi sur un ouvrage qu’il veut encore retoucher, plus il est estimable :
 
-(ii;j toiiti" s;i liéliratosse. liii’ii a’osl ici-bas ciiliirt’- iiu’til parlait :
+. . . . Hæc, quæ Varo necdum perfecta canebat [^13].
 
-… Nihil est ab omni l’aile beatuui ’.
+J’admire un auteur qui dit de lui-même ces belles paroles .
 
-Ainsi quiroïKjuo a vu lo vrai parlait, sil (|uil no l’a pas »’^m1i’ ; ci i|ui(’<)n(|n(> si* llallt’ di" lavoir l’-j^alc . ne l’a pas vu assez, disent-tcniciil. Hn a un espril borné avi’c nu cii-ur lniblc t-t ^ain , quand on est bien content do soi et de son uu\rai,’i’. I/autcnr fontcut do soi est d’urdinairo content tout seul :
+Nam neque adhuc Varo videor, nec dicere Cinnâ
 
-Ouiii sim’ liv.ili lri|iir ri lii.i •;.lin .iin.iri’< î. , lu li’l auloui- pi’ul axiir do rares talons ; mais il l’aul {|u il ait [dus d’iniaLrinaliiin que do juj-’Onieut ot de s;uno oriti(juo. 11 faut au contraire. pour tornier un poète 0}:al aux anciens , qu’il montre un ju^renient suj>rieur à l’iniapination la plus vi\e et la plus féconde. Il faut qu’un autour résiste à tousses amis, qu’il leldiiclie souvent ce qui a été déjà applaudi , et qu’il se sou\ienne do cette rèizle :
+Digna, sed argutos inter strepere anser olores [^14].
 
-Noiiiiinqut? preniatur in annum *.
+Alors je voudrois que tous les partis se réunissent pour le louer .
 
-’)° Je suis charmé d’un auteur qui s’efforce de vaincre les anciens. Supposé mémo qu’il ne parvienne pas à les é^’ler, le public doit louer ses efforts , l’encor^’or, espérer qu’il pourra atteindre encore plus haut dans la suite . et admirer ce qu’il a déjà d’approchant des anciens modèles :
+Utque viro Phœbi chorus assurrexerit omnis [^15].
 
-I’’.;li.i(.T ni.l.l ■•.
+Si cet auteur est encore mécontent de soi , quoique le public en soit très-content, son goût et son génie sont au-dessus de l’ouvrage même pour lequel il est admiré.
 
-Je voudrois (juc tout le Amasse h: combla d’élo}:es :
+6° Je ne crains pas de dire que les anciens les plus parfaits ont des imperfections : l’humanité n’a permis en aucun temps d’atteindre à une perfection absolue. Si j’étois réduit à ne juger des anciens que par ma seule critique, je serois timide en ce point. Les anciens ont un grand avantage : faute de connoître parfaitement leurs mœurs, leur langue, leur goût, leurs idées, nous marchons à tâtons en les critiquant : nous aurions été peut-être plus hardis censeurs contre eux, si nous avions été leurs contemporains. Mais je parle des anciens sur l’autorité des anciens mêmes. Horace, ce critique si pénétrant, et si charmé d’Homère, est mon garant, quand j’ose soutenir que ce grand poète s’assoupit un peu quelquefois dans un long poème :
 
-l’roxiina l’hal.i Versibus ille fail ■•. .
+Quandoque bonus dormitat Homerus.
 
-Duu,
+Verùm opere in longo fas est obrepere somnum [^16].
 
-’ II. .RAT. ()<l. 11!.. Il, (hl. \vi , \. 27 «•! J». Jamais, d ■iiriii ami, le Itniiln’ui’ n’ol |i3rr;iit.
+Veut-on, par une prévention manifeste, donner à l’antiquité plus qu’elle ne demande, et condamner Horace pour soutenir, contre l’évidence du fait, qu’Homère n’a jamais aucune inégalité?
 
-- ///. ilr Irt. />’W. V. ***.
+7° S’il m’est permis de proposer ma pensée, sans vouloir contredire celle des personnes plus éclairées que moi, j’avouerai qu’il me semble voir divers défauts dans les anciens les plus estimables. Par exemple, je ne puis goûter les chœurs dans les tragédies; ils interrompent la vraie action. Je n’y trouve point une exacte vraisemblance, parce que certaines scènes ne doivent point avoir une troupe de spectateurs. Les discours du chœur sont souvent vagues et insipides. Je soupçonne toujours que ces espèces d’intermèdes avoient été introduits avant que la tragédie eût atteint à une certaine perfection. De plus, je remarque dans les anciens des plaisanteries qui ne sont guère délicates. Cicéron, le grand Cicéron même, en fait de très-froides sur des jeux de mots. Je ne retrouve point Horace dans cette petite satire :
 
-L’ii p»i>ril itiilotili-
+Proscripti regis Rupili pus atque venenum [^17].
 
-Ailiiiirc, >iii» mal , ta pcrtoiiiu; el »oii »l)ii’.
+En la lisant on bâilleroit, si on ignoroit le nom de son auteur. Quand je lis cette merveilleuse ode du même poète ,
 
-ï llomT. d’Art, ixtrl. v. 388.
+Qualem ministrum fulminis alitem [^18],
 
-. .• (.>u<> liant un UBL’ nubli
+je suis toujours attristé d’y trouver ces mots : *Quibus mos unde deductus, etc.* Otez cet endroit, l’ouvrage demeure entier et parfait. Dites qu’Horace a voulu imiter Pindare par cette espèce de parenthèse, qui convient au transport de l’ode. Je ne dispute point ; mais je ne suis pas assez touché de l’imitation pour goûter cette espèce de parenthèse , qui paroît si froide et si postiche. J’admets un beau désordre qui vient du transport et qui a son art caché; mais je ne puis approuver une distraction pour faire une remarque curieuse sur un petit détail, elle ralentit tout. Les injures de Cicéron contre Marc-Antoine ne me paroissent nullement convenir à la noblesse et à la grandeur de ses discours. Sa fameuse lettre à Lucceius est pleine de la vanité la plus grossière et la plus ridicule. On en trouve à peu près autant dans les lettres de Pline le Jeune. Les anciens ont souvent une affectation qui tient un peu de ce que notre nation nomme *pédanterie*. Il peut se faire que, faute de certaines connoissances que la vraie religion et la physique nous ont données, ils admiroient un peu trop diverses choses que nous n’admirons guère.
 
-Voir»’ oovrac»’ , «lit on» , «Irnn un- imi-m li.[^1]
+8° Les anciens les plus sages ont pu espérer, comme les modernes, de surpasser les modèles mis devant leurs yeux. Par exemple, pourquoi Virgile n’auroit-il pas espéré de surpasser, par la descente d’Énée aux enfers, dans son sixième livre, cette évocation des ombres qu’Homère nous représente [^19] dans le pays des Cimmériens? Il est naturel de croire que Virgile, malgré sa modestie, a pris plaisir à traiter, dans son quatrième livre de l’Énéide, quelque chose d’original qu’Homère n’avoit point touché.
 
-D.iif.
+9° J’avoue que les anciens ont un grand désavantage par le défaut de leur religion et par la grossièreté de leur philosophie. Du temps d’Homère, leur religion n’étoit qu’un tissu monstrueux de fables aussi ridicules que les contes des fées ; leur philosophie n’avoit rien que de vain et de superstitieux. Avant Socrate, la morale étoit très-imparfaite , quoique les législateurs eussent donné d’excellentes règles pour le gouvernement des peuples. Il faut même avouer que Platon fait raisonner foiblement Socrate sur l’immortalité de l’ame. Ce bel endroit de Virgile,
 
-llMU .
+Felix qui potuit rerum cognoscere causas [^20], etc.
 
-i’ius ini auteur ouusullo avec déiianoe de soi ■^ur un «luvrago qu’il vont encore retoucher, |iii> il e>t esliuiahlo :
+aboutit à mettre le bonheur des hommes sages à se délivrer de la crainte des présages et de l’enfer. Ce poète ne promet point d’autre récompense dans l’autre vie à la vertu la plus pure et la plus héroïque , que le plaisir de jouer sur l’herbe, ou de combattre sur le sable , ou de danser, ou de chanter des vers , ou d’avoir des chevaux, ou de mener des chariots et d’avoir des armes. Encore ces hommes et ces spectacles qui les amusoient n’étoient-ils plus que de vaines ombres; encore ces ombres gémissoient par l’impatience de rentrer dans des corps pour recommencer toutes les misères de cette vie , qui n’est qu’une maladie par où l’on arrive à la mort; *mortalibus ægris*. Voilà ce que l’antiquité proposoit de plus consolant au genre humain :
 
-… ll;i’C , qua: Yaro lUM’duui pirrecta cjnoliat *.
+Pars in gramineis exercent membra palæstris [^21], etc.
 
-J admire un auteur (pii dit de lui-même ces belles paroles .
+. . . . Quæ lucis miseris tam dira cupido [^22]?
 
-.Nam i\C{\\\v. adhuc Var vidcnr, nec diooro Cinnâ l’ij-’iia , st’d artîulos iulcr slniiere ansor olores ’.
+Les héros d’Homère ne ressemblent point à d’honnêtes gens, et les dieux de ce poète sont fort au-dessous de ces héros mêmes, si indignes de l’idée que nous avons de l’honnête homme. Personne ne voudroit avoir un père aussi vicieux que Jupiter, ni une femme aussi insupportable que Junon, encore moins aussi infâme que Vénus. Qui voudroit avoir un ami aussi brutal que Mars, ou un domestique aussi larron que Mercure? Ces dieux semblent inventés tout exprès par l’ennemi du genre humain, pour autoriser tous les crimes , et pour tourner en dérision la divinité. C’est ce qui a fait dire à Longin [^23] « qu’Homère a fait des dieux des hommes qui furent au siège de Troie, et qu’au contraire, des dieux mêmes il en a fait des hommes. » Il ajoute que « le législateur des Juifs, qui n’étoit pas un homme ordinaire, ayant fort bien conçu la grandeur et la puissance de Dieu, l’a exprimée dans toute sa dignité, au commencement de ses lois, par ces paroles. *Dieu dit : Que la lumière se fasse; et la lumière se fit : Que la terre se fasse; et la terre fut faite.* »
 
-Alors je voudrois (jue tous les partis se réunissent pour le louer .
+10° Il faut avouer qu’il y a parmi les anciens peu d’auteurs excellens, et que les modernes en ont quelques-uns dont les ouvrages sont précieux. Quand on ne lit point les anciens avec une avidité de savant , ni par le besoin de s’instruire de certains faits , on se borne par goût à un petit nombre de livres grecs et latins. Il y en a fort peu d’excellens , quoique ces deux nations aient cultivé si long-temps les lettres. Il ne faut donc pas s’étonner si notre siècle , qui ne fait que sortir de la barbarie , a peu de livres français qui méritent d’être souvent relus avec un très-grand plaisir. Il me seroit facile de nommer beaucoup d’anciens, comme Aristophane, Plaute, Sénèque le tragique , Lucain , et Ovide même, dont on se passe volontiers. Je nommerois aussi sans peine un nombre assez considérable d’auteurs modernes qu’on goûte et qu’on admire avec raison : mais je ne veux nommer personne, de peur de blesser la modestie de ceux que je nommerois, et de manquer aux autres en ne les nommant pas.
 
-l’Quo viro IMurbi clmiu- .i>Mim\.iii omis ^
+Il faut, d’un autre côté, considérer ce qui est à l’avantage des anciens. Outre qu’ils nous ont donné presque tout ce que nous avons de meilleur, de plus il faut les estimer jusque dans les endroits qui ne sont pas exempts de défauts. Longin remarque [^24] « qu’il faut craindre la bassesse dans un discours si poli et si limé. Il ajoute que le grand..... est glissant et dangereux..... Quoique j’aie remarqué, dit-il encore, plusieurs fautes dans Homère et dans tous les plus célèbres auteurs; quoique je sois peut-être l’homme du monde à qui elles plaisent le moins, j’estime, après tout..... qu’elles sont de petites négligences qui leur ont échappé , parce que leur esprit, qui ne s’étudioit qu’au grand, ne pouvoit pas s’arrêter aux petites choses..... Tout ce qu’on gagne à ne point faire de fautes, est de n’être point repris : mais le grand se fait admirer. » Ce judicieux critique croit que c’est dans le déclin de l’âge qu’Homère a quelquefois un peu *sommeillé* par les longues narrations de l’Odyssée; mais il ajoute que cet affaiblissement *est, après tout, la vieillesse d’Homère* [^25]. En effet, certains traits négligés des grands peintres sont fort au-dessus des ouvrages les plus léchés des peintres médiocres. Le censeur médiocre ne goûte point le sublime , il n’en est point saisi : il s’occupe bien plutôt d’un mot déplacé, ou d’une expression négligée; il ne voit qu’à demi la beauté du plan général, l’ordre et la force qui règnent partout. J’aimerois autant le voir occupé de l’orthographe, des points interrogans et des virgules. Je plains l’auteur qui est entre ses mains et à sa merci : *Barbarus has segetes* [^26] ! Le censeur qui est grand dans sa censure se passionne pour ce qui est grand dans l’ouvrage : « il méprise, selon l’expression de Longin [^27], une exacte et scrupuleuse délicatesse. » Horace est de ce goût :
 
-Si col autour est encore mécontent de soi , quoique le public en soit très-content, son ^’nùt et son génie sont au-dessus de l’ouvrage mémo pour lequel il est admiré.
+Verùm ubi plura nitent in carmine, non ego paucis
 
-<■»" Je ne crains pas de dire (|ue les anciens les plus parfaits ont des imporfoitions : l’iiumanilé n’a permis eu aucun tomjis dattoindic à une perfection absolue. Si j’étais réilnil à no juper des anciens que par ma seule critique , je serois timide en ce point. Les anciens ont un grand avantage : faute de connoitre parfaitement leurs mirurs , leur langue, leur goi’il , leurs idées , nous marcus à tâtons on les critiquant : nous aurions été peut-être plus hardis censeurs contre eux , si nous avions été leurs contemporains. .Mais je |iarlo des anciens sur l’autorité des anciens mémos. Horace , ce oriti(|ue si pt’iiiHraut , ot si charme d’Homère . est mon garant , quand j’ose s(uileuir que ce grand poète s’assoupit un peu quelquefois dans un long poème :
+Offendar maculis, quas aut incuria fudit,
 
-’ ViBiJiL. Eil. Ml , V. iT, llcrcrr» nrcadifiis ! ilu lii-rro |illi^Mnl Nimio/ iriniln- le fiunt iriin poi-lc nait’tjiil. Tissor.
+Aut humana parum cavit natura [^28].
 
-’ ViRLii.. Erliiij. IV , \ 26. >!ais il cManliiil ulor« «Ml rhuniu’iii ili- Vaut. \.\ M*<> M-rs iin|i3rfjiU n’iluii-nl pas uiuin* connue.
+De plus la grossièreté difforme de la religion des anciens, et le défaut de vraie philosophie morale où ils étoient avant Socrate, doivent, en un certain sens, faire un grand honneur à l’antiquité. Homère a dû sans doute peindre ses dieux comme la religion les enseignoit au monde idolâtre en son temps : il devoit représenter les hommes selon les mœurs qui régnoient alors dans la Grèce et dans l’Asie mineure. Blâmer Homère d’avoir peint fidèlement d’après nature, c’est reprocher à M. Mignard, à M. de Troy, à M. Rigaud, d’avoir fait des portraits ressemblans. Voudroit-on qu’on peignît Momus comme Jupiter , Silène comme Apollon, Alecto comme Vénus, Thersite comme Achille? Voudroit-on qu’on peignît la cour de notre temps avec les fraises et les barbes des règnes passés? Ainsi Homère ayant dû peindre avec vérité, ne faut-il pas admirer l’ordre , la proportion , la grâce , la force , la vie , l’action et le sentiment qu’il a donnés à toutes ses peintures ? Plus la religion étoit monstrueuse et ridicule, plus il faut l’admirer de l’avoir relevée par tant de magnifiques images ; plus les mœurs étoient grossières , plus il faut être touché de voir qu’il ait donné tant de force à ce qui est en soi si irrégulier, si absurde et si choquant. Que n’auroit-il point fait si on lui eût donné à peindre un Socrate , un Aristide , un Timoléon, un Agis, un Cléomène, un Numa, un Camille, un Brutus, un Marc-Aurèle!
 
-1.A HuLlI».».
-
-’ Ibid. \. 35.
-
-Kl j’o»r uif iin’-liT .111 ilianlr.’ df Vani», Cxinnic l’oie iiii|>iiiiiiiii- , h<>ir ilt>« inarotaKet , \uv Jiiiiv accur^U ilu lyHiic uuil toi rri<i tauvagei.
-
-|l..lil<i,K. * /</. Ertn,. \\. V. 60.
-
-K)\x* »<>n a*jMi I
-
-Toute U cour du Pieu »•• levo «vcc rc»i>ei-l. K. Uidut.
-
-(iii
-
-Qiiamloque omis doniiitiit Homcriis. Vi’ini o\wvc in loniro fas l’st obicpoio sniiuuiiu ’
-
-Yeul-on . par une pirviMjtion inanil’cslo , donner à ranti(|uit ]>his qu’elle ne tleuianile , et l’amuse lellre h Lucens esl pleine de la vanité la plus jjji’ossièi’c el la plus ridicule. On en Irouvo à [teu près anlanl dans li;s lettres de Mine le .lenne. Les anciens oui souvent une alVeclation qui tient un peu de ce que notre nation condamner Horace pour soutenir, contre l’évi- Loumie pcdonterie. Il peut se faire que, faute dence du fait , qu’Homère n’a jamais aucune inégalité?
-
-7" S’il m’est permis de proposer ma pensée, sans vouloir contredire celle des personnes ]dus éclairées que moi, j’avouerai qu’il me sendile Voir divers défauts dans les anciens les [)lus estimables. Par exemple , je ne puis goûter les chœurs dans les tragédies; ils interrompent la vraie action. Je n’y trouve point une exacte de certaines connoissances que la vraie religion et la pliysicjue nous ont données , ils adniii’oient un peu trop diverses choses que nous n’admiroijij guère.
-
-I ’^" Les anciens les plus sages ont pu espérer, comme les modernes , de surpasser les modèles |mis devant leurs yeux. Par exv^niple , pourquoi Virgile n’auroit-il pas espéré de surpasser, par la descente d’Iùiée aux enfers , dans son sixième vraisemblance, parce que certaines scène ne n^.j.^^ ^^^^^ évocation des ombres qu’Homère doivent point avoir nue troupe de spectateurs. Les discours du chœur sont souvent vagues et insipides. Je soupçonne toujours que ces espèces d’intermèdes avoient été introduits avant que la tragédie eût atteint à une certaine perfection. De plus , je remanere dans les anciens des nous représente * dans le pays des Cimmériens? Il est naturel de croire que Virgile , malgré sa modestie , a pris plaisir à traiter, dans son quatrième livre de l’Enéide, quelque chose d’original^qn’Homère n’avoit point louché.
-
-0" J’avoue que les anciens ont un grand désplaisanteries qui ne sont guère délicates. Cicé- javatitage par le défaut de leur religion et par ron , le grand Cicéron même , en fait de très- \j^ grossièreté de leur philosophie. Du temps froides sur des jeux de mots. Je ne retrouve point Horace dans cette petite saire :
-
-Proscripti régis Riipili pus alquc venenum -.
-
-En la lisant on bàilleroit , si on ignoroit le nom de son auteur. Quand je lis celte merveilleuse ode du même poète ,
-
-Qiialein niinistriini fulininis aliter -^ je suis toujours attristé d’y trouver ces mots : Qidbus nos iinde deducliis , etc. Otez cet endroit, l’ouvrage demeure entier et parfait. Dites qu’Horace a voulu imiter Pindare par cette espèce de parenthèse, qui convient au transport de l’ode. Je ne dispute point ; mais je ne suis pas assez touché de l’imitation pour goûter cette espèce de parenthèse , qui paroît si froide et si postiche. J’adu)ets un beau désordre qui vient du transport et qui a son art caché; mais je ne puis approuver une distraction pour faire une remarque curieuse sur un petit détail, elle ralentit tout. Les injures de Cicéron contre Marc-x\ntoine ne me paroissent nullement convenir à la noblesse et à la grandeur de ses discours. Sa
-
-1 DeJ)i.]iOL’t. V. 359 ol 360.
-
-hi lie puis (lue (îiMiiir
-
-De voir quelques inslaus Houière s’eiiduniiir :
-
-Mais a tout grand ouvrage ou dii de l’indulgence. Dakc
-
--Serin, lil). 1 , Sat. vu. — ^ (M. lii.i. iv, Od. iv.
-
-•d’Homère , leur religion n’étoit qu’un tissu monstrueux de fables aussi ridicules que les ’contes des fées ; leur philosophie n’avoit rien que de vain et de superstitieux. Avant Socrate, la morale étoit très-imparfaite , quoique les législateurs eussent donné d’excellentes règles pour le gouvernement des peuples. Il faut même avouer que Platon fait raisonner foiblement Socrate sur l’immortalité de l’ame. Ce bel endroit de Virgile,
-
-Félix qui potuit rerum cognoscere causas -, etc.
-
-aboutit à mettre le bonheur des hommes sages à se délivrer de la crainte des présage et de l’enfer. Ce poète ne promet point d’autre réconn)ense dans l’autre vie à la vertu la plus pure et la plus h(’roïque , que le plaisir de jouer sur l’herbe, ou de combattre sur le sable , ou de danser, ou de chanter des vers , ou d’avoir des chevaux, ou de mener des chariots et d’avoir des armes. Encore ces hommes et ces spectacles qui les amusent n’étoient-ils plus que de vaines ombres; encore ces ombres gémissent par l’impatience de rentrer dans des corps pour recommencer toutes les misères de cette vie , qui n’est qu’une maladie par où l’on arrive à la mort; mortalibus gris. Voilà ce que l’anti-
-
-1 Odyss. liv. XI, — ^ Ceori/. il, v. 490. Heureux le sage instruit drs lois de la nature, ele.
-
-I-FTTHK SI 15 l,i:S OCCIPATIONS l»i: l/AC AIM-IMI.
-
-«iri quil proposait do plus consolant an genre huinaiii :
-
-l’ars III grauiiiuis pxcrcnit inoiiihrd pal:rslris ’, »tc.[^2]
-
-Les héros tl’ Homère ne resseniltleiit point à (l’iioiniètes gens , el les dieux de ce poète sont tort au-dessous de ces héros mines , si indignes de l’idée (|ue nous avons de l’hoiniète lionne. l’ersoniie ne voudroit a\oir un |tère aussi vicieux que Jupiter , ni une l’einine aussi insu|porta»le que Junon , encore moins aussi inlauie que ^nus. Qui voudroit avoir un ami aussi brutal (jue Mars, ou \u\ domesti(pie aussi larron (|ue Mercure? (]es(heu\ senildent inventés tout e\- l>rès par l’eimemi du geiu’e humain , pour autoriser tous les crimes , et pour tourner en dérision la divinité. C’est ce <jui a faifdire à Longin ’ « qu’Homère a l’ait des dieux des hommes qui » lurent au siège de Troi, et qu’au contraire , )) des dieux mêmes il en a fait des hommes. » Il ajoute que a le législateur des Juifs, qui » n’éloit pas un homme ordinaire , ayant fort » bien conçu la grandeur et la puissance de » Dieu , l’a exprimée dans toute sa dignité , au » commencement de ses lois , par ces paroles . » /h’i’u dit : Oiie la liunu’re se faite; cf In lu- » ini-i’c se fit : Que la terre se fasse ; et la terre n fu4-Saite. »
-
-10" 11 faut avouer qu’il y a parmi les anciens peu d’auteurs excellens, et (pje les modernes en ont quel(eues-uns dont les ouvrages sont jjrécicux. Quand un ne lit point les anciens avec une avidité de savant , ni par le besoin de s’instruire de certains faits , on se borne par goût ài nn petit nombre de livres grecs et latins. Il y en a fort peu d’excellens , (pjoicjue ces deux nati(»us aient culte\é t>i long-temps les lettres. Il ne faut donc pas s’étonner si notre siècle , qui ne fait que sortir de la barbarie , a [leu de livres français (jui méritent d’être souvent relus a\ec un très-grand plaisir. Il me seroit facile de nommer beaucou|» d’anciens, connue Aristophane , l’iauli- . Si’iiècpie le tiagi(|ue , Lucain , et Ovide même, dont on se passe volontiers, .le nommerai aussi sans peine un nombre assez
-
-’ .tnrUI. Iib. VI, V. C4i, Taiiliil^t’i* |icU|>li- lii’urfU\, tur li> tiriln’» ll■li^^alll4’l>, Kxcrir cil M- jiiuatil ili-!i liillc) iniiiKi-iilc». l)i i ii 1 1 .
-
-î Ibid. V 721. (ju\ |ii-ul lit|iir(T ■ les iiinllicurcui ii’t i-xtc» d’uiiiuur | mir
-
-’ Du Subi. tli. \ii.
-
-considérable d’auteurs modernes qu’on goûte el (|u"on admire avec raison : mais je ne veux nommer personne , île peur de blesser la modestie de eenv que je nommerai, et de manier aux autres en ne les nounnant pas.
-
-Il faut, d’ini autre côté , considérer ce qui e>t à l’avantage des anciens. Outre qu’ils nous ont donné preste tout ce (|ue nous avons de meilleur, de plus il faut les estimer jusque dans les endroits i|ui ne sont pas evempis dedi’-faut. l-ongin remarque ’ « (ju’il faut craindre la » bassesse dans un discours si poli et si lié. 11
-
-» ajoute que le grand est glissant et dan-
-
-» gereux Quoi(|ue j’aie remarqué, dit-il en-
-
-» core , plusieuis fautes dans Homère et dans » tous les plus célèbres auteurs ; quoique jt* n sois peut-être l’honne du monde à qui elles
-
-» plaisent le moins, j’estime, après tout
-
-» qu’elles sont de petites négligences qui loin- » ont échappé , parce que leur esprit, qui ne » s’étudiait qu’au grand , ne pouvoit pas s’ar-
-
-» rêler aux [letiles choses Tout ce qu’on
-
-» gagne à ne point faire de fautes, est de n’V’tre » point repris : mais le grand se fait admirer. » Ce judicieux critique croit (juc c’est dans le déclin de l’Age qu’lbunère a quebpiefois un peu somuieillé par les longues narration de r<.(dyssée; mais il ajoute (pie cet alVaiblissement est , aprh tout , la vieillesse d’Huinère ’. En elle , certains traits négligés des grands peintres sont foit au-dessus des ouvrages les plus léchés des peintres médiocres. Le. censeur médiocre ne goûte point le sublime , il n’en est point saisi : il s’occupe bien plutôt d’un mot place , ou d’une expression négligée; il ne voit (ju’à demi la beauté du plan géiiéi-al , l’ordre et la force qui régnent partout, .l’aimerois autant le voir occupé de l’orthographe , des joints interroL’ans et des virgules. Je plains l’auteur qui est entre ses mains el à sa merci : liarbarus lui sectes ’ ! Le censeur (pii est grand dans sa censure se passionne [)our ce qui est grand dans l’ouvrage : « il méprise, selon l’expression de Longin • , » une exacte el scrupuleuse délicatess»’. « Horace est de ce t’oùt :
-
-Yt-n’iiii tihi plura mont in canninc , non v^o pauiis (iii-iuiar mat’illis, quas ait incuiia fuit, .Viil liiiiiiaiiu |iaruui cvii natiira ^.
-
->/^«.Si/i/.«h.vxMi. — ’///ii/.<Ii.Mi. — »Vm«..^;i/. i,v.7’i. I II l>ail>ar<* \ii’iiilra tIt’Mirrr cr» nioltMUi»! Lam.i.ac.
-
-* Ihi Subi. ili. wix. — * /;•• Irt. i»x-l. \. 351-353. Kii lioaiil lie l<rnii\ M-r> , y h’um’Ui me |i|aiiiilri’ |li- tui’li|uc Irail iiiiiiii* |iui’ iK’uliijiMiiiiiciil jvti- , Tribut quf l<- Uli-iit |>aii’ n rhuiiiiiiilc. l>Ma .
-
-(î-iO
-
-. De [)lus la grossièrolô tlilVornie de la religion , des anciens , et le défaut de vraie j)liilosoi)hie
-
-■ morale où ils étoient avant Socrale, doivent, en un certain sens , faire un grand honneur à ranli(]iiité. Homère a dû sans doute jjeindro ses (lieux connue la religion les enseignoit au monde idolàti-e en son temps : il devoit représenter les hommes selon les mœurs qui régnaient alors dans la Grèce et dans l’Asie mineure. Blâmer Homère d’avoir peint lidèlement d’après nature, c’est reprocher à M. Mignard, à M. de Roy. à M. Rigaud , d’avoir fait des portraits ressemblons. Voudroit-on (ju’on peint Mous connue Jupiter , Silène comme Apollon, Aleclo comme Vénus, Thersile comme Achille? Voudroit-on qu’on peint la cour de notre temps avec les fraises et les harhes des règne passés? Ainsi Homère ayant dû [)eindre avec vérité , ne faut-il pas admirer Tordre , la proportion , la grâce , la force , la vie , l’action et le sentiment qu’il a donnés à toutes ses peintures ? Plus la religion étoit monstrueuse et ridicule, plus il faut l’ailmircr de l’avoir relevée par tant de magniliques images ; plus les mœurs étoient grossières , plus il faut être touché de voir qu’il ait donné tant de force à ce qui est en soi si irrégulier, si absurde et si choquant. Que n’auroit-il point fait si on lui eût donné à peindre un Socrate , un Aristide , unTimoléon, un Agis , un Cléomène , un Num , un Camille, un Brutus, un Marc-Aurèle!
-
-, Diverses personnes sont dégoûts de la fru-
-
-I galité des mœurs qu’Homère dépeint. Mais outre qu’il faut que le poète s’attache à la essem-
-
-■ blance pour cette antique simplicité comme pour la grossièreté de la religion païenne , de plus rien n’est si aimable que cette vie des premiers hommes. Ceux qui cultivent leur raison, et qui aiment la vertu., peuvent-ils comparer le luxe vain et ruineux, qui est en notre temps la peste des mœurs et l’opprobre de la nation , avec l’heureuse et élégant simplicité que les
-
-’ anciens nous mettent devant les yeux?
+Diverses personnes sont dégoûtées de la frugalité des mœurs qu’Homère dépeint. Mais outre qu’il faut que le poète s’attache à la ressemblance pour cette antique simplicité comme pour la grossièreté de la religion païenne , de plus rien n’est si aimable que cette vie des premiers hommes. Ceux qui cultivent leur raison, et qui aiment la vertu., peuvent-ils comparer le luxe vain et ruineux, qui est en notre temps la peste des mœurs et l’opprobre de la nation , avec l’heureuse et élégante simplicité que les anciens nous mettent devant les yeux?
 
 En lisant Virgile , je voudrois être avec ce vieillard qu’il me montre :
 
-Namque sub Œbali;e inemini me turribus altis , Quà nier buinectat flavcntia culta Galesus, Corycium vidisse seneni , cui pauca relicti Jugera ruris erant; nec fertilis illa juvenes,
+Namque sub Œbaliæ memini me turribus altis,
 
-Nec pecoi’i opportuna seges
+Quà niger humectat flaventia culta Galesus,
 
-Regum fcquabat opes annis ; seque revertens Nocte domum, dapibiis mensa onerabat iiiemptis. Primus vere rosa, atque auliimuo corpore poma; Et cùm tristis hiems etiam nunc vigore saxa Ruiiiperet, et glace cursus fra;noret aquarum ,
+Corycium vidisse senem, cui pauca relicti
 
-Illc comam mellis jam tum toiidel)al acanthi, .’Kstaleni iurrcpitans soraui zepliyrostiuc moralités’.
+Jugera ruris erant; nec fertilis illa juvencis,
 
-Homère n’;i-l-il pas dépeint avec grâce l’île de Calypsoet les jardins d’Alcinoûs, sans y mettre ni marbre ni dorure? Les occupations de Nausicaa ne sont-elles pas plus estimables que le jeu et (jue les intrigues des fenunes de notre temps? Nos j)res en auront rougi ; et on ose mépriser Homère pour n’avoir pas jieint par avance ces mœurs monstrueuse , pendant que le monde étoit encore assez heureux pour les ignorer!
+Nec pecori opportuna seges. . . . . .
 
-Virgile, qui voyoit de près toute la magnificence de Rome, a tourné en grâce et en ornement de son poème la pauvreté du roi l’^vandre.
+Regum æquabat opes animis; seràque revertens
 
-Talibus inter se dictis, ad tecta subibaiit
+Nocte domum, dapibus mensas onerabat inemptis.
 
-Pauperis Evandri , passimque arment videbant lîoiiiaiioquc foro et luutis luugirc carnis.
+Primus vere rosam, atque autumno carpere poma;
 
-1,1 veutnm ad sedes : Ihec, quil, limina victor
+Et cùm tristis hiems etiam nunc frigore saxa
 
-Alcides subit; ha;c illum regia cepit.
+Rumperet, et glacie cursus frænaret aquarum,
 
-Aude, hospes, contemncre opes, et te quoque dignum
+Ille comam mollis jam tum tondebat acanthi,
 
-Fingc Deo , rebusque veni non aspor egenis.
+Æstatem increpitans seram zephyrosque morantes [^29].
 
-Dixit; et auguste subter fastigia lect
+Homère n’a-t-il pas dépeint avec grâce l’île de Calypso et les jardins d’Alcinoüs, sans y mettre ni marbre ni dorure? Les occupations de Nausicaa ne sont-elles pas plus estimables que le jeu et que les intrigues des femmes de notre temps? Nos pères en auroient rougi; et on ose mépriser Homère pour n’avoir pas peint par avance ces mœurs monstrueuses, pendant que le monde étoit encore assez heureux pour les ignorer!
 
-Ingentem .Eneam duxit, stratisque lavit
+Virgile, qui voyoit de près toute la magnificence de Rome, a tourné en grâce et en ornement de son poème la pauvreté du roi Evandre.
 
-Ell’ultnm foliis et pelle libyslidis iirsœ ^.
+Talibus inter se dictis, ad tecta subibant
 
-’ Georg. lil). iv, v. 125-138. Aux lieux où le Galèse, en des plumes fécondes, Parmi les Mous c^pis roule ses noires ondes. J’ai vu, je m’en souviens, un vieillard forlun(î, Possesseur d’un terrain long-temps abandonné; C’tMail un sol inijral, rebelle il la culture , Qui n’oll’roi aux troupeaux qu’une aride verdure….. Un jardin , un verger, dociles à ses lois. Lui donnoicnl le bonheur qui s’enfuit loin des rois. Le soir, des simples mes ([uc ce lieu voyoit nailrc. Ses mains chargeoicul sans frais une table champôlre. Il cueilli le premier les roses du printemps; Le premier, de l’automne amassoil les présens ; Et, lorqu’autour do lui, déchiré sur la terre, L’hiver impétueux hrisoit encor la pierre , D’un frein de glace encore enchalnoit les ruisseaux. Lui déjii de l’acanlhe mondit les rameaux ; Et du printemps tardif accusant la paresse, Prévenoil les zéphirs, et hàtoit sa richesse. Delle.
+Pauperis Evandri, passimque armenta videbant
 
-2 jEneid. lib. vii!, v. 359-3C8. L’humble palais du Roi frappe enfin leurs regards. Quelques troupeaux crroient dispersés dans ces plaines. Séjour des rois du monde cl des pompes romaines; Et le taureau nuigil où d’éloquentes voix Feront le sort du monde et le destin des rois. Tandis que de ces lieux Achale , Evandre, Née Jîéditent en marc haut la haute destinée , On arrive au jialais , où la félicité Se plaît dans l’innocence et dans la purelé. « Ce n’est pas dans ma cour que le faste réside, « Dit Evandre : ce toit reçut le grand Alcide , » Des monstres, des brigands noble exterminateur; » L’a siégea près de moi ce dieu trioniphateur : » Depuis qu’il l’a reçu, ce palais est un temple. » Fils des dieux comme lui , suivez ce grand exemple : » Osez d’un luxe vain fouler aux pieds l’orgueil : » De mon humble séjour ne fuyez point lo seuil; » Venez, et regardez des yeux de l’indulgence )) Du chaume hospitali l’honorable indigence. » Il dit, et fait placer pour le roi d’lion Sur un lit de feuillage une peau do lion. Delle.
+Romanoque foro et lautis mugire carinis.
 
-LFTTnr: rii i.ks occipations di- i; Acad’Mir.
+Ut ventum ad sedes : Hæc, inquit, limina victor
 
-La honteuse làclu’lo de nos imniis nous ciiir>\’ pôclie (le IcMM’ les yoiix pour ailmirrr le sublime (le ces paroles . .\uili\ /iusih’s. toiiteniiu’re
+Alcides subiit; hæc illum regia cepit.
 
-UJJCS.
+Aude, hospes, contemnere opes, et te quoque dignum
 
-Le Tilieu . qui a excellé pour le paysage, peint un vallon plein «le IVaiclieur avec un clair ruisseau, des uionla^’ues escar[)ées el des lointains qui s’enfuient dans l’horizon : il se gaude bien de peindre un ricbo parterre avec des jets d’eau et des bassins de marbre. Tout de même \ irgile ne pi’int point des sénateurs t’aslueux, et occupés d’intrigues criminelles ; mais il représente un laboureur iiujoceul et heureux dans sa vie rustique :
+Finge Deo, rebusque veni non asper egenis.
 
-UmiKe intrare beau l-’iimuiii l’I 0|H-s slri>ptluini{u*- Hum; ’.
+Dixit; et angusti subter fastigia tecti
 
-Mihi j:iin non r<-;:ia Roma ,
+Ingentem Æneam duxit, stratisque locavit
 
-Sod vacutim Tibur plarol, ail iinbeilc Tan-iiluin ’.
+Effultum foliis et pelle libystidis ursæ [^30].
 
-•Juaud les poètes M-uIrut i liarmer l’imagiualiou dos liounues, ils les conduisent loin des grandes villes ; ils leur l’ont oublier le luxe de leur siècb’, ils les ramènent à l’Age d’or ; ils représenleul des bergi?rs dansent sur l’herbe lleurie à l’ombre d’un bocage, dans une saison didiiii’use, plutôt que des cours agitées et des grands qui sont malbem-eux par leui’ ’jranileur même :
+La honteuse lâcheté de nos mœurs nous empêche de lever les yeux pour admirer le sublime de ces paroles . *Aude, hospes, contemnere opes.*
 
-Demie satis fluvium inducit rivosquc sequenti’S. El cùin cxustus ager inoriontibus a’sluat lu’ibis, Ecce siiporrilio clivosi Iramitis vilain Elicil : illa cadens lauiuin per lovia niurnuir Saxa ciel, scatebrisipu- renia tcinpcrat ana ’.
+Le Titien, qui a excellé pour le paysage, peint un vallon plein de fraîcheur avec un clair ruisseau, des montagnes escarpées et des lointains qui s’enfuient dans l’horizon : il se garde bien de peindre un riche parterre avec des jets d’eau et des bassins de marbre. Tout de même Virgile ne peint point des sénateurs fastueux, et occupés d’intrigues criminelles ; mais il représente un laboureur innocent et heureux dans sa vie rustique :
 
-Virgile va même jusqu’à comparer ensemble une vie libre, paisible et cbampètre, avec les voluptés mêlées de trouble dont on jouit dans les grandes fortunes. Il n’imagine rien d’iicurcux qu’une sage médiocrité, où les liommes seroient à l’abri de l’envie pour les prospérités , et de la corapassion [»our les misères d’autrui :
+Deinde satis fluvium inducit rivosque sequentes.
 
-illum non populi Tasces , noD purpura rcguui Flexil
+Et cùm exustus ager morientibus æstuat herbis,
 
-Nt’r|UC illtî
+Ecce supercilio clivosi tramitis undam
 
-Aul doluit iniserans inopeiii , aut iuvidil habet. Quos rami fructus, quos ipsa volciilia lura Sponte tulere suà , carpsil; nec fcnoa jura *, etc.
+Elicit : illa cadens raucum per levia murmur
 
-Horace fuvoil les délices et la maguilicence de Home pour s’enfoncer dans la solitude .
+Saxa ciet, scatebrisque arentia temperat arva [^31].
 
-« Ceur. lib. l, \. «OC-HO.
+Virgile va même jusqu’à comparer ensemble une vie libre, paisible et champêtre, avec les voluptés mêlées de trouble dont on jouit dans les grandes fortunes. Il n’imagine rien d’heureux qu’une sage médiocrité, où les hommes seroient à l’abri de l’envie pour les prospérités , et de la compassion pour les misères d’autrui :
 
-Qui d’un fleuM’ coupr |iaril<’ n<>ir,licu\ taiiau\ , Tiiurt tui» l’haquc sillon ilisiribu’-r \rs rau\. Si l<- soleil brùlanl Ibiril l’Iii-rbe uiouranlc, AusMlut je le tui» |i3r um- ilouce |n’nl<’ , AinriiiT ilu *oniii.i-l il’un roduT sinnri!|iMi\ l’ii iloiilf rui^MMU, i|ui sut’ un lil |’icrri-u\ ToiiiIm;. oiunii-, i-l inuluut axi-c un ilou\ iiiurinur<-, l)f« ihanip» diMlU’r»» ranime la ViTilurc Delle.[^3]
+Illum non populi fasces, non purpura regum
 
-AUpll-» <Ir **•> IX^U^ |>a<«s.lllt ’•l «InlKC Ml- ,
+Flexit. . . . . . . . . . . . . .
 
-S«in la-ur n’i’»l illi»!»’ <!<• l’il»»’ ni irmuc. Juiiiaio au\ Iribuiiniu, lll^|•ulalll )l<- tuiiit druil» , I^ <liicaii.’ pour lui lu- m niuijir »i >oiv ; Sa rii’>M*, r’iHl l’or dr» iiioïkMiii» <|" ■’ ’•’’’ "altri’; El l’arbre’ qu’il paula, ihauir<’ ■• i.. unii >oii niallri-.
+. . . . . . . . . . . . Neque ille
 
-I)KI.ILLi:.
+Aut doluit miserans inopem, aut invidit habenti.
 
-Agréables déserts , séjour de l’innocence , Où, loin des vains objets de la magnillcencc , Comme mou repos et finit mon tounnent ; Vallons, fleuves, rocbers , aimable solitude. Si vous fuies témoins de mon inquiétude , Soyez-le désormais de mon conteiiteminl ’.
+Quos rami fructus, quos ipsa volentia rura
 
-Rien ne marque tant une nation gâtée , que ce luxe dédaigneux (jui rejette la frugalité des anciens. C’est cette dé|)ration qui renversa Home. Jiisuevit, dil.Salute -^ ainare, poture, signa, tabulas pietas , vasa cœlata intrare
+Sponte tulere suà, carpsit; nec ferrea jura [^32], etc.
 
-/Jivitiœ honori esse cd’erunt…., hebescerc virtus, jiaii perlas probru linberi iJotnus utque illas in urbium inoduin exu’dificatas
+Horace fuyoit les délices et la magnificence de Rome pour s’enfoncer dans la solitude :
 
--l priais coinpluribus subcersos montes, maria cvnslratn esse, quibus mihi ludibriu videntur fuisse divitiœ 1 rscendi causa , terra mari-
+Omitte mirari beatæ
 
-(jue oninin exquirere. J’aime cent fois mieux la piuivre IlluKjue dTlysse, (ju’une ville biillaute pai’ une si odieuse maguilicence. Ueuieuv les bonunes, s’ils se conteiiloienl des plaisirs qui ne coûtent ni crime ni ruine ! (>’est notre folle et cruelle vanité, elnon jias la noble simplicité des anciens, qu’il faut corriger.
+Fumum et opes strepitumque Romæ [^33].
 
-’ (><l. lib. m, <)<l. \\i\ , \. H .1 a.
+. . . . . . Mihi jam non regia Roma,
 
-l.ais; n Koinc , avi-r l’opulciui’ , Li- liruil , la ruine-i- cl r<’iiiiui.
+Sed vacuum Tibur placet, aut imbelle Tarentum [^34].
 
-Ht Waiilv.
+Quand les poètes veulent charmer l’imagination des hommes, ils les conduisent loin des grandes villes; ils leur font oublier le luxe de leur siècle, ils les ramènent à l’âge d’or; ils représentent des bergers dansant sur l’herbe fleurie à l’ombre d’un bocage, dans une saison délicieuse, plutôt que des cours agitées et des grands qui sont malheureux par leur grandeur même :
 
-- KpUl. lib. I , lip. vu , \. 44 <■( 45. noiiif n’a ilfju plus lant <!>’ rliurnu- a nie» yeuv; Mais je rlieri» Tibur, m» paie»M’, el ees lieux Qui- n’enkaiiglanleni poiiil le^ i|reelle» (uitetlck. Uari .
+Agréables déserts, séjour de l’innocence,
 
-’ Hac>. — * It’ll. (almi. II. ««. Il et «3.
+Où, loin des vains objets de la magnificence,
 
-i.a i;:ilanlerie eoniiiieiirn ii s’inlrtMluire clans année; on »’y ni I iiiililiiia 11 liHiie, a pieiulre ilil oi’Ul pour ilen statues, îles
+Commence mon repos et finit mon tourment;
 
-Inlile.iii, el lies \,im> mêle. I.es ru liesse« toiiiiiielnerelil
+Vallons, fleuves, rochers, aimable solitude,
 
-■ prix urer île la emistileralion l.n \erlu lantiuil , la |>au-
+Si vous fûtes témoins de mon inquiétude,
 
-\rel ile\iii un op|>robe… . On l>ait île» palais el des inai»ou« de eainpi|;ne, que \iis prendrie« pour aillant île \lllr»
+Soyez-le désormais de mon contentement [^35].
 
-Noiiilire de pari ulieis oui uppl.iiii de» |iioiila(|net , uni lia dans les mer», et senildeiil >e jouer i!e leurs ru ln-ssr» du nul le» lerre» et les m. < s .< i ,.i>ii il’lion pour fournir auv plai»ir> de la laLle. llurTKViLt.£.
+Rien ne marque tant une nation gâtée , que ce luxe dédaigneux qui rejette la frugalité des anciens. C’est cette dépravation qui renversa Rome. *Insuevit*, dit Salluste [^36], *amare, potare, signa, tabulas pictas, vasa cœlata mirari..... Divitiæ honori esse cœperunt...., hebescere virtus, paupertas probro haberi..... Domos atque villas..... in urbium modum exædificatas..... A privatis compluribus subversos montes, maria constrata esse, quibus mihi ludibrio videntur fuisse divitiæ..... Vescendi causâ, terrâ marique omnia exquirere.* J’aime cent fois mieux la pauvre Ithaque d’Ulysse, qu’une ville brillante par une si odieuse magnificence. Heureux les hommes, s’ils se contentoient des plaisirs qui ne coûtent ni crime ni ruine ! C’est notre folle et cruelle vanité, et non pas la noble simplicité des anciens, qu’il faut corriger.
 
-Je ne crois point (et c’est peiit-ètre nwi faute) dant bien des siècles ; ton cstjilein de fenêtres, ce que divers savons ont cru : ils disent qu’Un- de roses el de pointes; la pierre sed)le découmère a mis dans ses poème la plus profonde i)ée comme du carton; tout est à jour, tout est politique, la [dus pure morale el la plus su- en l’air. iN’est-il pas naturel que les premiers
+Je ne crois point (et c’est peut-être ma faute) ce que divers savans ont cru : ils disent qu’Homère a mis dans ses poèmes la plus profonde politique, la plus pure morale et la plus sublime théologie. Je n’y aperçois point ces merveilles; mais j’y remarque un but d’instruction utile pour les Grecs, qu’il vouloit voir toujours unis, et supérieurs aux Asiatiques. Il montre que la colère d’Achille contre Agamemnon a causé plus de malheurs à la Grèce que les armes des Troyens :
 
-Mme théologie. Je n’y aperçois point ces nier- architectes gothiques se soient Uattés d’avoir veilles ; mais j’y remarque un but d’instruc- surpassé, par leur vain raflinement, la simplition utile pour les Grecs, qu’il vouloit voir cité grecque? Changez seulement les noms, toujours unis, et supérieurs aux Asiatiques. Il niellez les poètes et les orateius en la jdace des montre que la colère d’Achille contre Agamem- architectes : Lucain devoit naturellement croire non a causé plus de malheurs à la (irèce que les qu’il étoit i)lus grand (jue Virgile ; Sénèque le armes des Troyeus
+Quidquid delirant reges, plectuntur Achivi.
 
-Quiilqvnd délirant reges, plectuntur Acliivi. Sedilione, dois, sceierc atque libidiiie , tira, Iliacos intra muros peccati, et extra ’.
+Seditione, dolis, scelere atque libidine, et irâ,
 
-I En ^ain les IMatouiciens du Ras-Empire, qui inqiosoient à Julien, ont imaginé des allégories et de profonds mystères dans les divinités qu’Homère dépeint. Ces mystères sont chimériques : l’Ecriture , les Pères qui ont réfuté l’idolâtrie , l’évidence même du fait , montrent imc religion extravagante et monstrueuse. Mais Homère ne l’a ])as faite, il l’a trouvée ; il n’a pu la changer, il l’a ornée ; il a caché dans son ouvrage un grand art, il a mis un ordre qui excite sans cesse la curiosité du lecteur ; il a peint avec naïveté, grâce, force, majesté, passion : que veut-on déplus ?
+Iliacos intra muros peccatur, et extra [^37].
 
-Il est naturel que les modernes , qui ont • beaucoup d’élégance et de tours ingénieux, se i flattent de surpasser les anciens, qui n’ont que la simple nature. Mais je demande la permission de faire ici une espèce d’pologne. Les inventeurs de l’architecte qu’on nomme tragique jiouvoit s’imaginer qu’il brillait bien plus que Sophocle ; le Tasse a pu espérer de (laisser derrière lui Virgile et Homère. Ces auteur se seroient trompés en pensant ainsi : les plus excellens auteurs de nos jours doivent craindre de se tromper de même.
+En vain les Platoniciens du Bas-Empire, qui imposoient à Julien, ont imaginé des allégories et de profonds mystères dans les divinités qu’Homère dépeint. Ces mystères sont chimériques : l’Ecriture , les Pères qui ont réfuté l’idolâtrie , l’évidence même du fait , montrent une religion extravagante et monstrueuse. Mais Homère ne l’a pas faite, il l’a trouvée ; il n’a pu la changer, il l’a ornée ; il a caché dans son ouvrage un grand art, il a mis un ordre qui excite sans cesse la curiosité du lecteur ; il a peint avec naïveté, grace, force, majesté, passion : que veut-on de plus ?
 
-Je n’ai garde de vouloir juger en parlant .ainsi ; je propose seulement aux hommes qui ornent notre siècle de ne mépriser point ceux que tant de siècles ont admirés. Je ne vante point les anciens comme des modèles sans imperfections ; je ne veux point ôler à personne l’espérance de les vaincre, je souhaite au contraire de voir les modernes victorieux par l’étude des anciens mêmes qu’ils auront vaincus. Mais ’je croirois m’égarer au-delà de mes bornes, si je me mêlois juger jamais pour le prix entre les combattans :
+Il est naturel que les modernes, qui ont beaucoup d’élégance et de tours ingénieux, se flattent de surpasser les anciens, qui n’ont que la simple nature. Mais je demande la permission de faire ici une espèce d’apologue. Les inventeurs de l’architecture qu’on nomme *gothique*, et qui est, dit-on, celle des Arabes, crurent sans doute avoir surpassé les architectes grecs. Un édifice grec n’a aucun ornement qui ne serve qu’à orner l’ouvrage; les pièces nécessaires pour le soutenir ou pour le mettre à couvert, comme les colonnes et la corniche, se tournent seulement en grace par leurs proportions : tout est simple, tout est mesuré, tout est borné à l’usage; on n’y voit ni hardiesse ni caprice qui impose aux yeux; les proportions sont si justes, que rien ne paroît fort grand, quoique tout le soit; tout est borné à contenter la vraie raison. Au contraire, l’architecte gothique élève sur des piliers très-minces une voûte immense qui monte jusqu’aux nues; on croit que tout va tomber, mais tout dure pendant bien des siècles; tout est plein de fenêtres, de roses et de pointes; la pierre semble découpée comme du carton; tout est à jour, tout est en l’air. N’est-il pas naturel que les premiers architectes gothiques se soient flattés d’avoir surpassé, par leur vain raffinement, la simplicité grecque? Changez seulement les noms, mettez les poètes et les orateurs en la place des architectes : Lucain devoit naturellement croire qu’il étoit plus grand que Virgile; Sénèque le tragique pouvoit s’imaginer qu’il brilloit bien plus que Sophocle; le Tasse a pu espérer de laisser derrière lui Virgile et Homère. Ces auteurs se seroient trompés en pensant ainsi : les plus excellens auteurs de nos jours doivent craindre de se tromper de même.
 
-Non uostnim inter vos tanta coiiipouere lites Et vitulà ta dictis, ot hic ’
+Je n’ai garde de vouloir juger en parlant ainsi ; je propose seulement aux hommes qui ornent notre siècle de ne mépriser point ceux que tant de siècles ont admirés. Je ne vante point les anciens comme des modèles sans imperfections ; je ne veux point ôter à personne l’espérance de les vaincre, je souhaite au contraire de voir les modernes victorieux par l’étude des anciens mêmes qu’ils auront vaincus. Mais je croirois m’égarer au-delà de mes bornes, si je me mêlois de juger jamais pour le prix entre les combattans :
 
-V’ous m’avez pressé, monsieur, de dire ma pensée. J’ai moins consulté mes forces que tique, et qui est, dit-on, celle des Arabes, ’"o" ^^’^ pour la compagnie. J’ai peut-être crurent sans doute avoir surpassé les architectes *’’°P ’^’[^ quoique je n’aie prétendu du-e aucun grecs. Un édifice grec n’a aucun ornement qui ne serve qu’à orner l’ouvrage ; les pièces nécessaires pour le soutenir ou pour le mettre à couvert, comme les colonnes et la corniche, se tournent seulement en grâce par leurs proportions : tout est simple, tout est mesuré, tout est borné à l’usage ; on n’y voit ni hardiesse ni caprice qui impose aux yeux ; les proportions sont si justes, que rien ne paroît fort grand, quoique tout le soit ; tout est borné à contenter la vraie raison. Au contraire, l’architecte gothique élève sur des piliers très-minces une voûte immense qui monte jusqu’aux nues ; on croit que tout va tomber, mais tout dure pen-
+Non nostrum inter vos tantas componere lites :
 
-1 HORAT. lib. I, Ep. II , V. 14 et 15.
+Et vitulâ tu dignus, et hic [^38]. . . . . .
 
-. Des fautes des rois les Grecs portent la peine. Sous les fentes des Grecs, dans les nnus d’Ilioii, Régnent le fol amour et la sédition. Dar.
+Vous m’avez pressé, monsieur, de dire ma pensée. J’ai moins consulté mes forces que mon zèle pour la compagnie. J’ai peut-être trop dit, quoique je n’aie prétendu dire aucun mot qui me rende partial. Il est temps de me taire :
 
-mot qui me rende partial. Il est temps de me taire :
+Phœbus volentem prælia me loqui,
 
-Phœbus volentem prœlia me loqui , Vitas et urbes, iiicrepuit lyi’à ,
+Victas et urbes, increpuit lyrâ,
 
-Ne parva Tyi’rhenmn per œquor
+Ne parva Tyrrhenum per æquor
 
-Vêla dare 2.
+Vela darem [^39].
 
 Je suis pour toujours, avec une estime sincère et parfaite, monsieur, etc.
-
-1 Vigil. Ed. 111, V. 108 et 109.
-
-11 ni’ m’appartient pas de nommer le vainqueur; Vous avez mc-rité tous deux le monte honneur.
-
-2 HoRAT. Od. lib. IV. Od. xv, v. 1-4.
-
-Prise de César, ma Musc allait chanter
-
-Sa gloire el les cite qu’il joint à son empire :
-
-Me frappant de sa lyre, Ajiollon m’avertit de ne pas alTronler Un danyereuv écueil sur un frOle navire. Dar.
 
 CORRESrONDAM.i: I.ITlKllMKi: AVKC I,.\ MOTTE.
 
@@ -492,10 +348,80 @@ l’il. \u. I»l 1 |IK (’\Mimvi.
 
 * I)i-|iui> lûr’liiial cl iuiiii»lrc.
 
-6:io
+[^1]: HORAT. *Epist.* lib. ii, *Epist.* i, v. 21-92. . . . Tout ce qui respire, importunant ses yeux, N’obtient de son orgueil que dédains odieux, De tout ce qui respire idolâtre imbécille..... La Grèce eut, il est vrai, des chantres révérés, Plus antiques toujours, toujours plus admirés..... Mais aux vers, comme au vin, si le temps donne un prix, Faisons donc une loi pour juger les écrits; Sachons précisément quel doit être leur âge, Pour obtenir des droits à notre juste hommage..... . . . . Un homme, ennemi des vivans, Qui juge du mérite en supputant les ans..... Ses préjugés souvent trompent son équité : Il s’abuse, s’il croit, admirant nos ancêtres, Qu’ils ne peuvent trouver de rivaux ni de maîtres..... Contre la nouveauté partageant cette envie, Si la Grèce, moins sage, eût eu cette manie, Où seroit aujourd’hui la docte antiquité? Quels livres charmeroient la triste oisiveté? DARU.
 
-[^1]: lliiH. /./), lib. Il, Ip. I, V. «CO. » VtR.ii., t.7. vu, V. M «US. Qu’il (■%n\f Coilru», Lui , il"nl le* vers i«mI iii ^.•^ |>ai- Pli- l»ii>. \.\ U<»’ m ».
+[^2]: *Od.* lib. iii, *Od.* xxv, v. 7, 8; et 17, 18. Je dirai des choses sublimes, neuves, qu’une autre bouche n’a jamais proférées....... Mes chants n’auront rien de foible, rien de rampant, rien de mortel. BINET.
 
-[^2]: . ’Jii;i’ \u(\f iniscris tain dira ciiindo ’7
+[^3]: *Ibid. Od.* xxx, v. 1-6. Le noble monument que j’élève à ma gloire Durera plus long-temps que le marbre et l’airain .... De moi-même à jamais la plus noble partie Bravera de Pluton le pouvoir odieux; Sans mourir tout entier je quitterai la vie. DARU.
 
-[^3]: Jbiil.Ub. Il, V. .t’jr>-50t. |j piinipi- ilfi fai»<rau\ , l’otRU’il ’lu (linili’iin-, L’imit^I «luiil la voir Ull laiio !•• »an0 UK’nir, III- lioultli-iil |>oiiil sa |ibi.
+[^4]: Liv. iii, *Od.* xi, *à la reine Marie de Méd.* v. 141.
+
+[^5]: HORAT. *de Art. poet.* v. 268 et 269. Les Grecs. . . . sont nos guides fidèles; Feuilletez jour et nuit ces antiques modèles. DARU.
+
+[^6]: Il va naître un chef-d’œuvre qui doit effacer l’Iliade. PROPERT. lib. ii, *Eleg. ult.*
+
+[^7]: HORAT. *Od.* lib. ii, *Od.* xvi, v. 27 et 28. Jamais, ô mon ami, le bonheur n’est parfait. DARU.
+
+[^8]: *Id. de Art. poet.* v. 444. . . . . . . . . Un esprit indocile Admire, sans rival, sa personne et son style. DARU.
+
+[^9]: HORAT. *de Art. poet.* v. 388. . . . . . . . Que dans un sage oubli Votre ouvrage, dix ans, demeure enseveli. DARU.
+
+[^10]: HOR. *Ep.* lib. ii, *Ep.* i, v. 166.
+
+[^11]: VIRGIL. *Ecl.* vii, v. 22 et 23. Qu’il égale Codrus, Lui, dont les vers sont dictés par Phœbus. LA ROCHEF.
+
+[^12]: VIRGIL. *Ecl.* vii, v. 25. Bergers arcadiens! du lierre pâlissant Venez ceindre le front d’un poète naissant. TISSOT.
+
+[^13]: VIRGIL. *Eclog.* ix, v. 26. Mais il chantoit alors en l’honneur de Varus, Et ses vers imparfaits n’étoient pas moins connus. LA ROCHEF.
+
+[^14]: *Ibid.* v. 35. Et j’ose me mêler au chantre de Varus, Comme l’oie importune, hôte des marécages, Aux doux accords du cygne unit ses cris sauvages. DORANGE.
+
+[^15]: *Id. Eclog.* vi, v. 66. . . . . . . . . . . Qu’à son aspect Toute la cour du Dieu se lève avec respect. F. DIDOT.
+
+[^16]: *De Art. poet.* v. 359 et 360. . . . . . . . . Je ne puis que gémir De voir quelques instans Homère s’endormir : Mais à tout grand ouvrage on doit de l’indulgence. DARU.
+
+[^17]: *Serm.* lib. i, *Sat.* vii.
+
+[^18]: *Od.* lib. iv, *Od.* iv.
+
+[^19]: *Odyss.* liv. xi.
+
+[^20]: *Georg.* ii, v. 490. Heureux le sage instruit des lois de la nature, etc.
+
+[^21]: *Æneid.* lib. vi, v. 642. Tantôt ce peuple heureux, sur les herbes naissantes, Exerce en se jouant des luttes innocentes. DELILLE.
+
+[^22]: *Ibid.* v. 721. Qui peut inspirer à ces malheureux cet excès d’amour pour la vie?
+
+[^23]: *Du Subl.* ch. vii.
+
+[^24]: *Du Subl.* ch. xxvii.
+
+[^25]: *Ibid.* ch. vii.
+
+[^26]: VIRG. *Ecl.* i, v. 72. Un barbare viendra dévorer ces moissons! LANGEAC.
+
+[^27]: *Du Subl.* ch. xxix.
+
+[^28]: *De Art. poet.* v. 351-353. En lisant de beaux vers, je n’oserai me plaindre De quelque trait moins pur négligemment jeté, Tribut que le talent paie à l’humanité. DARU.
+
+[^29]: *Georg.* lib. iv, v. 125-138. Aux lieux où le Galèse, en des plaines fécondes, Parmi les blonds épis roule ses noires ondes, J’ai vu, je m’en souviens, un vieillard fortuné, Possesseur d’un terrain long-temps abandonné; C’était un sol ingrat, rebelle à la culture, Qui n’offroit aux troupeaux qu’une aride verdure...., Un jardin, un verger, dociles à ses lois, Lui donnoient le bonheur qui s’enfuit loin des rois. Le soir, des simples mets que ce lieu voyoit naître, Ses mains chargeoient sans frais une table champêtre. Il cueilloit le premier les roses du printemps; Le premier, de l’automne amassoit les présens; Et, lorqu’autour de lui, déchaîné sur la terre, L’hiver impétueux brisoit encor la pierre, D’un frein de glace encore enchaînoit les ruisseaux, Lui déjà de l’acanthe émondoit les rameaux : Et du printemps tardif accusant la paresse, Prévenoit les zéphirs, et hâtoit sa richesse. DELILLE.
+
+[^30]: *Æneid.* lib. viii, v. 359-368. L’humble palais du Roi frappe enfin leurs regards. Quelques troupeaux erroient dispersés dans ces plaines, Séjour des rois du monde et des pompes romaines; Et le taureau mugit où d’éloquentes voix Feront le sort du monde et le destin des rois. Tandis que de ces lieux Achate, Evandre, Enée Méditent en marchant la haute destinée, On arrive au palais, où la félicité Se plaît dans l’innocence et dans la pauvreté. « Ce n’est pas dans ma cour que le faste réside, » Dit Evandre : ce toit reçut le grand Alcide, » Des monstres, des brigands noble exterminateur; » Là siégea près de moi ce dieu triomphateur : » Depuis qu’il l’a reçu, ce palais est un temple. » Fils des dieux comme lui, suivez ce grand exemple : » Osez d’un luxe vain fouler aux pieds l’orgueil : » De mon humble séjour ne fuyez point le seuil; » Venez, et regardez des yeux de l’indulgence » Du chaume hospitalier l’honorable indigence. » Il dit, et fait placer pour le roi d’Ilion Sur un lit de feuillage une peau de lion. DELILLE.
+
+[^31]: *Georg.* lib. i, v. 106-110. Qui d’un fleuve coupé par de nombreux canaux, Court dans chaque sillon distribuer les eaux. Si le soleil brûlant flétrit l’herbe mourante, Aussitôt je le vois par une douce pente, Amener du sommet d’un rocher sourcilleux Un docile ruisseau, qui sur un lit pierreux Tombe, écume, et roulant avec un doux murmure, Des champs désaltérés ranime la verdure. DELILLE.
+
+[^32]: *Ibid.* lib. ii, v. 495-501. La pompe des faisceaux, l’orgueil du diadème, L’intérêt dont la voix fait taire le sang même, . . . . . . . . ne troublent point sa paix. Auprès de ses égaux passant sa douce vie, Son cœur n’est attristé de pitié ni d’envie. Jamais aux tribunaux, disputant de vains droits, La chicane pour lui ne fit mugir sa voix : Sa richesse, c’est l’or des moissons qu’il fait naître; Et l’arbre qu’il planta, chauffe et nourrit son maître. DELILLE.
+
+[^33]: *Od.* lib. iii, *Od.* xxix, v. 11 et 12. Laisse à Rome, avec l’opulence, Le bruit, la fumée et l’ennui. DE WAILLY.
+
+[^34]: *Epist.* lib. i, *Ep.* vii, v. 44 et 45. Rome n’a déjà plus tant de charme à mes yeux; Mais je chéris Tibur, ma paresse, et ces lieux Que n’ensanglantent point les querelles funestes. DARU.
+
+[^35]: RACAN.
+
+[^36]: *Bell. Catilin.* n. 11, 12 et 13. La galanterie commença à s’introduire dans l’armée; on s’y accoutuma à boire, à prendre du goût pour des statues, des tableaux, et des vases ciselés..... Les richesses commencèrent à procurer de la considération..... La vertu languit, la pauvreté devint un opprobre.... On bâtit des palais et des maisons de campagne, que vous prendriez pour autant de villes..... Nombre de particuliers ont applani des montagnes, ont bâti dans les mers, et semblent se jouer de leurs richesses..... On mit les terres et les mers à contribution pour fournir aux plaisirs de la table. DOTTEVILLE.
+
+[^37]: HORAT. lib. i, *Ep.* ii, v. 14 et 15. . . . Des fautes des rois les Grecs portent la peine. Sous les tentes des Grecs, dans les murs d’Ilion, Règnent le fol amour et la sédition. DARU.
+
+[^38]: VIRGIL. *Ecl.* iii, v. 108 et 109. Il ne m’appartient pas de nommer le vainqueur; Vous avez mérité tous deux le même honneur.
+
+[^39]: HORAT. *Od.* lib. iv. *Od.* xv, v. 1-4. Eprise de César, ma Muse allait chanter Sa gloire et les cités qu’il joint à son empire : Me frappant de sa lyre, Apollon m’avertit de ne pas affronter Un dangereux écueil sur un frêle navire. DARU.
