@@ -18,20 +18,26 @@
   },
   "composed": "1679–1715",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/dialogues-sur-leloquence",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvrescomplte06fnuoft",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 6, p. 546–570; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 6, p. 546–570; archive.org OCR (ABBYY). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary; period spelling kept. Residual OCR errors remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -41,25 +47,29 @@
     {
       "id": "01-premier-dialogue",
       "title": {
-        "fr-FR": "Premier dialogue"
+        "fr-FR": "Premier dialogue",
+        "pt-BR": "Primeiro diálogo"
       }
     },
     {
       "id": "02-second-troisieme-01",
       "title": {
-        "fr-FR": "Second et troisième dialogues, partie 1"
+        "fr-FR": "Second et troisième dialogues, partie 1",
+        "pt-BR": "Segundo e terceiro diálogos, parte 1"
       }
     },
     {
       "id": "02-second-troisieme-02",
       "title": {
-        "fr-FR": "Second et troisième dialogues, partie 2"
+        "fr-FR": "Second et troisième dialogues, partie 2",
+        "pt-BR": "Segundo e terceiro diálogos, parte 2"
       }
     },
     {
       "id": "02-second-troisieme-03",
       "title": {
-        "fr-FR": "Second et troisième dialogues, partie 3"
+        "fr-FR": "Second et troisième dialogues, partie 3",
+        "pt-BR": "Segundo e terceiro diálogos, parte 3"
       }
     }
   ]
