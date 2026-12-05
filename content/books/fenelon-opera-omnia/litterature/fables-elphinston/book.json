@@ -15,20 +15,26 @@
   },
   "composed": 1690,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "fenelon/fables",
   "editions": {
     "en-US": {
       "editor": "James Elphinston (London, 1760)",
       "year": 1760
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "en-US",
       "url": "https://archive.org/details/fablescomposedf00fngoog",
-      "edition": "Fables composed for the use of the late Duke of Burgundy, tr. James Elphinston (London, 1760), Google Books scan on the Internet Archive; long-s OCR repaired by lexicon vote.",
+      "edition": "Fables composed for the use of the late Duke of Burgundy, tr. James Elphinston (London, 1760), Google Books scan on the Internet Archive; long-s OCR repaired by lexicon vote. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "The Medal, an epistle attributed to Bayle that follows the fables in the volume, is left out. Running heads and page numbers are dropped; the OCR was cleaned of line-break hyphens and the commonest recognition slips, and isolated slips remain. Raw text in sources/en-US-originals/.",
       "tier": "A",
       "tierEvidence": "François de Salignac de La Mothe-Fénelon died in 1715 and the edition is of 1760, so the text is public domain."
@@ -38,163 +44,190 @@
     {
       "id": "fable-i-the-adventures-of-aristonous",
       "title": {
-        "en-US": "Fable I. The Adventures of Aristonous"
+        "en-US": "Fable I. The Adventures of Aristonous",
+        "pt-BR": "Fábula I. As aventuras de Aristonoo"
       }
     },
     {
       "id": "fable-ii-the-adventures-of-melesichthon",
       "title": {
-        "en-US": "Fable II. The Adventures of Melesichthon"
+        "en-US": "Fable II. The Adventures of Melesichthon",
+        "pt-BR": "Fábula II. As aventuras de Melesícton"
       }
     },
     {
       "id": "fable-iii-aristeus-and-virgil",
       "title": {
-        "en-US": "Fable III. Aristeus and Virgil"
+        "en-US": "Fable III. Aristeus and Virgil",
+        "pt-BR": "Fábula III. Aristeu e Virgílio"
       }
     },
     {
       "id": "fable-iv-history-of-alibeg-the-persian",
       "title": {
-        "en-US": "Fable IV. History of Alibeg the Persian"
+        "en-US": "Fable IV. History of Alibeg the Persian",
+        "pt-BR": "Fábula IV. História de Alibeg, o persa"
       }
     },
     {
       "id": "fable-v-history-of-rosimund-and-braminth",
       "title": {
-        "en-US": "Fable V. History of Rosimund and Braminth"
+        "en-US": "Fable V. History of Rosimund and Braminth",
+        "pt-BR": "Fábula V. História de Rosimundo e Braminto"
       }
     },
     {
       "id": "fable-vi-history-of-florisa",
       "title": {
-        "en-US": "Fable VI. History of Florisa"
+        "en-US": "Fable VI. History of Florisa",
+        "pt-BR": "Fábula VI. História de Florisa"
       }
     },
     {
       "id": "fable-vii-history-of-king-alfarout-and-clarisile",
       "title": {
-        "en-US": "Fable VII. History of King Alfarout and Clarisile"
+        "en-US": "Fable VII. History of King Alfarout and Clarisile",
+        "pt-BR": "Fábula VII. História do rei Alfarut e de Clarisila"
       }
     },
     {
       "id": "fable-viii-history-of-an-old-queen-and-a-young-country-maid",
       "title": {
-        "en-US": "Fable VIII. History of an Old Queen and a Young Country-Maid"
+        "en-US": "Fable VIII. History of an Old Queen and a Young Country-Maid",
+        "pt-BR": "Fábula VIII. História de uma velha rainha e de uma jovem camponesa"
       }
     },
     {
       "id": "fable-ix-the-departure-of-lycon",
       "title": {
-        "en-US": "Fable IX. The Departure of Lycon"
+        "en-US": "Fable IX. The Departure of Lycon",
+        "pt-BR": "Fábula IX. A partida de Lícon"
       }
     },
     {
       "id": "fable-x-the-young-prince",
       "title": {
-        "en-US": "Fable X. The Young Prince"
+        "en-US": "Fable X. The Young Prince",
+        "pt-BR": "Fábula X. O jovem príncipe"
       }
     },
     {
       "id": "fable-xi-young-bacchus-and-the-faun",
       "title": {
-        "en-US": "Fable XI. Young Bacchus and the Faun"
+        "en-US": "Fable XI. Young Bacchus and the Faun",
+        "pt-BR": "Fábula XI. O jovem Baco e o fauno"
       }
     },
     {
       "id": "fable-xii-the-nightingale-and-the-linnet",
       "title": {
-        "en-US": "Fable XII. The Nightingale and the Linnet"
+        "en-US": "Fable XII. The Nightingale and the Linnet",
+        "pt-BR": "Fábula XII. O rouxinol e o pintarroxo"
       }
     },
     {
       "id": "fable-xiii-the-humorist",
       "title": {
-        "en-US": "Fable XIII. The Humorist"
+        "en-US": "Fable XIII. The Humorist",
+        "pt-BR": "Fábula XIII. O caprichoso"
       }
     },
     {
       "id": "fable-xiv-the-dragon-and-the-foxes",
       "title": {
-        "en-US": "Fable XIV. The Dragon and the Foxes"
+        "en-US": "Fable XIV. The Dragon and the Foxes",
+        "pt-BR": "Fábula XIV. O dragão e as raposas"
       }
     },
     {
       "id": "fable-xv-the-two-foxes",
       "title": {
-        "en-US": "Fable XV. The Two Foxes"
+        "en-US": "Fable XV. The Two Foxes",
+        "pt-BR": "Fábula XV. As duas raposas"
       }
     },
     {
       "id": "fable-xvi-the-wolf-and-the-lamb",
       "title": {
-        "en-US": "Fable XVI. The Wolf and the Lamb"
+        "en-US": "Fable XVI. The Wolf and the Lamb",
+        "pt-BR": "Fábula XVI. O lobo e o cordeiro"
       }
     },
     {
       "id": "fable-xvii-the-cat-and-the-rabbits",
       "title": {
-        "en-US": "Fable XVII. The Cat and the Rabbits"
+        "en-US": "Fable XVII. The Cat and the Rabbits",
+        "pt-BR": "Fábula XVII. O gato e os coelhos"
       }
     },
     {
       "id": "fable-xviii-the-two-mice",
       "title": {
-        "en-US": "Fable XVIII. The Two Mice"
+        "en-US": "Fable XVIII. The Two Mice",
+        "pt-BR": "Fábula XVIII. Os dois ratos"
       }
     },
     {
       "id": "fable-xix-the-beasts-choosing-a-king",
       "title": {
-        "en-US": "Fable XIX. The Beasts Choosing a King"
+        "en-US": "Fable XIX. The Beasts Choosing a King",
+        "pt-BR": "Fábula XIX. Os animais escolhem um rei"
       }
     },
     {
       "id": "fable-xx-the-ape",
       "title": {
-        "en-US": "Fable XX. The Ape"
+        "en-US": "Fable XX. The Ape",
+        "pt-BR": "Fábula XX. O macaco"
       }
     },
     {
       "id": "fable-xxi-the-two-young-lions",
       "title": {
-        "en-US": "Fable XXI. The Two Young Lions"
+        "en-US": "Fable XXI. The Two Young Lions",
+        "pt-BR": "Fábula XXI. Os dois leões jovens"
       }
     },
     {
       "id": "fable-xxii-the-bees",
       "title": {
-        "en-US": "Fable XXII. The Bees"
+        "en-US": "Fable XXII. The Bees",
+        "pt-BR": "Fábula XXII. As abelhas"
       }
     },
     {
       "id": "fable-xxiii-the-bee-and-the-fly",
       "title": {
-        "en-US": "Fable XXIII. The Bee and the Fly"
+        "en-US": "Fable XXIII. The Bee and the Fly",
+        "pt-BR": "Fábula XXIII. A abelha e a mosca"
       }
     },
     {
       "id": "fable-xxiv-the-bees-and-the-silk-worms",
       "title": {
-        "en-US": "Fable XXIV. The Bees and the Silk-Worms"
+        "en-US": "Fable XXIV. The Bees and the Silk-Worms",
+        "pt-BR": "Fábula XXIV. As abelhas e os bichos-da-seda"
       }
     },
     {
       "id": "fable-xxv-the-owl-that-wanted-a-wife",
       "title": {
-        "en-US": "Fable XXV. The Owl That Wanted a Wife"
+        "en-US": "Fable XXV. The Owl That Wanted a Wife",
+        "pt-BR": "Fábula XXV. O corujão que queria uma esposa"
       }
     },
     {
       "id": "fable-xxvi-the-shepherd-cleobulus-and-the-nymph-philida",
       "title": {
-        "en-US": "Fable XXVI. The Shepherd Cleobulus and the Nymph Philida"
+        "en-US": "Fable XXVI. The Shepherd Cleobulus and the Nymph Philida",
+        "pt-BR": "Fábula XXVI. O pastor Cleóbulo e a ninfa Fílida"
       }
     },
     {
       "id": "fable-xxvii-chromus-and-mnasylus",
       "title": {
-        "en-US": "Fable XXVII. Chromus and Mnasylus"
+        "en-US": "Fable XXVII. Chromus and Mnasylus",
+        "pt-BR": "Fábula XXVII. Cromo e Mnasilo"
       }
     }
   ]
