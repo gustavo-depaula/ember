@@ -18,20 +18,26 @@
   },
   "composed": "1693–1715",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/opuscules-litteraires",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvrescomplte06fnuoft",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 6, p. 650–680; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 6, p. 650–680; archive.org OCR (ABBYY). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary; period spelling kept. Residual OCR errors remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -41,19 +47,22 @@
     {
       "id": "01-correspondance-la-motte",
       "title": {
-        "fr-FR": "Correspondance littéraire avec La Motte"
+        "fr-FR": "Correspondance littéraire avec La Motte",
+        "pt-BR": "Correspondência literária com La Motte"
       }
     },
     {
       "id": "02-jugement-sur-un-poete",
       "title": {
-        "fr-FR": "Jugement de Fénelon sur un poète de son temps"
+        "fr-FR": "Jugement de Fénelon sur un poète de son temps",
+        "pt-BR": "Juízo de Fénelon sobre um poeta de seu tempo"
       }
     },
     {
       "id": "03-poesies",
       "title": {
-        "fr-FR": "Poésies"
+        "fr-FR": "Poésies",
+        "pt-BR": "Poesias"
       }
     }
   ]
