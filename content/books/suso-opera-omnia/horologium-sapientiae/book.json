@@ -32,7 +32,7 @@
       "language": "la",
       "url": "https://archive.org/details/horologiumsapien0000henr",
       "edition": "Horologium Sapientiae (archive.org scan, ed. 1929 after Strange 1861).",
-      "description": "OCR of the archive.org scan with marginal line marks stripped (research/sourcing/_scripts/suso_la.py); editor's page-foot notes turned into footnotes where the marker was legible. Editor's Latin preface not included. Not proofread.",
+      "description": "OCR of the archive.org scan with marginal line marks stripped (research/sourcing/_scripts/suso_la.py); editor's page-foot notes turned into footnotes. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026. Editor's Latin preface not included.",
       "tier": "A",
       "tierEvidence": "Latin text of Suso (d. 1366) in an early twentieth-century edition."
     }
