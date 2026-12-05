@@ -18,20 +18,26 @@
   },
   "composed": 1599,
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "berulle/traite-des-energumenes",
   "editions": {
     "fr-FR": {
       "editor": "Jacques-Paul Migne",
       "year": 1856
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvrescompl00br",
-      "edition": "Œuvres complètes du cardinal de Bérulle, éd. Migne, Paris, 1856 (reprint of Bourgoing’s 1644 collected edition); archive.org OCR (ABBYY) of the Toronto copy.",
+      "edition": "Œuvres complètes du cardinal de Bérulle, éd. Migne, Paris, 1856 (reprint of Bourgoing’s 1644 collected edition); archive.org OCR (ABBYY) of the Toronto copy. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary. Residual OCR errors, merged columns and some chapter openings the scan lost remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Bérulle died in 1629; the 1856 edition is public domain."
@@ -41,49 +47,57 @@
     {
       "id": "chapitre-01",
       "title": {
-        "fr-FR": "Chapitre 1"
+        "fr-FR": "Chapitre 1",
+        "pt-BR": "Capítulo 1"
       }
     },
     {
       "id": "chapitre-02",
       "title": {
-        "fr-FR": "Chapitre 2"
+        "fr-FR": "Chapitre 2",
+        "pt-BR": "Capítulo 2"
       }
     },
     {
       "id": "chapitre-03",
       "title": {
-        "fr-FR": "Chapitre 3"
+        "fr-FR": "Chapitre 3",
+        "pt-BR": "Capítulo 3"
       }
     },
     {
       "id": "chapitre-04",
       "title": {
-        "fr-FR": "Chapitre 4–5"
+        "fr-FR": "Chapitre 4–5",
+        "pt-BR": "Capítulo 4–5"
       }
     },
     {
       "id": "chapitre-06",
       "title": {
-        "fr-FR": "Chapitre 6"
+        "fr-FR": "Chapitre 6",
+        "pt-BR": "Capítulo 6"
       }
     },
     {
       "id": "chapitre-07",
       "title": {
-        "fr-FR": "Chapitre 7"
+        "fr-FR": "Chapitre 7",
+        "pt-BR": "Capítulo 7"
       }
     },
     {
       "id": "chapitre-08",
       "title": {
-        "fr-FR": "Chapitre 8. Quel est le dessein de satan envers celui lequel il possède"
+        "fr-FR": "Chapitre 8. Quel est le dessein de satan envers celui lequel il possède",
+        "pt-BR": "Capítulo 8. Qual é o desígnio de Satanás para com aquele que possui"
       }
     },
     {
       "id": "chapitre-09",
       "title": {
-        "fr-FR": "Chapitre 9"
+        "fr-FR": "Chapitre 9",
+        "pt-BR": "Capítulo 9"
       }
     }
   ]
