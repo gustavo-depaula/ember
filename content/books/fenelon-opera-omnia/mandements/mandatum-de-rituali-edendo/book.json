@@ -18,20 +18,26 @@
   },
   "composed": "1703",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "fenelon/mandatum-de-rituali-edendo",
   "editions": {
     "la": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "la",
       "url": "https://archive.org/details/oeuvrescomplte06fnuoft",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 6, p. 449–; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 6, p. 449–; archive.org OCR (ABBYY). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Latin text, left uncorrected. Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary; period spelling kept. Residual OCR errors remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -41,7 +47,8 @@
     {
       "id": "01-mandatum-de-rituali-edendo",
       "title": {
-        "la": "Mandatum de Rituali edendo"
+        "la": "Mandatum de Rituali edendo",
+        "pt-BR": "Mandamento sobre a edição do Ritual"
       }
     }
   ]
