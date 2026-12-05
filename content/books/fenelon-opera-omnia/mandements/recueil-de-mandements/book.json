@@ -18,20 +18,26 @@
   },
   "composed": "1701–1713",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/recueil-de-mandements",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvrescomplte06fnuoft",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 6, p. 449–; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 6, p. 449–; archive.org OCR (ABBYY). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary; period spelling kept. Residual OCR errors remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -41,61 +47,71 @@
     {
       "id": "01-jubile-de-l-annee-sainte",
       "title": {
-        "fr-FR": "Mandement pour le jubilé de l’année sainte 1701"
+        "fr-FR": "Mandement pour le jubilé de l’année sainte 1701",
+        "pt-BR": "Mandamento para o jubileu do Ano Santo de 1701"
       }
     },
     {
       "id": "02-careme-1",
       "title": {
-        "fr-FR": "Mandement pour le carême (I)"
+        "fr-FR": "Mandement pour le carême (I)",
+        "pt-BR": "Mandamento para a Quaresma (I)"
       }
     },
     {
       "id": "03-careme-2",
       "title": {
-        "fr-FR": "Mandement pour le carême (II)"
+        "fr-FR": "Mandement pour le carême (II)",
+        "pt-BR": "Mandamento para a Quaresma (II)"
       }
     },
     {
       "id": "04-prieres-1",
       "title": {
-        "fr-FR": "Mandement pour des prières (I)"
+        "fr-FR": "Mandement pour des prières (I)",
+        "pt-BR": "Mandamento para orações (I)"
       }
     },
     {
       "id": "05-prieres-2",
       "title": {
-        "fr-FR": "Mandement pour des prières (II)"
+        "fr-FR": "Mandement pour des prières (II)",
+        "pt-BR": "Mandamento para orações (II)"
       }
     },
     {
       "id": "06-prieres-3",
       "title": {
-        "fr-FR": "Mandement pour des prières (III)"
+        "fr-FR": "Mandement pour des prières (III)",
+        "pt-BR": "Mandamento para orações (III)"
       }
     },
     {
       "id": "07-jubile",
       "title": {
-        "fr-FR": "Mandement pour le jubilé"
+        "fr-FR": "Mandement pour le jubilé",
+        "pt-BR": "Mandamento para o jubileu"
       }
     },
     {
       "id": "08-prieres-publiques",
       "title": {
-        "fr-FR": "Mandement pour des prières publiques"
+        "fr-FR": "Mandement pour des prières publiques",
+        "pt-BR": "Mandamento para orações públicas"
       }
     },
     {
       "id": "09-careme-3",
       "title": {
-        "fr-FR": "Mandement pour le carême (III)"
+        "fr-FR": "Mandement pour le carême (III)",
+        "pt-BR": "Mandamento para a Quaresma (III)"
       }
     },
     {
       "id": "10-careme-4",
       "title": {
-        "fr-FR": "Mandement pour le carême (IV)"
+        "fr-FR": "Mandement pour le carême (IV)",
+        "pt-BR": "Mandamento para a Quaresma (IV)"
       }
     }
   ]
