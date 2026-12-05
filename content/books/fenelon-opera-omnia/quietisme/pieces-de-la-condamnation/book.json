@@ -19,7 +19,8 @@
   "composed": "1699–1700",
   "languages": [
     "fr-FR",
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "fenelon/pieces-de-la-condamnation",
   "editions": {
@@ -30,13 +31,18 @@
     "la": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvrescomplte03fnuoft",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 3, p. 405–419; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 3, p. 405–419; archive.org OCR (ABBYY). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary; period spelling kept. Residual OCR errors remain (see PROBLEMS.md). The Latin and French columns of the brief are separated by a word-frequency test per block, so a few blocks may sit in the wrong language folder.",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -55,25 +61,29 @@
       "id": "01-bref-d-innocent-xii",
       "title": {
         "fr-FR": "Bref d’Innocent XII condamnant le livre des Maximes (12 mars 1699)",
-        "la": "Breve Innocentii XII quo liber Maximarum Sanctorum damnatur (12 martii 1699)"
+        "la": "Breve Innocentii XII quo liber Maximarum Sanctorum damnatur (12 martii 1699)",
+        "pt-BR": "Breve de Inocêncio XII condenando o livro das Máximas (12 de março de 1699)"
       }
     },
     {
       "id": "02-mandement-de-soumission",
       "title": {
-        "fr-FR": "Mandement de Fénelon pour l’acceptation du bref (9 avril 1699)"
+        "fr-FR": "Mandement de Fénelon pour l’acceptation du bref (9 avril 1699)",
+        "pt-BR": "Mandamento de Fénelon para a aceitação do breve (9 de abril de 1699)"
       }
     },
     {
       "id": "03-proces-verbal",
       "title": {
-        "fr-FR": "Procès-verbal de l’assemblée des évêques de la province de Cambrai (1699)"
+        "fr-FR": "Procès-verbal de l’assemblée des évêques de la province de Cambrai (1699)",
+        "pt-BR": "Ata da assembleia dos bispos da província de Cambrai (1699)"
       }
     },
     {
       "id": "04-mandement-de-1700",
       "title": {
-        "fr-FR": "Mandement de Fénelon pour la publication de la constitution (30 septembre 1700)"
+        "fr-FR": "Mandement de Fénelon pour la publication de la constitution (30 septembre 1700)",
+        "pt-BR": "Mandamento de Fénelon para a publicação da constituição (30 de setembro de 1700)"
       }
     }
   ]

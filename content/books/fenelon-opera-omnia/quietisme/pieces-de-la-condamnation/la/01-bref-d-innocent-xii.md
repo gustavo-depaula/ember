@@ -1,109 +1,67 @@
 # Breve Innocentii XII quo liber Maximarum Sanctorum damnatur (12 martii 1699)
 
-PIECES
+SANCTISS. D. N. D. INNOCENTII DIVINA PROVIDENTIA PAPÆ XII
 
-RELATIVES
+DAMNATIO ET PROHIBITIO
 
-D\M\.U10 ET PRII1IIBHI0
+Libri, Parisiis anno mdcxcvii impressi, cui titulus : *Explication des Maximes des Saints sur la vie intérieure*, *etc.*
 
-COXDAM.\.\T10\ ET DEFE?iSE
+INNOCENTIUS PAPA XII,
 
-INNOCENTIUS PAFA \11,
+Ad perpetuam rei memoriam.
 
-Ad |>iMi>elu.iin rci iiu'inoriaiii.
+Cum aliàs ad Apostolatûs nostri notitiam pervenerit in lucem prodiisse librum quemdam gallico idiomate editum , cui titulus : *Explication des Maximes des Saints sur la vie intérieure, par messire François de Salignac Fénelon , archevêque duc de Cambrai , précepteur de messeigneurs les ducs de Bourgogne , d'Anjou , et de Berri : à Paris , chez Pierre Aubouin , Pierre Emery et Charles Clousier*, 1697; ingens verò subinde de non sana libri hujusmodi doctrina excitatus in Galliis rumor adeo percrebuerit, ut opportunam pastoralis vigilantiæ nostræ opem efflagitaverit; nos eumdem librum nonnullis ex venerabilibus fratribus nostris S. R. E. Cardinalibus , aliisque in sacra theologia magistris , maturè, ut rei gravitas postulare videbatur, examinandum commisimus. Porrò hi mandatis nostris obsequentes , postquam in quamplurimis congregationibus varias propositiones, ex eodem libro excerptas, diuturno accuratoque examine discusserant , quid super earum singulis sibi videretur, tam voce quàm scripto nobis exposuerunt. Auditis igitur in pluribus itidem coram nobis desuper actis congregationibus memeratorum Cardinalium , et in sacra theologia magistrorum sententiis , Dominici gregis nobis ab æterno Pastore crediti periculis, quantùm nobis ex alto conceditur, occurrere cupientes , motu proprio , ac ex certa scientia et matura deliberatione nostris, deque apostolicæ potestatis plenitudine , librum prædictum ubicumque , et quocumque alio idiomate , seu quâvis editione , aut versione , huc usque impressum , aut in posterum imprimendum , quippe ex cujus lectione et usu fideles sensim in errores ab Ecclesia catholica jam damnatos induci possent : ac insuper tanquam continentem propositiones , sive in obvio earum verborum sensu , sive attenta sententiarum connexione , temerarias , scandalosas , malè sonantes, piarum aurium offensivas, in praxi perniciosas , ac etiam erroneas , respectivè , tenore præsentium damnamus et reprobamus ; ipsiusque libri impressionem , descriptionem , lectionem , retentionem et usum , omnibus et singulis Christi fidelibus , etiam specificâ et individuâ mentione et expressione dignis , sub pœna excommunicationis per contra facientes ipso facto absque alia declaratione incurrenda, interdicimus et prohibemus. Volentes , et apostolicâ auctoritate mandantes , ut quicumque supradictum librum penes se habuerint , illum statim atque præsentes litteræ eis innotuerint , locorum ordinariis , vel hæreticæ pravitatis inquisitoribus tradere ac consignare omnino teneantur. In contrarium facientibus non obstantibus quibuscumque. Cæterùm propositiones in dicto libro contentæ quas apostolici censurâ judicii sicut præmittitur configendas duximus, ex gallico idiomate in latinum versæ, sunt tenoris qui sequitur, videlicet :
 
-CuM aliàsad Aposlokitus nostri notitiam pervenerit in luccm j)ro(liisse libruni qucmdaiii gallico idioniatc editum , cui titulus : E.cplmttinn des Maximes des Saints sur la vie intérieure, par messire François de Saliynac Fénelon , archevêque duc de Cambrai , précepteur de messeiyneurs les ducs de Bourf/ogne , d'Anjou , et de Berri : et l*aris , chez Pierre Aubuuin , Pierre E'inery et Charles Clousier, 101)7; iiigens vero subinde de non sana libii liujusmodi doctrina excitatus in (lalliis rnrnor adeo {)ercrebuerit, ut opporlunain pasloralis vi^ilantia' nosti-a' opt'ui ct'flajjiilavefif : noseuindcin libnini nonnullis e\ venerabiiibus tVatribiis nosliis S. R, E. (lai'dinalibus , aliisque in sacra thcolnuia magistris . matnrè, ut rei gravitas postulaïc videbatur, cxaniinandum cotnmisimus. Porro hi maiidatis nostris ol)scquentos , postqiiani in quam[»luriniis congrcgationibus \arias [trojxisitiones.fx eodeiii libro evrerptas. dinlnrno accuratoque examine discusserant , qnid super carum singulis sibi videretur, tani voce quàin scripto nobis exposucrunt. Auditis igilur in pluribus itideni corani nobis des\q)t'r aitis congregationibus uicnieratoruni r,;irdinaliuni , <•( in sacra tbeologia nia-'istroruni senlentiis , Do-
+I. Datur habitualis statûs amoris Dei, qui est charitas pura, et sine ulla admixtione motivi proprii interesse... Neque timor pœnarum neque desiderium remunerationum habent ampliùs in eo partem. Non amatur ampliùs Deus propter meritum , neque propter perfectionem, neque propter felicitatem in eo amando inveniendam.
 
-INNOCENT PAPE XII,
+II. In statu vitæ contemplativæ, sive unitivæ , amittitur omne motivum interessatum timoris et spei.
 
-PiHir- |ii'r|ii'liirlK' riifiuoiio.
+III. Id quod est essentiale in directione animæ , est non aliud facere quàm sequi pedetentim gratiam cum infinita patientia,præcautione et subtilitate. Oportet se intra hos limites continere, ut sinatur Deus agere; et nunquam ad purum amorem ducere, nisi quando Deus per unctionem interiorem incipit aperire cor huic verbo , quod adeo durum est animabus adhuc sibimet affixis , et adeo potest illas scandalizare aut in perturbationem conjicere.
 
-BREF DE GONDANINATION minici gi'fgis nobis ab seterno Pastore crediti periculis, quantum nobis ex alto conceditur, occurrere cupientes . motii proprio , ac ex certa scientia et matura deliberalione nostris. deque apostoliccç potestatis plenitudine . librum praedictum ubicumque , et quocumque alio idioinale , seu quâvis editioue . ant versione . hue usque irapressum , aut in posterum imprimendum , qnippe ex cujus leclione et usu fidèles sensim in errores ab Ecclesia catholica jara damnâtes induci possent : ac iusuper tanquam continentem propositiones , sive in obvie earura verborum sensu , sive attenta sententiarum connexione , tenierarias . scandalosas , malè sonantes, piarum aurium ofïensivas, in praxi perniciosas , ac etiam erroneas , respective , teuore praesentium daranamus et reprobamus ; ipsiusque libri impressioneni , descriptionem , lectionem , retentionem et usum . omnibus et singuiis Christi tidelibus . etiaai specificà et individuâ mentione et expressione dignis , sub pœna excommunicationis per contra facientes ipso facto absque alia declaratione incurrenda, interdicimus et prohihemus. Volentes , et apostolicâ auctoritate mandantes . ut quicumque supradictum librum pênes se habuerint , illum statim atquc présentes litterœ eis innotuerint , locorum ordinariis . vel haereticee pravitatis inquisitoribus tradere ac consignare omnino teneantur. In contrarium facientibus non obstantibus quibuscumquc. Ca^torùm propositiones in dicto libro <'ontentœ quas apostolici censura judicii sicut pra^mittitur coniîgendas duxiraus, ex gallico idiomate in latinum versée, sunt tenons qui sequitur, videlicet :
+IV. In statu sanctæ indifferentiæ anima non habet ampliùs desideria voluntaria et deliberata propter suum interesse, exceptis iis occasionibus, in quibus toti suæ gratiæ fideliter non cooperatur.
 
-I. Datur habitualis status amoris Dei, qui est cbaritas puva, et sine ulla admixtione m.otivi proprii interesse... Neque timor prenarum neque desiderium remuneratiouum babent arapliùs in eo parteni. Non amalur ampli iis Deus propter mcritnm , neque propter perfcctionem, neque propter t'elicitatem in eo amando inveniendam.
+V. In eodem statu sanctæ indifferentiæ nihil nobis, omnia Deo volumus. Nihil volumus ut simus perfecti et beati propter interesse proprium , sed omnem perfectionem ac beatitudinem volumus in quantum Deo placet efficere , ut velimus res istas impressione suæ gratiæ.
 
-II. In statu vit» contemplative, sive unitiva^ . amitlitur omne motivum interessatum timoi'is et spei.
+VI. In hoc sanctæ indifferentiæ statu nolumus ampliùs salutem , ut salutem propriam , ut liberationem æternam , ut mercedem nostrorum meritorum, ut nostrum interesse omnium maximum; sed eam volumus voluntate plenâ , ut gloriam et beneplacitum Dei , ut rem quam ipse vult, et quam nos vult velle propter ipsum.
 
-III. Id quod est essentiale in directione animœ . est non aliud facere quàm sequi pedeteutim gratiam cum infinita patientia,praecautione
+VII. Derelictio non est nisi abnegatio , seu sui ipsius renuntiatio , quam Jesus Christus a nobis in Evangelio requirit postquam externa omnia reliquerimus. Ista nostri ipsorum abnegatio , non est , nisi quoad interesse proprium... Extremæ probationes in quibus hæc abnegatio , seu sui ipsius derelictio exerceri debet , sunt tentationes , quibus Deus æmulator vult purgare amorem , nullum ei ostendendo perfugium , neque ullam spem quoad suum interesse proprium , etiam æternum.
 
-DES MA\'L]JL\S D[:S SAJM's.
+VIII. Omnia sacrificia , quæ fieri solent ab animabus quàm maximè disinteressatis , circa earum æternam beatitudinem , sunt conditionalia... Sed hoc sacrificium non potest esse absolutum in statu ordinario. In uno extremarum probationum casu hoc sacrificium fit aliquo modo absolutum.
 
-et subtilitate. Oportet se intra hos limites continere. ut sinatur Deus agere; et nunquam ad puriim amorem diioerc, nisi quando Ueus per uiictioneni interiorem incipit a[)iM"ire cor hiiiiverbo . quod adeo durum est ani inabus adhur sibimet aftixis . et adeo potest illas scandalizare aut in perturbationcni conjicere.
+IX. In extremis probationibus potest animæ invincibiliter persuasum esse persuasione reflexâ , et quæ non est intimus conscientiæ fundus se justè reprobatam esse a Deo.
 
-IV. In statu saucto' indiirereuti« anima non habet ampliùs desideria voluntaria et deliberata propter suum intéresse, exceptis iis occasionibus, iu quibns toti sua* tjratia^ fideliter non cooperatur.
+X. Tunc anima divisa a semetipsa expirat cum Christo in cruce , dicens : *Deus, Deus meus, ut quid dereliquisti me?* In hac involuntaria impressione desperationis conficit sacrificium absolutum sui interesse proprii quoad æternitatem.
 
-V. Iti eodem statu sancta^ indilïerenti.T niliil nobis, omuia Dec volumus. Nibil \olumus ul simus perfecti et beati propter interesse piopriuni , sed omnem perl'ectioneni ac beatitudinem volumus in quantum Dec placet effîcere . ut velimus res istas impressione suœ gratiœ.
+XI. In hoc statu anima amittit omnem spem sui proprii interesse , sed nunquam amittit in parte superiori , id est in suis actibus directis et intimis , spem perfectam , quæ est desiderium disinteressatum promissionum.
 
-VI. In hoc sancta- indillerentia' statu noJumus ampliùs salutem , ut salutem propriam . ut liberationem œteruam , ut mercedcm nos- Irorum meritorum, ul nostrum interesse omnium maxinmm; sed eam volumus voluntale plenà . ut gloriam et beneplacitum Dei , ut rem quam ipse vult.et quam nos vult vcUe propter ipsum.
+XII. Director tunc potest huic animæ permittere , ut simpliciter acquiescat jacturæ sui proprii interesse justæ condemnationi , quam sibi a Deo indictam credit.
 
-VII. Derelictio non est nisi abnegalio . son sui ipsius renunfiatio . quam Jésus rjiristus a nobis in Evaugelio requirit postquam externa omnia reliquerimus. Ista nostri ipsorum abncgatio , non est , nisi quoad interesse proprinni . . . Extrema' probationes in (piibus ba^: abnegatio. seu sui ipsius derelictio exerceri del»el . sunt tentationes , quibus Deus a'umlator vult purgare amorem , nullniu ci ostendendo pcrfugiuni , neque ullam spem quoad suum interesse pro[)rium . etiam aîteiuuiii.
+XIII. Inferior Christi pars in cruce non communicavit superiori suas involuntarias perturbationes.
 
-NUI. Omnia sacrilicia , quii' licri soient aJ» animabus quàm maxime disintcressatis , circa earum ccternam beatitudinem . sunt conditionalia... Sed hoc sacriticium non potes! esse absolutuni in statu ordinai'io. In un(j ••xtremarum prubationum casu lioc sacriticium lit aliquo modo absolutum.
+XIV. In extremis probationibus pro purificatione amoris , fit quædam separatio partis superioris animæ ab inferiori..... In ista separatione actus partis inferioris manant ex omnino cæca et involuntaria perturbatione ; nam totum quod est voluntarium et intellectuale , est partis superioris.
 
-IX. lu extremis probatinuil>us p(tfesl anima' inviuribilitcr persuasum esse persuasione rep. V\
+XV. Meditatio constat discursivis actibus, qui a se invicem facilè distinguuntur..... Ista compositio actuum discursivorum et reflexorum est propria exercitio amoris interessati.
 
-— ' lhi,l.[^1]
+XVI. Datur status contemplationis adeo sublimis , adeoque perfectæ , ut fiat habitualis , ita ut quoties anima actu orat, sua oratio sit contemplativa , non discursiva. Tunc non ampliùs indiget redire ad meditationem , ejusque actus methodicos.
 
-— ■• Ihiil.
+XVII. Animæ contemplativæ privantur intuitu distincto, sensibili et reflexo Jesu Christi duobus temporibus diversis..... Primò in fervore nascente earum contemplationis..... Secundò, anima amittit intuitum Jesu Christi in extremis probationibus.
 
-1-2 l'I ai. — '■' Ihi'l. y
+XVIII. In statu passivo... exercentur omnes virtutes distinctæ , non cogitando quòd sint virtutes. In quolibet momento aliud non cogitatur, quàm facere id quod Deus vult , et amor zelotypus simul efficit , ne quis ampliùs sibi virtutem velit, nec unquam sit adeo virtute præditus, quàm cùm virtuti ampliùs affixus non est.
 
-BREF DE CONDAMNATION
+XIX. Potest dici in hoc sensu, quòd anima passiva et desinteressata nec ipsum amorem vult ampliùs, quatenus est sua perfectio et sua felicitas , sed solùm quatenus est id quod Deus a nobis vult.
 
-La XVll' exclut de cerrains états de la vie intérieure la vue distincte et réfléchie de Jésus-Christ. {Déclaration.)
+XX. In confitendo debent animæ transformatæ sua peccata detestari et condemnare se , et desiderare remissionem suorum peecatorum, non ut propriam purificationem et liberationem, sed ut rem quam Deus vult, et vult nos velle propter suam gloriam.
 
-' Explic. des Maximes, etr. ji. 87. — - Ibid. p. 00. — ^ IhkI. p. 9U cl 91. — * Ibid. « Ibid. p. 121 et 123. — ^ Ibid. p. I6i cl 163. — » Ibid. d 176—5 Ibid. p. 194 et 195 flexîi , et quae non est intimus conscientiae fundus se juste reprobatam esse a Deo.
+XXI. Sancti mystici excluserunt a statu animarum transformatarum exercitationes virtutum.
 
-X. Tune anima divisa a semetipsa expirât cum Ghristo in cru ce , dicens : Deus, Deus meus, ut qidd dereliquisti me? In bac involuntaria impressione desperationis confîcit sacrilîcium absolutuin sui interesse proprii quoad œternitatern.
+XXII. Quamvis hæc doctrina (*de puro amore*) esset pura , et simplex perfectio evangelica in universa traditione designata , antiqui pastores non proponebant passim multitudini justorum nisi exercitia amoris interessati eorum gratiæ proportionata.
 
-XI. In hoc statu anima amittil omnem speiii sui proprii interesse , sed nunquam amittit in parte superiori . id est in suis actibus directis et intimis , spem perfectam . quœ est desiderium disintercssatum promissionum.
+XXIII. Purus amor ipse solus constituit totam vitam interiorem , et tunc evadit unicum principium , et unicum motivum omnium actuum , qui deliberati et meritorii sunt.
 
-XII. Director tune potcst huic anima: permittere , ut simpliciter acquiesçât jacturœ sui proprii interesse jusUc condemnationi , quam sibi a Deo indictam crédit.
-
-XIII. InferiorChristi pars in cruce non com- Muinicavit superiori suas involuntarias perturl)Htiones.
-
-XIV. In extremis probationibus pro purificatione amoris , fit qusdani separatio partis superioris animœ ab inferiori In ista separatione actus partis inferioris manant ex omnino Cceea et involuntaria perturbatione ; natn totum quod est voluntariuni et intellectuale , est partis superioris.
-
-XVI. Dntur status conlemplationis adeo sublimis , adeoque pprfcclœ , ut fiât habitualis , ita ut quoties anima actu orat, sua oratio sit contemplativa , non discursiva. Tune non ampliùs indiget redire ad meditationem , ejusque actus methodicos.
-
-XVII. Animœ contemplative privantur intuitu dislincto, sensibili et reflexo Jesu Christi duobus temporibus diversis Primo in fervore nascente earum conlemplationis Secundo, anima amittit intuitum Jesu Christi in extremis probationibus.
-
-— * Ibid. p. 91. — ^ Ibid. p. 122 94 et 195.
-
-DES .V\\fVL\'> DES S [[\rs.
-
-i(V.1
-
-XVITI. In statu passive... exercentur omnos virtutes distiiictce , non cogitando qiiod *;iiit virtutes. In quolibet momento aliud non co^^itatur, quàm tacere id quod Deus vult . et anior zelotypus simul efticit , ne quis auipliùs sihi virtutem velit, nec unquani sit adeo virtuUpraeditus, quàm cùni virtuti anipliùs afli.xus non est.
-
-XIX. Potest dici in hoc sensu, quôd anima passiva etdesinteressata nec ipsum amorem vull ampliùs, quatenus est sua perfectio et sua félicitas , sed solùni quatenus est id quod Deus a nobis \uit.
-
-XX. In i;onfitendo debent aninirc Iransloimalaî sua peccata detestari et condeinnare se . et desiderare remissionem suorum peecatoruni, non ut propriam purilicationern et liberationem, sed ut reni quam Deus vull, et vult nos velle proptcr suam gloriam.
-
-XXII. Quamvis haec doctrina [depuro amore) esset pura , et simplex perfectio evangelica in universa tradilione designata , antiqui pastores non proponebanl passiin muUitudini justoruni nisi exercitia ainoris interessali euruni gi-atite proportionata.
-
-XXIII. Purus amor ipso solus constituif totani vitam interioreni , et tune evadit unicuni principiuni , et unicum motivum onmiuin actuum . qui délibérât! et ineritnrii sunt.
-
-Non iutendinius tanien [)er expressam pmpositionuni hujusinudi repri)batioi)eni, alia in codem libro contenta ullafenus ap|)robare. VA autem eadem pryesentes iittera; omnibus faciliiis ainotescant, nec quisquani illarum ignorantiam valeat allegare . volunius pariter, et auctoritate pra^fatà decernimus, ut illa^ ad valvas basilica' Principis Apostolorum , ac cancellarid-
-
-Ibid. p. 22»; . — 5 Ihid. p. 2 il.
-
-IhkI.
-
-\yi. — '•> Ibid. p. 20?, ilO
-
-BREF DE CONDAMNATrON DE>^ MAX/MFS DES SAINTS.
-
-Signé J. F. Caud. Albano.
-
-apostolicœ , nec non Ciirigc trcncralis in Monte Citatorio . et in acie Canipi Floree de urbe j)er aliquein ex cursoribus nos tris , ut morisest, publicentuf, illarunique exempla ibidem affixa relinquantur : ita ut sic publicatcC, omnes et sin^ulos quos ooncernunt , [)erinde afticiant, ac si unicuiqiio illoruni personalitcr notifîcatai et intimat;e fuissent : utque ipsarum prœsentium litteiaruin transsuinptis , sou exemplis etiam impressis , manu alicujus notarii public! subscriptis, et sigillo person;ip in ecclesiastica diguitale constituts' munitis , eadem prorsus lides tam in judicio quàm extra illud ubique locorum habeatur. quœ ipsis praesentibus haberetur, si forent exhibitœ vel ostensae. Datum Rom.T apud Sanctam Mariam Majorem . sub annule Piscatoris, die 12'' martii mdcxcix, ponfilicafùs nostri anno octavo.
+Non intendimus tamen per expressam propositionum hujusmodi reprobationem, alia in eodem libro contenta ullatenus approbare. Ut autem eadem præsentes litteræ omnibus faciliùs innotescant, nec quisquam illarum ignorantiam valeat allegare , volumus pariter, et auctoritate præfatâ decernimus, ut illæ ad valvas basilicæ Principis Apostolorum , ac cancellariæ apostolicæ , nec non Curiæ generalis in Monte Citatorio , et in acie Campi Floræ de urbe per aliquem ex cursoribus nostris , ut moris est, publicentur, illarumque exempla ibidem affixa relinquantur : ita ut sic publicatæ, omnes et singulos quos concernunt , perinde afficiant, ac si unicuique illorum personaliter notificatæ et intimatæ fuissent : utque ipsarum præsentium litterarum transsumptis , seu exemplis etiam impressis , manu alicujus notarii publici subscriptis, et sigillo personæ in ecclesiastica dignitate constitutæ munitis , eadem prorsus fides tam in judicio quàm extra illud ubique locorum habeatur, quæ ipsis præsentibus haberetur, si forent exhibitæ vel ostensæ. Datum Romæ apud Sanctam Mariam Majorem , sub annulo Piscatoris, die 12e martii mdcxcix, pontificatûs nostri anno octavo.
 
 J. F. Card. Albanus.
 
-El plus bas :
+Anno a Nativitate D. N. J. C. 1699, indictione septimâ , die verò 13 mensis martii , pontificatûs autem sanctissimi in Christo Patris , et D. N. D. Innocentii, divinâ Providentiâ papæ XII , anno ejus octavo, supradictum Breve affixum et publicatum fuit ad valvas basilicæ Principis Apostolorum , magnæ curiæ Innocentianæ, in acie Campi Floræ , ac aliis locis solitis et consuetis Urbis , per me Franciscum Perinum , ejusdem sanctissimi D. N. Papæ cursorem.
 
-Anno a Natixitate D. N. J. C. 1699, indictione septimà , die vero 1 3 mensis martii , pontificalùs aulem sanctissinii in Cbristo Patris , et D. N. D. Innocentii, divinà Providentià papa? XII , anno ojns octavo. supradictum Brève aftixum et publicatum fuit ad valvas basilics Principis Apostolorum , magiiae curiae Inuoceiitiauae, in acie Campi Flora? , ac aliis locis solitis et consuetis Urbis , per me Francisoum Perinum , ejusdem sanctissimi E). N. Papae cursorem.
-
-Sebastianus Vasellus, Mag. Gurs.
-
-[^1]: 1 oO. — ' /'»'/. p.
+Sebastianus Vasellus, Mag. Curs.
