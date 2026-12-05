@@ -18,20 +18,26 @@
   },
   "composed": "1703–1714",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "fenelon/dissertationes-jansenisme",
   "editions": {
     "la": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "la",
       "url": "https://archive.org/details/oeuvrescomplte05fnuoft",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 5, p. 188–221; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 5, p. 188–221; archive.org OCR (ABBYY). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Latin text. Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors left uncorrected (the spelling vote is French only); period spelling kept. Residual OCR errors remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -41,25 +47,29 @@
     {
       "id": "01-dissertationes-quatuor",
       "title": {
-        "la": "Dissertationes quatuor ad Jansenismi controversiam spectantes"
+        "la": "Dissertationes quatuor ad Jansenismi controversiam spectantes",
+        "pt-BR": "Quatro dissertações sobre a controvérsia jansenista"
       },
       "children": [
         {
           "id": "01-dissertationes-quatuor-01",
           "title": {
-            "la": "Dissertationes quatuor ad Jansenismi controversiam spectantes, pars 1"
+            "la": "Dissertationes quatuor ad Jansenismi controversiam spectantes, pars 1",
+            "pt-BR": "Quatro dissertações sobre a controvérsia jansenista, parte 1"
           }
         },
         {
           "id": "01-dissertationes-quatuor-02",
           "title": {
-            "la": "Dissertationes quatuor ad Jansenismi controversiam spectantes, pars 2"
+            "la": "Dissertationes quatuor ad Jansenismi controversiam spectantes, pars 2",
+            "pt-BR": "Quatro dissertações sobre a controvérsia jansenista, parte 2"
           }
         },
         {
           "id": "01-dissertationes-quatuor-03",
           "title": {
-            "la": "Dissertationes quatuor ad Jansenismi controversiam spectantes, pars 3"
+            "la": "Dissertationes quatuor ad Jansenismi controversiam spectantes, pars 3",
+            "pt-BR": "Quatro dissertações sobre a controvérsia jansenista, parte 3"
           }
         }
       ]
