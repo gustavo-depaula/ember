@@ -1,517 +1,513 @@
 # Office de Jésus (latin), partie 1
 
-EN L’HONNEUR DE L’ÉTAT ET DES GRANDEURS SUPRÊMES DE JÉSUS, Suivi de quelques autres Offices par le cardinal de BéruUe, et approuvé de Sa Sainteté.
+EN L’HONNEUR DE L’ÉTAT ET DES GRANDEURS SUPRÊMES DE JÉSUS,
 
-OFFICIUM SOLEMNITATIS DOMINI JESUS.
+*Suivi de quelques autres Offices par le cardinal de Bérulle, et approuvé de Sa Sainteté.*
 
-AD ESPERA.
+OFFICIUM SOLEMNITATIS DOMNI JESUS.
 
-Ant. 0 admirabile, cum reliq. de Laudib. Psal. Dixit Dominus, cum reliquis de Dominica: et loco ult. Psal. Laudate Dominum oinnes gentes.
+AD VESPERAS.
 
-Capitulum. (/ Joan. i.)
+*Ant.* O admirabile, *cum reliq. de Laudib. Psal.* Dixit Dominus, *cum reliquis de Dominica; et loco ult. Psal.* Laudate Dominum omnes gentes.
 
-Quod fuit ab initio, quod audivimus, quod vidimus oculis nostris, quod persfieximus et manus nostr contrectaverunt de Verbo vitœ : et vita manifesta est, et vidimus, et testamur, et annuntiaraus vobis vilam eeternam, quee erat apud Patrem, et apparuit nobis.
+*Capitulum.* (*I Joan.* I.)
 
-Res. Deo gratias.
+Quod fuit ab initio, quod audivimus, quod vidimus oculis nostris, quod perspeximus et manus nostræ contrectaverunt de Verbo vitæ : et vita manifestata est, et vidimus, et testamur, et annuntiamus vobis vitam æternam, quæ erat apud Patrem, et apparuit nobis.
 
-Uymmis.
+*Resp.* Deo gratias.
 
-Jesu nostraredemptio, etc.
+*Hymnus.*
 
-Hic desunt anliphotia ad Magnificat et oratio.
+Jesu nostra redemptio, *etc.*
 
-AD MATUTINA.
+*Hic desunt antiphona ad Magnificat et oratio.*
 
-Desunt quoque invitatorium et hymnus.
+AD MATUTINAS.
 
-ly PRIUU NOCTURWa
+*Desunt quoque invitatorium et hymnus.*
 
-Antiph. Dominus dixit ad rae : Filiusmeus es lu; ego hodie genui te. [Psal. ii.)
+IN PRIMO NOCTURNO.
 
-Psal. Quare fremuerunt gentes , etc. Psal. 11, usque ad finem.
+*Antiph.* Dominus dixit ad me : Filius meus es tu; ego hodie genui te. (*Psal.* II.)
 
-Antiph. Ego in Pâtre et Pater in me ; qui vide me, videt et Patrem. {Joan. xiv.)
+*Psal.* Quare fremuerunt gentes , etc. *Psal.* II, *usque ad finem.*
 
-Psal. Domine in virtute tua Icetabilur rex, etc. Psal. xx, usque ad finem,
+*Antiph.* Ego in Patre et Pater in me ; qui videt me, videt et Patrem. (*Joan.* XIV.)
 
-Antiph. Quod édit mihi Pater, majus omnibus est; et omnia quœcunque^habet
+*Psal.* Domine in virtute tua lætabitur rex, etc. *Psal.* XX, *usque ad finem.*
 
-Pater, mea sunt : ego et Pater unum sumus- [Joan. VI.)
+*Antiph.* Quod dedit mihi Pater, majus omnibus est; et omnia quæcunque habet Pater, mea sunt : ego et Pater unum sumus. (*Joan.* VI.)
 
-Psal. Eructavit cor meum verbum bonum, etc. Psal. xliv, usque ad finetn.
+*Psal.* Eructavit cor meum verbum bonum, etc. *Psal.* XLIV, *usque ad finem.*
 
-y. Verbum caro factum est.
+℣. Verbum caro factum est.
 
-^. Et habitavit in nobis.
+℟. Et habitavit in nobis.
 
 Pater noster.
 
-Absolutio. Exaudi, Domine.
+*Absolutio.* Exaudi, Domine.
 
-\ers. Jubé, donne.
+*Vers.* Jube, domne.
 
-Benedictio. Benedictione perpétua.
+*Benedictio.* Benedictione perpetua.
 
-Lectio I. De Parabole Salomonis. [Cap. viii.)
+*Lectio* I.
 
-E^go sapientia habito in consilio, et erudilis iterum eogitationibus. Timor Domini oditmalum : arrogantiam, et superbiam, et viam pravam, et os bilingue detestor. Meum est consilium, et aequitas, mea est prudentia, mea est fortitudo.Pere reges régnant, et legum conditores justa decernunt : Per me principes imperant, et potentes decernunt justitiam. Ego diligentes me diligo : et qui mane vigilant ad me, invenit me. Mecum sunt divitiœ, et gloria, opes super, et justitia. Melior est enim fructus meus auro, et lapide pretio, et genimina mea argent electa. In viis justitiœ ambulo, in medio semitarum judicii, ut ditem diligentes me, et thesauros eorum repleam. Autem. Domine, miserere Hobis.
+De Parabolis Salomonis. (*Cap.* VIII.)
 
-Res. Benedictus Deus et Pater Domini no- noD
+Ego sapientia habito in consilio, et eruditis intersum cogitationibus. Timor Domini odit malum : arrogantiam, et superbiam, et viam pravam, et os bilingue detestor. Meum est consilium, et æquitas, mea est prudentia, mea est fortitudo. Per me reges regnant, et legum conditores justa decernunt : Per me principes imperant, et potentes decernunt justitiam. Ego diligentes me diligo : et qui mane vigilant ad me, invenient me. Mecum sunt divitiæ, et gloria, opes superbæ, et justitia. Melior est enim fructus meus auro, et lapide pretioso, et genimina mea argento electo. In viis justitiæ ambulo, in medio semitarum judicii, ut ditem diligentes me, et thesauros eorum repleam. Tu autem, Domine, miserere nobis.
 
-APPENDICE.
+*Resp.* Benedictus Deus et Pater Domini nostri Jesu Christi; qui benedixit nos in omni benedictione spirituali in cœlestibus in Christo; * Sicut elegit nos in ipso ante mundi constitutionem. ℣. Ut essemus sancti et immaculati in conspectu ejus in charitate. * Sicut.
 
-5lri Jesu Christ; qui benedixit nos in omni bc(teili(’lioiit> spiriluali in (uulustibus iii(;iirislo; *Sicut’gil nos in i|)>oanlu inundi conslilulionem. f. Ut essenius sancti et ininiacul.iii in con-spcclu ojusin charilaio.* Sicut. Bene. Unigcnilus.
+*Bened.* Unigenitus.
 
 Lectio II.
 
-Domino possit mo in initio viarum suarum», anUMpiani (juidcjuain doceret a prinripio. Abiolcrnu ordinalasuin, et 01 antninis antequam Iena lierel. Nondum erant abjssi, cl ego jani «oncepta crani : necduiu fontes aquaruni orii|iL’jan , necdiim montes gravi mule cunstiieianl ; anlo colles ego parturiebar, adhuc terram non fecerat, et iluiuina, et ordines orbis terra). (Juando [irœparabatcœlos, adcram : quand certa lege, et gyro vallat abyssos, ({uando œthera lirmabat sursum et Jibrabat fontes aquarum : quando circumdabat mari terminum suum, et legera poncbat acjius, ne transirent fines suos : quando a|)pendebat fundamenta terrœ. Cum eo eram cuncta componens , et delectabar per singulos dies, ludens coram eo omni tempore; ludens in orbe terrarum, et deliciœ meœ, esse cum tiliis hominura.Nunc ergo liii audite me : Beati, qui custodiunt vias meas. Audite discipliuam, et estote sapientes, et nolite abjicere eam. Tu autem Domine.
+Dominus possedit me in initio viarum suarum, antequam quidquam faceret a principio. Ab æterno ordinata sum, et ex antiquis antequam terra fieret. Nondum erant abyssi, et ego jam concepta eram : necdum fontes aquarum eruperant, necdum montes gravi mole constiterant; ante colles ego parturiebar, adhuc terram non fecerat, et flumina, et cardines orbis terræ. Quando præparabat cœlos, aderam : quando certa lege, et gyro vallabat abyssos, quando æthera firmabat sursum et librabat fontes aquarum : quando circumdabat mari terminum suum, et legem ponebat aquis, ne transirent fines suos : quando appendebat fundamenta terræ. Cum eo eram cuncta componens, et delectabar per singulos dies, ludens coram eo omni tempore; ludens in orbe terrarum, et deliciæ meæ, esse cum filiis hominum. Nunc ergo filii audite me : Beati, qui custodiunt vias meas. Audite disciplinam, et estote sapientes, et nolite abjicere eam. Tu autem Domine.
 
-Res. In hoc apparuit charitas Dei in nobis; quoniam Filiumsuum unigenitum misit Deus in mundum, ut vivans pereum. *Ipso priordilexit nos, et misit Filium suum propitiationem pro peccatis nostris. f. Ut societas notrasit cum Pâtre, et Filio et Jesu Christ. * Ipse prior.
+*Resp.* In hoc apparuit charitas Dei in nobis; quoniam Filium suum unigenitum misit Deus in mundum, ut vivamus per eum. * Ipse prior dilexit nos, et misit Filium suum propitiationem pro peccatis nostris. ℣. Ut societas notra sit cum Patre, et Filio et Jesu Christo. * Ipse prior.
 
-Èenedict. Spiritus.
+*Benedict.* Spiritus.
 
-Lectio m. {Prov. ix.)
+*Lectio* III. (*Prov.* IX.)
 
-Beatus homo qui audit me, et qui vigilat ad fores meas quotidie, et observât ad postes oslii mei. Qui me invenerit, inveniet vilam et hauriel salue a Domino : qui autem in me peccaverit, lacdet animam suam. Omnes qui me oderunt, diligunt mortem. Sapientia œdificavit sibi domum , cecidit columna septem. Immolant victimes suas, raiscuil vinum, et proposuii mensam suam. Misit ancilla suas ut vocarent ad arcem, et ad mœnia civitatis. Si quis est parvis, tenial ad me. Kt insipienlibus locuta est. Venite, comedite panem meum, et bibit vinum quod miscui vobis. Tu autem.
+Beatus homo qui audit me, et qui vigilat ad fores meas quotidie, et observat ad postes ostii mei. Qui me invenerit, inveniet vitam et hauriet salutem a Domino : qui autem in me peccaverit, lædet animam suam. Omnes qui me oderunt, diligunt mortem. Sapientia ædificavit sibi domum , excidit columnas septem. Immolavit victimas suas, miscuit vinum, et proposuit mensam suam. Misit ancillas suas ut vocarent ad arcem, et ad mœnia civitatis. Si quis est parvulus, veniat ad me. Et insipientibus locuta est. Venite, comedite panem meum, et bibite vinum quod miscui vobis. Tu autem.
 
-Res. Vilam œlernam édit nobis Deus, cl hœc vila in Filio ejus est. *Qui habet Filium, habet vitam : qui non habet Filium, vitam non habet. t- Cum Chri^ius apparuerit vita vestra ; lune et vos a|)parcbilis cum ifiso in gloria.*Qui habet. Gloria Patri.*(}ui habet.
+*Resp.* Vitam æternam dedit nobis Deus, et hæc vita in Filio ejus est. * Qui habet Filium, habet vitam : qui non habet Filium, vitam non habet. ℣. Cum Christus apparuerit vita vestra ; tunc et vos apparebitis cum ipso in gloria. * Qui habet. Gloria Patri. * Qui habet.
 
-I> SECONDO NOCTtRNO
+IN SECUNDO NOCTURNO
 
-Antiph. Eîivi a Paire ; et veni in mundum: iterum relique mundum, et vado ad Patrem. {Joan. xvi.)
+*Antiph.* Exivi a Patre ; et veni in mundum: iterum relinquo mundum, et vado ad Patrem. (*Joan.* XVI.)
 
-Psal. Deus eorum Dorainus locutus est, etc. Psa!. xLix, ^isquc ad ^ncn.
+*Psal.* Deus deorum Dominus locutus est, etc. *Psal.* XLIX, *usque ad finem.*
 
-Antiph. Ego veni ut vilam habent; ei abundantius habeant. {Joan. \u.)
+*Antiph.* Ego veni ut vitam habeant; et abundantius habeant. (*Joan.* XII.)
 
-Psal. Dus, judiciuni tuum régi da, etc. Ps. Lxxi, us(/ue ad finem.
+*Psal.* Deus, judicium tuum regi da, etc. *Ps.* LXXI, *usque ad finem.*
 
-Antiph. Kgo si exalialus foro a terra, omnia Iraliaiu od me ipsuin.(7oan. xii.j
+*Antiph.* Ego si exaltatus fuero a terra, omnia traham ad me ipsum. (*Joan.* XII.)
 
-Psal. Bcnedixisti, Domine, terrain tuam, etc. Ps. KX.XX1V, usque ad finem.
+*Psal.* Benedixisti, Domine, terram tuam, etc. *Ps.* LXXXIV, *usque ad finem.*
 
-t. Ipse est jjax no>tra.
+℣. Ipse est pax nostra.
 
-k. Interhcicns inimicitias in semelipso.
+℟. Interficiens inimicitias in semetipso.
 
 Pater noster.
 
-Absotutio. Ipsius pietas.
+*Absolutio.* Ipsius pietas.
 
-Vers. Jubé.
+*Vers.* Jube.
 
-Benedictio. Deus Pater. Lectio IV. Ex libre S. Cyrille episcopi. {Conc. Eph. i, c. 5.)
+*Benedictio.* Deus Pater.
 
-Verbum humani generisamore incitalum, cum sua[»tc natura exinanitionis capax non esset , servin forma suce()la semetipsum exinanivit, dejecit(|ue. Qui carnis commerce ignorabat , lui causa carne induit. Verbum enim carofactum est. Qui obnaluram corporis experlem sub tactumnonveniebat, })alpabilis elîîcitur. Qui principiura nesciebat, secundum corjjus inilium sort;- tur Qui absolule perfectus erat, incréments suit. Qui converti non potest, ad meiiora progressus facit. Qui dives est, in diversorio igitur. Qui cœlum nubibus tegil, facies invoivitur. Qui rex erat, in nrflBsepio deponitur, quem pro nostra sainte iminaculato puerperio Maria virgo mater effudit. Maria inquam, genilrix vila.’, maler pulchritudinis, magniûcentiœlucisque parens. Veritas cognita est, gratia venit : iia apparuit Dei Verbum, Usque Filius propter nos incarnalus est, quo nimirum moniales a morte ad vitam œiernam denuo revocaret. Tu autem. Domine.
+*Lectio* IV.
 
-Res. Cura in forma Dei esset; non rapinara arbitratus est esse se œ.jualem Deo*: sed ; * Exinanivit semetipsum lormam servi accipiens. ^.In similitudinem hominum factus, habitu inventus ut homo*. Exinanivit. Benedictio. Christus.
+Ex libro S. Cyrilli episcopi. (*Conc. Eph.* I, c. 5.)
 
-Lectio y. Sermo Procli episcopi. {Conc. Eph. vi, c. 7.)
+Verbum humani generis amore incitatum, cum suapte natura exinanitionis capax non esset, servili forma suscepta semetipsum exinanivit, dejecitque. Qui carnis commercia ignorabat, tui causa carne induitur. Verbum enim caro factum est. Qui ob naturam corporis expertem sub tactum non veniebat, palpabilis efficitur. Qui principium nesciebat, secundum corpus initium sortitur Qui absolute perfectus erat, incrementa sumit. Qui converti non potest, ad meliora progressus facit. Qui dives est, in diversorio gignitur. Qui cœlum nubibus tegit, fasciis involvitur. Qui rex erat, in præsepio deponitur, quem pro nostra salute immaculato puerperio Maria virgo mater effudit, Maria inquam, genitrix vitæ, mater pulchritudinis, magnificentiæ lucisque parens. Veritas cognita est, gratia venit : ita apparuit Dei Verbum, Deusque Filius propter nos incarnatus est, quo nimirum mortales a morte ad vitam æternam denuo revocaret. Tu autem, Domine.
 
-Venit quidem ad salvandum, sed et pati quo(juo iliuin OjOrtuit. At quomodo utraque hœe fieri poterunt ? Homo purs salvarô non poteral : Deus solus [lait nequibat. Quid igitur? Ipse Emmanuel Deus, factus est homo, et id quidem, quod erat, savait: quod vero facta est, passiones subit. Inde ciini Ecclesia Synagogam cerneret spinis illum coronantem, lugens tantum facinus aiebal : Fili Sion, exile et videte corona qua caron.vit eum mater sua. Ipse etenim s[iineara corona porlavit, et spinarum causam vert t. Idem erat in sinu Patris, et in utero Virginis. Idem detinebatur inter matris bacha, et fercbalur super votorum pennas. Idem ab angelis adorabalur, et cum })ublicanis mensae accurabebat. Tu autem.
+*Resp.* Cum in forma Dei esset; non rapinam arbitratus est esse se æqualem Deo : sed ; * Exinanivit semetipsum formam servi accipiens. ℣. In similitudinem hominum factus, et habitu inventus ut homo *. Exinanivit.
 
-il, Ipse est imago Dei invisibles, primogenitus omnis crcalurœ : quoniam in ipso coiuiila sunt univérsa in ca-Iis, et in terra ; visibili, etinvisihilia, *Omnia [)er ipsum et in ipso creata sunt : et ipse est ante omnes, et omnia in ipso constant, f. In eo sunt omnes thesauri sapientiae; et scienliœ Dei ai)ÇConditi * Omnia.
+*Benedictio.* Christus.
 
-Jienedict. Ignem.
+*Lectio* V.
+
+Sermo Procli episcopi. (*Conc. Eph.* VI, c. 7.)
+
+Venit quidem ad salvandum, sed et pati quoque illum oportuit. At quomodo utraque hæc fieri potuerunt ? Homo purus salvare non poterat : Deus solus pati nequibat. Quid igitur? Ipse Emmanuel Deus, factus est homo, et id quidem, quod erat, salvavit: quod vero factum est, passiones subiit. Unde cum Ecclesia Synagogam cerneret spinis illum coronantem, lugens tantum facinus aiebat : Filiæ Sion, exite et videte coronam qua coronavit eum mater sua. Ipse etenim spineam coronam portavit, et spinarum causam evertit. Idem erat in sinu Patris, et in utero Virginis. Idem detinebatur inter matris brachia, et ferebatur super ventorum pennas. Idem ab angelis adorabatur, et cum publicanis mensæ accumbebat. Tu autem.
+
+℟. Ipse est imago Dei invisibilis, primogenitus omnis creaturæ : quoniam in ipso condita sunt universa in cœlis, et in terra ; visibilia, et invisibilia, * Omnia per ipsum et in ipso creata sunt : et ipse est ante omnes, et omnia in ipso constant. ℣. In eo sunt omnes thesauri sapientiæ; et scientiæ Dei absconditi * Omnia.
+
+*Benedict.* Ignem.
 
 Lectio VI.
 
-Vix Cherubin aspiceie audebant, et Pilatus inlerrogabat : servus colapliis ceedebat, et ipsa creatiira horrebat : crucifigebatiir, et thronus gloriœ non desire)tur : in sepulcro concludebalnr , cl cœlum uti pelle cxtendebat : inter mortuos repulabalnr, et infernum despoliabat : hic ut deceptor ca- Junii afficiebalur, ibi ut sanctus glorificabatur. O myslerii magnitudincra 1 miracula video, et divinitalem piœdico, Cerno passiones, et humanitalem non nego. Natura) portas reseravil Manuel, ut homo : sed virginilatis clauslra non violavil neque [lerrupit, ut Deus. lia enim ex utero est cgressus, sicut per aurem ingressus: ita natus, sicutconceptus;(]ui impalibiliter fuerat lapsus, inefl’aliter est ola[)sus. Tu autem.
+Vix Cherubim aspicere audebant, et Pilatus interrogabat : servus colaphis cædebat, et ipsa creatura horrebat : crucifigebatur, et thronus gloriæ non deserebatur : in sepulcro concludebatur , et cœlum uti pellem extendebat : inter mortuos reputabatur, et infernum despoliabat : hic ut deceptor calumniis afficiebatur, ibi ut sanctus glorificabatur. O mysterii magnitudinem ! miracula video, et divinitatem prædico. Cerno passiones, et humanitatem non nego. Naturæ portas reseravit Emmanuel, ut homo : sed virginitatis claustra non violavit neque perrupit, ut Deus. Ita enim ex utero est egressus, sicut per aurem ingressus : ita natus, sicut conceptus; qui impatibiliter fuerat illapsus, ineffabiliter est elapsus. Tu autem.
 
-Hesp. (iratia nobis, et pax jesu Christ, qui est estis fidelis: primogenitus niorluorum, et princeps regum terrœ; qui dilexit nos, et lavit nos in sanguine suo. * Kl lect nos regnum, et sacerdotes Dco et Patri suo. Y Ipsi gloria et imperium in saecula seeculorura. * El fecit. Gloria Patri. * El lect.
+*Resp.* Gratia nobis, et pax a Jesu Christo, qui est testis fidelis : primogenitus mortuorum, et princeps regum terræ; qui dilexit nos, et lavit nos in sanguine suo. * Et fecit nos regnum, et sacerdotes Deo et Patri suo. ℣. Ipsi gloria et imperium in sæcula sæculorum. * Et fecit. Gloria Patri. * Et fecit.
 
-IN TERTIO NOCTURNO,
+IN TERTIO NOCTURNO.
 
-Antiph. Ego su m primus ; et novissimus; fui vivus, el fui mortuus, et ecce sum vivens in sœcula saeculorum; et ijabeo tlaves mortis el inferni.
+*Antiph.* Ego sum primus ; et novissimus; fui vivus, et fui mortuus, et ecce sum vivens in sæcula sæculorum; et habeo claves mortis et inferni.
 
-Psal. Cantate Domino canticum novum, «le. Ps. xcv, usque ad finem.
+*Psal.* Cantate Domino canticum novum, etc. *Ps.* XCV, *usque ad finem.*
 
-Antiph. Dignus est Agnus qui occisus est ; accipere virtutem, et divinitalem; et sa- ])ienliam, el furliludinem, et gloriam, cl beiiedictionem.
+*Antiph.* Dignus est Agnus qui occisus est ; accipere virtutem, et divinitatem; et sapientiam, et fortitudinem, et gloriam, et benedictionem.
 
-Psal. Dominus regnavil, exsullel terra, etc. Ps. xcvi, nsque ad finem.
+*Psal.* Dominus regnavit, exsultet terra, etc. *Ps.* XCVI, *usque ad finem.*
 
-Antiph. Haec esi vila œlerna; ut cognoscani le solum Deura verum el quem misisti Jesum Christum.
+*Antiph.* Hæc est vita æterna; ut cognoscant te solum Deum verum et quem misisti Jesum Christum.
 
-Psal. Cantate Domino canticum novum; quia etc. Ps. xcvii, tique ad finem.
+*Psal.* Cantate Domino canticum novum; quia etc. *Ps.* XCVII, *usque ad finem.*
 
-^. Sic Deus dilexit mundum.
+℣. Sic Deus dilexit mundum.
 
-^. Ut Filium suum unigenilum dare.
+℟. Ut Filium suum unigenitum daret.
 
 Pater noster.
 
-Absolatio. A vinculis.
+*Absolutio.* A vinculis.
 
-Vers. Jubé.
+Vers. Jube.
 
-Benedic. Evangelica.
+*Benedic.* Evangelica.
 
 Lectio VII.
 
-Lectio sancti Evangelii secundum Joannem.
+Lectio sancti Evangelii secundum Joannem. (*Cap.* XVII.)
 
-(Cap. XVII.)
+In illo tempore. Sublevatis Jesus oculis in cœlum, dixit: Pater, venit hora, clarifica Filium tuum, ut Filius tuus clarificet te. *Et reliqua.*
 
-In illo tempore.Sublevalis Jesus oculis in cœlum, dixil:Pater,venilliora,clarifica Filium tuum, ut Filiusluus ciarificet te. Reliqua.
+Homilia sancti Augustini episcopi. (Tract. 104, *in Joannem.*)
 
-Homilia sancti Augustin episcopi. (Truci.
+Poterat Dominus noster unigenitus et coæternus Patri, in forma servi, et ex forma servi, si hoc opus esset, orare silentio ; sed ita se Patri exhibere voluit precatorem, ut meminisset nostrum se esse doctorem. Proinde eam quam fecit orationem pro nobis : notam fecit et nobis; quoniam tanti magistri non solum ad ipsos sermocinatio, sed etiam ipsius pro ipsis ad Patrem oratio, discipulorum est ædificatio. Et si illorum qui hæc dicta aderant audituri, profecto et nostra qui fueramus conscripta lecturi. Quapropter hoc quod ait : Pater, venit hora, clarifica filium tuum, ostendit omne tempus, et quid, et quando faceret, vel fieri sineret, ab illo esse dispositum qui tempori subditus non est; quoniam quæ futura erant per singula tempora, in Dei sapientia causas, efficientes habent, in qua nulla sunt tempora. Tu autem.
 
-loi, m Joannem.)
+℟. Requievit super eum Spiritus Domini, Spiritus sapientiæ et intellectus; Spiritus consilii et fortitudinis; Spiritus scientiæ et pietatis. * Et replebit eum Spiritus timoris Domini. ℣. Percutiet terram virga oris sui et spiritu labiorum suorum interficiet impium. * Et replebit.
 
-Poterat Dominus noslcr unigenitus cl coaoïernus Patri, in forma servi, et ex forma servi, si hoc opus esset, orare silenlio ; sed it;i se Patri exhibere vo’.uil precatorem, ut meminisset nostrum se esse doclorem.Proinde eam quam fecit orationem pro nobis : notam fecit et nobis; quoniam tanti magistri non solum ad ipsos sermocinatio, sed etiam i[)sus [)ro ipsis ad Patrem oratio, discipulorum est œdificatio. Et si illorum qui bœc dicta devant auditu, profèclo nostra qui fueramus conscriptalecturi. Quapropter hoc quod ait : Pater, venit hora, clarifica filium tuum, ostendit omne terapus, et quid, el quando faceret, vel fieri fieret, ab illo esso disposilum qui tempore subdilus non est; quoniam quœ futura erant per singula tempora, in Dei sapientia CcUisas, efficiente habent.in quanuilasunttempora. Talem.
+Vers. Jube, domne.
 
-1^. Requiert super euin Spiritus Domini, Spiritus sapienlise et inlellectus; Spiritus consiîii et fortiludinis; Spiritus scientia el pietatis. * Et rejjlebit cum Spiritus tions Domini. y. Percutit terram virga oris sui el spiritu laborum suorum interticiet impium. * Et replebit.
+*Bened.* Divinum auxilium.
 
-Vers. Jubé, donne.
+Lectio VIII.
 
-Bencd. Divinum auxilium.
+Christus elegit tempus quo moreretur, qui etiam tempus quo de Virgine natus est, cum Patre constituit, de quo sine tempore natus est; secundum quam veram, sanamque doctrinam, etiam Paulus apostolus; Cum autem venit, inquit, plenitudo temporis, misit Deus Filium suum. Et Deus per prophetam : Tempore, ait, acceptabili exaudivi te, et in die salutis adjuvi te. Et rursus Apostolus : Ecce nunc tempus acceptabile, ecce nunc dies salutis. Dicit ergo : Pater, venit hora, qui cum Patre disposuit omnes horas. Tanquam dicens : Pater, quam propter homines, et apud homines ad me clarificandum simul constituimus, venit hora , clarifica Filium tuum, ut et Filius tuus clarificet te. Tu autem.
 
-Lectio viii.
+℟. Spiritus Domini super me, propter quod unxit me. * Evangelizare pauperibus misit me; sanare contritos corde, et prædicare annum Domini acceptum, et diem retributionis. ℣. Hodie impleta est prophetia hæc in auribus vestris, dixit Dominus Jesus. * Evangelizare. Gloria Patri. * Evangelizare.
 
-Christus elegit tempus que moreretur, qui eliara tempus quo de Virgine natus est, cum Paire constituit, de quo sine tempore natus est; secundum quam veram, namque doctrinam, etiam Paulus apostolus; Cum autem venit, inquit, plenitudo temporis, misit Deus Filium suum. Et Deus [)cr prophetam : Tempore, ait, acceptabili audivi te, et in die salulis adjuvi te. El rursus Apostolus : Ecce nunc tempus acceptai’, ecce nunc dies salulis. Dicit ergo : Pater, venit hora, qui cum Paire disposuil omnes horas. Tanquam dicens : Paier, quam propterhomines, et apud homines ad me clarificandum simul constilaimus, venit hora , clarifica Filium tuum, ut et filius tuus ciarificet te. Tu autem.
+V. Jube domne.
 
-^. Spiritus Domini super me, propter quod unxit me. * Evangelizare pauperibus misit me; sanaro contrit corde, et priedioare annum Domini acceptum, et diem retribulionis. ^.Hodie implela est propheta hœc in auribus vestris, dixil Dominus Jésus. *Evangelizare. Gloria Patri. * Evangelizare.
+*Benedict.* Ad societatem.
 
-V.Jube donne.
+*Lectio* IX. (*Ibid.*)
 
-Benedict. Ad societate.
-
-Lectio IX. {Ibid.) Ut mediator Dei et hominum homo Christus Jésus resurrectione clarificaretur, vol gloriticaretur, |jriushumilialus est passione : non enim a raorluis resiirrexisset, si mortuus non fuisset. Humilitas claritatis est merilum : caritas humilitatis est prœmium. Sed hoc factuin est in forma servi. In forma vero Dei semper fuit, semper erit caritas : imo non fuit quasi jam non sit, non erit quasi nondum sit, sed sine initio, sine fine semper est caritas. Quod ergo ail : Paier, venit hora, clarifica Filium tuum, sicinlelligendum est tanquam dixerit, venil iiora seminandœ humilitatis, fructum non dilferas claritatis. Sed quid sibi vult quod sequitur, ut Filius tuus ciarificet le? Nunquid etiam
-
-17 1:.
-
-All’L.Dict:.
-
-\1\
-
-!
-
-Deus Palcr pertulil liuniililaleu» carnis siv».* pnsNioiiis, ex qua illum clariliciri oiioiU-rt’l ? ()ii(>ini)ilo i^^ilur cui cWiriliciliiriis rral Filius, cujus clafilas stMiipileriiis iwc e\ lorm.i servi [joluil vidi-ii iiiiiiof, ncc in tiivinn [icisona punit esse amplior? Tu autem. le Deum laiulainus.
+Ut mediator Dei et hominum homo Christus Jesus resurrectione clarificaretur, vel glorificaretur, prius humiliatus est passione : non enim a mortuis resurrexisset, si mortuus non fuisset. Humilitas claritatis est meritum : claritas humilitatis est præmium. Sed hoc factum est in forma servi. In forma vero Dei semper fuit, semper erit claritas : imo non fuit quasi jam non sit, non erit quasi nondum sit, sed sine initio, sine fine semper est claritas. Quod ergo ait : Pater, venit hora, clarifica Filium tuum, sic intelligendum est tanquam dixerit, venit hora seminandæ humilitatis, fructum non differas claritatis. Sed quid sibi vult quod sequitur, ut Filius tuus clarificet te? Nunquid etiam Deus Pater pertulit humilitatem carnis sive passionis, ex qua illum clarificari oporteret? Quomodo igitur eum clarificaturus erat Filius, cujus claritas sempiternis nec ex forma servi potuit videri minor, nec in divina persona potuit esse amplior? Tu autem. Te Deum laudamus.
 
 AD LAUDES,
 
-ET PEI\ ilOHAS.
+ET PER HORAS.
 
-Antiph. Oadmiraliilorointiier» iiini ! ( rcalor eneris Iminaiii aiiimaluin corpus suiiumis tle irginc nasci iligualus est, et nostra» l’.u.lus Iiuniaiiitalis parliceps; largilu^ o>t uubis iu.’iiu (k’ilnlom.
+*Antiph.* O admirabile commercium ! creator generis humani animatum corpus sumens de Virgine nasci dignatus est, et nostræ factus humanitatis particeps; largitus est nobis suam deitatem.
 
-Psal. Domino rejjnavil. Cum reliquis de Ldudihus.
+*Psal.* Dominus regnavit. *Cum reliquis de Laudibus.*
 
-Antiph. Verbuni caro facluni . lialMlavil in iM)l)is; vitliinus gloriani l’jus, quasi L’niiienili a Pâtre ; plénum gratia^cl veritatis.
+*Antiph.* Verbum caro factum : habitavit in nobis; vidimus gloriam ejus, quasi Unigeniti a Patre ; plenum gratiæ et veritatis.
 
-Antiph. Principatus ejus su[)cr humerum (’jus; cl vocabitur admirabilis, consiliarii, lieu, fortis, prince]»s ()ais, Pater luturi bœculi.
+*Antiph.* Principatus ejus super humerum ejus; et vocabitur admirabilis, consiliarius, Deus, fortis, princeps pacis, Pater futuri sæculi.
 
-Antiph. K^o sum Iuï vera : ego sum via, Veritas, et vita : ego sum pastor bonus, et rognosco oves meas ; et cognoscunt me mes, cl ego vitam terram do eis.
+*Antiph.* Ego sum lux vera : ego sum via, veritas, et vita : ego sum pastor bonus, et cognosco oves meas ; et cognoscunt me meæ, et ego vitam æternam do eis.
 
-Antiph. In ipso inliabitat. {Ilic multa detiinl, cum folium integrum laccrctur.}
+*Antiph.* In ipso inhabitat. (*Hic multa desunt, cum folium integrum laceretur.*)
 
-Capiluhim. [Eph. u.)
+*Capitulum.* (*Eph.* II.)
 
-Deus qui dives est in misericordia, [ropier nimia charitalemsuauuiuadilexit nos, cum es.simus mortui peccatis, convivitkavil nos in Christ, et conresuscilavit, et considere fecit in cœloslibus in Christo Jesu. 1^. ôrere.SicDeus * Dient mundum. Sic Deus. \. rt Filium suum unigenitura daret.*Di- .eut mundum. Gloria Palri. Sic Deus dilexil mundum.
+Deus qui dives est in misericordia, propter nimiam charitatem suam qua dilexit nos, cum essemus mortui peccatis, convivificavit nos in Christo, et conresuscitavit, et consedere fecit in cœlestibus in Christo Jesu.
 
-^. Hic est Filius meus dilectus.
+℟. *breve.* Sic Deus * Dilexit mundum. Sic Deus. ℣. Ut Filium suum unigenitum daret. * Dilexit mundum. Gloria Patri. Sic Deus dilexit mundum.
 
-Hf. In (juo mihi bene complacui.
+℣. Hic est Filius meus dilectus.
 
-AD V ESPERA S.
+℟. In quo mihi bene complacui.
 
-Antiph. 0 admirable commercium. Cum reliipiia de Laudibus. Psal. Dixit Dominus, Cum relirpiis de Dominica, et loco ultimi. Psul, Lauda Jérusalem Dominum.
+AD VESPERAS.
 
-Cupitulum et hymnus,ut in primisVesperis.
+*Antiph.* O admirabile commercium. *Cum reliquis de Laudibus. Psal.* Dixit Dominus. *Cum reliquis de Dominica, et loco ultimi. Psal.* Lauda Jerusalem Dominum.
 
-t. Hic est Filius mous dilectus.
+*Capitulum et hymnus, ut in primis Vesperis.*
 
-H,. In quo mihi bene complacui
+℣. Hic est Filius meus dilectus.
 
-Ad Magnificat.
+℟. In quo mihi bene complacui
 
-Anl. Tu es spicndor Patris, et figura substantiœ ejus, lu portas omnia verbo virtutis tuœ, purgaiioncm [leccalorum faciès : tu sedes ai dextram ujajestatis in excelsis.
+*Ad Magnificat.*
 
-Oratio. Deus, (jui Cnigeiiilum tuum apud to. Ut in pri/nis ï escris.
+*Ant.* Tu es splendor Patris, et figura substantiæ ejus, tu portas omnia verbo virtutis tuæ, purgationem peccatorum facies : tu sedes ad dexteram majestatis in excelsis.
 
-Seconda DIE lytRA OCTAVAM.
+*Oratio.* Deus, qui Unigenitum tuum apud te. *Ut in primis Vesperis.*
 
-IN Primo . NOCTLRNO.
+*SECUNDA DIE INFRA OCTAVAM.*
 
-Lectio I.
-
-Incipit Epistola B. Pauli apostoli aJ Hebracos. {Cap. l.)
-
-Mullifariam, multisque modis olim Deus lorjucns [talibus in prophetis : novissime, (hebus islis loculuscat nobis in Filio, quem constituit harcdcm univcr.-rum, per qui-m fecit el saaiuia. (Jui cum sil sfdcndor gloritp, et figura sub^latin’ ejus, poriniisque omni verbo virtutis sii/r, purgation-m peccatorum facies, sede fld dexlernrii iiiajt.’^laiis in excelsis : innlo melior ang<*lis etledus, (juanto dilFeretitius pra) illi*i nomen b/eredilavil.
-
-l’s. Uenediclus Deus, col. 1708. Lectio II.
-
-Cui eniiu dixit aliquando angelorum : Filius meus es lu, ego hodie genui te : VA rursum : Ego ero iii in Palrcrii, et ipse erit mihi in F’ilnim : El rum iterum introduit Primogenilum in orbem terrœ, dicil , El adorent eum omnes angeli Dei. Et ad angelos (^idem dicil : Qui facil angelos suos spirilus, et ministres suos Hammam ignis. A<J Filium autem : irons luus.Deus.in speculum sicciili , virga cequitatis, virga regni lui. Dilexit justitiam, el odisti inuiuitatem , ; roplerea unxil te Deus, Deus tuus, oleo exsullationis prin participibus lui. El : Tu in princifiio, Domine, terram fundati, el opéra manuum tuarum sunt cœli. Ipsi peribuiit, lu autem pcrmanebis, el omnes ut vestimentum veterascenl , el velut araicium mulabis cos, el mutabunlur , lu autem idem ipse es.
-
-i^. In hoc apparut, col. 1709. Lettio III.
-
-Ad quem autem angelorum dixit aliquando : Sede a dextris meis, quousque pODam inimicos luos scabellum pedum tuorum. Nonne omnes sunt administrator spiritus? in ministerium missi propter eos , qui hœredilatera copie salulis? Propterea abundantius oportet observe nos ea quœ audivimus, ne forte [jerellluamus. Si enim qui i)er angelos uictus est sermo, factus est firinus, et oranis jirœvaricatio et inobedienlia accepit justa merces retributionem , quomodo nos effugiemus, si tantam neglexerimus sainte? Qua cum inilium accepisset enarrat per Dominum, ab eis qui audiunt, in nos ronfirmala est, constante Deo signis et portent, et variis virtutibus, et Spirilus sancti distribulionibus secundum suam voluntalem.
-
-1^. Viiam aeternam, c. 1709.
-
-IN SECL>DO NGCTURÎIO.
-
-Lectio IV.
-
-De Epistola sancti Leonis, uapœ ad
-
-Flavianum. (Cap. 2.)
-
-Fidelium universis proûlelur credere se in Deum Patrem omnipotentem. El in Jesura Christum Filium ejus unicum, Dominum nostrum, qui natus est de Spinlu sanc to, ei Maria virgine. Quibus tribus sententiis omnium fera haereticorum macbinœ destruunt. Cum enim Deus el omnipotens, et œlerniis creditur Pater, consempiternus eidem Filius demonslialur in nullo a Paire differens, quia de Deo Deus, de omnipotente omnipotens, de aelerno natus est coœlernus , lum posterior tempore, non inferi polesiaie, non dissimiiis gloria, non divisus essentia , idem vero sempiterni genitoris uuigenitus sempiterniis, natus est de Spiritu sancto ex Maria virgine.
-
-^. Cum in forma Dei, col, 1710.
-
-Lectio V.
-
-Qjiffi nalivitas temporali, illi nalivilati divin et sempiternœ nihil minuit, nihil contulit, sed totam se reparando horam qui erat deceptus, irapendit , ut et mortem vincent, et diabolum, qui mortis habebat imixîrium, sua virtute destruire. Non enim sperare possemus j)eccati et mortis auctorem, nisi naturam nostram ilie susciperel, ot suam faceret, quem nec peccatum confaminare, nec mors potuit itinere. Conceus quippe est de Spiritu sancto, intra ulerum matris Virginis, quœ ita illum, salva virginitato edidit, quemadmodum salva virginilate concepit.
-
-Kj. Ipse est imago, col. 1710.
-
-Lectio VI, {Cap. 3.)
-
-Salva igitur proprietate utriusque natura>, et in unam coule personam, suscepta est a majestate humilitas, a virtute infinita.-!, ab œternitate morlalitas, et ad resolvendiim conditions noslrœ debitum, natura inviolabilis natur est unita passible , ut quod noslris remediis congruebat, unus utque idem mediator Dei, et hominumhomo Jésus Christus, et mori potest ex une, et mori non posset ex altero. In intra ergo veri hominis perfectaque natura, verus natus est Deus, totus in suis, totus in nostris. Nostra autem dicimus, quœ in nobis ab initio Creator condidit, et quœ reparanda suscepit. Nam illa quœ deceptor tulit, et home deceptus admisit, nullum habere in Salvator vestigia. Nec quia communionem humanum subit infirmitatum, ideo nostro- I jra fuit particeps deliclorum.
-
-^. Gratia nobis et pax, col. 1711.
-
-1^ TERTIO nocturne.
-
-Lectio vu.
-
-Lectio sancti Evangelii secundum Joannem. (Cap. xvii.)
-
-In illo tempore, sublevatis Jésus oculis in cœlum, dixit, Pater, venit liora, clariflca Filium tuum, ut Filius tuus clarificet te. Et reliq.
-
-Homilia sancti Augustini episcopi. (Ex tract. 105 in Joan. cap. xvii.)
-
-Glorificatum a Pâtre Filium secundum formam servi, quem Pater suscitavit a morluis, et ad suam dexteram collocavit, res ipsa indicat, et nullus abiit Christianus. Sed quoniam non tantum dixit : Pater clarifica Filium tuum sed addidit etiam; ut Filius tuus clarificet te, merito quœritur quomodo Parer clarificaveril Filius, cum sempiterna claritas Patris nec diminula fuerit in forma humana, nec augeri potuerit in sua perfection divina. Sed in se ipsa clarius Paris nec mini nec augeri j)0test, apud lîominps autem procul dubio minor erat quando in Juda tantummodo Deus nous erat; nomium a solis ortu usque ad occa- ■^um, laudabant pueri nomen Doraini. Hoc autem quia p.er Evangelium Christ fartum est, ut [)er Filium Paier innotcscerct genli- bus, profecto Patrem clarifîcavit et Filius. Si autem tantummodo mortuus fuisset Filius nec resurrexisset , procul dubio nec a Pâtre clarificalus esset, nec Patrem clarificasset : nunc autem resurrectione clarificatus a Pâtre , resurrectionis suœ prœdicatione elarificat Patrem. Hoc qui{)e aperit ordo ipse verborum,clarifica, inquit, Filium tuum, ut Filius tuus clarificet te. Tanquam diceret, resuscita me ut innotescas loi orbi per me. ^. Requiert super eum, col. 1712.
-
-Lectio viii. [Ibid.)
-
-^ Hœc est, inquit, vita a?terra, ut cognoscant te solum verum Deum, et quem misisti Jesum Christum. Ordo verborum est: ut te, et quem misisti Jesum Christum cognoscant solum verum Deum. Consequenler enim et Spirilus sanctus intelligitur, quia Spiritus est Patris et Filii, tanquam charitas substantialis morum. Quoniam non duo Dii, Pater et Filius, et Spiritus sanctus, sed ipsa ïrinitas unus solus verus Deus. Nec idem tamen Pater qui Filius, nec idem Filius qui Pater, nec idem Spiritus sanctus qui Pater et Filius, quoniam très sunt Pater, et Filius, et Spiritus sanctus, sed ipsa Trinitas unus est Deus. Si ergo eo modo le glorificat Filius, sicut dedisti ei polestatera omnis carnis, et sic dedisti ei, ut orane quod dedisti ei, det eis vitam terram, et bae€ est vita seterna, ut cognoscant te, sic te igi^ tur Filius glorificat, ut omnibus quos dedisti ei, tecognilum faciat. Porro si cognitio Dei est vita ceterna, tanto magis vivere tendimus, quanto magis in hac cognitione prolicimus. Non autem moriemur in vita eeterna. unc ergo Dei cognitio perfecta erit, quando nulla mors erit, summa tune Dei glorificatio, quia summa gloria.
-
-1^. Spiritus Domirii, col. 1712.
-
-Lectio lï. [Ibid.)
-
-Ait Jésus : Opus consummavi, quod dedisti mihi, ut faciam. Non ait, jussisti, sed dedisti ; ubi commendatur viens gratia. Oui enim habet quod non accepit etiam in L’nient© humana natura? An non accepit ut nihil raali, sed bona faceret omnia, quando in unitatem personae suscepta est a Verbo, per quod facta sunt omnia? Sed quomodo consumait ojius quod accepit ut faciat, cum reste adhuc passionis experimentum, ubi marlyribus suis maxime praebuit, quod sequeretur exemplum ? Unde apostolus Petrus, Christus passus est. pro nobis, relinquens nobis exemplum ut sequamur vestigia ejus; nisi quia consummasse se dicit, quod se consummatum esse cerlissime novit? Sicut longe ante in propheta, prœteriti temporis usus est verbis, quando posl annos plurimos futurum erat quod dicebat. Foderunt , inquit, manus meas, et pedes meos, dinumeraverunt omnia ossa mea, non ait, Soient, et dinumerabunt. Te Deum.
-
-«717
-
-APPENDICK.
-
-ni8
-
-TERTIÀ DIE INFRA OCTÀVAM.
-
-M rniMO JCOCTURNO.
+IN PRIMO NOCTURNO.
 
 Lectio I.
 
-De rplslola R. Pauli nposloli «d HebrflL’os.
+Incipit Epistola B. Pauli apostoli ad Hebræos. (*Cap.* I.)
 
-[Cnp. II.)
+Multifariam, multisque modis olim Deus loquens patribus in prophetis : novissime, diebus istis locutus est nobis in Filio, quem constituit hæredem universorum, per quem fecit et sæcula. Qui cum sit splendor gloriæ, et figura substantiæ ejus, portansque omnia verbo virtutis suæ, purgationem peccatorum faciens, sedet ad dexteram majestatis in excelsis : tanto melior angelis effectus, quanto differentius præ illis nomen hæreditavit.
 
-Non pnim angolis suhjocil Deus orbcni lorm fuliinim , (h; ijiio lo(jiiiintir. Tesl.ils cet auU’Ui in quodam loi o quis dicens : Qniil est lioino (jud incnior cscjns.aul Filius lioininis quoniam visilas cum ? Minuisli cunï paulo minus alj ar)gt’lis; gloria et honore coronasii envi su[)cr o|»era matmuni Inarum. Omnia sulijecisti sut) poil)us cjns. In oo enim quod omnia ci subtil, nihil dimisil non suhji’cluni ci. Nunc aulciu necdum videmus omnia sultjectaei.
-
-1^. Bcnedi( lus.
+℟. Benedictus Deus, col. 1708.
 
 Lectio II.
 
-Enm outoni, qui modo quam angeli minor/ils est, videmus Jesuiu projiler passioiRMH mortis j^loria et honore coronam. ut gratia Dei, pro omnibus gustarct mortem. T)eie!)at enim eum, propter quom omnia, qui inullos lilios in gloria adduxerat, autiorem salutis eorum per jtassionem consummare. Qui entra sanclificat, cl qui sancliliiantur, ex uno omnes. Propter quam causam non confundilur fratres eos vocare , dicens : Nunliabo nomen luura fratribus meis, in medio Ecclesiœ laudabo le.
+Cui enim dixit aliquando angelorum : Filius meus es tu, ego hodie genui te : Et rursum : Ego ero illi in Patrem, et ipse erit mihi in Filium : Et cum iterum introducit Primogenitum in orbem terræ, dicit , Et adorent eum omnes angeli Dei. Et ad angelos quidem dicit : Qui facit angelos suos spiritus, et ministros suos flammam ignis. Ad Filium autem : thronus tuus, Deus, in sæculum sæculi , virga æquitatis, virga regni tui. Dilexisti justitiam, et odisti iniquitatem , propterea unxit te Deus, Deus tuus, oleo exsultationis præ participibus tuis. Et : Tu in principio, Domine, terram fundasti, et opera manuum tuarum sunt cœli. Ipsi peribunt, tu autem permanebis, et omnes ut vestimentum veterascent , et velut amictum mutabis eos, et mutabuntur , tu autem idem ipse es.
 
-^. In hoc aj)[uiruit.
+℟. In hoc apparuit, col. 1709.
 
-Lectio m.
+Lectio III.
 
-Kl iterum : Ego ero fides in eum. El iterum : Ecce ego et pueri mei, quos édit mihi Deus. Quia ergo pueri communicaverunt carni et sanguine, et ipse simiîiter parlicipavit eisdem; ut per mortem destruire eura qui habebal mortis imperium, id est diabolum; et liberarel eos, qui timoré mortis per lolam vitam obnoxii erant serviluli. Nus(juam entra angelos apprehende, sed semen Abrahœ apprehende, unde debuit per omnia fratribus simili, ut misericors lierel, et fidelis pontife ad Deum, ut repropiliaret della populi. In eo enim, in quo passus est i[)£e et lenlalus, potens est et eis, qui tenlanlur, auxiliari.
+Ad quem autem angelorum dixit aliquando : Sede a dextris meis, quoadusque ponam inimicos tuos scabellum pedum tuorum. Nonne omnes sunt administratorii spiritus? in ministerium missi propter eos , qui hæreditatem capient salutis? Propterea abundantius oportet observare nos ea quæ audivimus, ne forte pereffluamus. Si enim qui per angelos dictus est sermo, factus est firmus, et omnis prævaricatio et inobedientia accepit justam mercedis retributionem , quomodo nos effugiemus, si tantam neglexerimus salutem? Qua cum initium accepisset enarrari per Dominum, ab eis qui audierunt, in nos confirmata est, contestante Deo signis et portentis, et variis virtutibus, et Spiritus sancti distributionibus secundum suam voluntatem.
 
-q. Vilain terram.
+℟. Vitam æternam, c. 1709.
 
 IN SECUNDO NOCTURNO.
 
 Lectio IV.
 
-De Epistola sanoli Leonis Papœ ad Fia- vianum. [Cap. 3.)
+De Epistola sancti Leonis, papæ ad Flavianum. (*Cap.* 2.)
 
-A^sumpsit Deus forma servi sine corde peccati, humana anges, divina non miniipns; quia eiinanilio illa, qua se invisibles visible praîbuit, et Creator ac Dominiis omnium rerum unus voluit esse mor- Ifllium, inclinati fuit miseratione, non defeclio potestatis. Proinde qui manens in forma Dei, fecit hominem idem in forma servi, factus est homo. Tenet enim sine defectu proprielalem suam ulraque natura. Et sicut forma servi , Dei forma non dim l ; ita formam Dei , servi fr)rma non minuit.
+Fidelium universitas profitetur credere se in Deum Patrem omnipotentem. Et in Jesum Christum Filium ejus unicum, Dominum nostrum, qui natus est de Spiritu sancto, ex Maria virgine. Quibus tribus sententiis omnium fere hæreticorum machinæ destruuntur. Cum enim Deus et omnipotens, et æternus creditur Pater, consempiternus eidem Filius demonstratur in nullo a Patre differens, quia de Deo Deus, de omnipotente omnipotens, de æterno natus est coæternus , non posterior tempore, non inferior potestate, non dissimilis gloria, non divisus essentia , idem vero sempiterni genitoris unigenitus sempiternus, natus est de Spiritu sancto ex Maria virgine.
 
-H. Cura in forma Dei.
-
-Lectio V. {Cap. k.)
-
-Ingredilur cri^o h/Dc mundi infima Filius Dei , do cœleste sede desccmJens, et a paterna ghiria non recedens ; novo ordine, nova naiivil.’ile gencratus. Novo ordine, (plia iiivisibilis in suis, visibles factus est in nostris. Incomprehensibilis, voluit comprehendi. A nie tem[)ora manens, esse cœpil <•! tempo*. L’niversilatis Dominus servilem formam, obunibrala majeslalissufle immensilatc suscipit. Impassibibs Deus, non dedignatus est esso homo passibilis; et immortalis, morti legibus subjacere. Nova autem nativitate gencratus, quia inviolaia virginitas concupiscentia ncscivil, et carnis m«- teriam minislravil. Assum[’ta est igitur do maire Domini natura, nonculpainec in Domino Jesu Christ ex utero Virginis genilo, quia nativilas est mirabilis, ideo nostre mi iKilurœ dissimilis.
-
-i^. I{)se est imago.
-
-Lectio VI.
-
-Qui enim verus est Deus, idem verus est homo. El nullum est in hac unitaie mendacium, dura invicem sunt et humilitas hominis et allitudo deilatis. Sicut enim Deus non mulalur miseratione, ita homo non consumitur dignitate. Agit enim ulraque forma eum alterius communione, quod proprium est; Verbo scilicet opérant, quod Verbi est, et carne exsequenle, quod carnis est. Unum horum coruscat rairaculis, aliud succumbit injuriis. Et sicut Verbum ab œqualilale paternel çloriae non recessit, ita caro naturam nostri generis non relique. Unus enim idemaue est, vere Dei Filius, et Tere hominis Filius. Deus per id, quod in principio erat Verbum, et Verbum erat a[)uj Deum, et Deus erat Verbum, homo per id, quod Verbum caro factum est, et habilavii in nobis. Deus per id, quod omnia per ipsum fada sunt, et sine ipso factum e^t nihil ; homo jier id quod factus est ex muliere, factus sub lege. Nativilas carnis, manifestalio est humanee nature. Partus virginis, divinro est virtulis indicium. Infaiilia parvuli ostendilur humilitate cunarum, iiiagnitudo Altissimi declaralur vocibus angelorura.
-
-1^. Gratia nobis et pai a Jesu Chrialo.
-
-IN TERTIO NOCTURNO.
-
-Lectio vu.
-
-Lectio sancti Evangelii secundum Jeanne>.
-
-In illo tempore : Sublevatis Jésus oculis in cœlum, dixit : Pater, venit hora, clarilii a
-
-Filium tuum, ut Filius tuus clariûcct to.
-
-Homilia sancti Augustini episcopi. (Ei tract. 106 in Joan. c. xvii.)
-
-Habuit aliquid aliquando Deus Filius » quod nondum habuit idem use homo Fils; quia nondum erat homo lactus est maire, quando lamen habebal universa eum Paire. Quapropter quod dixit : Tui erant^ non inde se separavil Deus Filius, sine qua nihil unquara Pater habuit : sed solet ei tribuerc omne quod polesU a quo est ipse
-
-\no qui potest; a quo eni-m habel utsil, ab illo habet ut possit, et simul utrumque semper habuit, quia nunquam fuit, et non potuit. O’circa quidquid potuit Pater, semper cum illo Filius potuit, quoniam ille qui nunquam fuil, el non potuit, nunquam sino Pâtre fuil, nunquam sine illo Pater fuit. Ac per boc sicut Pater eeternus omnipotens, ita Filius coeeternus omnipotens. ^. Rcquievit.
-
-Lectio vm. (Ex Tract. 110.)
-
-Advertendumest non dixisse Dominum in hac oratione, ut omnes unum simus : sed ut omnes unum sint, sicut tu Pater in me et ego in te, subinlelligitnr, unum sumus. Qaamobrem ita est Pater in Filio, et Filius in Paire, ut unum sint, quia unius substantia sunt. Nos vero esse quidem in eis possumus, unum lamen cum eis esse non possuraus : quia unius substanlise nos et ipsi non snnnis, in quantum Filius cum Paire Deus est. Nara in quantum homo est, ejusdem substantifiB est, cujus et nos sumus sed nunc illud potius voluit commende, quod alio loco ait : Ego el Pater unum sunms;ubi eamdcmPaliis et suam significavit esse naluram, Ac per boc el cum in nobis sunt Palej’ et Filius, vel etiam Spirilus sanctus, non debemus cos pulai^e naluiœ unius esse nobiscum. Sic itaque suit in nobis, vel nos in illis : ut illi unum sint in naturasua, nos unum in nostr.i. Sunt quippe ipsi in nobis tanquam Deus in templo suo : sumus autem nos in illo, tanquam crealura in creatore suo.
-
-^. Spiritus Domini.
-
-Lectio IX.
-
-Sequitur iîlud quod ait, et dilexisti eos .sicut et me dilexisti. In Filio quippe nos Pater diligit, quia in ipso nos elegit ante conslitutionera mundi, qui enim diligit Unigi^ritum, profecto diligit el membra ejus, quœ ado|tlavit in eum, et j)er eum. Necideo paris sumus unigenito Filio, per quem treali et reconciliati sumus; quia dictum est : Dilexisti eos sicut et me. Nèque enim, .^cut, semper œqualilatem significat, sed boc nihil aliud est, quam dilexisti eos, quia et me dilexisti. Non enim membra Filii non diligerct, qui diligit Filium, aut alla causa «3 tdiligendi membra ejus, nisi quia diligit e im. Sed diligit Filium secundum divinitatem.quia genuit illum quale sibi ; diligit eum etiam secundum id quod homo est, quia ipsum unigenitum Verbum caro factum est, et propter Verbum est ei char Verbi «•aro. Nos autem diligit, quoniam sumus ejus membra quer diligit : et hoc ut essemus, propter boc nos dilexilantequam essemus. Quaf)ropter incom[)rehensibilis estdilectio qua diligit Deus, neque mulabilis. Non enim ex quo ei reconciliati sumus per sanguinom Filii ejus nos cœpil diligere, sed ante mundi conslitulionem dilexit nos, ul cum ejus Cnigenito etiam nos filii ejus cssemus, jniusquam omnino aliquid esî-emu-^.
-
-Te Deum Utudamus.
-
-QUART A DIE INFRA OCTAVAM.
-
-IN PHIMO NGCTLB^G,
-
-Lectio I.
-
-De Epistola B. Pauli apostoli ad Hebrœos. {Cap. ni.}
-
-Fralres sancti, vocations cœleslis parîicij)es, considerate apostolum el f)ontificem confessions nostra) Jesum : qui fidelis est ei, qui fecit illum, sicut et Moyses in omni domo ejus. Amplioris enim gloriee iste prœ Moyso dignus esl habits, quanlo ampliorem honore habet domus, qui fabricavit illam. Omnis namque domus fabricatur ab aliquo : qui autem omnia creavit, Deus est. Et Moyses quidem fidelis erat in tota domo ejus tanquam famulus, in testimonium eorum quœdicenda erant : Christus veio tanquam Filius in domo sua, quœ domus sumus nos, si fiduciam el gloriam spei usque ad finem, firmam retineamus.
-
-i^. Benedictus Deus.
-
-Lectio iF. [Cap. iv.) Ha!)enles ergo Pontificem magnum, qui penclravit cœlus, Jesum Filium Dei, teneamus confessionem. îs’on enim habemus Puiilifiiem, qui non possit compati infirmilatibus nostris, tentatur autem per omnia pro simililudine absque peccato. Adeamus ergo cum fiducia ad Bonum gratia, ut misericordiam consequamur, et graliara inveniamus in auxilio 0|)porluno. ^. In hoc a!.)()aruit.
-
-Lectio III. {Cap. y.)
-
-Christus non semetipsum clarificavil, ut Pontife fieret : sed qui loculus esl ad eum, Filius meus es lu, ego genui te. Quemadraodum et in alio loco dicil : Tu es Sacerdos in œteinura, secundum ordinem Melchisedech. Qui in diebus carnis suœ, preces supplicalionesque ad eum qui possit illum sa.- vum fciceie a morte, cum clamore valido et lacrymis oiTercns, exauditus est pro sua reverentia. Et quidem cum esset Filius Dei, didici ex iis quœ passus esl, obeJienliam , consummatus, factus esl omnibus obtemperantibijs sibi, causa salulisœlernœ, appellalus a Deo Pontife juxta ordinem Melchisedech. De quo nobis grandis sermo, et ininter[)retabilis ad dicendum.
-
-1^. Vilam lei-nam.
-
-N SECUNDO N’OCTURNO.
-
-Lectio IV.
-
-Sermo S, Lconis Pape. (Epist. 2 ad JuUanum.)
-
-In Christo quod deilalis est, caro non minuit, quod carnis esl, deitas non permet. Idem enim el sempilernus ex Paire, el tem- |)oralis ex maire, in sua virtute inviolabilis, in no4ra infirmitate passibilis, in della Trinitatis cum Paire el cum Spiritu sancto, unius ejusdemque natur : in susceplione autem bominis non unius substanlise, sed unius ejusdemque personœ, ul idem esset dives in paupertate , omnipotens in abjection, impassibilis in supplice, immortalis in morte. Nec enim Verbum aut in caméra, aut in animam aliqua sui parte convers
-
-ITil
-
-APPtNDiCK.
-
-17»
-
-est, cum’simplex el iiiromniulabilis natura ileilalis, tota sil soiuper in sua «’ssonlia, ici; damnuiii sui ici|»i(Mis, ncc nu^monlum ; ol sic assuinptain iialiiraiii hcitilicaiis, ut gluriliraln m ^loriticniile iicrmaiical. ^. Cui in l’rma.
-
-Lectio v,|
-
-Ciirautcininconvenicnsaiil impossibilevitlealur, ul videlicpl \ orlium el raro alcjue aiMiiiti iiiius Jésus (’Jm isliis, t’i unus Dei lioininiS(|(ic sil liliiis, si laio el anima, qut’e di>si(iiilitiui iialtiraruni suiit, unain l’anuiil oliain sine ^(’rl)i in» ai n.ilioue jtersoiiaui, cui nullo sil i’alius, ul Iiatic utiilaleni sui alcjne lntuiinis (Ici.ils prœslel [toleslas, quani ul eam in sulislanliis suis (jhlineat solius liunianilalis inliruiilas ? Ncm; \’ojbum igitur in carneiu, n«c iu ^’o^l^unl caiu inulata csl, slhI ulruui(4uc iu unu uiaiiet, et unus iu utique est, non diversilale divisus, non porniisiione confus, nw aller ex Palie, aller ex maire; sed idem aliter ex paire ante onuie [irincipium, aller (Je maire in fine stueuloruni, ut e>sct medialor Dei et hominum, homo Je^us Christus, iu quo iuhahilaret jtknitudo diviniiatis corporaliler ; quia a.ssumpli , non assnmonlis proveelio esl, quod Dans illum exaltavit, et donat illi nomen, ut in nonne Jesu omne venu lleclalur, cœlestium, Icrreslriuui et inl’eorum, cl omnis Iinj:ua conlilealur, quoniam Dominus Jésus Christus in j^loria est Dei Patris.
-
-4. Ipse est.
-
-Lectio VI.
-
-Nativilas enim Domini secundum carnem quamvis habeat quœdam propria, quibus humanœ conditionis initia iranscendat ; sive quodsolusexsancloS{)iriluabinvio]alaVirgine sineconcupiscentia Garnis est conceus et naïuj, sine quod ita visceribus malris esteditus, uletiecuntJitas pareret, et virginilaspermaneret, non alterius lamen nalLirœ erat ejus caro quam no^lra, nec alio illi quam cœleris hominibus, anima est inspirata (irincipio, quœ excellent, non diversiiate generis, sed sublimitale virtutis, Nihil entra carni sua3 habeijal adver.sum, nec discorde desiderioruni gignebat compugnantiam volunlatum, sensuscorporei vigcbanl sine !ege peccali, el verilas alleclionum sub nioderamine deilalis, el meiuis, nec lenlabalur illecebris, nec cedebat injuriis. V’eus homo, vero unius est Deo, nec secundum exsisientem prius animam deductusest e cœlo, nec secundum carnem creatus ex- nihilo, eamdem gerens in Verbi delle personam, et tenens communem nobiscnm in corjioro anima(iue naturam. Non enim esset Dei hominum lue medialor, nisi item Deus, idemque liumo in utroque etunus cssel etverus.
-
-i^. Ciralia vobis el pax.
-
-IN TERTIO NOCTLR.NO
-
-Lectio vu. Lectio sancti Evangelii secundum Joannem. In illo tempore, sublevaiis Jésus oculis in cœlum dixil : Pater, venit hora, cantica Fi- lium tuum, ut Filius luus clarilicct le. El reliqua.
-
-Humilia sancti Augustin episcopi. (Tract. itO in Joann.)
-
-Oiio.l rcronciliali sumus Deo per mortem, Pilii ejus, non sic aufiiatnr, non sic accipialiir, (piasi ideo, nos reconciliaveril, Dei Filius, ni j.iin inci) erit f.mare qnosoderal, sicut reioncilialur inimicns inimico, ul deinde sint amici, cl invicem diliganl qui oderaiil invicem : sed jam nos diligcnli roconcibati sumus el, rnm (}U0 |)ropler peccatum» iniinicilias babcbamus. (Jud utrum verum (bain, allestetnr Ajiostolus : Commendat, inquit, dileftionem suam Deus in nobis, (inoniam cnin adhuc peccalores essemus, Christus pro nobis rnortiiusest. Habebal ita- (jue illecrga nos charitatem, etiamcum inimicitias adversum eum cxercentos operarcmur iniquitatem ; et laine ci verissime dictum esl : Odisli, Dom ne, omnes (jui operantur iniquila!em.
-
-is. Uequievit super eum.
-
-Lectio viii.
-
-Proinde miro el divino modo et quando nos oderal diligebal : oderal entra nos, quales ipse non fecerat, et quia iniquitas nostra 0|ius ejus non omni ex [tante consunifiserat, noverat simul in unoquoque nostrum, et disse quod feceramus, et amare quod fecerat; et hocquidem in omnibus intelligi potest de illo cui veraciler dicitur, nihil odisli eorum quœ fecisti , non enim quodcunque disse, esse voluisset, ant omnino esset quod Omnipotens esse voluisset; nisi et in eo quod odit, esset eliaai quod amare ; Merito quippe dil, et velut a régula sua? arles alienum improbat vilium;amat tamen suum etiam in vitiis vel sanationis beneficiuin, vel damnalionis judicium ; iia Deus, et nihil odit eorum que lecii, nalurarum enim, non illorum condilor, mala quœ dil, ipse non fecit; et de malis eisdem vel sanamlo ea per niisericordiam, vel ordinario [)er judicium, bona sunt ipsa quae fecit.
-
-^, Spiritus Domini.
-
-Lectio IX.
-
-Cum igitur eorum quœ fecit nihil oderit, quis digne possit loqui, quantum diligat membra L’nigenili sui. et ijuanlo ani|ilius ipsumUnigeniluin in ({uo condila sunlomnia visibili el invisibilia, quœ in suis i^’oneribus ordinala ordinalissime uiligil? ^Jembra qui^ pe Unigenili, ad angelorum sanctorum œquaiilalem yiatiœsuœ largiiale (.erducit: L’nigenilus autem cum sil Dominus omnium, [»rorul dubio est Dominus angelorum, natura qna Deus est, non angelis, sed Pain [totius œqualis. Gratia veroqua homo est,quomodû non cxcedil excellenliam cujuslibet anjjeli, cum sil una persnna carnis et Verbi? Quan-» quam non desinl qui etiam nos angelis prœ- feranl, quia pro nobis, inquiunt, non pro angelis mortuus est Christus : id quid est aliud quam de impietale velle gloriari ? Etenim Christus, sicut ait Apostolus, juxta lemjius pro imi’iis mortuus cït lie erso ncn mori- tum nostrum, sed Oei misericordia commen.laïur : nam quale est ideo se velle laudare, quia vili suo lam detestabililer segrotavit,ut non possit aliter quara medici morte sanari? Non est haec nostrorum gloria meritorum, sed medicina morborum. Te Deum laudamus.
-
-QUJNTÀ DIE INFRA OCTAVAM.
-
-IN PRIMO NOCTLRNO.
-
-Lectio I.
-
-De Epistola B. Pauli apostoli ad Hebraeos.
-
-{Cap. vu.)
-
-Alii sinejurejurandosacerdotes facti sunt; hic autem cum jurejurando, per eum, qui dixit ad illum : Ravit Dorainus, et non pœnitebit eum ; tu es Sacerdos in œternura : in Tantum melioris testamenti sponsa factus est Jésus. Et alii quidam plures facti sunt sacerdotes, idcirco quod morte proliiberentur permanere : hic autem eo quod maneat in aeternum, serapiternum habet sacerdotum. Unde et salvare in perpetuum potest accidents persemetipsum ad Deum : semper vivens adinterpellandum pronis.
-
-^. Benedictus Deus.
-
-Lectio II.
-
-Talis enim decebat ut nobis esse Pontife,sanctus, innocens, impollutus, segregatus a peccatoribus, et excelsior cœli factus : qui non habet necessitatem quotidie, queraadmodum sacerdotes, prius pro suis delictis hostias offre, deinde pro popuM : hoc enim fecit semel, seipsum offerendo. Lex enim homines constitua sacerdotes infirmitate habentes : sermo autem jurisjurandi, qui post legem est, Filium in œternum per oc tum.
-
-h,. In hoc apparuit.
-
-Lectio III. {Cap. viii.)
-
-Talem habemus Ponliticem, qui conseil in dexterasedis magnitudinis in cœlis, sanctorum rainister, et tabernaculi veri quod mil Deus et non homo. Oranis enim Ponit^x ad offerendum munera et hostias constituit : unde necesse est, et hune habere aliquid, quod ofîorat : si ergo esse super terram, nec esset sacerdos; cum essent qui otferrent secundum legem munera, qui excmj)lari et umbrœ deserviunt cœlestiura. Sicut responsum est Moysi, cum consummaret tabernaculum. Vide, inquit, omnia facito secundum exemplar, quod ibi sensum est in monte. Nunc autem melius sortitus est ministeriura, quanto et melioris testamenti medijitor est, quod in melioribus repromissionibus sancitum est.
-
-^. Vitam terram.
-
-IN SECLNDO NOCTURNO.
-
-Lectio IV. Sermo sancti Leonis Pape. (Serm. 10 in solemnilate Nativitatis Domini.) Verbum in Christo homine, christum hominem adoremus in Verbo. Nam si, ut Apostolus ait, qui adhœret Domino, unus spiritus est : quanto magis Verbum caro factum, unus est Christus, ubi nihil est altenus natura), quod non sit utriusaue? Non ergo infirmemur in consiliis misericordia Dei, quœ nos et innocentise reform, et vitae, nec quia in Salvator nostro manifeste cognoscimus geminœsignanaturee, autin gloria Dei de veritale carnis, aut in humilitate hominis de deitatis majestate dubitemus. Idem est in forma Dei, qui formam suscepit servi ; idem est incorporeus manens, et corfius assumens. Idem in sua ville inviulabilis, et in nostra infirmitate passibilis. Idem est a pater non divisus throno, et ab impiis crucifix in ligno. Idem est super cœlorum altitudines victor mortis ascendens, et usque ad consummationem sœculi universam Ecclesiam non relinquens.
-
-^. Cura in forma.
+℟. Cum in forma Dei, col. 1710.
 
 Lectio V.
 
-Idem postremo est, qui in eadem, qjia ascendit, carne venturus, sicut judicium sustinuil impiorum, ita judicalurus est de omnium actione mortalium. Unde ne in plurimis testimoniis immoremur, unum sufficit ex Evangelio beati Joannis adhiberi, quo ipse Dominus noster dicit : Amen, amen dioo vobis, quia venit hora, et nunc est, quando mortui audient vocem Filii Dei : et qui audierint, vivent. Sicut enim Pater habet vitam in semetipso, sic édit et Filio vitam habere in semetipso, et potestatem édit ei judicium facere, quia Filius hominis est. Ergo sub una sententia osfendii quia Filius Dei, atque Glius hominis est. Unde apparet, quemadmodum Christum Dominuoi in unitate personœ credere debemus, qui^» cum sit Filius Dei per quem facti sumus, etiam Filius hominis per assumptionera carnis est factus, ut morerctur, sicut ait Apostolus, propter dicta nostra, ut resurgeret propter justificatione nostram.
+Quæ nativitas temporalis, illi nativitati divinæ et sempiternæ nihil minuit, nihil contulit, sed totam se reparando homini qui erat deceptus, impendit , ut et mortem vinceret, et diabolum, qui mortis habebat imperium, sua virtute destrueret. Non enim superare possemus peccati et mortis auctorem, nisi naturam nostram ille susciperet, et suam faceret, quem nec peccatum contaminare, nec mors potuit detinere. Conceptus quippe est de Spiritu sancto, intra uterum matris Virginis, quæ ita illum, salva virginitate edidit, quemadmodum salva virginitate concepit.
 
-f\. Ipse est imago.
+℟. Ipse est imago, col. 1710.
 
-Lectio VI. {Ibid.)
+Lectio VI. (*Cap.* 3.)
 
-Justificandis horainibus hoc principaliter opitulatur, quod Unigenitus Dei, etiam Filius hominis esse dignatus est, ut homoousios Patri Deus, id est unius substantiel, idem homo verus, et secundum carnem matri cons’bstantialis exsisteret. Utroque gaudemus, quia non nisi utroque salvamur, in nullo dividentes visible ab invisible, corpore ab incorporeo, passibiiem ahimpassibili, palpabilem ab impal[>abili, forraara servi a forma Dei : quia et si unum raanct ab eeternitate, aliud cœpit a tempore : quœ tamen in unitalem convenerunl, nec separation [lossunt habere, necfmom;dum exalta et exaltatus, glorifions et glorificatus, ita sibimet inliaeserunt, ut sive in omnipotentia, sive incontumelia, necdivina in Christo criant humanis, nec humana divinis.
+Salva igitur proprietate utriusque naturæ, et in unam coeunte personam, suscepta est a majestate humilitas, a virtute infirmitas, ab æternitate mortalitas, et ad resolvendum conditionis nostræ debitum, natura inviolabilis naturæ est unita passibili , ut quod nostris remediis congruebat, unus atque idem mediator Dei, et hominum homo Jesus Christus, et mori potest ex uno, et mori non posset ex altero. In integra ergo veri hominis perfectaque natura, verus natus est Deus, totus in suis, totus in nostris. Nostra autem dicimus, quæ in nobis ab initio Creator condidit, et quæ reparanda suscepit. Nam illa quæ deceptor tulit, et homo deceptus admisit, nullum habuere in Salvatore vestigium. Nec quia communionem humanarum subiit infirmitatum, ideo nostrorum fuit particeps delictorum.
 
-^. Gratia nobis et pax.
+℟. Gratia nobis et pax, col. 1711.
 
 IN TERTIO NOCTURNO.
 
-Lectio VII. Lectio sancti Evangelii secundum Joanne. {Cap. XVII.) In illo tempore : Sublevatis Jésus oculis in cœlum, dixit : Pater, venit hora, clarifica Filium tuum, ut Filius tuus clarificet te. Et reliaua.
+Lectio VII.
 
-I7r.
+Lectio sancti Evangelii secundum Joannem. (*Cap.* XVII.)
 
-De Homilia
+In illo tempore, sublevatis Jesus oculis in cœlum, dixit, Pater, venit hora, clarifica Filium tuum, ut Filius tuus clarificet te. Et reliq.
 
-APPENDICE.
+Homilia sancti Augustini episcopi. (Ex tract. 105 *in Joan.* cap. XVII.)
 
-episcopi
+Glorificatum a Patre Filium secundum formam servi, quem Pater suscitavit a mortuis, et ad suam dexteram collocavit, res ipsa indicat, et nullus ambigit Christianus. Sed quoniam non tantum dixit : Pater clarifica Filium tuum sed addidit etiam; ut Filius tuus clarificet te, merito quæritur quomodo Patrem clarificaverit Filius, cum sempiterna claritas Patris nec diminuta fuerit in forma humana, nec augeri potuerit in sua perfectione divina. Sed in se ipsa claritas Patris nec minui nec augeri potest, apud homines autem procul dubio minor erat quando in Judæa tantummodo Deus notus erat; nondum a solis ortu usque ad occasum, laudabant pueri nomen Domini. Hoc autem quia per Evangelium Christi factum est, ut per Filium Pater innotesceret gentibus, profecto Patrem clarificavit et Filius. Si autem tantummodo mortuus fuisset Filius nec resurrexisset , procul dubio nec a Patre clarificatus esset, nec Patrem clarificasset : nunc autem resurrectione clarificatus a Patre , resurrectionis suæ prædicatione elarificat Patrem. Hoc quippe aperit ordo ipse verborum, clarifica, inquit, Filium tuum, ut Filius tuus clarificet te. Tanquam diceret, resuscita me ut innotescas toti orbi per me.
 
-17ÎG sflnrli Augustini (Trad. 111 in Joan.)
+℟. Requievit super eum, col. 1712.
 
-Fn mngnain s|»(in Minus Jt-sus suos erigit , qua innjor omnino esse non possit, Aiidilc, cl oslolo in spo gnudciilos , pro’ier (jud vila ista non niiinnda, scd loleraiida sit, ul esse possis in ejus trihiilalione alienos. Audite, itupiniii, oi (juo spcs vostra leveliir, altoiidile. (".hrisius Jésus di(nl : Fils Dei l’nigciiiliis (pii l’alri rofTlornus cl /ripialis osl diril : (jui [iropicr nos homo Inclus est, sed, seul omnis homo, inendax non fadus esl, dixil : Vi.i, vila, verilas dicil ; (pii mundum vicit, do liis ipiihus viril, dicil, Utile, rrodile, spero, de^idelalo, quod dicil : l’alon, intpiit, cpios dedi^li luihi, vole, ul ult ego suin, cl illi sil melun. (Jui suiil isli, (}\ios ail a l’aire dates sil)i ? Nonne illi de (jnihus alio loco dicil : Neniovenitad nie, nisi Pnler (jui niisil tue Iraxcril envi? Jnni quomodo ea (jUcT lieri dicil a Paire, faciat cl i[»secuin Paire, si (pied in hoc l’Evangelio prorKnmus, novimus. Ipsi sunt ergo (jus a Paire accopit, quos el ipso clegil de mundo, alqne elegit, ul jara non sil de mundo, sicut non est cl ipse de inundo, el sil lamen et jam ipsi niundus, f redens et cognosccns, quod Christus a Deo l’aire sit rnissus.
+Lectio VIII. (*Ibid.*)
 
-i^. Rcquievit.
+Hæc est, inquit, vita æterna, ut cognoscant te solum verum Deum, et quem misisti Jesum Christum. Ordo verborum est: ut te, et quem misisti Jesum Christum cognoscant solum verum Deum. Consequenter enim et Spiritus sanctus intelligitur, quia Spiritus est Patris et Filii, tanquam charitas substantialis amborum. Quoniam non duo Dii, Pater et Filius, et Spiritus sanctus, sed ipsa Trinitas unus solus verus Deus. Nec idem tamen Pater qui Filius, nec idem Filius qui Pater, nec idem Spiritus sanctus qui Pater et Filius, quoniam tres sunt Pater, et Filius, et Spiritus sanctus, sed ipsa Trinitas unus est Deus. Si ergo eo modo te glorificat Filius, sicut dedisti ei potestatem omnis carnis, et sic dedisti ei, ut omne quod dedisti ei, det eis vitam æternam, et hæc est vita æterna, ut cognoscant te, sic te igitur Filius glorificat, ut omnibus quos dedisti ei, te cognitum faciat. Porro si cognitio Dei est vita æterna, tanto magis vivere tendimus, quanto magis in hac cognitione proficimus. Non autem moriemur in vita æterna. Tunc ergo Dei cognitio perfecta erit, quando nulla mors erit, summa tunc Dei glorificatio, quia summa gloria.
 
-Lectio VIII.
+℟. Spiritus Domini, col. 1712.
 
-Quapropter omnibus prorsus ovibus suis bonus pastoromnibus membres suis magnum caput promisit hoc prœmium, ul uui ipse est, et nos cum illo simus ; nec poleril fieri nisi quod oranipolenti Palri se velle duit omnipotens Filius; ibi est enim et Spirilus sanctus pariler eeternus, pariler Deus, Spirilus unus duorum, et substantia voiunlalis morum. Nam illud quod disse igitur propinquanle passione, Verum non quod Ggo volo, sed quod tu vis, Pater, quasi alia Patris, alia Filii sil volunlas, aul fuerit ; sonusest nostr-inlirmiialis,quamvisfjdelis, quam in se caput nostrum iranstiguravit, quando etiam peccala nostra portail. Unam vero esse Patris et Filii voluntatem, quorum (tiam Spirilus unus esl, quo adiunclo co-
+Lectio IX. (*Ibid.*)
 
-Snoscinius Trinitalem, et si inlelligerenonum permitlit infirmilas, ercdal pietas. a. Spirilus Domini,
+Ait Jesus : Opus consummavi, quod dedisti mihi, ut faciam. Non ait, jussisti, sed dedisti ; ubi commendatur evidens gratia. Quid enim habet quod non accepit etiam in Unigenito humana natura? An non accepit ut nihil mali, sed bona faceret omnia, quando in unitatem personæ suscepta est a Verbo, per quod facta sunt omnia? Sed quomodo consummavit opus quod accepit ut faciat, cum restet adhuc passionis experimentum, ubi martyribus suis maxime præbuit, quod sequeretur exemplum ? Unde apostolus Petrus, Christus passus est pro nobis, relinquens nobis exemplum ut sequamur vestigia ejus; nisi quia consummasse se dicit, quod se consummatum esse certissime novit? Sicut longe ante in prophetia, præteriti temporis usus est verbis, quando post annos plurimos futurum erat quod dicebat. Foderunt, inquit, manus meas, et pedes meos, dinumeraverunt omnia ossa mea, non ait, Fodient, et dinumerabunt. Te Deum.
+
+*TERTIA DIE INFRA OCTAVAM.*
+
+IN PRIMO NOCTURNO.
+
+Lectio I.
+
+De Epistola B. Pauli apostoli ad Hebræos. (*Cap.* II.)
+
+Non enim angelis subjecit Deus orbem terræ futurum, de quo loquimur. Testatus est autem in quodam loco quis dicens : Quid est homo quod memor es ejus, aut Filius hominis quoniam visitas eum ? Minuisti eum paulo minus ab angelis; gloria et honore coronasti eum super opera manuum tuarum. Omnia subjecisti sub pedibus ejus. In eo enim quod omnia ei subjecit, nihil dimisit non subjectum ei. Nunc autem necdum videmus omnia subjecta ei.
+
+℟. Benedictus.
+
+Lectio II.
+
+Eum autem, qui modo quam angeli minoratus est, videmus Jesum propter passionem mortis gloria et honore coronatum, ut gratia Dei, pro omnibus gustaret mortem. Decebat enim eum, propter quem omnia, qui multos filios in gloriam adduxerat, auctorem salutis eorum per passionem consummare. Qui enim sanctificat, et qui sanctificantur, ex uno omnes. Propter quam causam non confunditur fratres eos vocare , dicens : Nuntiabo nomen tuum fratribus meis, in medio Ecclesiæ laudabo te.
+
+℟. In hoc apparuit.
+
+Lectio III.
+
+Et iterum : Ego ero fidens in eum. Et iterum : Ecce ego et pueri mei, quos dedit mihi Deus. Quia ergo pueri communicaverunt carni et sanguini, et ipse similiter participavit eisdem; ut per mortem destrueret eum qui habebat mortis imperium, id est diabolum; et liberaret eos, qui timore mortis per totam vitam obnoxii erant servituti. Nusquam enim angelos apprehendit, sed semen Abrahæ apprehendit, unde debuit per omnia fratribus similari, ut misericors fieret, et fidelis pontifex ad Deum, ut repropitiaret delicta populi. In eo enim, in quo passus est ipse et tentatus, potens est et eis, qui tentantur, auxiliari.
+
+℟. Vitam æternam.
+
+IN SECUNDO NOCTURNO.
+
+Lectio IV.
+
+De Epistola sancti Leonis Papæ ad Flavianum. (*Cap.* 3.)
+
+Assumpsit Deus formam servi sine corde peccati, humana augens, divina non minuens; quia exinanitio illa, qua se invisibilis visibilem præbuit, et Creator ac Dominus omnium rerum unus voluit esse mortalium, inclinatio fuit miserationis, non defectio potestatis. Proinde qui manens in forma Dei, fecit hominem idem in forma servi, factus est homo. Tenet enim sine defectu proprietatem suam utraque natura. Et sicut formam servi , Dei forma non adimit ; ita formam Dei , servi forma non minuit.
+
+℟. Cum in forma Dei.
+
+Lectio V. (*Cap.* 4.)
+
+Ingreditur ergo hæc mundi infima Filius Dei , de cœlesti sede descendens, et a paterna gloria non recedens ; novo ordine, nova nativitate generatus. Novo ordine, quia invisibilis in suis, visibilis factus est in nostris. Incomprehensibilis, voluit comprehendi. Ante tempora manens, esse cœpit ex tempore. Universitatis Dominus servilem formam, obumbrata majestatis suæ immensitate suscepit. Impassibilis Deus, non dedignatus est esse homo passibilis; et immortalis, morti legibus subjacere. Nova autem nativitate generatus, quia inviolata virginitas concupiscentiam nescivit, et carnis materiam ministravit. Assumpta est igitur de matre Domini natura, non culpa : nec in Domino Jesu Christo ex utero Virginis genito, quia nativitas est mirabilis, ideo nostræ est naturæ dissimilis.
+
+℟. Ipse est imago.
+
+Lectio VI.
+
+Qui enim verus est Deus, idem verus est homo. Et nullum est in hac unitate mendacium, dum invicem sunt et humilitas hominis et altitudo deitatis. Sicut enim Deus non mutatur miseratione, ita homo non consumitur dignitate. Agit enim utraque forma cum alterius communione, quod proprium est; Verbo scilicet operante, quod Verbi est, et carne exsequente, quod carnis est. Unum horum coruscat miraculis, aliud succumbit injuriis. Et sicut Verbum ab æqualitate paternæ gloriæ non recessit, ita caro naturam nostri generis non reliquit. Unus enim idemque est, vere Dei Filius, et vere hominis Filius. Deus per id, quod in principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum, homo per id, quod Verbum caro factum est, et habitavit in nobis. Deus per id, quod omnia per ipsum facta sunt, et sine ipso factum est nihil ; homo per id quod factus est ex muliere, factus sub lege. Nativitas carnis, manifestatio est humanæ naturæ. Partus virginis, divinæ est virtutis indicium. Infantia parvuli ostenditur humilitate cunarum, magnitudo Altissimi declaratur vocibus angelorum.
+
+℟. Gratia nobis et pax a Jesu Christo.
+
+IN TERTIO NOCTURNO.
+
+Lectio VII.
+
+Lectio sancti Evangelii secundum Joannem.
+
+In illo tempore : Sublevatis Jesus oculis in cœlum, dixit : Pater, venit hora, clarifica Filium tuum, ut Filius tuus clarificet te.
+
+Homilia sancti Augustini episcopi. (Ex tract. 106 *in Joan.* c. XVII.)
+
+Habuit aliquid aliquando Deus Filius, quod nondum habuit idem ipse homo Filius; quia nondum erat homo factus est matre, quando tamen habebat universa cum Patre. Quapropter quod dixit : Tui erant, non inde se separavit Deus Filius, sine quo nihil unquam Pater habuit : sed solet ei tribuere omne quod potest, a quo est ipse qui potest; a quo enim habet ut sit, ab illo habet ut possit, et simul utrumque semper habuit, quia nunquam fuit, et non potuit. Quocirca quidquid potuit Pater, semper cum illo Filius potuit, quoniam ille qui nunquam fuit, et non potuit, nunquam sine Patre fuit, nunquam sine illo Pater fuit. Ac per hoc sicut Pater æternus omnipotens, ita Filius coæternus omnipotens.
+
+℟. Requievit.
+
+Lectio VIII. (Ex Tract. 110.)
+
+Advertendum est non dixisse Dominum in hac oratione, ut omnes unum simus : sed ut omnes unum sint, sicut tu Pater in me et ego in te, subintelligitur, unum sumus. Quamobrem ita est Pater in Filio, et Filius in Patre, ut unum sint, quia unius substantiæ sunt. Nos vero esse quidem in eis possumus, unum tamen cum eis esse non possumus : quia unius substantiæ nos et ipsi non sumus, in quantum Filius cum Patre Deus est. Nam in quantum homo est, ejusdem substantiæ est, cujus et nos sumus sed nunc illud potius voluit commendare, quod alio loco ait : Ego et Pater unum sumus; ubi eamdem Patris et suam significavit esse naturam. Ac per hoc et cum in nobis sunt Pater et Filius, vel etiam Spiritus sanctus, non debemus eos putare naturæ unius esse nobiscum. Sic itaque sunt in nobis, vel nos in illis : ut illi unum sint in natura sua, nos unum in nostra. Sunt quippe ipsi in nobis tanquam Deus in templo suo : sumus autem nos in illo, tanquam creatura in creatore suo.
+
+℟. Spiritus Domini.
 
 Lectio IX.
 
-Sed quoniam quibus proraiscrit, et quam firnia sil ista promissio, pro sermonis brevitale jam diximus, hoc ipsum quantum valenius, quid sil quod dignus est promiltere, videamus. Quos deJisti mihi, inquit, volo ul ibi ego sum,elipsi sil mecum. Quantum attinet ad crealuram in qua factus esl ex .«mine David secundum carnem, nec ipse adhuc erat ubi futurus erat ; sed eo modo dicere |)Oluil, ubi ego sum, quo ’ntelligeremus quod cilo fuerat ascensurus in cœlum, ut jara ibi esse diceret, ubi f’ieral mox futurus. Poiuil el illo modo, quo ante jam dixerat loqucns ad Nicodemum : Nemo ascendit ad cœlum, nisi qui descendit de cœlo Filius hominis qui est in cœlo ; nam et ibi non dixil : Erit, sed es,i, propter unitalem pcrsonfln, in qua el Dous homo est, el homo l)«,’us; in ((L’Io ergo nos futuros esso promisit : illn enim forma servi hîv.’ita est quam siiiiipsit ex Virgine, el ad Patris dextram collrji ala. Quod vero allinel ad formam Dei, in (pia qualis est Palri, si secundum eam vclimus inlclligcrc quod iJu tum est : Volo, ul lii ego sum, el ipsi sil mc( um, in Patte cum (;iii.slo erimus, scd ille sicut ille, nos sicut nos, ubicumque corjiorc fuerimus. Si enim lo( a dicenda sunt, cl cibus non corpora conlineiilur , et l0( us esl cuique roi ubi esl : loci Christi /elernus est, ubi semper ipse Pater est, cl locus Paris Filius esl, (piia cgf*, inquit in Paire et Pater in me esl; el Icjcus iiiierea noslcr ij)si sunt, quia sequitur, ul i|)si in nobis unum sil : et nos locus Dei sumus, quoniam templum ejus sumus, sicut oral pro nobis qui mortuus esl pro nobis, ut in insis unum simus, quia factus esl in pace locus ejus, et habilalio ejus in Sion, qua; nos sumus. To Deum laudamus, etc.
+Sequitur illud quod ait, et dilexisti eos sicut et me dilexisti. In Filio quippe nos Pater diligit, quia in ipso nos elegit ante constitutionem mundi, qui enim diligit Unigenitum, profecto diligit et membra ejus, quæ adoptavit in eum, et per eum. Nec ideo pares sumus unigenito Filio, per quem creati et reconciliati sumus; quia dictum est : Dilexisti eos sicut et me. Neque enim, sicut, semper æqualitatem significat, sed hoc nihil aliud est, quam dilexisti eos, quia et me dilexisti. Non enim membra Filii non diligeret, qui diligit Filium, aut alia causa est diligendi membra ejus, nisi quia diligit eum. Sed diligit Filium secundum divinitatem, quia genuit illum æqualem sibi ; diligit eum etiam secundum id quod homo est, quia ipsum unigenitum Verbum caro factum est, et propter Verbum est ei chara Verbi caro. Nos autem diligit, quoniam sumus ejus membra quem diligit : et hoc ut essemus, propter hoc nos dilexit antequam essemus. Quapropter incomprehensibilis est dilectio qua diligit Deus, neque mutabilis. Non enim ex quo ei reconciliati sumus per sanguinem Filii ejus nos cœpit diligere, sed ante mundi constitutionem dilexit nos, ut cum ejus Unigenito etiam nos filii ejus essemus, priusquam omnino aliquid essemus.
+
+Te Deum laudamus.
+
+*QUARTA DIE INFRA OCTAVAM.*
+
+IN PRIMO NOCTURNO.
+
+Lectio I.
+
+De Epistola B. Pauli apostoli ad Hebræos. (*Cap.* III.)
+
+Fratres sancti, vocationis cœlestis participes, considerate apostolum et pontificem confessionis nostræ Jesum : qui fidelis est ei, qui fecit illum, sicut et Moyses in omni domo ejus. Amplioris enim gloriæ iste præ Moyse dignus est habitus, quanto ampliorem honorem habet domus, qui fabricavit illam. Omnis namque domus fabricatur ab aliquo : qui autem omnia creavit, Deus est. Et Moyses quidem fidelis erat in tota domo ejus tanquam famulus, in testimonium eorum quæ dicenda erant : Christus vero tanquam Filius in domo sua, quæ domus sumus nos, si fiduciam et gloriam spei usque ad finem, firmam retineamus.
+
+℟. Benedictus Deus.
+
+Lectio II. (*Cap.* IV.)
+
+Habentes ergo Pontificem magnum, qui penetravit cœlos, Jesum Filium Dei, teneamus confessionem. Non enim habemus Pontificem, qui non possit compati infirmitatibus nostris, tentatum autem per omnia pro similitudine absque peccato. Adeamus ergo cum fiducia ad thronum gratiæ, ut misericordiam consequamur, et gratiam inveniamus in auxilio opportuno.
+
+℟. In hoc apparuit.
+
+Lectio III. (*Cap.* V.)
+
+Christus non semetipsum clarificavit, ut Pontifex fieret : sed qui locutus est ad eum, Filius meus es tu, ego genui te. Quemadmodum et in alio loco dicit : Tu es Sacerdos in æternum, secundum ordinem Melchisedech. Qui in diebus carnis suæ, preces supplicationesque ad eum qui possit illum salvum facere a morte, cum clamore valido et lacrymis offerens, exauditus est pro sua reverentia. Et quidem cum esset Filius Dei, didicit ex iis quæ passus est, obedientiam , consummatus, factus est omnibus obtemperantibus sibi, causa salutis æternæ, appellatus a Deo Pontifex juxta ordinem Melchisedech. De quo nobis grandis sermo, et ininterpretabilis ad dicendum.
+
+℟. Vitam æternam.
+
+N SECUNDO NOCTURNO.
+
+Lectio IV.
+
+Sermo S. Leonis Papæ. (Epist. 2 *ad Julianum.*)
+
+In Christo quod deitatis est, caro non minuit, quod carnis est, deitas non peremit. Idem enim et sempiternus ex Patre, et temporalis ex matre, in sua virtute inviolabilis, in nostra infirmitate passibilis, in deitate Trinitatis cum Patre et cum Spiritu sancto, unius ejusdemque naturæ : in susceptione autem hominis non unius substantiæ, sed unius ejusdemque personæ, ut idem esset dives in paupertate , omnipotens in abjectione, impassibilis in supplicio, immortalis in morte. Nec enim Verbum aut in carnem, aut in animam aliqua sui parte conversum est, cum simplex et incommutabilis natura deitatis, tota sit semper in sua essentia, nec damnum sui recipiens, nec augmentum ; et sic assumptam naturam beatificans, ut glorificata in glorificante permaneat.
+
+℟. Cum in forma.
+
+Lectio V.
+
+Cur autem inconveniens aut impossibile videatur, ut videlicet Verbum et caro atque anima unus Jesus Christus, et unus Dei hominisque sit filius, si caro et anima, quæ dissimilium naturarum sunt, unam faciunt etiam sine Verbi incarnatione personam, cum multo sit facilius, ut hanc unitatem sui atque hominis deitatis præstet potestas, quam ut eam in substantiis suis obtineat solius humanitatis infirmitas ? Nec Verbum igitur in carnem, nec in Verbum caro mutata est, sed utrumque in uno manet, et unus in utroque est, non diversitate divisus, non permistione confusus, nec alter ex Patre, alter ex matre; sed idem aliter ex Patre ante omne principium, aliter de matre in fine sæculorum, ut esset mediator Dei et hominum, homo Jesus Christus, in quo inhabitaret plenitudo divinitatis corporaliter; quia assumpti, non assumentis provectio est, quod Deus illum exaltavit, et donavit illi nomen, ut in nomine Jesu omne genu flectatur, cœlestium, terrestrium et infernorum, et omnis lingua confiteatur, quoniam Dominus Jesus Christus in gloria est Dei Patris.
+
+℟. Ipse est.
+
+Lectio VI.
+
+Nativitas enim Domini secundum carnem quamvis habeat quædam propria, quibus humanæ conditionis initia transcendat ; sive quod solus ex sancto Spiritu ab inviolata Virgine sine concupiscentia carnis est conceptus et natus, sine quod ita visceribus matris est editus, ut et fecunditas pareret, et virginitas permaneret, non alterius tamen naturæ erat ejus caro quam nostra, nec alio illi quam cæteris hominibus, anima est inspirata principio, quæ excelleret, non diversitate generis, sed sublimitate virtutis. Nihil enim carni suæ habebat adversum, nec discordia desideriorum gignebat compugnantiam voluntatum, sensus corporei vigebant sine lege peccati, et veritas affectionum sub moderamine deitatis, et mentis, nec tentabatur illecebris, nec cedebat injuriis. Verus homo, vero unitus est Deo, nec secundum exsistentem prius animam deductus est e cœlo, nec secundum carnem creatus ex nihilo, eamdem gerens in Verbi deitate personam, et tenens communem nobiscum in corpore animaque naturam. Non enim esset Dei hominumque mediator, nisi idem Deus, idemque homo in utroque et unus esset et verus.
+
+℟. Gratia vobis et pax.
+
+IN TERTIO NOCTURNO
+
+Lectio VII.
+
+Lectio sancti Evangelii secundum Joannem.
+
+In illo tempore, sublevatis Jesus oculis in cœlum dixit : Pater, venit hora, clarifica Filium tuum, ut Filius tuus clarificet te. Et reliqua.
+
+Homilia sancti Augustini episcopi. (Tract. 110 *in Joann.*)
+
+Quod reconciliati sumus Deo per mortem, Filii ejus, non sic audiatur, non sic accipiatur, quasi ideo, nos reconciliaverit, Dei Filius, ut jam inciperet amare quos oderat, sicut reconciliatur inimicus inimico, ut deinde sint amici, et invicem diligant qui oderant invicem : sed jam nos diligenti reconciliati sumus ei, cum quo propter peccatum inimicitias habebamus. Quod utrum verum dicam, attestetur Apostolus : Commendat, inquit, dilectionem suam Deus in nobis, quoniam cum adhuc peccatores essemus, Christus pro nobis mortuus est. Habebat itaque ille erga nos charitatem, etiam cum inimicitias adversum eum exercentes operaremur iniquitatem ; et tamen ei verissime dictum est : Odisti, Domine, omnes qui operantur iniquitatem.
+
+℟. Requievit super eum.
+
+*Lectio* VIII.
+
+Proinde miro et divino modo et quando nos oderat diligebat : oderat enim nos, quales ipse non fecerat, et quia iniquitas nostra opus ejus non omni ex parte consumpserat, noverat simul in unoquoque nostrum, et odisse quod feceramus, et amare quod fecerat; et hoc quidem in omnibus intelligi potest de illo cui veraciter dicitur, nihil odisti eorum quæ fecisti, non enim quodcunque odisset, esse voluisset, aut omnino esset quod Omnipotens esse voluisset; nisi et in eo quod odit, esset etiam quod amaret ; Merito quippe odit, et velut a regula suæ artis alienum improbat vitium; amat tamen suum etiam in vitiosis vel sanationis beneficium, vel damnationis judicium ; ita Deus, et nihil odit eorum quæ fecit, naturarum enim, non vitiorum conditor, mala quæ odit, ipse non fecit; et de malis eisdem vel sanando ea per misericordiam, vel ordinando per judicium, bona sunt ipsa quæ fecit.
+
+℟. Spiritus Domini.
+
+Lectio IX.
+
+Cum igitur eorum quæ fecit nihil oderit, quis digne possit eloqui, quantum diligat membra Unigeniti sui, et quanto amplius ipsum Unigenitum in quo condita sunt omnia visibilia et invisibilia, quæ in suis generibus ordinata ordinatissime diligit? Membra quippe Unigeniti, ad angelorum sanctorum æqualitatem gratiæ suæ largitate perducit : Unigenitus autem cum sit Dominus omnium, procul dubio est Dominus angelorum, natura qua Deus est, non angelis, sed Patri potius æqualis. Gratia vero qua homo est, quomodo non excedit excellentiam cujuslibet angeli, cum sit una persona carnis et Verbi? Quanquam non desint qui etiam nos angelis præferant, quia pro nobis, inquiunt, non pro angelis mortuus est Christus : id quid est aliud quam de impietate velle gloriari ? Etenim Christus, sicut ait Apostolus, juxta tempus pro impiis mortuus est Hic ergo non meritum nostrum, sed Dei misericordia commendatur : nam quale est ideo se velle laudari, quia vitio suo tam detestabiliter ægrotavit, ut non possit aliter quam medici morte sanari? Non est hæc nostrorum gloria meritorum, sed medicina morborum.
+
+Te Deum laudamus.
+
+*QUINTA DIE INFRA OCTAVAM.*
+
+IN PRIMO NOCTURNO.
+
+Lectio I.
+
+De Epistola B. Pauli apostoli ad Hebræos. (*Cap.* VII.)
+
+Alii sine jurejurando sacerdotes facti sunt; hic autem cum jurejurando, per eum, qui dixit ad illum : Juravit Dominus, et non pœnitebit eum ; tu es Sacerdos in æternum : in tantum melioris testamenti sponsor factus est Jesus. Et alii quidem plures facti sunt sacerdotes, idcirco quod morte prohiberentur permanere : hic autem eo quod maneat in æternum, sempiternum habet sacerdotium. Unde et salvare in perpetuum potest accedentes per semetipsum ad Deum : semper vivens ad interpellandum pro nobis.
+
+℟. Benedictus Deus.
+
+Lectio II.
+
+Talis enim decebat ut nobis esset Pontifex, sanctus, innocens, impollutus, segregatus a peccatoribus, et excelsior cœli factus : qui non habet necessitatem quotidie, quemadmodum sacerdotes, prius pro suis delictis hostias offerre, deinde pro populi : hoc enim fecit semel, seipsum offerendo. Lex enim homines constituit sacerdotes infirmitatem habentes : sermo autem jurisjurandi, qui post legem est, Filium in æternum perfectum.
+
+℟. In hoc apparuit.
+
+Lectio III. (*Cap.* VIII.)
+
+Talem habemus Pontificem, qui consedit in dextera sedis magnitudinis in cœlis, sanctorum minister, et tabernaculi veri quod fixit Deus et non homo. Omnis enim Pontifex ad offerendum munera et hostias constituitur : unde necesse est, et hunc habere aliquid, quod offerat : si ergo esset super terram, nec esset sacerdos; cum essent qui offerrent secundum legem munera, qui exemplari et umbræ deserviunt cœlestium. Sicut responsum est Moysi, cum consummaret tabernaculum. Vide, inquit, omnia facito secundum exemplar, quod ibi ostensum est in monte. Nunc autem melius sortitus est ministerium, quanto et melioris testamenti mediator est, quod in melioribus repromissionibus sancitum est.
+
+℟. Vitam æternam.
+
+IN SECUNDO NOCTURNO.
+
+Lectio IV.
+
+Sermo sancti Leonis Papæ. (Serm. 10 *in solemnitate Nativitatis Domini.*)
+
+Verbum in Christo homine, et Christum hominem adoremus in Verbo. Nam si, ut Apostolus ait, qui adhæret Domino, unus spiritus est : quanto magis Verbum caro factum, unus est Christus, ubi nihil est alterius naturæ, quod non sit utriusque? Non ergo infirmemur in consiliis misericordiæ Dei, quæ nos et innocentiæ reformat, et vitæ, nec quia in Salvatore nostro manifeste cognoscimus geminæ signa naturæ, aut in gloria Dei de veritate carnis, aut in humilitate hominis de deitatis majestate dubitemus. Idem est in forma Dei, qui formam suscepit servi ; idem est incorporeus manens, et corpus assumens. Idem in sua virtute inviolabilis, et in nostra infirmitate passibilis. Idem est a paterno non divisus throno, et ab impiis crucifixis in ligno. Idem est super cœlorum altitudines victor mortis ascendens, et usque ad consummationem sæculi universam Ecclesiam non relinquens.
+
+℟. Cum in forma.
+
+Lectio V.
+
+Idem postremo est, qui in eadem, qua ascendit, carne venturus, sicut judicium sustinuit impiorum, ita judicaturus est de omnium actione mortalium. Unde ne in plurimis testimoniis immoremur, unum sufficit ex Evangelio beati Joannis adhiberi, quo ipse Dominus noster dicit : Amen, amen dico vobis, quia venit hora, et nunc est, quando mortui audient vocem Filii Dei : et qui audierint, vivent. Sicut enim Pater habet vitam in semetipso, sic dedit et Filio vitam habere in semetipso, et potestatem dedit ei judicium facere, quia Filius hominis est. Ergo sub una sententia ostendit quia Filius Dei, atque filius hominis est. Unde apparet, quemadmodum Christum Dominum in unitate personæ credere debeamus, qui cum sit Filius Dei per quem facti sumus, etiam Filius hominis per assumptionem carnis est factus, ut moreretur, sicut ait Apostolus, propter delicta nostra, ut resurgeret propter justificationem nostram.
+
+℟. Ipse est imago.
+
+Lectio VI. (*Ibid.*)
+
+Justificandis hominibus hoc principaliter opitulatur, quod Unigenitus Dei, etiam Filius hominis esse dignatus est, ut homoousios Patri Deus, id est unius substantiæ, idem homo verus, et secundum carnem matri consubstantialis exsisteret. Utroque gaudemus, quia non nisi utroque salvamur, in nullo dividentes visibilem ab invisibili, corporeum ab incorporeo, passibilem ab impassibili, palpabilem ab impalpabili, formam servi a forma Dei : quia et si unum manet ab æternitate, aliud cœpit a tempore : quæ tamen in unitatem convenerunt, nec separationem possunt habere, nec finem ; dum exaltans et exaltatus, glorificans et glorificatus, ita sibimet inhæserunt, ut sive in omnipotentia, sive in contumelia, nec divina in Christo careant humanis, nec humana divinis.
+
+℟. Gratia nobis et pax.
+
+IN TERTIO NOCTURNO.
+
+Lectio VII.
+
+Lectio sancti Evangelii secundum Joannem. (*Cap.* XVII.)
+
+In illo tempore : Sublevatis Jesus oculis in cœlum, dixit : Pater, venit hora, clarifica Filium tuum, ut Filius tuus clarificet te. Et reliqua.
+
+De Homilia sancti Augustini episcopi. (Tract. 111 *in Joan.*)
+
+In magnam spem Dominus Jesus suos erigit, qua major omnino esse non possit. Audite, et estote in spe gaudentes, propter quod vita ista non amanda, sed toleranda sit, ut esse possitis in ejus tribulatione patientes. Audite, inquam, et quo spes vestra levetur, attendite. Christus Jesus dicit : Filius Dei Unigenitus qui Patri coæternus et æqualis est dicit : Qui propter nos homo factus est, sed, sicut omnis homo, mendax non factus est, dixit : Via, vita, veritas dicit ; qui mundum vicit, de his quibus vicit, dicit, Audite, credite, sperate, desiderate, quod dicit : Pater, inquit, quos dedisti mihi, volo, ut ubi ego sum, et illi sint mecum. Qui sunt isti, quos ait a Patre datos sibi ? Nonne illi de quibus alio loco dicit : Nemo venit ad me, nisi Pater qui misit me traxerit eum? Jam quomodo ea quæ fieri dicit a Patre, faciat et ipse cum Patre, si quid in hoc Evangelio proficimus, novimus. Ipsi sunt ergo quos a Patre accepit, quos et ipse elegit de mundo, atque elegit, ut jam non sint de mundo, sicut non est et ipse de mundo, et sint tamen et jam ipsi mundus, credens et cognoscens, quod Christus a Deo Patre sit missus.
+
+℟. Requievit.
+
+Lectio VIII.
+
+Quapropter omnibus prorsus ovibus suis bonus pastor omnibus membris suis magnum caput promisit hoc præmium, ut ubi ipse est, et nos cum illo simus ; nec poterit fieri nisi quod omnipotenti Patri se velle dixit omnipotens Filius; ibi est enim et Spiritus sanctus pariter æternus, pariter Deus, Spiritus unus duorum, et substantia voluntatis amborum. Nam illud quod dixisse legitur propinquante passione, Verum non quod ego volo, sed quod tu vis, Pater, quasi alia Patris, alia Filii sit voluntas, aut fuerit; sonus est nostræ infirmitatis, quamvis fidelis, quam in se caput nostrum transfiguravit, quando etiam peccata nostra portavit. Unam vero esse Patris et Filii voluntatem, quorum etiam Spiritus unus est, quo adiuncto cognoscimus Trinitatem, et si intelligere nondum permittit infirmitas, credat pietas.
+
+℟. Spiritus Domini.
+
+Lectio IX.
+
+Sed quoniam quibus promiserit, et quam firma sit ista promissio, pro sermonis brevitate jam diximus, hoc ipsum quantum valemus, quid sit quod dignatus est promittere, videamus. Quos dedisti mihi, inquit, volo ut ibi ego sum, et ipsi sint mecum. Quantum attinet ad creaturam in qua factus est ex semine David secundum carnem, nec ipse adhuc erat ubi futurus erat ; sed eo modo dicere potuit, ubi ego sum, quo intelligeremus quod cito fuerat ascensurus in cœlum, ut jam ibi esse diceret, ubi fuerat mox futurus. Potuit et illo modo, quo ante jam dixerat loquens ad Nicodemum : Nemo ascendit ad cœlum, nisi qui descendit de cœlo Filius hominis qui est in cœlo ; nam et ibi non dixit : Erit, sed est, propter unitatem personæ, in qua et Deus homo est, et homo Deus; in cœlo ergo nos futuros esse promisit : illa enim forma servi levata est quam sumpsit ex Virgine, et ad Patris dexteram collocata. Quod vero attinet ad formam Dei, in qua æqualis est Patri, si secundum eam velimus intelligere quod dictum est : Volo, ut ubi ego sum, et ipsi sint mecum, in Patre cum Christo erimus, sed ille sicut ille, nos sicut nos, ubicunque corpore fuerimus. Si enim loca dicenda sunt, et quibus non corpora continentur, et locus est cuique rei ubi est : locus Christi æternus est, ubi semper ipse Pater est, et locus Patris Filius est, quia ego, inquit in Patre et Pater in me est; et locus interea noster ipsi sunt, quia sequitur, ut ipsi in nobis unum sint : et nos locus Dei sumus, quoniam templum ejus sumus, sicut orat pro nobis qui mortuus est pro nobis, ut in ipsis unum simus, quia factus est in pace locus ejus, et habitatio ejus in Sion, quæ nos sumus.
+
+Te Deum laudamus, etc.

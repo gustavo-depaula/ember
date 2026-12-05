@@ -18,20 +18,26 @@
   },
   "composed": 1613,
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "berulle/reglement-oratoire",
   "editions": {
     "fr-FR": {
       "editor": "Jacques-Paul Migne",
       "year": 1856
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvrescompl00br",
-      "edition": "Œuvres complètes du cardinal de Bérulle, éd. Migne, Paris, 1856 (reprint of Bourgoing’s 1644 collected edition); archive.org OCR (ABBYY) of the Toronto copy.",
+      "edition": "Œuvres complètes du cardinal de Bérulle, éd. Migne, Paris, 1856 (reprint of Bourgoing’s 1644 collected edition); archive.org OCR (ABBYY) of the Toronto copy. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary. Residual OCR errors, merged columns and some chapter openings the scan lost remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Bérulle died in 1629; the 1856 edition is public domain."
@@ -41,55 +47,64 @@
     {
       "id": "reglement-01",
       "title": {
-        "fr-FR": "Règlement de la Congrégation de l’Oratoire, partie 1"
+        "fr-FR": "Règlement de la Congrégation de l’Oratoire, partie 1",
+        "pt-BR": "Regra da Congregação do Oratório, parte 1"
       }
     },
     {
       "id": "reglement-02",
       "title": {
-        "fr-FR": "Règlement de la Congrégation de l’Oratoire, partie 2"
+        "fr-FR": "Règlement de la Congrégation de l’Oratoire, partie 2",
+        "pt-BR": "Regra da Congregação do Oratório, parte 2"
       }
     },
     {
       "id": "reglement-03",
       "title": {
-        "fr-FR": "Règlement de la Congrégation de l’Oratoire, partie 3"
+        "fr-FR": "Règlement de la Congrégation de l’Oratoire, partie 3",
+        "pt-BR": "Regra da Congregação do Oratório, parte 3"
       }
     },
     {
       "id": "reglement-04",
       "title": {
-        "fr-FR": "Règlement de la Congrégation de l’Oratoire, partie 4"
+        "fr-FR": "Règlement de la Congrégation de l’Oratoire, partie 4",
+        "pt-BR": "Regra da Congregação do Oratório, parte 4"
       }
     },
     {
       "id": "reglement-05",
       "title": {
-        "fr-FR": "Règlement de la Congrégation de l’Oratoire, partie 5"
+        "fr-FR": "Règlement de la Congrégation de l’Oratoire, partie 5",
+        "pt-BR": "Regra da Congregação do Oratório, parte 5"
       }
     },
     {
       "id": "reglement-06",
       "title": {
-        "fr-FR": "Règlement de la Congrégation de l’Oratoire, partie 6"
+        "fr-FR": "Règlement de la Congrégation de l’Oratoire, partie 6",
+        "pt-BR": "Regra da Congregação do Oratório, parte 6"
       }
     },
     {
       "id": "office-de-jesus-01",
       "title": {
-        "fr-FR": "Office de Jésus (latin), partie 1"
+        "fr-FR": "Office de Jésus (latin), partie 1",
+        "pt-BR": "Ofício de Jesus (latim), parte 1"
       }
     },
     {
       "id": "office-de-jesus-02",
       "title": {
-        "fr-FR": "Office de Jésus (latin), partie 2"
+        "fr-FR": "Office de Jésus (latin), partie 2",
+        "pt-BR": "Ofício de Jesus (latim), parte 2"
       }
     },
     {
       "id": "office-de-jesus-03",
       "title": {
-        "fr-FR": "Office de Jésus (latin), partie 3"
+        "fr-FR": "Office de Jésus (latin), partie 3",
+        "pt-BR": "Ofício de Jesus (latim), parte 3"
       }
     }
   ]
