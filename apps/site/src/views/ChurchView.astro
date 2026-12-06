@@ -5,7 +5,7 @@ import ptBR from '@/lib/i18n/locales/pt-BR'
 import ChurchChanges from '~/components/ChurchChanges.astro'
 import Base from '~/layouts/Base.astro'
 import type { Locale } from '~/lib/locale'
-import { churchById, countryName, nearestChurches, placeOf } from '~/lib/massTimes/data'
+import { churchById, countryName, surroundingsOf } from '~/lib/massTimes/data'
 import { stateAbbreviation } from '~/lib/massTimes/places'
 import { weekLine } from '~/lib/massTimes/summary'
 import { makeT } from '~/lib/massTimes/t'
@@ -16,9 +16,11 @@ interface Props {
   locale: Locale
   alternates: Partial<Record<Locale, string>>
   id: string
+  /** A church of a country not offered to search engines (`isIndexedCountry`). */
+  noindex: boolean
 }
 
-const { locale, alternates, id } = Astro.props
+const { locale, alternates, id, noindex } = Astro.props
 const t = makeT('massTimes', (locale === 'pt-BR' ? ptBR : enUS).massTimes)
 const pt = locale === 'pt-BR'
 const found = await churchById(id)
@@ -29,7 +31,7 @@ const church = {
   city: found.located.city ?? found.city,
   region: found.located.region?.name ?? found.region,
 }
-const { country, region, city, neighbourhood } = await placeOf(found)
+const { country, region, city, neighbourhood, nearby } = await surroundingsOf(found)
 const name = church.longName ?? church.name
 const where = [church.city, church.region].filter(Boolean).join(', ')
 // The title is the church as it is searched, "Paróquia São José, Goiânia (GO)"; the description
@@ -48,7 +50,6 @@ const description = [
   .join(' ')
 const lede = churchLede(church, { name, where: shortWhere, week: masses, locale, appHref: href.landing(locale) })
 const html = churchHtml(church, { t, locale, lede, churchHref: (other) => href.church(locale, other) })
-const nearby = nearestChurches(found, region?.churches ?? country.churches)
 
 const trail = [
   { name: pt ? 'Horários de Missa' : 'Mass times', path: href.section(locale, 'massTimes') },
@@ -75,6 +76,7 @@ const up = trail[trail.length - 2]
   alternates={alternates}
   section="massTimes"
   breadcrumbs={trail}
+  noindex={noindex}
   jsonLd={{
     '@context': 'https://schema.org',
     '@type': 'WebPage',

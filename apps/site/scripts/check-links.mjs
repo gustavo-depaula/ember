@@ -35,11 +35,11 @@ function isThere(url) {
   return known
 }
 
-// A build limited to some books (EMBER_SITE_BOOKS, EMBER_SITE_PLAN) links to chapters it did not build.
+// A build limited to some books (EMBER_SITE_BOOKS) links to chapters it did not build.
 const plan = process.env.EMBER_SITE_PLAN
   ? JSON.parse(readFileSync(process.env.EMBER_SITE_PLAN, 'utf-8'))
   : undefined
-const partial = !!process.env.EMBER_SITE_BOOKS || !!plan?.partial
+const partial = !!process.env.EMBER_SITE_BOOKS
 const bookLink = /^\/(pt\/livros|books)\/[^/]+\//
 // A planned build leaves the pages it did not render as published, and names them.
 const kept = new Set(

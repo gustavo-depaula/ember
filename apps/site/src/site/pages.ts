@@ -2,8 +2,8 @@
 // and so do the sitemap and each page's hreflang links, so a page cannot exist
 // without being reachable and declared.
 import { createHash } from 'node:crypto'
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { dirname } from 'node:path'
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { dirname, join } from 'node:path'
 import { getEntry } from '@/content/contentIndex'
 import { getDrbBooks } from '@/lib/content'
 import { listBookNodes, listBooks } from '~/lib/books'
@@ -12,10 +12,18 @@ import { bootCorpus } from '~/lib/corpus'
 import { calendarYears, liturgyDates } from '~/lib/dates'
 import { officeDates, officeForms } from '~/lib/liturgy'
 import { type Locale, locales } from '~/lib/locale'
-import { cityPageMin, directory } from '~/lib/massTimes/data'
+import {
+  churchById,
+  cityPageMin,
+  directory,
+  isIndexedCountry,
+  placeBySlugs,
+  surroundingsOf,
+} from '~/lib/massTimes/data'
 import { listPrayers } from '~/lib/prayers'
 import { saintsCatalog } from '~/lib/saints'
 import { today } from '~/lib/today'
+import { repoRoot } from '~/platform/paths'
 import {
   type DevDoc,
   href,
@@ -68,6 +76,8 @@ export type PageEntry = {
   alternates: Partial<Record<Locale, string>>
   /** Set when this locale only mirrors another's content: search engines credit that one. */
   canonical?: string
+  /** Built but not offered to search engines: marked noindex and left out of the sitemaps. */
+  noindex?: boolean
 }
 
 type Draft = {
@@ -77,6 +87,7 @@ type Draft = {
   locales?: readonly Locale[]
   /** Whether the corpus has this content in the locale's own language. Defaults to yes. */
   localized?: (locale: Locale) => boolean
+  noindex?: boolean
 }
 
 function catalogDraft(page: Page, id: string, path: (locale: Locale) => string): Draft {
@@ -207,10 +218,12 @@ async function drafts(): Promise<Draft[]> {
   // A country's churches and places are published in its own language only (`churchLocale`).
   for (const country of await directory()) {
     const only = [country.locale]
+    const noindex = !isIndexedCountry(country.code)
     const place = (region?: string, city?: string, neighbourhood?: string) =>
       out.push({
         page: { view: 'place', country: country.code, region, city, neighbourhood },
         locales: only,
+        noindex,
         path: (l) =>
           href.massTimesPlace(
             l,
@@ -231,6 +244,7 @@ async function drafts(): Promise<Draft[]> {
       out.push({
         page: { view: 'church', id: church.id },
         locales: only,
+        noindex,
         path: (l) => href.church(l, church.id),
       })
     }
@@ -273,6 +287,7 @@ function resolve(draft: Draft): PageEntry[] {
     page: draft.page,
     alternates: own.includes(locale) ? alternates : { [locale]: draft.path(locale) },
     canonical: own.includes(locale) ? undefined : draft.path(home),
+    noindex: draft.noindex,
   }))
 }
 
@@ -283,63 +298,175 @@ export function listPages(): Promise<PageEntry[]> {
   return cached
 }
 
-// The page groups a deploy can leave as published, each a function of the inputs
-// digested for it, which all carry the build day: the window of dated pages moves
-// daily, and the first build of a day renders every group afresh.
-const groupOf = (page: Page): string | undefined => {
-  if (['mass', 'latinMass', 'office', 'calendarMonth', 'calendarDay'].includes(page.view))
-    return 'liturgy'
-  if (page.view === 'place' || page.view === 'church') return 'massTimes'
-  return undefined
+// What a deploy may leave as published. A page is a function of the code its view reaches and of
+// its own data; a page whose digest of both is the one the last deploy published is not rendered
+// again. It stays in this list, so the sitemap and hreflang links remain whole, and its path is
+// written out for the upload to keep it in the bucket. The pages read from the whole corpus
+// (books, prayers, saints, …) are rendered every time: they are few.
+//
+// The code is read from the import graph the build itself bundled (scripts/module-graph.mjs): every
+// source file a view reaches, by content. A change to the app's screens, which the website never
+// imports, leaves the pages alone; a change to a church page's code renders every church. Assets
+// keep their content-hashed names and the upload never deletes them, so a page left as published
+// still finds the styles and scripts it was built with.
+
+const router = 'apps/site/src/pages/[...path].astro'
+// Read by every page besides its view: the router, the build's settings and the dependencies.
+const shared = [router, 'apps/site/astro.config.mjs', 'apps/site/seam.mjs', 'pnpm-lock.yaml']
+
+const sha = (...parts: string[]) => {
+  const hash = createHash('sha256')
+  for (const part of parts) hash.update(part).update('\0')
+  return hash.digest('hex').slice(0, 20)
 }
 
-async function groupDigests(code: string, liturgyInputs: string): Promise<Record<string, string>> {
-  const digest = (...parts: string[]) =>
-    createHash('sha256')
-      .update(JSON.stringify([code, isoDate(today), ...parts]))
-      .digest('hex')
-  return {
-    liturgy: digest(liturgyInputs),
-    // The places are grouped from the churches by code, so the churches are the input.
-    massTimes: digest(JSON.stringify((await directory()).map((country) => country.churches))),
+// Each view's component, as the router imports and renders it.
+function viewFiles(): Map<string, string> {
+  const text = readFileSync(join(repoRoot, router), 'utf-8')
+  const imports = new Map(
+    [...text.matchAll(/^import (\w+) from '~\/(views\/[^']+\.astro)'/gm)].map((m) => [
+      m[1],
+      `apps/site/src/${m[2]}`,
+    ]),
+  )
+  const out = new Map<string, string>()
+  for (const [, view, component] of text.matchAll(/page\.view === '(\w+)' && <(\w+)/g)) {
+    // Two components for one view would leave one of them out of the view's code.
+    if (out.has(view)) throw new Error(`The router renders view '${view}' twice`)
+    const file = imports.get(component)
+    if (file) out.set(view, file)
+  }
+  return out
+}
+
+// The digest of the code each view's pages are made with, for the views the graph knows.
+function codeDigests(graph: Record<string, string[]>): Map<string, string> {
+  const contents = new Map<string, string>()
+  const digestOf = (file: string) => {
+    let known = contents.get(file)
+    if (known === undefined) {
+      const path = join(repoRoot, file)
+      known = existsSync(path) ? sha(readFileSync(path, 'binary')) : 'missing'
+      contents.set(file, known)
+    }
+    return known
+  }
+  // Node's own Intl data (country names, dates) prints into pages too. The plan and the churches'
+  // file are paths, what they hold is digested on its own; which countries are indexed is the
+  // entry's `noindex`.
+  const settings = JSON.stringify([
+    process.version,
+    ...Object.entries(process.env)
+      .filter(
+        ([name]) =>
+          name.startsWith('EMBER_SITE_') &&
+          !['EMBER_SITE_PLAN', 'EMBER_SITE_CHURCHES_FILE', 'EMBER_SITE_INDEXED_CHURCHES'].includes(
+            name,
+          ),
+      )
+      .sort(),
+  ])
+  const out = new Map<string, string>()
+  for (const [view, file] of viewFiles()) {
+    if (!graph[file]?.length) continue
+    const reached = new Set<string>()
+    const queue = [file]
+    while (queue.length) {
+      const next = queue.pop() as string
+      if (reached.has(next)) continue
+      reached.add(next)
+      queue.push(...(graph[next] ?? []))
+    }
+    const files = [...new Set([...reached, ...shared])].sort()
+    out.set(view, sha(settings, ...files.map((f) => `${f}:${digestOf(f)}`)))
+  }
+  return out
+}
+
+type Plan = {
+  books: Record<string, string>
+  liturgyInputs: string
+  stateFile: string
+  keptPagesFile: string
+  digestsFile: string
+  graphFile: string
+}
+
+const liturgyViews = ['mass', 'latinMass', 'office', 'calendarMonth', 'calendarDay']
+// The views whose pages may be left as published, each with what it shows besides its code.
+const keptViews = new Set([...liturgyViews, 'chapter', 'church', 'place'])
+
+async function dataDigests(plan: Plan): Promise<(page: Page) => Promise<string | undefined>> {
+  const churchDigests = new Map(
+    (await directory()).flatMap((country) =>
+      country.churches.map((c) => [c.id, sha(JSON.stringify(c))]),
+    ),
+  )
+  const liturgy = sha(plan.liturgyInputs, isoDate(today))
+  return async (page) => {
+    if (page.view === 'chapter') return plan.books[page.id]
+    if (liturgyViews.includes(page.view)) return liturgy
+    if (page.view === 'church') {
+      const church = await churchById(page.id)
+      if (!church) return undefined
+      // The page shows the church and its surroundings and nothing else (`surroundingsOf`).
+      const { nearby, ...places } = await surroundingsOf(church)
+      return sha(
+        churchDigests.get(church.id) as string,
+        JSON.stringify(places),
+        ...nearby.map((n) => `${churchDigests.get(n.church.id)}:${n.km}`),
+      )
+    }
+    if (page.view === 'place') {
+      const { country, region, city, area } = await placeBySlugs(page)
+      const place = area ?? city ?? region ?? country
+      return place && sha(...place.churches.map((c) => churchDigests.get(c.id) as string))
+    }
+    return undefined
   }
 }
 
-// EMBER_SITE_PLAN (written by scripts/plan-build.mjs) names the books whose text
-// changed since the published build. A chapter page is a function of its book's
-// manifest and the site code, so the others are left as published, as is a group
-// of pages whose inputs are those of the published build (`groupOf`). Pages left
-// as published stay in this list, so the sitemap and hreflang links remain whole,
-// but are not rendered, and their paths are written out for the upload to keep
-// them in the bucket.
+// EMBER_SITE_PLAN (written by scripts/plan-build.mjs) names the state of the published build, which
+// holds each page's digest; the pages whose digest is unchanged are left as published (see above).
 export async function pagesToRender(): Promise<PageEntry[]> {
   const all = await listPages()
   const planFile = process.env.EMBER_SITE_PLAN
   if (!planFile) return all
-  const plan = JSON.parse(readFileSync(planFile, 'utf-8')) as {
-    code: string
-    changedBooks: string[]
-    groups: Record<string, string>
-    liturgyInputs: string
-    keptPagesFile: string
-    groupsFile: string
+  const started = Date.now()
+  const plan = JSON.parse(readFileSync(planFile, 'utf-8')) as Plan
+  if (!existsSync(plan.graphFile)) {
+    throw new Error(`The build recorded no module graph at ${plan.graphFile}`)
   }
-  const changed = new Set(plan.changedBooks)
-  const digests = await groupDigests(plan.code, plan.liturgyInputs)
-  const unchangedGroups = new Set(
-    Object.keys(digests).filter((group) => plan.groups[group] === digests[group]),
+  const code = codeDigests(JSON.parse(readFileSync(plan.graphFile, 'utf-8')))
+  // A view meant to be kept whose code went unread would be rendered every time, unseen.
+  const unread = [...keptViews].filter((view) => !code.has(view))
+  if (unread.length) throw new Error(`No code digest for the views ${unread.join(', ')}`)
+  const published: Record<string, string> = existsSync(plan.stateFile)
+    ? (JSON.parse(readFileSync(plan.stateFile, 'utf-8')).pages ?? {})
+    : {}
+  const dataOf = await dataDigests(plan)
+  const digests: Record<string, string> = {}
+  const render: PageEntry[] = []
+  const kept: string[] = []
+  for (const entry of all) {
+    const data = keptViews.has(entry.page.view) ? await dataOf(entry.page) : undefined
+    if (!data) {
+      render.push(entry)
+      continue
+    }
+    const digest = sha(code.get(entry.page.view) as string, data, JSON.stringify(entry))
+    digests[entry.path] = digest
+    if (published[entry.path] === digest) kept.push(entry.path)
+    else render.push(entry)
+  }
+  console.log(
+    `[plan] ${render.length} pages to render, ${kept.length} left as published (${Math.round((Date.now() - started) / 1000)}s to compare)`,
   )
-  console.log(`[plan] page groups left as published: ${[...unchangedGroups].join(', ') || 'none'}`)
-  const isKept = ({ page }: PageEntry) =>
-    (page.view === 'chapter' && !changed.has(page.id)) || unchangedGroups.has(groupOf(page) ?? '')
   mkdirSync(dirname(plan.keptPagesFile), { recursive: true })
-  writeFileSync(plan.groupsFile, JSON.stringify(digests))
+  writeFileSync(plan.digestsFile, JSON.stringify(digests))
   writeFileSync(
     plan.keptPagesFile,
-    all
-      .filter(isKept)
-      .map((entry) => `${entry.path.replace(/^\/|\/$/g, '')}/index.html\n`)
-      .join(''),
+    kept.map((path) => `${path.replace(/^\/|\/$/g, '')}/index.html\n`).join(''),
   )
-  return all.filter((entry) => !isKept(entry))
+  return render
 }

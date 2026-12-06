@@ -26,7 +26,7 @@ export async function sitemapFiles(): Promise<SitemapFile[]> {
   const dates = churchDates(await directory())
   // A page that only mirrors another locale's content is left to that locale.
   const indexable = (await listPages())
-    .filter((e) => !e.canonical && !unlisted.has(e.page.view))
+    .filter((e) => !e.canonical && !e.noindex && !unlisted.has(e.page.view))
     .map((e) => {
       const lastmod = (() => {
         if (e.page.view === 'church') return dates.church.get(e.page.id)

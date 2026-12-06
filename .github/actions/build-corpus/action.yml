@@ -6,9 +6,7 @@ runs:
   steps:
     - name: Install tools
       shell: bash
-      run: |
-        sudo apt-get update && sudo apt-get install -y webp
-        pip install pillow snowballstemmer
+      run: pip install snowballstemmer
 
     # The checkout leaves out the 2 GB of holy-card PNGs. Their list and git's
     # hashes of them are in the index, which is all it takes to see what changed.
@@ -55,6 +53,9 @@ runs:
           find content/art -name '*.png' -exec touch -d '2000-01-01' {} +
           while IFS= read -r f; do touch "$f"; done < "$RUNNER_TEMP/changed-images"
         fi
+        # Only a deploy with new or changed images needs these.
+        sudo apt-get update && sudo apt-get install -y webp
+        pip install pillow
         scripts/convert-webp.sh
         cp "$new" "$old"
 
