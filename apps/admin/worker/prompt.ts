@@ -4,7 +4,7 @@ import type { Case, LirioItem } from './types'
 // Raise this when the brief changes what a review can propose (as when it learned about chapels,
 // then about rites, then about churches outside the parish), so drafts written under the old one are shown as out of date instead of
 // passing for current.
-export const briefVersion = 5
+export const briefVersion = 6
 
 // How a proposal describes a church and its schedule, and how it classifies rites: the same for
 // every brief.
