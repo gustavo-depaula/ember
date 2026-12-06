@@ -269,14 +269,20 @@ function locateBrazil(church: Placed): Located | undefined {
  */
 export function locateAll<T extends Placed>(churches: T[]): Map<T, Located> {
   const out = new Map(churches.map((church) => [church, locateBrazil(church) ?? locate(church)]))
-  const known = churches.filter((church) => out.get(church)?.region)
+  // By country: with the whole world built, a scan of every located church was mostly other countries.
+  const known = new Map<string | null, T[]>()
+  for (const church of churches) {
+    if (!out.get(church)?.region) continue
+    const list = known.get(church.countryCode)
+    if (list) list.push(church)
+    else known.set(church.countryCode, [church])
+  }
   for (const church of churches) {
     const located = out.get(church) as Located
     if (located.region || !stateLists[(church.countryCode ?? '').toUpperCase()]) continue
     let nearest: T | undefined
     let best = Number.POSITIVE_INFINITY
-    for (const other of known) {
-      if (other.countryCode !== church.countryCode) continue
+    for (const other of known.get(church.countryCode) ?? []) {
       const d = (other.lat - church.lat) ** 2 + (other.lng - church.lng) ** 2
       if (d < best) {
         best = d

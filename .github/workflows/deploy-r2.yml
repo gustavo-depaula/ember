@@ -73,7 +73,10 @@ jobs:
     env:
       NODE_OPTIONS: --max-old-space-size=8192
       EMBER_SITE_OF_TEXTS: ${{ vars.SITE_OF_TEXTS }}
-      EMBER_SITE_CHURCHES: ${{ vars.SITE_CHURCHES || 'BR' }}
+      # A page for every church with times, so each `url` the API hands partners is a real page;
+      # search engines are offered only the countries in SITE_INDEXED_CHURCHES.
+      EMBER_SITE_CHURCHES: ${{ vars.SITE_CHURCHES || 'all' }}
+      EMBER_SITE_INDEXED_CHURCHES: ${{ vars.SITE_INDEXED_CHURCHES || 'BR' }}
       EMBER_SITE_ANALYTICS_TOKEN: ${{ vars.SITE_ANALYTICS_TOKEN }}
     steps:
       - uses: actions/checkout@v4
@@ -85,10 +88,15 @@ jobs:
             /*
             !/content/saints/*.png
 
-      # The sitemap dates each page by the last commit to touch its content: the
-      # history's commits and trees, without their files, are a few megabytes.
-      - name: Fetch the history
-        run: git fetch --unshallow --filter=blob:none origin
+      # Two downloads the website needs and the corpus does not, run while the corpus builds and
+      # awaited before the website does. The sitemap dates each page by the last commit to touch
+      # its content: the history's commits and trees, without their files, are a few megabytes.
+      # The churches are the Mass-times directory, whole (apps/site/scripts/church-index.mjs).
+      - name: Start the history and church downloads
+        run: |
+          mkdir -p .deploy
+          (git fetch --unshallow --filter=blob:none origin > .deploy/history.log 2>&1; echo $? > .deploy/history.done) &
+          (node apps/site/scripts/church-index.mjs .deploy/churches.json > .deploy/churches.log 2>&1; echo $? > .deploy/churches.done) &
 
       - uses: ./.github/actions/build-corpus
 
@@ -105,11 +113,22 @@ jobs:
           node apps/site/scripts/plan-build.mjs plan .deploy/site-state.json \
             _site/hearth/v2/catalog.json "$PWD/.deploy/plan.json"
 
+      - name: Install the dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Wait for the history and church downloads
+        run: |
+          for job in history churches; do
+            while [ ! -f .deploy/$job.done ]; do sleep 1; done
+            cat .deploy/$job.log
+            [ "$(cat .deploy/$job.done)" = 0 ] || { echo "$job download failed"; exit 1; }
+          done
+
       - name: Build the website
         env:
           EMBER_SITE_PLAN: ${{ github.workspace }}/.deploy/plan.json
+          EMBER_SITE_CHURCHES_FILE: ${{ github.workspace }}/.deploy/churches.json
         run: |
-          pnpm install --frozen-lockfile
           pnpm --filter @ember/site run build
           pnpm --filter @ember/site run check:links
           cp apps/hearth/index.html _site/index.html
@@ -120,14 +139,14 @@ jobs:
           cp -r apps/site/dist/. _site/
 
       # Assets go up before the pages that name them. The corpus and the deploy's
-      # own state live in the same bucket and are not this job's to touch.
+      # own state live in the same bucket and are not this job's to touch. Assets are never
+      # deleted: a page left as published names the ones it was built with.
       - name: Publish website
         run: |
           python3 scripts/r2-sync.py _site --exclude 'hearth/*' --exclude '_build/*' --last '*.html' \
-            --delete --keep-list .deploy/kept-pages.txt \
+            --delete --keep '_astro/*' --keep-list .deploy/kept-pages.txt \
             --manifest _build/site-manifest.json.gz --changed .deploy/changed.txt $R2_FULL
-          node apps/site/scripts/plan-build.mjs state _site/hearth/v2/catalog.json \
-            .deploy/plan.json .deploy/site-state.json
+          node apps/site/scripts/plan-build.mjs state .deploy/plan.json .deploy/site-state.json
           python3 scripts/r2-sync.py --put _build/site-state.json .deploy/site-state.json
 
       # Bing and the other IndexNow engines hear of the changed pages now, not at their next crawl.

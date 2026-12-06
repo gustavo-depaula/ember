@@ -7,7 +7,7 @@ import {
   cityPageMin,
   countryName,
   type DirectoryChurch,
-  directory,
+  placeBySlugs,
 } from '~/lib/massTimes/data'
 import { stateAbbreviation } from '~/lib/massTimes/places'
 import { href } from '~/routes'
@@ -19,6 +19,8 @@ interface Props {
   region?: string
   city?: string
   neighbourhood?: string
+  /** A place in a country not offered to search engines (`isIndexedCountry`). */
+  noindex: boolean
 }
 
 const {
@@ -28,15 +30,18 @@ const {
   region: regionSlug,
   city: citySlug,
   neighbourhood: areaSlug,
+  noindex,
 } = Astro.props
 const pt = locale === 'pt-BR'
-const country = (await directory()).find((c) => c.code === code)
+const { country, region, city, area } = await placeBySlugs({
+  country: code,
+  region: regionSlug,
+  city: citySlug,
+  neighbourhood: areaSlug,
+})
 if (!country) throw new Error(`No country ${code}`)
-const region = regionSlug ? country.regions.find((r) => r.slug === regionSlug) : undefined
 if (regionSlug && !region) throw new Error(`No region ${code}/${regionSlug}`)
-const city = citySlug ? region?.cities.find((c) => c.slug === citySlug) : undefined
 if (citySlug && !city) throw new Error(`No city ${code}/${regionSlug}/${citySlug}`)
-const area = areaSlug ? city?.neighbourhoods.find((n) => n.slug === areaSlug) : undefined
 if (areaSlug && !area) throw new Error(`No neighbourhood ${code}/${regionSlug}/${citySlug}/${areaSlug}`)
 
 const countryLabel = countryName(code, locale)
@@ -122,7 +127,7 @@ const listed = (() => {
 })()
 ---
 
-<Base locale={locale} title={title} description={description} alternates={alternates} section="massTimes" breadcrumbs={trail}>
+<Base locale={locale} title={title} description={description} alternates={alternates} section="massTimes" breadcrumbs={trail} noindex={noindex}>
   <div class="column">
     <header class="page-head">
       <nav class="t-kicker crumbs" aria-label={pt ? 'Caminho' : 'Breadcrumb'}>

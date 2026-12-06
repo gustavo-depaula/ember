@@ -74,7 +74,9 @@ CONTENT_TYPES = {
 CONTENT_ADDRESSED = re.compile(r"(^|/)blobs/[0-9a-f]{2}/[0-9a-f]{2}/[0-9a-f]{64}$")
 
 REGION = "auto"
-WORKERS = 48
+# R2 takes about half a second over each small object, so the uploads run wide: at 48 a
+# deploy that changed every church page (130,000 files) took over twenty minutes.
+WORKERS = 128
 ATTEMPTS = 5
 
 

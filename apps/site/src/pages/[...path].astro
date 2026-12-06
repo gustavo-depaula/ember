@@ -46,7 +46,7 @@ interface Props {
 }
 
 const { entry } = Astro.props
-const { page, locale, alternates, canonical } = entry
+const { page, locale, alternates, canonical, noindex } = entry
 ---
 
 {page.view === 'home' && <HomeView locale={locale} alternates={alternates} />}
@@ -72,8 +72,8 @@ const { page, locale, alternates, canonical } = entry
 {page.view === 'massTimes' && <MassTimesView locale={locale} alternates={alternates} />}
 {page.view === 'massTimesChanges' && <MassTimesChangesView locale={locale} alternates={alternates} />}
 {page.view === 'churchShell' && <MassTimesView locale={locale} alternates={alternates} church />}
-{page.view === 'church' && <ChurchView locale={locale} alternates={alternates} id={page.id} />}
-{page.view === 'place' && <PlaceView locale={locale} alternates={alternates} country={page.country} region={page.region} city={page.city} neighbourhood={page.neighbourhood} />}
+{page.view === 'church' && <ChurchView locale={locale} alternates={alternates} id={page.id} noindex={!!noindex} />}
+{page.view === 'place' && <PlaceView locale={locale} alternates={alternates} country={page.country} region={page.region} city={page.city} neighbourhood={page.neighbourhood} noindex={!!noindex} />}
 {page.view === 'search' && <SearchView locale={locale} alternates={alternates} />}
 {page.view === 'connect' && <ConnectView locale={locale} alternates={alternates} />}
 {page.view === 'plans' && <PlansView locale={locale} alternates={alternates} />}
