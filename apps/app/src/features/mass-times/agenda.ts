@@ -26,10 +26,6 @@ const dayMs = 86_400_000
 const nowHorizonMs = 3 * 60 * minuteMs
 // A Mass that began a few minutes ago can still be joined; one well under way can't.
 const lateJoinMs = 15 * minuteMs
-// Only the nearest churches compete: a timetable of every church in a wide map view would bury the
-// ones you can reach.
-const candidateChurches = 20
-
 // A wall-clock instant as the bulletin's 24-hour "HH:MM".
 export function clockOf(d: Date): string {
   return `${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')}`
@@ -70,7 +66,6 @@ export function agenda(
 ): AgendaRow[] {
   return (
     churches
-      .slice(0, candidateChurches)
       .flatMap((church) => {
         const now = wallClockNow(church.timezone, at)
         return expandUpcoming(church.services, { from: now, kinds: [kind], perService: 8 }).map(

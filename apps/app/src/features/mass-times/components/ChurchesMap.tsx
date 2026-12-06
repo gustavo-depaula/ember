@@ -1,6 +1,6 @@
 import { lazy, Suspense, useCallback, useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
-import { useWindowDimensions } from 'react-native'
+import { Platform, useWindowDimensions } from 'react-native'
 import { YStack } from 'tamagui'
 import { Typography } from '@/components'
 import type { Cluster } from '@/lib/mass-times'
@@ -27,11 +27,17 @@ const focusOffsetFraction = 0.28
 // Visible span before the first real camera move reports one.
 const fallbackLatitudeDelta = 0.07
 
-// The latitude span a screen `heightPt` tall shows at `zoom` (256-pt tiles, Web Mercator). Computed
-// rather than read from the last camera report: Android's MapLibre reports no camera until the map
-// first moves, so a pin tapped straight away was offset by a guess and landed under the sheet.
-function visibleLatitudeSpan(heightPt: number, zoom: number, latitude: number): number {
-  return (heightPt * 360 * Math.cos((latitude * Math.PI) / 180)) / (256 * 2 ** zoom)
+// The latitude span a screen `heightPt` tall shows at `zoom` (Web Mercator), where the world at zoom 0
+// is `worldPt` wide. Computed rather than read from the last camera report: Android's MapLibre
+// reports no camera until the map first moves, so a pin tapped straight away was offset by a guess
+// and landed under the sheet.
+function visibleLatitudeSpan(
+  heightPt: number,
+  worldPt: number,
+  zoom: number,
+  latitude: number,
+): number {
+  return (heightPt * 360 * Math.cos((latitude * Math.PI) / 180)) / (worldPt * 2 ** zoom)
 }
 
 // The full-bleed map canvas behind the sheet: it drives the camera through the native ref (auto-center
@@ -56,7 +62,12 @@ export function ChurchesMap({
 }) {
   const { t } = useTranslation()
   const { location } = nearby
-  const { height: windowHeight } = useWindowDimensions()
+  const { height: windowHeight, width: windowWidth } = useWindowDimensions()
+  // A zoom level's scale differs by platform. MapLibre on Android counts 256-pt tiles. expo-maps on
+  // iOS fits 360 / 2^zoom degrees of longitude across the whole map (MapUtils.swift), so the world at
+  // zoom 0 is as wide as the screen. Taken as 256 there, the offset came out half again too large
+  // on a phone and put the church at the top edge of the map instead of above the sheet.
+  const worldPt = Platform.OS === 'ios' ? windowWidth : 256
 
   const mapRef = useRef<MapHandle>(null)
   // The native view takes its first camera from this; later moves go through the ref. Captured once so
@@ -143,13 +154,13 @@ export function ChurchesMap({
       return
     }
     if (fLat == null || fLng == null) return
-    const offset = visibleLatitudeSpan(windowHeight, userZoom, fLat) * focusOffsetFraction
+    const offset = visibleLatitudeSpan(windowHeight, worldPt, userZoom, fLat) * focusOffsetFraction
     mapRef.current?.setCameraPosition({
       coordinates: { latitude: fLat - offset, longitude: fLng },
       zoom: userZoom,
     })
     mapRef.current?.select(fId)
-  }, [fId, fLat, fLng, windowHeight])
+  }, [fId, fLat, fLng, windowHeight, worldPt])
 
   return (
     <YStack flex={1}>
