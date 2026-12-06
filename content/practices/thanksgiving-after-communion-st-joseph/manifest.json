@@ -1,0 +1,90 @@
+{
+	"id": "thanksgiving-after-communion-st-joseph",
+	"form": "prayer",
+	"icon": "eucharist",
+	"alternativeTo": {
+		"id": "thanksgiving-after-communion",
+		"label": {
+			"ca": "Oració a sant Josep",
+			"da": "Bøn til den hellige Josef",
+			"en-US": "Prayer to St. Joseph after Communion",
+			"es": "Oración a S. José",
+			"fr": "Prière à Saint Joseph",
+			"hr": "Molitva svetom Josipu",
+			"hu": "Ima Szent Józsefhez tisztaságért",
+			"it": "Preghiera a san Giuseppe",
+			"la": "Orátio ad S. Ioseph",
+			"pt-BR": "Oração a São José depois da Comunhão",
+			"pt-PT": "Oração a São José",
+			"ro": "Rugăciune către Sf. Iosif",
+			"sl": "Molitev k sv. Jožefu",
+			"sv": "Bön till den helige Josef"
+		},
+		"description": {
+			"en-US": "*Virginum custos* — to the guardian of Jesus and Mary, asking to serve them with a pure mind, heart and body.",
+			"pt-BR": "*Virginum custos* — ao guarda de Jesus e de Maria, pedindo para os servir com a mente, o coração e o corpo puros."
+		},
+		"order": 8
+	},
+	"name": {
+		"en-US": "Thanksgiving after Communion — Prayer to St. Joseph after Communion",
+		"pt-BR": "Ação de Graças depois da Comunhão — Oração a São José depois da Comunhão"
+	},
+	"source": {
+		"en-US": "Opus Dei, *Pocket Prayer Book* — [opusdei.org](https://opusdei.org/en/prayers/section/?section1=302&section2=)",
+		"pt-BR": "Opus Dei, *Devocionário* — [opusdei.org](https://opusdei.org/pt-br/prayers/section/?section1=197&section2=)"
+	},
+	"categories": [
+		"daily",
+		"eucharistic"
+	],
+	"estimatedMinutes": 5,
+	"flowMode": "scroll",
+	"completion": "flow-end",
+	"description": {
+		"en-US": "The minutes after Communion, given to the Lord in thanksgiving: one of the prayers of the Pocket Prayer Book, or the Canticle of the Three Children with Psalm 150.",
+		"pt-BR": "Os minutos depois da Comunhão, dados ao Senhor em ação de graças: uma das orações do Devocionário, ou o Cântico dos três jovens com o Salmo 150."
+	},
+	"tags": [
+		"opus-dei",
+		"thanksgiving",
+		"communion",
+		"mass"
+	],
+	"defaults": {
+		"sortOrder": 3,
+		"slots": [
+			{
+				"schedule": {
+					"type": "daily"
+				},
+				"time": "07:30",
+				"tier": "ideal",
+				"enabled": false
+			}
+		]
+	},
+	"flow": {
+		"sections": [
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "After Communion, a few minutes alone with the Lord just received.",
+					"pt-BR": "Depois de comungar, alguns minutos a sós com o Senhor que se acaba de receber."
+				}
+			},
+			{
+				"type": "heading",
+				"text": {
+					"en-US": "Prayer to St. Joseph after Communion",
+					"pt-BR": "Oração a São José depois da Comunhão"
+				}
+			},
+			{
+				"type": "prayer",
+				"ref": "prayer-to-st-joseph-after-mass",
+				"bare": true
+			}
+		]
+	}
+}

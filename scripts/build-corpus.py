@@ -550,6 +550,14 @@ def build_practices(b: Builder) -> None:
         elif flow_path.is_file():
             with flow_path.open(encoding="utf-8") as fh:
                 flow_data = json.load(fh)
+            # A flow's `data` may name a file beside it, so two practices can
+            # read one list (`"data": "../rosary/mysteries.json"`).
+            if isinstance(flow_data.get("data"), str):
+                data_path = (flow_path.parent / flow_data["data"]).resolve()
+                if not data_path.is_file():
+                    raise SystemExit(f"practice {pid}: flow `data` points at missing {flow_data['data']}")
+                with data_path.open(encoding="utf-8") as fh:
+                    flow_data = {**flow_data, "data": json.load(fh)}
             if pid in embedded:
                 # Fragments and image paths are only resolved when a practice is
                 # opened on its own, never when it is embedded.

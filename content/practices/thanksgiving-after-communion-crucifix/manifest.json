@@ -1,0 +1,87 @@
+{
+	"id": "thanksgiving-after-communion-crucifix",
+	"form": "prayer",
+	"icon": "eucharist",
+	"alternativeTo": {
+		"id": "thanksgiving-after-communion",
+		"label": {
+			"en-US": "Prayer Before a Crucifix",
+			"pt-BR": "Oração Diante do Crucifixo",
+			"la": "En Ego, O Bone et Dulcissime Iesu",
+			"ca": "A Jesús Crucificat",
+			"da": "Bøn till vor Herre, den korfæstede Jesus Kristus",
+			"es": "A Jesús Crucificado",
+			"fr": "Prière à notre Seigneur Jésus Christ crucifié",
+			"hr": "Molitva pred Raspetim",
+			"hu": "Búcsúima a megfeszített Jézushoz",
+			"it": "Orazione al Santissimo Crocifisso",
+			"pt-PT": "Oração a Jesus Crucificado",
+			"ro": "Rugăciune către Isus răstignit",
+			"sk": "Modlitba k Ukrižovanému P. J. K.",
+			"sl": "Molitev pred križanim Jezusom",
+			"sv": "En bön till vår korsfäste Herre Jesus Kristus"
+		},
+		"description": {
+			"en-US": "Prayer Before a Crucifix",
+			"pt-BR": "Oração Diante do Crucifixo"
+		},
+		"order": 5
+	},
+	"name": {
+		"en-US": "Thanksgiving after Communion — Prayer Before a Crucifix",
+		"pt-BR": "Ação de Graças depois da Comunhão — Oração Diante do Crucifixo"
+	},
+	"categories": [
+		"daily",
+		"eucharistic"
+	],
+	"estimatedMinutes": 5,
+	"flowMode": "scroll",
+	"completion": "flow-end",
+	"description": {
+		"en-US": "The minutes after Communion, given to the Lord in thanksgiving: one of the prayers of the Pocket Prayer Book, or the Canticle of the Three Children with Psalm 150.",
+		"pt-BR": "Os minutos depois da Comunhão, dados ao Senhor em ação de graças: uma das orações do Devocionário, ou o Cântico dos três jovens com o Salmo 150."
+	},
+	"tags": [
+		"opus-dei",
+		"thanksgiving",
+		"communion",
+		"mass"
+	],
+	"defaults": {
+		"sortOrder": 3,
+		"slots": [
+			{
+				"schedule": {
+					"type": "daily"
+				},
+				"time": "07:30",
+				"tier": "ideal",
+				"enabled": false
+			}
+		]
+	},
+	"flow": {
+		"sections": [
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "After Communion, a few minutes alone with the Lord just received.",
+					"pt-BR": "Depois de comungar, alguns minutos a sós com o Senhor que se acaba de receber."
+				}
+			},
+			{
+				"type": "heading",
+				"text": {
+					"en-US": "Prayer Before a Crucifix",
+					"pt-BR": "Oração Diante do Crucifixo"
+				}
+			},
+			{
+				"type": "prayer",
+				"ref": "prayer-before-crucifix",
+				"bare": true
+			}
+		]
+	}
+}

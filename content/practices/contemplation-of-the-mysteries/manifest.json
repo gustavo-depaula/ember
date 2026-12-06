@@ -1,0 +1,43 @@
+{
+	"id": "contemplation-of-the-mysteries",
+	"icon": "rosary",
+	"source": {
+		"en-US": "A norm of the plan of life of Opus Dei. Mysteries and meditations from Ember's Rosary.",
+		"pt-BR": "Norma do plano de vida do Opus Dei. Mistérios e meditações do Terço do Ember."
+	},
+	"name": {
+		"en-US": "Contemplating the Mysteries",
+		"pt-BR": "Contemplação dos Mistérios"
+	},
+	"categories": [
+		"daily",
+		"marian",
+		"contemplative"
+	],
+	"estimatedMinutes": 10,
+	"flowMode": "scroll",
+	"completion": "flow-end",
+	"flow": "flow.json",
+	"description": {
+		"en-US": "The mysteries of the Rosary not prayed today, contemplated through the day.",
+		"pt-BR": "Os mistérios do Terço que não se rezam hoje, contemplados ao longo do dia."
+	},
+	"tags": [
+		"opus-dei",
+		"rosary",
+		"mysteries",
+		"marian"
+	],
+	"defaults": {
+		"sortOrder": 40,
+		"slots": [
+			{
+				"schedule": {
+					"type": "daily"
+				},
+				"time": "18:20",
+				"tier": "ideal"
+			}
+		]
+	}
+}

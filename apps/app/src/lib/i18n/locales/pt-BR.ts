@@ -548,6 +548,9 @@ export default {
     ordinal3: 'ª',
     ordinalN: 'ª',
     last: 'Última',
+    // "3º dom" on the plan's string: Saturday and Sunday take the masculine.
+    nthShort: { '1': '1ª', '2': '2ª', '3': '3ª', '4': '4ª', '5': '5ª', '-1': 'últ.' },
+    nthShortMasc: { '1': '1º', '2': '2º', '3': '3º', '4': '4º', '5': '5º', '-1': 'últ.' },
   },
 
   dayPart: {

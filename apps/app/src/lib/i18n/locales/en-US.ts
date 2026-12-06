@@ -544,6 +544,8 @@ export default {
     ordinal3: 'rd',
     ordinalN: 'th',
     last: 'Last',
+    nthShort: { '1': '1st', '2': '2nd', '3': '3rd', '4': '4th', '5': '5th', '-1': 'last' },
+    nthShortMasc: { '1': '1st', '2': '2nd', '3': '3rd', '4': '4th', '5': '5th', '-1': 'last' },
   },
 
   dayPart: {

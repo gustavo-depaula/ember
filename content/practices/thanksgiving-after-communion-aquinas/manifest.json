@@ -1,0 +1,79 @@
+{
+	"id": "thanksgiving-after-communion-aquinas",
+	"form": "prayer",
+	"icon": "eucharist",
+	"alternativeTo": {
+		"id": "thanksgiving-after-communion",
+		"label": {
+			"en-US": "Prayer After Communion (Aquinas)",
+			"pt-BR": "Oração Depois da Comunhão (Aquino)",
+			"la": "Post Communionem"
+		},
+		"description": {
+			"en-US": "St. Thomas Aquinas's thanksgiving after Holy Communion — *Gratias tibi ago, Domine sancte* — asking that the sacrament received become defense, growth in virtue, and a sure pledge of the eternal banquet.",
+			"pt-BR": "Ação de graças de Santo Tomás de Aquino depois da Sagrada Comunhão — *Gratias tibi ago, Domine sancte* — pedindo que o sacramento recebido se torne defesa, crescimento em virtude e penhor seguro do banquete eterno."
+		},
+		"order": 2
+	},
+	"name": {
+		"en-US": "Thanksgiving after Communion — Prayer After Communion (Aquinas)",
+		"pt-BR": "Ação de Graças depois da Comunhão — Oração Depois da Comunhão (Aquino)"
+	},
+	"source": {
+		"en-US": "Portuguese text: Opus Dei, *Devocionário* — [opusdei.org](https://opusdei.org/pt-br/prayers/section/?section1=197&section2=)",
+		"pt-BR": "Opus Dei, *Devocionário* — [opusdei.org](https://opusdei.org/pt-br/prayers/section/?section1=197&section2=)"
+	},
+	"categories": [
+		"daily",
+		"eucharistic"
+	],
+	"estimatedMinutes": 5,
+	"flowMode": "scroll",
+	"completion": "flow-end",
+	"description": {
+		"en-US": "The minutes after Communion, given to the Lord in thanksgiving: one of the prayers of the Pocket Prayer Book, or the Canticle of the Three Children with Psalm 150.",
+		"pt-BR": "Os minutos depois da Comunhão, dados ao Senhor em ação de graças: uma das orações do Devocionário, ou o Cântico dos três jovens com o Salmo 150."
+	},
+	"tags": [
+		"opus-dei",
+		"thanksgiving",
+		"communion",
+		"mass"
+	],
+	"defaults": {
+		"sortOrder": 3,
+		"slots": [
+			{
+				"schedule": {
+					"type": "daily"
+				},
+				"time": "07:30",
+				"tier": "ideal",
+				"enabled": false
+			}
+		]
+	},
+	"flow": {
+		"sections": [
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "After Communion, a few minutes alone with the Lord just received.",
+					"pt-BR": "Depois de comungar, alguns minutos a sós com o Senhor que se acaba de receber."
+				}
+			},
+			{
+				"type": "heading",
+				"text": {
+					"en-US": "Prayer After Communion (Aquinas)",
+					"pt-BR": "Oração Depois da Comunhão (Aquino)"
+				}
+			},
+			{
+				"type": "prayer",
+				"ref": "aquinas-after-communion",
+				"bare": true
+			}
+		]
+	}
+}

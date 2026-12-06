@@ -1,0 +1,50 @@
+{
+	"id": "mortification-for-the-father",
+	"icon": "cross",
+	"source": {
+		"en-US": "A norm of the plan of life of Opus Dei.",
+		"pt-BR": "Norma do plano de vida do Opus Dei."
+	},
+	"name": {
+		"en-US": "Mortification for the Father",
+		"pt-BR": "Mortificação pelo Padre"
+	},
+	"categories": [
+		"daily",
+		"penitential"
+	],
+	"estimatedMinutes": 1,
+	"flowMode": "scroll",
+	"completion": "flow-end",
+	"description": {
+		"en-US": "A small, concrete mortification, offered each day for the Father and his intentions.",
+		"pt-BR": "Uma mortificação pequena e concreta, oferecida a cada dia pelo Padre e por suas intenções."
+	},
+	"tags": [
+		"opus-dei",
+		"penance",
+		"mortification"
+	],
+	"defaults": {
+		"sortOrder": 12,
+		"slots": [
+			{
+				"schedule": {
+					"type": "daily"
+				},
+				"tier": "ideal"
+			}
+		]
+	},
+	"flow": {
+		"sections": [
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Offer today a small, concrete mortification for the Father and his intentions.",
+					"pt-BR": "Ofereça hoje uma mortificação pequena e concreta pelo Padre e por suas intenções."
+				}
+			}
+		]
+	}
+}

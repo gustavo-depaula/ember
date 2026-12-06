@@ -42,7 +42,8 @@
 					"ref": "practice/mental-prayer-opus-dei",
 					"seeAlso": ["collection/mental-prayer"]
 				},
-				{ "kind": "item", "ref": "practice/mass" }
+				{ "kind": "item", "ref": "practice/mass" },
+				{ "kind": "item", "ref": "practice/thanksgiving-after-communion" }
 			]
 		},
 		{
@@ -61,7 +62,8 @@
 				{ "kind": "item", "ref": "practice/angelus" },
 				{ "kind": "item", "ref": "practice/particular-examination" },
 				{ "kind": "item", "ref": "practice/visit-blessed-sacrament" },
-				{ "kind": "item", "ref": "practice/preces-opus-dei" }
+				{ "kind": "item", "ref": "practice/preces-opus-dei" },
+				{ "kind": "item", "ref": "practice/mortification-for-the-father" }
 			]
 		},
 		{
@@ -99,7 +101,9 @@
 					"ref": "practice/rosary",
 					"seeAlso": ["collection/marian"]
 				},
-				{ "kind": "item", "ref": "practice/three-hail-marys-opus-dei" }
+				{ "kind": "item", "ref": "practice/three-hail-marys-opus-dei" },
+				{ "kind": "item", "ref": "practice/contemplation-of-the-mysteries" },
+				{ "kind": "item", "ref": "practice/hail-holy-queen" }
 			]
 		},
 		{
