@@ -117,6 +117,44 @@ const flow = await (await blob(manifest.flowHash.hash)).json()`
     ),
   ]
 
+  // How Ember's own app asks for corrections (apps/app: ChurchFeedback, ContributionsSheet), and
+  // what the moderation desk weighs (apps/admin/worker/prompt.ts): a partner's form should feed it
+  // the same evidence.
+  const suggestions = [
+    l(
+      '**Put the two actions beside the times.** Under a church’s schedule offer “These times are right” and “Suggest a correction”, in place, not behind a menu: people notice a wrong time while reading it. Confirming is one tap with no form (`POST /churches/{id}/verify`); send `serviceId` when they confirm one time rather than the whole church.',
+      '**Ponha as duas ações ao lado dos horários.** Abaixo dos horários de uma igreja, ofereça “Os horários estão certos” e “Sugerir correção”, ali mesmo, não num menu: as pessoas percebem um horário errado enquanto o leem. Confirmar é um toque, sem formulário (`POST /churches/{id}/verify`); envie `serviceId` quando confirmarem um horário e não a igreja toda.',
+    ),
+    l(
+      '**Ask for a photo of the bulletin first.** A photo of the parish bulletin, notice board or door is the evidence a moderator trusts most, and a whole bulletin lets them fix every time at once, not only the one reported. Make the camera the most visible part of the form. Upload each photo as it is picked (`POST /churches/{id}/corrections/attachments`, at most 1 MB, so scale it down first), show it as a thumbnail that can be removed, and send the keys in `attachmentKeys`, up to 10.',
+      '**Peça primeiro uma foto do boletim.** Uma foto do boletim da paróquia, do mural ou da porta é a prova em que o moderador mais confia, e um boletim inteiro permite corrigir todos os horários de uma vez, não só o relatado. Deixe a câmera como a parte mais visível do formulário. Envie cada foto assim que for escolhida (`POST /churches/{id}/corrections/attachments`, até 1 MB, então reduza-a antes), mostre-a como miniatura que pode ser removida e mande as chaves em `attachmentKeys`, até 10.',
+    ),
+    l(
+      '**A note is enough; structure is a bonus.** A free-text box with a precise prompt, such as “Which day and time is wrong, and what is it now?”, serves every case as `kind: "note"`. When your screen already knows which time was tapped, send `edit_service` with its `serviceId`, or `add_service` for a missing one; never make people fill in a recurrence rule.',
+      '**Uma observação basta; estrutura é um extra.** Uma caixa de texto livre com uma pergunta precisa, como “Que dia e horário está errado, e qual é o certo?”, atende a todos os casos como `kind: "note"`. Quando a sua tela já sabe qual horário foi tocado, envie `edit_service` com o `serviceId`, ou `add_service` para um que falta; nunca peça às pessoas que preencham uma regra de recorrência.',
+    ),
+    l(
+      '**Make closure its own explicit choice.** “This church has closed for good” is a separate checkbox or option that sends `flag_closed` (with a `serviceId`, a single Mass that has ended). A church closed for renovation or for one week is a note, not a closure.',
+      '**Fechamento é uma escolha à parte e explícita.** “Esta igreja fechou de vez” é uma caixa ou opção separada que envia `flag_closed` (com um `serviceId`, um único horário que deixou de existir). Uma igreja fechada para reforma ou por uma semana é uma observação, não um fechamento.',
+    ),
+    l(
+      '**Offer, never require, an email.** An optional field, saying why: “We’ll write to you once it’s reviewed.” Fill it in when you already know the person’s address and let them clear it. Send it as `contact` with the language to write in; it is deleted once the reply is sent.',
+      '**Ofereça um email, nunca o exija.** Um campo opcional, dizendo para quê: “Escrevemos para você quando for revisada.” Preencha-o quando já souber o endereço da pessoa e deixe-a apagá-lo. Envie-o como `contact`, com o idioma em que escrever; ele é apagado depois que a resposta é enviada.',
+    ),
+    l(
+      '**Say what happens next, and show the outcome.** After sending, thank them and say that a person reviews each suggestion before the directory changes; never show the change as if it were already made. Keep the `id` the API returns and list the person’s suggestions with their state from `GET /corrections?ids=…`: `pending`, `accepted`, `rejected` or `duplicate`. Seeing one accepted is what brings people back to send the next.',
+      '**Diga o que acontece depois, e mostre o resultado.** Depois de enviar, agradeça e diga que uma pessoa revisa cada sugestão antes de o diretório mudar; nunca mostre a mudança como se já estivesse feita. Guarde o `id` que a API devolve e liste as sugestões da pessoa com o estado vindo de `GET /corrections?ids=…`: `pending`, `accepted`, `rejected` ou `duplicate`. Ver uma aceita é o que traz as pessoas de volta para mandar a próxima.',
+    ),
+    l(
+      '**Keep the form when sending fails.** On an error leave everything as typed, photos included, so trying again is one tap. A `429` means this person sent too many in a minute: ask them to wait a moment.',
+      '**Mantenha o formulário se o envio falhar.** Num erro deixe tudo como foi digitado, fotos incluídas, para que tentar de novo seja um toque. Um `429` quer dizer que a pessoa enviou demais em um minuto: peça que espere um pouco.',
+    ),
+    l(
+      '**Only what a person said.** Send a confirmation or a correction only when someone chose to: never on page view, never in bulk, never written by a model on their behalf. With a partner token, what your users report is `verification: "crowd"`; keep `verified` for what your own team checked with the parish, and say how in `evidence`.',
+      '**Só o que uma pessoa disse.** Envie uma confirmação ou uma correção só quando alguém escolheu fazê-lo: nunca ao abrir a página, nunca em lote, nunca escrita por um modelo em nome da pessoa. Com um token de parceiro, o que os seus usuários relatam é `verification: "crowd"`; reserve `verified` para o que a sua própria equipe conferiu com a paróquia, e diga como em `evidence`.',
+    ),
+  ]
+
   const sources = [
     {
       path: 'apps/backend',
@@ -193,6 +231,14 @@ const flow = await (await blob(manifest.flowHash.hash)).json()`
         : undefined,
     },
     manners: { title: l('Using it well', 'Bom uso'), items: manners },
+    suggestions: {
+      title: l('Collecting suggestions from your users', 'Recebendo sugestões dos seus usuários'),
+      intro: l(
+        'Ember’s times stay right because the people who go to Mass tell us when they change. If your app shows them, let your users do the same. This is how Ember’s own app asks, and what makes a suggestion quick to accept.',
+        'Os horários do Ember se mantêm certos porque quem vai à Missa nos avisa quando mudam. Se o seu aplicativo os mostra, deixe os seus usuários fazerem o mesmo. É assim que o próprio aplicativo do Ember pede, e é isso que torna uma sugestão rápida de aceitar.',
+      ),
+      items: suggestions,
+    },
     sources: { title: l('Source', 'Código-fonte'), items: sources },
     shellLabel: l('Shell', 'Terminal'),
   }

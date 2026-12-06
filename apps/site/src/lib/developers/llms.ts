@@ -7,8 +7,8 @@ const summaries: Record<DevDoc, { title: string; en: string; pt: string; ptTitle
   overview: {
     title: 'Overview',
     ptTitle: 'Visão geral',
-    en: 'what is open, a quick start, and how to use it well',
-    pt: 'o que está aberto, primeiros passos e bom uso',
+    en: 'what is open, a quick start, how to use it well, and how to collect suggestions from your users',
+    pt: 'o que está aberto, primeiros passos, bom uso e como receber sugestões dos seus usuários',
   },
   api: {
     title: 'Mass-times API',

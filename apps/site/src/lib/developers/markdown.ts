@@ -81,6 +81,9 @@ function overviewMarkdown(locale: Locale, site: URL): string {
     ...(page.start.prayer ? [page.start.prayer.intro, fence(page.start.prayer.code, 'js')] : []),
     `## ${page.manners.title}`,
     page.manners.items.map((m) => `- ${m}`).join('\n'),
+    `## ${page.suggestions.title}`,
+    page.suggestions.intro,
+    page.suggestions.items.map((m) => `- ${m}`).join('\n'),
     `## ${page.sources.title}`,
     page.sources.items.map((s) => `- [${s.path}](${s.url}): ${s.what}`).join('\n'),
   ]

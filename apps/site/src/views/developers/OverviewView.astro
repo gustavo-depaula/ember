@@ -15,6 +15,7 @@ const page = overviewPage(locale, Astro.site ?? new URL('https://ember.dpgu.me')
 const toc = [
   { id: 'start', label: page.start.title },
   { id: 'manners', label: page.manners.title },
+  { id: 'suggestions', label: page.suggestions.title },
   { id: 'source', label: page.sources.title },
 ]
 ---
@@ -48,6 +49,14 @@ const toc = [
     <h2 class="t-section">{page.manners.title}</h2>
     <ul class="dev-list">
       {page.manners.items.map((m) => <li set:html={inline(m)} />)}
+    </ul>
+  </section>
+
+  <section class="dev-section" id="suggestions">
+    <h2 class="t-section">{page.suggestions.title}</h2>
+    <p set:html={inline(page.suggestions.intro)} />
+    <ul class="dev-list">
+      {page.suggestions.items.map((m) => <li set:html={inline(m)} />)}
     </ul>
   </section>
 
