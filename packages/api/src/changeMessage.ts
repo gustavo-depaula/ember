@@ -1,12 +1,12 @@
 import type { ProposedService } from './moderation'
 import {
   bulletinOrder,
-  celebrationLabels,
   describeService,
   diffSchedule,
   type Lang,
   riteLabels,
   serviceKinds,
+  wordCelebrationLabels,
 } from './schedule'
 import type { Church, moderationChange, Service } from './schema'
 
@@ -30,7 +30,7 @@ const words = {
     confirmed: 'Confirmed',
     by: 'by the Ember Mass-times directory',
     serviceFields: {
-      celebration: 'held as',
+      heldAsWordCelebration: 'held as',
       rite: 'rite',
       language: 'language',
       locationNote: 'place',
@@ -85,7 +85,7 @@ const words = {
     confirmed: 'Confirmado em',
     by: 'pelo diretório de horários de Missa do Ember',
     serviceFields: {
-      celebration: 'celebrada como',
+      heldAsWordCelebration: 'celebrada como',
       rite: 'rito',
       language: 'idioma',
       locationNote: 'local',
@@ -163,7 +163,7 @@ export type ChangedChurch = {
 }
 
 const serviceFields = [
-  'celebration',
+  'heldAsWordCelebration',
   'rite',
   'language',
   'locationNote',
@@ -183,8 +183,8 @@ function withServiceFields(
   const t = words[lang]
   const shown = (key: (typeof serviceFields)[number]) => {
     const value = service[key]
-    if (key === 'celebration')
-      return value ? celebrationLabels[lang][value as 'word' | 'either'] : t.kinds.mass
+    if (key === 'heldAsWordCelebration')
+      return value ? wordCelebrationLabels[lang][value as 'always' | 'sometimes'] : t.kinds.mass
     if (!value) return t.none
     return key === 'rite' ? (riteLabels[value] ?? value) : value
   }

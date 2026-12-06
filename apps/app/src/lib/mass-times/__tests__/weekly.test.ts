@@ -18,12 +18,12 @@ describe('weeklySchedule', () => {
       'mass',
     )
     expect(days).toEqual([
-      { dow: 0, times: ['08:30', '18:00'], celebrations: {} },
-      { dow: 1, times: ['12:15'], celebrations: {} },
-      { dow: 2, times: ['12:15'], celebrations: {} },
-      { dow: 3, times: ['12:15'], celebrations: {} },
-      { dow: 4, times: ['12:15'], celebrations: {} },
-      { dow: 5, times: ['07:00', '12:15'], celebrations: {} },
+      { dow: 0, times: ['08:30', '18:00'], wordCelebrations: {} },
+      { dow: 1, times: ['12:15'], wordCelebrations: {} },
+      { dow: 2, times: ['12:15'], wordCelebrations: {} },
+      { dow: 3, times: ['12:15'], wordCelebrations: {} },
+      { dow: 4, times: ['12:15'], wordCelebrations: {} },
+      { dow: 5, times: ['07:00', '12:15'], wordCelebrations: {} },
     ])
   })
 
@@ -32,7 +32,7 @@ describe('weeklySchedule', () => {
       [svc('FREQ=WEEKLY;BYDAY=SA', '16:00', 'confession'), svc('FREQ=WEEKLY;BYDAY=SU', '10:00')],
       'mass',
     )
-    expect(days).toEqual([{ dow: 0, times: ['10:00'], celebrations: {} }])
+    expect(days).toEqual([{ dow: 0, times: ['10:00'], wordCelebrations: {} }])
   })
 
   it('sets monthly and seasonal rules apart from the weekly grid', () => {

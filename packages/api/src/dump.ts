@@ -84,7 +84,7 @@ export type ChurchDump = {
 export type ServiceDump = {
   kind: ServiceKind
   rite?: Rite // Mass only; omit for confession/adoration
-  celebration?: 'word' | 'either' // Mass only: a Celebration of the Word instead, always or at times
+  heldAsWordCelebration?: 'always' | 'sometimes' // Mass only: a Celebration of the Word instead, always or at times
   language?: string // ISO 639 (e.g. 'en', 'pt', 'la')
   rrule: string // iCal RRULE, ONE pattern at ONE time (e.g. 'FREQ=WEEKLY;BYDAY=SU'). Union = multiple rows.
   startTime: string // 'HH:MM' local wall-clock

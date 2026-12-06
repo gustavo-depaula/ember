@@ -178,6 +178,10 @@ for (const service of church.services.filter((s) => s.kind === 'mass')) {
           "Um bundler o aceita como está. No Node puro, o rrule não tem exports nomeados: escreva `import rrule from 'rrule'` e `const { RRule, RRuleSet } = rrule`.",
         ),
         l(
+          'A Mass may carry `heldAsWordCelebration`. `"always"`: the slot is a Celebration of the Word (in Brazil, a Celebração da Palavra, led by lay ministers when no priest is available), not a Mass. `"sometimes"`: on some days it is a Mass and on others a Celebration of the Word, and people learn which only on arrival, so there are no dates to give. Keep it among the Masses, and show it beside the time, as in “10:00 · Mass or Celebration of the Word”.',
+          'Uma Missa pode trazer `heldAsWordCelebration`. `"always"`: o horário é uma Celebração da Palavra, conduzida por ministros leigos na falta de padre, e não uma Missa. `"sometimes"`: em alguns dias é Missa e em outros Celebração da Palavra, e as pessoas só sabem ao chegar, por isso não há datas a informar. Mantenha-o entre as Missas e mostre o aviso junto ao horário, como em “10h · Missa ou Celebração da Palavra”.',
+        ),
+        l(
           'Where no structured schedule is on record (`hasStructuredSchedule` is false), the parish’s own wording is in `texts`, as it was published.',
           'Quando não há horário estruturado registrado (`hasStructuredSchedule` é falso), o texto da própria paróquia está em `texts`, como foi publicado.',
         ),

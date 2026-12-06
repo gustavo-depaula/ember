@@ -2686,9 +2686,9 @@ export default {
     today: 'Hoje',
     tomorrow: 'Amanhã',
     nextMass: 'Próxima Missa',
-    celebration: {
-      word: 'Celebração da Palavra',
-      either: 'Missa ou Celebração da Palavra',
+    wordCelebration: {
+      always: 'Celebração da Palavra',
+      sometimes: 'Missa ou Celebração da Palavra',
     },
     sentence: {
       start: 'Quero',

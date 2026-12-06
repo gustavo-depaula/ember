@@ -2680,9 +2680,9 @@ export default {
     tomorrow: 'Tomorrow',
     nextMass: 'Next Mass',
     // A Mass slot where a Celebration of the Word is held instead, always or when no priest comes.
-    celebration: {
-      word: 'Celebration of the Word',
-      either: 'Mass or Celebration of the Word',
+    wordCelebration: {
+      always: 'Celebration of the Word',
+      sometimes: 'Mass or Celebration of the Word',
     },
     sentence: {
       start: 'I want to',

@@ -5,27 +5,31 @@
 
 import type { Service, ServiceKind } from '@ember/api'
 
-type Celebration = NonNullable<Service['celebration']>
+type WordCelebration = NonNullable<Service['heldAsWordCelebration']>
 
 // Day of week, 0 = Sunday (Date.getUTCDay order).
 const byDayCodes = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA']
 
-// `celebrations` marks the times that may be, or always are, a Celebration of the Word.
-export type WeeklyDay = { dow: number; times: string[]; celebrations: Record<string, Celebration> }
+// `wordCelebrations` marks the times that may be, or always are, a Celebration of the Word.
+export type WeeklyDay = {
+  dow: number
+  times: string[]
+  wordCelebrations: Record<string, WordCelebration>
+}
 
 export type OtherRule =
   | {
       kind: 'monthly'
       weekdays: Array<{ n: number; dow: number }>
       startTime: string
-      celebration?: Celebration
+      heldAsWordCelebration?: WordCelebration
     }
   | {
       kind: 'seasonal'
       dows: number[]
       months: number[]
       startTime: string
-      celebration?: Celebration
+      heldAsWordCelebration?: WordCelebration
     }
 
 export type WeeklySchedule = { days: WeeklyDay[]; other: OtherRule[] }
@@ -38,7 +42,7 @@ function parts(rrule: string): Record<string, string> {
 
 export function weeklySchedule(services: Service[], kind: ServiceKind): WeeklySchedule {
   const times = new Map<number, Set<string>>()
-  const marks = new Map<number, Record<string, Celebration>>()
+  const marks = new Map<number, Record<string, WordCelebration>>()
   const other: OtherRule[] = []
 
   for (const service of services) {
@@ -57,7 +61,7 @@ export function weeklySchedule(services: Service[], kind: ServiceKind): WeeklySc
           kind: 'monthly',
           weekdays,
           startTime: service.startTime,
-          celebration: service.celebration,
+          heldAsWordCelebration: service.heldAsWordCelebration,
         })
       continue
     }
@@ -71,7 +75,7 @@ export function weeklySchedule(services: Service[], kind: ServiceKind): WeeklySc
         dows,
         months,
         startTime: service.startTime,
-        celebration: service.celebration,
+        heldAsWordCelebration: service.heldAsWordCelebration,
       })
       continue
     }
@@ -79,8 +83,8 @@ export function weeklySchedule(services: Service[], kind: ServiceKind): WeeklySc
       const day = times.get(dow) ?? new Set<string>()
       day.add(service.startTime)
       times.set(dow, day)
-      if (service.celebration) {
-        marks.set(dow, { ...marks.get(dow), [service.startTime]: service.celebration })
+      if (service.heldAsWordCelebration) {
+        marks.set(dow, { ...marks.get(dow), [service.startTime]: service.heldAsWordCelebration })
       }
     }
   }
@@ -90,7 +94,7 @@ export function weeklySchedule(services: Service[], kind: ServiceKind): WeeklySc
     .map(([dow, set]) => ({
       dow,
       times: [...set].sort(byClock),
-      celebrations: marks.get(dow) ?? {},
+      wordCelebrations: marks.get(dow) ?? {},
     }))
   return { days, other }
 }

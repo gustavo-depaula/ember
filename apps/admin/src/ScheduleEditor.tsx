@@ -1,7 +1,6 @@
 import type { ProposedService } from '@ember/api/src/moderation'
 import {
   asProposed,
-  celebrationLabels,
   dayCodes,
   describeRule,
   describeTime,
@@ -12,6 +11,7 @@ import {
   serviceKinds,
   weeklyDays,
   weeklyRule,
+  wordCelebrationLabels,
 } from '@ember/api/src/schedule'
 import type { Church } from '@ember/api/src/schema'
 import { useState } from 'react'
@@ -109,7 +109,8 @@ function Line({
 }) {
   const service = row.state === 'removed' ? row.before : row.service
   const rite = service.rite && (riteLabels[service.rite] ?? service.rite)
-  const held = service.celebration && celebrationLabels.en[service.celebration]
+  const held =
+    service.heldAsWordCelebration && wordCelebrationLabels.en[service.heldAsWordCelebration]
   const details = [held, service.language, rite, service.locationNote, service.note]
     .filter(Boolean)
     .join(' · ')
@@ -223,16 +224,17 @@ function ServiceForm({
         <label>
           Held as
           <select
-            value={service.celebration ?? ''}
+            value={service.heldAsWordCelebration ?? ''}
             onChange={(event) =>
               onChange({
-                celebration: (event.target.value || undefined) as ProposedService['celebration'],
+                heldAsWordCelebration: (event.target.value ||
+                  undefined) as ProposedService['heldAsWordCelebration'],
               })
             }
           >
             <option value="">Mass</option>
-            <option value="either">{celebrationLabels.en.either}</option>
-            <option value="word">{celebrationLabels.en.word}</option>
+            <option value="sometimes">{wordCelebrationLabels.en.sometimes}</option>
+            <option value="always">{wordCelebrationLabels.en.always}</option>
           </select>
         </label>
       ) : null}

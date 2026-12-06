@@ -18,8 +18,6 @@ import {
 import { formatSoftRelative } from '@/lib/softRelative'
 import { track } from '@/lib/usage'
 import {
-  celebrationMark,
-  celebrationNote,
   dayLabel,
   daysAway,
   describeOtherRule,
@@ -27,6 +25,8 @@ import {
   kindLabel,
   serviceKindOrder,
   weekdayName,
+  wordCelebrationMark,
+  wordCelebrationNote,
 } from '../format'
 import { freshness } from '../freshness'
 import { ActionTile } from './ActionTile'
@@ -104,8 +104,8 @@ export function ChurchDetail({ churchId }: { churchId: string }) {
               >
                 {dayLabel(next.occurrence.date, now, t, locale)}
               </Typography>
-              {next.service.celebration
-                ? ` · ${celebrationNote(next.service.celebration, t)}`
+              {next.service.heldAsWordCelebration
+                ? ` · ${wordCelebrationNote(next.service.heldAsWordCelebration, t)}`
                 : null}
             </Typography>
           </XStack>
@@ -150,10 +150,10 @@ function WeeklySection({
   const { t } = useTranslation()
   const { days, other } = weeklySchedule(church.services, kind)
   if (days.length === 0 && other.length === 0) return null
-  const marked = (['either', 'word'] as const).filter(
+  const marked = (['sometimes', 'always'] as const).filter(
     (celebration) =>
-      days.some((day) => Object.values(day.celebrations).includes(celebration)) ||
-      other.some((rule) => rule.celebration === celebration),
+      days.some((day) => Object.values(day.wordCelebrations).includes(celebration)) ||
+      other.some((rule) => rule.heldAsWordCelebration === celebration),
   )
 
   const today = now.getUTCDay()
@@ -164,7 +164,7 @@ function WeeklySection({
     <YStack>
       <SectionLabel>{kindLabel(kind, t)}</SectionLabel>
       <YStack paddingTop="$xs">
-        {days.map(({ dow, times, celebrations }, i) => {
+        {days.map(({ dow, times, wordCelebrations }, i) => {
           const isToday = dow === today
           return (
             <YStack key={dow}>
@@ -193,7 +193,7 @@ function WeeklySection({
                       opacity={isToday && clock(time) < nowClock ? 0.4 : 1}
                     >
                       {formatTimeOfDay(time)}
-                      {celebrations[time] ? celebrationMark[celebrations[time]] : ''}
+                      {wordCelebrations[time] ? wordCelebrationMark[wordCelebrations[time]] : ''}
                     </Typography>
                   ))}
                 </XStack>
@@ -215,7 +215,9 @@ function WeeklySection({
                 </Typography>
                 <Typography variant="caption" fontSize="$2" fontVariant={[...clockFigures]}>
                   {formatTimeOfDay(rule.startTime)}
-                  {rule.celebration ? celebrationMark[rule.celebration] : ''}
+                  {rule.heldAsWordCelebration
+                    ? wordCelebrationMark[rule.heldAsWordCelebration]
+                    : ''}
                 </Typography>
               </XStack>
             ))}
@@ -225,7 +227,7 @@ function WeeklySection({
           <YStack gap={2} paddingTop="$sm">
             {marked.map((celebration) => (
               <Typography key={celebration} variant="caption" fontSize="$1">
-                {celebrationMark[celebration]} {celebrationNote(celebration, t)}
+                {wordCelebrationMark[celebration]} {wordCelebrationNote(celebration, t)}
               </Typography>
             ))}
           </YStack>

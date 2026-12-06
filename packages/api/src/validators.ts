@@ -146,6 +146,7 @@ const serviceChanges = z
     rdate: z.string(),
     locationNote: z.string(),
     note: z.string(),
+    heldAsWordCelebration: z.enum(['always', 'sometimes']),
   })
   .partial()
 

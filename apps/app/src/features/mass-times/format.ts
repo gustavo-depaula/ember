@@ -67,15 +67,15 @@ export function shortDayLabel(
 
 // The warning a Mass slot carries when a Celebration of the Word may be held, or always is, instead.
 // Which one happens only shows on arrival, so the slot keeps its place among the Masses.
-export function celebrationNote(
-  celebration: 'word' | 'either' | undefined,
+export function wordCelebrationNote(
+  heldAsWordCelebration: 'always' | 'sometimes' | undefined,
   t: TFunction,
 ): string | undefined {
-  return celebration ? t(`massTimes.celebration.${celebration}`) : undefined
+  return heldAsWordCelebration ? t(`massTimes.wordCelebration.${heldAsWordCelebration}`) : undefined
 }
 
 // Marks a time in a bulletin-style grid; the section's footnote says what it means.
-export const celebrationMark = { either: '*', word: '°' } as const
+export const wordCelebrationMark = { sometimes: '*', always: '°' } as const
 
 export function kindLabel(kind: ServiceKind, t: TFunction): string {
   return t(`massTimes.kind.${kind}`)

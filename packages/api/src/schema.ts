@@ -21,11 +21,11 @@ export const serviceSchema = z.object({
   kind: z.string().describe('mass | confession | adoration'),
   // A Mass slot where a Celebration of the Word (Celebração da Palavra) is held instead, always or
   // when no priest comes. Which one only shows on arrival, so there is no date to record it by.
-  celebration: z
-    .enum(['word', 'either'])
+  heldAsWordCelebration: z
+    .enum(['always', 'sometimes'])
     .optional()
     .describe(
-      'Mass only: word (always a Celebration of the Word) | either (Mass or one); absent = Mass',
+      'Mass only. always: this slot is always a Celebration of the Word (Celebração da Palavra, led by lay ministers, no Mass); sometimes: it is a Mass on some days and a Celebration of the Word on others, and which only shows on arrival; absent: a Mass. Show it as a warning beside the time; the slot stays a Mass for filtering',
     ),
   rite: z
     .string()

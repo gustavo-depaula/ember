@@ -30,7 +30,7 @@ const proposedServiceSchema = z.object({
   // row instead of a removal and an addition. Stored ids are derived from the slot when applying.
   id: z.string().optional(),
   kind: z.enum(['mass', 'confession', 'adoration']),
-  celebration: z.enum(['word', 'either']).optional(),
+  heldAsWordCelebration: z.enum(['always', 'sometimes']).optional(),
   rite: z.string().optional(),
   language: z.string().optional(),
   rrule: z.string().superRefine((rrule, ctx) => {
