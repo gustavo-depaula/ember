@@ -86,7 +86,7 @@ export function churchRowHtml(church: ListedChurch, ctx: ViewContext): string {
     church.distanceKm === undefined
       ? ''
       : `<span class="mt-dist">${formatDistanceKm(church.distanceKm, locale)}</span>`
-  return `<a class="mt-row" href="${esc(ctx.churchHref(church.id))}"><span class="mt-when">${time}</span><span class="mt-body"><span class="mt-name"><span>${esc(church.longName ?? church.name)}</span>${distance}</span><span class="mt-place">${esc(place(church))}</span>${next?.service.heldAsWordCelebration ? `<span class="mt-note">${esc(wordCelebrationNote(next.service.heldAsWordCelebration, tf(t)) ?? '')}</span>` : ''}</span></a>`
+  return `<a class="mt-row" href="${esc(ctx.churchHref(church.id))}"><span class="mt-when">${time}</span><span class="mt-body"><span class="mt-name"><span>${esc(church.longName ?? church.name)}</span>${distance}</span><span class="mt-place">${esc(place(church))}</span>${next?.service.heldAsWordCelebration ? `<span class="mt-row-warning">${esc(wordCelebrationNote(next.service.heldAsWordCelebration, tf(t)))}</span>` : ''}</span></a>`
 }
 
 function weeklyHtml(
@@ -104,7 +104,7 @@ function weeklyHtml(
         `<div class="mt-week-row${day.dow === today ? ' today' : ''}"><span class="mt-week-day">${esc(weekdayName(day.dow, locale))}</span><span class="mt-week-times">${day.times
           .map(
             (time) =>
-              `<time>${formatTimeOfDay(time)}${day.wordCelebrations[time] ? wordCelebrationMark[day.wordCelebrations[time]] : ''}</time>`,
+              `<time>${formatTimeOfDay(time)}${wordCelebrationMark(day.wordCelebrationAt[time])}</time>`,
           )
           .join('')}</span></div>`,
     )
@@ -112,18 +112,13 @@ function weeklyHtml(
   const other = schedule.other
     .map(
       (rule) =>
-        `<div class="mt-week-row other"><span class="mt-week-day">${esc(describeOtherRule(rule, tf(t), locale))}</span><span class="mt-week-times"><time>${formatTimeOfDay(rule.startTime)}${rule.heldAsWordCelebration ? wordCelebrationMark[rule.heldAsWordCelebration] : ''}</time></span></div>`,
+        `<div class="mt-week-row other"><span class="mt-week-day">${esc(describeOtherRule(rule, tf(t), locale))}</span><span class="mt-week-times"><time>${formatTimeOfDay(rule.startTime)}${wordCelebrationMark(rule.heldAsWordCelebration)}</time></span></div>`,
     )
     .join('')
-  const notes = (['sometimes', 'always'] as const)
-    .filter(
-      (celebration) =>
-        schedule.days.some((day) => Object.values(day.wordCelebrations).includes(celebration)) ||
-        schedule.other.some((rule) => rule.heldAsWordCelebration === celebration),
-    )
+  const notes = schedule.wordCelebrations
     .map(
-      (celebration) =>
-        `<p class="mt-week-note">${wordCelebrationMark[celebration]} ${esc(wordCelebrationNote(celebration, tf(t)) ?? '')}</p>`,
+      (held) =>
+        `<p class="mt-week-note">${wordCelebrationMark(held)} ${esc(wordCelebrationNote(held, tf(t)))}</p>`,
     )
     .join('')
   return `<section class="mt-section"><h2 class="mt-label">${esc(t(sectionLabel[kind]))}</h2>${days}${other}${notes}</section>`
@@ -140,7 +135,7 @@ export function churchHtml(church: ChurchDetail, ctx: ViewContext): string {
     ? nextService(church.services, { timezone: church.timezone, kind: 'mass', now })
     : undefined
   const nextHtml = next
-    ? `<p class="mt-next"><span class="mt-next-time">${formatTimeOfDay(next.service.startTime)}</span><span class="mt-next-label">${esc(t('massTimes.nextMass'))} · ${esc(dayLabel(next.occurrence.date, now, tf(t), locale))}${next.service.heldAsWordCelebration ? ` · ${esc(wordCelebrationNote(next.service.heldAsWordCelebration, tf(t)) ?? '')}` : ''}</span></p>`
+    ? `<p class="mt-next"><span class="mt-next-time">${formatTimeOfDay(next.service.startTime)}</span><span class="mt-next-label">${esc(t('massTimes.nextMass'))} · ${esc(dayLabel(next.occurrence.date, now, tf(t), locale))}${next.service.heldAsWordCelebration ? ` · ${esc(wordCelebrationNote(next.service.heldAsWordCelebration, tf(t)))}` : ''}</span></p>`
     : ''
   const contacts = [
     `<a href="https://www.google.com/maps/search/?api=1&query=${church.lat},${church.lng}" rel="noopener">${esc(t('massTimes.directions'))}</a>`,

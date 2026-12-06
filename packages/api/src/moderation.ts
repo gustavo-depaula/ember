@@ -1,5 +1,5 @@
 import { z } from 'zod'
-import { churchChangesSchema } from './validators'
+import { churchChangesSchema, wordCelebrations } from './validators'
 
 // The moderation contract: what a reviewer (Claude, then the moderator) says should happen to one
 // church and its pending corrections. A `Proposal` is the reviewer's draft with its reasoning; a
@@ -30,7 +30,7 @@ const proposedServiceSchema = z.object({
   // row instead of a removal and an addition. Stored ids are derived from the slot when applying.
   id: z.string().optional(),
   kind: z.enum(['mass', 'confession', 'adoration']),
-  heldAsWordCelebration: z.enum(['always', 'sometimes']).optional(),
+  heldAsWordCelebration: z.enum(wordCelebrations).optional(),
   rite: z.string().optional(),
   language: z.string().optional(),
   rrule: z.string().superRefine((rrule, ctx) => {

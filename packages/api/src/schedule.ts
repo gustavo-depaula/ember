@@ -1,5 +1,6 @@
 import type { ProposedService } from './moderation'
 import type { Service } from './schema'
+import type { WordCelebration } from './validators'
 
 // Reading and writing a schedule the way a moderator thinks of it (days and times) while the
 // record keeps it as rrules.
@@ -32,7 +33,7 @@ export const kindLabels: Record<string, string> = {
 }
 
 // What a Mass slot may be held as instead, in the desk's words and in a change message's.
-export const wordCelebrationLabels: Record<Lang, Record<'always' | 'sometimes', string>> = {
+export const wordCelebrationLabels: Record<Lang, Record<WordCelebration, string>> = {
   en: { always: 'Celebration of the Word', sometimes: 'Mass or Celebration of the Word' },
   pt: { always: 'Celebração da Palavra', sometimes: 'Missa ou Celebração da Palavra' },
 }

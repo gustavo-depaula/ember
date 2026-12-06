@@ -14,6 +14,7 @@ import {
   wordCelebrationLabels,
 } from '@ember/api/src/schedule'
 import type { Church } from '@ember/api/src/schema'
+import { wordCelebrations } from '@ember/api/src/validators'
 import { useState } from 'react'
 import type { RecordDraft } from './draft'
 
@@ -233,8 +234,11 @@ function ServiceForm({
             }
           >
             <option value="">Mass</option>
-            <option value="sometimes">{wordCelebrationLabels.en.sometimes}</option>
-            <option value="always">{wordCelebrationLabels.en.always}</option>
+            {wordCelebrations.map((held) => (
+              <option key={held} value={held}>
+                {wordCelebrationLabels.en[held]}
+              </option>
+            ))}
           </select>
         </label>
       ) : null}

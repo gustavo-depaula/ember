@@ -1,4 +1,4 @@
-import type { ServiceKind } from '@ember/api'
+import type { ServiceKind, WordCelebration } from '@ember/api'
 import type { TFunction } from 'i18next'
 import type { OtherRule } from '@/lib/mass-times'
 
@@ -67,15 +67,16 @@ export function shortDayLabel(
 
 // The warning a Mass slot carries when a Celebration of the Word may be held, or always is, instead.
 // Which one happens only shows on arrival, so the slot keeps its place among the Masses.
-export function wordCelebrationNote(
-  heldAsWordCelebration: 'always' | 'sometimes' | undefined,
-  t: TFunction,
-): string | undefined {
-  return heldAsWordCelebration ? t(`massTimes.wordCelebration.${heldAsWordCelebration}`) : undefined
+// Both give '' for a plain Mass.
+export function wordCelebrationNote(held: WordCelebration | undefined, t: TFunction): string {
+  return held ? t(`massTimes.wordCelebration.${held}`) : ''
 }
 
 // Marks a time in a bulletin-style grid; the section's footnote says what it means.
-export const wordCelebrationMark = { sometimes: '*', always: '°' } as const
+const marks: Record<WordCelebration, string> = { sometimes: '*', always: '°' }
+export function wordCelebrationMark(held: WordCelebration | undefined): string {
+  return held ? marks[held] : ''
+}
 
 export function kindLabel(kind: ServiceKind, t: TFunction): string {
   return t(`massTimes.kind.${kind}`)

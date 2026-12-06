@@ -31,7 +31,7 @@ export {
   ruleProblem,
 } from './moderation'
 export { type OpenApiDocument, openApiDocument } from './openapi'
-export { describeService } from './schedule'
+export { describeService, wordCelebrationLabels } from './schedule'
 export {
   type Attachment,
   attachment,
@@ -70,4 +70,6 @@ export {
   type VerifyBody,
   verificationsQuerySchema,
   verifyBodySchema,
+  type WordCelebration,
+  wordCelebrations,
 } from './validators'

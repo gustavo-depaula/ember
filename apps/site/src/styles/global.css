@@ -2115,7 +2115,7 @@ main {
   color: var(--color-secondary);
 }
 
-.mt-note {
+.mt-row-warning {
   font-size: 15px;
   color: var(--color-burgundy);
 }

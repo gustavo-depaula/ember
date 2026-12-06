@@ -3,36 +3,29 @@
 // Masses) set apart. Built straight from the rrules rather than from expanded occurrences, so the
 // grid never depends on how many occurrences were expanded or on today's date.
 
-import type { Service, ServiceKind } from '@ember/api'
-
-type WordCelebration = NonNullable<Service['heldAsWordCelebration']>
+import { type Service, type ServiceKind, type WordCelebration, wordCelebrations } from '@ember/api'
 
 // Day of week, 0 = Sunday (Date.getUTCDay order).
 const byDayCodes = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA']
 
-// `wordCelebrations` marks the times that may be, or always are, a Celebration of the Word.
+// `wordCelebrationAt` marks the times that may be, or always are, a Celebration of the Word.
 export type WeeklyDay = {
   dow: number
   times: string[]
-  wordCelebrations: Record<string, WordCelebration>
+  wordCelebrationAt: Record<string, WordCelebration>
 }
 
-export type OtherRule =
-  | {
-      kind: 'monthly'
-      weekdays: Array<{ n: number; dow: number }>
-      startTime: string
-      heldAsWordCelebration?: WordCelebration
-    }
-  | {
-      kind: 'seasonal'
-      dows: number[]
-      months: number[]
-      startTime: string
-      heldAsWordCelebration?: WordCelebration
-    }
+export type OtherRule = { startTime: string; heldAsWordCelebration?: WordCelebration } & (
+  | { kind: 'monthly'; weekdays: Array<{ n: number; dow: number }> }
+  | { kind: 'seasonal'; dows: number[]; months: number[] }
+)
 
-export type WeeklySchedule = { days: WeeklyDay[]; other: OtherRule[] }
+// `wordCelebrations`: the marks the schedule uses, in footnote order, for the notes beneath it.
+export type WeeklySchedule = {
+  days: WeeklyDay[]
+  other: OtherRule[]
+  wordCelebrations: WordCelebration[]
+}
 
 function parts(rrule: string): Record<string, string> {
   return Object.fromEntries(
@@ -94,9 +87,13 @@ export function weeklySchedule(services: Service[], kind: ServiceKind): WeeklySc
     .map(([dow, set]) => ({
       dow,
       times: [...set].sort(byClock),
-      wordCelebrations: marks.get(dow) ?? {},
+      wordCelebrationAt: marks.get(dow) ?? {},
     }))
-  return { days, other }
+  const used = new Set([
+    ...days.flatMap((day) => Object.values(day.wordCelebrationAt)),
+    ...other.flatMap((rule) => rule.heldAsWordCelebration ?? []),
+  ])
+  return { days, other, wordCelebrations: wordCelebrations.filter((w) => used.has(w)) }
 }
 
 // 'HH:MM' strings sort as clock times once the hour is zero-padded ('7:00' vs '12:15').

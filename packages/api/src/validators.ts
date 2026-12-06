@@ -1,5 +1,10 @@
 import { z } from 'zod'
 
+// What a Mass slot may be held as instead (a Celebration of the Word), in the order a schedule's
+// footnotes list them. The one list every schema, label table and renderer of it is built from.
+export const wordCelebrations = ['sometimes', 'always'] as const
+export type WordCelebration = (typeof wordCelebrations)[number]
+
 // Request schemas — the wire contract. The backend validates with these (@hono/zod-validator) and
 // the frontend reuses them for form validation. Query params arrive as strings → coerce.
 
@@ -146,7 +151,7 @@ const serviceChanges = z
     rdate: z.string(),
     locationNote: z.string(),
     note: z.string(),
-    heldAsWordCelebration: z.enum(['always', 'sometimes']),
+    heldAsWordCelebration: z.enum(wordCelebrations),
   })
   .partial()
 

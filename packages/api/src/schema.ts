@@ -2,6 +2,7 @@ import { type InferSelectModel, sql } from 'drizzle-orm'
 import { index, integer, primaryKey, real, sqliteTable, text } from 'drizzle-orm/sqlite-core'
 import { z } from 'zod'
 import type { Proposal, Resolution } from './moderation'
+import { wordCelebrations } from './validators'
 
 // Source of truth for the Mass-Times directory. Domain types are inferred from these tables
 // (no hand-written `type`s) and migrations are generated from them via drizzle-kit.
@@ -22,7 +23,7 @@ export const serviceSchema = z.object({
   // A Mass slot where a Celebration of the Word (Celebração da Palavra) is held instead, always or
   // when no priest comes. Which one only shows on arrival, so there is no date to record it by.
   heldAsWordCelebration: z
-    .enum(['always', 'sometimes'])
+    .enum(wordCelebrations)
     .optional()
     .describe(
       'Mass only. always: this slot is always a Celebration of the Word (Celebração da Palavra, led by lay ministers, no Mass); sometimes: it is a Mass on some days and a Celebration of the Word on others, and which only shows on arrival; absent: a Mass. Show it as a warning beside the time; the slot stays a Mass for filtering',

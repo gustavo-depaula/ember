@@ -15,6 +15,7 @@
 //    "timezone":"America/New_York","canonicalStatus":"full_communion",
 //    "services":[{"kind":"mass","rite":"latin_novus_ordo","rrule":"FREQ=WEEKLY;BYDAY=SU","startTime":"10:15"}],
 //    "links":[{"kind":"website","url":"https://saintpatrickscathedral.org"}]}
+import type { WordCelebration } from './validators'
 
 // Accepts the known values (with editor autocomplete) but stays open to new ones — the schema stores
 // these as free text and filters only when a value is supplied, so the vocabulary can grow.
@@ -84,7 +85,7 @@ export type ChurchDump = {
 export type ServiceDump = {
   kind: ServiceKind
   rite?: Rite // Mass only; omit for confession/adoration
-  heldAsWordCelebration?: 'always' | 'sometimes' // Mass only: a Celebration of the Word instead, always or at times
+  heldAsWordCelebration?: WordCelebration // Mass only: a Celebration of the Word instead, always or at times
   language?: string // ISO 639 (e.g. 'en', 'pt', 'la')
   rrule: string // iCal RRULE, ONE pattern at ONE time (e.g. 'FREQ=WEEKLY;BYDAY=SU'). Union = multiple rows.
   startTime: string // 'HH:MM' local wall-clock

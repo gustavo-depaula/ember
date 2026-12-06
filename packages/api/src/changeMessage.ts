@@ -9,6 +9,7 @@ import {
   wordCelebrationLabels,
 } from './schedule'
 import type { Church, moderationChange, Service } from './schema'
+import type { WordCelebration } from './validators'
 
 // A logged change, church by church: what changed and the schedule as it now stands. The API
 // serves it at `/changes` for pages to draw, and as a plain-text message another Mass-times
@@ -184,7 +185,7 @@ function withServiceFields(
   const shown = (key: (typeof serviceFields)[number]) => {
     const value = service[key]
     if (key === 'heldAsWordCelebration')
-      return value ? wordCelebrationLabels[lang][value as 'always' | 'sometimes'] : t.kinds.mass
+      return value ? wordCelebrationLabels[lang][value as WordCelebration] : t.kinds.mass
     if (!value) return t.none
     return key === 'rite' ? (riteLabels[value] ?? value) : value
   }

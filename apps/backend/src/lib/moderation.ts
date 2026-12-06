@@ -4,6 +4,7 @@ import type {
   RecordChange,
   Resolution,
 } from '@ember/api/src/moderation'
+import { serviceContent } from '@ember/api/src/schedule'
 import { type Church, church, correction, type Service } from '@ember/api/src/schema'
 import { and, eq, getTableColumns, inArray } from 'drizzle-orm'
 import { drizzle } from 'drizzle-orm/d1'
@@ -24,20 +25,6 @@ function toSql(query: Statement): string {
   const { sql, params } = query.toSQL()
   return inlineParams(sql, params)
 }
-
-const serviceContent = [
-  'kind',
-  'heldAsWordCelebration',
-  'rite',
-  'language',
-  'rrule',
-  'startTime',
-  'endTime',
-  'exdate',
-  'rdate',
-  'locationNote',
-  'note',
-] as const
 
 // A proposed entry as it will be stored. The id is always the slot's hash (the import's invariant),
 // so an entry that still matches a stored service is that service, provenance and all; anything new

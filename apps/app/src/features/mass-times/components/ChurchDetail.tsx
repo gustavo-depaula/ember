@@ -148,13 +148,8 @@ function WeeklySection({
   locale: string
 }) {
   const { t } = useTranslation()
-  const { days, other } = weeklySchedule(church.services, kind)
+  const { days, other, wordCelebrations } = weeklySchedule(church.services, kind)
   if (days.length === 0 && other.length === 0) return null
-  const marked = (['sometimes', 'always'] as const).filter(
-    (celebration) =>
-      days.some((day) => Object.values(day.wordCelebrations).includes(celebration)) ||
-      other.some((rule) => rule.heldAsWordCelebration === celebration),
-  )
 
   const today = now.getUTCDay()
   const clock = (time: string) => time.padStart(5, '0')
@@ -164,7 +159,7 @@ function WeeklySection({
     <YStack>
       <SectionLabel>{kindLabel(kind, t)}</SectionLabel>
       <YStack paddingTop="$xs">
-        {days.map(({ dow, times, wordCelebrations }, i) => {
+        {days.map(({ dow, times, wordCelebrationAt }, i) => {
           const isToday = dow === today
           return (
             <YStack key={dow}>
@@ -193,7 +188,7 @@ function WeeklySection({
                       opacity={isToday && clock(time) < nowClock ? 0.4 : 1}
                     >
                       {formatTimeOfDay(time)}
-                      {wordCelebrations[time] ? wordCelebrationMark[wordCelebrations[time]] : ''}
+                      {wordCelebrationMark(wordCelebrationAt[time])}
                     </Typography>
                   ))}
                 </XStack>
@@ -215,19 +210,17 @@ function WeeklySection({
                 </Typography>
                 <Typography variant="caption" fontSize="$2" fontVariant={[...clockFigures]}>
                   {formatTimeOfDay(rule.startTime)}
-                  {rule.heldAsWordCelebration
-                    ? wordCelebrationMark[rule.heldAsWordCelebration]
-                    : ''}
+                  {wordCelebrationMark(rule.heldAsWordCelebration)}
                 </Typography>
               </XStack>
             ))}
           </YStack>
         ) : null}
-        {marked.length > 0 ? (
+        {wordCelebrations.length > 0 ? (
           <YStack gap={2} paddingTop="$sm">
-            {marked.map((celebration) => (
-              <Typography key={celebration} variant="caption" fontSize="$1">
-                {wordCelebrationMark[celebration]} {wordCelebrationNote(celebration, t)}
+            {wordCelebrations.map((held) => (
+              <Typography key={held} variant="caption" fontSize="$1">
+                {wordCelebrationMark(held)} {wordCelebrationNote(held, t)}
               </Typography>
             ))}
           </YStack>
