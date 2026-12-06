@@ -142,8 +142,8 @@ const flow = await (await blob(manifest.flowHash.hash)).json()`
       '**Ofereça um email, nunca o exija.** Um campo opcional, dizendo para quê: “Escrevemos para você quando for revisada.” Preencha-o quando já souber o endereço da pessoa e deixe-a apagá-lo. Envie-o como `contact`, com o idioma em que escrever; ele é apagado depois que a resposta é enviada.',
     ),
     l(
-      '**Say what happens next, and show the outcome.** After sending, thank them and say that a person reviews each suggestion before the directory changes; never show the change as if it were already made. Keep the `id` the API returns and list the person’s suggestions with their state from `GET /corrections?ids=…`: `pending`, `accepted`, `rejected` or `duplicate`. Seeing one accepted is what brings people back to send the next.',
-      '**Diga o que acontece depois, e mostre o resultado.** Depois de enviar, agradeça e diga que uma pessoa revisa cada sugestão antes de o diretório mudar; nunca mostre a mudança como se já estivesse feita. Guarde o `id` que a API devolve e liste as sugestões da pessoa com o estado vindo de `GET /corrections?ids=…`: `pending`, `accepted`, `rejected` ou `duplicate`. Ver uma aceita é o que traz as pessoas de volta para mandar a próxima.',
+      '**Say what happens next.** After sending, thank them and say that a person reviews each suggestion before the directory changes; never show the change as if it were already made.',
+      '**Diga o que acontece depois.** Depois de enviar, agradeça e diga que uma pessoa revisa cada sugestão antes de o diretório mudar; nunca mostre a mudança como se já estivesse feita.',
     ),
     l(
       '**Keep the form when sending fails.** On an error leave everything as typed, photos included, so trying again is one tap. A `429` means this person sent too many in a minute: ask them to wait a moment.',
