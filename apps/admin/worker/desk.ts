@@ -627,16 +627,30 @@ function asOther(from: Church) {
 }
 
 // A correction's payload is the JSON the app sent, minus its routing fields.
-function parsePayload(row: Row): Pick<Suggestion, 'comment' | 'changes' | 'attachmentKeys'> {
+function parsePayload(
+  row: Row,
+): Pick<Suggestion, 'comment' | 'changes' | 'attachmentKeys' | 'via'> {
   const payload = JSON.parse(row.payload as string) as {
     comment?: string
     changes?: Record<string, string>
     attachmentKeys?: string[]
+    partner?: string
+    verification?: 'crowd' | 'verified'
+    evidence?: string
+    reference?: string
   }
   return {
     comment: payload.comment,
     changes: payload.changes,
     attachmentKeys: payload.attachmentKeys ?? [],
+    via: payload.partner
+      ? {
+          partner: payload.partner,
+          verification: payload.verification ?? 'crowd',
+          evidence: payload.evidence,
+          reference: payload.reference,
+        }
+      : undefined,
   }
 }
 

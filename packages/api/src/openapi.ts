@@ -77,59 +77,75 @@ const object = (properties: Record<string, JsonSchema>, required = Object.keys(p
   required,
 })
 
-const componentSchemas = () => ({
-  Church: rowSchema(church, {
+// The church's page on the Ember website (churchPage.ts), which every read adds to the row.
+const churchUrlSchema = {
+  type: 'string',
+  format: 'uri',
+  description:
+    'The church’s page on the Ember website: link to it when you show the church, to credit Ember. Stable for as long as the church keeps its id',
+}
+
+const componentSchemas = () => {
+  const row = rowSchema(church, {
     services: arrayOf(ref('Service')),
     texts: arrayOf(ref('ChurchText')),
     links: arrayOf(ref('ChurchLink')),
-  }),
-  Service: jsonSchema(serviceSchema),
-  ChurchText: jsonSchema(churchTextSchema),
-  ChurchLink: jsonSchema(churchLinkSchema),
-  ChurchKin: object({ id: { type: 'string' }, name: { type: 'string' } }),
-  Cluster: object(
-    {
-      id: { type: 'string', description: 'The geohash cell' },
-      lat: { type: 'number' },
-      lng: { type: 'number' },
-      count: { type: 'integer' },
-      church: { ...ref('ChurchKin'), description: 'Named when the cell holds one church' },
+  }) as { properties: Record<string, JsonSchema>; required: string[] }
+  return {
+    Church: {
+      ...row,
+      properties: { ...row.properties, url: churchUrlSchema },
+      required: [...row.required, 'url'],
     },
-    ['id', 'lat', 'lng', 'count'],
-  ),
-  Verification: rowSchema(verificationEvent),
-  // A change line: `before` is missing for something new, `after` for something removed.
-  ChangeLine: object(
-    { label: { type: 'string' }, before: { type: 'string' }, after: { type: 'string' } },
-    ['label'],
-  ),
-  ChangedChurch: object(
-    {
-      id: { type: 'string' },
-      name: { type: 'string' },
-      isNew: { type: 'boolean', description: 'Created by this change' },
-      parish: { ...ref('ChurchKin'), description: 'The parish this church is a chapel of' },
-      place: { type: 'string' },
-      lat: { type: 'number' },
-      lng: { type: 'number' },
-      changes: arrayOf(ref('ChangeLine')),
-      schedule: arrayOf(
-        object({
-          kind: { type: 'string' },
-          label: { type: 'string' },
-          times: arrayOf({ type: 'string' }),
-        }),
-      ),
-    },
-    ['id', 'name', 'isNew', 'place', 'lat', 'lng', 'changes', 'schedule'],
-  ),
-  Error: object({ error: { type: 'string' } }),
-  // @hono/zod-validator's own answer: `message` is the zod issue list, serialized.
-  ValidationError: object({
-    success: { const: false },
-    error: object({ name: { const: 'ZodError' }, message: { type: 'string' } }),
-  }),
-})
+    Service: jsonSchema(serviceSchema),
+    ChurchText: jsonSchema(churchTextSchema),
+    ChurchLink: jsonSchema(churchLinkSchema),
+    ChurchKin: object({ id: { type: 'string' }, name: { type: 'string' } }),
+    Cluster: object(
+      {
+        id: { type: 'string', description: 'The geohash cell' },
+        lat: { type: 'number' },
+        lng: { type: 'number' },
+        count: { type: 'integer' },
+        church: { ...ref('ChurchKin'), description: 'Named when the cell holds one church' },
+      },
+      ['id', 'lat', 'lng', 'count'],
+    ),
+    Verification: rowSchema(verificationEvent),
+    // A change line: `before` is missing for something new, `after` for something removed.
+    ChangeLine: object(
+      { label: { type: 'string' }, before: { type: 'string' }, after: { type: 'string' } },
+      ['label'],
+    ),
+    ChangedChurch: object(
+      {
+        id: { type: 'string' },
+        name: { type: 'string' },
+        url: churchUrlSchema,
+        isNew: { type: 'boolean', description: 'Created by this change' },
+        parish: { ...ref('ChurchKin'), description: 'The parish this church is a chapel of' },
+        place: { type: 'string' },
+        lat: { type: 'number' },
+        lng: { type: 'number' },
+        changes: arrayOf(ref('ChangeLine')),
+        schedule: arrayOf(
+          object({
+            kind: { type: 'string' },
+            label: { type: 'string' },
+            times: arrayOf({ type: 'string' }),
+          }),
+        ),
+      },
+      ['id', 'name', 'url', 'isNew', 'place', 'lat', 'lng', 'changes', 'schedule'],
+    ),
+    Error: object({ error: { type: 'string' } }),
+    // @hono/zod-validator's own answer: `message` is the zod issue list, serialized.
+    ValidationError: object({
+      success: { const: false },
+      error: object({ name: { const: 'ZodError' }, message: { type: 'string' } }),
+    }),
+  }
+}
 
 /**
  * The document in English (`openapi.json`), or with its prose in Portuguese for the portal's
@@ -166,6 +182,13 @@ export function openApiDocument(serverUrl: string, lang: 'en' | 'pt' = 'en') {
     l(
       'Too many writes from this client: `rate_limited`',
       'Escritas demais deste cliente: `rate_limited`',
+    ),
+  )
+  const partnerOnly = json(
+    ref('Error'),
+    l(
+      'A token nobody holds (`invalid_token`), or `verification`, `evidence` or `reference` sent without one (`token_required`)',
+      'Um token que ninguém tem (`invalid_token`), ou `verification`, `evidence` ou `reference` enviados sem um (`token_required`)',
     ),
   )
   const clientId = {
@@ -284,6 +307,7 @@ export function openApiDocument(serverUrl: string, lang: 'en' | 'pt' = 'en') {
                           'countryCode',
                           'hasStructuredSchedule',
                           'updatedAt',
+                          'url',
                         ].map((k) => [
                           k,
                           (schemas.Church.properties as Record<string, JsonSchema>)[k],
@@ -449,9 +473,10 @@ export function openApiDocument(serverUrl: string, lang: 'en' | 'pt' = 'en') {
           tags: ['Suggestions'],
           summary: l('Suggest a correction', 'Sugerir uma correção'),
           description: l(
-            'Queues a change to a service or to the church, a new service, a closure, or a note, for a moderator. `kind` decides the shape of the rest.',
-            'Põe na fila de um moderador uma mudança num horário ou na igreja, um novo horário, um fechamento ou uma observação. `kind` define a forma do restante.',
+            'Queues a change to a service or to the church, a new service, a closure, or a note, for a moderator. `kind` decides the shape of the rest. A partner sending with its token may say whether its users reported it (`verification: crowd`) or it checked it with the parish itself (`verified`, with `evidence`); the moderator sees which partner sent it and weighs it accordingly.',
+            'Põe na fila de um moderador uma mudança num horário ou na igreja, um novo horário, um fechamento ou uma observação. `kind` define a forma do restante. Um parceiro que envia com seu token pode dizer se foram seus usuários que relataram (`verification: crowd`) ou se ele mesmo conferiu com a paróquia (`verified`, com `evidence`); o moderador vê qual parceiro enviou e pesa a sugestão de acordo.',
           ),
+          security: [{}, { partnerToken: [] }],
           parameters: [churchId, clientId],
           requestBody: {
             required: true,
@@ -460,6 +485,7 @@ export function openApiDocument(serverUrl: string, lang: 'en' | 'pt' = 'en') {
           responses: {
             201: json(object({ id: { type: 'string' } }), l('Queued', 'Na fila')),
             400: invalid,
+            401: partnerOnly,
             429: rateLimited,
           },
         },
@@ -527,7 +553,19 @@ export function openApiDocument(serverUrl: string, lang: 'en' | 'pt' = 'en') {
         },
       },
     },
-    components: { schemas },
+    components: {
+      schemas,
+      securitySchemes: {
+        partnerToken: {
+          type: 'http',
+          scheme: 'bearer',
+          description: l(
+            'For partner directories that pass on their users’ corrections or check times with parishes: ask Ember for a token. Writes with it are counted per partner and `X-Client-Id` instead of per IP. Reads need no token.',
+            'Para diretórios parceiros que repassam as correções de seus usuários ou conferem horários com as paróquias: peça um token ao Ember. As escritas com ele contam por parceiro e `X-Client-Id`, e não por IP. As leituras não precisam de token.',
+          ),
+        },
+      },
+    },
   }
 }
 

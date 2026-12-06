@@ -136,6 +136,29 @@ const contact = z.object({
   email: z.email().max(254).describe('Where to write once the correction is settled'),
   language: z.enum(['en', 'pt']).describe('The language to write in'),
 })
+// What a partner directory, sending with its token, says of a suggestion. Refused without one.
+const vouching = {
+  verification: z
+    .enum(['crowd', 'verified'])
+    .optional()
+    .describe(
+      'Partners only. crowd (the default): one of your users reported it. verified: you checked it with the parish yourselves',
+    ),
+  evidence: z
+    .string()
+    .trim()
+    .min(1)
+    .max(2000)
+    .optional()
+    .describe(
+      'Partners only: how it was verified (who confirmed it and when, a link to the parish’s own notice)',
+    ),
+  reference: z
+    .string()
+    .max(200)
+    .optional()
+    .describe('Partners only: your own id for this report, kept with it'),
+}
 // Note: the caller's identity (IP + optional `X-Client-Id` header) is folded into the fingerprint
 // server-side — it is NOT part of any request body.
 
@@ -183,6 +206,7 @@ export const correctionBodySchema = z.discriminatedUnion('kind', [
     comment: comment.optional(),
     attachmentKeys: attachmentKeys.optional(),
     contact: contact.optional(),
+    ...vouching,
   }),
   z.object({
     kind: z.literal('edit_church'),
@@ -190,6 +214,7 @@ export const correctionBodySchema = z.discriminatedUnion('kind', [
     comment: comment.optional(),
     attachmentKeys: attachmentKeys.optional(),
     contact: contact.optional(),
+    ...vouching,
   }),
   z.object({
     kind: z.literal('add_service'),
@@ -197,6 +222,7 @@ export const correctionBodySchema = z.discriminatedUnion('kind', [
     comment: comment.optional(),
     attachmentKeys: attachmentKeys.optional(),
     contact: contact.optional(),
+    ...vouching,
   }),
   z.object({
     kind: z.literal('flag_closed'),
@@ -204,6 +230,7 @@ export const correctionBodySchema = z.discriminatedUnion('kind', [
     comment: comment.optional(),
     attachmentKeys: attachmentKeys.optional(),
     contact: contact.optional(),
+    ...vouching,
   }),
   z.object({
     kind: z.literal('note'),
@@ -211,6 +238,7 @@ export const correctionBodySchema = z.discriminatedUnion('kind', [
     comment, // free text required for a bare note
     attachmentKeys: attachmentKeys.optional(),
     contact: contact.optional(),
+    ...vouching,
   }),
 ])
 

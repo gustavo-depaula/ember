@@ -1,6 +1,7 @@
 import { env } from 'cloudflare:test'
 import { beforeEach, describe, expect, it } from 'vitest'
 import app from '../src/app'
+import { tokenHash } from '../src/lib/partners'
 import { resetTables } from './helpers'
 
 const churchId = 'st-mary-a'
@@ -175,5 +176,68 @@ describe('GET /corrections', () => {
 
   it('asks for at least one id', async () => {
     expect((await app.request('/corrections?ids=', {}, env)).status).toBe(400)
+  })
+})
+
+describe('POST /churches/:id/corrections from a partner', () => {
+  const token = 'ember_test-partner-token'
+  const withPartner = async () => ({
+    ...env,
+    PARTNER_TOKENS: { 'missas-app': [await tokenHash(token)] },
+  })
+  const post = async (body: unknown, headers: Record<string, string>) =>
+    app.request(
+      `/churches/${churchId}/corrections`,
+      {
+        method: 'POST',
+        body: JSON.stringify(body),
+        headers: { 'Content-Type': 'application/json', ...headers },
+      },
+      await withPartner(),
+    )
+  const stored = (id: string) =>
+    env.DB.prepare('SELECT payload FROM correction WHERE id = ?')
+      .bind(id)
+      .first<{ payload: string }>()
+      .then((row) => JSON.parse(row?.payload ?? '{}'))
+
+  it('keeps who sent it and that they verified it with the parish', async () => {
+    const res = await post(
+      {
+        kind: 'note',
+        comment: 'Sunday Mass now 10:00',
+        verification: 'verified',
+        evidence: 'Phoned the parish office on 1 Dec',
+        reference: 'report-881',
+      },
+      { Authorization: `Bearer ${token}` },
+    )
+    expect(res.status).toBe(201)
+    const { id } = (await res.json()) as { id: string }
+    expect(await stored(id)).toMatchObject({
+      partner: 'missas-app',
+      verification: 'verified',
+      evidence: 'Phoned the parish office on 1 Dec',
+      reference: 'report-881',
+    })
+  })
+
+  it('takes a partner suggestion without a word on it as its users’ report', async () => {
+    const res = await post(
+      { kind: 'note', comment: 'Closed' },
+      { Authorization: `Bearer ${token}` },
+    )
+    const { id } = (await res.json()) as { id: string }
+    expect(await stored(id)).toMatchObject({ partner: 'missas-app', verification: 'crowd' })
+  })
+
+  it('refuses a token nobody holds, and a claim of verification without one', async () => {
+    const wrong = await post({ kind: 'note', comment: 'x' }, { Authorization: 'Bearer nope' })
+    expect(wrong.status).toBe(401)
+    expect(await wrong.json()).toEqual({ error: 'invalid_token' })
+
+    const anonymous = await post({ kind: 'note', comment: 'x', verification: 'verified' }, {})
+    expect(anonymous.status).toBe(401)
+    expect(await anonymous.json()).toEqual({ error: 'token_required' })
   })
 })

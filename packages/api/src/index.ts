@@ -5,6 +5,7 @@ export {
   changeMessage,
   churchLang,
 } from './changeMessage'
+export { churchLocale, churchUrl, siteOrigin, withUrl } from './churchPage'
 export type {
   Administration,
   CanonicalStatus,

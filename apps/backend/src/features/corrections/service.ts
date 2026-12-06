@@ -6,17 +6,21 @@ const verifyWindowDays = 30
 
 // Append-only: corrections never touch canonical data, they land in the moderation queue as
 // `pending`. The payload is the structured edit / free text / attachment keys, minus the routing
-// fields (kind, serviceId, clientId) which become columns / fold into the fingerprint.
+// fields (kind, serviceId, clientId) which become columns / fold into the fingerprint. A partner's
+// suggestion carries the partner, and is `crowd` unless the partner said it checked it.
 export async function submitCorrection(
   db: Db,
   churchId: string,
   fingerprint: string,
   body: CorrectionBody,
+  partner?: string,
 ): Promise<{ id: string }> {
   const id = crypto.randomUUID()
   const serviceId = 'serviceId' in body ? body.serviceId : undefined
   const { kind, ...rest } = body
-  const payload = JSON.stringify(rest)
+  const payload = JSON.stringify(
+    partner ? { ...rest, partner, verification: rest.verification ?? 'crowd' } : rest,
+  )
   await insertCorrection(db, { id, churchId, serviceId, kind, payload, fingerprint })
   return { id }
 }

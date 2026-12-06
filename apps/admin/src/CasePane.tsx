@@ -390,11 +390,17 @@ function SuggestionCard({
         {target ? ` · about ${describeService(target)}` : ''}
         {' · '}
         {timeAgo(suggestion.createdAt)}
+        {suggestion.via
+          ? ` · via ${suggestion.via.partner}${suggestion.via.verification === 'verified' ? ', verified with the parish' : ', from its users'}`
+          : ''}
         {accepted || rejected
           ? ` · this sender: ${accepted} accepted, ${rejected} rejected before`
           : ''}
       </p>
       {suggestion.comment ? <blockquote>{suggestion.comment}</blockquote> : null}
+      {suggestion.via?.evidence ? (
+        <p className="meta">How they verified it: {suggestion.via.evidence}</p>
+      ) : null}
       {suggestion.changes ? (
         <dl className="changes">
           {Object.entries(suggestion.changes).map(([key, value]) => (

@@ -77,10 +77,8 @@ const { items } = await (await fetch(\`\${base}/catalog.json\`)).json()
 const manifest = await (await blob(items['practice/rosary'].hash)).json()
 const flow = await (await blob(manifest.flowHash.hash)).json()`
 
-  // Any church, by id, on one static page of the site (scripts/mass-times.ts fills it from `?id=`).
   // What a credit links to: the page that presents Ember, in the reader's language.
   const appPage = new URL(href.landing(locale), site).href
-  const churchPage = `${new URL(href.massTimesPlace(locale, locale === 'pt-BR' ? 'igreja' : 'church'), site).href}?id={id}`
 
   // Each line states what the Worker does (apps/backend: app.ts, writeGuard, wrangler.jsonc).
   const manners = [
@@ -98,8 +96,8 @@ const flow = await (await blob(manifest.flowHash.hash)).json()`
       '**Mostre quando o horário foi conferido.** As paróquias mudam seus horários e um diretório fica para trás. Mostre `lastVerifiedAt` ao lado dos horários, e deixe as pessoas confirmá-los ou enviar uma correção pelo seu aplicativo.',
     ),
     l(
-      `**Credit Ember, if you can.** We’d be grateful for a line such as “Mass times from Ember” linking to [${appPage.replace(/^https:\/\//, '')}](${appPage}). Where you show a single church, its page on Ember, \`${churchPage}\`, makes a good link too.`,
-      `**Cite o Ember, se puder.** Ficaremos gratos por uma linha como “Horários do Ember” com link para [${appPage.replace(/^https:\/\//, '')}](${appPage}). Onde mostrar uma só igreja, a página dela no Ember, \`${churchPage}\`, também é um bom link.`,
+      `**Credit Ember, if you can.** We’d be grateful for a line such as “Mass times from Ember” linking to [${appPage.replace(/^https:\/\//, '')}](${appPage}). Where you show a single church, link to its \`url\`: every church the API returns carries its page on Ember, and it keeps working for as long as the church keeps its id.`,
+      `**Cite o Ember, se puder.** Ficaremos gratos por uma linha como “Horários do Ember” com link para [${appPage.replace(/^https:\/\//, '')}](${appPage}). Onde mostrar uma só igreja, use o link do seu \`url\`: toda igreja que a API devolve traz a sua página no Ember, que continua valendo enquanto a igreja mantiver o id.`,
     ),
     l(
       '**Writes are suggestions.** A correction goes to a queue a person reviews and never edits a church directly. A confirmation counts once per client and church every 30 days. Each client may write 20 times a minute; past that the API answers `429`.',
@@ -108,6 +106,10 @@ const flow = await (await blob(manifest.flowHash.hash)).json()`
     l(
       '**Identify each device or person.** A client is its IP address together with the `X-Client-Id` header. Send a stable id per device or user, so people who share an address, such as everyone whose writes pass through your server, keep separate limits and separate confirmations.',
       '**Identifique cada aparelho ou pessoa.** Um cliente é o seu endereço IP junto com o cabeçalho `X-Client-Id`. Envie um id fixo por aparelho ou usuário, para que pessoas que compartilham um endereço, como todos cujas escritas passam pelo seu servidor, tenham limites e confirmações separados.',
+    ),
+    l(
+      '**Partners: send with a token.** A directory that passes on its users’ corrections, or checks times with parishes itself, can ask us for a token and send it as `Authorization: Bearer …`. Its corrections then reach the moderator under its name, and it may mark one `verification: "verified"`, with `evidence` saying who confirmed it and when, or leave it `crowd`, as its users reported it. A verified correction can change a church on its own; a crowd one is weighed like any other report. With a token the limit counts per partner and `X-Client-Id`, not per IP. Look up what came of each with `GET /corrections?ids=…`.',
+      '**Parceiros: enviem com um token.** Um diretório que repassa as correções de seus usuários, ou que confere os horários com as paróquias, pode nos pedir um token e enviá-lo como `Authorization: Bearer …`. Suas correções chegam então ao moderador com o seu nome, e ele pode marcar uma como `verification: "verified"`, com `evidence` dizendo quem confirmou e quando, ou deixá-la `crowd`, como seus usuários relataram. Uma correção verificada pode mudar uma igreja por si só; uma `crowd` é pesada como qualquer outro relato. Com um token, o limite conta por parceiro e `X-Client-Id`, e não por IP. Veja o que aconteceu com cada uma em `GET /corrections?ids=…`.',
     ),
   ]
 
@@ -154,12 +156,12 @@ const flow = await (await blob(manifest.flowHash.hash)).json()`
     title: l('Build with Ember', 'Construa com o Ember'),
     lede: corpus
       ? l(
-          'Ember’s data is open: a directory of Mass times to query, and a corpus of prayers, books and liturgy to fetch as static files. There are no keys and no sign-up, and every response allows any origin.',
-          'Os dados do Ember são abertos: um diretório de horários de Missa para consultar, e um acervo de orações, livros e liturgia para baixar como arquivos estáticos. Não há chaves nem cadastro, e toda resposta aceita qualquer origem.',
+          'Ember’s data is open: a directory of Mass times to query, and a corpus of prayers, books and liturgy to fetch as static files. Reading needs no key and no sign-up, and every response allows any origin.',
+          'Os dados do Ember são abertos: um diretório de horários de Missa para consultar, e um acervo de orações, livros e liturgia para baixar como arquivos estáticos. A leitura não pede chave nem cadastro, e toda resposta aceita qualquer origem.',
         )
       : l(
-          'Ember’s directory of Mass times is open: churches worldwide with the times of their Masses, confessions and adoration. There are no keys and no sign-up, and every response allows any origin.',
-          'O diretório de horários de Missa do Ember é aberto: igrejas do mundo todo com os horários de suas Missas, confissões e adoração. Não há chaves nem cadastro, e toda resposta aceita qualquer origem.',
+          'Ember’s directory of Mass times is open: churches worldwide with the times of their Masses, confessions and adoration. Reading needs no key and no sign-up, and every response allows any origin.',
+          'O diretório de horários de Missa do Ember é aberto: igrejas do mundo todo com os horários de suas Missas, confissões e adoração. A leitura não pede chave nem cadastro, e toda resposta aceita qualquer origem.',
         ),
     doors: doors
       .filter((d) => publishedDevDocs.includes(d.doc))

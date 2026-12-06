@@ -18,7 +18,9 @@
   // A fix request emailed to the admin as it arrives (src/features/corrections/notify.ts), sent
   // from the usage digest's address, on a domain onboarded to Email Sending. NOTIFY_TO is a secret.
   "send_email": [{ "name": "EMAIL" }],
-  "vars": { "NOTIFY_FROM": "desk@ember.dpgu.me" },
+  // PARTNER_TOKENS: the SHA-256 of each partner directory's token, by partner (src/lib/partners.ts).
+  // `pnpm --filter @ember/backend partner-token <partner>` makes a token and prints its hash.
+  "vars": { "NOTIFY_FROM": "desk@ember.dpgu.me", "PARTNER_TOKENS": {} },
   "ratelimits": [
     {
       "name": "WRITE_LIMITER",

@@ -3,6 +3,7 @@ import {
   changeMessage,
   changesQuerySchema,
   churchLang,
+  churchUrl,
   moderationChange,
 } from '@ember/api'
 import { zValidator } from '@hono/zod-validator'
@@ -42,7 +43,10 @@ export const changesRouter = new Hono<{ Bindings: Env }>().get(
       return {
         id: entry.id,
         appliedAt: entry.appliedAt,
-        churches: changeDetails(entry, language),
+        churches: changeDetails(entry, language).map((church) => ({
+          ...church,
+          url: churchUrl(entry.records.find((r) => r.after.id === church.id)?.after ?? church),
+        })),
         message: changeMessage(entry, language),
       }
     })

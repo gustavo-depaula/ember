@@ -358,6 +358,20 @@ describe('GET /churches/:id', () => {
     expect(untouched.lastCorrectedAt).toBeUndefined()
   })
 
+  it('gives each church its page on the website, in its country’s language', async () => {
+    await env.DB.prepare("UPDATE church SET country_code = 'BR' WHERE id = 'st-peter-c'").run()
+    const url = async (id: string) =>
+      ((await (await app.request(`/churches/${id}`, {}, env)).json()) as { url: string }).url
+    expect(await url('st-mary-a')).toBe('https://ember.dpgu.me/mass-times/church/st-mary-a/')
+    expect(await url('st-peter-c')).toBe(
+      'https://ember.dpgu.me/pt/horarios-de-missa/igreja/st-peter-c/',
+    )
+    const near = (await (
+      await app.request('/churches/near?lat=40&lng=-74&radiusKm=5', {}, env)
+    ).json()) as { churches: { url: string }[] }
+    expect(near.churches.every((c) => c.url.startsWith('https://ember.dpgu.me/'))).toBe(true)
+  })
+
   it('404s an unknown church', async () => {
     const res = await app.request('/churches/nope', {}, env)
     expect(res.status).toBe(404)

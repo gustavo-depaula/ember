@@ -3,6 +3,7 @@
 // and walking it needs the API's `/churches/index` route.
 //   EMBER_SITE_CHURCHES=BR,US   churches with service times in those countries
 //   EMBER_SITE_CHURCHES=all     every church with service times
+import { churchLocale } from '@ember/api'
 import type { Locale } from '~/lib/locale'
 import { type Located, locateAll, slug } from './places'
 import type { ChurchDetail } from './view'
@@ -79,14 +80,6 @@ async function fetchAll(ids: string[], concurrency = 16): Promise<ChurchDetail[]
   }
   await Promise.all(Array.from({ length: concurrency }, worker))
   return out
-}
-
-// A church is published in the language of its country: a Brazilian parish is searched for in
-// Portuguese, and a page in both languages would only compete with itself.
-const portuguese = new Set(['BR', 'PT', 'AO', 'MZ', 'CV', 'GW', 'ST', 'TL'])
-
-export function churchLocale(countryCode: string | null): Locale {
-  return portuguese.has((countryCode ?? '').toUpperCase()) ? 'pt-BR' : 'en-US'
 }
 
 export type DirectoryChurch = ChurchDetail & {

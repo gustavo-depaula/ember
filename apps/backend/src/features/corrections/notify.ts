@@ -47,6 +47,7 @@ export async function notifyCorrection(
   env: Env,
   churchId: string,
   body: CorrectionBody,
+  partner?: string,
 ): Promise<void> {
   if (!env.EMAIL || !env.NOTIFY_TO || !env.NOTIFY_FROM) return
   const church = await env.DB.prepare('SELECT name, city, services FROM church WHERE id = ?')
@@ -57,6 +58,9 @@ export async function notifyCorrection(
   const what = asked(body, services)
   const photos = body.attachmentKeys?.length ?? 0
   const extras = [
+    ...(partner
+      ? [`Via ${partner}${body.verification === 'verified' ? ', verified with the parish' : ''}`]
+      : []),
     ...(photos ? [photos === 1 ? 'With a photo' : `With ${photos} photos`] : []),
     ...(body.contact ? ['Wants to hear back'] : []),
   ].join(' · ')

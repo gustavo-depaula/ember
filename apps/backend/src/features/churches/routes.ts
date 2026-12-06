@@ -5,6 +5,7 @@ import {
   tileParamSchema,
   tileQuerySchema,
   verificationsQuerySchema,
+  withUrl,
 } from '@ember/api'
 import { zValidator } from '@hono/zod-validator'
 import { Hono } from 'hono'
@@ -23,12 +24,13 @@ import {
 // Public read routes (cacheable; pure geo — no server-side time computation). `GET /` answers a
 // name search (`q`) with `{ churches }`, or a map viewport (`bbox`) with `{ churches, clusters }`. '/near' is registered
 // before '/:id' so it isn't swallowed as an id, and so is '/index' (the whole catalogue, a page at a
-// time, for sitemaps and the static site).
+// time, for sitemaps and the static site). Every church a read returns carries `url`, its page on
+// the website, for other directories to credit Ember with.
 export const churchesRouter = new Hono<{ Bindings: Env }>()
   .get('/near', zValidator('query', nearQuerySchema), async (c) => {
     const db = createDb(c.env.DB)
     const churches = await nearbyChurches(db, c.req.valid('query'))
-    return c.json({ churches })
+    return c.json({ churches: churches.map(withUrl) })
   })
   .get('/index', zValidator('query', churchIndexQuerySchema), async (c) => {
     const db = createDb(c.env.DB)
@@ -38,14 +40,17 @@ export const churchesRouter = new Hono<{ Bindings: Env }>()
     const churches = full ? await churchIndexDetails(db, page) : await churchIndexPage(db, page)
     // A full page may have more behind it; a short one is the end.
     const next = churches.length === limit ? churches[churches.length - 1].id : undefined
-    return c.json({ churches, next })
+    return c.json({ churches: churches.map(withUrl), next })
   })
   .get('/', zValidator('query', churchesQuerySchema), async (c) => {
     const db = createDb(c.env.DB)
     const { q, bbox, near, ...rest } = c.req.valid('query')
     // The validator guarantees one of the two.
-    if (q !== undefined) return c.json({ churches: await searchChurches(db, { q, near, ...rest }) })
-    return c.json(await viewport(db, { bbox: bbox as NonNullable<typeof bbox>, ...rest }))
+    if (q !== undefined) {
+      return c.json({ churches: (await searchChurches(db, { q, near, ...rest })).map(withUrl) })
+    }
+    const area = await viewport(db, { bbox: bbox as NonNullable<typeof bbox>, ...rest })
+    return c.json({ ...area, churches: area.churches.map(withUrl) })
   })
   // A tile's address is all it depends on, and church data changes by the day: an hour fresh, then
   // served as it is for a day more while a new copy is fetched.
@@ -56,7 +61,8 @@ export const churchesRouter = new Hono<{ Bindings: Env }>()
     async (c) => {
       const db = createDb(c.env.DB)
       c.header('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400')
-      return c.json(await tile(db, c.req.valid('param').cell, c.req.valid('query').kind))
+      const found = await tile(db, c.req.valid('param').cell, c.req.valid('query').kind)
+      return c.json('churches' in found ? { churches: found.churches.map(withUrl) } : found)
     },
   )
   .get('/:id/verifications', zValidator('query', verificationsQuerySchema), async (c) => {
@@ -71,5 +77,5 @@ export const churchesRouter = new Hono<{ Bindings: Env }>()
     // The page says when the times were last confirmed: a visitor who just confirmed them and opens
     // the church again must not read a copy from before. The app keeps it in memory meanwhile.
     c.header('Cache-Control', 'no-cache')
-    return c.json(detail)
+    return c.json(withUrl(detail))
   })

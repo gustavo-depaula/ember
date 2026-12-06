@@ -72,6 +72,25 @@ async function serve(request: Request, env: Env) {
     })
   }
 
+  // Every church's address is handed out by the API (packages/api churchPage.ts) for other
+  // directories to link to, but a page is built only for some churches. Any other one opens in the
+  // page that loads a church by `?id=`; temporarily, since its own page may be built later.
+  const church = /^((?:pt\/horarios-de-missa\/igreja)|(?:mass-times\/church))\/([^/]+)\/?$/.exec(
+    path,
+  )
+  if (isPublic && church) {
+    url.pathname = `/${church[1]}/`
+    url.search = `?id=${encodeURIComponent(church[2])}`
+    return new Response(null, {
+      status: 302,
+      headers: {
+        location: url.toString(),
+        'access-control-allow-origin': '*',
+        'cache-control': briefly,
+      },
+    })
+  }
+
   const missing = await env.BUCKET.get('404.html')
   if (!missing) return new Response('Not found', { status: 404 })
   return respond(missing, '404.html', request, 404)
