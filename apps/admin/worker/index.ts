@@ -183,14 +183,22 @@ app.use('/accounts', async (c, next) => {
   await ensureSchema(c.env.RELAY)
   await next()
 })
-app.get('/partners', async (c) => c.json(await createPartners(c.env).load()))
+// A one-time link opens on the public API: the local one (`wrangler dev` in apps/backend) beside
+// a local desk.
+const partners = (c: { env: Env; req: { url: string } }) =>
+  createPartners(
+    c.env,
+    ['localhost', '127.0.0.1'].includes(new URL(c.req.url).hostname)
+      ? 'http://localhost:8787'
+      : 'https://ember-mass-times.dpgu.workers.dev',
+  )
+
+app.get('/partners', async (c) => c.json(await partners(c).load()))
 app.post('/partners', async (c) => {
-  const { partner } = await c.req.json<Body>()
-  return c.json(await createPartners(c.env).issue(String(partner ?? '').trim()))
+  const { partner, asLink } = await c.req.json<Body>()
+  return c.json(await partners(c).issue(String(partner ?? '').trim(), asLink === true))
 })
-app.post('/partners/:id/revoke', async (c) =>
-  c.json(await createPartners(c.env).revoke(c.req.param('id'))),
-)
+app.post('/partners/:id/revoke', async (c) => c.json(await partners(c).revoke(c.req.param('id'))))
 
 app.get('/accounts/overview', async (c) => c.json(await accountsOverview(relayDb(c))))
 app.get('/accounts', async (c) => c.json(await findAccounts(relayDb(c), c.req.query('q') ?? '')))

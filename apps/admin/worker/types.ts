@@ -416,7 +416,15 @@ export type LirioDesk = {
 }
 
 // The Partners desk (worker/partners.ts): every token issued, and what each partner has sent.
-export type PartnerToken = { id: string; partner: string; createdAt: string; revokedAt?: string }
+export type PartnerToken = {
+  id: string
+  partner: string
+  createdAt: string
+  revokedAt?: string
+  // The one-time link it was issued through, if any: waiting until `at`, opened at `at`, or
+  // expired unopened at `at`.
+  link?: { state: 'waiting' | 'opened' | 'expired'; at: string }
+}
 export type Partners = {
   tokens: PartnerToken[]
   sent: Record<string, { pending: number; accepted: number; rejected: number; verified: number }>

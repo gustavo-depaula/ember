@@ -208,7 +208,8 @@ export const moderationChange = sqliteTable(
 
 // Partner directories' tokens for sending suggestions (apps/backend lib/partners.ts), issued and
 // revoked on the admin panel's Partners desk. Only the SHA-256 of a token is kept: the token itself
-// is shown once, to hand to the partner.
+// is shown once, to hand to the partner, on the desk or through a one-time link. A link holds the
+// token (`linkToken`) only until it is opened or expires, and is found by the hash of its secret.
 export const partnerToken = sqliteTable(
   'partner_token',
   {
@@ -217,8 +218,15 @@ export const partnerToken = sqliteTable(
     hash: text('hash').notNull(),
     createdAt: text('created_at').notNull(),
     revokedAt: text('revoked_at'),
+    linkHash: text('link_hash'),
+    linkToken: text('link_token'),
+    linkExpiresAt: text('link_expires_at'),
+    linkOpenedAt: text('link_opened_at'),
   },
-  (t) => [index('partner_token_hash_idx').on(t.hash)],
+  (t) => [
+    index('partner_token_hash_idx').on(t.hash),
+    index('partner_token_link_idx').on(t.linkHash),
+  ],
 )
 
 // Lírio Católico's directory, which grew from the same scrape as ours and is followed for its hand
