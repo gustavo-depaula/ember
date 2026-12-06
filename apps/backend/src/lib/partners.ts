@@ -1,9 +1,8 @@
 import type { Env } from '../app'
 
 // Directories that send us suggestions on their users' behalf, or ones they checked with the
-// parish themselves, each with a token of its own. `PARTNER_TOKENS` (wrangler.jsonc) holds only
-// the SHA-256 of each token, by partner, so issuing or revoking one is a reviewed commit and the
-// tokens themselves live with the partners alone. scripts/partner-token.ts makes one.
+// parish themselves, each with a token of its own, issued and revoked on the admin panel's Partners
+// desk. `partner_token` keeps only the SHA-256 of each: the token lives with the partner alone.
 
 export async function tokenHash(token: string): Promise<string> {
   const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(token))
@@ -18,9 +17,10 @@ export async function partnerOf(
   if (!authorization) return undefined
   const token = /^Bearer\s+(\S+)$/i.exec(authorization)?.[1]
   if (!token) return null
-  const hash = await tokenHash(token)
-  const partner = Object.entries(env.PARTNER_TOKENS ?? {}).find(([, hashes]) =>
-    hashes.includes(hash),
+  const row = await env.DB.prepare(
+    'SELECT partner FROM partner_token WHERE hash = ? AND revoked_at IS NULL',
   )
-  return partner?.[0] ?? null
+    .bind(await tokenHash(token))
+    .first<{ partner: string }>()
+  return row?.partner ?? null
 }

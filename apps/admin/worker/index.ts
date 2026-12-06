@@ -18,6 +18,7 @@ import { createDesk, issues, message } from './desk'
 import { buildDigest, sendDigest } from './digest'
 import type { Env } from './env'
 import { createLirio } from './lirio'
+import { createPartners } from './partners'
 import { type Seen, usageTabs } from './types'
 import { loadUsage } from './usage'
 
@@ -182,6 +183,15 @@ app.use('/accounts', async (c, next) => {
   await ensureSchema(c.env.RELAY)
   await next()
 })
+app.get('/partners', async (c) => c.json(await createPartners(c.env).load()))
+app.post('/partners', async (c) => {
+  const { partner } = await c.req.json<Body>()
+  return c.json(await createPartners(c.env).issue(String(partner ?? '').trim()))
+})
+app.post('/partners/:id/revoke', async (c) =>
+  c.json(await createPartners(c.env).revoke(c.req.param('id'))),
+)
+
 app.get('/accounts/overview', async (c) => c.json(await accountsOverview(relayDb(c))))
 app.get('/accounts', async (c) => c.json(await findAccounts(relayDb(c), c.req.query('q') ?? '')))
 app.get('/accounts/:id', async (c) => {

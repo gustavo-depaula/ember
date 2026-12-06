@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { App } from './App'
 import { AccountsPage } from './accounts/AccountsPage'
 import { LirioPage } from './lirio/LirioPage'
+import { PartnersPage } from './partners/PartnersPage'
 import { UsagePage } from './usage/UsagePage'
 
 // The panel's frame: the desks listed down the side, and the one that is open beside them.
@@ -16,6 +17,7 @@ const desks = [
     title: 'Ember admin · Lírio Católico',
     Page: LirioPage,
   },
+  { path: '/partners', label: 'Partners', title: 'Ember admin · Partners', Page: PartnersPage },
   { path: '/usage', label: 'Usage', title: 'Ember admin · Usage', Page: UsagePage },
   { path: '/accounts', label: 'Accounts', title: 'Ember admin · Accounts', Page: AccountsPage },
 ]

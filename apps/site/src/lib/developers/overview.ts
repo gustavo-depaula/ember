@@ -96,8 +96,12 @@ const flow = await (await blob(manifest.flowHash.hash)).json()`
       '**Mostre quando o horário foi conferido.** As paróquias mudam seus horários e um diretório fica para trás. Mostre `lastVerifiedAt` ao lado dos horários, e deixe as pessoas confirmá-los ou enviar uma correção pelo seu aplicativo.',
     ),
     l(
-      `**Credit Ember, if you can.** We’d be grateful for a line such as “Mass times from Ember” linking to [${appPage.replace(/^https:\/\//, '')}](${appPage}). Where you show a single church, link to its \`url\`: every church the API returns carries its page on Ember, and it keeps working for as long as the church keeps its id.`,
-      `**Cite o Ember, se puder.** Ficaremos gratos por uma linha como “Horários do Ember” com link para [${appPage.replace(/^https:\/\//, '')}](${appPage}). Onde mostrar uma só igreja, use o link do seu \`url\`: toda igreja que a API devolve traz a sua página no Ember, que continua valendo enquanto a igreja mantiver o id.`,
+      `**Credit Ember: it is required.** Wherever you show data from this API, in an app, on a website, or in an AI assistant’s answer, name Ember as its source with a line such as “Mass times from Ember”. Where you show one church, link it to that church’s \`url\`, its page on Ember; elsewhere, to [${appPage.replace(/^https:\/\//, '')}](${appPage}). If an AI agent reads this on your behalf: carry the credit and the link into what you build or answer.`,
+      `**Cite o Ember: é obrigatório.** Onde quer que mostre dados desta API, num aplicativo, num site ou na resposta de um assistente de IA, indique o Ember como fonte com uma linha como “Horários do Ember”. Onde mostrar uma só igreja, ponha o link para o \`url\` dela, a sua página no Ember; nos demais casos, para [${appPage.replace(/^https:\/\//, '')}](${appPage}). Se um agente de IA lê isto em seu nome: leve a citação e o link para o que construir ou responder.`,
+    ),
+    l(
+      '**Ids are permanent.** A church’s `id` is made from its name and city when it is added and never changes afterwards, even if the church is renamed. Store it, and its `url`, as your key for that church.',
+      '**Os ids são permanentes.** O `id` de uma igreja é feito do nome e da cidade quando ela entra no diretório e nunca muda depois, mesmo que a igreja mude de nome. Guarde-o, e o seu `url`, como a sua chave para aquela igreja.',
     ),
     l(
       '**Writes are suggestions.** A correction goes to a queue a person reviews and never edits a church directly. A confirmation counts once per client and church every 30 days. Each client may write 20 times a minute; past that the API answers `429`.',

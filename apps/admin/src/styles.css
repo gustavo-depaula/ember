@@ -1666,3 +1666,24 @@ button.reject:not(:disabled) {
   padding: 8px 10px;
   font-size: 13px;
 }
+
+/* The Partners desk: the issue form, and a token shown once. */
+.partner-form {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0;
+  max-width: 420px;
+}
+
+.partner-form button {
+  white-space: nowrap;
+}
+
+.partner-token code {
+  display: block;
+  padding: 8px;
+  background: var(--selected);
+  border-radius: 6px;
+  word-break: break-all;
+  user-select: all;
+}

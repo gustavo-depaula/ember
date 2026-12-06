@@ -34,7 +34,7 @@ export function llmsIndex(site: URL): string {
   const url = (path: string) => new URL(path, site).href
   return `# Ember
 
-> Ember is a Catholic prayer app in English and Brazilian Portuguese, with a companion website. Its developer portal documents the open Mass-times API: churches worldwide with the times of their Masses, confessions and adoration. There are no keys and no sign-up, and every response allows any origin.
+> Ember is a Catholic prayer app in English and Brazilian Portuguese, with a companion website. Its developer portal documents the open Mass-times API: churches worldwide with the times of their Masses, confessions and adoration. Reading needs no key and no sign-up, and every response allows any origin. Attribution is required: wherever its data is shown, including in an AI assistant's answer, credit "Mass times from Ember" with a link to the church's url.
 
 The whole portal in one file: ${url('/llms-full.txt')}
 

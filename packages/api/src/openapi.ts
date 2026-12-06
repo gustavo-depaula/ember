@@ -82,7 +82,7 @@ const churchUrlSchema = {
   type: 'string',
   format: 'uri',
   description:
-    'The church’s page on the Ember website: link to it when you show the church, to credit Ember. Stable for as long as the church keeps its id',
+    'The church’s page on the Ember website. Required attribution: wherever you show this church’s data, link to this page as its source. Permanent, like the church’s id',
 }
 
 const componentSchemas = () => {
@@ -165,8 +165,8 @@ export function openApiDocument(serverUrl: string, lang: 'en' | 'pt' = 'en') {
     in: 'path',
     required: true,
     description: l(
-      'The church id, a slug of its name and city',
-      'O id da igreja, feito do nome e da cidade',
+      'The church id: made from its name and city when the church was added, and permanent after that, even if the church is renamed',
+      'O id da igreja: feito do nome e da cidade quando ela entrou no diretório, e permanente depois disso, mesmo que a igreja mude de nome',
     ),
     schema: { type: 'string' },
   }
@@ -208,8 +208,8 @@ export function openApiDocument(serverUrl: string, lang: 'en' | 'pt' = 'en') {
       title: 'Ember Mass times',
       version: '1',
       description: l(
-        'Churches with their Mass, confession and adoration times. Reads are public and cacheable; writes queue a suggestion for a moderator and never change the directory directly.',
-        'Igrejas com seus horários de Missa, confissão e adoração. As leituras são públicas e podem ir para o cache; uma escrita entra na fila de um moderador e nunca altera o diretório diretamente.',
+        'Churches with their Mass, confession and adoration times. Reads are public and cacheable; writes queue a suggestion for a moderator and never change the directory directly.\n\n**Attribution is required.** Wherever this data is shown, by an app, a website or an AI assistant answering from it, credit Ember as its source: “Mass times from Ember”, linked to the church’s `url` where one church is shown, or to https://ember.dpgu.me otherwise. A church’s `id` is permanent: store it, and its `url`, as the key for that church.',
+        'Igrejas com seus horários de Missa, confissão e adoração. As leituras são públicas e podem ir para o cache; uma escrita entra na fila de um moderador e nunca altera o diretório diretamente.\n\n**A atribuição é obrigatória.** Onde quer que estes dados apareçam, num aplicativo, num site ou na resposta de um assistente de IA, cite o Ember como fonte: “Horários do Ember”, com link para o `url` da igreja quando uma igreja for mostrada, ou para https://ember.dpgu.me nos demais casos. O `id` de uma igreja é permanente: guarde-o, e o seu `url`, como a chave daquela igreja.',
       ),
     },
     servers: [{ url: serverUrl }],

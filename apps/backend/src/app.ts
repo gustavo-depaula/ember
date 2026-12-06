@@ -19,8 +19,6 @@ export type Env = {
   EMAIL?: SendEmail
   NOTIFY_TO?: string
   NOTIFY_FROM?: string
-  // Each partner directory's token hashes, by partner (lib/partners.ts).
-  PARTNER_TOKENS?: Record<string, string[]>
   // Note: correction attachments are stored as base64 in D1 for now (R2 not enabled on the
   // account). Swap to an R2Bucket binding here when R2 is turned on.
 }

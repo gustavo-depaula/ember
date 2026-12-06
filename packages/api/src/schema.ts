@@ -206,6 +206,21 @@ export const moderationChange = sqliteTable(
   (t) => [index('moderation_change_applied_idx').on(t.appliedAt)],
 )
 
+// Partner directories' tokens for sending suggestions (apps/backend lib/partners.ts), issued and
+// revoked on the admin panel's Partners desk. Only the SHA-256 of a token is kept: the token itself
+// is shown once, to hand to the partner.
+export const partnerToken = sqliteTable(
+  'partner_token',
+  {
+    id: text('id').primaryKey(),
+    partner: text('partner').notNull(), // the name their suggestions carry, e.g. missas-app
+    hash: text('hash').notNull(),
+    createdAt: text('created_at').notNull(),
+    revokedAt: text('revoked_at'),
+  },
+  (t) => [index('partner_token_hash_idx').on(t.hash)],
+)
+
 // Lírio Católico's directory, which grew from the same scrape as ours and is followed for its hand
 // edits (the admin panel's Lírio desk). `lirio_church` is his latest download, one row per church of
 // his, joined to ours where we found it; `lirio_item` is what he changed on a church since the copy

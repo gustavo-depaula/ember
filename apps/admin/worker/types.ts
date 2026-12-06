@@ -414,3 +414,10 @@ export type LirioDesk = {
   applied: number
   skipped: number
 }
+
+// The Partners desk (worker/partners.ts): every token issued, and what each partner has sent.
+export type PartnerToken = { id: string; partner: string; createdAt: string; revokedAt?: string }
+export type Partners = {
+  tokens: PartnerToken[]
+  sent: Record<string, { pending: number; accepted: number; rejected: number; verified: number }>
+}

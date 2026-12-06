@@ -181,9 +181,13 @@ describe('GET /corrections', () => {
 
 describe('POST /churches/:id/corrections from a partner', () => {
   const token = 'ember_test-partner-token'
-  const withPartner = async () => ({
-    ...env,
-    PARTNER_TOKENS: { 'missas-app': [await tokenHash(token)] },
+  beforeEach(async () => {
+    await resetTables('partner_token')
+    await env.DB.prepare(
+      "INSERT INTO partner_token (id, partner, hash, created_at) VALUES ('t1', 'missas-app', ?, '2026-12-06')",
+    )
+      .bind(await tokenHash(token))
+      .run()
   })
   const post = async (body: unknown, headers: Record<string, string>) =>
     app.request(
@@ -193,7 +197,7 @@ describe('POST /churches/:id/corrections from a partner', () => {
         body: JSON.stringify(body),
         headers: { 'Content-Type': 'application/json', ...headers },
       },
-      await withPartner(),
+      env,
     )
   const stored = (id: string) =>
     env.DB.prepare('SELECT payload FROM correction WHERE id = ?')
@@ -231,10 +235,14 @@ describe('POST /churches/:id/corrections from a partner', () => {
     expect(await stored(id)).toMatchObject({ partner: 'missas-app', verification: 'crowd' })
   })
 
-  it('refuses a token nobody holds, and a claim of verification without one', async () => {
+  it('refuses a token nobody holds or one revoked, and a claim of verification without one', async () => {
     const wrong = await post({ kind: 'note', comment: 'x' }, { Authorization: 'Bearer nope' })
     expect(wrong.status).toBe(401)
     expect(await wrong.json()).toEqual({ error: 'invalid_token' })
+
+    await env.DB.prepare("UPDATE partner_token SET revoked_at = '2026-12-07'").run()
+    const revoked = await post({ kind: 'note', comment: 'x' }, { Authorization: `Bearer ${token}` })
+    expect(revoked.status).toBe(401)
 
     const anonymous = await post({ kind: 'note', comment: 'x', verification: 'verified' }, {})
     expect(anonymous.status).toBe(401)

@@ -48,6 +48,7 @@ export {
   moderationChange,
   moderationReview,
   moderationRun,
+  partnerToken,
   type Service,
   serviceSchema,
   type VerificationEvent,

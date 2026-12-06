@@ -13,8 +13,7 @@
     "db:migrate:remote": "wrangler d1 migrations apply ember-mass-times --remote",
     "types": "wrangler types",
     "test": "vitest run",
-    "import": "tsx scripts/import.ts",
-    "partner-token": "tsx scripts/partner-token.ts"
+    "import": "tsx scripts/import.ts"
   },
   "dependencies": {
     "@ember/api": "workspace:*",
