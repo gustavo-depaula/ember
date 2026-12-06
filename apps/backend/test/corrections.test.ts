@@ -212,7 +212,6 @@ describe('POST /churches/:id/corrections from a partner', () => {
         comment: 'Sunday Mass now 10:00',
         verification: 'verified',
         evidence: 'Phoned the parish office on 1 Dec',
-        reference: 'report-881',
       },
       { Authorization: `Bearer ${token}` },
     )
@@ -222,7 +221,6 @@ describe('POST /churches/:id/corrections from a partner', () => {
       partner: 'missas-app',
       verification: 'verified',
       evidence: 'Phoned the parish office on 1 Dec',
-      reference: 'report-881',
     })
   })
 

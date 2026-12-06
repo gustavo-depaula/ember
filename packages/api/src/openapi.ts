@@ -187,8 +187,8 @@ export function openApiDocument(serverUrl: string, lang: 'en' | 'pt' = 'en') {
   const partnerOnly = json(
     ref('Error'),
     l(
-      'A token nobody holds (`invalid_token`), or `verification`, `evidence` or `reference` sent without one (`token_required`)',
-      'Um token que ninguém tem (`invalid_token`), ou `verification`, `evidence` ou `reference` enviados sem um (`token_required`)',
+      'A token nobody holds (`invalid_token`), or `verification` or `evidence` sent without one (`token_required`)',
+      'Um token que ninguém tem (`invalid_token`), ou `verification` ou `evidence` enviados sem um (`token_required`)',
     ),
   )
   const clientId = {

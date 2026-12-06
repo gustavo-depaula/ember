@@ -637,7 +637,6 @@ function parsePayload(
     partner?: string
     verification?: 'crowd' | 'verified'
     evidence?: string
-    reference?: string
   }
   return {
     comment: payload.comment,
@@ -648,7 +647,6 @@ function parsePayload(
           partner: payload.partner,
           verification: payload.verification ?? 'crowd',
           evidence: payload.evidence,
-          reference: payload.reference,
         }
       : undefined,
   }

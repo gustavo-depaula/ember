@@ -28,7 +28,7 @@ export const correctionsRouter = new Hono<{ Bindings: Env; Variables: WriteVaria
     const body = c.req.valid('json')
     const partner = c.get('partner')
     // Only a partner vouches for a suggestion; from anyone else these would be claims of nothing.
-    if (!partner && (body.verification || body.evidence || body.reference)) {
+    if (!partner && (body.verification || body.evidence)) {
       return c.json({ error: 'token_required' }, 401)
     }
     const result = await submitCorrection(

@@ -15,12 +15,11 @@ export type Suggestion = {
   // How this sender's other corrections were settled, as a hint of how far to trust them.
   reporter: { accepted: number; rejected: number }
   // A partner directory that sent it with its token: whether its users reported it (`crowd`) or it
-  // checked it with the parish itself (`verified`), how, and its own id for the report.
+  // checked it with the parish itself (`verified`), and how.
   via?: {
     partner: string
     verification: 'crowd' | 'verified'
     evidence?: string
-    reference?: string
   }
 }
 

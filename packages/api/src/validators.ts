@@ -153,11 +153,6 @@ const vouching = {
     .describe(
       'Partners only: how it was verified (who confirmed it and when, a link to the parish’s own notice)',
     ),
-  reference: z
-    .string()
-    .max(200)
-    .optional()
-    .describe('Partners only: your own id for this report, kept with it'),
 }
 // Note: the caller's identity (IP + optional `X-Client-Id` header) is folded into the fingerprint
 // server-side — it is NOT part of any request body.
