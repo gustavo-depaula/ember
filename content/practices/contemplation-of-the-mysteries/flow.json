@@ -1,0 +1,355 @@
+{
+	"data": "../rosary/mysteries.json",
+	"sections": [
+		{
+			"type": "rubric",
+			"text": {
+				"en-US": "Through the day, contemplate the mysteries of the Rosary you do not pray today.",
+				"pt-BR": "Ao longo do dia, contemple os mistérios do Terço que hoje não reza."
+			}
+		},
+		{
+			"type": "select",
+			"on": "dayOfWeek",
+			"label": {
+				"en-US": "Today's Rosary",
+				"pt-BR": "Terço de hoje"
+			},
+			"map": {
+				"0": "glorious",
+				"1": "joyful",
+				"2": "sorrowful",
+				"3": "glorious",
+				"4": "luminous",
+				"5": "sorrowful",
+				"6": "joyful"
+			},
+			"options": [
+				{
+					"id": "joyful",
+					"label": {
+						"en-US": "Joyful Mysteries",
+						"pt-BR": "Mistérios Gozosos"
+					},
+					"sections": [
+						{
+							"type": "heading",
+							"text": {
+								"en-US": "Luminous Mysteries",
+								"pt-BR": "Mistérios Luminosos"
+							}
+						},
+						{
+							"type": "repeat",
+							"from": "luminous",
+							"sections": [
+								{
+									"type": "subheading",
+									"text": {
+										"en-US": "{{ordinal}} Mystery: {{name}}",
+										"pt-BR": "{{ordinal}} Mistério: {{name}}"
+									}
+								},
+								{
+									"type": "meditation",
+									"text": "{{meditation}}"
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"text": {
+								"en-US": "Sorrowful Mysteries",
+								"pt-BR": "Mistérios Dolorosos"
+							}
+						},
+						{
+							"type": "repeat",
+							"from": "sorrowful",
+							"sections": [
+								{
+									"type": "subheading",
+									"text": {
+										"en-US": "{{ordinal}} Mystery: {{name}}",
+										"pt-BR": "{{ordinal}} Mistério: {{name}}"
+									}
+								},
+								{
+									"type": "meditation",
+									"text": "{{meditation}}"
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"text": {
+								"en-US": "Glorious Mysteries",
+								"pt-BR": "Mistérios Gloriosos"
+							}
+						},
+						{
+							"type": "repeat",
+							"from": "glorious",
+							"sections": [
+								{
+									"type": "subheading",
+									"text": {
+										"en-US": "{{ordinal}} Mystery: {{name}}",
+										"pt-BR": "{{ordinal}} Mistério: {{name}}"
+									}
+								},
+								{
+									"type": "meditation",
+									"text": "{{meditation}}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "luminous",
+					"label": {
+						"en-US": "Luminous Mysteries",
+						"pt-BR": "Mistérios Luminosos"
+					},
+					"sections": [
+						{
+							"type": "heading",
+							"text": {
+								"en-US": "Joyful Mysteries",
+								"pt-BR": "Mistérios Gozosos"
+							}
+						},
+						{
+							"type": "repeat",
+							"from": "joyful",
+							"sections": [
+								{
+									"type": "subheading",
+									"text": {
+										"en-US": "{{ordinal}} Mystery: {{name}}",
+										"pt-BR": "{{ordinal}} Mistério: {{name}}"
+									}
+								},
+								{
+									"type": "meditation",
+									"text": "{{meditation}}"
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"text": {
+								"en-US": "Sorrowful Mysteries",
+								"pt-BR": "Mistérios Dolorosos"
+							}
+						},
+						{
+							"type": "repeat",
+							"from": "sorrowful",
+							"sections": [
+								{
+									"type": "subheading",
+									"text": {
+										"en-US": "{{ordinal}} Mystery: {{name}}",
+										"pt-BR": "{{ordinal}} Mistério: {{name}}"
+									}
+								},
+								{
+									"type": "meditation",
+									"text": "{{meditation}}"
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"text": {
+								"en-US": "Glorious Mysteries",
+								"pt-BR": "Mistérios Gloriosos"
+							}
+						},
+						{
+							"type": "repeat",
+							"from": "glorious",
+							"sections": [
+								{
+									"type": "subheading",
+									"text": {
+										"en-US": "{{ordinal}} Mystery: {{name}}",
+										"pt-BR": "{{ordinal}} Mistério: {{name}}"
+									}
+								},
+								{
+									"type": "meditation",
+									"text": "{{meditation}}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "sorrowful",
+					"label": {
+						"en-US": "Sorrowful Mysteries",
+						"pt-BR": "Mistérios Dolorosos"
+					},
+					"sections": [
+						{
+							"type": "heading",
+							"text": {
+								"en-US": "Joyful Mysteries",
+								"pt-BR": "Mistérios Gozosos"
+							}
+						},
+						{
+							"type": "repeat",
+							"from": "joyful",
+							"sections": [
+								{
+									"type": "subheading",
+									"text": {
+										"en-US": "{{ordinal}} Mystery: {{name}}",
+										"pt-BR": "{{ordinal}} Mistério: {{name}}"
+									}
+								},
+								{
+									"type": "meditation",
+									"text": "{{meditation}}"
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"text": {
+								"en-US": "Luminous Mysteries",
+								"pt-BR": "Mistérios Luminosos"
+							}
+						},
+						{
+							"type": "repeat",
+							"from": "luminous",
+							"sections": [
+								{
+									"type": "subheading",
+									"text": {
+										"en-US": "{{ordinal}} Mystery: {{name}}",
+										"pt-BR": "{{ordinal}} Mistério: {{name}}"
+									}
+								},
+								{
+									"type": "meditation",
+									"text": "{{meditation}}"
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"text": {
+								"en-US": "Glorious Mysteries",
+								"pt-BR": "Mistérios Gloriosos"
+							}
+						},
+						{
+							"type": "repeat",
+							"from": "glorious",
+							"sections": [
+								{
+									"type": "subheading",
+									"text": {
+										"en-US": "{{ordinal}} Mystery: {{name}}",
+										"pt-BR": "{{ordinal}} Mistério: {{name}}"
+									}
+								},
+								{
+									"type": "meditation",
+									"text": "{{meditation}}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "glorious",
+					"label": {
+						"en-US": "Glorious Mysteries",
+						"pt-BR": "Mistérios Gloriosos"
+					},
+					"sections": [
+						{
+							"type": "heading",
+							"text": {
+								"en-US": "Joyful Mysteries",
+								"pt-BR": "Mistérios Gozosos"
+							}
+						},
+						{
+							"type": "repeat",
+							"from": "joyful",
+							"sections": [
+								{
+									"type": "subheading",
+									"text": {
+										"en-US": "{{ordinal}} Mystery: {{name}}",
+										"pt-BR": "{{ordinal}} Mistério: {{name}}"
+									}
+								},
+								{
+									"type": "meditation",
+									"text": "{{meditation}}"
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"text": {
+								"en-US": "Luminous Mysteries",
+								"pt-BR": "Mistérios Luminosos"
+							}
+						},
+						{
+							"type": "repeat",
+							"from": "luminous",
+							"sections": [
+								{
+									"type": "subheading",
+									"text": {
+										"en-US": "{{ordinal}} Mystery: {{name}}",
+										"pt-BR": "{{ordinal}} Mistério: {{name}}"
+									}
+								},
+								{
+									"type": "meditation",
+									"text": "{{meditation}}"
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"text": {
+								"en-US": "Sorrowful Mysteries",
+								"pt-BR": "Mistérios Dolorosos"
+							}
+						},
+						{
+							"type": "repeat",
+							"from": "sorrowful",
+							"sections": [
+								{
+									"type": "subheading",
+									"text": {
+										"en-US": "{{ordinal}} Mystery: {{name}}",
+										"pt-BR": "{{ordinal}} Mistério: {{name}}"
+									}
+								},
+								{
+									"type": "meditation",
+									"text": "{{meditation}}"
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

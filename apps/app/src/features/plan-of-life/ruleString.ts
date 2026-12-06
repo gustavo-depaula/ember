@@ -83,8 +83,15 @@ export function scheduleDaysLabel(schedule: Schedule, t: TFunction): string | un
         )
         .join(' · ')
     }
+    case 'nth-weekday': {
+      // "3º dom", "1ª · 3ª sex": which of the month's weekdays, as short as the week's.
+      const key = schedule.day === 0 || schedule.day === 6 ? 'nthShortMasc' : 'nthShort'
+      const ordinals = [...schedule.n]
+        .sort((a, b) => (a === -1 ? 9 : a) - (b === -1 ? 9 : b))
+        .map((n) => t(`frequency.${key}.${n}`))
+      return `${ordinals.join(' · ')} ${t(`day.${dayKeys[schedule.day]}`).toLowerCase()}`
+    }
     case 'day-of-month':
-    case 'nth-weekday':
       return t('frequency.monthly').toLowerCase()
     case 'holy-days-of-obligation':
       return t('frequency.holyDays').toLowerCase()

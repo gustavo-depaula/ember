@@ -39,6 +39,16 @@
       }
     },
     {
+      "ref": "thanksgiving-after-communion",
+      "tier": "essential",
+      "schedule": { "type": "daily" },
+      "time": "07:25",
+      "note": {
+        "en-US": "A few minutes after Communion, alone with the Lord just received.",
+        "pt-BR": "Alguns minutos depois da Comunhão, a sós com o Senhor que se acaba de receber."
+      }
+    },
+    {
       "ref": "mental-prayer-opus-dei",
       "tier": "essential",
       "schedule": { "type": "daily" },
@@ -109,6 +119,16 @@
       }
     },
     {
+      "ref": "contemplation-of-the-mysteries",
+      "tier": "essential",
+      "schedule": { "type": "daily" },
+      "time": "18:20",
+      "note": {
+        "en-US": "The mysteries today's Rosary leaves out, contemplated through the day.",
+        "pt-BR": "Os mistérios que o Terço de hoje não reza, contemplados ao longo do dia."
+      }
+    },
+    {
       "ref": "visit-blessed-sacrament",
       "tier": "essential",
       "schedule": { "type": "daily" },
@@ -139,6 +159,16 @@
       }
     },
     {
+      "ref": "hail-holy-queen",
+      "tier": "essential",
+      "schedule": { "type": "days-of-week", "days": [6] },
+      "time": "18:15",
+      "note": {
+        "en-US": "On Saturdays, the Hail Holy Queen, in honour of Our Lady.",
+        "pt-BR": "Aos sábados, a Salve Rainha, em honra de Nossa Senhora."
+      }
+    },
+    {
       "ref": "preces-opus-dei",
       "tier": "essential",
       "schedule": { "type": "daily" },
@@ -146,6 +176,16 @@
       "note": {
         "en-US": "The vocal prayers of the Work, prayed each day — a litany that binds the member to the whole of Opus Dei, to the Church, the Pope, and the souls entrusted to its apostolate.",
         "pt-BR": "As orações vocais da Obra, rezadas a cada dia — uma ladainha que une o membro a todo o Opus Dei, à Igreja, ao Papa e às almas confiadas ao seu apostolado."
+      }
+    },
+    {
+      "ref": "mortification-for-the-father",
+      "tier": "essential",
+      "schedule": { "type": "daily" },
+      "time": "08:30",
+      "note": {
+        "en-US": "A small, concrete mortification, offered for the Father and his intentions.",
+        "pt-BR": "Uma mortificação pequena e concreta, oferecida pelo Padre e por suas intenções."
       }
     },
     {
@@ -198,26 +238,6 @@
       "note": {
         "en-US": "On Thursdays, the day of the Last Supper, the hymn of St Thomas to Christ hidden in the Host.",
         "pt-BR": "Às quintas, dia da Última Ceia, o hino de Santo Tomás a Cristo escondido na Hóstia."
-      }
-    },
-    {
-      "ref": "benediction-blessed-sacrament",
-      "tier": "ideal",
-      "schedule": { "type": "days-of-week", "days": [6] },
-      "time": "12:45",
-      "note": {
-        "en-US": "On Saturdays, Benediction, readying the soul for Sunday.",
-        "pt-BR": "Aos sábados, a bênção com o Santíssimo, que prepara a alma para o domingo."
-      }
-    },
-    {
-      "ref": "way-of-the-cross-opus-dei",
-      "tier": "ideal",
-      "schedule": { "type": "nth-weekday", "n": [3], "day": 0 },
-      "time": "10:00",
-      "note": {
-        "en-US": "Once a month, the Way of the Cross, keeping company with Christ on the road to Calvary.",
-        "pt-BR": "Uma vez por mês, a Via-Sacra, acompanhando Cristo no caminho do Calvário."
       }
     },
     {
