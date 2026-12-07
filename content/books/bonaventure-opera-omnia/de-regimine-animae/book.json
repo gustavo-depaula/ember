@@ -18,13 +18,19 @@
   },
   "composed": "c. 1260",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/de-regimine-animae",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1900
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "textus",
       "title": {
-        "la": "De regimine animae"
+        "la": "De regimine animae",
+        "pt-BR": "O governo da alma"
       }
     }
   ]
