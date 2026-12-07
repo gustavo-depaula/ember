@@ -19,7 +19,8 @@
   "composed": "1598",
   "languages": [
     "it",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bellarmine/dichiarazione-piu-copiosa",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "Richard Hadock",
       "year": 1604
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "it",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,140 +61,160 @@
       "id": "c01",
       "title": {
         "it": "Capo I. Che Cosa Sia Dottrina Cristiana; E Quali Siano Le Sue Parte Principali",
-        "en-US": "Chapter 1. What Christian doctrine is, and what are the principall parts thereof"
+        "en-US": "Chapter 1. What Christian doctrine is, and what are the principall parts thereof",
+        "pt-BR": "Capítulo I. O que é a doutrina cristã e quais são suas partes principais"
       }
     },
     {
       "id": "c03",
       "title": {
         "it": "Capo III",
-        "en-US": "Chapter 3. The declaration of the Creede"
+        "en-US": "Chapter 3. The declaration of the Creede",
+        "pt-BR": "Capítulo III"
       }
     },
     {
       "id": "c04",
       "title": {
         "it": "Capo IV",
-        "en-US": "Chapter 4. The declaration of our Lords prayer"
+        "en-US": "Chapter 4. The declaration of our Lords prayer",
+        "pt-BR": "Capítulo IV"
       }
     },
     {
       "id": "c05",
       "title": {
         "it": "Capo V",
-        "en-US": "Chapter 5. The declaration of the Aue Maria"
+        "en-US": "Chapter 5. The declaration of the Aue Maria",
+        "pt-BR": "Capítulo V"
       }
     },
     {
       "id": "c06",
       "title": {
         "it": "Capo VI",
-        "en-US": "Chapter 6. The declaration of the ten Commandements"
+        "en-US": "Chapter 6. The declaration of the ten Commandements",
+        "pt-BR": "Capítulo VI"
       }
     },
     {
       "id": "c07",
       "title": {
         "it": "Capo VII",
-        "en-US": "Chapter 7. The declaration of the precepts of the Church"
+        "en-US": "Chapter 7. The declaration of the precepts of the Church",
+        "pt-BR": "Capítulo VII"
       }
     },
     {
       "id": "c08",
       "title": {
         "it": "Capo VIII",
-        "en-US": "Chapter 8. The declaration of the Euangelicall Counsailes"
+        "en-US": "Chapter 8. The declaration of the Euangelicall Counsailes",
+        "pt-BR": "Capítulo VIII"
       }
     },
     {
       "id": "c09",
       "title": {
         "it": "Capo IX",
-        "en-US": "Chapter 9. The declaration of the Sacraments of holie Church"
+        "en-US": "Chapter 9. The declaration of the Sacraments of holie Church",
+        "pt-BR": "Capítulo IX"
       }
     },
     {
       "id": "c10",
       "title": {
         "it": "Capo X. Delle Virtu in Genere",
-        "en-US": "Chapter 10. Of vertues in general"
+        "en-US": "Chapter 10. Of vertues in general",
+        "pt-BR": "Capítulo X. Das virtudes em geral"
       }
     },
     {
       "id": "c11",
       "title": {
         "it": "Capo XI. Delle Virtu Teologali",
-        "en-US": "Chapter 11. Of the Theologicall Vertues"
+        "en-US": "Chapter 11. Of the Theologicall Vertues",
+        "pt-BR": "Capítulo XI. Das virtudes teologais"
       }
     },
     {
       "id": "c12",
       "title": {
         "it": "Capo XII. Jdelle Virtu Cardinali",
-        "en-US": "Capo XII. Jdelle Virtu Cardinali"
+        "en-US": "Capo XII. Jdelle Virtu Cardinali",
+        "pt-BR": "Capítulo XII. Das virtudes cardeais"
       }
     },
     {
       "id": "c13",
       "title": {
         "it": "Capo XIII. De’ Sette Doni Dello Spirito Santo",
-        "en-US": "Chapter 13. Of the seauen gifts of the Holie Ghost"
+        "en-US": "Chapter 13. Of the seauen gifts of the Holie Ghost",
+        "pt-BR": "Capítulo XIII. Dos sete dons do Espírito Santo"
       }
     },
     {
       "id": "c14",
       "title": {
         "it": "Capo XIV. Delle Otto Beatitudini",
-        "en-US": "Chapter 14. Of the eight beatitudes"
+        "en-US": "Chapter 14. Of the eight beatitudes",
+        "pt-BR": "Capítulo XIV. Das oito bem-aventuranças"
       }
     },
     {
       "id": "c15",
       "title": {
         "it": "Capo XV",
-        "en-US": "Chapter 15. Of the seuen Workes of mercie corporall, and seuen spirituall"
+        "en-US": "Chapter 15. Of the seuen Workes of mercie corporall, and seuen spirituall",
+        "pt-BR": "Capítulo XV"
       }
     },
     {
       "id": "c17",
       "title": {
         "it": "Capo XVII. Del Peccato Originale",
-        "en-US": "Chapter 17. , Of Originall sinne"
+        "en-US": "Chapter 17. , Of Originall sinne",
+        "pt-BR": "Capítulo XVII. Do pecado original"
       }
     },
     {
       "id": "c18",
       "title": {
         "it": "Capo XVIII. Del Peccato Mortale E Veniale",
-        "en-US": "Chapter 18. Of mortal and veniall sinne"
+        "en-US": "Chapter 18. Of mortal and veniall sinne",
+        "pt-BR": "Capítulo XVIII. Do pecado mortal e venial"
       }
     },
     {
       "id": "c19",
       "title": {
         "it": "Capo XIX. De’ Sette Peccati Capitali",
-        "en-US": "Chapter 19. Of the seuen Capitall sinnes"
+        "en-US": "Chapter 19. Of the seuen Capitall sinnes",
+        "pt-BR": "Capítulo XIX. Dos sete pecados capitais"
       }
     },
     {
       "id": "c20",
       "title": {
         "it": "Capo XX. De7 Peccati Contro Lo Spir1t0 Santo",
-        "en-US": "Chapter 20. Of the sinnes against the Holie Ghost"
+        "en-US": "Chapter 20. Of the sinnes against the Holie Ghost",
+        "pt-BR": "Capítulo XX. Dos pecados contra o Espírito Santo"
       }
     },
     {
       "id": "c21",
       "title": {
         "it": "Capo XXI. De7 Peccati Che Gridano in Cielo",
-        "en-US": "Chapter 21. Of sinnes that crie vnto Heauen"
+        "en-US": "Chapter 21. Of sinnes that crie vnto Heauen",
+        "pt-BR": "Capítulo XXI. Dos pecados que clamam ao céu"
       }
     },
     {
       "id": "c22",
       "title": {
         "it": "Capo XXII. De’ Quattro Novissimi",
-        "en-US": "Chapter 22. Of The foure last things"
+        "en-US": "Chapter 22. Of The foure last things",
+        "pt-BR": "Capítulo XXII. Dos quatro novíssimos"
       }
     }
   ]
