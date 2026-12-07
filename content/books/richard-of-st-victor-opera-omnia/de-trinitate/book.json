@@ -18,13 +18,19 @@
   },
   "composed": "c. 1162-1173",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "richard/de-trinitate",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 196)",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,163 +47,190 @@
     {
       "id": "c001",
       "title": {
-        "la": "Prologus."
+        "la": "Prologus.",
+        "pt-BR": "Prólogo."
       }
     },
     {
       "id": "g01",
       "title": {
-        "la": "Liber primus"
+        "la": "Liber primus",
+        "pt-BR": "Livro primeiro"
       },
       "children": [
         {
           "id": "c002",
           "title": {
-            "la": "Caput primum. Quod rerum notitiam triplici apprehendimus modo, experiendo, ratiocinando, credendo."
+            "la": "Caput primum. Quod rerum notitiam triplici apprehendimus modo, experiendo, ratiocinando, credendo.",
+            "pt-BR": "Capítulo primeiro. Que apreendemos o conhecimento das coisas de três modos: experimentando, raciocinando, crendo."
           }
         },
         {
           "id": "c003",
           "title": {
-            "la": "Caput II. Quod nihil firmius tenetur quam quod constanti fide apprehenditur."
+            "la": "Caput II. Quod nihil firmius tenetur quam quod constanti fide apprehenditur.",
+            "pt-BR": "Capítulo II. Que nada se sustenta com mais firmeza do que aquilo que se apreende com fé constante."
           }
         },
         {
           "id": "c004",
           "title": {
-            "la": "Caput III. Quod de his agitur in hoc opere, quae jubemur de aeternis credere."
+            "la": "Caput III. Quod de his agitur in hoc opere, quae jubemur de aeternis credere.",
+            "pt-BR": "Capítulo III. Que nesta obra se trata do que nos é mandado crer acerca das coisas eternas."
           }
         },
         {
           "id": "c005",
           "title": {
-            "la": "Caput IV. Modus agendi in hoc opere, non tam auctoritates inducere, quam ratiocinationi insistere."
+            "la": "Caput IV. Modus agendi in hoc opere, non tam auctoritates inducere, quam ratiocinationi insistere.",
+            "pt-BR": "Capítulo IV. O modo de proceder nesta obra: não tanto aduzir autoridades quanto insistir no raciocínio."
           }
         },
         {
           "id": "c006",
           "title": {
-            "la": "Caput V. Breviter praelibatur de quibus in sequentibus agitur."
+            "la": "Caput V. Breviter praelibatur de quibus in sequentibus agitur.",
+            "pt-BR": "Capítulo V. Breve antecipação daquilo de que se trata em seguida."
           }
         },
         {
           "id": "c007",
           "title": {
-            "la": "Caput VI. Quod universaliter omnis modus essendi potest sub triplici distributione comprehendi."
+            "la": "Caput VI. Quod universaliter omnis modus essendi potest sub triplici distributione comprehendi.",
+            "pt-BR": "Capítulo VI. Que universalmente todo modo de ser pode ser compreendido sob uma divisão tríplice."
           }
         },
         {
           "id": "c008",
           "title": {
-            "la": "Caput VII De illo essendi modo, qui non est ab aeterno, et eo ipso, nec a semetipso."
+            "la": "Caput VII De illo essendi modo, qui non est ab aeterno, et eo ipso, nec a semetipso.",
+            "pt-BR": "Capítulo VII. Sobre aquele modo de ser que não é desde a eternidade e, por isso mesmo, também não de si mesmo."
           }
         },
         {
           "id": "c009",
           "title": {
-            "la": "Caput VIII De illo essendi modo qui est a semetipso, et eo ipso ab aeterno."
+            "la": "Caput VIII De illo essendi modo qui est a semetipso, et eo ipso ab aeterno.",
+            "pt-BR": "Capítulo VIII. Sobre aquele modo de ser que é de si mesmo e, por isso mesmo, desde a eternidade."
           }
         },
         {
           "id": "c010",
           "title": {
-            "la": "Caput IX. De illo essendi modo qui est ab aeterno, nec tamen a semetipso."
+            "la": "Caput IX. De illo essendi modo qui est ab aeterno, nec tamen a semetipso.",
+            "pt-BR": "Capítulo IX. Sobre aquele modo de ser que é desde a eternidade e, contudo, não de si mesmo."
           }
         },
         {
           "id": "c011",
           "title": {
-            "la": "Caput X. Quod circa duos tantum modos qui sunt ab aeterno, versatur tota hujus operis intentio."
+            "la": "Caput X. Quod circa duos tantum modos qui sunt ab aeterno, versatur tota hujus operis intentio.",
+            "pt-BR": "Capítulo X. Que toda a intenção desta obra versa apenas sobre os dois modos que são desde a eternidade."
           }
         },
         {
           "id": "c012",
           "title": {
-            "la": "Caput XI. De substantia summa, quod sit a semetipsa, et eo ipso ab aeterno, et sine omni initio."
+            "la": "Caput XI. De substantia summa, quod sit a semetipsa, et eo ipso ab aeterno, et sine omni initio.",
+            "pt-BR": "Capítulo XI. Da substância suprema: que é de si mesma e, por isso mesmo, desde a eternidade e sem início algum."
           }
         },
         {
           "id": "c013",
           "title": {
-            "la": "Caput XII. Item quod una sola substantia sit a semetipsa, a qua et caetera omnia, et quod non nisi a semetipsa habet totum quod habet."
+            "la": "Caput XII. Item quod una sola substantia sit a semetipsa, a qua et caetera omnia, et quod non nisi a semetipsa habet totum quod habet.",
+            "pt-BR": "Capítulo XII. Também que uma só substância é de si mesma, da qual são também todas as outras coisas, e que não tem senão de si mesma tudo quanto tem."
           }
         },
         {
           "id": "c014",
           "title": {
-            "la": "Caput XIII. Quod summa substantia sit idem quod ipsa potentia, idem quod ipsa sapientia, unde et quaelibet est idem quod altera."
+            "la": "Caput XIII. Quod summa substantia sit idem quod ipsa potentia, idem quod ipsa sapientia, unde et quaelibet est idem quod altera.",
+            "pt-BR": "Capítulo XIII. Que a substância suprema é o mesmo que a própria potência, o mesmo que a própria sabedoria, de onde também qualquer delas é o mesmo que a outra."
           }
         },
         {
           "id": "c015",
           "title": {
-            "la": "Caput XIV. Quod summa substantia non possit habere parem, sicut nec superiorem."
+            "la": "Caput XIV. Quod summa substantia non possit habere parem, sicut nec superiorem.",
+            "pt-BR": "Capítulo XIV. Que a substância suprema não pode ter igual, assim como não pode ter superior."
           }
         },
         {
           "id": "c016",
           "title": {
-            "la": "Caput XV. Quod sit impossibile summam substantiam propriae naturae consortem habere."
+            "la": "Caput XV. Quod sit impossibile summam substantiam propriae naturae consortem habere.",
+            "pt-BR": "Capítulo XV. Que é impossível à substância suprema ter um consorte da sua própria natureza."
           }
         },
         {
           "id": "c017",
           "title": {
-            "la": "Caput XVI. Quod summa substantia sit idem quod divinitas ipsa, et quod Deus non sit nisi substantialiter unus."
+            "la": "Caput XVI. Quod summa substantia sit idem quod divinitas ipsa, et quod Deus non sit nisi substantialiter unus.",
+            "pt-BR": "Capítulo XVI. Que a substância suprema é o mesmo que a própria divindade, e que Deus não é senão substancialmente uno."
           }
         },
         {
           "id": "c018",
           "title": {
-            "la": "Caput XVII. Item, quod non sit Deus nisi unus; quod ab ipso est omne quod est; quod nonnisi a se habet totum quod habet; quod idem sit; quod ipsa potentia; quod et ipsa sapientia."
+            "la": "Caput XVII. Item, quod non sit Deus nisi unus; quod ab ipso est omne quod est; quod nonnisi a se habet totum quod habet; quod idem sit; quod ipsa potentia; quod et ipsa sapientia.",
+            "pt-BR": "Capítulo XVII. Também que não há Deus senão um; que dele é tudo o que é; que não tem senão de si tudo quanto tem; que é o mesmo que a própria potência e também que a própria sabedoria."
           }
         },
         {
           "id": "c019",
           "title": {
-            "la": "Caput XVIII. Quod omnino sit impossibile, vel ipsum Deum, quod Deo sit melius diffinire posse."
+            "la": "Caput XVIII. Quod omnino sit impossibile, vel ipsum Deum, quod Deo sit melius diffinire posse.",
+            "pt-BR": "Capítulo XVIII. Que é de todo impossível, mesmo ao próprio Deus, definir algo que seja melhor que Deus."
           }
         },
         {
           "id": "c020",
           "title": {
-            "la": "Caput XIX. Si Deus ipse non potest per intellectum attingere aliquid melius Deo, multo minus humana cogitatio."
+            "la": "Caput XIX. Si Deus ipse non potest per intellectum attingere aliquid melius Deo, multo minus humana cogitatio.",
+            "pt-BR": "Capítulo XIX. Se o próprio Deus não pode atingir pelo intelecto algo melhor que Deus, muito menos o pensamento humano."
           }
         },
         {
           "id": "c021",
           "title": {
-            "la": "Caput XX. Investigantibus et disputantibus de Deo quid soleat esse quasi maxima propositio, et velut communis quaedam animi conceptio."
+            "la": "Caput XX. Investigantibus et disputantibus de Deo quid soleat esse quasi maxima propositio, et velut communis quaedam animi conceptio.",
+            "pt-BR": "Capítulo XX. O que costuma ser, para os que investigam e discutem acerca de Deus, como que a proposição máxima e uma espécie de concepção comum do espírito."
           }
         },
         {
           "id": "c022",
           "title": {
-            "la": "Caput XXI. Quod Deus sic sit summe potens, ut etiam sit omnipotens."
+            "la": "Caput XXI. Quod Deus sic sit summe potens, ut etiam sit omnipotens.",
+            "pt-BR": "Capítulo XXI. Que Deus é de tal modo sumamente poderoso que é também onipotente."
           }
         },
         {
           "id": "c023",
           "title": {
-            "la": "Caput XXII. Quod Dei sapientia sic sit summa, ut sit usquequaque perfecta."
+            "la": "Caput XXII. Quod Dei sapientia sic sit summa, ut sit usquequaque perfecta.",
+            "pt-BR": "Capítulo XXII. Que a sabedoria de Deus é de tal modo suma que é perfeita em tudo."
           }
         },
         {
           "id": "c024",
           "title": {
-            "la": "Caput XXIII. Quod de Dei sapientia dicitur, alia adhuc ratione confirmatur."
+            "la": "Caput XXIII. Quod de Dei sapientia dicitur, alia adhuc ratione confirmatur.",
+            "pt-BR": "Capítulo XXIII. O que se diz da sabedoria de Deus confirma-se ainda por outra razão."
           }
         },
         {
           "id": "c025",
           "title": {
-            "la": "Caput XXIV. Confirmatur eadem ratione quod superius dictum est de divinae potentiae plenitudine."
+            "la": "Caput XXIV. Confirmatur eadem ratione quod superius dictum est de divinae potentiae plenitudine.",
+            "pt-BR": "Capítulo XXIV. Confirma-se pela mesma razão o que acima se disse da plenitude da potência divina."
           }
         },
         {
           "id": "c026",
           "title": {
-            "la": "Caput XXV. Quod non potest omnipotens esse nisi unus solus, et quod consequens est, nec Deus nisi unus."
+            "la": "Caput XXV. Quod non potest omnipotens esse nisi unus solus, et quod consequens est, nec Deus nisi unus.",
+            "pt-BR": "Capítulo XXV. Que não pode haver onipotente senão um só e, o que é consequente, nem Deus senão um."
           }
         }
       ]
@@ -205,157 +238,183 @@
     {
       "id": "g02",
       "title": {
-        "la": "Liber secundus"
+        "la": "Liber secundus",
+        "pt-BR": "Livro segundo"
       },
       "children": [
         {
           "id": "c027",
           "title": {
-            "la": "Caput primum. Quod in hoc libro agitur de divinis proprietatibus, et primo quod Deus sit increatus."
+            "la": "Caput primum. Quod in hoc libro agitur de divinis proprietatibus, et primo quod Deus sit increatus.",
+            "pt-BR": "Capítulo primeiro. Que neste livro se trata das propriedades divinas, e primeiro que Deus é incriado."
           }
         },
         {
           "id": "c028",
           "title": {
-            "la": "Caput II. Quod sempiternus sit Deus."
+            "la": "Caput II. Quod sempiternus sit Deus.",
+            "pt-BR": "Capítulo II. Que Deus é sempiterno."
           }
         },
         {
           "id": "c029",
           "title": {
-            "la": "Caput III. Quod sit incorruptibilis, et omnino incommutabilis."
+            "la": "Caput III. Quod sit incorruptibilis, et omnino incommutabilis.",
+            "pt-BR": "Capítulo III. Que é incorruptível e de todo imutável."
           }
         },
         {
           "id": "c030",
           "title": {
-            "la": "Caput IV. Unde colligere possumus quod sit aeternus."
+            "la": "Caput IV. Unde colligere possumus quod sit aeternus.",
+            "pt-BR": "Capítulo IV. De onde podemos inferir que é eterno."
           }
         },
         {
           "id": "c031",
           "title": {
-            "la": "Caput V. Quod sit infinitus, et eo ipso immensus."
+            "la": "Caput V. Quod sit infinitus, et eo ipso immensus.",
+            "pt-BR": "Capítulo V. Que é infinito e, por isso mesmo, imenso."
           }
         },
         {
           "id": "c032",
           "title": {
-            "la": "Caput VI. Quod non sit, imo esse non possit immensus nisi unus solus."
+            "la": "Caput VI. Quod non sit, imo esse non possit immensus nisi unus solus.",
+            "pt-BR": "Capítulo VI. Que não há, ou antes, não pode haver imenso senão um só."
           }
         },
         {
           "id": "c033",
           "title": {
-            "la": "Caput VII. Quomodo ex eo quod non sit nisi unus immensus, probatur quod non sit nisi unus aeternus."
+            "la": "Caput VII. Quomodo ex eo quod non sit nisi unus immensus, probatur quod non sit nisi unus aeternus.",
+            "pt-BR": "Capítulo VII. Como, por não haver senão um imenso, se prova que não há senão um eterno."
           }
         },
         {
           "id": "c034",
           "title": {
-            "la": "Caput VIII. Quod solus Deus sit increatus, solus ab aeterno, caetera omnia creata ex nihilo."
+            "la": "Caput VIII. Quod solus Deus sit increatus, solus ab aeterno, caetera omnia creata ex nihilo.",
+            "pt-BR": "Capítulo VIII. Que só Deus é incriado, só ele desde a eternidade, e todas as outras coisas foram criadas do nada."
           }
         },
         {
           "id": "c035",
           "title": {
-            "la": "Caput IX. Alius de Deo modus probandi, quod sit aeternus, et quod non sit aeternus nisi unus."
+            "la": "Caput IX. Alius de Deo modus probandi, quod sit aeternus, et quod non sit aeternus nisi unus.",
+            "pt-BR": "Capítulo IX. Outro modo de provar acerca de Deus que é eterno, e que não há eterno senão um."
           }
         },
         {
           "id": "c036",
           "title": {
-            "la": "Caput X. Alius de Deo probandi modus, quod non sit immensus nisi unus."
+            "la": "Caput X. Alius de Deo probandi modus, quod non sit immensus nisi unus.",
+            "pt-BR": "Capítulo X. Outro modo de provar acerca de Deus que não há imenso senão um."
           }
         },
         {
           "id": "c037",
           "title": {
-            "la": "Caput XI. Quod immensitas et aeternitas sint incommunicabiles, nec possint esse pluribus substantiis communes."
+            "la": "Caput XI. Quod immensitas et aeternitas sint incommunicabiles, nec possint esse pluribus substantiis communes.",
+            "pt-BR": "Capítulo XI. Que a imensidade e a eternidade são incomunicáveis e não podem ser comuns a várias substâncias."
           }
         },
         {
           "id": "c038",
           "title": {
-            "la": "Caput XII. Quod divinitas superius incommunicabilis dicitur, hic enucleatius pleniusque exprimitur."
+            "la": "Caput XII. Quod divinitas superius incommunicabilis dicitur, hic enucleatius pleniusque exprimitur.",
+            "pt-BR": "Capítulo XII. O que acima se disse, que a divindade é incomunicável, exprime-se aqui de modo mais claro e mais pleno."
           }
         },
         {
           "id": "c039",
           "title": {
-            "la": "Caput XIII. Quod secundum diversos modos dicendi possit sapientia seu potentia modo communicabilis, modo incommunicabilis dici."
+            "la": "Caput XIII. Quod secundum diversos modos dicendi possit sapientia seu potentia modo communicabilis, modo incommunicabilis dici.",
+            "pt-BR": "Capítulo XIII. Que, segundo os diversos modos de falar, a sabedoria ou a potência pode dizer-se ora comunicável, ora incomunicável."
           }
         },
         {
           "id": "c040",
           "title": {
-            "la": "Caput XIV Multiplex probandi modus quod non sit Deus nisi unus."
+            "la": "Caput XIV Multiplex probandi modus quod non sit Deus nisi unus.",
+            "pt-BR": "Capítulo XIV. Múltiplo modo de provar que não há Deus senão um."
           }
         },
         {
           "id": "c041",
           "title": {
-            "la": "Caput XV. Quod non potest esse nisi unus Dominus, sicut nec nisi unus Deus."
+            "la": "Caput XV. Quod non potest esse nisi unus Dominus, sicut nec nisi unus Deus.",
+            "pt-BR": "Capítulo XV. Que não pode haver senão um Senhor, assim como não há senão um Deus."
           }
         },
         {
           "id": "c042",
           "title": {
-            "la": "Caput XVI. Quod Deus ipse sit summum bonum, et quod summum bonum sit universaliter perfectum."
+            "la": "Caput XVI. Quod Deus ipse sit summum bonum, et quod summum bonum sit universaliter perfectum.",
+            "pt-BR": "Capítulo XVI. Que o próprio Deus é o sumo bem, e que o sumo bem é universalmente perfeito."
           }
         },
         {
           "id": "c043",
           "title": {
-            "la": "Caput XVII. Quod in illo summo bono universaliterque perfecto sit vera unitas, et summa simplicitas."
+            "la": "Caput XVII. Quod in illo summo bono universaliterque perfecto sit vera unitas, et summa simplicitas.",
+            "pt-BR": "Capítulo XVII. Que naquele sumo bem universalmente perfeito há verdadeira unidade e suma simplicidade."
           }
         },
         {
           "id": "c044",
           "title": {
-            "la": "Caput XVIII. Quod de summi boni simplicitate vel unitate dictum est, quomodo alia ratione confirmari potest."
+            "la": "Caput XVIII. Quod de summi boni simplicitate vel unitate dictum est, quomodo alia ratione confirmari potest.",
+            "pt-BR": "Capítulo XVIII. Como se pode confirmar por outra razão o que se disse da simplicidade ou unidade do sumo bem."
           }
         },
         {
           "id": "c045",
           "title": {
-            "la": "Caput XIX. Quod illud bonum universaliter perfectum, sit summe unum, et unice summum."
+            "la": "Caput XIX. Quod illud bonum universaliter perfectum, sit summe unum, et unice summum.",
+            "pt-BR": "Capítulo XIX. Que aquele bem universalmente perfeito é sumamente uno e unicamente sumo."
           }
         },
         {
           "id": "c046",
           "title": {
-            "la": "Caput XX. Quod sit incomprehensibilis simplicitas illa verae et summae unitatis."
+            "la": "Caput XX. Quod sit incomprehensibilis simplicitas illa verae et summae unitatis.",
+            "pt-BR": "Capítulo XX. Que é incompreensível aquela simplicidade da verdadeira e suma unidade."
           }
         },
         {
           "id": "c047",
           "title": {
-            "la": "Caput XXI. Quomodo quisque possit in sua scientia ex comparatione colligere quid debeat de illa super eminenti incomprehensibilitate sentire."
+            "la": "Caput XXI. Quomodo quisque possit in sua scientia ex comparatione colligere quid debeat de illa super eminenti incomprehensibilitate sentire.",
+            "pt-BR": "Capítulo XXI. Como cada um pode inferir, por comparação, na sua própria ciência o que deve pensar daquela incompreensibilidade supereminente."
           }
         },
         {
           "id": "c048",
           "title": {
-            "la": "Caput XXII. De Dei substantia quid dicatur rectius, et quod ipse sit sine quantitate magnus, et sine qualitate bonus."
+            "la": "Caput XXII. De Dei substantia quid dicatur rectius, et quod ipse sit sine quantitate magnus, et sine qualitate bonus.",
+            "pt-BR": "Capítulo XXII. O que se diz com mais propriedade da substância de Deus, e que ele é grande sem quantidade e bom sem qualidade."
           }
         },
         {
           "id": "c049",
           "title": {
-            "la": "Caput XXIII. Quod sit in omni loco incomprehensibiliter, et in omni tempore invariabiliter, et quomodo uniformis, et quomodo multiformis."
+            "la": "Caput XXIII. Quod sit in omni loco incomprehensibiliter, et in omni tempore invariabiliter, et quomodo uniformis, et quomodo multiformis.",
+            "pt-BR": "Capítulo XXIII. Que está em todo lugar de modo incompreensível e em todo tempo de modo invariável, e como é uniforme e como é multiforme."
           }
         },
         {
           "id": "c050",
           "title": {
-            "la": "Caput XXIV. Quod ejus facere sit a se fieri velle, et ejus pati non velle fieri, et quod aeque habet et quod actualiter est et quod actualiter non est."
+            "la": "Caput XXIV. Quod ejus facere sit a se fieri velle, et ejus pati non velle fieri, et quod aeque habet et quod actualiter est et quod actualiter non est.",
+            "pt-BR": "Capítulo XXIV. Que o seu fazer é querer que algo seja feito por ele, e o seu padecer é não querer que seja feito, e que tem igualmente o que atualmente é e o que atualmente não é."
           }
         },
         {
           "id": "c051",
           "title": {
-            "la": "Caput XXV. Quod quidquid dictum est de divinis proprietatibus usque modo videtur pertinere ad illud esse quod est ab aeterno et a semetipso."
+            "la": "Caput XXV. Quod quidquid dictum est de divinis proprietatibus usque modo videtur pertinere ad illud esse quod est ab aeterno et a semetipso.",
+            "pt-BR": "Capítulo XXV. Que tudo o que até agora se disse das propriedades divinas parece pertencer àquele ser que é desde a eternidade e de si mesmo."
           }
         }
       ]
@@ -363,157 +422,183 @@
     {
       "id": "g03",
       "title": {
-        "la": "Liber tertius"
+        "la": "Liber tertius",
+        "pt-BR": "Livro terceiro"
       },
       "children": [
         {
           "id": "c052",
           "title": {
-            "la": "Caput primum. Quod hucusque actum sit de divinae substantiae unitate, quodammodo quaerendum quid sentiendum sit de divinarum personarum pluralitate."
+            "la": "Caput primum. Quod hucusque actum sit de divinae substantiae unitate, quodammodo quaerendum quid sentiendum sit de divinarum personarum pluralitate.",
+            "pt-BR": "Capítulo primeiro. Que até aqui se tratou da unidade da substância divina; deve, de certo modo, perguntar-se o que se há de pensar da pluralidade das pessoas divinas."
           }
         },
         {
           "id": "c053",
           "title": {
-            "la": "Caput II. Quomodo ex charitatis proprietate plenitudo bonitatis convincit quod in vera divinitate personarum pluralitas deesse non possit."
+            "la": "Caput II. Quomodo ex charitatis proprietate plenitudo bonitatis convincit quod in vera divinitate personarum pluralitas deesse non possit.",
+            "pt-BR": "Capítulo II. Como, a partir da propriedade da caridade, a plenitude da bondade prova que na verdadeira divindade não pode faltar a pluralidade das pessoas."
           }
         },
         {
           "id": "c054",
           "title": {
-            "la": "Caput III. Quod idem quod de divinarum personarum pluralitate plenitudo bonitatis loquitur plenitudo divinae felicitatis attestatur."
+            "la": "Caput III. Quod idem quod de divinarum personarum pluralitate plenitudo bonitatis loquitur plenitudo divinae felicitatis attestatur.",
+            "pt-BR": "Capítulo III. Que o mesmo que a plenitude da bondade diz da pluralidade das pessoas divinas atesta-o a plenitude da felicidade divina."
           }
         },
         {
           "id": "c055",
           "title": {
-            "la": "Caput IV. Quod de personarum pluralitate in dictis duobus testibus astruitur, ex considerata divinae gloriae plenitudine confirmatur."
+            "la": "Caput IV. Quod de personarum pluralitate in dictis duobus testibus astruitur, ex considerata divinae gloriae plenitudine confirmatur.",
+            "pt-BR": "Capítulo IV. Que o que pelas duas testemunhas mencionadas se afirma da pluralidade das pessoas confirma-se pela consideração da plenitude da glória divina."
           }
         },
         {
           "id": "c056",
           "title": {
-            "la": "Caput V Quod jam dictae divinae pluralitatis assertio triplici confirmatur testimonio."
+            "la": "Caput V Quod jam dictae divinae pluralitatis assertio triplici confirmatur testimonio.",
+            "pt-BR": "Capítulo V. Que a afirmação da já mencionada pluralidade divina se confirma por um tríplice testemunho."
           }
         },
         {
           "id": "c057",
           "title": {
-            "la": "Caput VI. Quod personas divinas oporteat omnino esse coaeternas."
+            "la": "Caput VI. Quod personas divinas oporteat omnino esse coaeternas.",
+            "pt-BR": "Capítulo VI. Que é preciso que as pessoas divinas sejam absolutamente coeternas."
           }
         },
         {
           "id": "c058",
           "title": {
-            "la": "Caput VII. Quod in illa personarum pluralitate oportet tam summam aequalitatem, quam summam similitudinem esse."
+            "la": "Caput VII. Quod in illa personarum pluralitate oportet tam summam aequalitatem, quam summam similitudinem esse.",
+            "pt-BR": "Capítulo VII. Que naquela pluralidade de pessoas é preciso haver tanto suma igualdade como suma semelhança."
           }
         },
         {
           "id": "c059",
           "title": {
-            "la": "Caput VIII Quam miranda ratione sit substantialis unitas in illa pluralitate, et personalis pluralitas in vera unitate substantiae."
+            "la": "Caput VIII Quam miranda ratione sit substantialis unitas in illa pluralitate, et personalis pluralitas in vera unitate substantiae.",
+            "pt-BR": "Capítulo VIII. Por que admirável razão há unidade substancial naquela pluralidade, e pluralidade pessoal na verdadeira unidade da substância."
           }
         },
         {
           "id": "c060",
           "title": {
-            "la": "Caput IX. Quod in divina natura pluralitas personarum sit in unitate substantiae, et in humana natura pluralitas substantiarum, in unitate personae."
+            "la": "Caput IX. Quod in divina natura pluralitas personarum sit in unitate substantiae, et in humana natura pluralitas substantiarum, in unitate personae.",
+            "pt-BR": "Capítulo IX. Que na natureza divina há pluralidade de pessoas na unidade da substância, e na natureza humana pluralidade de substâncias na unidade da pessoa."
           }
         },
         {
           "id": "c061",
           "title": {
-            "la": "Caput X. Quomodo ex pluralitate et unitate quam invenit in semetipso, docetur homo quid quasi ex opposito existimare debeat, de his quae sibi credenda proponuntur de Deo suo."
+            "la": "Caput X. Quomodo ex pluralitate et unitate quam invenit in semetipso, docetur homo quid quasi ex opposito existimare debeat, de his quae sibi credenda proponuntur de Deo suo.",
+            "pt-BR": "Capítulo X. Como, pela pluralidade e unidade que encontra em si mesmo, o homem é ensinado sobre o que deve julgar, como que pelo oposto, acerca do que se lhe propõe a crer do seu Deus."
           }
         },
         {
           "id": "c062",
           "title": {
-            "la": "Caput XI. Quomodo convincitur ex charitatis integritate, quo diversa Trinitas sit in vera unitate, et vera unitas in vera Trinitate."
+            "la": "Caput XI. Quomodo convincitur ex charitatis integritate, quo diversa Trinitas sit in vera unitate, et vera unitas in vera Trinitate.",
+            "pt-BR": "Capítulo XI. Como se prova, pela integridade da caridade, que a verdadeira Trindade está na verdadeira unidade, e a verdadeira unidade na verdadeira Trindade."
           }
         },
         {
           "id": "c063",
           "title": {
-            "la": "Caput XII. Quomodo summa bonitas et summa felicitas Trinitatis assertionem concorditer clamant, et mutua attestatione confirmant."
+            "la": "Caput XII. Quomodo summa bonitas et summa felicitas Trinitatis assertionem concorditer clamant, et mutua attestatione confirmant.",
+            "pt-BR": "Capítulo XII. Como a suma bondade e a suma felicidade proclamam concordemente a afirmação da Trindade e a confirmam com testemunho mútuo."
           }
         },
         {
           "id": "c064",
           "title": {
-            "la": "Caput XIII. Quod plenitudo divinae gloriae in contestatione summae bonitatis et felicitatis videatur acclamare."
+            "la": "Caput XIII. Quod plenitudo divinae gloriae in contestatione summae bonitatis et felicitatis videatur acclamare.",
+            "pt-BR": "Capítulo XIII. Que a plenitude da glória divina parece aclamar o testemunho conjunto da suma bondade e da suma felicidade."
           }
         },
         {
           "id": "c065",
           "title": {
-            "la": "Caput XIV. Quod communicatio amoris non potest esse omnino minus quam in tribus personis."
+            "la": "Caput XIV. Quod communicatio amoris non potest esse omnino minus quam in tribus personis.",
+            "pt-BR": "Capítulo XIV. Que a comunicação do amor não pode de modo algum dar-se em menos de três pessoas."
           }
         },
         {
           "id": "c066",
           "title": {
-            "la": "Caput XV. Quod oporteat geminam personam in divinitate pari voto, consimili ratione tertiam personam requirere."
+            "la": "Caput XV. Quod oporteat geminam personam in divinitate pari voto, consimili ratione tertiam personam requirere.",
+            "pt-BR": "Capítulo XV. Que é preciso que as duas pessoas na divindade, com igual anseio e por razão semelhante, requeiram uma terceira pessoa."
           }
         },
         {
           "id": "c067",
           "title": {
-            "la": "Caput XVI Quod plenitudo potentiae et sapientiae videatur posse consistere in singularitate personae."
+            "la": "Caput XVI Quod plenitudo potentiae et sapientiae videatur posse consistere in singularitate personae.",
+            "pt-BR": "Capítulo XVI. Que a plenitude da potência e da sabedoria parece poder subsistir na singularidade da pessoa."
           }
         },
         {
           "id": "c068",
           "title": {
-            "la": "Caput XVII. Quod completio felicitatis non videatur posse subsistere sine geminatione personae."
+            "la": "Caput XVII. Quod completio felicitatis non videatur posse subsistere sine geminatione personae.",
+            "pt-BR": "Capítulo XVII. Que a completude da felicidade não parece poder subsistir sem a duplicação da pessoa."
           }
         },
         {
           "id": "c069",
           "title": {
-            "la": "Caput XVIII. Quod consummatio verae et summae bonitatis videtur non posse subsistere sine completione Trinitatis."
+            "la": "Caput XVIII. Quod consummatio verae et summae bonitatis videtur non posse subsistere sine completione Trinitatis.",
+            "pt-BR": "Capítulo XVIII. Que a consumação da verdadeira e suma bondade parece não poder subsistir sem a completude da Trindade."
           }
         },
         {
           "id": "c070",
           "title": {
-            "la": "Caput XIX. Quomodo ex inspecta solum proprietate condilectionis, deprehendi possit vestigium Trinitatis."
+            "la": "Caput XIX. Quomodo ex inspecta solum proprietate condilectionis, deprehendi possit vestigium Trinitatis.",
+            "pt-BR": "Capítulo XIX. Como, considerando só a propriedade da condileção, se pode descobrir um vestígio da Trindade."
           }
         },
         {
           "id": "c071",
           "title": {
-            "la": "Caput XX. Quomodo ex tertiae personae consoliditate in illa Trinitate agitur, ut concordialis et consocialis amor ubique nusquam singularis inveniatur."
+            "la": "Caput XX. Quomodo ex tertiae personae consoliditate in illa Trinitate agitur, ut concordialis et consocialis amor ubique nusquam singularis inveniatur.",
+            "pt-BR": "Capítulo XX. Como, pela consolidação da terceira pessoa, se obtém naquela Trindade que o amor concorde e consocial se encontre em toda parte, e em parte alguma o singular."
           }
         },
         {
           "id": "c072",
           "title": {
-            "la": "Caput XXI. Quod summa aequalitas sit in illa Trinitate, ubi oportet omnes aeque perfectos esse."
+            "la": "Caput XXI. Quod summa aequalitas sit in illa Trinitate, ubi oportet omnes aeque perfectos esse.",
+            "pt-BR": "Capítulo XXI. Que naquela Trindade há suma igualdade, onde é preciso que todos sejam igualmente perfeitos."
           }
         },
         {
           "id": "c073",
           "title": {
-            "la": "Caput XXII. Quod in singulis personis sit summa simplicitas, et in omnibus simul vera et summa unitas, et utrobique miranda identitas."
+            "la": "Caput XXII. Quod in singulis personis sit summa simplicitas, et in omnibus simul vera et summa unitas, et utrobique miranda identitas.",
+            "pt-BR": "Capítulo XXII. Que em cada uma das pessoas há suma simplicidade, e em todas juntas verdadeira e suma unidade, e em ambos os casos admirável identidade."
           }
         },
         {
           "id": "c074",
           "title": {
-            "la": "Caput XXIII. Quomodo in his personis sit intelligenda dicta aequalitas, ubi est tanta unitas, et talis identitas."
+            "la": "Caput XXIII. Quomodo in his personis sit intelligenda dicta aequalitas, ubi est tanta unitas, et talis identitas.",
+            "pt-BR": "Capítulo XXIII. Como se deve entender a mencionada igualdade nestas pessoas, onde há tanta unidade e tal identidade."
           }
         },
         {
           "id": "c075",
           "title": {
-            "la": "Caput XXIV. Quam incomprehensibilis sit illa omniformitas summae coaequalitatis."
+            "la": "Caput XXIV. Quam incomprehensibilis sit illa omniformitas summae coaequalitatis.",
+            "pt-BR": "Capítulo XXIV. Quão incompreensível é aquela omniformidade da suma coigualdade."
           }
         },
         {
           "id": "c076",
           "title": {
-            "la": "Caput XXV. Quod in illa Trinitate nusquam aliquis est dissimilis sibi, nec inaequalis in aliquo alicui alteri."
+            "la": "Caput XXV. Quod in illa Trinitate nusquam aliquis est dissimilis sibi, nec inaequalis in aliquo alicui alteri.",
+            "pt-BR": "Capítulo XXV. Que naquela Trindade ninguém é jamais dessemelhante de si mesmo, nem desigual em algo a qualquer outro."
           }
         }
       ]
@@ -521,157 +606,183 @@
     {
       "id": "g04",
       "title": {
-        "la": "Liber quartus"
+        "la": "Liber quartus",
+        "pt-BR": "Livro quarto"
       },
       "children": [
         {
           "id": "c077",
           "title": {
-            "la": "Caput primum. Quod incomprehensibile videatur humanae intelligentiae, quod pluralitas personarum sit in unitate substantiae."
+            "la": "Caput primum. Quod incomprehensibile videatur humanae intelligentiae, quod pluralitas personarum sit in unitate substantiae.",
+            "pt-BR": "Capítulo primeiro. Que parece incompreensível à inteligência humana que haja pluralidade de pessoas na unidade da substância."
           }
         },
         {
           "id": "c078",
           "title": {
-            "la": "Caput II. Quod multa sunt quae humana intelligentia non comprehendit, quae tamen ipsa propria experientia latere non sinit."
+            "la": "Caput II. Quod multa sunt quae humana intelligentia non comprehendit, quae tamen ipsa propria experientia latere non sinit.",
+            "pt-BR": "Capítulo II. Que há muitas coisas que a inteligência humana não compreende e que, contudo, a própria experiência não deixa ignorar."
           }
         },
         {
           "id": "c079",
           "title": {
-            "la": "Caput III. Quod multa incomprehensibilia sunt ad quae experientia deficit, quae tamen ratio manifesta latere non sinit."
+            "la": "Caput III. Quod multa incomprehensibilia sunt ad quae experientia deficit, quae tamen ratio manifesta latere non sinit.",
+            "pt-BR": "Capítulo III. Que há muitas coisas incompreensíveis, às quais a experiência não chega, e que, contudo, a razão manifesta não deixa ignorar."
           }
         },
         {
           "id": "c080",
           "title": {
-            "la": "Caput IV. Quod ad doctrinae evidentiam oportet personae significationem determinare, et secundum determinationem Trinitatis unitatem assignare."
+            "la": "Caput IV. Quod ad doctrinae evidentiam oportet personae significationem determinare, et secundum determinationem Trinitatis unitatem assignare.",
+            "pt-BR": "Capítulo IV. Que, para a clareza da doutrina, é preciso determinar a significação de pessoa e, segundo essa determinação, assinalar a unidade da Trindade."
           }
         },
         {
           "id": "c081",
           "title": {
-            "la": "Caput V. Quod ante nos quaesitum est, qua necessitate, quod restat quaerendum, qua veritate tres illi in Trinitate dicti sunt personae."
+            "la": "Caput V. Quod ante nos quaesitum est, qua necessitate, quod restat quaerendum, qua veritate tres illi in Trinitate dicti sunt personae.",
+            "pt-BR": "Capítulo V. Que antes de nós se perguntou por que necessidade, e resta perguntar com que verdade, os três na Trindade foram chamados pessoas."
           }
         },
         {
           "id": "c082",
           "title": {
-            "la": "Caput VI. Quod multum differant inter se significatio substantiae, et significatio personae."
+            "la": "Caput VI. Quod multum differant inter se significatio substantiae, et significatio personae.",
+            "pt-BR": "Capítulo VI. Que muito diferem entre si a significação de substância e a significação de pessoa."
           }
         },
         {
           "id": "c083",
           "title": {
-            "la": "Caput VII. Quod non tam aliquis quam aliquid significatur nomine substantiae, nec tam aliquid quam aliquis ex denominatione personae."
+            "la": "Caput VII. Quod non tam aliquis quam aliquid significatur nomine substantiae, nec tam aliquid quam aliquis ex denominatione personae.",
+            "pt-BR": "Capítulo VII. Que pelo nome de substância se significa não tanto alguém quanto algo, e pela denominação de pessoa não tanto algo quanto alguém."
           }
         },
         {
           "id": "c084",
           "title": {
-            "la": "Caput VIII. Quid non sit necesse ubicunque sunt plures personae, etiam plures substantias credere."
+            "la": "Caput VIII. Quid non sit necesse ubicunque sunt plures personae, etiam plures substantias credere.",
+            "pt-BR": "Capítulo VIII. Que não é necessário, onde quer que haja várias pessoas, crer também em várias substâncias."
           }
         },
         {
           "id": "c085",
           "title": {
-            "la": "Caput IX. Quod nihil definimus sibi contrarium, in eo quod dicimus Deum nostrum et substantialiter unum, et personaliter trinum."
+            "la": "Caput IX. Quod nihil definimus sibi contrarium, in eo quod dicimus Deum nostrum et substantialiter unum, et personaliter trinum.",
+            "pt-BR": "Capítulo IX. Que nada afirmamos de contraditório ao dizer que o nosso Deus é substancialmente uno e pessoalmente trino."
           }
         },
         {
           "id": "c086",
           "title": {
-            "la": "Caput X. Quod nec pluralitas substantiarum dissolvit unitatem personae in natura humana, nec pluralitas personarum dividit unitatem substantiae in natura divina."
+            "la": "Caput X. Quod nec pluralitas substantiarum dissolvit unitatem personae in natura humana, nec pluralitas personarum dividit unitatem substantiae in natura divina.",
+            "pt-BR": "Capítulo X. Que nem a pluralidade de substâncias dissolve a unidade da pessoa na natureza humana, nem a pluralidade de pessoas divide a unidade da substância na natureza divina."
           }
         },
         {
           "id": "c087",
           "title": {
-            "la": "Caput XI Quod in discernendis personis opus est gemina consideratione, hoc est, ut sciamus quale quid sit, et unde habeat esse."
+            "la": "Caput XI Quod in discernendis personis opus est gemina consideratione, hoc est, ut sciamus quale quid sit, et unde habeat esse.",
+            "pt-BR": "Capítulo XI. Que para distinguir as pessoas é preciso uma dupla consideração, isto é, que saibamos de que qualidade é e de onde tem o ser."
           }
         },
         {
           "id": "c088",
           "title": {
-            "la": "Caput XII. Quod sub nomine existentiae possumus utramque considerationem subintelligere, et illam quae ad rationem essentiae, vel quae pertinet ad rationem obtinentiae."
+            "la": "Caput XII. Quod sub nomine existentiae possumus utramque considerationem subintelligere, et illam quae ad rationem essentiae, vel quae pertinet ad rationem obtinentiae.",
+            "pt-BR": "Capítulo XII. Que sob o nome de existência podemos subentender ambas as considerações: a que pertence à razão da essência e a que pertence à razão da obtenção."
           }
         },
         {
           "id": "c089",
           "title": {
-            "la": "Caput XIII. Quod generalis existentiarum variatio triplici distinguitur modo."
+            "la": "Caput XIII. Quod generalis existentiarum variatio triplici distinguitur modo.",
+            "pt-BR": "Capítulo XIII. Que a variação geral das existências se distingue de três modos."
           }
         },
         {
           "id": "c090",
           "title": {
-            "la": "Caput XIV. Juxta quid varietur personarum existentia in humana natura, et juxta quid varietur in natura angelica."
+            "la": "Caput XIV. Juxta quid varietur personarum existentia in humana natura, et juxta quid varietur in natura angelica.",
+            "pt-BR": "Capítulo XIV. Segundo que varia a existência das pessoas na natureza humana, e segundo que varia na natureza angélica."
           }
         },
         {
           "id": "c091",
           "title": {
-            "la": "Caput XV Quod divinarum existentiarum differentiam oportet quaerere circa originem solam."
+            "la": "Caput XV Quod divinarum existentiarum differentiam oportet quaerere circa originem solam.",
+            "pt-BR": "Capítulo XV. Que a diferença das existências divinas se deve buscar só na origem."
           }
         },
         {
           "id": "c092",
           "title": {
-            "la": "Caput XVI. Quod in natura divina sit existentia quae est pluribus communis, et est existentia quae est omnibus incommunicabilis."
+            "la": "Caput XVI. Quod in natura divina sit existentia quae est pluribus communis, et est existentia quae est omnibus incommunicabilis.",
+            "pt-BR": "Capítulo XVI. Que na natureza divina há uma existência que é comum a várias, e há uma existência que é incomunicável a todas."
           }
         },
         {
           "id": "c093",
           "title": {
-            "la": "Caput XVII. Qua ratione in divinitate possunt esse incommunicabiles existentiae, et quod tot sunt quot personae."
+            "la": "Caput XVII. Qua ratione in divinitate possunt esse incommunicabiles existentiae, et quod tot sunt quot personae.",
+            "pt-BR": "Capítulo XVII. Por que razão pode haver na divindade existências incomunicáveis, e que são tantas quantas as pessoas."
           }
         },
         {
           "id": "c094",
           "title": {
-            "la": "Caput XVIII. Quod quantum ad divina nihil aliud est persona quam incommunicabilis existentia."
+            "la": "Caput XVIII. Quod quantum ad divina nihil aliud est persona quam incommunicabilis existentia.",
+            "pt-BR": "Capítulo XVIII. Que, quanto às coisas divinas, a pessoa não é outra coisa senão uma existência incomunicável."
           }
         },
         {
           "id": "c095",
           "title": {
-            "la": "Caput XIX. Quod possunt plures existentiae esse, et quod consequens est plures personae, ubi non est nisi unitas substantiae."
+            "la": "Caput XIX. Quod possunt plures existentiae esse, et quod consequens est plures personae, ubi non est nisi unitas substantiae.",
+            "pt-BR": "Capítulo XIX. Que pode haver várias existências e, o que é consequente, várias pessoas onde não há senão unidade de substância."
           }
         },
         {
           "id": "c096",
           "title": {
-            "la": "Caput XX. Quomodo intelligendum sit, vel quomodo convenire possit quod quidam dicunt tres substantias et unam essentiam, quidam tres subsistentias et unam substantiam, alii autem tres personas et substantiam vel essentiam unam."
+            "la": "Caput XX. Quomodo intelligendum sit, vel quomodo convenire possit quod quidam dicunt tres substantias et unam essentiam, quidam tres subsistentias et unam substantiam, alii autem tres personas et substantiam vel essentiam unam.",
+            "pt-BR": "Capítulo XX. Como se deve entender, ou como pode concordar, que uns digam três substâncias e uma essência, outros três subsistências e uma substância, e outros ainda três pessoas e uma só substância ou essência."
           }
         },
         {
           "id": "c097",
           "title": {
-            "la": "Caput XXI. Definitio personae, non cujuscunque, sed solius creatae."
+            "la": "Caput XXI. Definitio personae, non cujuscunque, sed solius creatae.",
+            "pt-BR": "Capítulo XXI. Definição da pessoa, não de qualquer uma, mas só da criada."
           }
         },
         {
           "id": "c098",
           "title": {
-            "la": "Caput XXII. Descriptio personae, non cujuscunque, sed solius increatae."
+            "la": "Caput XXII. Descriptio personae, non cujuscunque, sed solius increatae.",
+            "pt-BR": "Capítulo XXII. Descrição da pessoa, não de qualquer uma, mas só da incriada."
           }
         },
         {
           "id": "c099",
           "title": {
-            "la": "Caput XXIII. Descriptio personae quae videtur soli, et omni posse convenire."
+            "la": "Caput XXIII. Descriptio personae quae videtur soli, et omni posse convenire.",
+            "pt-BR": "Capítulo XXIII. Descrição da pessoa que parece poder convir a toda pessoa e só a ela."
           }
         },
         {
           "id": "c100",
           "title": {
-            "la": "Caput XXIV. Item descriptio personae quae videtur soli et omni posse convenire."
+            "la": "Caput XXIV. Item descriptio personae quae videtur soli et omni posse convenire.",
+            "pt-BR": "Capítulo XXIV. Outra descrição da pessoa que parece poder convir a toda pessoa e só a ela."
           }
         },
         {
           "id": "c101",
           "title": {
-            "la": "Caput XXV. Quod proprium sit divinae naturae personarum pluralitatem habere in unitate substantiae, et eo ipso habet ab aliis differre."
+            "la": "Caput XXV. Quod proprium sit divinae naturae personarum pluralitatem habere in unitate substantiae, et eo ipso habet ab aliis differre.",
+            "pt-BR": "Capítulo XXV. Que é próprio da natureza divina ter a pluralidade das pessoas na unidade da substância, e por isso mesmo diferir das outras."
           }
         }
       ]
@@ -679,157 +790,183 @@
     {
       "id": "g05",
       "title": {
-        "la": "Liber quintus"
+        "la": "Liber quintus",
+        "pt-BR": "Livro quinto"
       },
       "children": [
         {
           "id": "c102",
           "title": {
-            "la": "Caput primum. Quoniam jam constat de divinae substantiae unitate, et personarum pluralitate, constat et de concordi unitatis et pluralitatis adinvicem habitudine, superest de personarum proprietatibus quaerere."
+            "la": "Caput primum. Quoniam jam constat de divinae substantiae unitate, et personarum pluralitate, constat et de concordi unitatis et pluralitatis adinvicem habitudine, superest de personarum proprietatibus quaerere.",
+            "pt-BR": "Capítulo primeiro. Visto que já consta da unidade da substância divina e da pluralidade das pessoas, e consta também da relação concorde da unidade e da pluralidade entre si, resta investigar as propriedades das pessoas."
           }
         },
         {
           "id": "c103",
           "title": {
-            "la": "Caput II. Quod jucundissima personarum germanitas non possit deesse in summa felicitate, nec ordinatissima proprietatum habitudo in summa plenitudine."
+            "la": "Caput II. Quod jucundissima personarum germanitas non possit deesse in summa felicitate, nec ordinatissima proprietatum habitudo in summa plenitudine.",
+            "pt-BR": "Capítulo II. Que na suma felicidade não pode faltar o agradabilíssimo parentesco das pessoas, nem na suma plenitude a ordenadíssima relação das propriedades."
           }
         },
         {
           "id": "c104",
           "title": {
-            "la": "Caput III. Quod exigit rerum natura ut sit aliqua persona quae sit a semetipsa et non ab alia aliqua."
+            "la": "Caput III. Quod exigit rerum natura ut sit aliqua persona quae sit a semetipsa et non ab alia aliqua.",
+            "pt-BR": "Capítulo III. Que a natureza das coisas exige que haja uma pessoa que seja de si mesma e não de outra alguma."
           }
         },
         {
           "id": "c105",
           "title": {
-            "la": "Caput IV. Quod non possit esse nisi sola una persona, quae sit a semetipsa."
+            "la": "Caput IV. Quod non possit esse nisi sola una persona, quae sit a semetipsa.",
+            "pt-BR": "Capítulo IV. Que não pode haver senão uma só pessoa que seja de si mesma."
           }
         },
         {
           "id": "c106",
           "title": {
-            "la": "Caput V. Quod duae in divinitate personae habeant aliunde quam a semetipsis esse juxta alium existendi modum qui est ab aeterno, nec tamen a semetipso."
+            "la": "Caput V. Quod duae in divinitate personae habeant aliunde quam a semetipsis esse juxta alium existendi modum qui est ab aeterno, nec tamen a semetipso.",
+            "pt-BR": "Capítulo V. Que duas pessoas na divindade têm o ser de outra parte que não de si mesmas, segundo o outro modo de existir, que é desde a eternidade e, contudo, não de si mesmo."
           }
         },
         {
           "id": "c107",
           "title": {
-            "la": "Caput VI. Quod processio personae de persona alia sit tantum immediata, alia mediata, alia mediata simul et immediata."
+            "la": "Caput VI. Quod processio personae de persona alia sit tantum immediata, alia mediata, alia mediata simul et immediata.",
+            "pt-BR": "Capítulo VI. Que a processão de uma pessoa a partir de outra é ora só imediata, ora mediata, ora mediata e imediata ao mesmo tempo."
           }
         },
         {
           "id": "c108",
           "title": {
-            "la": "Caput VII. De processione tantum immediata, et quod oporteat in divinitate esse personam, quae sit ab una sola."
+            "la": "Caput VII. De processione tantum immediata, et quod oporteat in divinitate esse personam, quae sit ab una sola.",
+            "pt-BR": "Capítulo VII. Da processão só imediata, e que é preciso haver na divindade uma pessoa que seja de uma só."
           }
         },
         {
           "id": "c109",
           "title": {
-            "la": "Caput VIII. De processione quae immediata simul est et mediata, et quod oporteat esse in divinitate personam, quae sit a gemina."
+            "la": "Caput VIII. De processione quae immediata simul est et mediata, et quod oporteat esse in divinitate personam, quae sit a gemina.",
+            "pt-BR": "Capítulo VIII. Da processão que é ao mesmo tempo imediata e mediata, e que é preciso haver na divindade uma pessoa que seja de duas."
           }
         },
         {
           "id": "c110",
           "title": {
-            "la": "Caput IX. Quod processio quae fit ad aliquam personam, tantummodo mediata, non possit esse in divina natura."
+            "la": "Caput IX. Quod processio quae fit ad aliquam personam, tantummodo mediata, non possit esse in divina natura.",
+            "pt-BR": "Capítulo IX. Que a processão que se dá para alguma pessoa de modo só mediato não pode existir na natureza divina."
           }
         },
         {
           "id": "c111",
           "title": {
-            "la": "Caput X. Quod in divinitate non possit esse plus quam una quae sit ab una tantummodo persona, nec nisi una sola quae esse non habeat nisi ex gemina."
+            "la": "Caput X. Quod in divinitate non possit esse plus quam una quae sit ab una tantummodo persona, nec nisi una sola quae esse non habeat nisi ex gemina.",
+            "pt-BR": "Capítulo X. Que na divindade não pode haver mais de uma que seja de uma só pessoa, nem senão uma só que não tenha o ser senão de duas."
           }
         },
         {
           "id": "c112",
           "title": {
-            "la": "Caput XI. Quod oportet ut in divinitate sit persona a qua non sit alia aliqua, cum tamen eadem non sit a semetipsa."
+            "la": "Caput XI. Quod oportet ut in divinitate sit persona a qua non sit alia aliqua, cum tamen eadem non sit a semetipsa.",
+            "pt-BR": "Capítulo XI. Que é preciso haver na divindade uma pessoa da qual não seja outra alguma, sem que essa mesma seja de si mesma."
           }
         },
         {
           "id": "c113",
           "title": {
-            "la": "Caput XII Quod non possit esse nisi una sola in divinitate persona a qua non sit aliqua alia."
+            "la": "Caput XII Quod non possit esse nisi una sola in divinitate persona a qua non sit aliqua alia.",
+            "pt-BR": "Capítulo XII. Que não pode haver na divindade senão uma só pessoa da qual não seja outra alguma."
           }
         },
         {
           "id": "c114",
           "title": {
-            "la": "Caput XIII. Quod oportet ut in divinitate talis persona existat, quae ab alia procedat, et de se procedentem habeat."
+            "la": "Caput XIII. Quod oportet ut in divinitate talis persona existat, quae ab alia procedat, et de se procedentem habeat.",
+            "pt-BR": "Capítulo XIII. Que é preciso existir na divindade uma pessoa tal que proceda de outra e tenha outra que dela procede."
           }
         },
         {
           "id": "c115",
           "title": {
-            "la": "Caput XIV. Quod in divina natura non possit esse nisi una sola persona, quae et ab alia procedat, et de se procedentem habeat."
+            "la": "Caput XIV. Quod in divina natura non possit esse nisi una sola persona, quae et ab alia procedat, et de se procedentem habeat.",
+            "pt-BR": "Capítulo XIV. Que na natureza divina não pode haver senão uma só pessoa que proceda de outra e tenha outra que dela procede."
           }
         },
         {
           "id": "c116",
           "title": {
-            "la": "Caput XV. Quod in divina natura non possit esse quarta persona."
+            "la": "Caput XV. Quod in divina natura non possit esse quarta persona.",
+            "pt-BR": "Capítulo XV. Que na natureza divina não pode haver quarta pessoa."
           }
         },
         {
           "id": "c117",
           "title": {
-            "la": "Caput XVI. De veri amoris plenitudine, et quae circa illum consideratur proprietatum distinctione."
+            "la": "Caput XVI. De veri amoris plenitudine, et quae circa illum consideratur proprietatum distinctione.",
+            "pt-BR": "Capítulo XVI. Da plenitude do verdadeiro amor e da distinção das propriedades que se considera acerca dele."
           }
         },
         {
           "id": "c118",
           "title": {
-            "la": "Caput XVII. Cui conveniat in Trinitate personae solius gratuiti amoris plenitudinem possidere."
+            "la": "Caput XVII. Cui conveniat in Trinitate personae solius gratuiti amoris plenitudinem possidere.",
+            "pt-BR": "Capítulo XVII. A qual pessoa na Trindade convém possuir a plenitude só do amor gratuito."
           }
         },
         {
           "id": "c119",
           "title": {
-            "la": "Caput XVIII. Cui conveniat in Trinitate debiti amoris plenitudinem habere."
+            "la": "Caput XVIII. Cui conveniat in Trinitate debiti amoris plenitudinem habere.",
+            "pt-BR": "Capítulo XVIII. A qual convém na Trindade ter a plenitude do amor devido."
           }
         },
         {
           "id": "c120",
           "title": {
-            "la": "Caput XIX. Cui proprie proprium sit in Trinitate personae tam gratuiti quam debiti amoris plenitudinem obtinere."
+            "la": "Caput XIX. Cui proprie proprium sit in Trinitate personae tam gratuiti quam debiti amoris plenitudinem obtinere.",
+            "pt-BR": "Capítulo XIX. De qual pessoa na Trindade é propriamente próprio obter a plenitude tanto do amor gratuito como do devido."
           }
         },
         {
           "id": "c121",
           "title": {
-            "la": "Caput XX. Unde ratio manifeste convincit quod quarta in Divinitate persona locum habere non possit."
+            "la": "Caput XX. Unde ratio manifeste convincit quod quarta in Divinitate persona locum habere non possit.",
+            "pt-BR": "Capítulo XX. De onde a razão prova manifestamente que na Divindade não pode haver lugar para uma quarta pessoa."
           }
         },
         {
           "id": "c122",
           "title": {
-            "la": "Caput XXI. Ex novissime posita speculatione quam multa possimus colligere."
+            "la": "Caput XXI. Ex novissime posita speculatione quam multa possimus colligere.",
+            "pt-BR": "Capítulo XXI. Quantas coisas podemos inferir da especulação exposta por último."
           }
         },
         {
           "id": "c123",
           "title": {
-            "la": "Caput XXII. Quod dicitur plenitudo amoris gratuiti esse in solo dando, plenitudo debiti in solo accipiendo, non sic oportet intelligere quasi sit opus gratiae et non potius operatio naturae."
+            "la": "Caput XXII. Quod dicitur plenitudo amoris gratuiti esse in solo dando, plenitudo debiti in solo accipiendo, non sic oportet intelligere quasi sit opus gratiae et non potius operatio naturae.",
+            "pt-BR": "Capítulo XXII. Que, quando se diz que a plenitude do amor gratuito está só no dar e a plenitude do devido só no receber, não se deve entender como se fosse obra da graça e não antes operação da natureza."
           }
         },
         {
           "id": "c124",
           "title": {
-            "la": "Caput XXIII. Quod quantum ad substantiam dilectionis in omnibus est amor summus et unus, quamvis sit in singulis proprietatum discretione distinctus."
+            "la": "Caput XXIII. Quod quantum ad substantiam dilectionis in omnibus est amor summus et unus, quamvis sit in singulis proprietatum discretione distinctus.",
+            "pt-BR": "Capítulo XXIII. Que, quanto à substância da dileção, em todas há um só amor sumo, embora em cada uma seja distinto pela diferença das propriedades."
           }
         },
         {
           "id": "c125",
           "title": {
-            "la": "Caput XXIV. Quod quantum ad integritatem perfectionis nulla sit in Trinitate differentia amoris vel dignitatis."
+            "la": "Caput XXIV. Quod quantum ad integritatem perfectionis nulla sit in Trinitate differentia amoris vel dignitatis.",
+            "pt-BR": "Capítulo XXIV. Que, quanto à integridade da perfeição, não há na Trindade diferença alguma de amor ou de dignidade."
           }
         },
         {
           "id": "c126",
           "title": {
-            "la": "Caput XXV. Quae quibus sint personis communia, vel quae sint singularum propria, et quae sint, quae restant adhuc, in istis quaerenda."
+            "la": "Caput XXV. Quae quibus sint personis communia, vel quae sint singularum propria, et quae sint, quae restant adhuc, in istis quaerenda.",
+            "pt-BR": "Capítulo XXV. O que é comum a quais pessoas, ou o que é próprio de cada uma, e o que resta ainda investigar nestas coisas."
           }
         }
       ]
@@ -837,157 +974,183 @@
     {
       "id": "g06",
       "title": {
-        "la": "Liber sextus"
+        "la": "Liber sextus",
+        "pt-BR": "Livro sexto"
       },
       "children": [
         {
           "id": "c127",
           "title": {
-            "la": "Caput primum. Quod in vera divinitate nihil sit juxta donum largientis gratiae, sed totum juxta dotem proprietatemque naturae."
+            "la": "Caput primum. Quod in vera divinitate nihil sit juxta donum largientis gratiae, sed totum juxta dotem proprietatemque naturae.",
+            "pt-BR": "Capítulo primeiro. Que na verdadeira divindade nada é segundo o dom da graça que concede, mas tudo segundo o dote e a propriedade da natureza."
           }
         },
         {
           "id": "c128",
           "title": {
-            "la": "Caput II. Quod germanitas, quae est inter parentem et prolem, videtur esse omnino inter innascibilem et personam de ipso principaliter procedentem."
+            "la": "Caput II. Quod germanitas, quae est inter parentem et prolem, videtur esse omnino inter innascibilem et personam de ipso principaliter procedentem.",
+            "pt-BR": "Capítulo II. Que o parentesco que há entre o genitor e a prole parece dar-se plenamente entre o inascível e a pessoa que dele procede principalmente."
           }
         },
         {
           "id": "c129",
           "title": {
-            "la": "Caput III. Quod in producenda prole diversus modus sit pro diversitate naturae."
+            "la": "Caput III. Quod in producenda prole diversus modus sit pro diversitate naturae.",
+            "pt-BR": "Capítulo III. Que na produção da prole o modo é diverso segundo a diversidade da natureza."
           }
         },
         {
           "id": "c130",
           "title": {
-            "la": "Caput IV. Quod convenienter obtinuit usus, ut in illa Trinitate unus ex duobus diceretur Pater et alius Filius."
+            "la": "Caput IV. Quod convenienter obtinuit usus, ut in illa Trinitate unus ex duobus diceretur Pater et alius Filius.",
+            "pt-BR": "Capítulo IV. Que convenientemente prevaleceu o uso de chamar, naquela Trindade, a um dos dois Pai e ao outro Filho."
           }
         },
         {
           "id": "c131",
           "title": {
-            "la": "Caput V. Quomodo certa et manifesta ratione tenemus cur unum Patrem, alterum ipsius Filium dicamus."
+            "la": "Caput V. Quomodo certa et manifesta ratione tenemus cur unum Patrem, alterum ipsius Filium dicamus.",
+            "pt-BR": "Capítulo V. Como sustentamos por razão certa e manifesta por que chamamos a um Pai e ao outro seu Filho."
           }
         },
         {
           "id": "c132",
           "title": {
-            "la": "Caput VI. Cum sit caeteris duobus commune de Patre procedere, quid sit inter processionem unius et processionem alterius."
+            "la": "Caput VI. Cum sit caeteris duobus commune de Patre procedere, quid sit inter processionem unius et processionem alterius.",
+            "pt-BR": "Capítulo VI. Sendo comum aos outros dois proceder do Pai, que diferença há entre a processão de um e a processão do outro."
           }
         },
         {
           "id": "c133",
           "title": {
-            "la": "Caput VII. Quod alia sit germanitas quam habet ad unum, et alia quam habet innascibilis ad alium."
+            "la": "Caput VII. Quod alia sit germanitas quam habet ad unum, et alia quam habet innascibilis ad alium.",
+            "pt-BR": "Capítulo VII. Que um é o parentesco que o inascível tem com um, e outro o que tem com o outro."
           }
         },
         {
           "id": "c134",
           "title": {
-            "la": "Caput VIII. Quod ille qui a Patre Filioque procedit eorum filius recte dici non possit."
+            "la": "Caput VIII. Quod ille qui a Patre Filioque procedit eorum filius recte dici non possit.",
+            "pt-BR": "Capítulo VIII. Que aquele que procede do Pai e do Filho não pode com razão dizer-se filho deles."
           }
         },
         {
           "id": "c135",
           "title": {
-            "la": "Caput IX. Qua ratione Dei Spiritus dictus sit qui a Patre Filioque procedit."
+            "la": "Caput IX. Qua ratione Dei Spiritus dictus sit qui a Patre Filioque procedit.",
+            "pt-BR": "Capítulo IX. Por que razão se chamou Espírito de Deus aquele que procede do Pai e do Filho."
           }
         },
         {
           "id": "c136",
           "title": {
-            "la": "Caput X. Qua ratione procedens a duobus dictus est Spiritus sanctus."
+            "la": "Caput X. Qua ratione procedens a duobus dictus est Spiritus sanctus.",
+            "pt-BR": "Capítulo X. Por que razão o que procede dos dois se chamou Espírito Santo."
           }
         },
         {
           "id": "c137",
           "title": {
-            "la": "Caput XI. Qua ratione solus Dei Filius imago Patris sit dictus."
+            "la": "Caput XI. Qua ratione solus Dei Filius imago Patris sit dictus.",
+            "pt-BR": "Capítulo XI. Por que razão só o Filho de Deus se chamou imagem do Pai."
           }
         },
         {
           "id": "c138",
           "title": {
-            "la": "Caput XII. Qua ratione solus Dei Filius Verbum sit dictus."
+            "la": "Caput XII. Qua ratione solus Dei Filius Verbum sit dictus.",
+            "pt-BR": "Capítulo XII. Por que razão só o Filho de Deus se chamou Verbo."
           }
         },
         {
           "id": "c139",
           "title": {
-            "la": "Caput XIII. Secundum clarificandi modum non solus Filius clarificat Patrem suum, unde et non immerito ejus dicitur Verbum."
+            "la": "Caput XIII. Secundum clarificandi modum non solus Filius clarificat Patrem suum, unde et non immerito ejus dicitur Verbum.",
+            "pt-BR": "Capítulo XIII. Segundo o modo de glorificar, não só o Filho glorifica o seu Pai; daí que não sem razão se diz seu Verbo."
           }
         },
         {
           "id": "c140",
           "title": {
-            "la": "Caput XIV. Cur Spiritus sanctus dicatur donum Dei, et unde, vel quomodo habeat mitti, vel dari."
+            "la": "Caput XIV. Cur Spiritus sanctus dicatur donum Dei, et unde, vel quomodo habeat mitti, vel dari.",
+            "pt-BR": "Capítulo XIV. Por que o Espírito Santo se diz dom de Deus, e de onde, ou como, há de ser enviado ou dado."
           }
         },
         {
           "id": "c141",
           "title": {
-            "la": "Caput XV. Quare speciali quodam dicendi modo potentia attribuitur ingenito, sapientia genito, bonitas Spiritui sancto."
+            "la": "Caput XV. Quare speciali quodam dicendi modo potentia attribuitur ingenito, sapientia genito, bonitas Spiritui sancto.",
+            "pt-BR": "Capítulo XV. Por que, por um modo especial de falar, se atribui a potência ao ingênito, a sabedoria ao gerado, a bondade ao Espírito Santo."
           }
         },
         {
           "id": "c142",
           "title": {
-            "la": "Caput XVI. Quare Pater dicatur ingenitus, Filius genitus, Spiritus sanctus nec ingenitus, nec genitus."
+            "la": "Caput XVI. Quare Pater dicatur ingenitus, Filius genitus, Spiritus sanctus nec ingenitus, nec genitus.",
+            "pt-BR": "Capítulo XVI. Por que o Pai se diz ingênito, o Filho gerado, e o Espírito Santo nem ingênito nem gerado."
           }
         },
         {
           "id": "c143",
           "title": {
-            "la": "Caput XVII. Quid sit Patrem gignere, quid sit Filium nasci de Patre, quid procedere ex generatione, quid procedere sine generatione."
+            "la": "Caput XVII. Quid sit Patrem gignere, quid sit Filium nasci de Patre, quid procedere ex generatione, quid procedere sine generatione.",
+            "pt-BR": "Capítulo XVII. Que é o Pai gerar, que é o Filho nascer do Pai, que é proceder por geração, que é proceder sem geração."
           }
         },
         {
           "id": "c144",
           "title": {
-            "la": "Caput XVIII. Item docetur alia ratione, quid sit Patri Filium generare."
+            "la": "Caput XVIII. Item docetur alia ratione, quid sit Patri Filium generare.",
+            "pt-BR": "Capítulo XVIII. Ensina-se também por outra razão o que é, para o Pai, gerar o Filho."
           }
         },
         {
           "id": "c145",
           "title": {
-            "la": "Caput XIX. Quod Spiritus sanctus non sit imago unigeniti, sed nec debeat ejus Filius dici."
+            "la": "Caput XIX. Quod Spiritus sanctus non sit imago unigeniti, sed nec debeat ejus Filius dici.",
+            "pt-BR": "Capítulo XIX. Que o Espírito Santo não é imagem do Unigênito, nem deve dizer-se seu Filho."
           }
         },
         {
           "id": "c146",
           "title": {
-            "la": "Caput XX. Quod ibi sit quaerenda imago paterna ubi est mutua congruentia non sine aliqua differentia, nec differentia sine mutua congruentia."
+            "la": "Caput XX. Quod ibi sit quaerenda imago paterna ubi est mutua congruentia non sine aliqua differentia, nec differentia sine mutua congruentia.",
+            "pt-BR": "Capítulo XX. Que se deve buscar a imagem paterna onde há conveniência mútua não sem alguma diferença, nem diferença sem conveniência mútua."
           }
         },
         {
           "id": "c147",
           "title": {
-            "la": "Caput XXI. Qua ratione Dei Unigenitus dicitur figura substantiae ipsius."
+            "la": "Caput XXI. Qua ratione Dei Unigenitus dicitur figura substantiae ipsius.",
+            "pt-BR": "Capítulo XXI. Por que razão o Unigênito de Deus se diz figura da sua substância."
           }
         },
         {
           "id": "c148",
           "title": {
-            "la": "Caput XXII. Quod ea quae de ingenita et genita substantia, secundum catholicam fidem a sanctis Patribus accepimus, credere debeamus, quamvis quam vera sint interim per intelligentiam capere nequeamus."
+            "la": "Caput XXII. Quod ea quae de ingenita et genita substantia, secundum catholicam fidem a sanctis Patribus accepimus, credere debeamus, quamvis quam vera sint interim per intelligentiam capere nequeamus.",
+            "pt-BR": "Capítulo XXII. Que devemos crer o que recebemos dos santos Padres, segundo a fé católica, acerca da substância ingênita e gerada, embora por ora não possamos captar pela inteligência quão verdadeiro é."
           }
         },
         {
           "id": "c149",
           "title": {
-            "la": "Caput XXIII. Qua ratione convinci possit, quod de ingenita substantia, et genita catholica fides tradit."
+            "la": "Caput XXIII. Qua ratione convinci possit, quod de ingenita substantia, et genita catholica fides tradit.",
+            "pt-BR": "Capítulo XXIII. Por que razão se pode provar o que a fé católica ensina acerca da substância ingênita e gerada."
           }
         },
         {
           "id": "c150",
           "title": {
-            "la": "Caput XXIV. Ex qua consideratione possumus colligere, quod geminatio personae possit esse sine geminatione substantiae."
+            "la": "Caput XXIV. Ex qua consideratione possumus colligere, quod geminatio personae possit esse sine geminatione substantiae.",
+            "pt-BR": "Capítulo XXIV. Por que consideração podemos inferir que a duplicação da pessoa pode dar-se sem duplicação da substância."
           }
         },
         {
           "id": "c151",
           "title": {
-            "la": "Caput XXV. Ex qua consideratione et quasi per exemplum confirmatur, quod de Trinitate et unitate a catholicis creditur."
+            "la": "Caput XXV. Ex qua consideratione et quasi per exemplum confirmatur, quod de Trinitate et unitate a catholicis creditur.",
+            "pt-BR": "Capítulo XXV. Por que consideração, e como que por exemplo, se confirma o que os católicos creem acerca da Trindade e da unidade."
           }
         }
       ]
