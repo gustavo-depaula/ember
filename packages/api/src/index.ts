@@ -42,6 +42,7 @@ export {
   type Correction,
   church,
   churchCell,
+  churchChange,
   churchLinkSchema,
   churchTextSchema,
   correction,

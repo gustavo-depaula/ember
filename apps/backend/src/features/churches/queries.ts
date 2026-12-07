@@ -1,5 +1,5 @@
 import type { Church } from '@ember/api'
-import { church, churchCell, moderationChange, verificationEvent } from '@ember/api'
+import { church, churchCell, churchChange, moderationChange, verificationEvent } from '@ember/api'
 import {
   and,
   asc,
@@ -8,6 +8,7 @@ import {
   eq,
   getTableColumns,
   gt,
+  gte,
   inArray,
   isNull,
   type SQL,
@@ -195,6 +196,22 @@ export function churchIndexPage(db: Db, page: IndexPage): Promise<ChurchIndexRow
 /** The same walk with whole rows, for a build that renders every church it lists. */
 export function churchIndexFullPage(db: Db, page: IndexPage): Promise<Church[]> {
   return db.select().from(church).where(indexWhere(page)).orderBy(asc(church.id)).limit(page.limit)
+}
+
+// The churches stamped at or after `since`, a page at a time by id: each with its record, or none
+// when it has been deleted since.
+export function churchChangedPage(
+  db: Db,
+  page: { since: string; after?: string; limit: number },
+): Promise<{ id: string; church: Church | null }[]> {
+  const changed = gte(churchChange.changedAt, page.since)
+  return db
+    .select({ id: churchChange.id, church })
+    .from(churchChange)
+    .leftJoin(church, eq(church.id, churchChange.id))
+    .where(page.after ? and(changed, gt(churchChange.id, page.after)) : changed)
+    .orderBy(asc(churchChange.id))
+    .limit(page.limit)
 }
 
 export type IndexPage = { after?: string; scheduled?: boolean; countries?: string[]; limit: number }

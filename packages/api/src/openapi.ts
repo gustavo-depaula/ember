@@ -287,8 +287,8 @@ export function openApiDocument(serverUrl: string, lang: 'en' | 'pt' = 'en') {
             'O diretório inteiro, uma página por vez',
           ),
           description: l(
-            'Every church in id order, with the few fields a sitemap needs, or with `full=1` each church whole, as `/churches/{id}` gives it. Pass the `next` of one page as the `after` of the next; a page without `next` is the last.',
-            'Todas as igrejas na ordem do id, com os poucos campos de que um sitemap precisa, ou com `full=1` cada igreja inteira, como `/churches/{id}` a dá. Passe o `next` de uma página como o `after` da seguinte; uma página sem `next` é a última.',
+            'Every church in id order, with the few fields a sitemap needs, or with `full=1` each church whole, as `/churches/{id}` gives it. Pass the `next` of one page as the `after` of the next; a page without `next` is the last. To keep a copy of the directory up to date, walk it once, keep the earliest `asOf` of the walk, and from then on walk with `changedSince` set to it: you get only the churches changed since, and in `removed` the ids to drop.',
+            'Todas as igrejas na ordem do id, com os poucos campos de que um sitemap precisa, ou com `full=1` cada igreja inteira, como `/churches/{id}` a dá. Passe o `next` de uma página como o `after` da seguinte; uma página sem `next` é a última. Para manter uma cópia do diretório em dia, percorra-o uma vez, guarde o `asOf` mais antigo do percurso e, dali em diante, percorra com `changedSince` igual a ele: vêm só as igrejas que mudaram desde então, e em `removed` os ids a descartar.',
           ),
           parameters: parameters('query', churchIndexQuerySchema),
           responses: {
@@ -316,8 +316,23 @@ export function openApiDocument(serverUrl: string, lang: 'en' | 'pt' = 'en') {
                     ),
                   ),
                   next: { type: 'string' },
+                  asOf: {
+                    type: 'string',
+                    format: 'date-time',
+                    description: l(
+                      'When this page was read: a later walk with `changedSince` set to it finds every change made since',
+                      'Quando esta página foi lida: um percurso posterior com `changedSince` igual a ele encontra toda mudança feita desde então',
+                    ),
+                  },
+                  removed: {
+                    ...arrayOf({ type: 'string' }),
+                    description: l(
+                      'With `changedSince`: the churches deleted since, or that no longer match the filters',
+                      'Com `changedSince`: as igrejas excluídas desde então, ou que já não atendem aos filtros',
+                    ),
+                  },
                 },
-                ['churches'],
+                ['churches', 'asOf'],
               ),
             ),
             400: invalid,

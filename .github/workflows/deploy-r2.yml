@@ -91,12 +91,20 @@ jobs:
       # Two downloads the website needs and the corpus does not, run while the corpus builds and
       # awaited before the website does. The sitemap dates each page by the last commit to touch
       # its content: the history's commits and trees, without their files, are a few megabytes.
-      # The churches are the Mass-times directory, whole (apps/site/scripts/church-index.mjs).
+      # The churches are the Mass-times directory, whole (apps/site/scripts/church-index.mjs):
+      # patched from the last deploy's snapshot with what changed since, or walked whole on the
+      # daily run, so a change no stamp recorded lasts a day at most.
       - name: Start the history and church downloads
         run: |
           mkdir -p .deploy
           (git fetch --unshallow --filter=blob:none origin > .deploy/history.log 2>&1; echo $? > .deploy/history.done) &
-          (node apps/site/scripts/church-index.mjs .deploy/churches.json > .deploy/churches.log 2>&1; echo $? > .deploy/churches.done) &
+          # Without the snapshot (none yet, or R2 did not answer) the walk is whole.
+          ( (
+            if [ "${{ github.event_name }}" != schedule ]; then
+              python3 scripts/r2-sync.py --get _build/church-snapshot.json.gz .deploy/church-snapshot.json.gz || true
+            fi
+            node apps/site/scripts/church-index.mjs .deploy/churches.json .deploy/church-snapshot.json.gz
+          ) > .deploy/churches.log 2>&1; echo $? > .deploy/churches.done ) &
 
       - uses: ./.github/actions/build-corpus
 
@@ -150,6 +158,9 @@ jobs:
             --manifest _build/site-manifest.json.gz --changed .deploy/changed.txt $R2_FULL
           node apps/site/scripts/plan-build.mjs state .deploy/plan.json .deploy/site-state.json
           python3 scripts/r2-sync.py --put _build/site-state.json .deploy/site-state.json
+          if [ -f .deploy/church-snapshot.json.gz.new ]; then
+            python3 scripts/r2-sync.py --put _build/church-snapshot.json.gz .deploy/church-snapshot.json.gz.new
+          fi
 
       # Bing and the other IndexNow engines hear of the changed pages now, not at their next crawl.
       # The site is already live by this step, so a refused or unreachable IndexNow leaves the
