@@ -28,12 +28,27 @@ const splits = [
   'st-piu',
 ]
 
+// Eight walks at a time: the directory is one D1 database, and sixteen pages of 500 churches at once
+// overload it, failing a third of the requests, the website's walk and the app's map alike.
+const walkers = 8
+
+// A page the Worker fails to answer, or answers with a 5xx, is asked again; one that hangs is given
+// up on after a minute. A deploy once waited five hours on a request that never answered.
 async function page(api, query) {
   for (let attempt = 1; ; attempt++) {
-    const res = await fetch(`${api}/churches/index?${query}`)
-    if (res.ok) return res.json()
-    if (attempt === 3) throw new Error(`Mass times index: HTTP ${res.status} from ${api}`)
-    await new Promise((resolve) => setTimeout(resolve, 1000 * attempt))
+    let failure
+    try {
+      const res = await fetch(`${api}/churches/index?${query}`, {
+        signal: AbortSignal.timeout(60_000),
+      })
+      if (res.ok) return res.json()
+      failure = `HTTP ${res.status}`
+      if (res.status < 500 && res.status !== 429) attempt = 5
+    } catch (error) {
+      failure = error.message
+    }
+    if (attempt === 5) throw new Error(`Mass times index: ${failure} from ${api}`)
+    await new Promise((resolve) => setTimeout(resolve, 1000 * 2 ** attempt * (0.5 + Math.random())))
   }
 }
 
@@ -57,8 +72,16 @@ export async function walkChurches(api, countries) {
       after = next
     }
   }
-  const parts = await Promise.all([undefined, ...splits].map((from, i) => walk(from, splits[i])))
-  return parts.flat()
+  const ranges = [undefined, ...splits].map((from, i) => ({ from, to: splits[i], churches: [] }))
+  const queue = [...ranges]
+  await Promise.all(
+    Array.from({ length: walkers }, async () => {
+      for (let range = queue.shift(); range; range = queue.shift()) {
+        range.churches = await walk(range.from, range.to)
+      }
+    }),
+  )
+  return ranges.flatMap((range) => range.churches)
 }
 
 /** The countries EMBER_SITE_CHURCHES names, undefined for all; [] when it is unset. */
