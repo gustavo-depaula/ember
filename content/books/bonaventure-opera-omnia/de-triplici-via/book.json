@@ -18,13 +18,19 @@
   },
   "composed": "c. 1260",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/de-triplici-via",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1900
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,25 +47,29 @@
     {
       "id": "prologus",
       "title": {
-        "la": "Prologus"
+        "la": "Prologus",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "c01",
       "title": {
-        "la": "Caput I"
+        "la": "Caput I",
+        "pt-BR": "Capítulo I"
       }
     },
     {
       "id": "c02",
       "title": {
-        "la": "Caput II. De oratione, qua deploratur miseria , imploratur misericordia , exhihetur latria,"
+        "la": "Caput II. De oratione, qua deploratur miseria , imploratur misericordia , exhihetur latria,",
+        "pt-BR": "Capítulo II. Da oração, pela qual se deplora a miséria, se implora a misericórdia e se presta latria,"
       }
     },
     {
       "id": "c03",
       "title": {
-        "la": "Caput III. De contemplatione, qiia pervenitu?' ad veram sapientiam"
+        "la": "Caput III. De contemplatione, qiia pervenitu?' ad veram sapientiam",
+        "pt-BR": "Capítulo III. Da contemplação, pela qual se chega à verdadeira sabedoria"
       }
     }
   ]
