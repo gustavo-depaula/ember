@@ -1,4 +1,4 @@
-import type { ServiceKind } from '@ember/api'
+import type { Service, ServiceKind } from '@ember/api'
 import type { NearbyChurch, UpcomingService } from '@/lib/mass-times'
 import { expandUpcoming, serviceEnd, wallClockNow } from '@/lib/mass-times'
 
@@ -58,19 +58,39 @@ function inWindow(row: AgendaRow, kind: ServiceKind, when: When): boolean {
   return startOfDay(row.upcoming.instant) === day && (day > startOfDay(row.now) || notMissed)
 }
 
+// Expanding a recurrence rule is the costly part of the list, and it runs for every church in view
+// each time the map moves or a tile arrives: kept per service and day, a move expands only the
+// churches it uncovers. A service is one time a day: another day needs its one occurrence there,
+// and today two, the second reaching into tomorrow for a "now" that spans midnight.
+const expanded = new WeakMap<Service, { day: number; count: number; upcoming: UpcomingService[] }>()
+
+function upcomingOf(service: Service, from: Date, count: number): UpcomingService[] {
+  const day = startOfDay(from)
+  const kept = expanded.get(service)
+  if (kept && kept.day === day && kept.count >= count) return kept.upcoming
+  const upcoming = expandUpcoming([service], { from, perService: count })
+  expanded.set(service, { day, count, upcoming })
+  return upcoming
+}
+
 export function agenda(
   churches: NearbyChurch[],
   kind: ServiceKind,
   when: When,
   at = new Date(),
 ): AgendaRow[] {
+  const clocks = new Map<string, Date>()
   return (
     churches
       .flatMap((church) => {
-        const now = wallClockNow(church.timezone, at)
-        return expandUpcoming(church.services, { from: now, kinds: [kind], perService: 8 }).map(
-          (upcoming) => ({ church, upcoming, end: serviceEnd(upcoming), now }),
-        )
+        const now = clocks.get(church.timezone) ?? wallClockNow(church.timezone, at)
+        clocks.set(church.timezone, now)
+        const offset = dayOffset(when, now)
+        const from = offset ? new Date(startOfDay(now) + offset * dayMs) : now
+        return church.services
+          .filter((service) => service.kind === kind)
+          .flatMap((service) => upcomingOf(service, from, offset ? 1 : 2))
+          .map((upcoming) => ({ church, upcoming, end: serviceEnd(upcoming), now }))
       })
       .filter((row) => inWindow(row, kind, when))
       // Same time, nearer church first.
