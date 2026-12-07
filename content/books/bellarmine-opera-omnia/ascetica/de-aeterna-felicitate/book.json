@@ -19,7 +19,8 @@
   "composed": "1616",
   "languages": [
     "la",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bellarmine/de-aeterna-felicitate",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "John Dalton",
       "year": 1850
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,84 +61,96 @@
       "id": "praefatio",
       "title": {
         "la": "Praefatio",
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "b1",
       "title": {
         "la": "Liber I",
-        "en-US": "Book I"
+        "en-US": "Book I",
+        "pt-BR": "Livro I"
       },
       "children": [
         {
           "id": "b1c01",
           "title": {
             "la": "Caput I. De amplitudine regni Dei",
-            "en-US": "Chapter 1. The Extent of the Kingdom of God."
+            "en-US": "Chapter 1. The Extent of the Kingdom of God.",
+            "pt-BR": "Capítulo I. Da amplitude do reino de Deus"
           }
         },
         {
           "id": "b1c02",
           "title": {
             "la": "Caput II. De frequentia regni Dei",
-            "en-US": "Chapter 2. The Inhabitants of the Kingdom of God."
+            "en-US": "Chapter 2. The Inhabitants of the Kingdom of God.",
+            "pt-BR": "Capítulo II. Da multidão dos habitantes do reino de Deus"
           }
         },
         {
           "id": "b1c03",
           "title": {
             "la": "Caput III. De forma vere monarchica regni Dei",
-            "en-US": "Chapter 3. The Monarchical Form of the Kingdom of God."
+            "en-US": "Chapter 3. The Monarchical Form of the Kingdom of God.",
+            "pt-BR": "Capítulo III. Da forma verdadeiramente monárquica do reino de Deus"
           }
         },
         {
           "id": "b1c04",
           "title": {
             "la": "Caput IV. Quod omnes beati sint Reges",
-            "en-US": "Chapter 4. All the Blessed Are Kings."
+            "en-US": "Chapter 4. All the Blessed Are Kings.",
+            "pt-BR": "Capítulo IV. Todos os bem-aventurados são reis"
           }
         },
         {
           "id": "b1c05",
           "title": {
             "la": "Caput V. De bonis regni Dei",
-            "en-US": "Chapter 5. The Happiness Enjoyed in the Kingdom of God."
+            "en-US": "Chapter 5. The Happiness Enjoyed in the Kingdom of God.",
+            "pt-BR": "Capítulo V. Dos bens do reino de Deus"
           }
         },
         {
           "id": "b1c06",
           "title": {
             "la": "Caput VI. Quanti fiant apud homines regna terrarum; et quanti fieri deberet regnum coelorum",
-            "en-US": "Chapter 6. What Importance Men Attach to Earthly Kingdoms, and What Importance Ought to Be Attached to the Kingdom of Heaven."
+            "en-US": "Chapter 6. What Importance Men Attach to Earthly Kingdoms, and What Importance Ought to Be Attached to the Kingdom of Heaven.",
+            "pt-BR": "Capítulo VI. Quanto os homens estimam os reinos da terra e quanto deveriam estimar o reino dos céus"
           }
         },
         {
           "id": "b1c07",
           "title": {
             "la": "Caput VII. Quse sit prima semita ad regnum Dei",
-            "en-US": "Chapter 7. The First Means of Attaining to the Kingdom of God."
+            "en-US": "Chapter 7. The First Means of Attaining to the Kingdom of God.",
+            "pt-BR": "Capítulo VII. Qual é a primeira vereda para o reino de Deus"
           }
         },
         {
           "id": "b1c08",
           "title": {
             "la": "Caput VIII. Secunda semita ad regnum Dei",
-            "en-US": "Chapter 8. The Second Means Op Attaining Tub Kingdom of God."
+            "en-US": "Chapter 8. The Second Means Op Attaining Tub Kingdom of God.",
+            "pt-BR": "Capítulo VIII. A segunda vereda para o reino de Deus"
           }
         },
         {
           "id": "b1c09",
           "title": {
             "la": "Caput IX. Tertia semita ad regnum Dei",
-            "en-US": "Chapter 9. The Third Means of Attaining the Kingdom of God."
+            "en-US": "Chapter 9. The Third Means of Attaining the Kingdom of God.",
+            "pt-BR": "Capítulo IX. A terceira vereda para o reino de Deus"
           }
         },
         {
           "id": "b1c10",
           "title": {
             "la": "Caput X. Quarta semita ad regnum Dei",
-            "en-US": "Chapter 10. The Fourth Means of Attaining the Kingdom! of God."
+            "en-US": "Chapter 10. The Fourth Means of Attaining the Kingdom! of God.",
+            "pt-BR": "Capítulo X. A quarta vereda para o reino de Deus"
           }
         }
       ]
@@ -141,91 +159,104 @@
       "id": "b2",
       "title": {
         "la": "Liber II",
-        "en-US": "Book II"
+        "en-US": "Book II",
+        "pt-BR": "Livro II"
       },
       "children": [
         {
           "id": "b2c01",
           "title": {
             "la": "Caput I. De pulchritudine.civitatis Dei",
-            "en-US": "Chapter 1. On the Beauty of the City of God."
+            "en-US": "Chapter 1. On the Beauty of the City of God.",
+            "pt-BR": "Capítulo I. Da beleza da cidade de Deus"
           }
         },
         {
           "id": "b2c02",
           "title": {
             "la": "Caput II. De concordia et pace civita tis Dei",
-            "en-US": "Chapter 2. On the Concord and Peace of the City of God."
+            "en-US": "Chapter 2. On the Concord and Peace of the City of God.",
+            "pt-BR": "Capítulo II. Da concórdia e da paz da cidade de Deus"
           }
         },
         {
           "id": "b2c03",
           "title": {
             "la": "Caput III. De libertate civitatis Dei",
-            "en-US": "Chapter 3. On the Liberty of the City of God."
+            "en-US": "Chapter 3. On the Liberty of the City of God.",
+            "pt-BR": "Capítulo III. Da liberdade da cidade de Deus"
           }
         },
         {
           "id": "b2c04",
           "title": {
             "la": "Caput IV. De situ et forma civitatis Dei",
-            "en-US": "Chapter 4. On the Situation and Form of the City of God."
+            "en-US": "Chapter 4. On the Situation and Form of the City of God.",
+            "pt-BR": "Capítulo IV. Da localização e da forma da cidade de Deus"
           }
         },
         {
           "id": "b2c05",
           "title": {
             "la": "Caput V. De fundamentis et portis civitatis Dei",
-            "en-US": "Chapter 5. On the Foundations and Gates of the City of God."
+            "en-US": "Chapter 5. On the Foundations and Gates of the City of God.",
+            "pt-BR": "Capítulo V. Dos fundamentos e das portas da cidade de Deus"
           }
         },
         {
           "id": "b2c06",
           "title": {
             "la": "Caput VI. De inuro et platea civitatis Dei. '",
-            "en-US": "Chapter 6. On the Walls and Streets of the City of God."
+            "en-US": "Chapter 6. On the Walls and Streets of the City of God.",
+            "pt-BR": "Capítulo VI. Da muralha e da praça da cidade de Deus"
           }
         },
         {
           "id": "b2c07",
           "title": {
             "la": "Caput VII. De templo civitatis Dei",
-            "en-US": "Chapter 7. On the Temple of the City of God."
+            "en-US": "Chapter 7. On the Temple of the City of God.",
+            "pt-BR": "Capítulo VII. Do templo da cidade de Deus"
           }
         },
         {
           "id": "b2c08",
           "title": {
             "la": "Caput VIII. De cibo, et potus civitatis Dei",
-            "en-US": "Chapter 8. On the Meat and Drink in the City of God."
+            "en-US": "Chapter 8. On the Meat and Drink in the City of God.",
+            "pt-BR": "Capítulo VIII. Do alimento e da bebida da cidade de Deus"
           }
         },
         {
           "id": "b2c09",
           "title": {
             "la": "Caput IX. De fundamento mystico civitatis Dei",
-            "en-US": "Chapter 9. Ox the Mystical Foundation of the City of God."
+            "en-US": "Chapter 9. Ox the Mystical Foundation of the City of God.",
+            "pt-BR": "Capítulo IX. Do fundamento místico da cidade de Deus"
           }
         },
         {
           "id": "b2c10",
           "title": {
             "la": "Caput X. De po?'ta mystica civitatis Dei",
-            "en-US": "Chapter 10. On the Mystical Gate of the City of God."
+            "en-US": "Chapter 10. On the Mystical Gate of the City of God.",
+            "pt-BR": "Capítulo X. Da porta mística da cidade de Deus"
           }
         },
         {
           "id": "b2c11",
           "title": {
             "la": "Caput XI. De lapidibus mysticis civitatis Dei",
-            "en-US": "Chapter 11. On the Mystical Stones of the City of God."
+            "en-US": "Chapter 11. On the Mystical Stones of the City of God.",
+            "pt-BR": "Capítulo XI. Das pedras místicas da cidade de Deus"
           }
         },
         {
           "id": "b2c12",
           "title": {
             "la": "Caput XII. De fugienda civitate mundi",
-            "en-US": "Chapter 12. On Flying from the City of This World."
+            "en-US": "Chapter 12. On Flying from the City of This World.",
+            "pt-BR": "Capítulo XII. Da necessidade de fugir da cidade do mundo"
           }
         }
       ]
@@ -234,98 +265,112 @@
       "id": "b3",
       "title": {
         "la": "Liber III",
-        "en-US": "Book III"
+        "en-US": "Book III",
+        "pt-BR": "Livro III"
       },
       "children": [
         {
           "id": "b3c01",
           "title": {
             "la": "Caput I. Quod omnes beati sint domestici et filii Dei",
-            "en-US": "Chapter 1. All the Blessed Are the Familiar Sons of God."
+            "en-US": "Chapter 1. All the Blessed Are the Familiar Sons of God.",
+            "pt-BR": "Capítulo I. Todos os bem-aventurados são membros da família e filhos de Deus"
           }
         },
         {
           "id": "b3c02",
           "title": {
             "la": "Caput II. De magnitudine et pulchritudine domus Dei",
-            "en-US": "Chapter 2. The Magnitude and Beauty of the House of God."
+            "en-US": "Chapter 2. The Magnitude and Beauty of the House of God.",
+            "pt-BR": "Capítulo II. Da grandeza e da beleza da casa de Deus"
           }
         },
         {
           "id": "b3c03",
           "title": {
             "la": "Caput III. De triclinio domus Dei",
-            "en-US": "Chapter 3. The Chambers Ix the House of God."
+            "en-US": "Chapter 3. The Chambers Ix the House of God.",
+            "pt-BR": "Capítulo III. Da sala de banquetes da casa de Deus"
           }
         },
         {
           "id": "b3c04",
           "title": {
             "la": "Caput IV",
-            "en-US": "Chapter 4. On the Couches in the House of God."
+            "en-US": "Chapter 4. On the Couches in the House of God.",
+            "pt-BR": "Capítulo IV"
           }
         },
         {
           "id": "b3c05",
           "title": {
             "la": "Caput V. De aula domus Dei",
-            "en-US": "Chapter 5. On the Courts of the House of God."
+            "en-US": "Chapter 5. On the Courts of the House of God.",
+            "pt-BR": "Capítulo V. Do salão da casa de Deus"
           }
         },
         {
           "id": "b3c06",
           "title": {
             "la": "Caput VI. De prima parte portae domus Dei, quae est fides",
-            "en-US": "Chapter 6. On the First Gate of the House of God, Which Is Faith."
+            "en-US": "Chapter 6. On the First Gate of the House of God, Which Is Faith.",
+            "pt-BR": "Capítulo VI. Da primeira parte da porta da casa de Deus, que é a fé"
           }
         },
         {
           "id": "b3c07",
           "title": {
             "la": "Caput VII. De spe, quae est altera pars portae domus Dei",
-            "en-US": "Chapter 7. On Hope, Which Is the Second Gate of the House of God."
+            "en-US": "Chapter 7. On Hope, Which Is the Second Gate of the House of God.",
+            "pt-BR": "Capítulo VII. Da esperança, que é a segunda parte da porta da casa de Deus"
           }
         },
         {
           "id": "b3c09",
           "title": {
             "la": "Caput IX. De humilitate, quae est quarta pars portae",
-            "en-US": "Chapter 9. Ox Humility, Which Is the Fourth Gate."
+            "en-US": "Chapter 9. Ox Humility, Which Is the Fourth Gate.",
+            "pt-BR": "Capítulo IX. Da humildade, que é a quarta parte da porta"
           }
         },
         {
           "id": "b3c10",
           "title": {
             "la": "Caput X. Iterum de fide, quae est prima pars portae",
-            "en-US": "Chapter 10. More Considerations on Faith."
+            "en-US": "Chapter 10. More Considerations on Faith.",
+            "pt-BR": "Capítulo X. Novamente sobre a fé, que é a primeira parte da porta"
           }
         },
         {
           "id": "b3c11",
           "title": {
             "la": "Caput XI",
-            "en-US": "Chapter 11. More Considerations on Hope."
+            "en-US": "Chapter 11. More Considerations on Hope.",
+            "pt-BR": "Capítulo XI"
           }
         },
         {
           "id": "b3c12",
           "title": {
             "la": "Caput XII. Iterum de charitate, quae est tertia pars portae",
-            "en-US": "Chapter 12. Other Considerations on Charity."
+            "en-US": "Chapter 12. Other Considerations on Charity.",
+            "pt-BR": "Capítulo XII. Novamente sobre a caridade, que é a terceira parte da porta"
           }
         },
         {
           "id": "b3c13",
           "title": {
             "la": "Caput XIII. Iterum de humilitate, quae est quarta pars portx",
-            "en-US": "Chapter 13. Other Considerations on Humility."
+            "en-US": "Chapter 13. Other Considerations on Humility.",
+            "pt-BR": "Capítulo XIII. Novamente sobre a humildade, que é a quarta parte da porta"
           }
         },
         {
           "id": "b3c14",
           "title": {
             "la": "Caput XIV. Necessarium esse ingressam portae, quantumvis angustae, si quis salvus esse velit",
-            "en-US": "Chapter 14. The Necessity of Entering This Gate, However Narrow, If We Wish to Be Saved."
+            "en-US": "Chapter 14. The Necessity of Entering This Gate, However Narrow, If We Wish to Be Saved.",
+            "pt-BR": "Capítulo XIV. É necessário entrar pela porta, por mais estreita que seja, se alguém quiser salvar-se"
           }
         }
       ]
@@ -334,84 +379,96 @@
       "id": "b4",
       "title": {
         "la": "Liber IV",
-        "en-US": "Book IV"
+        "en-US": "Book IV",
+        "pt-BR": "Livro IV"
       },
       "children": [
         {
           "id": "b4c01",
           "title": {
             "la": "Caput I. In coelo esse vera gaudia",
-            "en-US": "Chapter 1. Teue Joy Is to Be Found in Heaven."
+            "en-US": "Chapter 1. Teue Joy Is to Be Found in Heaven.",
+            "pt-BR": "Capítulo I. No céu estão as verdadeiras alegrias"
           }
         },
         {
           "id": "b4c02",
           "title": {
             "la": "Caput II. De gaudio intelligentiae",
-            "en-US": "Chapter 2. On the Joy of the Understanding."
+            "en-US": "Chapter 2. On the Joy of the Understanding.",
+            "pt-BR": "Capítulo II. Da alegria da inteligência"
           }
         },
         {
           "id": "b4c03",
           "title": {
             "la": "Caput III. De gaudio voluntatis",
-            "en-US": "Chapter 3. On the Joy of the Will,"
+            "en-US": "Chapter 3. On the Joy of the Will,",
+            "pt-BR": "Capítulo III. Da alegria da vontade"
           }
         },
         {
           "id": "b4c04",
           "title": {
             "la": "Caput IV. De gaudio memoriae",
-            "en-US": "Chapter 4. On the Joy of the Memory."
+            "en-US": "Chapter 4. On the Joy of the Memory.",
+            "pt-BR": "Capítulo IV. Da alegria da memória"
           }
         },
         {
           "id": "b4c06",
           "title": {
             "la": "Caput VI. De gaudio aurium",
-            "en-US": "Chapter 6. On the Joy of the Ears."
+            "en-US": "Chapter 6. On the Joy of the Ears.",
+            "pt-BR": "Capítulo VI. Da alegria dos ouvidos"
           }
         },
         {
           "id": "b4c07",
           "title": {
             "la": "Caput VII. De gaudio narium",
-            "en-US": "Chapter 7. Ox the Joy of the Nostrils."
+            "en-US": "Chapter 7. Ox the Joy of the Nostrils.",
+            "pt-BR": "Capítulo VII. Da alegria das narinas"
           }
         },
         {
           "id": "b4c08",
           "title": {
             "la": "Caput VIII. De gaudeo sensus gustandi et tangendi",
-            "en-US": "Chapter 8. On the Joy the Senses of Touch Axd Taste Will Have."
+            "en-US": "Chapter 8. On the Joy the Senses of Touch Axd Taste Will Have.",
+            "pt-BR": "Capítulo VIII. Da alegria dos sentidos do paladar e do tato"
           }
         },
         {
           "id": "b4c09",
           "title": {
             "la": "Caput IX. De comparatione gaudiorum terrae cum gaudiis coeli",
-            "en-US": "Chapter 9. The Joys of Heaven Compared with Those of Earth."
+            "en-US": "Chapter 9. The Joys of Heaven Compared with Those of Earth.",
+            "pt-BR": "Capítulo IX. Da comparação das alegrias da terra com as alegrias do céu"
           }
         },
         {
           "id": "b4c10",
           "title": {
             "la": "Caput X. De comparatione paradisi terrestris cum coelesti",
-            "en-US": "Chapter 10. The Earthly and Heavenly Paradise Compared."
+            "en-US": "Chapter 10. The Earthly and Heavenly Paradise Compared.",
+            "pt-BR": "Capítulo X. Da comparação do paraíso terrestre com o celeste"
           }
         },
         {
           "id": "b4c11",
           "title": {
             "la": "Caput XI. De comparatione bonorum mundi, et bonorum",
-            "en-US": "Chapter 11. The Goods of This World, and Those of the Earthly Paradise Compared with the Joys of the Hea Venly Paradise."
+            "en-US": "Chapter 11. The Goods of This World, and Those of the Earthly Paradise Compared with the Joys of the Hea Venly Paradise.",
+            "pt-BR": "Capítulo XI. Da comparação dos bens do mundo e dos bens"
           }
         },
         {
           "id": "b4c12",
           "title": {
             "la": "Caput XII. De comparatione pretii paradisi cum ipso paradiso",
-            "en-US": "Chapter 12. On the Trice That Paradise Was Purchased At, Compared with Paradise Itself."
+            "en-US": "Chapter 12. On the Trice That Paradise Was Purchased At, Compared with Paradise Itself.",
+            "pt-BR": "Capítulo XII. Da comparação do preço do paraíso com o próprio paraíso"
           }
         }
       ]
@@ -420,70 +477,80 @@
       "id": "b5",
       "title": {
         "la": "Liber V",
-        "en-US": "Book V"
+        "en-US": "Book V",
+        "pt-BR": "Livro V"
       },
       "children": [
         {
           "id": "b5c01",
           "title": {
             "la": "Caput I. De Thesauro abscondito in agro",
-            "en-US": "Chapter 1. On the Treasure Hidden in a Field."
+            "en-US": "Chapter 1. On the Treasure Hidden in a Field.",
+            "pt-BR": "Capítulo I. Do tesouro escondido num campo"
           }
         },
         {
           "id": "b5c02",
           "title": {
             "la": "Caput II. De Margarita pretiosa",
-            "en-US": "Chapter 2. On the Precious Pearl."
+            "en-US": "Chapter 2. On the Precious Pearl.",
+            "pt-BR": "Capítulo II. Da pérola preciosa"
           }
         },
         {
           "id": "b5c03",
           "title": {
             "la": "Caput III. De denario diurno",
-            "en-US": "Chapter 3. The Labourers in the Vineyard."
+            "en-US": "Chapter 3. The Labourers in the Vineyard.",
+            "pt-BR": "Capítulo III. Do denário diário"
           }
         },
         {
           "id": "b5c04",
           "title": {
             "la": "Caput IV. De Talentis, et gaudio Domini",
-            "en-US": "Chapter 4. On the Talents."
+            "en-US": "Chapter 4. On the Talents.",
+            "pt-BR": "Capítulo IV. Dos talentos e da alegria do Senhor"
           }
         },
         {
           "id": "b5c05",
           "title": {
             "la": "Caput V. De ccena magna",
-            "en-US": "Chapter 5. The Parable of the Supper."
+            "en-US": "Chapter 5. The Parable of the Supper.",
+            "pt-BR": "Capítulo V. Da grande ceia"
           }
         },
         {
           "id": "b5c06",
           "title": {
             "la": "Caput VI. De nuptiis, et virginibus prudentibus et fatuis",
-            "en-US": "Chapter 6. The Parable of the Wise and Foolish Virgins."
+            "en-US": "Chapter 6. The Parable of the Wise and Foolish Virgins.",
+            "pt-BR": "Capítulo VI. Das núpcias e das virgens prudentes e insensatas"
           }
         },
         {
           "id": "b5c07",
           "title": {
             "la": "Caput VII",
-            "en-US": "Chapter 7. On the Prize."
+            "en-US": "Chapter 7. On the Prize.",
+            "pt-BR": "Capítulo VII"
           }
         },
         {
           "id": "b5c08",
           "title": {
             "la": "Caput VIII. De corona",
-            "en-US": "Chapter 8. On the Crown."
+            "en-US": "Chapter 8. On the Crown.",
+            "pt-BR": "Capítulo VIII. Da coroa"
           }
         },
         {
           "id": "b5c09",
           "title": {
             "la": "Caput IX. Epilogus totius operis",
-            "en-US": "Caput IX. Epilogus totius operis"
+            "en-US": "Caput IX. Epilogus totius operis",
+            "pt-BR": "Capítulo IX. Epílogo de toda a obra"
           }
         }
       ]
