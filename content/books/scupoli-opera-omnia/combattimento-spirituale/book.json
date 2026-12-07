@@ -19,7 +19,8 @@
   "composed": "1589-1610",
   "languages": [
     "it",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "scupoli/combattimento-spirituale",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "Anonymous ('A New Translation', Library of Spiritual Works for English Catholics, London: Rivingtons)",
       "year": 1875
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "it",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,462 +61,528 @@
       "id": "c01",
       "title": {
         "it": "Capo I. In che consista la perfezione cristiana, che per acquistarla bisogna combattere: e di quattro cose necessarie per questa battaglia",
-        "en-US": "Chapter I. In what Christian Perfection consists; and that the attainment of it involves a struggle, and of four things necessary for this conflict"
+        "en-US": "Chapter I. In what Christian Perfection consists; and that the attainment of it involves a struggle, and of four things necessary for this conflict",
+        "pt-BR": "Capítulo I. Em que consiste a perfeição cristã, por que é preciso combater para adquiri-la e quatro coisas necessárias para esta batalha"
       }
     },
     {
       "id": "c02",
       "title": {
         "it": "Capo II. Della diffidenza di noi stessi",
-        "en-US": "Chapter II. Of Distrust of Ourselves"
+        "en-US": "Chapter II. Of Distrust of Ourselves",
+        "pt-BR": "Capítulo II. Da desconfiança de nós mesmos"
       }
     },
     {
       "id": "c03",
       "title": {
         "it": "Capo III. Della confidenza in Dio",
-        "en-US": "Chapter III. Of Trust in God"
+        "en-US": "Chapter III. Of Trust in God",
+        "pt-BR": "Capítulo III. Da confiança em Deus"
       }
     },
     {
       "id": "c04",
       "title": {
         "it": "Capo IV. Come si possa conoscere se l’uomo opera con la diffidenza di sé, e confidenza in Dio",
-        "en-US": "Chapter IV. How we may know whether we are acting with Self-Distrust and Trust in God"
+        "en-US": "Chapter IV. How we may know whether we are acting with Self-Distrust and Trust in God",
+        "pt-BR": "Capítulo IV. Como se pode conhecer se o homem age com desconfiança de si e confiança em Deus"
       }
     },
     {
       "id": "c05",
       "title": {
         "it": "Capo V. D’un errore di molti, da’ quali la pusillanimità è tenuta per virtù",
-        "en-US": "Chapter V. Of the mistake of many, who hold Timidity for a Virtue"
+        "en-US": "Chapter V. Of the mistake of many, who hold Timidity for a Virtue",
+        "pt-BR": "Capítulo V. De um erro de muitos, que têm a pusilanimidade por virtude"
       }
     },
     {
       "id": "c06",
       "title": {
         "it": "Capo VI. D’altri avvisi, perché acquistiamo la diffidenza di noi, e la confidenza in Dio",
-        "en-US": "Chapter VI. Further advice as to obtaining this Distrust of Self and Trust in God"
+        "en-US": "Chapter VI. Further advice as to obtaining this Distrust of Self and Trust in God",
+        "pt-BR": "Capítulo VI. Outros conselhos para adquirirmos a desconfiança de nós mesmos e a confiança em Deus"
       }
     },
     {
       "id": "c07",
       "title": {
         "it": "Capo VII. Dell’esercizio, e prima dell’intelletto, che dobbiamo tener guardato dall’ignoranza e dalla curiosità",
-        "en-US": "Chapter VII. Of Spiritual Exercise; and first of the Exercise of the Understanding, which must be preserved from Ignorance and Curiosity"
+        "en-US": "Chapter VII. Of Spiritual Exercise; and first of the Exercise of the Understanding, which must be preserved from Ignorance and Curiosity",
+        "pt-BR": "Capítulo VII. Do exercício e, primeiro, do intelecto, que devemos guardar da ignorância e da curiosidade"
       }
     },
     {
       "id": "c08",
       "title": {
         "it": "Capo VIII. Delle cagioni perché non si discernono le cose rettamente da noi, e del modo che si ha da tenere per conoscerle bene",
-        "en-US": "Chapter VIII. Of the Hindrances to a right Discernment of Things, and of the course which we should take in order to Judge truly concerning them"
+        "en-US": "Chapter VIII. Of the Hindrances to a right Discernment of Things, and of the course which we should take in order to Judge truly concerning them",
+        "pt-BR": "Capítulo VIII. Das causas pelas quais não discernimos retamente as coisas e do modo de proceder para conhecê-las bem"
       }
     },
     {
       "id": "c09",
       "title": {
         "it": "Capo IX. D’un’altra cosa da cui si deve guardare l’intelletto, perché ben possa discernere",
-        "en-US": "Chapter IX. Of another Thing from which the Understanding must he preserved in order to exercise a Right Judgment"
+        "en-US": "Chapter IX. Of another Thing from which the Understanding must he preserved in order to exercise a Right Judgment",
+        "pt-BR": "Capítulo IX. De outra coisa da qual se deve guardar o intelecto para que possa discernir bem"
       }
     },
     {
       "id": "c10",
       "title": {
         "it": "Capo X. Dell’esercizio della volontà, e del fine, al quale hanno da indirizzarsi tutte le operazioni interiori ed esteriori",
-        "en-US": "Chapter X. Of the Exercise of the Will, and of the End to which all our Actions, both inward and outward, should be directed"
+        "en-US": "Chapter X. Of the Exercise of the Will, and of the End to which all our Actions, both inward and outward, should be directed",
+        "pt-BR": "Capítulo X. Do exercício da vontade e do fim ao qual devem dirigir-se todas as ações interiores e exteriores"
       }
     },
     {
       "id": "c11",
       "title": {
         "it": "Capo XI. Di alcune considerazioni che inducono la volontà a volere in ogni cosa il piacimento di Dio",
-        "en-US": "Chapter XI. Of some Considerations which may induce the Will to seek in all things the Good Pleasure of God"
+        "en-US": "Chapter XI. Of some Considerations which may induce the Will to seek in all things the Good Pleasure of God",
+        "pt-BR": "Capítulo XI. De algumas considerações que levam a vontade a querer em tudo o beneplácito de Deus"
       }
     },
     {
       "id": "c12",
       "title": {
         "it": "Capo XII. Di molte volontà che sono nell’uomo, e della guerra che hanno tra di loro",
-        "en-US": "Chapter XII. Of the many Wills which are in Man, and of the Warfare between them"
+        "en-US": "Chapter XII. Of the many Wills which are in Man, and of the Warfare between them",
+        "pt-BR": "Capítulo XII. Das muitas vontades que há no homem e da guerra que travam entre si"
       }
     },
     {
       "id": "c13",
       "title": {
         "it": "Capo XIII. Del modo di combattere contro i moti del senso, e degli atti che ha da fare la volontà per acquistare gli abiti della virtù",
-        "en-US": "Chapter XIII. Of the way to resist the Sensual Impulses, and of the Acts to be performed by the Will, in order to acquire habits of Virtue"
+        "en-US": "Chapter XIII. Of the way to resist the Sensual Impulses, and of the Acts to be performed by the Will, in order to acquire habits of Virtue",
+        "pt-BR": "Capítulo XIII. Do modo de combater os movimentos dos sentidos e dos atos que a vontade deve fazer para adquirir os hábitos da virtude"
       }
     },
     {
       "id": "c14",
       "title": {
         "it": "Capo XIV. Quello che si debba fare quando la volontà superiore pare vinta e soffocata in tutto dall’inferiore, e dai nemici",
-        "en-US": "Chapter XIV. What ought to be done when the higher Will seems to be wholly overcome and stifled by the lower Will, and by its Enemies.\""
+        "en-US": "Chapter XIV. What ought to be done when the higher Will seems to be wholly overcome and stifled by the lower Will, and by its Enemies.\"",
+        "pt-BR": "Capítulo XIV. O que se deve fazer quando a vontade superior parece vencida e inteiramente sufocada pela inferior e pelos inimigos"
       }
     },
     {
       "id": "c15",
       "title": {
         "it": "Capo XV. Di alcuni avvisi intorno al modo di combattere, e specialmente contro chi e con quali virtù deve farsi",
-        "en-US": "Chapter XV. Some Suggestions about the manner of Fighting; and especially against what Enemies, and with what Virtues, we should contend"
+        "en-US": "Chapter XV. Some Suggestions about the manner of Fighting; and especially against what Enemies, and with what Virtues, we should contend",
+        "pt-BR": "Capítulo XV. Alguns conselhos sobre o modo de combater e, especialmente, contra quem e com quais virtudes se deve fazê-lo"
       }
     },
     {
       "id": "c16",
       "title": {
         "it": "Capo XVI. In qual modo la mattina a buon’ora si debba mettere in campo il Soldato di Gesù Cristo",
-        "en-US": "Chapter XVI. In what way the Soldier of Christ should take the Field early in the Morning"
+        "en-US": "Chapter XVI. In what way the Soldier of Christ should take the Field early in the Morning",
+        "pt-BR": "Capítulo XVI. De que modo o soldado de Jesus Cristo deve entrar em campo de manhã cedo"
       }
     },
     {
       "id": "c17",
       "title": {
         "it": "Capo XVII. Dell’ordine di combattere contra le nostre viziose passioni",
-        "en-US": "Chapter XVII. Of the Order to be observed in the Conflict with our Evil Passions"
+        "en-US": "Chapter XVII. Of the Order to be observed in the Conflict with our Evil Passions",
+        "pt-BR": "Capítulo XVII. Da ordem a observar no combate contra nossas paixões viciosas"
       }
     },
     {
       "id": "c18",
       "title": {
         "it": "Capo XVIII. Del modo di resistere a’ subiti moti delle passioni",
-        "en-US": "Chapter XVIII. Of the way to overcome Sudden Risings of the Passions"
+        "en-US": "Chapter XVIII. Of the way to overcome Sudden Risings of the Passions",
+        "pt-BR": "Capítulo XVIII. Do modo de resistir aos movimentos súbitos das paixões"
       }
     },
     {
       "id": "c19",
       "title": {
         "it": "Capo XIX. Del modo di combattere contra il vizio della carne",
-        "en-US": "Chapter XIX. How to resist the Lusts of the Flesh"
+        "en-US": "Chapter XIX. How to resist the Lusts of the Flesh",
+        "pt-BR": "Capítulo XIX. Do modo de combater o vício da carne"
       }
     },
     {
       "id": "c20",
       "title": {
         "it": "Capo XX. Del modo di combattere contra la negligenza",
-        "en-US": "Chapter XX. Of the Way to overcome Sloth"
+        "en-US": "Chapter XX. Of the Way to overcome Sloth",
+        "pt-BR": "Capítulo XX. Do modo de combater a negligência"
       }
     },
     {
       "id": "c21",
       "title": {
         "it": "Capo XXI. Del reggimento dei sensi esteriori, e come da quelli si possa passare alla contemplazione della Divinità",
-        "en-US": "Chapter XXI. Of the Guard of the Outward Senses, and how from these we may pass to the Contemplation of the Divinity"
+        "en-US": "Chapter XXI. Of the Guard of the Outward Senses, and how from these we may pass to the Contemplation of the Divinity",
+        "pt-BR": "Capítulo XXI. Do governo dos sentidos exteriores e de como por eles se pode passar à contemplação da Divindade"
       }
     },
     {
       "id": "c22",
       "title": {
         "it": "Capo XXII. Come le stesse cose ci sono mezzo per regolare i nostri sensi, passando alla meditazione del Verbo Incarnato nei misteri della sua vita e passione",
-        "en-US": "Chapter XXII. How the same Things may offer us opportunities of regulating our Senses by passing on to Meditation on the Incarnate Word in the Mysteries of His Life and Passion"
+        "en-US": "Chapter XXII. How the same Things may offer us opportunities of regulating our Senses by passing on to Meditation on the Incarnate Word in the Mysteries of His Life and Passion",
+        "pt-BR": "Capítulo XXII. Como as mesmas coisas nos servem para regular nossos sentidos, passando à meditação do Verbo Encarnado nos mistérios de sua vida e paixão"
       }
     },
     {
       "id": "c23",
       "title": {
         "it": "Capo XXIII. Di altri modi per regolare i nostri sensi, secondo le diverse occasioni che ci si rappresentano",
-        "en-US": "Chapter XXIII. Of other ways of Governing our Senses according to the different occasions which happen"
+        "en-US": "Chapter XXIII. Of other ways of Governing our Senses according to the different occasions which happen",
+        "pt-BR": "Capítulo XXIII. Outros modos de regular nossos sentidos segundo as diversas ocasiões que se apresentam"
       }
     },
     {
       "id": "c24",
       "title": {
         "it": "Capo XXIV. Del modo di regolare la lingua",
-        "en-US": "Chapter XXIV. How to Rule the Tongue"
+        "en-US": "Chapter XXIV. How to Rule the Tongue",
+        "pt-BR": "Capítulo XXIV. Do modo de regular a língua"
       }
     },
     {
       "id": "c25",
       "title": {
         "it": "Capo XXV. Che per combattere bene contro i nemici, deve il soldato di Cristo fuggire ad ogni suo potere le perturbazioni, ed inquietudini del cuore",
-        "en-US": "Chapter XXV. That the Soldier of Christ, if he would be successful against his Enemies, must, as far as possible, lay aside all Agitation and Anxiety of Mind"
+        "en-US": "Chapter XXV. That the Soldier of Christ, if he would be successful against his Enemies, must, as far as possible, lay aside all Agitation and Anxiety of Mind",
+        "pt-BR": "Capítulo XXV. Para combater bem contra os inimigos, o soldado de Cristo deve evitar com todas as suas forças as perturbações e inquietações do coração"
       }
     },
     {
       "id": "c26",
       "title": {
         "it": "Capo XXVI. Di quello che abbiamo a fare, quando siamo feriti",
-        "en-US": "Chapter XXVI. What we must do when we are Wounded"
+        "en-US": "Chapter XXVI. What we must do when we are Wounded",
+        "pt-BR": "Capítulo XXVI. Do que devemos fazer quando somos feridos"
       }
     },
     {
       "id": "c27",
       "title": {
         "it": "Capo XXVII. Dell’ordine, che tiene il Demonio di combattere, ed ingannare quelli che vogliono darsi alla virtù, e quelli, che già si trovano nella servitù del peccato",
-        "en-US": "Chapter XXVII. Of the Order which the Devil observes in his Assaults and Stratagems against those who give themselves to a Holy Life, and those who are already found in the Bondage of Sin"
+        "en-US": "Chapter XXVII. Of the Order which the Devil observes in his Assaults and Stratagems against those who give themselves to a Holy Life, and those who are already found in the Bondage of Sin",
+        "pt-BR": "Capítulo XXVII. Da ordem que o demônio segue para combater e enganar os que querem dedicar-se à virtude e os que já se encontram na escravidão do pecado"
       }
     },
     {
       "id": "c28",
       "title": {
         "it": "Capo XXVIII. Dell’arte, ed inganni, di che usa il Demonio con quelli che tiene nella servitù del peccato",
-        "en-US": "Chapter XXVIII. Of the Assaults and Devices which the Devil employs against those who are held in the Bondage of Sin"
+        "en-US": "Chapter XXVIII. Of the Assaults and Devices which the Devil employs against those who are held in the Bondage of Sin",
+        "pt-BR": "Capítulo XXVIII. Dos artifícios e enganos que o demônio emprega com aqueles que mantém na escravidão do pecado"
       }
     },
     {
       "id": "c29",
       "title": {
         "it": "Capo XXIX. Dell’arte, ed inganni, con che tiene legati quelli, che conoscendo il loro male, vorrebbero liberarsi; e perché i nostri proponimenti non abbiano il loro effetto",
-        "en-US": "Chapter XXIX. Of the Wiles and Delusions by which the Devil Holds captive those who are conscious of their Misery, and desire to be free; and how it is our Resolutions are so often fruitless"
+        "en-US": "Chapter XXIX. Of the Wiles and Delusions by which the Devil Holds captive those who are conscious of their Misery, and desire to be free; and how it is our Resolutions are so often fruitless",
+        "pt-BR": "Capítulo XXIX. Dos artifícios e enganos com que mantém presos aqueles que, conhecendo seu mal, gostariam de libertar-se, e por que nossos propósitos não produzem efeito"
       }
     },
     {
       "id": "c30",
       "title": {
         "it": "Capo XXX. Dell’inganno di quelli, che si credono camminare alla perfezione",
-        "en-US": "Chapter XXX. Of the Delusion of those who imagine that they are going on to Perfection"
+        "en-US": "Chapter XXX. Of the Delusion of those who imagine that they are going on to Perfection",
+        "pt-BR": "Capítulo XXX. Do engano daqueles que julgam caminhar para a perfeição"
       }
     },
     {
       "id": "c31",
       "title": {
         "it": "Capo XXXI. Dell’inganno, e malizia, che usa il Demonio, perché si lasci la via che conduce alla virtù",
-        "en-US": "Chapter XXXI. Of the Devil's Deceits and Struggles to draw us away from the Path of Perfection"
+        "en-US": "Chapter XXXI. Of the Devil's Deceits and Struggles to draw us away from the Path of Perfection",
+        "pt-BR": "Capítulo XXXI. Do engano e da malícia que o demônio emprega para que se abandone o caminho que conduz à virtude"
       }
     },
     {
       "id": "c32",
       "title": {
         "it": "Capo XXXII. Dell’ultimo assalto, ed inganno proposto di sopra, con cui tenta il Demonio, perché le virtù acquistate ci siano occasione di rovina",
-        "en-US": "Chapter XXXII. Of the last above-named Assault and Stratagem, whereby the Devil tries to make the Virtues we have acquired the Occasions of our Ruin"
+        "en-US": "Chapter XXXII. Of the last above-named Assault and Stratagem, whereby the Devil tries to make the Virtues we have acquired the Occasions of our Ruin",
+        "pt-BR": "Capítulo XXXII. Do último assalto e engano mencionado acima, com que o demônio procura fazer das virtudes adquiridas uma ocasião de ruína"
       }
     },
     {
       "id": "c33",
       "title": {
         "it": "Capo XXXIII. Di alcuni avvertimenti per vincere le passioni viziose ed acquistare nuove virtù",
-        "en-US": "Chapter XXXIII. Of certain Suggestions for overcoming our Evil Passions, and gaining new Virtues"
+        "en-US": "Chapter XXXIII. Of certain Suggestions for overcoming our Evil Passions, and gaining new Virtues",
+        "pt-BR": "Capítulo XXXIII. Alguns conselhos para vencer as paixões viciosas e adquirir novas virtudes"
       }
     },
     {
       "id": "c34",
       "title": {
         "it": "Capo XXXIV. Che le virtù si hanno ad acquistare a poco a poco, esercitando per li gradi loro, ed attendendo prima ad una, e poi all’altra",
-        "en-US": "Chapter XXXIV. That Virtues are to be gained by degrees, by Erercising ourselves in their gradual formation, and that our Attention must first be given to one step, and then to another"
+        "en-US": "Chapter XXXIV. That Virtues are to be gained by degrees, by Erercising ourselves in their gradual formation, and that our Attention must first be given to one step, and then to another",
+        "pt-BR": "Capítulo XXXIV. As virtudes devem ser adquiridas pouco a pouco, exercitando-se em seus graus e dedicando-se primeiro a uma e depois a outra"
       }
     },
     {
       "id": "c35",
       "title": {
         "it": "Capo XXXV. Dei mezzi coi quali si acquistano le virtù, e come ce ne dobbiamo servire per attendere ad una sola per qualche spazio di tempo",
-        "en-US": "Chapter XXXV. Of the Means by which Virtues are acquired, and of the Way we should Use them, allowing some space of Time to one Virtue only"
+        "en-US": "Chapter XXXV. Of the Means by which Virtues are acquired, and of the Way we should Use them, allowing some space of Time to one Virtue only",
+        "pt-BR": "Capítulo XXXV. Dos meios pelos quais se adquirem as virtudes e de como devemos servir-nos deles para nos dedicarmos a uma só por algum tempo"
       }
     },
     {
       "id": "c36",
       "title": {
         "it": "Capo XXXVI. Che nell’esercizio delle virtù si ha da camminare con sollecitudine continua",
-        "en-US": "Chapter XXXVI. That in the Exercise of Virtue we must continually Advance with Diligence"
+        "en-US": "Chapter XXXVI. That in the Exercise of Virtue we must continually Advance with Diligence",
+        "pt-BR": "Capítulo XXXVI. No exercício das virtudes, deve-se avançar com diligência contínua"
       }
     },
     {
       "id": "c37",
       "title": {
         "it": "Capo XXXVII. Che dovendosi sempre continuare nell’esercizio delle virtù, non si debbono fuggire le occasioni che per acquistarle ci si rappresentano",
-        "en-US": "Chapter XXXVII. That as we must always continue in the Exercise of the Virtues, so we must not shun any Opportunity which offers itself for their Attainment"
+        "en-US": "Chapter XXXVII. That as we must always continue in the Exercise of the Virtues, so we must not shun any Opportunity which offers itself for their Attainment",
+        "pt-BR": "Capítulo XXXVII. Devendo-se perseverar sempre no exercício das virtudes, não se devem evitar as ocasiões que se apresentam para adquiri-las"
       }
     },
     {
       "id": "c38",
       "title": {
         "it": "Capo XXXVIII. Che si debbono aver care tutte le occasioni di combattere per l’acquisto delle virtù, e più quelle che portano più difficoltà",
-        "en-US": "Chapter XXXVIII. That we ought to regard as precious every Opportunity which is afforded to us for the Acquisition of Virtues; any chiefly those which present the greatest Difficulties"
+        "en-US": "Chapter XXXVIII. That we ought to regard as precious every Opportunity which is afforded to us for the Acquisition of Virtues; any chiefly those which present the greatest Difficulties",
+        "pt-BR": "Capítulo XXXVIII. Devem-se estimar todas as ocasiões de combater para adquirir as virtudes, sobretudo as que trazem maiores dificuldades"
       }
     },
     {
       "id": "c39",
       "title": {
         "it": "Capo XXXIX. Come di diverse occasioni possiamo valerci per esercizio d’una stessa virtù",
-        "en-US": "Chapter XXXIX. How to avail ourselves of the various Occasions which present themselves for the Exercise of a single Virtue"
+        "en-US": "Chapter XXXIX. How to avail ourselves of the various Occasions which present themselves for the Exercise of a single Virtue",
+        "pt-BR": "Capítulo XXXIX. Como podemos valer-nos de diversas ocasiões para o exercício de uma mesma virtude"
       }
     },
     {
       "id": "c40",
       "title": {
         "it": "Capo XL. Del tempo, che si ha da porre nell’esercizio di ciascuna virtù, e dei segni del nostro profitto",
-        "en-US": "Chapter XL. Of the length of time to be given to the Exercise of each particular Virtue, and of the marks of Spiritual Advancement"
+        "en-US": "Chapter XL. Of the length of time to be given to the Exercise of each particular Virtue, and of the marks of Spiritual Advancement",
+        "pt-BR": "Capítulo XL. Do tempo que se deve dedicar ao exercício de cada virtude e dos sinais do nosso progresso"
       }
     },
     {
       "id": "c41",
       "title": {
         "it": "Capo XLI. Che non dobbiamo lasciarci prendere da voglia di essere liberi da’ travagli, che sosteniamo pazientemente; e del modo di regolare tutti i nostri desideri, acciò siano virtuosi",
-        "en-US": "Chapter XLI. That we must not yield to the wish to be rid of the Trials which we are bearing patiently; and how we should rule all our Desires so as to grow in Holiness"
+        "en-US": "Chapter XLI. That we must not yield to the wish to be rid of the Trials which we are bearing patiently; and how we should rule all our Desires so as to grow in Holiness",
+        "pt-BR": "Capítulo XLI. Não devemos deixar-nos dominar pelo desejo de nos livrarmos das tribulações que suportamos pacientemente, e do modo de regular todos os nossos desejos para que sejam virtuosos"
       }
     },
     {
       "id": "c42",
       "title": {
         "it": "Capo XLII. Del modo di opporsi al Demonio, mentre cerca d’ingannarci con l’indiscrezione",
-        "en-US": "Chapter XLII. How to resist the Devil when he tries to ensnare us by an indiscreet Zeal"
+        "en-US": "Chapter XLII. How to resist the Devil when he tries to ensnare us by an indiscreet Zeal",
+        "pt-BR": "Capítulo XLII. Do modo de resistir ao demônio quando procura enganar-nos com a indiscrição"
       }
     },
     {
       "id": "c43",
       "title": {
         "it": "Capo XLIII. Quanto possa in noi la nostra naturale inclinazione e l’instigazione del Demonio per indurci a giudicare temerariamente il prossimo; e del modo di far loro resistenza",
-        "en-US": "Chapter XLIII. Of the Power of our Evil Inclinations, and of the Way the Devil tempts us to form rash Judgments of our Neighbour, and how to resist him"
+        "en-US": "Chapter XLIII. Of the Power of our Evil Inclinations, and of the Way the Devil tempts us to form rash Judgments of our Neighbour, and how to resist him",
+        "pt-BR": "Capítulo XLIII. Quanto podem em nós a inclinação natural e a instigação do demônio para nos levar a julgar temerariamente o próximo, e do modo de lhes resistir"
       }
     },
     {
       "id": "c44",
       "title": {
         "it": "Capo XLIV. Dell’Orazione",
-        "en-US": "Chapter XLIV. Of Prayer"
+        "en-US": "Chapter XLIV. Of Prayer",
+        "pt-BR": "Capítulo XLIV. Da oração"
       }
     },
     {
       "id": "c45",
       "title": {
         "it": "Capo XLV. Che cosa sia l’Orazione mentale",
-        "en-US": "Chapter XLV. What is Mental Prayer"
+        "en-US": "Chapter XLV. What is Mental Prayer",
+        "pt-BR": "Capítulo XLV. O que é a oração mental"
       }
     },
     {
       "id": "c46",
       "title": {
         "it": "Capo XLVI. Dell’Orazione per via di meditazione",
-        "en-US": "Chapter XLVI. Of Meditation"
+        "en-US": "Chapter XLVI. Of Meditation",
+        "pt-BR": "Capítulo XLVI. Da oração por meio da meditação"
       }
     },
     {
       "id": "c47",
       "title": {
         "it": "Capo XLVII. Di un altro modo di orare per via di meditazione",
-        "en-US": "Chapter XLVII. Of another Way of Praying by Way of Meditation"
+        "en-US": "Chapter XLVII. Of another Way of Praying by Way of Meditation",
+        "pt-BR": "Capítulo XLVII. De outro modo de orar por meio da meditação"
       }
     },
     {
       "id": "c48",
       "title": {
         "it": "Capo XLVIII. Di un modo di orare col mezzo di Maria Vergine",
-        "en-US": "Chapter XLVIII. Of a Way of Praying by means of the Blessed Virgin Mary"
+        "en-US": "Chapter XLVIII. Of a Way of Praying by means of the Blessed Virgin Mary",
+        "pt-BR": "Capítulo XLVIII. De um modo de orar por meio da Virgem Maria"
       }
     },
     {
       "id": "c49",
       "title": {
         "it": "Capo XLIX. Di alcune considerazioni, perché con fede e confidenza si ricorra a Maria Vergine",
-        "en-US": "Chapter XLIX. Of certain Considerations as to Faith and Confidence in the Prayers of the Virgin Mary"
+        "en-US": "Chapter XLIX. Of certain Considerations as to Faith and Confidence in the Prayers of the Virgin Mary",
+        "pt-BR": "Capítulo XLIX. De algumas considerações para recorrer com fé e confiança à Virgem Maria"
       }
     },
     {
       "id": "c50",
       "title": {
         "it": "Capo L. Di un modo di meditare, ed orare per mezzo degli Angioli e di tutti i Beati",
-        "en-US": "Chapter L. Of a Way of Meditating and Praying by means of the Angels and all the Blessed"
+        "en-US": "Chapter L. Of a Way of Meditating and Praying by means of the Angels and all the Blessed",
+        "pt-BR": "Capítulo L. De um modo de meditar e orar por meio dos anjos e de todos os bem-aventurados"
       }
     },
     {
       "id": "c51",
       "title": {
         "it": "Capo LI. Della meditazione della Passione di Cristo",
-        "en-US": "Chapter LI. Of Meditation on the Passion of Christ, with a view to excite various Affections"
+        "en-US": "Chapter LI. Of Meditation on the Passion of Christ, with a view to excite various Affections",
+        "pt-BR": "Capítulo LI. Da meditação da Paixão de Cristo"
       }
     },
     {
       "id": "c52",
       "title": {
         "it": "Capo LII. Dei profitti che si possono trarre dalla meditazione del Crocifisso; e della imitazione delle sue virtù",
-        "en-US": "Chapter LII. Of the 'Advantages which may be derived from Meditation on the Crucifirion of our Lord, and of the Imitation of His Virtues"
+        "en-US": "Chapter LII. Of the 'Advantages which may be derived from Meditation on the Crucifirion of our Lord, and of the Imitation of His Virtues",
+        "pt-BR": "Capítulo LII. Dos proveitos que se podem tirar da meditação do Crucificado e da imitação de suas virtudes"
       }
     },
     {
       "id": "c53",
       "title": {
         "it": "Capo LIII. Del Santissimo Sacramento dell’Eucaristia",
-        "en-US": "Chapter LIII. Of the most Holy Sacrament of the Eucharist"
+        "en-US": "Chapter LIII. Of the most Holy Sacrament of the Eucharist",
+        "pt-BR": "Capítulo LIII. Do Santíssimo Sacramento da Eucaristia"
       }
     },
     {
       "id": "c54",
       "title": {
         "it": "Capo LIV. Del modo di ricevere il Santissimo Sacramento dell’Eucaristia",
-        "en-US": "Chapter LIV. Of the Way we ought to Receive the most Holy Sacrament of the Eucharist"
+        "en-US": "Chapter LIV. Of the Way we ought to Receive the most Holy Sacrament of the Eucharist",
+        "pt-BR": "Capítulo LIV. Do modo de receber o Santíssimo Sacramento da Eucaristia"
       }
     },
     {
       "id": "c55",
       "title": {
         "it": "Capo LV. Che abbiamo a prepararci alla Comunione, a fine di eccitare in noi l’amore",
-        "en-US": "Chapter LV. How we ought to Prepare ourselves for Communion in order to excite within us Love"
+        "en-US": "Chapter LV. How we ought to Prepare ourselves for Communion in order to excite within us Love",
+        "pt-BR": "Capítulo LV. Devemos preparar-nos para a Comunhão a fim de despertar em nós o amor"
       }
     },
     {
       "id": "c56",
       "title": {
         "it": "Capo LVI. Della Comunione Spirituale",
-        "en-US": "Chapter LVI. Of Spiritual Communion"
+        "en-US": "Chapter LVI. Of Spiritual Communion",
+        "pt-BR": "Capítulo LVI. Da comunhão espiritual"
       }
     },
     {
       "id": "c57",
       "title": {
         "it": "Capo LVII. Del rendimento di grazie",
-        "en-US": "Chapter LVII. Of returning Thanks"
+        "en-US": "Chapter LVII. Of returning Thanks",
+        "pt-BR": "Capítulo LVII. Da ação de graças"
       }
     },
     {
       "id": "c58",
       "title": {
         "it": "Capo LVIII. Dell’Offerta",
-        "en-US": "Chapter LVIII. Of Oblation"
+        "en-US": "Chapter LVIII. Of Oblation",
+        "pt-BR": "Capítulo LVIII. Da oferta"
       }
     },
     {
       "id": "c59",
       "title": {
         "it": "Capo LIX. Della Divozione sensibile, e dell’aridità",
-        "en-US": "Chapter LIX. Of Sensible Devotion and of Dryness"
+        "en-US": "Chapter LIX. Of Sensible Devotion and of Dryness",
+        "pt-BR": "Capítulo LIX. Da devoção sensível e da secura"
       }
     },
     {
       "id": "c60",
       "title": {
         "it": "Capo LX. Dell’Esame della Coscienza",
-        "en-US": "Chapter LX. Of the Examination of Conscience"
+        "en-US": "Chapter LX. Of the Examination of Conscience",
+        "pt-BR": "Capítulo LX. Do exame de consciência"
       }
     },
     {
       "id": "c61",
       "title": {
         "it": "Capo LXI. Come in questa battaglia fa bisogno continuare, combattendo sempre fino alla morte",
-        "en-US": "Chapter LXI. How in this Battle we have need of continuing the Struggle even unto Death"
+        "en-US": "Chapter LXI. How in this Battle we have need of continuing the Struggle even unto Death",
+        "pt-BR": "Capítulo LXI. Como é necessário perseverar nesta batalha, combatendo sempre até a morte"
       }
     },
     {
       "id": "c62",
       "title": {
         "it": "Capo LXII. Del modo di apparecchiarci contro i nemici che ci assalgono nel tempo della morte",
-        "en-US": "Chapter LXII. How to prepare ourselves against the Enemies who assault us when we are Dying"
+        "en-US": "Chapter LXII. How to prepare ourselves against the Enemies who assault us when we are Dying",
+        "pt-BR": "Capítulo LXII. Do modo de nos prepararmos contra os inimigos que nos assaltam na hora da morte"
       }
     },
     {
       "id": "c63",
       "title": {
         "it": "Capo LXIII. De’ quattro assalti de’ nostri nemici nel tempo della morte; e prima dell’assalto contro la Fede, e del modo di difendersi",
-        "en-US": "Chapter LXIII. Of Four Assaults of our Enemies at the time of Dying; and first of the Assault upon Faith, and of the Manner of defending ourselves"
+        "en-US": "Chapter LXIII. Of Four Assaults of our Enemies at the time of Dying; and first of the Assault upon Faith, and of the Manner of defending ourselves",
+        "pt-BR": "Capítulo LXIII. Dos quatro assaltos de nossos inimigos na hora da morte e, primeiro, do assalto contra a fé e do modo de defender-se"
       }
     },
     {
       "id": "c64",
       "title": {
         "it": "Capo LXIV. Dell’assalto della Disperazione, e del suo rimedio",
-        "en-US": "Chapter LXIV. Of the Assault of Despair, and of its Remedy"
+        "en-US": "Chapter LXIV. Of the Assault of Despair, and of its Remedy",
+        "pt-BR": "Capítulo LXIV. Do assalto do desespero e de seu remédio"
       }
     },
     {
       "id": "c65",
       "title": {
         "it": "Capo LXV. Dell’assalto della Vanagloria",
-        "en-US": "Chapter LXV. Of the Assault of Vain-glory"
+        "en-US": "Chapter LXV. Of the Assault of Vain-glory",
+        "pt-BR": "Capítulo LXV. Do assalto da vanglória"
       }
     },
     {
       "id": "c66",
       "title": {
         "it": "Capo LXVI. Dell’assalto delle illusioni, e false apparenze nel punto della morte",
-        "en-US": "Chapter LXVI. Of the Assault of Illusions and False Appearances at the point of Death"
+        "en-US": "Chapter LXVI. Of the Assault of Illusions and False Appearances at the point of Death",
+        "pt-BR": "Capítulo LXVI. Do assalto das ilusões e falsas aparências no momento da morte"
       }
     }
   ]
