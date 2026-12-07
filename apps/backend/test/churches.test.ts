@@ -449,3 +449,89 @@ describe('geohash query uses the index', () => {
     expect(detail).toMatch(/church_geohash_idx/)
   })
 })
+
+describe('GET /churches/index?changedSince', () => {
+  type Changes = { churches: { id: string }[]; removed: string[]; next?: string; asOf: string }
+  const changes = async (since: string, query = '') =>
+    (await (
+      await app.request(`/churches/index?changedSince=${since}${query}`, {}, env)
+    ).json()) as Changes
+  const ids = (page: Changes) => page.churches.map((c) => c.id)
+  const run = (sql: string) => env.DB.prepare(sql).run()
+
+  // The instant a copy of the directory was taken: after the seed, as a walk's `asOf` would be.
+  let since: string
+  beforeEach(async () => {
+    await resetTables('church_change')
+    await new Promise((resolve) => setTimeout(resolve, 5))
+    since = (await (await app.request('/churches/index?limit=1', {}, env)).json<Changes>()).asOf
+    await new Promise((resolve) => setTimeout(resolve, 5))
+  })
+
+  it('finds nothing when nothing changed', async () => {
+    const page = await changes(since)
+    expect(page).toMatchObject({ churches: [], removed: [] })
+    expect(page.asOf >= since).toBe(true)
+  })
+
+  it('gives a changed church whole, as its own route does', async () => {
+    await run("UPDATE church SET name = 'Saint Mary Major' WHERE id = 'st-mary-a'")
+    const page = await changes(since, '&full=1')
+    expect(ids(page)).toEqual(['st-mary-a'])
+    const own = await (await app.request('/churches/st-mary-a', {}, env)).json()
+    expect(page.churches[0]).toEqual(own)
+  })
+
+  it('stamps the parish and chapels whose names a change alters', async () => {
+    await run("UPDATE church SET parish_id = 'st-mary-a' WHERE id = 'st-joseph-b'")
+    expect(ids(await changes(since))).toEqual(['st-joseph-b', 'st-mary-a'])
+
+    const moved = (await changes(since)).asOf
+    await new Promise((resolve) => setTimeout(resolve, 5))
+    await run("UPDATE church SET name = 'Saint Mary Major' WHERE id = 'st-mary-a'")
+    expect(ids(await changes(moved))).toEqual(['st-joseph-b', 'st-mary-a'])
+  })
+
+  it('stamps a church when its times are confirmed or a resolution changes it', async () => {
+    await app.request(
+      '/churches/st-peter-c/verify',
+      { method: 'POST', body: '{}', headers: { 'content-type': 'application/json' } },
+      env,
+    )
+    expect(ids(await changes(since))).toEqual(['st-peter-c'])
+
+    await env.DB.prepare(
+      "INSERT INTO moderation_change (id, church_id, church_name, applied_at, summary, records, resolution) VALUES ('m1', 'st-far-d', 'Holy Faraway', ?, 'x', ?, '{}')",
+    )
+      .bind(new Date().toISOString(), JSON.stringify([{ after: { id: 'st-far-d' } }]))
+      .run()
+    expect(ids(await changes(since))).toEqual(['st-far-d', 'st-peter-c'])
+  })
+
+  it('lists a deleted church, and one that no longer matches the filters, as removed', async () => {
+    await run("DELETE FROM church WHERE id = 'st-far-d'")
+    await run("UPDATE church SET has_structured_schedule = 1 WHERE id = 'st-mary-a'")
+    await run("UPDATE church SET country_code = 'BR' WHERE id = 'st-peter-c'")
+    const page = await changes(since, '&scheduled=1')
+    expect(ids(page)).toEqual(['st-mary-a'])
+    expect(page.removed).toEqual(['st-far-d', 'st-peter-c'])
+    expect((await changes(since, '&country=BR')).removed).toEqual(['st-far-d', 'st-mary-a'])
+  })
+
+  it('does not list as removed a church deleted and added again', async () => {
+    await run("DELETE FROM church WHERE id = 'st-far-d'")
+    await run(
+      "INSERT INTO church (id, name, lat, lng, geohash, timezone) VALUES ('st-far-d', 'Holy Faraway', 41, -74, 'dr', 'America/New_York')",
+    )
+    expect(await changes(since)).toMatchObject({ churches: [{ id: 'st-far-d' }], removed: [] })
+  })
+
+  it('pages through the changes by id', async () => {
+    await run('UPDATE church SET note = 1')
+    const first = await changes(since, '&limit=3')
+    expect(ids(first)).toEqual(['st-far-d', 'st-joseph-b', 'st-mary-a'])
+    const second = await changes(since, `&limit=3&after=${first.next}`)
+    expect(ids(second)).toEqual(['st-peter-c'])
+    expect(second.next).toBeUndefined()
+  })
+})

@@ -86,6 +86,12 @@ export const churchIndexQuerySchema = z.object({
     .describe(
       'Each church whole, as /churches/{id} gives it: schedule, texts, links, parish and chapels',
     ),
+  changedSince: z.iso
+    .datetime({ offset: true })
+    .optional()
+    .describe(
+      'Only churches that changed at or after this instant (ISO 8601), to bring a copy of the directory up to date: pass the `asOf` of the walk that made it. The first page also lists in `removed` the churches deleted since, and a changed church that no longer matches the other filters is listed there too',
+    ),
 })
 
 // The changes the moderators applied, newest first, a page at a time. Ids begin with the moment

@@ -12,9 +12,11 @@ import {
 } from '../../lib/geo'
 import {
   type CellCount,
+  type ChurchIndexRow,
   type ChurchKin,
   cellCounts,
   churchById,
+  churchChangedPage,
   churchesByIds,
   churchesInCells,
   churchesInGeohashRanges,
@@ -89,7 +91,53 @@ export async function churchDetail(db: Db, id: string): Promise<ChurchDetail | u
 
 /** A page of the directory with each church whole, as `churchDetail` gives one. */
 export async function churchIndexDetails(db: Db, page: IndexPage): Promise<ChurchDetail[]> {
-  const churches = await churchIndexFullPage(db, page)
+  return whole(db, await churchIndexFullPage(db, page))
+}
+
+/**
+ * A page of the churches changed since `since`, to bring a copy of the directory up to date: those
+ * that match the page's filters, whole when `full`, and in `removed` the ids of those deleted or no
+ * longer matching. `next` pages on.
+ */
+export async function churchIndexChanges(
+  db: Db,
+  page: IndexPage & { since: string; full: boolean },
+): Promise<{ churches: (ChurchIndexRow | ChurchDetail)[]; removed: string[]; next?: string }> {
+  const changed = await churchChangedPage(db, page)
+  const matches = (c: Church | null): c is Church =>
+    !!c &&
+    (!page.scheduled || !!c.hasStructuredSchedule) &&
+    (!page.countries?.length || page.countries.includes(c.countryCode ?? ''))
+  const kept = changed.flatMap((row) => (matches(row.church) ? [row.church] : []))
+  return {
+    churches: page.full ? await whole(db, kept) : kept.map(indexEntry),
+    removed: changed.filter((row) => !matches(row.church)).map((row) => row.id),
+    next: changed.length === page.limit ? changed[changed.length - 1].id : undefined,
+  }
+}
+
+// A church as the index lists it without `full`.
+const indexEntry = ({
+  id,
+  name,
+  longName,
+  city,
+  region,
+  countryCode,
+  hasStructuredSchedule,
+  updatedAt,
+}: Church): ChurchIndexRow => ({
+  id,
+  name,
+  longName,
+  city,
+  region,
+  countryCode,
+  hasStructuredSchedule,
+  updatedAt,
+})
+
+async function whole(db: Db, churches: Church[]): Promise<ChurchDetail[]> {
   const ids = churches.map((c) => c.id)
   const [kin, freshness] = await Promise.all([kinOfMany(db, churches), freshnessOf(db, ids)])
   return churches.map((c) => ({

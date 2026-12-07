@@ -1,8 +1,13 @@
 // The Mass-times directory as the website builds it: every church with service times, whole.
-//   node scripts/church-index.mjs <out.json>   (EMBER_SITE_CHURCHES names the countries, or `all`)
-// The deploy runs it in the background while the corpus builds and points EMBER_SITE_CHURCHES_FILE
-// at the result; a build without that file walks the index itself (src/lib/massTimes/data.ts).
-import { writeFileSync } from 'node:fs'
+//   node scripts/church-index.mjs <out.json> [snapshot.json.gz]
+// EMBER_SITE_CHURCHES names the countries, or `all`. With a snapshot of an earlier walk, only the
+// churches changed since it are asked for (`changedSince`) and patched in, and the snapshot is
+// brought up to date beside it as <snapshot>.new when anything changed; without one, or one taken
+// for other countries, the whole directory is walked. The deploy keeps the snapshot in R2, runs this
+// in the background while the corpus builds, and points EMBER_SITE_CHURCHES_FILE at <out.json>; a
+// build without that file walks the index itself (src/lib/massTimes/data.ts).
+import { existsSync, readFileSync, writeFileSync } from 'node:fs'
+import { gunzipSync, gzipSync } from 'node:zlib'
 
 export const defaultApi = 'https://ember-mass-times.dpgu.workers.dev'
 
@@ -54,22 +59,37 @@ async function page(api, query) {
 
 /** Every church with times in `countries` (all when undefined, none when empty), whole (`full=1`). */
 export async function walkChurches(api, countries) {
-  if (countries?.length === 0) return []
+  return (await walkDirectory(api, countries)).churches
+}
+
+// The query every walk sends: churches with times, whole, in the countries asked for.
+function directoryQuery(countries) {
+  const query = new URLSearchParams({ scheduled: '1', full: '1', limit: '500' })
+  if (countries) query.set('country', countries.join(','))
+  return query
+}
+
+// The whole directory, and `asOf`: the earliest moment one of its pages was read, from which a
+// later walk with `changedSince` finds every change the walk may have missed. Undefined from an
+// API that predates `asOf`, which leaves no snapshot to update from.
+async function walkDirectory(api, countries) {
+  if (countries?.length === 0) return { churches: [], asOf: undefined }
+  let asOf
   // The ids after `from` up to and including `to`.
   const walk = async (from, to) => {
     const out = []
     let after = from
     for (;;) {
-      const query = new URLSearchParams({ scheduled: '1', full: '1', limit: '500' })
-      if (countries) query.set('country', countries.join(','))
+      const query = directoryQuery(countries)
       if (after) query.set('after', after)
-      const { churches, next } = await page(api, query)
-      for (const church of churches) {
+      const answer = await page(api, query)
+      if (answer.asOf && !(asOf <= answer.asOf)) asOf = answer.asOf
+      for (const church of answer.churches) {
         if (to !== undefined && church.id > to) return out
         out.push(church)
       }
-      if (!next) return out
-      after = next
+      if (!answer.next) return out
+      after = answer.next
     }
   }
   const ranges = [undefined, ...splits].map((from, i) => ({ from, to: splits[i], churches: [] }))
@@ -81,7 +101,36 @@ export async function walkChurches(api, countries) {
       }
     }),
   )
-  return ranges.flatMap((range) => range.churches)
+  return { churches: ranges.flatMap((range) => range.churches), asOf }
+}
+
+// A change is stamped by the database's clock and `asOf` read from the Worker's: asking from a few
+// minutes earlier than `asOf` covers any drift between them, at the cost of a church or two again.
+const overlapMs = 5 * 60_000
+
+// The snapshot brought up to date: the churches changed since it, patched in. `changed` counts the
+// churches added, replaced or dropped.
+async function updateDirectory(api, countries, snapshot) {
+  const since = new Date(Date.parse(snapshot.asOf) - overlapMs).toISOString()
+  const byId = new Map(snapshot.churches.map((church) => [church.id, church]))
+  let asOf
+  let changed = 0
+  let after
+  do {
+    const query = directoryQuery(countries)
+    query.set('changedSince', since)
+    if (after) query.set('after', after)
+    const answer = await page(api, query)
+    asOf ??= answer.asOf
+    for (const id of answer.removed) if (byId.delete(id)) changed++
+    for (const church of answer.churches) {
+      if (JSON.stringify(byId.get(church.id)) !== JSON.stringify(church)) changed++
+      byId.set(church.id, church)
+    }
+    after = answer.next
+  } while (after)
+  const churches = [...byId.values()].sort((a, b) => (a.id < b.id ? -1 : 1))
+  return { churches, asOf, changed }
 }
 
 /** The countries EMBER_SITE_CHURCHES names, undefined for all; [] when it is unset. */
@@ -93,11 +142,29 @@ export function wantedCountries(setting = process.env.EMBER_SITE_CHURCHES ?? '')
 }
 
 if (process.argv[1]?.endsWith('church-index.mjs')) {
-  const [out] = process.argv.slice(2)
-  if (!out) throw new Error('usage: church-index.mjs <out.json>')
+  const [out, snapshotFile] = process.argv.slice(2)
+  if (!out) throw new Error('usage: church-index.mjs <out.json> [snapshot.json.gz]')
   const started = Date.now()
   const api = (process.env.PUBLIC_MASS_TIMES_URL ?? defaultApi).replace(/\/$/, '')
-  const churches = await walkChurches(api, wantedCountries())
-  writeFileSync(out, JSON.stringify(churches))
-  console.log(`[churches] ${churches.length} in ${Math.round((Date.now() - started) / 1000)}s`)
+  const setting = (process.env.EMBER_SITE_CHURCHES ?? '').trim()
+  const countries = wantedCountries(setting)
+  const snapshot =
+    snapshotFile && existsSync(snapshotFile)
+      ? JSON.parse(gunzipSync(readFileSync(snapshotFile)).toString())
+      : undefined
+  const fresh = snapshot?.setting === setting && snapshot.asOf
+  const result = fresh
+    ? await updateDirectory(api, countries, snapshot)
+    : { ...(await walkDirectory(api, countries)), changed: undefined }
+  writeFileSync(out, JSON.stringify(result.churches))
+  if (snapshotFile && result.asOf && result.changed !== 0) {
+    const next = { setting, asOf: result.asOf, churches: result.churches }
+    writeFileSync(`${snapshotFile}.new`, gzipSync(JSON.stringify(next)))
+  }
+  const seconds = Math.round((Date.now() - started) / 1000)
+  console.log(
+    fresh
+      ? `[churches] ${result.churches.length}, ${result.changed} changed since ${snapshot.asOf}, in ${seconds}s`
+      : `[churches] ${result.churches.length}, the whole directory, in ${seconds}s`,
+  )
 }

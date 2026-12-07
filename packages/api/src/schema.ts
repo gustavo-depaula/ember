@@ -99,6 +99,17 @@ export const church = sqliteTable(
   (t) => [index('church_geohash_idx').on(t.geohash), index('church_parish_idx').on(t.parishId)],
 )
 
+// When each church last changed as the directory serves it, kept by triggers (migration 0009), for
+// `changedSince` on the index. A stamp whose church is gone records its deletion.
+export const churchChange = sqliteTable(
+  'church_change',
+  {
+    id: text('id').primaryKey(),
+    changedAt: text('changed_at').notNull(),
+  },
+  (t) => [index('church_change_at_idx').on(t.changedAt)],
+)
+
 // How many churches each geohash cell of length 1-5 holds, kept by triggers on `church` (see the
 // hand-written half of its migration), so a zoomed-out map reads a few dozen rows here instead of
 // counting churches. `kind` is a service kind, or '' for every church; the sums give the cell's
