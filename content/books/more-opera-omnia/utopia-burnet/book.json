@@ -15,13 +15,19 @@
   },
   "composed": 1516,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "more/utopia",
   "editions": {
     "en-US": {
       "editor": "Thomas More, tr. Gilbert Burnet (London: Richard Chiswell, 1684; EEBO-TCP A51327)",
       "year": 1684
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,37 +44,43 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Chapter 1"
+        "en-US": "Chapter 1",
+        "pt-BR": "Capítulo 1"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "THE PREFACE"
+        "en-US": "THE PREFACE",
+        "pt-BR": "O PREFÁCIO"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "THE Author's Epistle TO PETER GILES"
+        "en-US": "THE Author's Epistle TO PETER GILES",
+        "pt-BR": "Epístola do autor a Pedro Gil"
       }
     },
     {
       "id": "part-4",
       "title": {
-        "en-US": "The Discourses of RAPHAEL HYTHLODAY, Of the best State of a Common-Wealth"
+        "en-US": "The Discourses of RAPHAEL HYTHLODAY, Of the best State of a Common-Wealth",
+        "pt-BR": "Os discursos de RAFAEL HITLODEU sobre o melhor estado de uma república"
       },
       "children": [
         {
           "id": "chapter-04",
           "title": {
-            "en-US": "Chapter 4"
+            "en-US": "Chapter 4",
+            "pt-BR": "Capítulo 4"
           }
         },
         {
           "id": "chapter-05",
           "title": {
-            "en-US": "The Second Book"
+            "en-US": "The Second Book",
+            "pt-BR": "O Segundo Livro"
           }
         }
       ]
