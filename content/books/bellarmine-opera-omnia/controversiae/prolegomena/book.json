@@ -18,13 +18,19 @@
   },
   "composed": "1586",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/controversiae-prolegomena",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,7 +48,8 @@
       "id": "c01",
       "title": {
         "la": "Textus",
-        "en-US": "Textus"
+        "en-US": "Textus",
+        "pt-BR": "Texto"
       }
     }
   ]
