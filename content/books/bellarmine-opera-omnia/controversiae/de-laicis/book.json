@@ -14,17 +14,23 @@
   "description": {
     "la": "Ex Disputationibus de controversiis christianae fidei adversus huius temporis haereticos (1586-93): De laicis sive saecularibus. Textus ex editione Vivès (1870-74), ex scanno OCR.",
     "en-US": "From the Disputations on the Controversies of the Christian Faith (1586-93): the laity and secular power, the civil magistrate. Latin only: the Vivès edition (1870-74) from an OCR scan.",
-    "pt-BR": "Das Disputas sobre as controvérsias da fé cristã (1586-93): Sobre os leigos."
+    "pt-BR": "Das Disputas sobre as controvérsias da fé cristã (1586-93): os leigos e o poder secular, a autoridade civil. Texto latino da edição Vivès (1870-74), a partir de uma digitalização com OCR."
   },
   "composed": "1586",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/controversiae-de-laicis",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,147 +48,168 @@
       "id": "c01",
       "title": {
         "la": "Caput I. Ordo totius Disputationis",
-        "en-US": "Caput I. Ordo totius Disputationis"
+        "en-US": "Caput I. Ordo totius Disputationis",
+        "pt-BR": "Capítulo I. Ordem de toda a disputa"
       }
     },
     {
       "id": "c02",
       "title": {
         "la": "Caput II. Proponitur prima quaestio: An politica potestas sit bona, et Christianis licita",
-        "en-US": "Caput II. Proponitur prima quaestio: An politica potestas sit bona, et Christianis licita"
+        "en-US": "Caput II. Proponitur prima quaestio: An politica potestas sit bona, et Christianis licita",
+        "pt-BR": "Capítulo II. Propõe-se a primeira questão: se o poder político é bom e lícito aos cristãos"
       }
     },
     {
       "id": "c03",
       "title": {
         "la": "Caput III. Ex Scripturis asseritur politicus Magistratus",
-        "en-US": "Caput III. Ex Scripturis asseritur politicus Magistratus"
+        "en-US": "Caput III. Ex Scripturis asseritur politicus Magistratus",
+        "pt-BR": "Capítulo III. A autoridade política é defendida pelas Escrituras"
       }
     },
     {
       "id": "c05",
       "title": {
         "la": "Caput V. Idem asseritur ex fine principatus",
-        "en-US": "Caput V. Idem asseritur ex fine principatus"
+        "en-US": "Caput V. Idem asseritur ex fine principatus",
+        "pt-BR": "Capítulo V. O mesmo é defendido a partir do fim do governo"
       }
     },
     {
       "id": "c06",
       "title": {
         "la": "Caput VI. Idem asseritur ratione ducta ab efficiente",
-        "en-US": "Caput VI. Idem asseritur ratione ducta ab efficiente"
+        "en-US": "Caput VI. Idem asseritur ratione ducta ab efficiente",
+        "pt-BR": "Capítulo VI. O mesmo é defendido por uma razão tomada da causa eficiente"
       }
     },
     {
       "id": "c07",
       "title": {
         "la": "Caput VII. Idem asseritur ex antiquitate",
-        "en-US": "Caput VII. Idem asseritur ex antiquitate"
+        "en-US": "Caput VII. Idem asseritur ex antiquitate",
+        "pt-BR": "Capítulo VII. O mesmo é defendido pela antiguidade"
       }
     },
     {
       "id": "c08",
       "title": {
         "la": "Caput VIII. Principatum sive dominium in impiis esse posse",
-        "en-US": "Caput VIII. Principatum sive dominium in impiis esse posse"
+        "en-US": "Caput VIII. Principatum sive dominium in impiis esse posse",
+        "pt-BR": "Capítulo VIII. O governo ou domínio pode existir nos ímpios"
       }
     },
     {
       "id": "c09",
       "title": {
         "la": "Caput IX. Proponitur queestio de potestate magistratus",
-        "en-US": "Caput IX. Proponitur queestio de potestate magistratus"
+        "en-US": "Caput IX. Proponitur queestio de potestate magistratus",
+        "pt-BR": "Capítulo IX. Propõe-se a questão sobre o poder da autoridade"
       }
     },
     {
       "id": "c10",
       "title": {
         "la": "Caput X. Prima Propositio",
-        "en-US": "Caput X. Prima Propositio"
+        "en-US": "Caput X. Prima Propositio",
+        "pt-BR": "Capítulo X. Primeira proposição"
       }
     },
     {
       "id": "c11",
       "title": {
         "la": "Caput XI",
-        "en-US": "Caput XI"
+        "en-US": "Caput XI",
+        "pt-BR": "Capítulo XI"
       }
     },
     {
       "id": "c12",
       "title": {
         "la": "Caput XII. Tertia propositio",
-        "en-US": "Caput XII. Tertia propositio"
+        "en-US": "Caput XII. Tertia propositio",
+        "pt-BR": "Capítulo XII. Terceira proposição"
       }
     },
     {
       "id": "c13",
       "title": {
         "la": "Caput XIII. Quarta propositio",
-        "en-US": "Caput XIII. Quarta propositio"
+        "en-US": "Caput XIII. Quarta propositio",
+        "pt-BR": "Capítulo XIII. Quarta proposição"
       }
     },
     {
       "id": "c14",
       "title": {
         "la": "Caput XIV. Licere Christianis aliquando bella gerere. lL",
-        "en-US": "Caput XIV. Licere Christianis aliquando bella gerere. lL"
+        "en-US": "Caput XIV. Licere Christianis aliquando bella gerere. lL",
+        "pt-BR": "Capítulo XIV. É lícito aos cristãos, em certas ocasiões, fazer guerras"
       }
     },
     {
       "id": "c15",
       "title": {
         "la": "Caput XV. Quot sint, et quee justi belli conditiones",
-        "en-US": "Caput XV. Quot sint, et quee justi belli conditiones"
+        "en-US": "Caput XV. Quot sint, et quee justi belli conditiones",
+        "pt-BR": "Capítulo XV. Quantas e quais são as condições da guerra justa"
       }
     },
     {
       "id": "c16",
       "title": {
         "la": "Caput XVI. Licere bellum gerere Christianus contra Tureas,",
-        "en-US": "Caput XVI. Licere bellum gerere Christianus contra Tureas,"
+        "en-US": "Caput XVI. Licere bellum gerere Christianus contra Tureas,",
+        "pt-BR": "Capítulo XVI. É lícito aos cristãos fazer guerra contra os turcos"
       }
     },
     {
       "id": "c17",
       "title": {
         "la": "Caput XVII. Ad magistratum non pertinere judicium de Religione",
-        "en-US": "Caput XVII. Ad magistratum non pertinere judicium de Religione"
+        "en-US": "Caput XVII. Ad magistratum non pertinere judicium de Religione",
+        "pt-BR": "Capítulo XVII. Não compete à autoridade o julgamento sobre a religião"
       }
     },
     {
       "id": "c18",
       "title": {
         "la": "Caput XVIII. Ad magistratum pertinere defensionem Religionis",
-        "en-US": "Caput XVIII. Ad magistratum pertinere defensionem Religionis"
+        "en-US": "Caput XVIII. Ad magistratum pertinere defensionem Religionis",
+        "pt-BR": "Capítulo XVIII. Compete à autoridade a defesa da religião"
       }
     },
     {
       "id": "c19",
       "title": {
         "la": "Caput XIX. Non posse conciliari Catholicos cum haereticis",
-        "en-US": "Caput XIX. Non posse conciliari Catholicos cum haereticis"
+        "en-US": "Caput XIX. Non posse conciliari Catholicos cum haereticis",
+        "pt-BR": "Capítulo XIX. Não se podem conciliar os católicos com os hereges"
       }
     },
     {
       "id": "c20",
       "title": {
         "la": "Caput XX. Libros haereticorum, abolendos esse",
-        "en-US": "Caput XX. Libros haereticorum, abolendos esse"
+        "en-US": "Caput XX. Libros haereticorum, abolendos esse",
+        "pt-BR": "Capítulo XX. Os livros dos hereges devem ser suprimidos"
       }
     },
     {
       "id": "c21",
       "title": {
         "la": "Caput XXI. Posse haereticos ab Ecclesia damnatos, temporalibus poenis, et etiam morte mulctari",
-        "en-US": "Caput XXI. Posse haereticos ab Ecclesia damnatos, temporalibus poenis, et etiam morte mulctari"
+        "en-US": "Caput XXI. Posse haereticos ab Ecclesia damnatos, temporalibus poenis, et etiam morte mulctari",
+        "pt-BR": "Capítulo XXI. Os hereges condenados pela Igreja podem ser punidos com penas temporais e até com a morte"
       }
     },
     {
       "id": "c22",
       "title": {
         "la": "Caput XXII. Solvuntur objectiones",
-        "en-US": "Caput XXII. Solvuntur objectiones"
+        "en-US": "Caput XXII. Solvuntur objectiones",
+        "pt-BR": "Capítulo XXII. Resolvem-se as objeções"
       }
     }
   ]
