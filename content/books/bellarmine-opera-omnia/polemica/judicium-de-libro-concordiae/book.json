@@ -18,13 +18,19 @@
   },
   "composed": "1585",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/judicium-de-libro-concordiae",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,56 +48,64 @@
       "id": "p01",
       "title": {
         "la": "Pars 1",
-        "en-US": "Part 1"
+        "en-US": "Part 1",
+        "pt-BR": "Parte 1"
       }
     },
     {
       "id": "p02",
       "title": {
         "la": "Pars 2",
-        "en-US": "Part 2"
+        "en-US": "Part 2",
+        "pt-BR": "Parte 2"
       }
     },
     {
       "id": "p03",
       "title": {
         "la": "Pars 3",
-        "en-US": "Part 3"
+        "en-US": "Part 3",
+        "pt-BR": "Parte 3"
       }
     },
     {
       "id": "p04",
       "title": {
         "la": "Pars 4",
-        "en-US": "Part 4"
+        "en-US": "Part 4",
+        "pt-BR": "Parte 4"
       }
     },
     {
       "id": "p05",
       "title": {
         "la": "Pars 5",
-        "en-US": "Part 5"
+        "en-US": "Part 5",
+        "pt-BR": "Parte 5"
       }
     },
     {
       "id": "p06",
       "title": {
         "la": "Pars 6",
-        "en-US": "Part 6"
+        "en-US": "Part 6",
+        "pt-BR": "Parte 6"
       }
     },
     {
       "id": "p07",
       "title": {
         "la": "Pars 7",
-        "en-US": "Part 7"
+        "en-US": "Part 7",
+        "pt-BR": "Parte 7"
       }
     },
     {
       "id": "p08",
       "title": {
         "la": "Pars 8",
-        "en-US": "Part 8"
+        "en-US": "Part 8",
+        "pt-BR": "Parte 8"
       }
     }
   ]
