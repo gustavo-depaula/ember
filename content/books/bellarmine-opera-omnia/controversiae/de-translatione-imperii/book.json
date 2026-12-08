@@ -18,13 +18,19 @@
   },
   "composed": "1586",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/controversiae-de-translatione-imperii",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,105 +48,120 @@
       "id": "b1",
       "title": {
         "la": "Liber I",
-        "en-US": "Book I"
+        "en-US": "Book I",
+        "pt-BR": "Livro I"
       },
       "children": [
         {
           "id": "b1intro",
           "title": {
             "la": "Praefatio",
-            "en-US": "Praefatio"
+            "en-US": "Praefatio",
+            "pt-BR": "Prefácio"
           }
         },
         {
           "id": "b1c01",
           "title": {
             "la": "Caput I. Complectitur contradictiones Illyrici",
-            "en-US": "Caput I. Complectitur contradictiones Illyrici"
+            "en-US": "Caput I. Complectitur contradictiones Illyrici",
+            "pt-BR": "Capítulo I. Reúne as contradições de Ilírico"
           }
         },
         {
           "id": "b1c02",
           "title": {
             "la": "Caput II",
-            "en-US": "Caput II"
+            "en-US": "Caput II",
+            "pt-BR": "Capítulo II"
           }
         },
         {
           "id": "b1c03",
           "title": {
             "la": "Caput III. Refelluntur prolegomena Illyrici",
-            "en-US": "Caput III. Refelluntur prolegomena Illyrici"
+            "en-US": "Caput III. Refelluntur prolegomena Illyrici",
+            "pt-BR": "Capítulo III. Refutam-se os prolegômenos de Ilírico"
           }
         },
         {
           "id": "b1c04",
           "title": {
             "la": "Caput IV. Imperium Romanum translatum a Grzcis ad",
-            "en-US": "Caput IV. Imperium Romanum translatum a Grzcis ad"
+            "en-US": "Caput IV. Imperium Romanum translatum a Grzcis ad",
+            "pt-BR": "Capítulo IV. O império romano transferido dos gregos para"
           }
         },
         {
           "id": "b1c05",
           "title": {
             "la": "Caput V. Proferuntur testimonia confessiones prin- cipum de translatione imperii a Grsecis",
-            "en-US": "Caput V. Proferuntur testimonia confessiones prin- cipum de translatione imperii a Grsecis"
+            "en-US": "Caput V. Proferuntur testimonia confessiones prin- cipum de translatione imperii a Grsecis",
+            "pt-BR": "Capítulo V. Apresentam-se testemunhos e confissões dos príncipes sobre a transferência do império dos gregos"
           }
         },
         {
           "id": "b1c06",
           "title": {
             "la": "Caput VI",
-            "en-US": "Caput VI"
+            "en-US": "Caput VI",
+            "pt-BR": "Capítulo VI"
           }
         },
         {
           "id": "b1c07",
           "title": {
             "la": "Caput VII",
-            "en-US": "Caput VII"
+            "en-US": "Caput VII",
+            "pt-BR": "Capítulo VII"
           }
         },
         {
           "id": "b1c08",
           "title": {
             "la": "Caput VIII. Non accepisse Carolum Magnum a Deo immediate imperii dignitatem",
-            "en-US": "Caput VIII. Non accepisse Carolum Magnum a Deo immediate imperii dignitatem"
+            "en-US": "Caput VIII. Non accepisse Carolum Magnum a Deo immediate imperii dignitatem",
+            "pt-BR": "Capítulo VIII. Carlos Magno não recebeu imediatamente de Deus a dignidade imperial"
           }
         },
         {
           "id": "b1c09",
           "title": {
             "la": "Caput IX. Imperium Humanum non venisse ad Carolum jure hsereditario",
-            "en-US": "Caput IX. Imperium Humanum non venisse ad Carolum jure hsereditario"
+            "en-US": "Caput IX. Imperium Humanum non venisse ad Carolum jure hsereditario",
+            "pt-BR": "Capítulo IX. O império romano não chegou a Carlos por direito hereditário"
           }
         },
         {
           "id": "b1c10",
           "title": {
             "la": "Caput X. Non accepisse Carolum Magnum imperii dignitatem auctore senatu, populovc Romano",
-            "en-US": "Caput X. Non accepisse Carolum Magnum imperii dignitatem auctore senatu, populovc Romano"
+            "en-US": "Caput X. Non accepisse Carolum Magnum imperii dignitatem auctore senatu, populovc Romano",
+            "pt-BR": "Capítulo X. Carlos Magno não recebeu a dignidade imperial por iniciativa do Senado ou do povo romano"
           }
         },
         {
           "id": "b1c11",
           "title": {
             "la": "Caput XI. Mon devenisse ad Germanos imperium donatione Graecorum,",
-            "en-US": "Caput XI. Mon devenisse ad Germanos imperium donatione Graecorum,"
+            "en-US": "Caput XI. Mon devenisse ad Germanos imperium donatione Graecorum,",
+            "pt-BR": "Capítulo XI. O império não chegou aos germanos por doação dos gregos"
           }
         },
         {
           "id": "b1c12",
           "title": {
             "la": "Caput XII. Romanum Pontificem jure suo imperium a Grxcis in Germanos transtulisse",
-            "en-US": "Caput XII. Romanum Pontificem jure suo imperium a Grxcis in Germanos transtulisse"
+            "en-US": "Caput XII. Romanum Pontificem jure suo imperium a Grxcis in Germanos transtulisse",
+            "pt-BR": "Capítulo XII. O Romano Pontífice transferiu por direito próprio o império dos gregos para os germanos"
           }
         },
         {
           "id": "b1c13",
           "title": {
             "la": "Caput XIII. Solvuntur, raut soluta demonstrantur argumenta Illyrici",
-            "en-US": "Caput XIII. Solvuntur, raut soluta demonstrantur argumenta Illyrici"
+            "en-US": "Caput XIII. Solvuntur, raut soluta demonstrantur argumenta Illyrici",
+            "pt-BR": "Capítulo XIII. Resolvem-se os argumentos de Ilírico ou demonstra-se que já foram resolvidos"
           }
         }
       ]
@@ -149,35 +170,40 @@
       "id": "b2",
       "title": {
         "la": "Liber II",
-        "en-US": "Book II"
+        "en-US": "Book II",
+        "pt-BR": "Livro II"
       },
       "children": [
         {
           "id": "b2c01",
           "title": {
             "la": "Caput I. Successionem explicat Caroli Magni",
-            "en-US": "Caput I. Successionem explicat Caroli Magni"
+            "en-US": "Caput I. Successionem explicat Caroli Magni",
+            "pt-BR": "Capítulo I. Explica a sucessão de Carlos Magno"
           }
         },
         {
           "id": "b2c02",
           "title": {
             "la": "Caput II. Othonem I non autem Henricum, aut Chun- radum imperatorem primum ex gente Sa-",
-            "en-US": "Caput II. Othonem I non autem Henricum, aut Chun- radum imperatorem primum ex gente Sa-"
+            "en-US": "Caput II. Othonem I non autem Henricum, aut Chun- radum imperatorem primum ex gente Sa-",
+            "pt-BR": "Capítulo II. Otão I, e não Henrique ou Conrado, o primeiro imperador da nação sa-"
           }
         },
         {
           "id": "b2c03",
           "title": {
             "la": "Caput III. Eumdem Othonem a Summo Pontifice Joanne XII ad imperium provectum ostendit",
-            "en-US": "Caput III. Eumdem Othonem a Summo Pontifice Joanne XII ad imperium provectum ostendit"
+            "en-US": "Caput III. Eumdem Othonem a Summo Pontifice Joanne XII ad imperium provectum ostendit",
+            "pt-BR": "Capítulo III. Mostra que o mesmo Otão foi elevado ao império pelo Sumo Pontífice João XII"
           }
         },
         {
           "id": "b2c04",
           "title": {
             "la": "Caput IV",
-            "en-US": "Caput IV"
+            "en-US": "Caput IV",
+            "pt-BR": "Capítulo IV"
           }
         }
       ]
@@ -186,35 +212,40 @@
       "id": "b3",
       "title": {
         "la": "Liber III",
-        "en-US": "Book III"
+        "en-US": "Book III",
+        "pt-BR": "Livro III"
       },
       "children": [
         {
           "id": "b3c01",
           "title": {
             "la": "Caput I. Electores ante Gregorii X Pontificis, et Fri- (lerici II imperatoris tempora designatos",
-            "en-US": "Caput I. Electores ante Gregorii X Pontificis, et Fri- (lerici II imperatoris tempora designatos"
+            "en-US": "Caput I. Electores ante Gregorii X Pontificis, et Fri- (lerici II imperatoris tempora designatos",
+            "pt-BR": "Capítulo I. Os eleitores foram designados antes dos tempos do pontífice Gregório X e do imperador Frederico II"
           }
         },
         {
           "id": "b3c02",
           "title": {
             "la": "Caput II. Objectiones Onuphrii refellit",
-            "en-US": "Caput II. Objectiones Onuphrii refellit"
+            "en-US": "Caput II. Objectiones Onuphrii refellit",
+            "pt-BR": "Capítulo II. Refuta as objeções de Onofre"
           }
         },
         {
           "id": "b3c03",
           "title": {
             "la": "Caput III. Electores imperii non ab Oihone III imperatore, sed a Gregorio V Pontifice Maximo institutos ostendit",
-            "en-US": "Caput III. Electores imperii non ab Oihone III imperatore, sed a Gregorio V Pontifice Maximo institutos ostendit"
+            "en-US": "Caput III. Electores imperii non ab Oihone III imperatore, sed a Gregorio V Pontifice Maximo institutos ostendit",
+            "pt-BR": "Capítulo III. Mostra que os eleitores do império foram instituídos pelo Sumo Pontífice Gregório V, e não pelo imperador Otão III"
           }
         },
         {
           "id": "b3c04",
           "title": {
             "la": "Caput IV",
-            "en-US": "Caput IV"
+            "en-US": "Caput IV",
+            "pt-BR": "Capítulo IV"
           }
         }
       ]
