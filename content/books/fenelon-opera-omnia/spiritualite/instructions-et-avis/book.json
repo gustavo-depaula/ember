@@ -18,20 +18,26 @@
   },
   "composed": "1690–1715",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/instructions-et-avis",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvrescomplte06fnuoft",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 6, p. 183ff; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 6, p. 183ff; archive.org OCR (ABBYY). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary; period spelling kept. Residual OCR errors remain (see PROBLEMS.md). The piece titles are mostly lost in the OCR, so the text is cut into parts of about 6,500 words; legible titles are kept as ## subheads.",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -41,67 +47,78 @@
     {
       "id": "avis-01",
       "title": {
-        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 1"
+        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 1",
+        "pt-BR": "Instruções e avisos sobre diversos pontos da moral e da perfeição cristã, parte 1"
       }
     },
     {
       "id": "avis-02",
       "title": {
-        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 2"
+        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 2",
+        "pt-BR": "Instruções e avisos sobre diversos pontos da moral e da perfeição cristã, parte 2"
       }
     },
     {
       "id": "avis-03",
       "title": {
-        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 3"
+        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 3",
+        "pt-BR": "Instruções e avisos sobre diversos pontos da moral e da perfeição cristã, parte 3"
       }
     },
     {
       "id": "avis-04",
       "title": {
-        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 4"
+        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 4",
+        "pt-BR": "Instruções e avisos sobre diversos pontos da moral e da perfeição cristã, parte 4"
       }
     },
     {
       "id": "avis-05",
       "title": {
-        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 5"
+        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 5",
+        "pt-BR": "Instruções e avisos sobre diversos pontos da moral e da perfeição cristã, parte 5"
       }
     },
     {
       "id": "avis-06",
       "title": {
-        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 6"
+        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 6",
+        "pt-BR": "Instruções e avisos sobre diversos pontos da moral e da perfeição cristã, parte 6"
       }
     },
     {
       "id": "avis-07",
       "title": {
-        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 7"
+        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 7",
+        "pt-BR": "Instruções e avisos sobre diversos pontos da moral e da perfeição cristã, parte 7"
       }
     },
     {
       "id": "avis-08",
       "title": {
-        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 8"
+        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 8",
+        "pt-BR": "Instruções e avisos sobre diversos pontos da moral e da perfeição cristã, parte 8"
       }
     },
     {
       "id": "avis-09",
       "title": {
-        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 9"
+        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 9",
+        "pt-BR": "Instruções e avisos sobre diversos pontos da moral e da perfeição cristã, parte 9"
       }
     },
     {
       "id": "avis-10",
       "title": {
-        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 10"
+        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 10",
+        "pt-BR": "Instruções e avisos sobre diversos pontos da moral e da perfeição cristã, parte 10"
       }
     },
     {
       "id": "avis-11",
       "title": {
-        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 11"
+        "fr-FR": "Instructions et avis sur divers points de la morale et de la perfection chrétienne, partie 11",
+        "pt-BR": "Instruções e avisos sobre diversos pontos da moral e da perfeição cristã, parte 11"
       }
     }
   ]
