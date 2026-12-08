@@ -24,7 +24,8 @@
     }
   ],
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "toc": [
     {
@@ -48,7 +49,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -56,7 +57,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -66,7 +67,7 @@
       "title": {
         "la": "In nativitate Domini",
         "en-US": "In nativitate Domini",
-        "pt-BR": "In nativitate Domini"
+        "pt-BR": "No Natal do Senhor"
       },
       "children": [
         {
@@ -74,7 +75,7 @@
           "title": {
             "la": "In nativitate Domini",
             "en-US": "In nativitate Domini",
-            "pt-BR": "In nativitate Domini"
+            "pt-BR": "No Natal do Senhor"
           }
         }
       ]
@@ -84,7 +85,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -92,7 +93,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -102,7 +103,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -110,7 +111,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -120,7 +121,7 @@
       "title": {
         "la": "Dominica in passione",
         "en-US": "Dominica in passione",
-        "pt-BR": "Dominica in passione"
+        "pt-BR": "Domingo da Paixão"
       },
       "children": [
         {
@@ -128,7 +129,7 @@
           "title": {
             "la": "Dominica in passione",
             "en-US": "Dominica in passione",
-            "pt-BR": "Dominica in passione"
+            "pt-BR": "Domingo da Paixão"
           }
         }
       ]
@@ -138,7 +139,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -146,7 +147,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -156,7 +157,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -164,7 +165,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -174,7 +175,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -182,7 +183,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -192,7 +193,7 @@
       "title": {
         "la": "In die Pentecostes",
         "en-US": "In die Pentecostes",
-        "pt-BR": "In die Pentecostes"
+        "pt-BR": "No dia de Pentecostes"
       },
       "children": [
         {
@@ -200,7 +201,7 @@
           "title": {
             "la": "In die Pentecostes",
             "en-US": "In die Pentecostes",
-            "pt-BR": "In die Pentecostes"
+            "pt-BR": "No dia de Pentecostes"
           }
         }
       ]
@@ -210,7 +211,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -218,7 +219,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -228,7 +229,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -236,7 +237,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -246,7 +247,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -254,7 +255,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -264,7 +265,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -272,7 +273,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -282,7 +283,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -290,7 +291,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -300,7 +301,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -308,7 +309,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -318,7 +319,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -326,7 +327,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -336,7 +337,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -344,7 +345,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -354,7 +355,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -362,7 +363,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -372,7 +373,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -380,7 +381,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -390,7 +391,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -398,7 +399,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -408,7 +409,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -416,7 +417,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -426,7 +427,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -434,7 +435,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -444,7 +445,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -452,7 +453,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -462,7 +463,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -470,7 +471,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -480,7 +481,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -488,7 +489,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -498,7 +499,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -506,7 +507,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -516,7 +517,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -524,7 +525,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -534,7 +535,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -542,7 +543,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -552,7 +553,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -560,7 +561,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -570,7 +571,7 @@
       "title": {
         "la": "Expositio hymni",
         "en-US": "Expositio hymni",
-        "pt-BR": "Expositio hymni"
+        "pt-BR": "Exposição do hino"
       },
       "children": [
         {
@@ -578,7 +579,7 @@
           "title": {
             "la": "Expositio hymni",
             "en-US": "Expositio hymni",
-            "pt-BR": "Expositio hymni"
+            "pt-BR": "Exposição do hino"
           }
         }
       ]
@@ -586,5 +587,12 @@
   ],
   "arrived": {
     "la": "2026-10-21"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
+    }
   }
 }
