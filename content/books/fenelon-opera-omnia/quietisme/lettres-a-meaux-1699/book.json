@@ -18,20 +18,26 @@
   },
   "composed": "1698–1699",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/lettres-a-meaux-1699",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvrescomplte03fnuoft",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 3, p. 309–404; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 3, p. 309–404; archive.org OCR (ABBYY). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary; period spelling kept. Residual OCR errors remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -41,25 +47,29 @@
     {
       "id": "01-passages-eclaircis",
       "title": {
-        "fr-FR": "Lettres à M. de Meaux en réponse à l’écrit intitulé Les passages éclaircis"
+        "fr-FR": "Lettres à M. de Meaux en réponse à l’écrit intitulé Les passages éclaircis",
+        "pt-BR": "Cartas ao Sr. de Meaux em resposta ao escrito intitulado As passagens esclarecidas"
       },
       "children": [
         {
           "id": "01-passages-eclaircis-01",
           "title": {
-            "fr-FR": "Lettres à M. de Meaux en réponse à l’écrit intitulé Les passages éclaircis, partie 1"
+            "fr-FR": "Lettres à M. de Meaux en réponse à l’écrit intitulé Les passages éclaircis, partie 1",
+            "pt-BR": "Cartas ao Sr. de Meaux em resposta ao escrito intitulado As passagens esclarecidas, parte 1"
           }
         },
         {
           "id": "01-passages-eclaircis-02",
           "title": {
-            "fr-FR": "Lettres à M. de Meaux en réponse à l’écrit intitulé Les passages éclaircis, partie 2"
+            "fr-FR": "Lettres à M. de Meaux en réponse à l’écrit intitulé Les passages éclaircis, partie 2",
+            "pt-BR": "Cartas ao Sr. de Meaux em resposta ao escrito intitulado As passagens esclarecidas, parte 2"
           }
         },
         {
           "id": "01-passages-eclaircis-03",
           "title": {
-            "fr-FR": "Lettres à M. de Meaux en réponse à l’écrit intitulé Les passages éclaircis, partie 3"
+            "fr-FR": "Lettres à M. de Meaux en réponse à l’écrit intitulé Les passages éclaircis, partie 3",
+            "pt-BR": "Cartas ao Sr. de Meaux em resposta ao escrito intitulado As passagens esclarecidas, parte 3"
           }
         }
       ]
@@ -67,25 +77,29 @@
     {
       "id": "02-prejuges-decisifs",
       "title": {
-        "fr-FR": "Préjugés décisifs pour M. l’archevêque de Cambrai contre M. l’évêque de Meaux"
+        "fr-FR": "Préjugés décisifs pour M. l’archevêque de Cambrai contre M. l’évêque de Meaux",
+        "pt-BR": "Preconceitos decisivos a favor do senhor arcebispo de Cambrai contra o senhor bispo de Meaux"
       }
     },
     {
       "id": "03-lettre-sur-la-reponse",
       "title": {
-        "fr-FR": "Lettre sur la Réponse de M. l’évêque de Meaux à l’ouvrage intitulé Préjugés décisifs"
+        "fr-FR": "Lettre sur la Réponse de M. l’évêque de Meaux à l’ouvrage intitulé Préjugés décisifs",
+        "pt-BR": "Carta sobre a Resposta do senhor bispo de Meaux à obra intitulada Preconceitos decisivos"
       },
       "children": [
         {
           "id": "03-lettre-sur-la-reponse-01",
           "title": {
-            "fr-FR": "Lettre sur la Réponse de M. l’évêque de Meaux à l’ouvrage intitulé Préjugés décisifs, partie 1"
+            "fr-FR": "Lettre sur la Réponse de M. l’évêque de Meaux à l’ouvrage intitulé Préjugés décisifs, partie 1",
+            "pt-BR": "Carta sobre a Resposta do senhor bispo de Meaux à obra intitulada Preconceitos decisivos, parte 1"
           }
         },
         {
           "id": "03-lettre-sur-la-reponse-02",
           "title": {
-            "fr-FR": "Lettre sur la Réponse de M. l’évêque de Meaux à l’ouvrage intitulé Préjugés décisifs, partie 2"
+            "fr-FR": "Lettre sur la Réponse de M. l’évêque de Meaux à l’ouvrage intitulé Préjugés décisifs, partie 2",
+            "pt-BR": "Carta sobre a Resposta do senhor bispo de Meaux à obra intitulada Preconceitos decisivos, parte 2"
           }
         }
       ]
@@ -93,19 +107,22 @@
     {
       "id": "04-lettre-sur-la-charite",
       "title": {
-        "fr-FR": "Lettre à M. l’évêque de Meaux sur la charité"
+        "fr-FR": "Lettre à M. l’évêque de Meaux sur la charité",
+        "pt-BR": "Carta ao senhor bispo de Meaux sobre a caridade"
       },
       "children": [
         {
           "id": "04-lettre-sur-la-charite-01",
           "title": {
-            "fr-FR": "Lettre à M. l’évêque de Meaux sur la charité, partie 1"
+            "fr-FR": "Lettre à M. l’évêque de Meaux sur la charité, partie 1",
+            "pt-BR": "Carta ao senhor bispo de Meaux sobre a caridade, parte 1"
           }
         },
         {
           "id": "04-lettre-sur-la-charite-02",
           "title": {
-            "fr-FR": "Lettre à M. l’évêque de Meaux sur la charité, partie 2"
+            "fr-FR": "Lettre à M. l’évêque de Meaux sur la charité, partie 2",
+            "pt-BR": "Carta ao senhor bispo de Meaux sobre a caridade, parte 2"
           }
         }
       ]
@@ -113,31 +130,36 @@
     {
       "id": "05-douze-propositions",
       "title": {
-        "fr-FR": "Lettres à M. l’évêque de Meaux sur les douze propositions qu’il veut faire censurer"
+        "fr-FR": "Lettres à M. l’évêque de Meaux sur les douze propositions qu’il veut faire censurer",
+        "pt-BR": "Cartas ao senhor bispo de Meaux sobre as doze proposições que ele quer fazer censurar"
       },
       "children": [
         {
           "id": "05-douze-propositions-01",
           "title": {
-            "fr-FR": "Lettres à M. l’évêque de Meaux sur les douze propositions qu’il veut faire censurer, partie 1"
+            "fr-FR": "Lettres à M. l’évêque de Meaux sur les douze propositions qu’il veut faire censurer, partie 1",
+            "pt-BR": "Cartas ao senhor bispo de Meaux sobre as doze proposições que ele quer fazer censurar, parte 1"
           }
         },
         {
           "id": "05-douze-propositions-02",
           "title": {
-            "fr-FR": "Lettres à M. l’évêque de Meaux sur les douze propositions qu’il veut faire censurer, partie 2"
+            "fr-FR": "Lettres à M. l’évêque de Meaux sur les douze propositions qu’il veut faire censurer, partie 2",
+            "pt-BR": "Cartas ao senhor bispo de Meaux sobre as doze proposições que ele quer fazer censurar, parte 2"
           }
         },
         {
           "id": "05-douze-propositions-03",
           "title": {
-            "fr-FR": "Lettres à M. l’évêque de Meaux sur les douze propositions qu’il veut faire censurer, partie 3"
+            "fr-FR": "Lettres à M. l’évêque de Meaux sur les douze propositions qu’il veut faire censurer, partie 3",
+            "pt-BR": "Cartas ao senhor bispo de Meaux sobre as doze proposições que ele quer fazer censurar, parte 3"
           }
         },
         {
           "id": "05-douze-propositions-04",
           "title": {
-            "fr-FR": "Lettres à M. l’évêque de Meaux sur les douze propositions qu’il veut faire censurer, partie 4"
+            "fr-FR": "Lettres à M. l’évêque de Meaux sur les douze propositions qu’il veut faire censurer, partie 4",
+            "pt-BR": "Cartas ao senhor bispo de Meaux sobre as doze proposições que ele quer fazer censurar, parte 4"
           }
         }
       ]
