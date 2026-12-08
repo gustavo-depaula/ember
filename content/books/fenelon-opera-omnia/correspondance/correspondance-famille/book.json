@@ -18,20 +18,26 @@
   },
   "composed": "1675–1715",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/correspondance-famille",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvrescomplte07fn",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 7, tome 7, section II; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 7, tome 7, section II; archive.org OCR (ABBYY). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary; period spelling kept. Residual OCR errors remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -41,55 +47,64 @@
     {
       "id": "01-correspondance-famille",
       "title": {
-        "fr-FR": "Correspondance de Fénelon avec sa famille"
+        "fr-FR": "Correspondance de Fénelon avec sa famille",
+        "pt-BR": "Correspondência de Fénelon com sua família"
       },
       "children": [
         {
           "id": "01-correspondance-famille-01",
           "title": {
-            "fr-FR": "Correspondance de Fénelon avec sa famille, partie 1"
+            "fr-FR": "Correspondance de Fénelon avec sa famille, partie 1",
+            "pt-BR": "Correspondência de Fénelon com sua família, parte 1"
           }
         },
         {
           "id": "01-correspondance-famille-02",
           "title": {
-            "fr-FR": "Correspondance de Fénelon avec sa famille, partie 2"
+            "fr-FR": "Correspondance de Fénelon avec sa famille, partie 2",
+            "pt-BR": "Correspondência de Fénelon com sua família, parte 2"
           }
         },
         {
           "id": "01-correspondance-famille-03",
           "title": {
-            "fr-FR": "Correspondance de Fénelon avec sa famille, partie 3"
+            "fr-FR": "Correspondance de Fénelon avec sa famille, partie 3",
+            "pt-BR": "Correspondência de Fénelon com sua família, parte 3"
           }
         },
         {
           "id": "01-correspondance-famille-04",
           "title": {
-            "fr-FR": "Correspondance de Fénelon avec sa famille, partie 4"
+            "fr-FR": "Correspondance de Fénelon avec sa famille, partie 4",
+            "pt-BR": "Correspondência de Fénelon com sua família, parte 4"
           }
         },
         {
           "id": "01-correspondance-famille-05",
           "title": {
-            "fr-FR": "Correspondance de Fénelon avec sa famille, partie 5"
+            "fr-FR": "Correspondance de Fénelon avec sa famille, partie 5",
+            "pt-BR": "Correspondência de Fénelon com sua família, parte 5"
           }
         },
         {
           "id": "01-correspondance-famille-06",
           "title": {
-            "fr-FR": "Correspondance de Fénelon avec sa famille, partie 6"
+            "fr-FR": "Correspondance de Fénelon avec sa famille, partie 6",
+            "pt-BR": "Correspondência de Fénelon com sua família, parte 6"
           }
         },
         {
           "id": "01-correspondance-famille-07",
           "title": {
-            "fr-FR": "Correspondance de Fénelon avec sa famille, partie 7"
+            "fr-FR": "Correspondance de Fénelon avec sa famille, partie 7",
+            "pt-BR": "Correspondência de Fénelon com sua família, parte 7"
           }
         },
         {
           "id": "01-correspondance-famille-08",
           "title": {
-            "fr-FR": "Correspondance de Fénelon avec sa famille, partie 8"
+            "fr-FR": "Correspondance de Fénelon avec sa famille, partie 8",
+            "pt-BR": "Correspondência de Fénelon com sua família, parte 8"
           }
         }
       ]
