@@ -14,17 +14,23 @@
   "description": {
     "la": "Regula novitiorum, in sexdecim capitulis, ad formandos in Ordine novitios. Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis.",
     "en-US": "The Rule for Novices, in sixteen chapters, a guide for the formation of novices in the Order. The Latin is the Quaracchi edition (Opera omnia VIII, 1898) from an OCR scan, without the editors’ critical notes.",
-    "pt-BR": "Regra dos noviços."
+    "pt-BR": "A Regra dos noviços, em dezesseis capítulos, é um guia para a formação dos noviços na Ordem. O texto latino provém da edição de Quaracchi (Opera omnia VIII, 1898), por meio de uma digitalização com OCR, sem as notas críticas dos editores."
   },
   "composed": "c. 1260",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/regula-novitiorum",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1898
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,103 +47,120 @@
     {
       "id": "prologus",
       "title": {
-        "la": "Prologus"
+        "la": "Prologus",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "c01",
       "title": {
-        "la": "Capitulum I"
+        "la": "Capitulum I",
+        "pt-BR": "Capítulo I"
       }
     },
     {
       "id": "c02",
       "title": {
-        "la": "Capitulum II"
+        "la": "Capitulum II",
+        "pt-BR": "Capítulo II"
       }
     },
     {
       "id": "c03",
       "title": {
-        "la": "Capitulum III"
+        "la": "Capitulum III",
+        "pt-BR": "Capítulo III"
       }
     },
     {
       "id": "c04",
       "title": {
-        "la": "Capitulum IV"
+        "la": "Capitulum IV",
+        "pt-BR": "Capítulo IV"
       }
     },
     {
       "id": "c05",
       "title": {
-        "la": "Capitulum V"
+        "la": "Capitulum V",
+        "pt-BR": "Capítulo V"
       }
     },
     {
       "id": "c06",
       "title": {
-        "la": "Capitulum VI"
+        "la": "Capitulum VI",
+        "pt-BR": "Capítulo VI"
       }
     },
     {
       "id": "c07",
       "title": {
-        "la": "Capitulum VII"
+        "la": "Capitulum VII",
+        "pt-BR": "Capítulo VII"
       }
     },
     {
       "id": "c08",
       "title": {
-        "la": "Capitulum VIII"
+        "la": "Capitulum VIII",
+        "pt-BR": "Capítulo VIII"
       }
     },
     {
       "id": "c09",
       "title": {
-        "la": "Capitulum IX"
+        "la": "Capitulum IX",
+        "pt-BR": "Capítulo IX"
       }
     },
     {
       "id": "c10",
       "title": {
-        "la": "Capitulum X"
+        "la": "Capitulum X",
+        "pt-BR": "Capítulo X"
       }
     },
     {
       "id": "c11",
       "title": {
-        "la": "Capitulum XI"
+        "la": "Capitulum XI",
+        "pt-BR": "Capítulo XI"
       }
     },
     {
       "id": "c12",
       "title": {
-        "la": "Capitulum XII"
+        "la": "Capitulum XII",
+        "pt-BR": "Capítulo XII"
       }
     },
     {
       "id": "c13",
       "title": {
-        "la": "Capitulum XIII"
+        "la": "Capitulum XIII",
+        "pt-BR": "Capítulo XIII"
       }
     },
     {
       "id": "c14",
       "title": {
-        "la": "Capitulum XIV"
+        "la": "Capitulum XIV",
+        "pt-BR": "Capítulo XIV"
       }
     },
     {
       "id": "c15",
       "title": {
-        "la": "Capitulum XV"
+        "la": "Capitulum XV",
+        "pt-BR": "Capítulo XV"
       }
     },
     {
       "id": "c16",
       "title": {
-        "la": "Capitulum XVI"
+        "la": "Capitulum XVI",
+        "pt-BR": "Capítulo XVI"
       }
     }
   ]
