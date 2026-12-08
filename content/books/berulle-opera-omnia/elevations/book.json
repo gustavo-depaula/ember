@@ -18,20 +18,26 @@
   },
   "composed": 1620,
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "berulle/elevations",
   "editions": {
     "fr-FR": {
       "editor": "Jacques-Paul Migne",
       "year": 1856
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvrescompl00br",
-      "edition": "Œuvres complètes du cardinal de Bérulle, éd. Migne, Paris, 1856 (reprint of Bourgoing’s 1644 collected edition); archive.org OCR (ABBYY) of the Toronto copy.",
+      "edition": "Œuvres complètes du cardinal de Bérulle, éd. Migne, Paris, 1856 (reprint of Bourgoing’s 1644 collected edition); archive.org OCR (ABBYY) of the Toronto copy. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary. Residual OCR errors, merged columns and some chapter openings the scan lost remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Bérulle died in 1629; the 1856 edition is public domain."
@@ -41,25 +47,29 @@
     {
       "id": "elevation-a-jesus",
       "title": {
-        "fr-FR": "Élévation à Jésus sur ses principaux états et mystères"
+        "fr-FR": "Élévation à Jésus sur ses principaux états et mystères",
+        "pt-BR": "Elevação a Jesus sobre seus principais estados e mistérios"
       }
     },
     {
       "id": "elevation-trinite",
       "title": {
-        "fr-FR": "Élévation à la très sainte Trinité sur le mystère de l’Incarnation"
+        "fr-FR": "Élévation à la très sainte Trinité sur le mystère de l’Incarnation",
+        "pt-BR": "Elevação à Santíssima Trindade sobre o mistério da Encarnação"
       }
     },
     {
       "id": "elevation-part-de-marie",
       "title": {
-        "fr-FR": "Élévation à Dieu et à la Vierge sur la part de Marie dans le mystère de l’Incarnation"
+        "fr-FR": "Élévation à Dieu et à la Vierge sur la part de Marie dans le mystère de l’Incarnation",
+        "pt-BR": "Elevação a Deus e à Virgem sobre a parte de Maria no mistério da Encarnação"
       }
     },
     {
       "id": "oraison-a-marie",
       "title": {
-        "fr-FR": "Oraison à la très sainte Vierge Marie, Mère de Dieu"
+        "fr-FR": "Oraison à la très sainte Vierge Marie, Mère de Dieu",
+        "pt-BR": "Oração à Santíssima Virgem Maria, Mãe de Deus"
       }
     }
   ]
