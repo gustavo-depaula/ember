@@ -18,13 +18,19 @@
   },
   "composed": "1586",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/controversiae-de-ordine",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,84 +48,96 @@
       "id": "c01",
       "title": {
         "la": "Caput I. Ordinationem vere ac proprie Sacramentum esse none legis, qui negaverint c.v hxreticis",
-        "en-US": "Caput I. Ordinationem vere ac proprie Sacramentum esse none legis, qui negaverint c.v hxreticis"
+        "en-US": "Caput I. Ordinationem vere ac proprie Sacramentum esse none legis, qui negaverint c.v hxreticis",
+        "pt-BR": "Capítulo I. Quais hereges negaram que a ordenação seja verdadeira e propriamente um sacramento da nova lei"
       }
     },
     {
       "id": "c02",
       "title": {
         "la": "Caput II. Ordinationem Sacramentum esse demonstratur ex divinis litteris",
-        "en-US": "Caput II. Ordinationem Sacramentum esse demonstratur ex divinis litteris"
+        "en-US": "Caput II. Ordinationem Sacramentum esse demonstratur ex divinis litteris",
+        "pt-BR": "Capítulo II. Demonstra-se pelas divinas Escrituras que a ordenação é um sacramento"
       }
     },
     {
       "id": "c03",
       "title": {
         "la": "Caput III. Ordinationem Sacramentum esse, probatur ex traditione",
-        "en-US": "Caput III. Ordinationem Sacramentum esse, probatur ex traditione"
+        "en-US": "Caput III. Ordinationem Sacramentum esse, probatur ex traditione",
+        "pt-BR": "Capítulo III. Prova-se pela tradição que a ordenação é um sacramento"
       }
     },
     {
       "id": "c04",
       "title": {
         "la": "Caput IV. Idem ostenditur ratione",
-        "en-US": "Caput IV. Idem ostenditur ratione"
+        "en-US": "Caput IV. Idem ostenditur ratione",
+        "pt-BR": "Capítulo IV. Demonstra-se o mesmo pela razão"
       }
     },
     {
       "id": "c05",
       "title": {
         "la": "Caput V. Episcopalem Ordinationem Sacramentum esse",
-        "en-US": "Caput V. Episcopalem Ordinationem Sacramentum esse"
+        "en-US": "Caput V. Episcopalem Ordinationem Sacramentum esse",
+        "pt-BR": "Capítulo V. A ordenação episcopal é um sacramento"
       }
     },
     {
       "id": "c06",
       "title": {
         "la": "Caput VI. Diaconatum esso verum Sacramentum",
-        "en-US": "Caput VI. Diaconatum esso verum Sacramentum"
+        "en-US": "Caput VI. Diaconatum esso verum Sacramentum",
+        "pt-BR": "Capítulo VI. O diaconado é um verdadeiro sacramento"
       }
     },
     {
       "id": "c07",
       "title": {
         "la": "Caput VII. Subdiaconatum esse etiam Sacramentum",
-        "en-US": "Caput VII. Subdiaconatum esse etiam Sacramentum"
+        "en-US": "Caput VII. Subdiaconatum esse etiam Sacramentum",
+        "pt-BR": "Capítulo VII. O subdiaconado também é um sacramento"
       }
     },
     {
       "id": "c08",
       "title": {
         "la": "Caput VIII. Minores etiam Ordines Sacramenta esse",
-        "en-US": "Caput VIII. Minores etiam Ordines Sacramenta esse"
+        "en-US": "Caput VIII. Minores etiam Ordines Sacramenta esse",
+        "pt-BR": "Capítulo VIII. As ordens menores também são sacramentos"
       }
     },
     {
       "id": "c09",
       "title": {
         "la": "Caput IX. Manus impositionem ad essentiam Sacramenti Ordinis perlinere",
-        "en-US": "Caput IX. Manus impositionem ad essentiam Sacramenti Ordinis perlinere"
+        "en-US": "Caput IX. Manus impositionem ad essentiam Sacramenti Ordinis perlinere",
+        "pt-BR": "Capítulo IX. A imposição das mãos pertence à essência do sacramento da ordem"
       }
     },
     {
       "id": "c10",
       "title": {
         "la": "Caput X. De effectu hujus Sacramenti",
-        "en-US": "Caput X. De effectu hujus Sacramenti"
+        "en-US": "Caput X. De effectu hujus Sacramenti",
+        "pt-BR": "Capítulo X. Do efeito desse sacramento"
       }
     },
     {
       "id": "c11",
       "title": {
         "la": "Caput XI. De Ministro",
-        "en-US": "Caput XI. De Ministro"
+        "en-US": "Caput XI. De Ministro",
+        "pt-BR": "Capítulo XI. Do ministro"
       }
     },
     {
       "id": "c12",
       "title": {
         "la": "Caput XII. De Caeremoniis",
-        "en-US": "Caput XII. De Caeremoniis"
+        "en-US": "Caput XII. De Caeremoniis",
+        "pt-BR": "Capítulo XII. Das cerimônias"
       }
     }
   ]
