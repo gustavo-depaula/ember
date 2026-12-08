@@ -145,7 +145,10 @@ export function App() {
                 {' · '}
                 {item.suggestions.length}
               </span>
-              <span className={`chip chip--${state.tone}`}>{state.label}</span>
+              <span className="queue-chips">
+                <span className={`chip chip--${state.tone}`}>{state.label}</span>
+                <PartnerChip suggestions={item.suggestions} />
+              </span>
             </button>
           )
         })}
@@ -208,4 +211,19 @@ function History({ desk }: { desk: Desk }) {
 
 function Splash({ children }: { children: React.ReactNode }) {
   return <div className="splash">{children}</div>
+}
+
+// A partner directory's suggestion stands out in the queue: it speaks for many people, or for the
+// parish itself, and is settled here like any other but with that in mind.
+function PartnerChip({ suggestions }: { suggestions: Case['suggestions'] }) {
+  const via = suggestions.flatMap((s) => (s.via ? [s.via] : []))
+  if (via.length === 0) return null
+  const partners = [...new Set(via.map((v) => v.partner))].join(', ')
+  const verified = via.some((v) => v.verification === 'verified')
+  return (
+    <span className={`chip chip--partner${verified ? ' chip--partner-verified' : ''}`}>
+      {partners}
+      {verified ? ' · verified' : ''}
+    </span>
+  )
 }

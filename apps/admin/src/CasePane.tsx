@@ -384,23 +384,32 @@ function SuggestionCard({
   const { accepted, rejected } = suggestion.reporter
 
   return (
-    <article className="card">
+    <article className={`card${suggestion.via ? ' card--partner' : ''}`}>
+      {suggestion.via ? (
+        <p
+          className={`partner-band${suggestion.via.verification === 'verified' ? ' partner-band--verified' : ''}`}
+        >
+          <span className="partner-who">
+            <strong>From {suggestion.via.partner}</strong>
+            {suggestion.via.verification === 'verified'
+              ? ' · they checked it with the parish'
+              : ' · reported by their users'}
+          </span>
+          {suggestion.via.evidence ? (
+            <span>How they checked: {suggestion.via.evidence}</span>
+          ) : null}
+        </p>
+      ) : null}
       <p className="meta">
         <strong>{kindLabels[suggestion.kind] ?? suggestion.kind}</strong>
         {target ? ` · about ${describeService(target)}` : ''}
         {' · '}
         {timeAgo(suggestion.createdAt)}
-        {suggestion.via
-          ? ` · via ${suggestion.via.partner}${suggestion.via.verification === 'verified' ? ', verified with the parish' : ', from its users'}`
-          : ''}
         {accepted || rejected
           ? ` · this sender: ${accepted} accepted, ${rejected} rejected before`
           : ''}
       </p>
       {suggestion.comment ? <blockquote>{suggestion.comment}</blockquote> : null}
-      {suggestion.via?.evidence ? (
-        <p className="meta">How they verified it: {suggestion.via.evidence}</p>
-      ) : null}
       {suggestion.changes ? (
         <dl className="changes">
           {Object.entries(suggestion.changes).map(([key, value]) => (

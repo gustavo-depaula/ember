@@ -355,8 +355,48 @@ textarea {
   font: 500 17px / 1.25 var(--body);
 }
 
-.queue-item .chip {
+.queue-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
   margin-top: 4px;
+}
+
+/* A partner directory's suggestion: burgundy, solid when the partner checked it with the parish. */
+.chip--partner {
+  background: none;
+  box-shadow: inset 0 0 0 1px var(--burgundy);
+  color: var(--burgundy);
+}
+
+.chip--partner-verified {
+  background: var(--burgundy);
+  color: var(--surface);
+}
+
+.partner-band {
+  display: grid;
+  gap: 2px;
+  margin: -4px 0 12px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--burgundy);
+  font-size: 13px;
+}
+
+.partner-band > span:not(.partner-who) {
+  color: var(--text-2);
+}
+
+.partner-band--verified {
+  background: var(--burgundy);
+  color: var(--surface);
+}
+
+.partner-band--verified > span:not(.partner-who) {
+  color: var(--surface);
+  opacity: 0.85;
 }
 
 .history {
