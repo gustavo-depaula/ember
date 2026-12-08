@@ -14,17 +14,23 @@
   "description": {
     "it": "Gli esempi, le novelle e gli apologhi staccati dalle prediche volgari di san Bernardino e ordinati per materia: la pace, il giusto commercio, la maldicenza, il nome di Gesù, i vizi e le virtù, con l'Introduzione del curatore e la Bibliografia. A cura di Nazareno Orlandi (Lanciano: Carabba, 1916, «Scrittori nostri»); ogni novella è un capitolo.",
     "en-US": "The examples, tales and fables cut from St. Bernardine's vernacular sermons and arranged by subject: peace, honest trade, slander, the Name of Jesus, vices and virtues, with the editor's Introduction and Bibliography. Edited by Nazareno Orlandi (Lanciano: Carabba, 1916); one tale per chapter.",
-    "pt-BR": "Os exemplos, novelas e apólogos extraídos das pregações em vulgar de são Bernardino e ordenados por matéria: a paz, o comércio justo, a maledicência, o Nome de Jesus, os vícios e as virtudes, com a introdução e a bibliografia do curador (Lanciano: Carabba, 1916)."
+    "pt-BR": "Os exemplos, novelas e apólogos extraídos das pregações em vulgar de São Bernardino e ordenados por matéria: a paz, o comércio justo, a maledicência, o Nome de Jesus, os vícios e as virtudes, com a introdução e a bibliografia do curador (Lanciano: Carabba, 1916)."
   },
   "composed": "1424-1444",
   "languages": [
-    "it"
+    "it",
+    "pt-BR"
   ],
   "work": "bernardine-of-siena/novellette-ed-esempi-morali",
   "editions": {
     "it": {
       "editor": "Nazareno Orlandi",
       "year": 1916
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "it",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,361 +47,421 @@
     {
       "id": "introduzione",
       "title": {
-        "it": "Introduzione del curatore"
+        "it": "Introduzione del curatore",
+        "pt-BR": "Introdução do curador"
       }
     },
     {
       "id": "il-santo-il-monachetto-e-l-asino",
       "title": {
-        "it": "Il santo, il monachetto e l'asino"
+        "it": "Il santo, il monachetto e l'asino",
+        "pt-BR": "O santo, o jovem monge e o burro"
       }
     },
     {
       "id": "la-vedova-romana",
       "title": {
-        "it": "La vedova romana"
+        "it": "La vedova romana",
+        "pt-BR": "A viúva romana"
       }
     },
     {
       "id": "la-volpe-e-il-lupo",
       "title": {
-        "it": "La volpe e il lupo"
+        "it": "La volpe e il lupo",
+        "pt-BR": "A raposa e o lobo"
       }
     },
     {
       "id": "l-eremita",
       "title": {
-        "it": "L'eremita"
+        "it": "L'eremita",
+        "pt-BR": "O eremita"
       }
     },
     {
       "id": "il-capitolo-delle-bestie",
       "title": {
-        "it": "Il capitolo delle bestie"
+        "it": "Il capitolo delle bestie",
+        "pt-BR": "O capítulo dos animais"
       }
     },
     {
       "id": "il-pazzo-e-l-ombra",
       "title": {
-        "it": "Il pazzo e l'ombra"
+        "it": "Il pazzo e l'ombra",
+        "pt-BR": "O louco e a sombra"
       }
     },
     {
       "id": "il-predicatore-sottile",
       "title": {
-        "it": "Il predicatore sottile"
+        "it": "Il predicatore sottile",
+        "pt-BR": "O pregador sutil"
       }
     },
     {
       "id": "la-vecchia-ostinata",
       "title": {
-        "it": "La vecchia ostinata"
+        "it": "La vecchia ostinata",
+        "pt-BR": "A velha teimosa"
       }
     },
     {
       "id": "madonna-saragia",
       "title": {
-        "it": "Madonna Saragia"
+        "it": "Madonna Saragia",
+        "pt-BR": "Dona Saragia"
       }
     },
     {
       "id": "la-medicina-di-ghinasso",
       "title": {
-        "it": "La medicina di Ghinasso"
+        "it": "La medicina di Ghinasso",
+        "pt-BR": "O remédio de Ghinasso"
       }
     },
     {
       "id": "lo-speziale-capriccioso",
       "title": {
-        "it": "Lo speziale capriccioso"
+        "it": "Lo speziale capriccioso",
+        "pt-BR": "O boticário caprichoso"
       }
     },
     {
       "id": "il-taverniere-punito",
       "title": {
-        "it": "Il taverniere punito"
+        "it": "Il taverniere punito",
+        "pt-BR": "O taberneiro castigado"
       }
     },
     {
       "id": "la-cieca-guarita",
       "title": {
-        "it": "La cieca guarita"
+        "it": "La cieca guarita",
+        "pt-BR": "A cega curada"
       }
     },
     {
       "id": "i-danari-dell-ortolano",
       "title": {
-        "it": "I danari dell'ortolano"
+        "it": "I danari dell'ortolano",
+        "pt-BR": "O dinheiro do hortelão"
       }
     },
     {
       "id": "la-vendetta-della-scimmia",
       "title": {
-        "it": "La vendetta della scimmia"
+        "it": "La vendetta della scimmia",
+        "pt-BR": "A vingança do macaco"
       }
     },
     {
       "id": "l-asino-delle-tre-ville",
       "title": {
-        "it": "L'asino delle tre ville"
+        "it": "L'asino delle tre ville",
+        "pt-BR": "O burro das três vilas"
       }
     },
     {
       "id": "la-tentazione-di-s-bernardino",
       "title": {
-        "it": "La tentazione di S. Bernardino"
+        "it": "La tentazione di S. Bernardino",
+        "pt-BR": "A tentação de São Bernardino"
       }
     },
     {
       "id": "una-pace-a-crema",
       "title": {
-        "it": "Una pace a Crema"
+        "it": "Una pace a Crema",
+        "pt-BR": "Uma paz em Crema"
       }
     },
     {
       "id": "l-ozio-dei-frati",
       "title": {
-        "it": "L'ozio dei frati"
+        "it": "L'ozio dei frati",
+        "pt-BR": "O ócio dos frades"
       }
     },
     {
       "id": "gli-indiscreti",
       "title": {
-        "it": "Gli indiscreti"
+        "it": "Gli indiscreti",
+        "pt-BR": "Os indiscretos"
       }
     },
     {
       "id": "la-visione-di-frate-ruffino",
       "title": {
-        "it": "La visione di frate Ruffino"
+        "it": "La visione di frate Ruffino",
+        "pt-BR": "A visão de frei Rufino"
       }
     },
     {
       "id": "le-streghe",
       "title": {
-        "it": "Le streghe"
+        "it": "Le streghe",
+        "pt-BR": "As bruxas"
       }
     },
     {
       "id": "il-buon-compagno-di-viaggio",
       "title": {
-        "it": "Il buon compagno di viaggio"
+        "it": "Il buon compagno di viaggio",
+        "pt-BR": "O bom companheiro de viagem"
       }
     },
     {
       "id": "il-sensale",
       "title": {
-        "it": "Il sensale"
+        "it": "Il sensale",
+        "pt-BR": "O corretor"
       }
     },
     {
       "id": "chi-inganna-resta-ingannato",
       "title": {
-        "it": "Chi inganna resta ingannato"
+        "it": "Chi inganna resta ingannato",
+        "pt-BR": "Quem engana fica enganado"
       }
     },
     {
       "id": "forbeti-il-naso",
       "title": {
-        "it": "Forbeti il naso"
+        "it": "Forbeti il naso",
+        "pt-BR": "Assoa o nariz"
       }
     },
     {
       "id": "lo-spaventapasseri",
       "title": {
-        "it": "Lo spaventapasseri"
+        "it": "Lo spaventapasseri",
+        "pt-BR": "O espantalho"
       }
     },
     {
       "id": "l-occasione",
       "title": {
-        "it": "L'occasione"
+        "it": "L'occasione",
+        "pt-BR": "A ocasião"
       }
     },
     {
       "id": "l-infermo",
       "title": {
-        "it": "L'infermo"
+        "it": "L'infermo",
+        "pt-BR": "O enfermo"
       }
     },
     {
       "id": "ignoranza",
       "title": {
-        "it": "Ignoranza"
+        "it": "Ignoranza",
+        "pt-BR": "Ignorância"
       }
     },
     {
       "id": "la-vita-dell-uomo",
       "title": {
-        "it": "La vita dell'uomo"
+        "it": "La vita dell'uomo",
+        "pt-BR": "A vida do homem"
       }
     },
     {
       "id": "del-vendere-onesto",
       "title": {
-        "it": "Del vendere onesto"
+        "it": "Del vendere onesto",
+        "pt-BR": "Do vender honesto"
       }
     },
     {
       "id": "iddio-e-l-uomo-limosiniere",
       "title": {
-        "it": "Iddio e l'uomo limosiniere"
+        "it": "Iddio e l'uomo limosiniere",
+        "pt-BR": "Deus e o homem esmoler"
       }
     },
     {
       "id": "frate-bastone",
       "title": {
-        "it": "Frate bastone"
+        "it": "Frate bastone",
+        "pt-BR": "Frei Bastão"
       }
     },
     {
       "id": "un-re-giusto",
       "title": {
-        "it": "Un re giusto"
+        "it": "Un re giusto",
+        "pt-BR": "Um rei justo"
       }
     },
     {
       "id": "il-fico-infruttifero",
       "title": {
-        "it": "Il fico infruttifero"
+        "it": "Il fico infruttifero",
+        "pt-BR": "A figueira infrutífera"
       }
     },
     {
       "id": "la-buona-corazza",
       "title": {
-        "it": "La buona corazza"
+        "it": "La buona corazza",
+        "pt-BR": "A boa couraça"
       }
     },
     {
       "id": "lo-zelo-di-dio",
       "title": {
-        "it": "Lo zelo di Dio"
+        "it": "Lo zelo di Dio",
+        "pt-BR": "O zelo de Deus"
       }
     },
     {
       "id": "ad-ogni-morbo-la-sua-medicina",
       "title": {
-        "it": "Ad ogni morbo la sua medicina"
+        "it": "Ad ogni morbo la sua medicina",
+        "pt-BR": "A cada mal o seu remédio"
       }
     },
     {
       "id": "la-via-buona",
       "title": {
-        "it": "La via buona"
+        "it": "La via buona",
+        "pt-BR": "O bom caminho"
       }
     },
     {
       "id": "il-mondo-che-inganna",
       "title": {
-        "it": "Il mondo che inganna"
+        "it": "Il mondo che inganna",
+        "pt-BR": "O mundo que engana"
       }
     },
     {
       "id": "carita-elemosina-amicizia",
       "title": {
-        "it": "Carità, elemosina, amicizia"
+        "it": "Carità, elemosina, amicizia",
+        "pt-BR": "Caridade, esmola, amizade"
       }
     },
     {
       "id": "la-pace",
       "title": {
-        "it": "La pace"
+        "it": "La pace",
+        "pt-BR": "A paz"
       }
     },
     {
       "id": "amore-coniugale",
       "title": {
-        "it": "Amore coniugale"
+        "it": "Amore coniugale",
+        "pt-BR": "Amor conjugal"
       }
     },
     {
       "id": "dell-ascoltare-la-predica",
       "title": {
-        "it": "Dell'ascoltare la predica"
+        "it": "Dell'ascoltare la predica",
+        "pt-BR": "Do ouvir a pregação"
       }
     },
     {
       "id": "i-compagni-di-s-bernardino",
       "title": {
-        "it": "I compagni di S. Bernardino"
+        "it": "I compagni di S. Bernardino",
+        "pt-BR": "Os companheiros de São Bernardino"
       }
     },
     {
       "id": "il-nome-di-gesu",
       "title": {
-        "it": "Il nome di Gesú"
+        "it": "Il nome di Gesú",
+        "pt-BR": "O Nome de Jesus"
       }
     },
     {
       "id": "s-francesco-d-assisi",
       "title": {
-        "it": "S. Francesco d'Assisi"
+        "it": "S. Francesco d'Assisi",
+        "pt-BR": "São Francisco de Assis"
       }
     },
     {
       "id": "devozioni-ipocrite",
       "title": {
-        "it": "Devozioni ipocrite"
+        "it": "Devozioni ipocrite",
+        "pt-BR": "Devoções hipócritas"
       }
     },
     {
       "id": "gli-eccessi-dell-astinenza",
       "title": {
-        "it": "Gli eccessi dell'astinenza"
+        "it": "Gli eccessi dell'astinenza",
+        "pt-BR": "Os excessos da abstinência"
       }
     },
     {
       "id": "contro-le-vanita-donnesche",
       "title": {
-        "it": "Contro le vanità donnesche"
+        "it": "Contro le vanità donnesche",
+        "pt-BR": "Contra as vaidades femininas"
       }
     },
     {
       "id": "il-fanciullo-e-imitatore",
       "title": {
-        "it": "Il fanciullo è imitatore"
+        "it": "Il fanciullo è imitatore",
+        "pt-BR": "A criança é imitadora"
       }
     },
     {
       "id": "pessima-cosa-la-inimicizia-e-l-odio",
       "title": {
-        "it": "Pessima cosa la inimicizia e l'odio"
+        "it": "Pessima cosa la inimicizia e l'odio",
+        "pt-BR": "Péssima coisa a inimizade e o ódio"
       }
     },
     {
       "id": "partiti-e-fazioni",
       "title": {
-        "it": "Partiti e fazioni"
+        "it": "Partiti e fazioni",
+        "pt-BR": "Partidos e facções"
       }
     },
     {
       "id": "contro-l-avarizia-e-l-usura",
       "title": {
-        "it": "Contro l'avarizia e l'usura"
+        "it": "Contro l'avarizia e l'usura",
+        "pt-BR": "Contra a avareza e a usura"
       }
     },
     {
       "id": "la-maldicenza",
       "title": {
-        "it": "La maldicenza"
+        "it": "La maldicenza",
+        "pt-BR": "A maledicência"
       }
     },
     {
       "id": "commiato",
       "title": {
-        "it": "Commiato"
+        "it": "Commiato",
+        "pt-BR": "Despedida"
       }
     },
     {
       "id": "pensieri-varii",
       "title": {
-        "it": "Pensieri varii"
+        "it": "Pensieri varii",
+        "pt-BR": "Pensamentos vários"
       }
     },
     {
       "id": "bibliografia",
       "title": {
-        "it": "Bibliografia"
+        "it": "Bibliografia",
+        "pt-BR": "Bibliografia"
       }
     }
   ]
