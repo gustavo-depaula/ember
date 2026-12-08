@@ -1,0 +1,3 @@
+# Bênção
+
+Terminada esta oração, o Sacerdote beija o altar, ergue os olhos ao céu, estende as mãos e depois se inclina diante da Cruz, dizendo: *Benedicat vos omnipotens Deus*. Em seguida, voltando-se para o povo, acrescenta, abençoando-o: *Pater, et Filius, et Spiritus Sanctus*; responde-se: *Amen*. O simples Sacerdote só deve abençoar uma vez, mesmo nas Missas solenes; estabeleceu-se esta diferença entre os Sacerdotes e os Bispos, que abençoam três vezes. Os Prelados abençoam igualmente três vezes quando celebram pontificalmente. Alguns deles o fazem na Missa rezada; é um privilégio. A bênção não é dada na Missa de *Requiem*, porque é um sinal de paz e de alegria, que contrastaria com o luto que envolve esta função.

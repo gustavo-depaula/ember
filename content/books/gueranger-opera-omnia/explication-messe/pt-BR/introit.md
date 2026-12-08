@@ -1,0 +1,7 @@
+# Introito
+
+Terminada a cerimônia da incensação, o Sacerdote diz o Introito. Outrora o Sacerdote não fazia assim; o *Ordo* de São Gregório nos diz que o Sacerdote se revestia no *Secretarium* e se dirigia ao altar, precedido da Cruz e dos castiçais. Durante esse tempo cantava-se no coro o Introito, que era mais longo do que nos nossos dias, pois se cantava o Salmo do qual atualmente só se diz um versículo com o *Gloria*. Do mesmo modo, só o coro se ocupava das outras peças que deviam ser cantadas durante a Missa. O costume de fazer o Sacerdote dizer essas diferentes partes veio com o das Missas rezadas, e acabou-se por observá-lo nas Missas cantadas.
+
+Por essa razão, os antigos Missais não eram semelhantes aos de que hoje nos servimos; continham simplesmente as Orações: Coletas, Secretas, Pós-comunhões, os Prefácios e o Cânon; tinham o nome de Sacramentários. Tudo o que se cantava encontrava-se no *Antiphonarium*, que hoje recebeu o nome de *Graduale*. (Os cantos da Missa, com efeito, não são, na maior parte, senão Antífonas mais carregadas de notas que as Antífonas comuns.) Nos nossos dias, desde que se introduziu o uso das Missas rezadas, o Missal encerra tudo o que o coro cantava outrora, assim como as Epístolas e os Evangelhos.
+
+O Sacerdote, assim como o coro, faz o sinal da Cruz ao começar o Introito, porque esta peça é considerada o começo das Leituras. Nas Missas dos defuntos, contenta-se com fazer o sinal da cruz sobre o livro.

@@ -1,0 +1,7 @@
+# Aleluia, trato
+
+Ao *Gradual* sucede o *Aleluia* ou o *Trato*, conforme o tempo em que se está. O *Aleluia* é repetido à maneira de Responsório e seguido de um versículo, depois do qual se retoma pela terceira vez o *Aleluia*. Este cântico, que é por excelência o do louvor de Deus, devia ter o seu lugar na santa Missa. Tem algo de tão alegre e, ao mesmo tempo, de tão misterioso que, nos tempos de penitência, isto é, desde a Septuagésima até a Páscoa, não o fazem ressoar.
+
+É então substituído pelo *Trato*. Este ocupa piedosamente a assembleia durante o tempo necessário às diversas evoluções que devem ocorrer quando o Diácono, depois de pedir a bênção do Sacerdote, se dirige em procissão ao ambão do Evangelho e se prepara para fazer ouvir ali o Verbo de Deus. O Trato compõe-se às vezes de um Salmo inteiro, ou quase, como vemos no primeiro Domingo da Quaresma; ordinariamente contém apenas alguns versículos. Estes versículos, que se cantam numa melodia bastante rica e muito característica, seguem-se uns aos outros sem retomada nem repetição alguma: e é porque o todo se executa assim, seguidamente e de uma só tirada, que lhe deram o nome de *Tractus*.[^1]
+
+[^1]: *Nota do tradutor:* Em francês, *d’un seul trait* significa “de uma só vez, sem interrupção”, e *trait* é também o nome francês desta peça do canto. O autor joga com as duas acepções, que o português não conserva. O latim *tractus* vem de *trahere*, “puxar, estender”.

@@ -1,0 +1,17 @@
+# A oração dominical
+
+Como Nosso Senhor nos disse: “Quando quiserdes rezar, dizei: Pai nosso, que estais nos céus, santificado seja o vosso nome etc.”, que melhor ocasião que esta em que nos encontramos para fazer a Deus esta oração? Por isso o Sacerdote vai fazer-nos ouvir o *Pater noster*… A Oração Dominical foi colocada desde sempre no santo Sacrifício, tal como a vemos hoje, pois encontra-se em todas as liturgias, em todos os Cânones. Além disso, é empregada pela Igreja em todas as ocasiões solenes; é para nós um apoio; é o penhor do próprio Nosso Senhor, que nos disse:
+
+Quando quiserdes rezar, dizei: *Pater noster*. A santa Igreja faz preceder esta oração destas magníficas palavras: *Praeceptis salutaribus moniti, et divina institutione formati, audemus dicere*. Sim, se falamos, se formulamos os pedidos que vão seguir-se, é porque nos apoiamos no preceito que nos foi dado de rezar assim, preceito recebido do nosso grande Mestre para a nossa salvação. Fomos assim instruídos pela sua boca divina; ousamos, pois, dizer, *audemus dicere*: *Pater noster*.
+
+O Sacerdote vai apresentar sucessivamente a Deus os sete pedidos da Oração Dominical. Os três primeiros dizem respeito ao próprio Deus; tratam do amor de benevolência; Nosso Senhor nos põe assim no caminho do amor mais puro. *Pater noster qui es in coelis, sanctificetur nomen tuum*, santificado seja o vosso nome, isto é, que se lhe preste toda a honra e todo o respeito que merece, porque isso vos é devido. – *Adveniat regnum tuum*. Venha o vosso reino, isto é, pedimos que o vosso reino se estabeleça em todos e sobre todos, porque sois verdadeiramente Rei. *Fiat voluntas tua sicut in coelo et in terra*. Seja feita a vossa vontade na terra, isto é, pelos homens, assim como é cumprida no Céu pelos anjos e pelos bem-aventurados.
+
+Depois de ter assim rezado, segundo o ensinamento do próprio Nosso Senhor, para que venha o reino de Deus, para que ele encontre a sua glória em toda a criação, o Sacerdote acrescenta os outros quatro pedidos da Oração Dominical, que tratam do que nos é necessário.
+
+### *Panem nostrum quotidianum da nobis hodie*.
+
+Pedimos o pão de cada dia; Deus assim o entende, e Nosso Senhor nos indica, fazendo-nos dizer “hoje”, que é inútil preocupar-se sem motivo, e que, de resto, não sabemos se ainda viveremos amanhã. Mas pedimos este pão não só para o corpo, mas também para a alma, que também precisa ser nutrida. Por isso um dos Evangelistas diz aqui: *Panem nostrum supersubstantialem da nobis hodie* (Mateus 6:11).
+
+Este pão está sobre o altar; está aí para nutrir as nossas almas, e é bem o momento de pedi-lo a Deus. Depois, como somos pecadores, precisamos pedir perdão: *Et dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris*; sim, perdoai-nos o que fizemos contra vós. E nós mesmos damos a medida deste perdão, pedindo que ele nos perdoe como nós mesmos perdoamos aos que nos ofenderam. – *Et ne nos inducas in tentationem*, não nos induzais em tentação, isto é, poupai-nos do lado da tentação. Embora ela esteja nas intenções de Deus para nos provar e nos fazer adquirir méritos, pode-se contudo pedir a Deus que nos poupe neste ponto, pois somos fracos e poderíamos facilmente cair.
+
+*Sed libera nos a malo*, mas livrai-nos do mal. Há aí duas coisas: pedimos ser livrados do mau, do maligno, isto é, do demônio, que procura continuamente fazer-nos cair no mal. Além disso, se o cometemos, pedimos a Deus que se digne tirar-nos dele.

@@ -1,0 +1,3 @@
+# Gradual
+
+Entre a Epístola e o Evangelho canta-se o *Gradual*. Compõe-se de um Responsório com o seu versículo; outrora se retomava o Responsório inteiro antes e depois do versículo, na forma ainda usada para os Responsórios breves, mas sobre uma melodia muito ornada. O *Gradual* é, com efeito, a parte mais musical do Ofício; e, como o seu canto é muito delicado, nunca se admitiam mais de dois cantores para executá-lo. Estes dirigiam-se para isso ao ambão, espécie de púlpito de mármore colocado na igreja, e é precisamente por causa dos degraus do ambão que era preciso subir que esta peça recebeu o nome de *Gradual*; assim como se chamaram *Salmos graduais* os que os judeus cantavam subindo os degraus do Templo.

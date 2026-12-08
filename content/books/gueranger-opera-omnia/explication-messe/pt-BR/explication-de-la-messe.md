@@ -1,0 +1,9 @@
+# Explicação da missa
+
+O ordinário da Missa, *Ordo Missae*, é o conjunto das rubricas e das orações que servem à celebração da Missa e cuja disposição não muda, apesar da variedade das festas celebradas pela Igreja.
+
+Só se pode ter uma ideia completa das cerimônias da Missa reportando-se à Missa solene, *Missa solemnis*, ou Missa cantada, tipo de todas as outras. Com efeito, haveria motivo para perguntar, por exemplo, por que o Sacerdote vai dizer a Epístola num lado do altar e o Evangelho no outro, em vez de permanecer no meio. Isso não diz respeito ao Sacrifício e apenas lembra o que se pratica na Missa solene: o Diácono lê o Evangelho à esquerda e o Subdiácono lê a Epístola à direita, como explicaremos mais adiante. O Sacerdote, que exerce sozinho as funções do Diácono e do Subdiácono, vai sucessivamente ao lugar que estes ocupam na Missa solene. É preciso, pois, buscar muitas vezes na Missa solene as razões que fazem agir o Sacerdote que diz uma Missa rezada.
+
+O Sacrifício da Missa é o Sacrifício da Cruz; nele devemos ver Nosso Senhor pregado na Cruz e oferecendo o seu sangue, pelos nossos pecados, a Deus seu Pai. Todavia, não se poderiam encontrar rigorosamente nas diferentes partes da Missa as diversas circunstâncias da Paixão de Nosso Senhor, como quiseram fazer certos autores que trataram de métodos para assistir à Missa.
+
+O Sacerdote sai da sacristia e dirige-se ao altar para oferecer o santo Sacrifício. Está, diz a rubrica, *paratus*, isto é, revestido dos paramentos sagrados, ou ornamentos próprios para a celebração da santa Missa. Chegando diante do altar, faz a reverência devida, ou seja: se o Santíssimo Sacramento ali se encontra, faz a genuflexão; se não está, contenta-se com uma inclinação profunda; eis por que a rubrica traz estas palavras: *debita reverentia*.
