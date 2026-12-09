@@ -18,13 +18,19 @@
   },
   "composed": "c. 1260",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/lignum-vitae",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1900
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,25 +47,29 @@
     {
       "id": "prologus",
       "title": {
-        "la": "Prologus"
+        "la": "Prologus",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "m01",
       "title": {
-        "la": "De mysterio originis"
+        "la": "De mysterio originis",
+        "pt-BR": "Do mistério da origem"
       }
     },
     {
       "id": "m02",
       "title": {
-        "la": "De mysterio passionis"
+        "la": "De mysterio passionis",
+        "pt-BR": "Do mistério da paixão"
       }
     },
     {
       "id": "m03",
       "title": {
-        "la": "De mysterio glorificationis"
+        "la": "De mysterio glorificationis",
+        "pt-BR": "Do mistério da glorificação"
       }
     }
   ]
