@@ -1,7 +1,7 @@
 # Ordonnance et Instruction pastorale contre la Théologie de Châlons, partie 10
 
-A CES CAUSES, après avoir consulté ’’….
+A CES CAUSES, après avoir consulté [^1]….
 
-’ s. CïPK. £/>. Lv. ad Cornet, pag, 8G.
+S. CYPR. *Ep.* LV, *ad Cornel.* pag. 86.
 
-* La suile manque dans le manuscrit. Ou peul y suppitîer par les fiagmens de la preuiièrc (îdilion de celle ordonnance riles dans \e Dictionnaire des fil-res Jtutséttisfes , loi. iv. pag. 79. Fenelon y condamne la Théolot^ie de Flabei-I h comme renouve- « taiil le sysléme de Jansénius, sous un langage d’uulaiil plus ’1 c(H](agieu\ qu’il est plus llalleur, et comme fournissant au » parti des faciiités pour paroitrc anti-Justi^isle. en soutenant Il tout le jansénisme. >i (Edit.J
+[^1]: La suite manque dans le manuscrit. On peut y suppléer par les fragmens de la première édition de cette ordonnance cités dans le *Dictionnaire des livres jansénistes*, tom. IV, pag. 79. Fénelon y condamne la Théologie de Habert « comme renouvelant le système de Jansénius, sous un langage d’autant plus contagieux qu’il est plus flatteur, et comme fournissant au parti des facilités pour paroître anti-Janséniste, en soutenant tout le jansénisme. » *(Edit.)*
