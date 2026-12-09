@@ -18,13 +18,19 @@
   },
   "composed": "n.d.",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/de-cognitione-dei",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,98 +48,112 @@
       "id": "praefatio",
       "title": {
         "la": "Praefatio",
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "c01",
       "title": {
         "la": "Caput I. Utilis rerum Divinarum commentatio",
-        "en-US": "Caput I. Utilis rerum Divinarum commentatio"
+        "en-US": "Caput I. Utilis rerum Divinarum commentatio",
+        "pt-BR": "Capítulo I. A utilidade da meditação sobre as coisas divinas"
       }
     },
     {
       "id": "c02",
       "title": {
         "la": "Caput II. De altitudine divina",
-        "en-US": "Caput II. De altitudine divina"
+        "en-US": "Caput II. De altitudine divina",
+        "pt-BR": "Capítulo II. A altura divina"
       }
     },
     {
       "id": "c03",
       "title": {
         "la": "Caput III. De attributis essent ix divinx",
-        "en-US": "Caput III. De attributis essent ix divinx"
+        "en-US": "Caput III. De attributis essent ix divinx",
+        "pt-BR": "Capítulo III. Os atributos da essência divina"
       }
     },
     {
       "id": "c04",
       "title": {
         "la": "Caput IV. De sapientia Dei",
-        "en-US": "Caput IV. De sapientia Dei"
+        "en-US": "Caput IV. De sapientia Dei",
+        "pt-BR": "Capítulo IV. A sabedoria de Deus"
       }
     },
     {
       "id": "c05",
       "title": {
         "la": "Caput V",
-        "en-US": "Caput V"
+        "en-US": "Caput V",
+        "pt-BR": "Capítulo V"
       }
     },
     {
       "id": "c06",
       "title": {
         "la": "Caput VI",
-        "en-US": "Caput VI"
+        "en-US": "Caput VI",
+        "pt-BR": "Capítulo VI"
       }
     },
     {
       "id": "c07",
       "title": {
         "la": "Caput VII",
-        "en-US": "Caput VII"
+        "en-US": "Caput VII",
+        "pt-BR": "Capítulo VII"
       }
     },
     {
       "id": "c08",
       "title": {
         "la": "Caput VIII",
-        "en-US": "Caput VIII"
+        "en-US": "Caput VIII",
+        "pt-BR": "Capítulo VIII"
       }
     },
     {
       "id": "c09",
       "title": {
         "la": "Caput IX. • De misericordia Dei",
-        "en-US": "Caput IX. • De misericordia Dei"
+        "en-US": "Caput IX. • De misericordia Dei",
+        "pt-BR": "Capítulo IX. A misericórdia de Deus"
       }
     },
     {
       "id": "c10",
       "title": {
         "la": "Caput X. Idem de misericordia Dei",
-        "en-US": "Caput X. Idem de misericordia Dei"
+        "en-US": "Caput X. Idem de misericordia Dei",
+        "pt-BR": "Capítulo X. Ainda sobre a misericórdia de Deus"
       }
     },
     {
       "id": "c11",
       "title": {
         "la": "Caput XI. Ite justitia Dei punitiva",
-        "en-US": "Caput XI. Ite justitia Dei punitiva"
+        "en-US": "Caput XI. Ite justitia Dei punitiva",
+        "pt-BR": "Capítulo XI. A justiça punitiva de Deus"
       }
     },
     {
       "id": "c12",
       "title": {
         "la": "Caput XII",
-        "en-US": "Caput XII"
+        "en-US": "Caput XII",
+        "pt-BR": "Capítulo XII"
       }
     },
     {
       "id": "c13",
       "title": {
         "la": "Caput XIII. De justitia Dei universali",
-        "en-US": "Caput XIII. De justitia Dei universali"
+        "en-US": "Caput XIII. De justitia Dei universali",
+        "pt-BR": "Capítulo XIII. A justiça universal de Deus"
       }
     }
   ]
