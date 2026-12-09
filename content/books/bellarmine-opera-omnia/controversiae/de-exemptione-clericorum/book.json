@@ -18,13 +18,19 @@
   },
   "composed": "1586",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/controversiae-de-exemptione-clericorum",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,21 +48,24 @@
       "id": "c01",
       "title": {
         "la": "Caput I",
-        "en-US": "Caput I"
+        "en-US": "Caput I",
+        "pt-BR": "Capítulo I"
       }
     },
     {
       "id": "c02",
       "title": {
         "la": "Caput II. An exemptio clericorum sit juris divini naturalis",
-        "en-US": "Caput II. An exemptio clericorum sit juris divini naturalis"
+        "en-US": "Caput II. An exemptio clericorum sit juris divini naturalis",
+        "pt-BR": "Capítulo II. Se a isenção dos clérigos é de direito divino natural"
       }
     },
     {
       "id": "c03",
       "title": {
         "la": "Caput III. Solvuntur argumenta contraria",
-        "en-US": "Caput III. Solvuntur argumenta contraria"
+        "en-US": "Caput III. Solvuntur argumenta contraria",
+        "pt-BR": "Capítulo III. Resolvem-se os argumentos contrários"
       }
     }
   ]
