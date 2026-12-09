@@ -16,13 +16,19 @@
   },
   "composed": "1148-1153",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bernard/de-consideratione",
   "editions": {
     "en-US": {
       "translator": "A priest of Mount Melleray (Ailbe Luddy)",
       "year": 1921
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,79 +45,92 @@
     {
       "id": "prologus",
       "title": {
-        "en-US": "Author’s Preface"
+        "en-US": "Author’s Preface",
+        "pt-BR": "Prefácio do autor"
       }
     },
     {
       "id": "liber-1",
       "title": {
-        "en-US": "Book I"
+        "en-US": "Book I",
+        "pt-BR": "Livro I"
       },
       "children": [
         {
           "id": "l1-c01",
           "title": {
-            "en-US": "Chapter I. The Saint condoles with the Pontiff oppressed with the multitudinous cares of his Office"
+            "en-US": "Chapter I. The Saint condoles with the Pontiff oppressed with the multitudinous cares of his Office",
+            "pt-BR": "Capítulo I. O Santo se condói do Pontífice oprimido pelos múltiplos cuidados do seu ofício"
           }
         },
         {
           "id": "l1-c02",
           "title": {
-            "en-US": "Chapter II. On the Power of Habit to produce Evil Dispositions and Hardness of Heart"
+            "en-US": "Chapter II. On the Power of Habit to produce Evil Dispositions and Hardness of Heart",
+            "pt-BR": "Capítulo II. Do poder do hábito para gerar más disposições e dureza de coração"
           }
         },
         {
           "id": "l1-c03",
           "title": {
-            "en-US": "Chapter III. That it is unworthy of Prelates of the Church to be constantly engaged in hearing and deciding lawsuits"
+            "en-US": "Chapter III. That it is unworthy of Prelates of the Church to be constantly engaged in hearing and deciding lawsuits",
+            "pt-BR": "Capítulo III. Que é indigno dos prelados da Igreja estar constantemente ocupados em ouvir e decidir litígios"
           }
         },
         {
           "id": "l1-c04",
           "title": {
-            "en-US": "Chapter IV. What kind of Servitude is Worthy and What Unworthy of him who is called the Servant of the Servants of God"
+            "en-US": "Chapter IV. What kind of Servitude is Worthy and What Unworthy of him who is called the Servant of the Servants of God",
+            "pt-BR": "Capítulo IV. Que espécie de servidão é digna e qual é indigna daquele que se chama Servo dos servos de Deus"
           }
         },
         {
           "id": "l1-c05",
           "title": {
-            "en-US": "Chapter V. That the Pontiff should not be so solicitous for others AS TO neglect the care OF himself"
+            "en-US": "Chapter V. That the Pontiff should not be so solicitous for others AS TO neglect the care OF himself",
+            "pt-BR": "Capítulo V. Que o Pontífice não deve ser tão solícito pelos outros que descuide o cuidado de si mesmo"
           }
         },
         {
           "id": "l1-c06",
           "title": {
-            "en-US": "Chapter VI. That the Judiciary Power belongs more to Civil Magistrates than to the Prelates of the Church"
+            "en-US": "Chapter VI. That the Judiciary Power belongs more to Civil Magistrates than to the Prelates of the Church",
+            "pt-BR": "Capítulo VI. Que o poder judiciário pertence mais aos magistrados civis que aos prelados da Igreja"
           }
         },
         {
           "id": "l1-c07",
           "title": {
-            "en-US": "Chapter VII. That the Pontiff should give his first attention TO PlETY and TO the consideration of Eternal Things"
+            "en-US": "Chapter VII. That the Pontiff should give his first attention TO PlETY and TO the consideration of Eternal Things",
+            "pt-BR": "Capítulo VII. Que o Pontífice deve dar a sua primeira atenção à piedade e à consideração das coisas eternas"
           }
         },
         {
           "id": "l1-c08",
           "title": {
-            "en-US": "Chapter VIII. On the Harmony of the Virtues as Revealed by Consideration"
+            "en-US": "Chapter VIII. On the Harmony of the Virtues as Revealed by Consideration",
+            "pt-BR": "Capítulo VIII. Da harmonia das virtudes revelada pela consideração"
           }
         },
         {
           "id": "l1-c09",
           "title": {
-            "en-US": "Chapter IX. That the Precedents of Recent Pontiffs ought TO BE gradually abandoned and those OF the more ancient followed"
+            "en-US": "Chapter IX. That the Precedents of Recent Pontiffs ought TO BE gradually abandoned and those OF the more ancient followed",
+            "pt-BR": "Capítulo IX. Que os precedentes dos Pontífices recentes devem ser pouco a pouco abandonados, e seguidos os dos mais antigos"
           }
         },
         {
           "id": "l1-c10",
           "title": {
-            "en-US": "Chapter X. The Abuses and Fraudulent Practices of Advocates, Judges, and Procurators are severely condemned"
+            "en-US": "Chapter X. The Abuses and Fraudulent Practices of Advocates, Judges, and Procurators are severely condemned",
+            "pt-BR": "Capítulo X. Condenam-se severamente os abusos e as práticas fraudulentas dos advogados, juízes e procuradores"
           }
         },
         {
           "id": "l1-c11",
           "title": {
-            "en-US": "Chapter XI. That the Pontiff should follow the Example of Christ in dealing with Sacrilegious Traffic"
+            "en-US": "Chapter XI. That the Pontiff should follow the Example of Christ in dealing with Sacrilegious Traffic",
+            "pt-BR": "Capítulo XI. Que o Pontífice deve seguir o exemplo de Cristo ao tratar com o comércio sacrílego"
           }
         }
       ]
@@ -119,91 +138,106 @@
     {
       "id": "liber-2",
       "title": {
-        "en-US": "Book II"
+        "en-US": "Book II",
+        "pt-BR": "Livro II"
       },
       "children": [
         {
           "id": "l2-c01",
           "title": {
-            "en-US": "Chapter I. The Saint apologises for the ill-success of the Second Crusade"
+            "en-US": "Chapter I. The Saint apologises for the ill-success of the Second Crusade",
+            "pt-BR": "Capítulo I. O Santo se justifica pelo malogro da Segunda Cruzada"
           }
         },
         {
           "id": "l2-c02",
           "title": {
-            "en-US": "Chapter II. How Consideration differs from Contemplation"
+            "en-US": "Chapter II. How Consideration differs from Contemplation",
+            "pt-BR": "Capítulo II. Em que a consideração difere da contemplação"
           }
         },
         {
           "id": "l2-c03",
           "title": {
-            "en-US": "Chapter III. On the fourfold Object of Consideration"
+            "en-US": "Chapter III. On the fourfold Object of Consideration",
+            "pt-BR": "Capítulo III. Do quádruplo objeto da consideração"
           }
         },
         {
           "id": "l2-c04",
           "title": {
-            "en-US": "Chapter IV. On the three Points proposed for Self-Consideration, of which the first is briefly dealt with"
+            "en-US": "Chapter IV. On the three Points proposed for Self-Consideration, of which the first is briefly dealt with",
+            "pt-BR": "Capítulo IV. Dos três pontos propostos para a consideração de si mesmo, dos quais o primeiro é tratado brevemente"
           }
         },
         {
           "id": "l2-c05",
           "title": {
-            "en-US": "Chapter V. On the Second Point for Self-Consideration"
+            "en-US": "Chapter V. On the Second Point for Self-Consideration",
+            "pt-BR": "Capítulo V. Do segundo ponto da consideração de si mesmo"
           }
         },
         {
           "id": "l2-c06",
           "title": {
-            "en-US": "Chapter VI. On what ought to be the Occupation of a Prince of the Church"
+            "en-US": "Chapter VI. On what ought to be the Occupation of a Prince of the Church",
+            "pt-BR": "Capítulo VI. De qual deve ser a ocupação de um príncipe da Igreja"
           }
         },
         {
           "id": "l2-c07",
           "title": {
-            "en-US": "Chapter VII. The Pontiff is urged to recognise and to acknowledge his shortcomings"
+            "en-US": "Chapter VII. The Pontiff is urged to recognise and to acknowledge his shortcomings",
+            "pt-BR": "Capítulo VII. Exorta-se o Pontífice a reconhecer e a confessar as suas faltas"
           }
         },
         {
           "id": "l2-c08",
           "title": {
-            "en-US": "Chapter VIII. On the Dignity of the Roman Pontiff"
+            "en-US": "Chapter VIII. On the Dignity of the Roman Pontiff",
+            "pt-BR": "Capítulo VIII. Da dignidade do Romano Pontífice"
           }
         },
         {
           "id": "l2-c09",
           "title": {
-            "en-US": "Chapter IX. The Pontiff is further reminded of what he is by Nature"
+            "en-US": "Chapter IX. The Pontiff is further reminded of what he is by Nature",
+            "pt-BR": "Capítulo IX. Recorda-se ainda ao Pontífice o que ele é por natureza"
           }
         },
         {
           "id": "l2-c10",
           "title": {
-            "en-US": "Chapter X. On the Third Point for Self-Consideration"
+            "en-US": "Chapter X. On the Third Point for Self-Consideration",
+            "pt-BR": "Capítulo X. Do terceiro ponto da consideração de si mesmo"
           }
         },
         {
           "id": "l2-c11",
           "title": {
-            "en-US": "Chapter XI. How the Pontiff is to examine his Conscience"
+            "en-US": "Chapter XI. How the Pontiff is to examine his Conscience",
+            "pt-BR": "Capítulo XI. Como o Pontífice deve examinar a sua consciência"
           }
         },
         {
           "id": "l2-c12",
           "title": {
-            "en-US": "Chapter XII. That it is a great thing to preserve Wisdom both in Prosperity and in Adversity"
+            "en-US": "Chapter XII. That it is a great thing to preserve Wisdom both in Prosperity and in Adversity",
+            "pt-BR": "Capítulo XII. Que é grande coisa conservar a sabedoria tanto na prosperidade como na adversidade"
           }
         },
         {
           "id": "l2-c13",
           "title": {
-            "en-US": "Chapter XIII. The Pontiff is exhorted to shun Idleness, and to abstain from frivolous and useless words"
+            "en-US": "Chapter XIII. The Pontiff is exhorted to shun Idleness, and to abstain from frivolous and useless words",
+            "pt-BR": "Capítulo XIII. Exorta-se o Pontífice a fugir da ociosidade e a abster-se de palavras frívolas e inúteis"
           }
         },
         {
           "id": "l2-c14",
           "title": {
-            "en-US": "Chapter XIV. The Pontiff is warned against Respect of Persons in his Judgments"
+            "en-US": "Chapter XIV. The Pontiff is warned against Respect of Persons in his Judgments",
+            "pt-BR": "Capítulo XIV. Adverte-se o Pontífice contra a acepção de pessoas nos seus juízos"
           }
         }
       ]
@@ -211,37 +245,43 @@
     {
       "id": "liber-3",
       "title": {
-        "en-US": "Book III"
+        "en-US": "Book III",
+        "pt-BR": "Livro III"
       },
       "children": [
         {
           "id": "l3-c01",
           "title": {
-            "en-US": "Chapter I. That the Papacy is more a Stewardship than a Dominion, and that the Pope's first Duty is to Propagate the Faith"
+            "en-US": "Chapter I. That the Papacy is more a Stewardship than a Dominion, and that the Pope's first Duty is to Propagate the Faith",
+            "pt-BR": "Capítulo I. Que o papado é mais uma administração que um domínio, e que o primeiro dever do Papa é propagar a fé"
           }
         },
         {
           "id": "l3-c02",
           "title": {
-            "en-US": "Chapter II. On the Manner in which Appeals should be Made to the Holy See"
+            "en-US": "Chapter II. On the Manner in which Appeals should be Made to the Holy See",
+            "pt-BR": "Capítulo II. Do modo como se devem fazer as apelações à Santa Sé"
           }
         },
         {
           "id": "l3-c03",
           "title": {
-            "en-US": "Chapter III. That the Prelates of the Church are appointed, not for the purpose OF exercising Dominion or of aggrandising Themselves, but in order to promote the Spiritual Interests of their Flocks go"
+            "en-US": "Chapter III. That the Prelates of the Church are appointed, not for the purpose OF exercising Dominion or of aggrandising Themselves, but in order to promote the Spiritual Interests of their Flocks go",
+            "pt-BR": "Capítulo III. Que os prelados da Igreja são constituídos não para exercer domínio nem para se engrandecerem, mas para promover os interesses espirituais dos seus rebanhos"
           }
         },
         {
           "id": "l3-c04",
           "title": {
-            "en-US": "Chapter IV. That the Degrees of the Ecclesiastical Hierarchy should not be confounded without adequate cause, and that the practise of seeking privileges and exemptions ought to be proscribed as an abuse"
+            "en-US": "Chapter IV. That the Degrees of the Ecclesiastical Hierarchy should not be confounded without adequate cause, and that the practise of seeking privileges and exemptions ought to be proscribed as an abuse",
+            "pt-BR": "Capítulo IV. Que os graus da hierarquia eclesiástica não devem ser confundidos sem causa suficiente, e que o costume de buscar privilégios e isenções deve ser proscrito como abuso"
           }
         },
         {
           "id": "l3-c05",
           "title": {
-            "en-US": "Chapter V. That it is the duty of the Sovereign Pontiff TO see that his own decrees AS well AS those OF his predecessors are observed throughout the universal church . io3"
+            "en-US": "Chapter V. That it is the duty of the Sovereign Pontiff TO see that his own decrees AS well AS those OF his predecessors are observed throughout the universal church . io3",
+            "pt-BR": "Capítulo V. Que é dever do Sumo Pontífice velar para que os seus próprios decretos, assim como os dos seus predecessores, sejam observados em toda a Igreja universal"
           }
         }
       ]
@@ -249,49 +289,57 @@
     {
       "id": "liber-4",
       "title": {
-        "en-US": "Book IV"
+        "en-US": "Book IV",
+        "pt-BR": "Livro IV"
       },
       "children": [
         {
           "id": "l4-c01",
           "title": {
-            "en-US": "Chapter I. On what is meant by the things about the Pontiff"
+            "en-US": "Chapter I. On what is meant by the things about the Pontiff",
+            "pt-BR": "Capítulo I. Do que se entende pelas coisas que estão em torno do Pontífice"
           }
         },
         {
           "id": "l4-c02",
           "title": {
-            "en-US": "Chapter II. On the Character and Disposition of the Roman Clergy and People"
+            "en-US": "Chapter II. On the Character and Disposition of the Roman Clergy and People",
+            "pt-BR": "Capítulo II. Do caráter e da índole do clero e do povo romano"
           }
         },
         {
           "id": "l4-c03",
           "title": {
-            "en-US": "Chapter III. On the manner in which the Pontiff ought to deal with the roman people"
+            "en-US": "Chapter III. On the manner in which the Pontiff ought to deal with the roman people",
+            "pt-BR": "Capítulo III. Do modo como o Pontífice deve tratar o povo romano"
           }
         },
         {
           "id": "l4-c04",
           "title": {
-            "en-US": "Chapter IV. On what manner of men the Cardinals ought to be"
+            "en-US": "Chapter IV. On what manner of men the Cardinals ought to be",
+            "pt-BR": "Capítulo IV. De que espécie de homens devem ser os cardeais"
           }
         },
         {
           "id": "l4-c05",
           "title": {
-            "en-US": "Chapter V. Examples of Disinterestedness in Papal Legates"
+            "en-US": "Chapter V. Examples of Disinterestedness in Papal Legates",
+            "pt-BR": "Capítulo V. Exemplos de desinteresse em legados pontifícios"
           }
         },
         {
           "id": "l4-c06",
           "title": {
-            "en-US": "Chapter VI. That the Pontiff should charge himself personally with the Discipline of his Household, but should leave all other domestic affairs to the management of his major-domo"
+            "en-US": "Chapter VI. That the Pontiff should charge himself personally with the Discipline of his Household, but should leave all other domestic affairs to the management of his major-domo",
+            "pt-BR": "Capítulo VI. Que o Pontífice deve encarregar-se pessoalmente da disciplina da sua casa, mas deixar todos os demais assuntos domésticos à administração do seu mordomo"
           }
         },
         {
           "id": "l4-c07",
           "title": {
-            "en-US": "Chapter VII. A Summary of the Virtues required in the Sovereign Pontiff"
+            "en-US": "Chapter VII. A Summary of the Virtues required in the Sovereign Pontiff",
+            "pt-BR": "Capítulo VII. Resumo das virtudes exigidas no Sumo Pontífice"
           }
         }
       ]
@@ -299,91 +347,106 @@
     {
       "id": "liber-5",
       "title": {
-        "en-US": "Book V"
+        "en-US": "Book V",
+        "pt-BR": "Livro V"
       },
       "children": [
         {
           "id": "l5-c01",
           "title": {
-            "en-US": "Chapter I. That Consideration is in Exile amongst Material Things"
+            "en-US": "Chapter I. That Consideration is in Exile amongst Material Things",
+            "pt-BR": "Capítulo I. Que a consideração está no exílio entre as coisas materiais"
           }
         },
         {
           "id": "l5-c02",
           "title": {
-            "en-US": "Chapter II. On the Three Degrees of Consideration"
+            "en-US": "Chapter II. On the Three Degrees of Consideration",
+            "pt-BR": "Capítulo II. Dos três graus da consideração"
           }
         },
         {
           "id": "l5-c03",
           "title": {
-            "en-US": "Chapter III. The Pontiff is informed as to what are the Things above him and how they are to be considered"
+            "en-US": "Chapter III. The Pontiff is informed as to what are the Things above him and how they are to be considered",
+            "pt-BR": "Capítulo III. Ensina-se ao Pontífice quais são as coisas que estão acima dele e como devem ser consideradas"
           }
         },
         {
           "id": "l5-c04",
           "title": {
-            "en-US": "Chapter IV. On the manner in which the Holy Angels are to be considered"
+            "en-US": "Chapter IV. On the manner in which the Holy Angels are to be considered",
+            "pt-BR": "Capítulo IV. Do modo como se devem considerar os santos anjos"
           }
         },
         {
           "id": "l5-c05",
           "title": {
-            "en-US": "Chapter V. That the Operations proper to the different Angelic Choirs represent different Perfections in God. All these graces and prerogatives manifested in them, the angelic choirs owe to Him to Whom they owe  \" The name of each angelic order signifies a participation"
+            "en-US": "Chapter V. That the Operations proper to the different Angelic Choirs represent different Perfections in God. All these graces and prerogatives manifested in them, the angelic choirs owe to Him to Whom they owe  \" The name of each angelic order signifies a participation",
+            "pt-BR": "Capítulo V. Que as operações próprias dos diversos coros angélicos representam diversas perfeições em Deus"
           }
         },
         {
           "id": "l5-c06",
           "title": {
-            "en-US": "Chapter VI. That the Names and Notions of Being and Beginning belong most properly TO god"
+            "en-US": "Chapter VI. That the Names and Notions of Being and Beginning belong most properly TO god",
+            "pt-BR": "Capítulo VI. Que os nomes e as noções de Ser e de Princípio pertencem com toda a propriedade a Deus"
           }
         },
         {
           "id": "l5-c07",
           "title": {
-            "en-US": "Chapter VII. On the Simplicity of Nature and Trinity of Persons in God"
+            "en-US": "Chapter VII. On the Simplicity of Nature and Trinity of Persons in God",
+            "pt-BR": "Capítulo VII. Da simplicidade da natureza e da trindade das pessoas em Deus"
           }
         },
         {
           "id": "l5-c08",
           "title": {
-            "en-US": "Chapter VIII. That the Plurality of Persons in God is due to the Personal Properties or Relations, the Essence remaining One and Simple"
+            "en-US": "Chapter VIII. That the Plurality of Persons in God is due to the Personal Properties or Relations, the Essence remaining One and Simple",
+            "pt-BR": "Capítulo VIII. Que a pluralidade das pessoas em Deus se deve às propriedades pessoais ou relações, permanecendo a essência una e simples"
           }
         },
         {
           "id": "l5-c09",
           "title": {
-            "en-US": "Chapter IX. That as in God there is One Nature subsisting in Three Persons, so in% Christ there are Three Natures subsisting in One Person"
+            "en-US": "Chapter IX. That as in God there is One Nature subsisting in Three Persons, so in% Christ there are Three Natures subsisting in One Person",
+            "pt-BR": "Capítulo IX. Que, assim como em Deus há uma só natureza subsistente em três pessoas, assim em Cristo há três naturezas subsistentes numa só pessoa"
           }
         },
         {
           "id": "l5-c10",
           "title": {
-            "en-US": "Chapter X. The Parable of the Three Measures is explained in Relation to Christ"
+            "en-US": "Chapter X. The Parable of the Three Measures is explained in Relation to Christ",
+            "pt-BR": "Capítulo X. Explica-se a parábola das três medidas em relação a Cristo"
           }
         },
         {
           "id": "l5-c11",
           "title": {
-            "en-US": "Chapter XI. What God is to His Elect"
+            "en-US": "Chapter XI. What God is to His Elect",
+            "pt-BR": "Capítulo XI. O que Deus é para os seus eleitos"
           }
         },
         {
           "id": "l5-c12",
           "title": {
-            "en-US": "Chapter XII. What God is to the Reprobate"
+            "en-US": "Chapter XII. What God is to the Reprobate",
+            "pt-BR": "Capítulo XII. O que Deus é para os réprobos"
           }
         },
         {
           "id": "l5-c13",
           "title": {
-            "en-US": "Chapter XIII. On the Length and Breadth and Height and Depth of God"
+            "en-US": "Chapter XIII. On the Length and Breadth and Height and Depth of God",
+            "pt-BR": "Capítulo XIII. Do comprimento, da largura, da altura e da profundidade de Deus"
           }
         },
         {
           "id": "l5-c14",
           "title": {
-            "en-US": "Chapter XIV. On the Manner in which the Length and Breadth and Height and Depth of God can be comprehended"
+            "en-US": "Chapter XIV. On the Manner in which the Length and Breadth and Height and Depth of God can be comprehended",
+            "pt-BR": "Capítulo XIV. Do modo como se podem compreender o comprimento, a largura, a altura e a profundidade de Deus"
           }
         }
       ]
