@@ -61,6 +61,14 @@ const paginatorSrc = paginatorRaw
   // shimmery / "low-res image being slid" during the flip. Math.round keeps
   // the layer's text raster identical frame-to-frame, so only the integer
   // translation actually changes — the compositor's job.
+  // A chapter arrives as its whole document and loads through `srcdoc`, not as
+  // a blob: URL in `src`. The host page has an opaque origin (the WebView loads
+  // it with base URL about:blank), so its blobs are blob:null URLs, and Chrome
+  // (desktop 157, and the Android WebView on the phones that reported it) hangs
+  // the renderer when the load handler reads `contentDocument` of an iframe
+  // that was in the page before it navigated to one: no book opened on those
+  // phones, at any fallback level. A srcdoc document shares the host's origin.
+  .replace('this.#iframe.src = src', 'this.#iframe.srcdoc = src')
   .replace(
     'x => element[scrollProp] = x',
     'x => element[scrollProp] = Math.round(x)',
@@ -103,7 +111,7 @@ const bootstrapRaw = readFileSync(join(here, 'bootstrap.raw.js'), 'utf8')
 
 // Splice the vendored justif bundle into bootstrap.raw.js's `justifSrc`
 // placeholder. It rides inside the bootstrap rather than being its own module
-// because each CHAPTER is a separate document (a blob: URL), so the library
+// because each CHAPTER is a separate document (an iframe's srcdoc), so the library
 // has to be injected per chapter — bootstrap.raw.js is what builds that HTML.
 // JSON.stringify makes it a valid JS string literal; the whole bootstrap is
 // stringified again below, which nests cleanly.

@@ -17,7 +17,7 @@ window.__foliateInit = (initialCfg, chapterCount, initialIndex, initialFraction,
   window.onerror = (m, _u, l) => post({ type: 'error', message: String(m) + ' @' + l });
   // Breadcrumbs for the host: a renderer that crashes takes every later
   // message with it, so the last stage posted says how far the reader got.
-  // Chapter documents report through it too (they are this window's blobs).
+  // Chapter documents report through it too (they share this window's origin).
   const stage = (name) => post({ type: 'stage', name });
   window.__foliateStage = stage;
   stage('init');
@@ -25,8 +25,8 @@ window.__foliateInit = (initialCfg, chapterCount, initialIndex, initialFraction,
   let cfg = initialCfg;
   // Font files the host hands over as base64 (Android: a WebView there cannot
   // see the fonts the app loaded, so `font-family` alone falls back to the
-  // system serif). Each becomes a blob URL that the chapter documents — blobs
-  // of this same document — may load in an @font-face rule.
+  // system serif). Each becomes a blob URL that the chapter documents, which
+  // share this document's origin, may load in an @font-face rule.
   let fontFaceCss = '';
   const fontFaceUrls = [];
   const applyFontFaces = (faces) => {
@@ -58,7 +58,6 @@ window.__foliateInit = (initialCfg, chapterCount, initialIndex, initialFraction,
       const oldestIdx = sections.keys().next().value;
       if (oldestIdx === undefined) break;
       const old = sections.get(oldestIdx);
-      if (old && old.url) URL.revokeObjectURL(old.url);
       sections.delete(oldestIdx);
     }
   };
@@ -169,7 +168,7 @@ window.__foliateInit = (initialCfg, chapterCount, initialIndex, initialFraction,
   `;
 
   // Vendored justif bundle (justif.raw.js), spliced in by bundle.mjs. Each
-  // chapter is its own document, so it is injected per blob rather than once
+  // chapter is its own document, so it is injected per chapter rather than once
   // on the host.
   const justifSrc = '__JUSTIF_SRC__';
 
@@ -239,28 +238,24 @@ window.__foliateInit = (initialCfg, chapterCount, initialIndex, initialFraction,
   // split, as below, if you ever need it.
   const inlineScript = (src) => '<scr' + 'ipt>' + src.replace(/<\/script/gi, '<\\/script') + '</scr' + 'ipt>';
 
-  // foliate's iframe.src = blob:URL. Wrap each chapter HTML in a minimal
-  // document so the paginator can read computed background / direction.
-  const blobUrl = (body) =>
-    URL.createObjectURL(
-      new Blob(
-        [
-          '<!doctype html><html lang="',
-          cfg.lang || 'en',
-          '"><head><meta charset="utf-8">',
-          '<style>',
-          buildStyle(cfg),
-          '</style>',
-          // Plain mode skips justification: the host's fallback after a crash.
-          cfg.plain ? '' : inlineScript(justifSrc),
-          '</head><body>',
-          body,
-          cfg.plain ? '' : inlineScript(justifInit(cfg.lang)),
-          '</body></html>',
-        ],
-        { type: 'text/html' },
-      ),
-    );
+  // Each chapter is a whole document, loaded into foliate's iframe as its
+  // srcdoc (see bundle.mjs for why not a blob: URL), so the paginator can read
+  // computed background / direction.
+  const chapterDocument = (body) =>
+    [
+      '<!doctype html><html lang="',
+      cfg.lang || 'en',
+      '"><head><meta charset="utf-8">',
+      '<style>',
+      buildStyle(cfg),
+      '</style>',
+      // Plain mode skips justification: the host's fallback after a crash.
+      cfg.plain ? '' : inlineScript(justifSrc),
+      '</head><body>',
+      body,
+      cfg.plain ? '' : inlineScript(justifInit(cfg.lang)),
+      '</body></html>',
+    ].join('');
 
   // --- Plain-text anchor scheme (mirrors highlightAnchor.ts on the RN side).
   // SCRIPT/STYLE text is skipped: the justif bundle and its init are injected
@@ -438,21 +433,21 @@ window.__foliateInit = (initialCfg, chapterCount, initialIndex, initialFraction,
     }
   }
 
-  // Lazy blob URL backed by the section's body. Returns undefined when the
-  // body hasn't arrived yet; loadSection handles the request round-trip.
-  const ensureSectionUrl = (i) => {
+  // The section's document, built from its body on first use. Undefined when
+  // the body hasn't arrived yet; loadSection handles the request round-trip.
+  const ensureSectionDoc = (i) => {
     const s = getSection(i);
-    if (s.url) return s.url;
+    if (s.doc) return s.doc;
     if (s.body === undefined) return undefined;
-    s.url = blobUrl(s.body);
-    return s.url;
+    s.doc = chapterDocument(s.body);
+    return s.doc;
   };
 
   // Foliate awaits this (paginator line ~1013). Cache-hit returns synchronously;
   // cache-miss posts requestChapter and resolves once provideChapter lands.
   const loadSection = (i) => {
     stage('section ' + i);
-    const ready = ensureSectionUrl(i);
+    const ready = ensureSectionDoc(i);
     if (ready) return Promise.resolve(ready);
     const s = getSection(i);
     if (s.pending) return s.pending.promise;
@@ -468,19 +463,15 @@ window.__foliateInit = (initialCfg, chapterCount, initialIndex, initialFraction,
     return promise;
   };
 
-  // Revoke the URL but keep the body — cheap to re-blob if foliate revisits.
+  // Drop the document but keep the body — cheap to rebuild if foliate revisits.
   const unloadSection = (i) => {
     const s = sections.get(i);
-    if (!s || !s.url) return;
-    URL.revokeObjectURL(s.url);
-    s.url = undefined;
+    if (s) s.doc = undefined;
   };
 
   const buildBook = () => {
-    // Drop any stale URLs so the next load re-blobs with the current CSS.
-    for (const s of sections.values()) {
-      if (s.url) { URL.revokeObjectURL(s.url); s.url = undefined; }
-    }
+    // Drop any stale documents so the next load rebuilds with the current CSS.
+    for (const s of sections.values()) s.doc = undefined;
     const out = [];
     for (let i = 0; i < chapterTotal; i++) {
       const idx = i;
@@ -837,17 +828,17 @@ window.__foliateInit = (initialCfg, chapterCount, initialIndex, initialFraction,
       const s = getSection(index);
       if (s.body !== body) {
         s.body = body;
-        // Drop the stale blob URL so ensureSectionUrl regenerates from the
-        // new body (covers lang switch / content edits).
-        if (s.url) { URL.revokeObjectURL(s.url); s.url = undefined; }
+        // Drop the stale document so ensureSectionDoc rebuilds from the new
+        // body (covers lang switch / content edits).
+        s.doc = undefined;
       }
       const pending = s.pending;
       if (pending) {
         clearTimeout(pending.timeoutId);
         s.pending = undefined;
         try {
-          const url = ensureSectionUrl(index);
-          if (url) pending.resolve(url);
+          const doc = ensureSectionDoc(index);
+          if (doc) pending.resolve(doc);
           else pending.reject(new Error('chapter ' + index + ' body unavailable'));
         } catch (err) { pending.reject(err); }
       }
@@ -882,7 +873,7 @@ window.__foliateInit = (initialCfg, chapterCount, initialIndex, initialFraction,
     },
     setFontFaces: (faces) => {
       applyFontFaces(faces);
-      // Re-blob and restyle exactly as a config change does.
+      // Rebuild and restyle exactly as a config change does.
       window.__foliate.setConfig(cfg);
     },
     setConfig: (newCfg) => {
@@ -896,10 +887,8 @@ window.__foliateInit = (initialCfg, chapterCount, initialIndex, initialFraction,
       paginator.setAttribute('flow', cfg.flow);
       paginator.style.background = cfg.background;
       // Live-restyle the loaded chapter via foliate's setStyles; drop cached
-      // blob URLs so future section loads re-blob with the new CSS.
-      for (const s of sections.values()) {
-        if (s.url) { URL.revokeObjectURL(s.url); s.url = undefined; }
-      }
+      // documents so future section loads rebuild with the new CSS.
+      for (const s of sections.values()) s.doc = undefined;
       paginator.setStyles(buildStyle(cfg));
       // The live chapter's justified lines were spaced against the OLD font
       // metrics — setStyles alone leaves stale word-spacing behind. rescan()
