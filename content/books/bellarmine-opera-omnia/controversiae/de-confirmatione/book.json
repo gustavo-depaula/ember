@@ -18,13 +18,19 @@
   },
   "composed": "1586",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/controversiae-de-confirmatione",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,21 +48,24 @@
       "id": "b1",
       "title": {
         "la": "Liber I",
-        "en-US": "Book I"
+        "en-US": "Book I",
+        "pt-BR": "Livro I"
       },
       "children": [
         {
           "id": "b1c01",
           "title": {
             "la": "Caput I. De erroribus, et mendaciis circa Sacramentum Confirmationis",
-            "en-US": "Caput I. De erroribus, et mendaciis circa Sacramentum Confirmationis"
+            "en-US": "Caput I. De erroribus, et mendaciis circa Sacramentum Confirmationis",
+            "pt-BR": "Capítulo I. Dos erros e das mentiras acerca do sacramento da Confirmação"
           }
         },
         {
           "id": "b1c02",
           "title": {
             "la": "Caput II. Probatur ex Scriptura Sacramentum Confirmationis",
-            "en-US": "Caput II. Probatur ex Scriptura Sacramentum Confirmationis"
+            "en-US": "Caput II. Probatur ex Scriptura Sacramentum Confirmationis",
+            "pt-BR": "Capítulo II. Prova-se pela Escritura o sacramento da Confirmação"
           }
         }
       ]
@@ -65,91 +74,104 @@
       "id": "b2",
       "title": {
         "la": "Liber II",
-        "en-US": "Book II"
+        "en-US": "Book II",
+        "pt-BR": "Livro II"
       },
       "children": [
         {
           "id": "b2intro",
           "title": {
             "la": "Praefatio",
-            "en-US": "Praefatio"
+            "en-US": "Praefatio",
+            "pt-BR": "Prefácio"
           }
         },
         {
           "id": "b2c03",
           "title": {
             "la": "Caput III. Probatur veritas testimoniis SS. Pontificum",
-            "en-US": "Caput III. Probatur veritas testimoniis SS. Pontificum"
+            "en-US": "Caput III. Probatur veritas testimoniis SS. Pontificum",
+            "pt-BR": "Capítulo III. Prova-se a verdade pelos testemunhos dos santos Pontífices"
           }
         },
         {
           "id": "b2c04",
           "title": {
             "la": "Caput IV. Idem probatur ex Conciliis",
-            "en-US": "Caput IV. Idem probatur ex Conciliis"
+            "en-US": "Caput IV. Idem probatur ex Conciliis",
+            "pt-BR": "Capítulo IV. Prova-se o mesmo pelos Concílios"
           }
         },
         {
           "id": "b2c05",
           "title": {
             "la": "Caput V. Idem propatur ex Patribus Grcecis",
-            "en-US": "Caput V. Idem propatur ex Patribus Grcecis"
+            "en-US": "Caput V. Idem propatur ex Patribus Grcecis",
+            "pt-BR": "Capítulo V. Prova-se o mesmo pelos Padres gregos"
           }
         },
         {
           "id": "b2c06",
           "title": {
             "la": "Caput VI. Idem probatur ex Latinis",
-            "en-US": "Caput VI. Idem probatur ex Latinis"
+            "en-US": "Caput VI. Idem probatur ex Latinis",
+            "pt-BR": "Capítulo VI. Prova-se o mesmo pelos latinos"
           }
         },
         {
           "id": "b2c07",
           "title": {
             "la": "Caput VII. Diluuntur solutiones adversariorum ad Patrum testimonia, quae sunt etiam argumenta ipsorum contra veritatem",
-            "en-US": "Caput VII. Diluuntur solutiones adversariorum ad Patrum testimonia, quae sunt etiam argumenta ipsorum contra veritatem"
+            "en-US": "Caput VII. Diluuntur solutiones adversariorum ad Patrum testimonia, quae sunt etiam argumenta ipsorum contra veritatem",
+            "pt-BR": "Capítulo VII. Refutam-se as respostas dos adversários aos testemunhos dos Padres, que são também seus argumentos contra a verdade"
           }
         },
         {
           "id": "b2c08",
           "title": {
             "la": "Caput VIII. De materia Sacramenti Confirmationis",
-            "en-US": "Caput VIII. De materia Sacramenti Confirmationis"
+            "en-US": "Caput VIII. De materia Sacramenti Confirmationis",
+            "pt-BR": "Capítulo VIII. Da matéria do sacramento da Confirmação"
           }
         },
         {
           "id": "b2c09",
           "title": {
             "la": "Caput IX. CAPUT IX",
-            "en-US": "Caput IX. CAPUT IX"
+            "en-US": "Caput IX. CAPUT IX",
+            "pt-BR": "Capítulo IX. CAPÍTULO IX"
           }
         },
         {
           "id": "b2c10",
           "title": {
             "la": "Caput X. De forma Sacramenti Confirmationis",
-            "en-US": "Caput X. De forma Sacramenti Confirmationis"
+            "en-US": "Caput X. De forma Sacramenti Confirmationis",
+            "pt-BR": "Capítulo X. Da forma do sacramento da Confirmação"
           }
         },
         {
           "id": "b2c11",
           "title": {
             "la": "Caput XI. De effectu hujus Sacramenti",
-            "en-US": "Caput XI. De effectu hujus Sacramenti"
+            "en-US": "Caput XI. De effectu hujus Sacramenti",
+            "pt-BR": "Capítulo XI. Do efeito deste sacramento"
           }
         },
         {
           "id": "b2c12",
           "title": {
             "la": "Caput XII. De ministro hujus Sacramenti",
-            "en-US": "Caput XII. De ministro hujus Sacramenti"
+            "en-US": "Caput XII. De ministro hujus Sacramenti",
+            "pt-BR": "Capítulo XII. Do ministro deste sacramento"
           }
         },
         {
           "id": "b2c13",
           "title": {
             "la": "Caput XIII",
-            "en-US": "Caput XIII"
+            "en-US": "Caput XIII",
+            "pt-BR": "Capítulo XIII"
           }
         }
       ]
