@@ -18,20 +18,26 @@
   },
   "composed": "1700–1715",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/lettres-metaphysique",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvresdefenelon01fn",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 1, p. 89–146; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 1, p. 89–146; archive.org OCR (ABBYY). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary; period spelling kept. Residual OCR errors remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -41,37 +47,43 @@
     {
       "id": "lettres-01",
       "title": {
-        "fr-FR": "Lettres sur divers sujets de métaphysique et de religion, partie 1"
+        "fr-FR": "Lettres sur divers sujets de métaphysique et de religion, partie 1",
+        "pt-BR": "Cartas sobre diversos assuntos de metafísica e de religião, parte 1"
       }
     },
     {
       "id": "lettres-02",
       "title": {
-        "fr-FR": "Lettres sur divers sujets de métaphysique et de religion, partie 2"
+        "fr-FR": "Lettres sur divers sujets de métaphysique et de religion, partie 2",
+        "pt-BR": "Cartas sobre diversos assuntos de metafísica e de religião, parte 2"
       }
     },
     {
       "id": "lettres-03",
       "title": {
-        "fr-FR": "Lettres sur divers sujets de métaphysique et de religion, partie 3"
+        "fr-FR": "Lettres sur divers sujets de métaphysique et de religion, partie 3",
+        "pt-BR": "Cartas sobre diversos assuntos de metafísica e de religião, parte 3"
       }
     },
     {
       "id": "lettres-04",
       "title": {
-        "fr-FR": "Lettres sur divers sujets de métaphysique et de religion, partie 4"
+        "fr-FR": "Lettres sur divers sujets de métaphysique et de religion, partie 4",
+        "pt-BR": "Cartas sobre diversos assuntos de metafísica e de religião, parte 4"
       }
     },
     {
       "id": "lettres-05",
       "title": {
-        "fr-FR": "Lettres sur divers sujets de métaphysique et de religion, partie 5"
+        "fr-FR": "Lettres sur divers sujets de métaphysique et de religion, partie 5",
+        "pt-BR": "Cartas sobre diversos assuntos de metafísica e de religião, parte 5"
       }
     },
     {
       "id": "lettres-06",
       "title": {
-        "fr-FR": "Lettres sur divers sujets de métaphysique et de religion, partie 6"
+        "fr-FR": "Lettres sur divers sujets de métaphysique et de religion, partie 6",
+        "pt-BR": "Cartas sobre diversos assuntos de metafísica e de religião, parte 6"
       }
     }
   ]
