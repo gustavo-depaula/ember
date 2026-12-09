@@ -18,13 +18,19 @@
   },
   "composed": "1586",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/controversiae-de-baptismo",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,168 +48,192 @@
       "id": "c01",
       "title": {
         "la": "Caput I. De nomine, definitione, et partibus Baptismi",
-        "en-US": "Caput I. De nomine, definitione, et partibus Baptismi"
+        "en-US": "Caput I. De nomine, definitione, et partibus Baptismi",
+        "pt-BR": "Capítulo I. Do nome, da definição e das partes do Batismo"
       }
     },
     {
       "id": "c02",
       "title": {
         "la": "Caput II. De materia Baptismi",
-        "en-US": "Caput II. De materia Baptismi"
+        "en-US": "Caput II. De materia Baptismi",
+        "pt-BR": "Capítulo II. Da matéria do Batismo"
       }
     },
     {
       "id": "c03",
       "title": {
         "la": "Caput III. De forma Baptismi",
-        "en-US": "Caput III. De forma Baptismi"
+        "en-US": "Caput III. De forma Baptismi",
+        "pt-BR": "Capítulo III. Da forma do Batismo"
       }
     },
     {
       "id": "c04",
       "title": {
         "la": "Caput IV. De necessitate et institutione Baptismi",
-        "en-US": "Caput IV. De necessitate et institutione Baptismi"
+        "en-US": "Caput IV. De necessitate et institutione Baptismi",
+        "pt-BR": "Capítulo IV. Da necessidade e da instituição do Batismo"
       }
     },
     {
       "id": "c05",
       "title": {
         "la": "Caput V. Quo tempore coeperit Baptismus esse necessarius",
-        "en-US": "Caput V. Quo tempore coeperit Baptismus esse necessarius"
+        "en-US": "Caput V. Quo tempore coeperit Baptismus esse necessarius",
+        "pt-BR": "Capítulo V. Quando o Batismo começou a ser necessário"
       }
     },
     {
       "id": "c06",
       "title": {
         "la": "Caput VI. De Baptismo sanguinis et flaminis",
-        "en-US": "Caput VI. De Baptismo sanguinis et flaminis"
+        "en-US": "Caput VI. De Baptismo sanguinis et flaminis",
+        "pt-BR": "Capítulo VI. Do batismo de sangue e de desejo"
       }
     },
     {
       "id": "c07",
       "title": {
         "la": "Caput VII. De ministro Baptismi",
-        "en-US": "Caput VII. De ministro Baptismi"
+        "en-US": "Caput VII. De ministro Baptismi",
+        "pt-BR": "Capítulo VII. Do ministro do Batismo"
       }
     },
     {
       "id": "c08",
       "title": {
         "la": "Caput VIII. De Baptismo infantium, contra Anabaptistas",
-        "en-US": "Caput VIII. De Baptismo infantium, contra Anabaptistas"
+        "en-US": "Caput VIII. De Baptismo infantium, contra Anabaptistas",
+        "pt-BR": "Capítulo VIII. Do Batismo das crianças, contra os anabatistas"
       }
     },
     {
       "id": "c11",
       "title": {
         "la": "Caput XI",
-        "en-US": "Caput XI"
+        "en-US": "Caput XI",
+        "pt-BR": "Capítulo XI"
       }
     },
     {
       "id": "c12",
       "title": {
         "la": "Caput XII. Qui sint veri, aut falsi effectus Baptismi",
-        "en-US": "Caput XII. Qui sint veri, aut falsi effectus Baptismi"
+        "en-US": "Caput XII. Qui sint veri, aut falsi effectus Baptismi",
+        "pt-BR": "Capítulo XII. Quais são os verdadeiros e os falsos efeitos do Batismo"
       }
     },
     {
       "id": "c13",
       "title": {
         "la": "Caput XIII. Quod Baptismus vere tollat peccatum",
-        "en-US": "Caput XIII. Quod Baptismus vere tollat peccatum"
+        "en-US": "Caput XIII. Quod Baptismus vere tollat peccatum",
+        "pt-BR": "Capítulo XIII. Que o Batismo verdadeiramente remove o pecado"
       }
     },
     {
       "id": "c14",
       "title": {
         "la": "Caput XIV. Quod Baptismus non faciat homines impeccabiles",
-        "en-US": "Caput XIV. Quod Baptismus non faciat homines impeccabiles"
+        "en-US": "Caput XIV. Quod Baptismus non faciat homines impeccabiles",
+        "pt-BR": "Capítulo XIV. Que o Batismo não torna os homens impecáveis"
       }
     },
     {
       "id": "c15",
       "title": {
         "la": "Caput XV. Per Baptismum non liberari homines a servanda lege Dei",
-        "en-US": "Caput XV. Per Baptismum non liberari homines a servanda lege Dei"
+        "en-US": "Caput XV. Per Baptismum non liberari homines a servanda lege Dei",
+        "pt-BR": "Capítulo XV. Que pelo Batismo os homens não ficam dispensados de observar a lei de Deus"
       }
     },
     {
       "id": "c16",
       "title": {
         "la": "Caput XVI. Per Baptismum non liberari homines ab obligatione legis Ecclesiasticae",
-        "en-US": "Caput XVI. Per Baptismum non liberari homines ab obligatione legis Ecclesiasticae"
+        "en-US": "Caput XVI. Per Baptismum non liberari homines ab obligatione legis Ecclesiasticae",
+        "pt-BR": "Capítulo XVI. Que pelo Batismo os homens não ficam livres da obrigação da lei eclesiástica"
       }
     },
     {
       "id": "c17",
       "title": {
         "la": "Caput XVII",
-        "en-US": "Caput XVII"
+        "en-US": "Caput XVII",
+        "pt-BR": "Capítulo XVII"
       }
     },
     {
       "id": "c18",
       "title": {
         "la": "Caput XVIII",
-        "en-US": "Caput XVIII"
+        "en-US": "Caput XVIII",
+        "pt-BR": "Capítulo XVIII"
       }
     },
     {
       "id": "c19",
       "title": {
         "la": "Caput XIX. De Baptismo Joannis, qui fuerint errores",
-        "en-US": "Caput XIX. De Baptismo Joannis, qui fuerint errores"
+        "en-US": "Caput XIX. De Baptismo Joannis, qui fuerint errores",
+        "pt-BR": "Capítulo XIX. Quais foram os erros acerca do batismo de João"
       }
     },
     {
       "id": "c21",
       "title": {
         "la": "Caput XXI. Baptismum Joannis non habuisse eamdem vim et efficaciam, quam habet Baptismus Christi",
-        "en-US": "Caput XXI. Baptismum Joannis non habuisse eamdem vim et efficaciam, quam habet Baptismus Christi"
+        "en-US": "Caput XXI. Baptismum Joannis non habuisse eamdem vim et efficaciam, quam habet Baptismus Christi",
+        "pt-BR": "Capítulo XXI. Que o batismo de João não teve a mesma força e eficácia que tem o Batismo de Cristo"
       }
     },
     {
       "id": "c22",
       "title": {
         "la": "Caput XXII. Quod post Baptismum Joannis necessario percipiendus erat Christi Baptismus",
-        "en-US": "Caput XXII. Quod post Baptismum Joannis necessario percipiendus erat Christi Baptismus"
+        "en-US": "Caput XXII. Quod post Baptismum Joannis necessario percipiendus erat Christi Baptismus",
+        "pt-BR": "Capítulo XXII. Que depois do batismo de João era necessário receber o Batismo de Cristo"
       }
     },
     {
       "id": "c23",
       "title": {
         "la": "Caput XXIII. Solvuntur objectiones",
-        "en-US": "Caput XXIII. Solvuntur objectiones"
+        "en-US": "Caput XXIII. Solvuntur objectiones",
+        "pt-BR": "Capítulo XXIII. Responde-se às objeções"
       }
     },
     {
       "id": "c24",
       "title": {
         "la": "Caput XXIV. De cceremoniis Baptismi",
-        "en-US": "Caput XXIV. De cceremoniis Baptismi"
+        "en-US": "Caput XXIV. De cceremoniis Baptismi",
+        "pt-BR": "Capítulo XXIV. Das cerimônias do Batismo"
       }
     },
     {
       "id": "c25",
       "title": {
         "la": "Caput XXV. Caeremoniae ante Baptismum, sunt duodecim",
-        "en-US": "Caput XXV. Caeremoniae ante Baptismum, sunt duodecim"
+        "en-US": "Caput XXV. Caeremoniae ante Baptismum, sunt duodecim",
+        "pt-BR": "Capítulo XXV. São doze as cerimônias anteriores ao Batismo"
       }
     },
     {
       "id": "c26",
       "title": {
         "la": "Caput XXVI",
-        "en-US": "Caput XXVI"
+        "en-US": "Caput XXVI",
+        "pt-BR": "Capítulo XXVI"
       }
     },
     {
       "id": "c27",
       "title": {
         "la": "Caput XXVII. De caeremoniis, quce sequuntur Baptismum",
-        "en-US": "Caput XXVII. De caeremoniis, quce sequuntur Baptismum"
+        "en-US": "Caput XXVII. De caeremoniis, quce sequuntur Baptismum",
+        "pt-BR": "Capítulo XXVII. Das cerimônias que se seguem ao Batismo"
       }
     }
   ]
