@@ -63,11 +63,12 @@ const paginatorSrc = paginatorRaw
   // translation actually changes — the compositor's job.
   // A chapter arrives as its whole document and loads through `srcdoc`, not as
   // a blob: URL in `src`. The host page has an opaque origin (the WebView loads
-  // it with base URL about:blank), so its blobs are blob:null URLs, and Chrome
-  // (desktop 157, and the Android WebView on the phones that reported it) hangs
-  // the renderer when the load handler reads `contentDocument` of an iframe
-  // that was in the page before it navigated to one: no book opened on those
-  // phones, at any fallback level. A srcdoc document shares the host's origin.
+  // it with base URL about:blank), so its blobs are blob:null URLs. When the
+  // load handler reads `contentDocument` of an iframe that was in the page
+  // before it navigated to one, newer Chromium kills the renderer (Android
+  // WebView 161: a failed CHECK in binding_security.cc; desktop Chrome 157
+  // hangs instead): no book opened on those phones, at any fallback level.
+  // A srcdoc document shares the host's origin.
   .replace('this.#iframe.src = src', 'this.#iframe.srcdoc = src')
   .replace(
     'x => element[scrollProp] = x',
