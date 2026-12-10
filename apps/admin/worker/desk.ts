@@ -502,8 +502,11 @@ export function createDesk(env: Env, target: Desk['target']) {
             .filter(Boolean)
             .join(' '),
         ) || 'church'
+      // A range rather than `LIKE 'base-%'`: D1 refuses a LIKE pattern over 50 bytes, which a
+      // church name with its city and state easily makes. '.' is the character after '-'.
       const [rows] = await d1.query(
-        `SELECT id FROM church WHERE id = ${lit(base)} OR id LIKE ${lit(`${base}-%`)}`,
+        `SELECT id FROM church WHERE id = ${lit(base)}
+         OR (id >= ${lit(`${base}-`)} AND id < ${lit(`${base}.`)})`,
       )
       for (const row of rows) taken.add(row.id as string)
       let id = base
