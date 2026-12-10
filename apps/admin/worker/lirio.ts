@@ -308,6 +308,15 @@ export function createLirio(
       seen,
       `Lírio Católico: ${record.nome}${edited}`,
     )
+    // A church created from his record is his from now on: without the link, his next edit to it
+    // would come back as a church we don't hold and be added a second time.
+    if (anchor) {
+      const [[change]] = await d1.query(
+        `SELECT json_extract(r.value, '$.after.id') AS id FROM moderation_change m, json_each(m.records) r
+         WHERE m.id = ${lit(changeId)} AND json_extract(r.value, '$.before') IS NULL LIMIT 1`,
+      )
+      if (change?.id) await match(id, change.id as string)
+    }
     await settle(id, 'applied', changeId)
     return load()
   }
