@@ -174,10 +174,10 @@ export function createLirio(
     }
     const [heldRows, pendingRows] = await d1.query(
       'SELECT lirio_id, updated, church_id, record FROM lirio_church',
-      "SELECT id, lirio_id FROM lirio_item WHERE status = 'pending'",
+      "SELECT id, lirio_id, before FROM lirio_item WHERE status = 'pending'",
     )
     const held = new Map(heldRows.map((row) => [Number(row.lirio_id), row]))
-    const pending = new Map(pendingRows.map((row) => [Number(row.lirio_id), row.id as string]))
+    const pending = new Map(pendingRows.map((row) => [Number(row.lirio_id), row]))
     const baseline = held.size === 0
     const now = new Date().toISOString()
     const statements: string[] = []
@@ -186,15 +186,31 @@ export function createLirio(
     const item = (
       lirioId: number,
       churchId: unknown,
-      before: unknown,
+      before: LirioRecord | undefined,
       after: LirioRecord | null,
-    ) => {
+    ): string[] => {
       const open = pending.get(lirioId)
       // A church already waiting keeps the copy it was first compared with; only his latest moves.
-      if (open) return `UPDATE lirio_item SET after = ${json(after)} WHERE id = ${lit(open)}`
-      return `INSERT INTO lirio_item (id, lirio_id, church_id, status, before, after, created_at)
+      const from = open
+        ? ((JSON.parse(open.before as string) as LirioRecord | null) ?? undefined)
+        : before
+      // An edit only to what we don't take from him (his pin, his neighbourhood), or one he took
+      // back, leaves nothing to decide: closed at once, or it would wait unseen on the desk.
+      const idle = after !== null && from !== undefined && lirioChanges(from, after).length === 0
+      if (open) {
+        return [
+          idle
+            ? `UPDATE lirio_item SET after = ${json(after)}, status = 'skipped',
+               settled_at = ${lit(now)} WHERE id = ${lit(open.id as string)}`
+            : `UPDATE lirio_item SET after = ${json(after)} WHERE id = ${lit(open.id as string)}`,
+        ]
+      }
+      if (idle) return []
+      return [
+        `INSERT INTO lirio_item (id, lirio_id, church_id, status, before, after, created_at)
         VALUES (${lit(crypto.randomUUID())}, ${lirioId}, ${lit(churchId ?? null)}, 'pending',
-        ${json(before)}, ${json(after)}, ${lit(now)})`
+        ${json(before)}, ${json(after)}, ${lit(now)})`,
+      ]
     }
 
     const fresh = records.filter((record) => !held.has(record.id))
@@ -209,7 +225,7 @@ export function createLirio(
            VALUES (${record.id}, ${json(record)}, ${lit(updated)}, ${lit(churchId)})`,
         )
         if (!baseline) {
-          statements.push(item(record.id, churchId, null, record))
+          statements.push(...item(record.id, churchId, undefined, record))
           counts.added++
         }
         continue
@@ -218,15 +234,16 @@ export function createLirio(
       statements.push(
         `UPDATE lirio_church SET record = ${json(record)}, updated = ${lit(updated)}
          WHERE lirio_id = ${record.id}`,
-        item(record.id, prior.church_id, JSON.parse(prior.record as string), record),
       )
-      counts.changed++
+      const edit = item(record.id, prior.church_id, JSON.parse(prior.record as string), record)
+      statements.push(...edit)
+      if (edit.length > 0) counts.changed++
     }
     const present = new Set(records.map((record) => record.id))
     for (const [lirioId, prior] of held) {
       if (present.has(lirioId)) continue
       statements.push(
-        item(lirioId, prior.church_id, JSON.parse(prior.record as string), null),
+        ...item(lirioId, prior.church_id, JSON.parse(prior.record as string), null),
         `DELETE FROM lirio_church WHERE lirio_id = ${lirioId}`,
       )
       counts.removed++
