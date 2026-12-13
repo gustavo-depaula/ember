@@ -91,8 +91,8 @@
 			},
 			"description": {
 				"body": {
-					"en-US": "Five decades vocally each day and the mysteries contemplated — and the three Hail Marys that close the night.",
-					"pt-BR": "Cinco dezenas rezadas vocalmente cada dia e os mistérios contemplados — e as três Ave-Marias que encerram a noite."
+					"en-US": "Five decades vocally each day and the mysteries contemplated, the Memorare, the three Hail Marys that close the night, and the Hail Holy Queen on Saturdays.",
+					"pt-BR": "Cinco dezenas rezadas vocalmente cada dia e os mistérios contemplados, o Lembrai-vos, as três Ave-Marias que encerram a noite e a Salve Rainha aos sábados."
 				}
 			},
 			"blocks": [
@@ -103,7 +103,8 @@
 				},
 				{ "kind": "item", "ref": "practice/three-hail-marys-opus-dei" },
 				{ "kind": "item", "ref": "practice/contemplation-of-the-mysteries" },
-				{ "kind": "item", "ref": "practice/hail-holy-queen" }
+				{ "kind": "item", "ref": "practice/hail-holy-queen" },
+				{ "kind": "item", "ref": "practice/memorare" }
 			]
 		},
 		{
@@ -126,13 +127,13 @@
 		{
 			"id": "weekly",
 			"title": {
-				"en-US": "Weekly",
-				"pt-BR": "Semanal"
+				"en-US": "Weekly and Monthly",
+				"pt-BR": "Na Semana e no Mês"
 			},
 			"description": {
 				"body": {
-					"en-US": "Beyond the daily norms: the sacrament of confession each week, even without grave matter.",
-					"pt-BR": "Para além das normas diárias: o sacramento da confissão cada semana, mesmo sem matéria grave."
+					"en-US": "Beyond the daily norms: confession each week, even without grave matter; Psalm 2 on Tuesdays; the Adoro te devote on Thursdays; and the Athanasian Creed on the third Sunday of the month.",
+					"pt-BR": "Para além das normas diárias: a confissão cada semana, mesmo sem matéria grave; o Salmo 2 às terças; o Adoro-te devotamente às quintas; e o Símbolo Atanasiano no terceiro domingo do mês."
 				}
 			},
 			"blocks": [
@@ -140,7 +141,10 @@
 					"kind": "item",
 					"ref": "practice/confession",
 					"seeAlso": ["collection/confession-and-conversion"]
-				}
+				},
+				{ "kind": "item", "ref": "practice/psalm-2" },
+				{ "kind": "item", "ref": "practice/adoro-te-devote" },
+				{ "kind": "item", "ref": "practice/athanasian-creed" }
 			]
 		},
 		{

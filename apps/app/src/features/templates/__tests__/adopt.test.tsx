@@ -35,9 +35,12 @@ describe('adoptTemplate', () => {
     const { slotKeys } = await adoptTemplate(opusDei)
 
     expect(slotKeys).toHaveLength(opusDei.practices.length)
-    expect(slots()).toHaveLength(19)
-    // Customs wait to be picked: none comes with the rule.
-    expect(slotsOf('practice/memorare')).toEqual([])
+    expect(slots()).toHaveLength(23)
+    expect(parseSchedule(slotsOf('practice/athanasian-creed')[0].schedule)).toMatchObject({
+      type: 'nth-weekday',
+      n: [3],
+      day: 0,
+    })
     // One practice listed twice keeps two times.
     expect(slotsOf('practice/mental-prayer-opus-dei').map((s) => s.time)).toEqual([
       '07:30',
@@ -87,12 +90,21 @@ describe('adoptTemplate', () => {
   }, 30_000)
 
   it('adopts the picked customs with the rule, on their own days', async () => {
+    // A rule with three customs to pick, of which two are picked.
+    const beginner = await template('beginner-minimum')
     const opusDei = await template('opus-dei')
-    const psalm2 = opusDei.customs?.findIndex((c) => c.ref === 'psalm-2') ?? -1
-    const creed = opusDei.customs?.findIndex((c) => c.ref === 'athanasian-creed') ?? -1
-    await adoptTemplate(withCustoms(opusDei, new Set([psalm2, creed])))
+    const custom = (ref: string) => {
+      const found = opusDei.practices.find((p) => p.ref === ref)
+      if (!found) throw new Error(`no ${ref}`)
+      return { ...found, tier: 'ideal' as const }
+    }
+    const withThree = {
+      ...beginner,
+      customs: [custom('psalm-2'), custom('memorare'), custom('athanasian-creed')],
+    }
+    await adoptTemplate(withCustoms(withThree, new Set([0, 2])))
 
-    expect(slots()).toHaveLength(21)
+    expect(slots()).toHaveLength(beginner.practices.length + 2)
     expect(parseSchedule(slotsOf('practice/psalm-2')[0].schedule)).toMatchObject({
       type: 'days-of-week',
       days: [2],
