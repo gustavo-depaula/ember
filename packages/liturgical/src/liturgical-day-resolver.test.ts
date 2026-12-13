@@ -177,3 +177,64 @@ describe('resolveLiturgicalDay', () => {
     })
   })
 })
+
+describe('Divine Intimacy in Advent', () => {
+  const diMap: LiturgicalDayMap = JSON.parse(
+    readFileSync(
+      resolve(__dirname, '../../..', 'content/practices/intimita-divina/data/liturgical-map.json'),
+      'utf8',
+    ),
+  )
+
+  it('gives every Advent day of 2022–2032 a meditation of its own, never a reserve', () => {
+    for (let year = 2022; year <= 2032; year++) {
+      for (let n = 27; n <= 54; n++) {
+        const day = d(year, 11, n) // Nov 27 (earliest Advent) through Dec 24
+        const temporal = byCategory(resolveLiturgicalDay(day, diMap), 'temporal')
+        expect(diMap.reserves, day.toDateString()).not.toContain(temporal[0]?.id)
+      }
+    }
+  })
+
+  it('reads week 2 as printed, with the Immaculate Conception also on Dec 8', () => {
+    // 2027: Dec 8 is the Wednesday of the 2nd week; the book prints meditation 9 as Monday.
+    const week = [6, 7, 8, 9, 10, 11].map((n) => ids(resolveLiturgicalDay(d(2027, 12, n), diMap)))
+    expect(week).toEqual([
+      ['giorno-009'],
+      ['giorno-010'],
+      ['giorno-009', 'giorno-011'],
+      ['giorno-012'],
+      ['giorno-013'],
+      ['giorno-014'],
+    ])
+  })
+
+  // Dates from the Divinum Officium engine (Rubrics 1960), 2024–2034.
+  it.each([
+    ['2024-12-29', '2025-01-05'],
+    ['2025-12-28', '2026-01-04'],
+    ['2026-12-27', '2027-01-03'],
+    ['2027-12-26', '2028-01-02'],
+    ['2028-12-31', '2029-01-02'],
+    ['2029-12-30', '2030-01-02'],
+    ['2030-12-29', '2031-01-05'],
+    ['2033-12-30', '2034-01-02'],
+  ])('offers the Sunday within the Octave on %s and the Holy Name on %s', (octave, holyName) => {
+    const feastOn = (iso: string) => {
+      const [y, m, day] = iso.split('-').map(Number)
+      return byCategory(resolveLiturgicalDay(d(y, m, day), diMap), 'feast').map((e) => e.id)
+    }
+    expect(feastOn(octave)).toEqual(['giorno-034'])
+    expect(feastOn(holyName)).toEqual(['giorno-037'])
+    const year = Number(holyName.slice(0, 4))
+    for (const n of [2, 3, 4, 5].filter((n) => `${year}-01-0${n}` !== holyName))
+      expect(byCategory(resolveLiturgicalDay(d(year, 1, n), diMap), 'feast')).toEqual([])
+  })
+
+  it('leads Dec 22 with its dated meditation and offers it once', () => {
+    // 2024: Dec 22 is the 4th Sunday of Advent.
+    expect(ids(resolveLiturgicalDay(d(2024, 12, 22), diMap))).toEqual(['giorno-026', 'giorno-022'])
+    // 2027: Dec 22 is a Wednesday after the 4th week's own meditations.
+    expect(ids(resolveLiturgicalDay(d(2027, 12, 23), diMap))).toEqual(['giorno-027'])
+  })
+})

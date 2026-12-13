@@ -131,6 +131,27 @@ function isLastSundayOfOctober(date: Date): boolean {
   return dayOfMonth >= 25 && dayOfMonth <= 31
 }
 
+// The EF Sunday within the Octave of Christmas: the Sunday of Dec 26–31, else Dec 30.
+function isSundayWithinChristmasOctave(date: Date): boolean {
+  if (date.getMonth() !== 11) return false
+  const dayOfMonth = date.getDate()
+  if (dayOfMonth < 26) return false
+  if (date.getDay() === 0) return true
+  const christmasIsSunday = new Date(date.getFullYear(), 11, 25).getDay() === 0
+  return christmasIsSunday && dayOfMonth === 30
+}
+
+// The EF feast of the Holy Name: the Sunday of Jan 2–5, else Jan 2.
+function isHolyName(date: Date): boolean {
+  if (date.getMonth() !== 0) return false
+  const dayOfMonth = date.getDate()
+  if (dayOfMonth < 2 || dayOfMonth > 5) return false
+  if (date.getDay() === 0) return true
+  // Jan 2–5 holds no Sunday when the Sunday is Jan 1, 6 or 7 (Jan 1 a Sunday, Tuesday or Monday).
+  const jan1 = new Date(date.getFullYear(), 0, 1).getDay()
+  return dayOfMonth === 2 && jan1 <= 2
+}
+
 function expandEntry(
   entry: DayMapEntry | undefined,
   category: ResolvedDayEntry['category'],
@@ -200,6 +221,12 @@ export function resolveLiturgicalDay(date: Date, map: LiturgicalDayMap): Resolve
   if (!feastEntry && isLastSundayOfOctober(date)) {
     feastEntry = map.feasts['movable/last-sunday-october']
   }
+  if (!feastEntry && isSundayWithinChristmasOctave(date)) {
+    feastEntry = map.feasts['movable/sunday-within-christmas-octave']
+  }
+  if (!feastEntry && isHolyName(date)) {
+    feastEntry = map.feasts['movable/holy-name']
+  }
   if (!feastEntry) {
     feastEntry = map.feasts[dateKey]
   }
@@ -228,10 +255,14 @@ export function resolveLiturgicalDay(date: Date, map: LiturgicalDayMap): Resolve
   const weekdayOfMonthKey = getWeekdayOfMonthKey(date)
   pushAdditional(map.weekdaysOfMonths?.[weekdayOfMonthKey])
 
-  // Build flat array: feast first, then temporal, then additional
-  return [
+  // Feast first, then temporal, then additional. A date can be both a feast and the
+  // temporal fallback (Divine Intimacy's Dec 22–24 lead the day as feasts and also
+  // stand in for the weekdays after the 4th Sunday's own meditations run out), so
+  // each chapter is offered once.
+  const all = [
     ...expandEntry(feastEntry, 'feast'),
     ...expandEntry(temporalEntry, 'temporal'),
     ...additionalEntries.flatMap((e) => expandEntry(e, 'additional')),
   ]
+  return all.filter((entry, i) => all.findIndex((e) => e.id === entry.id) === i)
 }
