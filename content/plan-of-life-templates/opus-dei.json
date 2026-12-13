@@ -207,12 +207,10 @@
         "en-US": "On going to bed, the sign of the cross with holy water, the night placed under Our Lady's protection.",
         "pt-BR": "Ao deitar, o sinal da cruz com água benta, pondo a noite sob a proteção de Nossa Senhora."
       }
-    }
-  ],
-  "customs": [
+    },
     {
       "ref": "memorare",
-      "tier": "ideal",
+      "tier": "essential",
       "schedule": { "type": "daily" },
       "time": "07:40",
       "note": {
@@ -222,7 +220,7 @@
     },
     {
       "ref": "psalm-2",
-      "tier": "ideal",
+      "tier": "essential",
       "schedule": { "type": "days-of-week", "days": [2] },
       "time": "06:30",
       "note": {
@@ -232,7 +230,7 @@
     },
     {
       "ref": "adoro-te-devote",
-      "tier": "ideal",
+      "tier": "essential",
       "schedule": { "type": "days-of-week", "days": [4] },
       "time": "06:30",
       "note": {
@@ -242,7 +240,7 @@
     },
     {
       "ref": "athanasian-creed",
-      "tier": "ideal",
+      "tier": "essential",
       "schedule": { "type": "nth-weekday", "n": [3], "day": 0 },
       "time": "08:00",
       "note": {

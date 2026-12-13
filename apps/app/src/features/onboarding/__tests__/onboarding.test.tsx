@@ -170,11 +170,9 @@ describe('the plan of the Work', () => {
   it('moves confession to Friday, silences one norm, and schedules the rest', async () => {
     const { screen, user } = await boot({ language: 'pt-BR' })
     await user.click(await screen.findByTestId('onboarding-reason-obra'))
-    // One custom picked beside the norms: Psalm 2 on Tuesdays.
-    await user.click(await screen.findByTestId('template-custom-psalm-2'))
-    await user.click(await screen.findByRole('button', { name: 'Adotar este plano e 1 costume' }))
+    await user.click(await screen.findByRole('button', { name: 'Adotar este plano' }))
     await expect.poll(currentPath).toBe('/onboarding/reminders')
-    expect(plan()).toHaveLength(20)
+    expect(plan()).toHaveLength(23)
 
     await user.click(await screen.findByTestId('reminder-day-practice/confession'))
     await user.click(await screen.findByTestId('reminder-weekday-5'))
@@ -187,17 +185,19 @@ describe('the plan of the Work', () => {
     await expect.poll(currentPath).toBe('/onboarding/pray')
 
     expect(parseNotifyConfig(slotOf('practice/preces-opus-dei')?.notify)).toBeUndefined()
-    // Sixteen daily norms ring, the muted one does not; confession rings on
-    // Friday, the Salve Regina on Saturday, the psalm on Tuesday.
-    expect(slotsRinging('daily')).toBe(16)
+    // Seventeen daily norms ring, the muted one does not; confession rings on
+    // Friday, the Salve Regina on Saturday, the psalm on Tuesday, the Adoro te
+    // on Thursday.
+    expect(slotsRinging('daily')).toBe(17)
     expect(triggersOfType('weekly').map((r) => r.trigger)).toEqual(
       expect.arrayContaining([
         expect.objectContaining({ weekday: 6, hour: 10, minute: 0 }),
         expect.objectContaining({ weekday: 7, hour: 18, minute: 15 }),
         expect.objectContaining({ weekday: 3, hour: 6, minute: 30 }),
+        expect.objectContaining({ weekday: 5, hour: 6, minute: 30 }),
       ]),
     )
-    expect(triggersOfType('weekly')).toHaveLength(3)
+    expect(triggersOfType('weekly')).toHaveLength(4)
     expect(scheduled().some((r) => r.content.title?.match(/Preces/))).toBe(false)
   }, 60_000)
 })
