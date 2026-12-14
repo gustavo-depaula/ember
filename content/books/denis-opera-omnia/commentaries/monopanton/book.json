@@ -24,7 +24,8 @@
     }
   ],
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "toc": [
     {
@@ -620,8 +621,30 @@
       }
     }
   ],
-  "commentsOn": ["romans", "1-corinthians", "2-corinthians", "galatians", "ephesians", "philippians", "colossians", "1-thessalonians", "2-thessalonians", "1-timothy", "2-timothy", "titus", "philemon", "hebrews"],
+  "commentsOn": [
+    "romans",
+    "1-corinthians",
+    "2-corinthians",
+    "galatians",
+    "ephesians",
+    "philippians",
+    "colossians",
+    "1-thessalonians",
+    "2-thessalonians",
+    "1-timothy",
+    "2-timothy",
+    "titus",
+    "philemon",
+    "hebrews"
+  ],
   "arrived": {
     "la": "2026-10-21"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
+    }
   }
 }
