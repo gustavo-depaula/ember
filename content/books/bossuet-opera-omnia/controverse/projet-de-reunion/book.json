@@ -18,13 +18,19 @@
   },
   "composed": "1691",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/projet-de-reunion",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,13 +47,15 @@
     {
       "id": "france",
       "title": {
-        "fr-FR": "Projet de réunion avec les protestants de France"
+        "fr-FR": "Projet de réunion avec les protestants de France",
+        "pt-BR": "Projeto de reunião com os protestantes da França"
       },
       "children": [
         {
           "id": "france-recueil",
           "title": {
-            "fr-FR": "Recueil de lettres et de pièces concernant un projet de réunion des protestants de France à l’Église catholique"
+            "fr-FR": "Recueil de lettres et de pièces concernant un projet de réunion des protestants de France à l’Église catholique",
+            "pt-BR": "Coletânea de cartas e documentos relativos a um projeto de reunião dos protestantes da França com a Igreja católica"
           }
         }
       ]
@@ -55,49 +63,57 @@
     {
       "id": "allemagne",
       "title": {
-        "fr-FR": "Projet de réunion avec les protestants d’Allemagne : les dissertations"
+        "fr-FR": "Projet de réunion avec les protestants d’Allemagne : les dissertations",
+        "pt-BR": "Projeto de reunião com os protestantes da Alemanha: as dissertações"
       },
       "children": [
         {
           "id": "premiere-partie-dissertations",
           "title": {
-            "fr-FR": "Recueil de dissertations et de lettres sur un projet de réunion des protestants d’Allemagne : première partie, les dissertations"
+            "fr-FR": "Recueil de dissertations et de lettres sur un projet de réunion des protestants d’Allemagne : première partie, les dissertations",
+            "pt-BR": "Coletânea de dissertações e cartas sobre um projeto de reunião dos protestantes da Alemanha: primeira parte, as dissertações"
           }
         },
         {
           "id": "regles",
           "title": {
-            "fr-FR": "Règles touchant la réunion générale des chrétiens"
+            "fr-FR": "Règles touchant la réunion générale des chrétiens",
+            "pt-BR": "Regras relativas à reunião geral dos cristãos"
           }
         },
         {
           "id": "projet-de-reunion",
           "title": {
-            "fr-FR": "Projet de réunion"
+            "fr-FR": "Projet de réunion",
+            "pt-BR": "Projeto de reunião"
           }
         },
         {
           "id": "reflexions-sur-molanus",
           "title": {
-            "fr-FR": "Réflexions de Monsieur l’évêque de Meaux sur l’écrit de M. l’abbé Molanus"
+            "fr-FR": "Réflexions de Monsieur l’évêque de Meaux sur l’écrit de M. l’abbé Molanus",
+            "pt-BR": "Reflexões do Senhor bispo de Meaux sobre o escrito do Sr. abade Molanus"
           }
         },
         {
           "id": "nouvelle-explication",
           "title": {
-            "fr-FR": "Nouvelle explication de la méthode qu’on doit suivre pour parvenir à la réunion des Églises"
+            "fr-FR": "Nouvelle explication de la méthode qu’on doit suivre pour parvenir à la réunion des Églises",
+            "pt-BR": "Nova explicação do método que se deve seguir para chegar à reunião das Igrejas"
           }
         },
         {
           "id": "resultat-controverse",
           "title": {
-            "fr-FR": "Résultat d’une controverse touchant l’Eucharistie, et jugement sur ce résultat"
+            "fr-FR": "Résultat d’une controverse touchant l’Eucharistie, et jugement sur ce résultat",
+            "pt-BR": "Resultado de uma controvérsia relativa à Eucaristia e juízo sobre esse resultado"
           }
         },
         {
           "id": "sentence-observations",
           "title": {
-            "fr-FR": "Sentence exécutoire du concile de Bâle, et observations de M. de Leibniz"
+            "fr-FR": "Sentence exécutoire du concile de Bâle, et observations de M. de Leibniz",
+            "pt-BR": "Sentença executória do concílio de Basileia e observações do Sr. de Leibniz"
           }
         }
       ]
@@ -105,37 +121,43 @@
     {
       "id": "lettres",
       "title": {
-        "fr-FR": "Projet de réunion avec les protestants d’Allemagne : la correspondance avec Leibniz"
+        "fr-FR": "Projet de réunion avec les protestants d’Allemagne : la correspondance avec Leibniz",
+        "pt-BR": "Projeto de reunião com os protestantes da Alemanha: a correspondência com Leibniz"
       },
       "children": [
         {
           "id": "lettres-1-10",
           "title": {
-            "fr-FR": "Lettres I-X"
+            "fr-FR": "Lettres I-X",
+            "pt-BR": "Cartas I-X"
           }
         },
         {
           "id": "lettres-11-30",
           "title": {
-            "fr-FR": "Lettres XI-XXX"
+            "fr-FR": "Lettres XI-XXX",
+            "pt-BR": "Cartas XI-XXX"
           }
         },
         {
           "id": "lettres-31-46",
           "title": {
-            "fr-FR": "Lettres XXXI-XLVI"
+            "fr-FR": "Lettres XXXI-XLVI",
+            "pt-BR": "Cartas XXXI-XLVI"
           }
         },
         {
           "id": "lettres-47-48",
           "title": {
-            "fr-FR": "Lettres XLVII-XLVIII"
+            "fr-FR": "Lettres XLVII-XLVIII",
+            "pt-BR": "Cartas XLVII-XLVIII"
           }
         },
         {
           "id": "lettres-49-52",
           "title": {
-            "fr-FR": "Lettres XLIX-LII"
+            "fr-FR": "Lettres XLIX-LII",
+            "pt-BR": "Cartas XLIX-LII"
           }
         }
       ]
