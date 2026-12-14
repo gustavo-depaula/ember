@@ -44,17 +44,7 @@ Il l’engage à ne pas différer son retour à Cambrai, et le charge de diverse
 
 A Anvain, 19 octobre 1701.
 
-Je profite de l’occasion de M. le duc de Charost , mon cher Panta [^4], pour vous donner de mes nouvelles. Je fais mes visites sous les tristes Hyades ou sous l’aqueux Orion. Je tiendrai bon le plus tard que je pourrai ; mais , à la fin , il faudra regagner nos Pénates. M. le Prieur rétrécit son haut de chausses à Tournai. J’y retourne prêcher dimanche, Vous pouvez compter que, si je n’arrive pas à Cambrai pour la Toussaint, au moins j’y arriverai deux jours après. M. le duc de Charost, à qui je donne vingt louis , vous les donnera à Paris. Ainsi vous aurez quelque petit secours; mais je ne \eux pas
-
-Sur un prére|jleiir (|ue désiroit pour s(in Mis la iiucliess«> d’Aremberg.
-
-A Cuiiilinii
-
-J’ai corrigé mon thème, mon cher ne\eu : vos raisons me paroissoient bonnes . mais il faut céder à autrui. J’ai écrit à l’amie de M. de
-
-’ f.a du» hom- (l’Ari’inlM ri{ — - l/ulibi’ (le Sainl-H4ini «i« - voit eiilni, luiiinii- pn-ciplpur, c\wi la ilurlicsse ilAoïMbcrB, pdiir r<’m|ilaicr un aulrp pcrUsiasIitiui- ^\^l’\ voiitiil d’lili’iii un caiioiiical ilc Li-u/c , i-n Hainaut. (>l al>ln’- ilo Sainl-Ronii i’nI le ininir’ i|ni ilnici’a l’i^diliun iii Triiiiiiiqiif |>uliliw en I7(>l. V.iyr; iliiii» \’llisl. lit. dr lin., i’ pari.. ;i|.|i.’n.li(r «le Tari. •4.. ii. I."i. VOvc/. aussi, dans les Lfllirs (lirrrsrs, Ir-, IpIIii’s a l’aldtc ili- i.uii(]t.-run , des |h si’|il<-nil’P t-l H ordini; I70J. — ’ Sœur di- Tal»’ de Hcauninnl; l’ilr aviùl opousi- M. (Il- (Livry, s.’crciaiif «lu \Un. — ’ Paiiln i-sl l°alirP|{u di- PanUiUuii, uoiu di- I>ai>liMiu’ ilc l’abba di- Boauuiuut.
-
-\ous en envoyer trop , de peur que vous ne demeuriez trop long-temps loin de nous. Je compte que vous ne reviendrez point sans le vénérable M. Ludon : vous seriez mal reçu sans lui. Mille amitiés à votre sœur. N’oubliez pas , je vous prie, les livres de M. du Bellay. Je voudrois bien aussi les œuvres de sainte Catherine de Sienne. Mille fois tout à mon cher et unique Pantaléon.
+Je profite de l’occasion de M. le duc de Charost , mon cher Panta [^4], pour vous donner de mes nouvelles. Je fais mes visites sous les tristes Hyades ou sous l’aqueux Orion. Je tiendrai bon le plus tard que je pourrai ; mais , à la fin , il faudra regagner nos Pénates. M. le Prieur rétrécit son haut de chausses à Tournai. J’y retourne prêcher dimanche, Vous pouvez compter que, si je n’arrive pas à Cambrai pour la Toussaint, au moins j’y arriverai deux jours après. M. le duc de Charost, à qui je donne vingt louis , vous les donnera à Paris. Ainsi vous aurez quelque petit secours; mais je ne veux pas vous en envoyer trop , de peur que vous ne demeuriez trop long-temps loin de nous. Je compte que vous ne reviendrez point sans le vénérable M. Ludon : vous seriez mal reçu sans lui. Mille amitiés à votre sœur. N’oubliez pas , je vous prie, les livres de M. du Bellay. Je voudrois bien aussi les œuvres de sainte Catherine de Sienne. Mille fois tout à mon cher et unique Pantaléon.
 
 ## Lii. au même
 
@@ -162,9 +152,11 @@ Je vous prie de dire à M. le prévôt , que je viens d’écrire selon ses inte
 
 Vous ne me mandez rien sur Dubreuil et Le Brun ; il ne faut rien plâtrer, ni faire à demi. Il faut que tout soit fini d’une manière ou d’autre avant mon retour. Tout à mon Panta. J’embrasse le vénérable jusqu’à l’étouffer. Il me tarde bien de le remettre en selle, dussiez-vous l’appeler baron , et le charger de mottes. Mille amitiés aux jeunes Péripatéticiens.
 
-1 On s’ofcupoit alors i» Riimc de rull’air ils iciTinoiiics (liiiiiiisi’s. I,a iIccisiDii de la i’oii(jrôfjali(iii ne fui donnée iiu’eii iiovenibic 1704.
+## Lx. au même
 
-A Bavay, où se (rouvent aqueducs et médailles anliques , 28 mai 1702.
+Divers avis et nouvelles de famille.
+
+A Bavay, où se trouvent aqueducs et médailles antiques , 28 mai 1702.
 
 La drogue pour les yeux est venue trop tard, Dieu merci ; mais si vous en aviez une pour le rhume , elle seroit la bienvenue. Peut-être arriveroit-elle trop tard, aussi bien que l’autre ; car je me suis senti aujourd’hui moins encatharré. La poudre des chemins , et les crieries d’église en église ne sont sucre d’orge.
 

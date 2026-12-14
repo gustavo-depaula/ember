@@ -280,23 +280,11 @@ Bonjour, cher fanfan. Achève doucement de te guérir : grande précaution pour 
 
 Madame la comtesse de Rupelmonde veut bien se charger de cette lettre. Tout à jamais à mon très-cher fanfan. Je t’aime de plus en plus, et je veux que tu m’aimes , à condition que tu ne m’aimeras qu’en Dieu , et que je ne t’aimerai que pour lui.
 
-CLXVI.
+## Clxvi. au même
 
-## Au meme
+Il lui donne ses idées sur la manière d’accepter la bulle qu’on attendoit de Rome contre le livre du P. Quesnel[^16]. Il l’exhorte au parfait abandon.
 
-lui donne ses idées sur la manière d’accepter la bulle giron attendait de Rome coulre le livre du P. Quesnel *. Il l’exlioitc au parfait abandon.
-
-CLXV.
-
-## Au même
-
-Il craint pour madame? de Clievry l.i voyage de Cliaulnes, cl veut qu’elle s’en rapporte là-dessus au médecin.
-
-A Caiiiliiiii, 20 aoiil 171:!.
-
-RùNJOiR, cher fanfan. Achève doucement de te guérir : grande précaution pour le régime juscju’au bout; beaucoup de tranquillité, de patience , de gaîté, de docilité cl de souplesse dans la main de Dieu. Je penserai a>i\ petites couunissions que je puis avoir à le donner avant
-
-LunJi, Il seplouibre 1713.
+Lundi, 11 septembre 1713.
 
 Je me sers de la voie sûre de M. Bourdon (*P. Le Tellier*) pour t’écrire en liberté , mon très-cher fanfan. Je compte de te loger dans ma petite chambre grise , où tu as long-temps demeuré : on ne t’y fera aucun bruit. Nous nous coucherons vers les neuf heures et demie : le matin, j’irai dire la messe sans t’éveiller, et nous ne te verrons au retour, que quand tu ne pourras plus dormir. Voilà ce qui me paroit le plus convenable. De ma part , je ne serai ni incommodé ni gêné en rien : tu peux t’en fier à moi.
 

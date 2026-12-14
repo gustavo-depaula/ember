@@ -28,11 +28,7 @@ V. Itaque non tantùm de Janseniana controversia, sed de ipsa summa christianœ 
 
 Quod autem maximè attendendum mihi videtur, Jansenii discipuli , hoc totum ab apostolica sede comprobatum jactitant, quod ipsa non condemnavit. Unde operœ pretium est, ut severissimè condemnetur, quidquid ipsi contra sanœ doctrinœ temperamenta licentiùs scriptitant. Exempli causâ, triumphum sibi ipsis decernunt , quòd censuram omnem effugerint *quinque Articuli*[^1] ab ipsis olim Convenensi episcopo traditi, qui deinde Romam missi sunt. Eo tamen ipso in opere , qui *Via Pacis* inscribitur , quasi rata a summo pontifice nunc venditant, quœque Lovanii hisce annis scripta et excusa, ab apostolica sede damnata sunt. Quin etiam scriptor ille confidentissimus , sanctissimum Patrem passim compellat ut singula vel confirmet vel respuat ; quasi ex silentio interpellati judicis arrogaturus sibi tacitam sui dogmatis confirmationem. Jam verò connivere et dissimulare quid esset, nisi effrenœ licentiœ blandiri? Absit, ut ad Cyprianum scribebat Ecclesia mater ac magistra[^2], « absit ab Ecclesia Romana vigorem suum tam profanâ facilitate dimittere, et nervos severitatis, eversâ fidei majestate, dissolvere? »
 
-Quod autcm tauta inler mala mœrenlem
-
-' Epist. inl. Cijpr. xxxi : fn^. 13, cdil. Baluî.
-
-aiiiiiuiin levât, boc ununi est, scilicel magnaiiiini poulillcis saiiienlia, qua; singula loco et lemporc agenda appriuic novit. Hœc omnia eo liberiùs quo tutiùs, tuâ perspectâ prudentiâ, et erga me benevolentiâ, clam committo. Cœterùm veniam oro, quod epistolam , fusiùs ac properè scriptam, puriore charta non transcribam, manu jam defessâ, neque secretario transcribendam credere velim. Perenni cum animi cultu , intimâ gratitudine, et singulari observantiâ ero,
+Quod autem tanta inter mala mœrentem animum levat, hoc unum est, scilicet magnanimi pontificis sapientia , quœ singula loco et tempore agenda apprime novit. Hœc omnia eo liberiùs quo tutiùs, tuâ perspectâ prudentiâ, et erga me benevolentiâ, clam committo. Cœterùm veniam oro, quod epistolam , fusiùs ac properè scriptam, puriore charta non transcribam, manu jam defessâ, neque secretario transcribendam credere velim. Perenni cum animi cultu , intimâ gratitudine, et singulari observantiâ ero,
 
 Eminentissime Domine ,
 
