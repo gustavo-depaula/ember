@@ -12,19 +12,25 @@
     "pt-BR": "São Boaventura"
   },
   "description": {
-    "la": "Septem quaestiones disputatae de scientia Christi, ubi de scientia divina, de ideis, de cognitione Christi secundum naturam humanam. Textus ex editione Quaracchi (Opera omnia V, 1891), ex scanno OCR, sine notis criticis.",
+    "la": "Septem quaestiones disputatae de scientia Christi, ubi de scientia divina, de ideis, de cognitione Christi secundum naturam humanam. Textus ex editione Quaracchi (Opera omnia V, 1891), ex scanno OCR, sine notis criticis. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
     "en-US": "Seven disputed questions on the knowledge of Christ: the divine knowledge of infinite things, the ideas, certitude and wisdom, and what the soul of Christ knew. The text is the Quaracchi edition (Opera omnia V, 1891) from an OCR scan, without the editors’ critical notes.",
-    "pt-BR": "Sete questões disputadas sobre a ciência de Cristo."
+    "pt-BR": "Sete questões disputadas sobre a ciência de Cristo: o conhecimento divino de infinitas coisas, as ideias, a certeza e a sabedoria, e o que a alma de Cristo conhecia. O texto é o da edição de Quaracchi (Opera omnia V, 1891), obtido de uma digitalização por OCR, sem as notas críticas dos editores."
   },
   "composed": "c. 1254",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/quaestiones-disputatae-de-scientia-christi",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1891
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,43 +47,50 @@
     {
       "id": "q01",
       "title": {
-        "la": "Quaestio I"
+        "la": "Quaestio I",
+        "pt-BR": "Questão I"
       }
     },
     {
       "id": "q02",
       "title": {
-        "la": "Quaestio II"
+        "la": "Quaestio II",
+        "pt-BR": "Questão II"
       }
     },
     {
       "id": "q03",
       "title": {
-        "la": "Quaestio III. I>l SCII:NTI CHKISTI QUAKST. 111"
+        "la": "Quaestio III. I>l SCII:NTI CHKISTI QUAKST. 111",
+        "pt-BR": "Questão III"
       }
     },
     {
       "id": "q04",
       "title": {
-        "la": "Quaestio IV"
+        "la": "Quaestio IV",
+        "pt-BR": "Questão IV"
       }
     },
     {
       "id": "q05",
       "title": {
-        "la": "Quaestio V"
+        "la": "Quaestio V",
+        "pt-BR": "Questão V"
       }
     },
     {
       "id": "q06",
       "title": {
-        "la": "Quaestio VI"
+        "la": "Quaestio VI",
+        "pt-BR": "Questão VI"
       }
     },
     {
       "id": "q07",
       "title": {
-        "la": "Quaestio VII"
+        "la": "Quaestio VII",
+        "pt-BR": "Questão VII"
       }
     }
   ]
