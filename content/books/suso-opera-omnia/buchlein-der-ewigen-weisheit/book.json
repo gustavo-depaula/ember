@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "Suso's dialogue between the Servant and Eternal Wisdom on the Passion, suffering, death and the praise of God, in the English of the Richardson edition (1866), after Diepenbrock's German. The Middle High German original (Bihlmeyer 1907) is not yet imported.",
-    "pt-BR": "O diálogo de Suso entre o Servo e a Sabedoria Eterna sobre a Paixão, o sofrimento, a morte e o louvor a Deus, na tradução inglesa da edição Richardson (1866)."
+    "pt-BR": "O diálogo de Suso entre o Servo e a Sabedoria Eterna sobre a Paixão, o sofrimento, a morte e o louvor a Deus, a partir da tradução inglesa da edição Richardson (1866)."
   },
   "composed": "c. 1328-1330",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "suso/buchlein-der-ewigen-weisheit",
   "editions": {
     "en-US": {
       "translator": "Anonymous (Richardson, Derby)",
       "year": 1866
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,133 +44,155 @@
     {
       "id": "prologue",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "part-1",
       "title": {
-        "en-US": "Part One"
+        "en-US": "Part One",
+        "pt-BR": "Primeira Parte"
       },
       "children": [
         {
           "id": "c01",
           "title": {
-            "en-US": "1. How Some Persons Are Unconsciously Attracted by God"
+            "en-US": "1. How Some Persons Are Unconsciously Attracted by God",
+            "pt-BR": "1. Como algumas pessoas são atraídas por Deus sem o saber"
           }
         },
         {
           "id": "c02",
           "title": {
-            "en-US": "2. What Happened Before the Crucifixion"
+            "en-US": "2. What Happened Before the Crucifixion",
+            "pt-BR": "2. O que aconteceu antes da crucifixão"
           }
         },
         {
           "id": "c03",
           "title": {
-            "en-US": "3. How It Was with Him on the Cross According to the Exterior Man"
+            "en-US": "3. How It Was with Him on the Cross According to the Exterior Man",
+            "pt-BR": "3. Como Ele estava na cruz segundo o homem exterior"
           }
         },
         {
           "id": "c04",
           "title": {
-            "en-US": "4. How Very Faithful His Passion Was"
+            "en-US": "4. How Very Faithful His Passion Was",
+            "pt-BR": "4. Quão fiel foi a sua Paixão"
           }
         },
         {
           "id": "c05",
           "title": {
-            "en-US": "5. How the Soul Attains Hearty Repentance, and Gentle Pardon Under the Cross"
+            "en-US": "5. How the Soul Attains Hearty Repentance, and Gentle Pardon Under the Cross",
+            "pt-BR": "5. Como a alma alcança, sob a cruz, um arrependimento cordial e um perdão benigno"
           }
         },
         {
           "id": "c06",
           "title": {
-            "en-US": "6. How Deceitful the Love of This World Is, and How Amiable God Is"
+            "en-US": "6. How Deceitful the Love of This World Is, and How Amiable God Is",
+            "pt-BR": "6. Quão enganoso é o amor deste mundo, e quão amável é Deus"
           }
         },
         {
           "id": "c07",
           "title": {
-            "en-US": "7. How Lovely God Is"
+            "en-US": "7. How Lovely God Is",
+            "pt-BR": "7. Quão encantador é Deus"
           }
         },
         {
           "id": "c08",
           "title": {
-            "en-US": "8. An Explanation Op Three Things Which Most of All Might Be Likely to Be Repugnant to a Loving Heart in God. — One Is, How His Can Appear So Wrathful and Yet Be So Gracious"
+            "en-US": "8. An Explanation Op Three Things Which Most of All Might Be Likely to Be Repugnant to a Loving Heart in God. — One Is, How His Can Appear So Wrathful and Yet Be So Gracious",
+            "pt-BR": "8. Explicação de três coisas que, em Deus, mais poderiam repugnar a um coração amante. — A primeira: como Ele pode parecer tão irado e ser, contudo, tão benigno"
           }
         },
         {
           "id": "c09",
           "title": {
-            "en-US": "9. ^he Second Thing — Why God, After Rejoicing the Heart, Often Withdraws Himself from His Friends, by Which His True Presence Is Made Known"
+            "en-US": "9. ^he Second Thing — Why God, After Rejoicing the Heart, Often Withdraws Himself from His Friends, by Which His True Presence Is Made Known",
+            "pt-BR": "9. A segunda coisa. — Por que Deus, depois de alegrar o coração, muitas vezes se retira dos seus amigos, com o que se dá a conhecer a sua verdadeira presença"
           }
         },
         {
           "id": "c10",
           "title": {
-            "en-US": "10. The Third Thing. — Why God Permits His Friends to Suffer So Much Temporal Suf- Fering"
+            "en-US": "10. The Third Thing. — Why God Permits His Friends to Suffer So Much Temporal Suf- Fering",
+            "pt-BR": "10. A terceira coisa. — Por que Deus permite que os seus amigos padeçam tanto sofrimento temporal"
           }
         },
         {
           "id": "c11",
           "title": {
-            "en-US": "11. On the Everlasting Pains Op Hell"
+            "en-US": "11. On the Everlasting Pains Op Hell",
+            "pt-BR": "11. Das penas eternas do inferno"
           }
         },
         {
           "id": "c12",
           "title": {
-            "en-US": "12. On the Immeasurable Joys Op Heaven"
+            "en-US": "12. On the Immeasurable Joys Op Heaven",
+            "pt-BR": "12. Das alegrias imensuráveis do céu"
           }
         },
         {
           "id": "c13",
           "title": {
-            "en-US": "13. On the Immeasurable Dignity of Temporal Buffering"
+            "en-US": "13. On the Immeasurable Dignity of Temporal Buffering",
+            "pt-BR": "13. Da imensurável dignidade do sofrimento temporal"
           }
         },
         {
           "id": "c14",
           "title": {
-            "en-US": "14. On the Unspeakable Advantages to Be Derived from Meditating on the Divine Passion"
+            "en-US": "14. On the Unspeakable Advantages to Be Derived from Meditating on the Divine Passion",
+            "pt-BR": "14. Das indizíveis vantagens de meditar a Paixão divina"
           }
         },
         {
           "id": "c15",
           "title": {
-            "en-US": "15. From the Fond Caeesses Which the Soul Has Had with God Beneath the Cross, Bhb Returns Again to His Passion*"
+            "en-US": "15. From the Fond Caeesses Which the Soul Has Had with God Beneath the Cross, Bhb Returns Again to His Passion*",
+            "pt-BR": "15. Das ternas carícias que teve com Deus sob a cruz, a alma volta outra vez à Paixão d'Ele"
           }
         },
         {
           "id": "c16",
           "title": {
-            "en-US": "16. On the Wobthy Praise Op the Pure Queen Op Heaven*"
+            "en-US": "16. On the Wobthy Praise Op the Pure Queen Op Heaven*",
+            "pt-BR": "16. Do digno louvor da pura Rainha do céu"
           }
         },
         {
           "id": "c17",
           "title": {
-            "en-US": "17. On the Unutterable Heart-rending Grief 'of the Pure Queen of Heaven"
+            "en-US": "17. On the Unutterable Heart-rending Grief 'of the Pure Queen of Heaven",
+            "pt-BR": "17. Da indizível dor dilacerante da pura Rainha do céu"
           }
         },
         {
           "id": "c18",
           "title": {
-            "en-US": "18. How It Was with Him at That Hour in Regard of His Interior Man"
+            "en-US": "18. How It Was with Him at That Hour in Regard of His Interior Man",
+            "pt-BR": "18. Como Ele estava naquela hora quanto ao homem interior"
           }
         },
         {
           "id": "c19",
           "title": {
-            "en-US": "19. On the Taking Down from Thh Cross"
+            "en-US": "19. On the Taking Down from Thh Cross",
+            "pt-BR": "19. Da descida da cruz"
           }
         },
         {
           "id": "c20",
           "title": {
-            "en-US": "20. On the Lamentable Separation Op the Grave"
+            "en-US": "20. On the Lamentable Separation Op the Grave",
+            "pt-BR": "20. Da lamentável separação do sepulcro"
           }
         }
       ]
@@ -172,37 +200,43 @@
     {
       "id": "part-2",
       "title": {
-        "en-US": "Part Two"
+        "en-US": "Part Two",
+        "pt-BR": "Segunda Parte"
       },
       "children": [
         {
           "id": "c21",
           "title": {
-            "en-US": "21. How We Should Learn to Die, and Op the Nature of an Unprovided Death"
+            "en-US": "21. How We Should Learn to Die, and Op the Nature of an Unprovided Death",
+            "pt-BR": "21. Como devemos aprender a morrer, e da natureza de uma morte desprevenida"
           }
         },
         {
           "id": "c22",
           "title": {
-            "en-US": "22. How One Should Live an Interior and Godly Life"
+            "en-US": "22. How One Should Live an Interior and Godly Life",
+            "pt-BR": "22. Como se deve viver uma vida interior e piedosa"
           }
         },
         {
           "id": "c23",
           "title": {
-            "en-US": "23. How We Ought Lovingly to Receive God"
+            "en-US": "23. How We Ought Lovingly to Receive God",
+            "pt-BR": "23. Como devemos receber a Deus com amor"
           }
         },
         {
           "id": "c24",
           "title": {
-            "en-US": "24. A Prayer to Be Said When Thou Goest to Receive Our Lord's Holy Body"
+            "en-US": "24. A Prayer to Be Said When Thou Goest to Receive Our Lord's Holy Body",
+            "pt-BR": "24. Oração para dizer quando fores receber o santo Corpo de Nosso Senhor"
           }
         },
         {
           "id": "c25",
           "title": {
-            "en-US": "25. How We Should at All Times Praise God"
+            "en-US": "25. How We Should at All Times Praise God",
+            "pt-BR": "25. Como devemos louvar a Deus em todo tempo"
           }
         }
       ]
