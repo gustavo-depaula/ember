@@ -24,7 +24,8 @@
     }
   ],
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "toc": [
     {
@@ -558,8 +559,17 @@
       ]
     }
   ],
-  "commentsOn": ["1-paralipomenon"],
+  "commentsOn": [
+    "1-paralipomenon"
+  ],
   "arrived": {
     "la": "2026-10-21"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
+    }
   }
 }
