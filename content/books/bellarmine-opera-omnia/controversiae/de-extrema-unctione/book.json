@@ -18,13 +18,19 @@
   },
   "composed": "1586",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/controversiae-de-extrema-unctione",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,70 +48,80 @@
       "id": "c01",
       "title": {
         "la": "Caput I. Qui haeretici hoc Sacramentum negarint",
-        "en-US": "Caput I. Qui haeretici hoc Sacramentum negarint"
+        "en-US": "Caput I. Qui haeretici hoc Sacramentum negarint",
+        "pt-BR": "Capítulo I. Quais hereges negaram este Sacramento"
       }
     },
     {
       "id": "c02",
       "title": {
         "la": "Caput II. Probatur ex Scripturis Unctionem infirmorum esse Sacramentum proprie dictum",
-        "en-US": "Caput II. Probatur ex Scripturis Unctionem infirmorum esse Sacramentum proprie dictum"
+        "en-US": "Caput II. Probatur ex Scripturis Unctionem infirmorum esse Sacramentum proprie dictum",
+        "pt-BR": "Capítulo II. Demonstra-se pelas Escrituras que a unção dos enfermos é um Sacramento propriamente dito"
       }
     },
     {
       "id": "c03",
       "title": {
         "la": "Caput III. Refelluntur Haereticorum solutiones ad Scripturam citatam",
-        "en-US": "Caput III. Refelluntur Haereticorum solutiones ad Scripturam citatam"
+        "en-US": "Caput III. Refelluntur Haereticorum solutiones ad Scripturam citatam",
+        "pt-BR": "Capítulo III. Refutam-se as respostas dos hereges à passagem citada da Escritura"
       }
     },
     {
       "id": "c04",
       "title": {
         "la": "Caput IV",
-        "en-US": "Caput IV"
+        "en-US": "Caput IV",
+        "pt-BR": "Capítulo IV"
       }
     },
     {
       "id": "c05",
       "title": {
         "la": "Caput V",
-        "en-US": "Caput V"
+        "en-US": "Caput V",
+        "pt-BR": "Capítulo V"
       }
     },
     {
       "id": "c06",
       "title": {
         "la": "Caput VI. Solvuntur argumenta adversariorum",
-        "en-US": "Caput VI. Solvuntur argumenta adversariorum"
+        "en-US": "Caput VI. Solvuntur argumenta adversariorum",
+        "pt-BR": "Capítulo VI. Responde-se aos argumentos dos adversários"
       }
     },
     {
       "id": "c07",
       "title": {
         "la": "Caput VII. De materia, et forma hujus Sacramenti",
-        "en-US": "Caput VII. De materia, et forma hujus Sacramenti"
+        "en-US": "Caput VII. De materia, et forma hujus Sacramenti",
+        "pt-BR": "Capítulo VII. Da matéria e da forma deste Sacramento"
       }
     },
     {
       "id": "c08",
       "title": {
         "la": "Caput VIII. De effectu hujus Sacramenti",
-        "en-US": "Caput VIII. De effectu hujus Sacramenti"
+        "en-US": "Caput VIII. De effectu hujus Sacramenti",
+        "pt-BR": "Capítulo VIII. Do efeito deste Sacramento"
       }
     },
     {
       "id": "c09",
       "title": {
         "la": "Caput IX. De Ministro, et eo qui suscipit Sacramentum Extremas unctionis",
-        "en-US": "Caput IX. De Ministro, et eo qui suscipit Sacramentum Extremas unctionis"
+        "en-US": "Caput IX. De Ministro, et eo qui suscipit Sacramentum Extremas unctionis",
+        "pt-BR": "Capítulo IX. Do Ministro e de quem recebe o Sacramento da Extrema-unção"
       }
     },
     {
       "id": "c10",
       "title": {
         "la": "Caput X. De Caeremoniis",
-        "en-US": "Caput X. De Caeremoniis"
+        "en-US": "Caput X. De Caeremoniis",
+        "pt-BR": "Capítulo X. Das cerimônias"
       }
     }
   ]
