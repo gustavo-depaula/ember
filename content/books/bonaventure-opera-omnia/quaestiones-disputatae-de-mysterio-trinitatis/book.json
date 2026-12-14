@@ -12,19 +12,25 @@
     "pt-BR": "São Boaventura"
   },
   "description": {
-    "la": "Octo quaestiones disputatae de mysterio Trinitatis, in articulos divisae: Deum esse, simplicitatem, infinitatem, aeternitatem, immutabilitatem, necessitatem, primitatem. Textus ex editione Quaracchi (Opera omnia V, 1891), ex scanno OCR, sine notis criticis.",
+    "la": "Octo quaestiones disputatae de mysterio Trinitatis, in articulos divisae: Deum esse, simplicitatem, infinitatem, aeternitatem, immutabilitatem, necessitatem, primitatem. Textus ex editione Quaracchi (Opera omnia V, 1891), ex scanno OCR, sine notis criticis. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
     "en-US": "Eight disputed questions on the mystery of the Trinity, each in articles: how the existence, simplicity, infinity, eternity, immutability and necessity of God stand with the Trinity of persons. The text is the Quaracchi edition (Opera omnia V, 1891) from an OCR scan, without the editors’ critical notes.",
     "pt-BR": "Oito questões disputadas sobre o mistério da Trindade."
   },
   "composed": "c. 1254",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/quaestiones-disputatae-de-mysterio-trinitatis",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1891
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,49 +47,57 @@
     {
       "id": "q01",
       "title": {
-        "la": "Quaestio I"
+        "la": "Quaestio I",
+        "pt-BR": "Questão I"
       }
     },
     {
       "id": "q02",
       "title": {
-        "la": "Quaestio II"
+        "la": "Quaestio II",
+        "pt-BR": "Questão II"
       }
     },
     {
       "id": "q03",
       "title": {
-        "la": "Quaestio III. Utrum siinul slent trinilas el summa simplicitas"
+        "la": "Quaestio III. Utrum siinul slent trinilas el summa simplicitas",
+        "pt-BR": "Questão III. Se a trindade e a suma simplicidade podem coexistir"
       }
     },
     {
       "id": "q04",
       "title": {
-        "la": "Quaestio IV. Utrum trinitas stet cum summa infinitate"
+        "la": "Quaestio IV. Utrum trinitas stet cum summa infinitate",
+        "pt-BR": "Questão IV. Se a trindade pode coexistir com a suma infinidade"
       }
     },
     {
       "id": "q05",
       "title": {
-        "la": "Quaestio V"
+        "la": "Quaestio V",
+        "pt-BR": "Questão V"
       }
     },
     {
       "id": "q06",
       "title": {
-        "la": "Quaestio VI. Utrum trinitas possit stare cum summa imniutabilitate"
+        "la": "Quaestio VI. Utrum trinitas possit stare cum summa imniutabilitate",
+        "pt-BR": "Questão VI. Se a trindade pode coexistir com a suma imutabilidade"
       }
     },
     {
       "id": "q07",
       "title": {
-        "la": "Quaestio VII. Utrum possit stare trinitas cum summa necessitale"
+        "la": "Quaestio VII. Utrum possit stare trinitas cum summa necessitale",
+        "pt-BR": "Questão VII. Se a trindade pode coexistir com a suma necessidade"
       }
     },
     {
       "id": "q08",
       "title": {
-        "la": "Quaestio VIII. Utrum possit simul stare trinitas cum summa primitate"
+        "la": "Quaestio VIII. Utrum possit simul stare trinitas cum summa primitate",
+        "pt-BR": "Questão VIII. Se a trindade pode coexistir com a suma primazia"
       }
     }
   ]
