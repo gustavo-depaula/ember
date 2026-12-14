@@ -18,13 +18,19 @@
   },
   "composed": "1599",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/de-indulgentiis",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,105 +48,120 @@
       "id": "b1",
       "title": {
         "la": "Liber I",
-        "en-US": "Book I"
+        "en-US": "Book I",
+        "pt-BR": "Livro I"
       },
       "children": [
         {
           "id": "b1c01",
           "title": {
             "la": "Caput I. De nomine indulgentias et jubilaei",
-            "en-US": "Caput I. De nomine indulgentias et jubilaei"
+            "en-US": "Caput I. De nomine indulgentias et jubilaei",
+            "pt-BR": "Capítulo I. Sobre o nome indulgência e jubileu"
           }
         },
         {
           "id": "b1c02",
           "title": {
             "la": "Caput II. Exstare thesaurum aliquem in Ecclesia, qui sit indulgentiarum fundamentum",
-            "en-US": "Caput II. Exstare thesaurum aliquem in Ecclesia, qui sit indulgentiarum fundamentum"
+            "en-US": "Caput II. Exstare thesaurum aliquem in Ecclesia, qui sit indulgentiarum fundamentum",
+            "pt-BR": "Capítulo II. Existe na Igreja um tesouro que é o fundamento das indulgências"
           }
         },
         {
           "id": "b1c03",
           "title": {
             "la": "Caput III. Esse in Ecclesia potestatem applicandi thesaurum satisfactionum, ac per hoc Indulgentias concedendi",
-            "en-US": "Caput III. Esse in Ecclesia potestatem applicandi thesaurum satisfactionum, ac per hoc Indulgentias concedendi"
+            "en-US": "Caput III. Esse in Ecclesia potestatem applicandi thesaurum satisfactionum, ac per hoc Indulgentias concedendi",
+            "pt-BR": "Capítulo III. Existe na Igreja o poder de aplicar o tesouro das satisfações e, por isso, de conceder indulgências"
           }
         },
         {
           "id": "b1c04",
           "title": {
             "la": "Caput IV",
-            "en-US": "Caput IV"
+            "en-US": "Caput IV",
+            "pt-BR": "Capítulo IV"
           }
         },
         {
           "id": "b1c05",
           "title": {
             "la": "Caput V. Quid proprie sit indulgentia, solutione an absolutio",
-            "en-US": "Caput V. Quid proprie sit indulgentia, solutione an absolutio"
+            "en-US": "Caput V. Quid proprie sit indulgentia, solutione an absolutio",
+            "pt-BR": "Capítulo V. O que é propriamente a indulgência: pagamento ou absolvição"
           }
         },
         {
           "id": "b1c06",
           "title": {
             "la": "Caput VI. 'omnino lberalis, posterior vero compensationem aliquam requirat",
-            "en-US": "Caput VI. 'omnino lberalis, posterior vero compensationem aliquam requirat"
+            "en-US": "Caput VI. 'omnino lberalis, posterior vero compensationem aliquam requirat",
+            "pt-BR": "Capítulo VI. Inteiramente liberal, enquanto a posterior requer alguma compensação"
           }
         },
         {
           "id": "b1c07",
           "title": {
             "la": "Caput VII. A quo vinculo per indulgentias solvamur, vel absolvamur",
-            "en-US": "Caput VII. A quo vinculo per indulgentias solvamur, vel absolvamur"
+            "en-US": "Caput VII. A quo vinculo per indulgentias solvamur, vel absolvamur",
+            "pt-BR": "Capítulo VII. De que vínculo somos desligados ou absolvidos pelas indulgências"
           }
         },
         {
           "id": "b1c08",
           "title": {
             "la": "Caput VIII. Solvuntur argumenta contraria",
-            "en-US": "Caput VIII. Solvuntur argumenta contraria"
+            "en-US": "Caput VIII. Solvuntur argumenta contraria",
+            "pt-BR": "Capítulo VIII. Resolvem-se os argumentos contrários"
           }
         },
         {
           "id": "b1c09",
           "title": {
             "la": "Caput IX. De varietate indulgentiarum",
-            "en-US": "Caput IX. De varietate indulgentiarum"
+            "en-US": "Caput IX. De varietate indulgentiarum",
+            "pt-BR": "Capítulo IX. Sobre a variedade das indulgências"
           }
         },
         {
           "id": "b1c10",
           "title": {
             "la": "Caput X. Utilem esse indulgentiam omni hominum generi",
-            "en-US": "Caput X. Utilem esse indulgentiam omni hominum generi"
+            "en-US": "Caput X. Utilem esse indulgentiam omni hominum generi",
+            "pt-BR": "Capítulo X. A indulgência é útil a toda classe de homens"
           }
         },
         {
           "id": "b1c11",
           "title": {
             "la": "Caput XI. Quis possit indulgentias concedere",
-            "en-US": "Caput XI. Quis possit indulgentias concedere"
+            "en-US": "Caput XI. Quis possit indulgentias concedere",
+            "pt-BR": "Capítulo XI. Quem pode conceder indulgências"
           }
         },
         {
           "id": "b1c12",
           "title": {
             "la": "Caput XII. An requiratur causa justa, ut indulgentia sit rata",
-            "en-US": "Caput XII. An requiratur causa justa, ut indulgentia sit rata"
+            "en-US": "Caput XII. An requiratur causa justa, ut indulgentia sit rata",
+            "pt-BR": "Capítulo XII. Se é necessária uma causa justa para que a indulgência seja válida"
           }
         },
         {
           "id": "b1c13",
           "title": {
             "la": "Caput XIII. De dispositione suscipientis indulgentias",
-            "en-US": "Caput XIII. De dispositione suscipientis indulgentias"
+            "en-US": "Caput XIII. De dispositione suscipientis indulgentias",
+            "pt-BR": "Capítulo XIII. Sobre a disposição de quem recebe as indulgências"
           }
         },
         {
           "id": "b1c14",
           "title": {
             "la": "Caput XIV. De indulgentiis quae accipiuntur pro defunctis",
-            "en-US": "Caput XIV. De indulgentiis quae accipiuntur pro defunctis"
+            "en-US": "Caput XIV. De indulgentiis quae accipiuntur pro defunctis",
+            "pt-BR": "Capítulo XIV. Sobre as indulgências obtidas pelos defuntos"
           }
         }
       ]
@@ -149,154 +170,176 @@
       "id": "b2",
       "title": {
         "la": "Liber II",
-        "en-US": "Book II"
+        "en-US": "Book II",
+        "pt-BR": "Livro II"
       },
       "children": [
         {
           "id": "b2intro",
           "title": {
             "la": "Praefatio",
-            "en-US": "Praefatio"
+            "en-US": "Praefatio",
+            "pt-BR": "Prefácio"
           }
         },
         {
           "id": "b2c01",
           "title": {
             "la": "Caput I. Refutantur argumenta Lutheri contra indulgentias",
-            "en-US": "Caput I. Refutantur argumenta Lutheri contra indulgentias"
+            "en-US": "Caput I. Refutantur argumenta Lutheri contra indulgentias",
+            "pt-BR": "Capítulo I. Refutam-se os argumentos de Lutero contra as indulgências"
           }
         },
         {
           "id": "b2c02",
           "title": {
             "la": "Caput II. Respondetur ad ea, quse adversus indulgentias",
-            "en-US": "Caput II. Respondetur ad ea, quse adversus indulgentias"
+            "en-US": "Caput II. Respondetur ad ea, quse adversus indulgentias",
+            "pt-BR": "Capítulo II. Responde-se ao que se apresenta contra as indulgências"
           }
         },
         {
           "id": "b2c03",
           "title": {
             "la": "Caput III. Respondetur ad objectiones Calvini ex num",
-            "en-US": "Caput III. Respondetur ad objectiones Calvini ex num"
+            "en-US": "Caput III. Respondetur ad objectiones Calvini ex num",
+            "pt-BR": "Capítulo III. Responde-se às objeções de Calvino tomadas do número"
           }
         },
         {
           "id": "b2c04",
           "title": {
             "la": "Caput IV. Respondetur ad objectionem Calvini ex cap",
-            "en-US": "Caput IV. Respondetur ad objectionem Calvini ex cap"
+            "en-US": "Caput IV. Respondetur ad objectionem Calvini ex cap",
+            "pt-BR": "Capítulo IV. Responde-se à objeção de Calvino tomada do capítulo"
           }
         },
         {
           "id": "b2c05",
           "title": {
             "la": "Caput V. Refelluntur ea, quae Calvinus habet cap. 9",
-            "en-US": "Caput V. Refelluntur ea, quae Calvinus habet cap. 9"
+            "en-US": "Caput V. Refelluntur ea, quae Calvinus habet cap. 9",
+            "pt-BR": "Capítulo V. Refuta-se o que Calvino apresenta no capítulo 9"
           }
         },
         {
           "id": "b2c06",
           "title": {
             "la": "Caput VI. Respondetur ad ea, quae Calvinus profert cap. 9. Jnstit. num. 43",
-            "en-US": "Caput VI. Respondetur ad ea, quae Calvinus profert cap. 9. Jnstit. num. 43"
+            "en-US": "Caput VI. Respondetur ad ea, quae Calvinus profert cap. 9. Jnstit. num. 43",
+            "pt-BR": "Capítulo VI. Responde-se ao que Calvino apresenta no capítulo 9 da Instituição, número 43"
           }
         },
         {
           "id": "b2c07",
           "title": {
             "la": "Caput VII. Refelluntur objectiones Tilmanni Heshusii",
-            "en-US": "Caput VII. Refelluntur objectiones Tilmanni Heshusii"
+            "en-US": "Caput VII. Refelluntur objectiones Tilmanni Heshusii",
+            "pt-BR": "Capítulo VII. Refutam-se as objeções de Tilmann Hesshus"
           }
         },
         {
           "id": "b2c08",
           "title": {
             "la": "Caput VIII. Refelluntur aliae objectiones ejusdem Tilmanni Heshusii",
-            "en-US": "Caput VIII. Refelluntur aliae objectiones ejusdem Tilmanni Heshusii"
+            "en-US": "Caput VIII. Refelluntur aliae objectiones ejusdem Tilmanni Heshusii",
+            "pt-BR": "Capítulo VIII. Refutam-se outras objeções do mesmo Tilmann Hesshus"
           }
         },
         {
           "id": "b2c09",
           "title": {
             "la": "Caput IX. Respondetur ad primum caput disputationis Martini Kemnitii de indulgentiis",
-            "en-US": "Caput IX. Respondetur ad primum caput disputationis Martini Kemnitii de indulgentiis"
+            "en-US": "Caput IX. Respondetur ad primum caput disputationis Martini Kemnitii de indulgentiis",
+            "pt-BR": "Capítulo IX. Responde-se ao primeiro capítulo da disputa de Martinho Chemnitz sobre as indulgências"
           }
         },
         {
           "id": "b2c10",
           "title": {
             "la": "Caput X. Respondetur ad secundum caput disputationis Kemnitii",
-            "en-US": "Caput X. Respondetur ad secundum caput disputationis Kemnitii"
+            "en-US": "Caput X. Respondetur ad secundum caput disputationis Kemnitii",
+            "pt-BR": "Capítulo X. Responde-se ao segundo capítulo da disputa de Chemnitz"
           }
         },
         {
           "id": "b2c11",
           "title": {
             "la": "Caput XI. Respondetur ad tertium caput disputationis",
-            "en-US": "Caput XI. Respondetur ad tertium caput disputationis"
+            "en-US": "Caput XI. Respondetur ad tertium caput disputationis",
+            "pt-BR": "Capítulo XI. Responde-se ao terceiro capítulo da disputa"
           }
         },
         {
           "id": "b2c12",
           "title": {
             "la": "Caput XII. Defensio secundi argumenti Catholicorum pro indulgentiis",
-            "en-US": "Caput XII. Defensio secundi argumenti Catholicorum pro indulgentiis"
+            "en-US": "Caput XII. Defensio secundi argumenti Catholicorum pro indulgentiis",
+            "pt-BR": "Capítulo XII. Defesa do segundo argumento dos católicos em favor das indulgências"
           }
         },
         {
           "id": "b2c13",
           "title": {
             "la": "Caput XIII",
-            "en-US": "Caput XIII"
+            "en-US": "Caput XIII",
+            "pt-BR": "Capítulo XIII"
           }
         },
         {
           "id": "b2c14",
           "title": {
             "la": "Caput XIV. Defenditur IV argumentum Catholicorum",
-            "en-US": "Caput XIV. Defenditur IV argumentum Catholicorum"
+            "en-US": "Caput XIV. Defenditur IV argumentum Catholicorum",
+            "pt-BR": "Capítulo XIV. Defende-se o quarto argumento dos católicos"
           }
         },
         {
           "id": "b2c15",
           "title": {
             "la": "Caput XV. Defenditur, quintum argumentum Catholicorum",
-            "en-US": "Caput XV. Defenditur, quintum argumentum Catholicorum"
+            "en-US": "Caput XV. Defenditur, quintum argumentum Catholicorum",
+            "pt-BR": "Capítulo XV. Defende-se o quinto argumento dos católicos"
           }
         },
         {
           "id": "b2c16",
           "title": {
             "la": "Caput XVI. Defenditur argumentum sextum Catholicorum",
-            "en-US": "Caput XVI. Defenditur argumentum sextum Catholicorum"
+            "en-US": "Caput XVI. Defenditur argumentum sextum Catholicorum",
+            "pt-BR": "Capítulo XVI. Defende-se o sexto argumento dos católicos"
           }
         },
         {
           "id": "b2c17",
           "title": {
             "la": "Caput XVII. Respondetur ad cap. 4. disputationis Kemnitii",
-            "en-US": "Caput XVII. Respondetur ad cap. 4. disputationis Kemnitii"
+            "en-US": "Caput XVII. Respondetur ad cap. 4. disputationis Kemnitii",
+            "pt-BR": "Capítulo XVII. Responde-se ao capítulo 4 da disputa de Chemnitz"
           }
         },
         {
           "id": "b2c18",
           "title": {
             "la": "Caput XVIII. Respondetur ad primam partem argumenti historici contra indulgentias",
-            "en-US": "Caput XVIII. Respondetur ad primam partem argumenti historici contra indulgentias"
+            "en-US": "Caput XVIII. Respondetur ad primam partem argumenti historici contra indulgentias",
+            "pt-BR": "Capítulo XVIII. Responde-se à primeira parte do argumento histórico contra as indulgências"
           }
         },
         {
           "id": "b2c19",
           "title": {
             "la": "Caput XIX. Respondetur ad alteram partem 'argumenti historici contra indulgentias",
-            "en-US": "Caput XIX. Respondetur ad alteram partem 'argumenti historici contra indulgentias"
+            "en-US": "Caput XIX. Respondetur ad alteram partem 'argumenti historici contra indulgentias",
+            "pt-BR": "Capítulo XIX. Responde-se à segunda parte do argumento histórico contra as indulgências"
           }
         },
         {
           "id": "b2c20",
           "title": {
             "la": "Caput XX. Respondetur ad tertiam partem argumenti historici contra indulgentias",
-            "en-US": "Caput XX. Respondetur ad tertiam partem argumenti historici contra indulgentias"
+            "en-US": "Caput XX. Respondetur ad tertiam partem argumenti historici contra indulgentias",
+            "pt-BR": "Capítulo XX. Responde-se à terceira parte do argumento histórico contra as indulgências"
           }
         }
       ]
