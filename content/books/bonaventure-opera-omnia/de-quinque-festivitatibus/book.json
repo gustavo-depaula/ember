@@ -18,13 +18,19 @@
   },
   "composed": "c. 1255",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/de-quinque-festivitatibus",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1900
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "textus",
       "title": {
-        "la": "De quinque festivitatibus pueri Iesu"
+        "la": "De quinque festivitatibus pueri Iesu",
+        "pt-BR": "As cinco festas do Menino Jesus"
       }
     }
   ]
