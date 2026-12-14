@@ -18,13 +18,19 @@
   },
   "composed": "1850",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "gueranger/immaculee-conception",
   "editions": {
     "fr-FR": {
       "editor": "Julien, Lanier et Cie",
       "year": 1850
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,67 +47,78 @@
     {
       "id": "preface",
       "title": {
-        "fr-FR": "Préface"
+        "fr-FR": "Préface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "notions-preliminaires",
       "title": {
-        "fr-FR": "Notions préliminaires"
+        "fr-FR": "Notions préliminaires",
+        "pt-BR": "Noções preliminares"
       }
     },
     {
       "id": "01",
       "title": {
-        "fr-FR": "§ 1. Importance de la doctrine de l’Immaculée Conception de la très sainte Vierge, dans l’ensemble de la Révélation divine"
+        "fr-FR": "§ 1. Importance de la doctrine de l’Immaculée Conception de la très sainte Vierge, dans l’ensemble de la Révélation divine",
+        "pt-BR": "§ 1. Importância da doutrina da Imaculada Conceição da Santíssima Virgem no conjunto da Revelação divina"
       }
     },
     {
       "id": "02",
       "title": {
-        "fr-FR": "§ 2. Conduite de l’Église à l’égard de la doctrine de l’Immaculée Conception de la très sainte Vierge. L’Église a toléré cette doctrine"
+        "fr-FR": "§ 2. Conduite de l’Église à l’égard de la doctrine de l’Immaculée Conception de la très sainte Vierge. L’Église a toléré cette doctrine",
+        "pt-BR": "§ 2. Conduta da Igreja em relação à doutrina da Imaculada Conceição da Santíssima Virgem. A Igreja tolerou essa doutrina"
       }
     },
     {
       "id": "03",
       "title": {
-        "fr-FR": "§ 3. L’Église favorise la doctrine de l’Immaculée Conception de la très sainte Vierge"
+        "fr-FR": "§ 3. L’Église favorise la doctrine de l’Immaculée Conception de la très sainte Vierge",
+        "pt-BR": "§ 3. A Igreja favorece a doutrina da Imaculada Conceição da Santíssima Virgem"
       }
     },
     {
       "id": "04",
       "title": {
-        "fr-FR": "§ 4. L’Église professe la doctrine de l’Immaculée Conception de la très sainte Vierge"
+        "fr-FR": "§ 4. L’Église professe la doctrine de l’Immaculée Conception de la très sainte Vierge",
+        "pt-BR": "§ 4. A Igreja professa a doutrina da Imaculada Conceição da Santíssima Virgem"
       }
     },
     {
       "id": "05",
       "title": {
-        "fr-FR": "§ 5. Conséquences pratiques des trois faits qui viennent d’être établis"
+        "fr-FR": "§ 5. Conséquences pratiques des trois faits qui viennent d’être établis",
+        "pt-BR": "§ 5. Consequências práticas dos três fatos que acabam de ser estabelecidos"
       }
     },
     {
       "id": "06",
       "title": {
-        "fr-FR": "§ 6. Sources de la doctrine de l’Immaculée Conception de la très sainte Vierge"
+        "fr-FR": "§ 6. Sources de la doctrine de l’Immaculée Conception de la très sainte Vierge",
+        "pt-BR": "§ 6. Fontes da doutrina da Imaculada Conceição da Santíssima Virgem"
       }
     },
     {
       "id": "07",
       "title": {
-        "fr-FR": "§ 7. Motifs que l’Église peut avoir de porter une définition solennelle en faveur de l’Immaculée Conception"
+        "fr-FR": "§ 7. Motifs que l’Église peut avoir de porter une définition solennelle en faveur de l’Immaculée Conception",
+        "pt-BR": "§ 7. Motivos que a Igreja pode ter para pronunciar uma definição solene em favor da Imaculada Conceição"
       }
     },
     {
       "id": "08",
       "title": {
-        "fr-FR": "§ 8. Par quelle autorité doit être portée la décision, si elle a lieu ?"
+        "fr-FR": "§ 8. Par quelle autorité doit être portée la décision, si elle a lieu ?",
+        "pt-BR": "§ 8. Por qual autoridade deve ser pronunciada a decisão, se ela ocorrer?"
       }
     },
     {
       "id": "09",
       "title": {
-        "fr-FR": "§ 9. En quelle forme peut être portée la décision ?"
+        "fr-FR": "§ 9. En quelle forme peut être portée la décision ?",
+        "pt-BR": "§ 9. Em que forma pode ser pronunciada a decisão?"
       }
     }
   ]
