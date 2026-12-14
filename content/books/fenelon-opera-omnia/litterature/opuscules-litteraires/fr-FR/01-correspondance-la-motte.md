@@ -150,15 +150,12 @@ Nous vous retiendrions ici comme les preux chevaliers étoient retenus par encha
 
 Au reste, Monsieur, je me trouve plus heureux que je ne l’espérois. Est-il possible que je contente les deux partis des anciens et des modernes , moi qui craignois tant de les fâcher tous deux ? Me voilà tenté de croire que je ne suis pas éloigné du juste milieu , puisque chacun des deux partis me fait l’honneur de supposer que j’entre dans son véritable sentiment. C’est ce que je puis désirer de mieux , étant fort éloigné de l’esprit de critique et de partialité. Encore une fois, j’abandonne sans peine les dieux et les héros d’Homère ; mais ce poète ne les a pas faits, il a bien fallu qu’il les prit tels qu’il les trouvoit; leurs défauts ne sont pas les siens. Le monde idolâtre et sans philosophie ne lui fournissoit que des dieux qui déshonoroient la divinité, et que des héros qui n’étoient guère honnêtes gens. C’est ce défaut de religion solide et de pure morale qui a fait dire à saint Augustin[^8] sur ce poète : *Dulcissimè vanus est..... Humana ad deos transferebat*. Mais enfin la poésie est, comme la peinture , une imitation. Ainsi Homère atteint au vrai but de l’art, quand il représente les objets avec grâce , force et vivacité. Le sage et savant Poussin auroit peint le Guesclin et Boucicaut simples et couverts de fer, pendant que Mignard auroit peint les courtisans du dernier siècle avec des fraises, ou des colets montés, ou avec des canons , des plumes , de la broderie et des cheveux frisés. Il faut observer le vrai , et peindre d’après nature. Les fables mêmes qui ressemblent aux contes des fées , ont je ne sais quoi qui plaît aux hommes les plus sérieux : on redevient volontiers enfant, pour lire les aventures de Baucis et de Philémon , d’Orphée et d’Eurydice. J’avoue qu’Agamemnon a une arrogance grossière , et Achille un naturel féroce ; mais ces caractères ne sont que trop vrais et que trop fréquens. Il faut les peindre pour corriger les mœurs. On prend plaisir à les voir peintes fortement par des traits hardis. Mais pour les héros des romans , ils n’ont rien de naturel ; ils sont faux , doucereux et fades. Que ne dirions-nous point là-dessus , si jamais Cambrai pouvoit vous posséder ? une douce dispute aninieroit la conversation.
 
-0 nor.fos citiktiiuo di’ùin. ([uihiis iiKc, in(’i(iuo,
-
-Anio laioiii iiropriiiin vosoor
-
-Sonno oiitiir iioii do villis, (Idiiiiliusvi’ aiioiiis
-
-Sod quoi! inagis ad nos
-
-Pertinet , et lusoiiv malum /st, agitanms : uliuiiiiu’ Divins lioniinos, an sini virtiilo litati ’.
+*O noctes cœnæque deûm, quibus ipse, meique,
+Ante larem proprium vescor. . . . . . .
+Sermo oritur non de villis, domibusve alienis.....
+. . . . . . . . Sed quod magis ad nos
+Pertinet, et nescire malum est, agitamus : utrumne
+Divitiis homines, an sint virtute beati*[^9].
 
 Vous chanteriez quelquefois, Monsieur, ce qu’Apollon vous inspireroit.
 
