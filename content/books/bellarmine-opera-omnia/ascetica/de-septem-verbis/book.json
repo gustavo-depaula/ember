@@ -19,7 +19,8 @@
   "composed": "1618",
   "languages": [
     "la",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bellarmine/de-septem-verbis",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "Anonymous (Burns & Oates)",
       "year": 1877
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,84 +61,96 @@
       "id": "b1",
       "title": {
         "la": "Liber I",
-        "en-US": "Book I"
+        "en-US": "Book I",
+        "pt-BR": "Livro I"
       },
       "children": [
         {
           "id": "b1c01",
           "title": {
             "la": "Caput I. Explicatur ad litteram verbum primum: Pater dimitte illis: non enim sciunt, quid faciunt. Lue. xxm",
-            "en-US": "Chapter 1. The literal explanation of the first word, “Father, forgive them, Jor they know not what they do.”"
+            "en-US": "Chapter 1. The literal explanation of the first word, “Father, forgive them, Jor they know not what they do.”",
+            "pt-BR": "Capítulo I. Explica-se o sentido literal da primeira palavra: Pai, perdoai-lhes, pois não sabem o que fazem. Lucas 23"
           }
         },
         {
           "id": "b1c02",
           "title": {
             "la": "Caput II. De primo fructu primi verbi in cruce prolati",
-            "en-US": "Chapter 2. The first fruit to be drawn from the consideration of the fast word spoken by Christ upon the Cross"
+            "en-US": "Chapter 2. The first fruit to be drawn from the consideration of the fast word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo II. Do primeiro fruto da primeira palavra pronunciada na cruz"
           }
         },
         {
           "id": "b1c03",
           "title": {
             "la": "Caput III. De altero fructu ejusdem primi verbi a Christo in cruce prolati",
-            "en-US": "Chapter 3. The second fruit to be drawn from the consideration of the jirst word spoken by Christ upon the Cross"
+            "en-US": "Chapter 3. The second fruit to be drawn from the consideration of the jirst word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo III. Do segundo fruto da mesma primeira palavra pronunciada por Cristo na cruz"
           }
         },
         {
           "id": "b1c04",
           "title": {
             "la": "Caput IV. Explicatur ad litteram verbum secundum; Amen dico tibi: Hodie mecum eris in paradiso. Luc. xxm",
-            "en-US": "Chapter 4. ,"
+            "en-US": "Chapter 4. ,",
+            "pt-BR": "Capítulo IV. Explica-se o sentido literal da segunda palavra: Em verdade te digo: Hoje estarás comigo no paraíso. Lucas 23"
           }
         },
         {
           "id": "b1c05",
           "title": {
             "la": "Caput V. De primo fructu verbi secundi",
-            "en-US": "Chapter 5. The first fruit to be drawn from the consideration of the second word spoken by Christ upon the Cross"
+            "en-US": "Chapter 5. The first fruit to be drawn from the consideration of the second word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo V. Do primeiro fruto da segunda palavra"
           }
         },
         {
           "id": "b1c06",
           "title": {
             "la": "Caput VI. De secundo fructu verbi secundi",
-            "en-US": "Chapter 6. The second fruit to be drawn Srom the consideration of the second word spoken by Christ upon the Cross"
+            "en-US": "Chapter 6. The second fruit to be drawn Srom the consideration of the second word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo VI. Do segundo fruto da segunda palavra"
           }
         },
         {
           "id": "b1c08",
           "title": {
             "la": "Caput VIII. De tertio fructu verbi secundi",
-            "en-US": "Chapter 8. The literal explanation of the third word—* Behold thy Mother : Behold thy son.”"
+            "en-US": "Chapter 8. The literal explanation of the third word—* Behold thy Mother : Behold thy son.”",
+            "pt-BR": "Capítulo VIII. Do terceiro fruto da segunda palavra"
           }
         },
         {
           "id": "b1c09",
           "title": {
             "la": "Caput IX. De primo fructu verbi tertii",
-            "en-US": "Chapter 9. The first fruit to be drawn from the consideration of the third word spoken by Christ upon the Cross"
+            "en-US": "Chapter 9. The first fruit to be drawn from the consideration of the third word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo IX. Do primeiro fruto da terceira palavra"
           }
         },
         {
           "id": "b1c10",
           "title": {
             "la": "Caput X. De secundo fructu verbi tertii",
-            "en-US": "Chapter 10. The second frust to be drawn from the consideration of the third word spoken by Christ upon the Cross"
+            "en-US": "Chapter 10. The second frust to be drawn from the consideration of the third word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo X. Do segundo fruto da terceira palavra"
           }
         },
         {
           "id": "b1c11",
           "title": {
             "la": "Caput XI. De tertio fructu verbi tertii",
-            "en-US": "Chapter 11. The third fruit to be drawn from the consideration of the thira word spoken by Christ upon the Cross"
+            "en-US": "Chapter 11. The third fruit to be drawn from the consideration of the thira word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo XI. Do terceiro fruto da terceira palavra"
           }
         },
         {
           "id": "b1c12",
           "title": {
             "la": "Caput XII. De quarto fructu verbi tertii",
-            "en-US": "Chapter 12. The fourth fruit to be drawn from the consideration of the third word spoken by Christ upon the Cross"
+            "en-US": "Chapter 12. The fourth fruit to be drawn from the consideration of the third word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo XII. Do quarto fruto da terceira palavra"
           }
         }
       ]
@@ -141,168 +159,192 @@
       "id": "b2",
       "title": {
         "la": "Liber II",
-        "en-US": "Book II"
+        "en-US": "Book II",
+        "pt-BR": "Livro II"
       },
       "children": [
         {
           "id": "b2c01",
           "title": {
             "la": "Caput I. Explicatur ad litteram verbum quartum:",
-            "en-US": "Chapter 1. The literal explanation of the fourth word, “My God, My God, why hast Thou abandoned Me?”"
+            "en-US": "Chapter 1. The literal explanation of the fourth word, “My God, My God, why hast Thou abandoned Me?”",
+            "pt-BR": "Capítulo I. Explica-se o sentido literal da quarta palavra:"
           }
         },
         {
           "id": "b2c02",
           "title": {
             "la": "Caput II. De primo fructu verbi quarti",
-            "en-US": "Chapter 2. The first fruit to be drawn from the consideration of the fourth word spoken by Christ upon the Cross"
+            "en-US": "Chapter 2. The first fruit to be drawn from the consideration of the fourth word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo II. Do primeiro fruto da quarta palavra"
           }
         },
         {
           "id": "b2c03",
           "title": {
             "la": "Caput III. De secundo fructu verbi quarti",
-            "en-US": "Chapter 3. The second fruit to be drawn Sront the consideration of the fourth word spoken by Christ upon the Cross"
+            "en-US": "Chapter 3. The second fruit to be drawn Sront the consideration of the fourth word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo III. Do segundo fruto da quarta palavra"
           }
         },
         {
           "id": "b2c04",
           "title": {
             "la": "Caput IV. De tertio fructu verbi quarti",
-            "en-US": "Chapter 4. Lhe third fruit to be drawn from the consideration of the fourth word spoken by Christ upon the Cross"
+            "en-US": "Chapter 4. Lhe third fruit to be drawn from the consideration of the fourth word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo IV. Do terceiro fruto da quarta palavra"
           }
         },
         {
           "id": "b2c06",
           "title": {
             "la": "Caput VI. De quinto fructu verbi quarti",
-            "en-US": "Chapter 6. Lhe fifth fruit to be drawn from the consideration of the fourth word spoken by Christ upon the Cross"
+            "en-US": "Chapter 6. Lhe fifth fruit to be drawn from the consideration of the fourth word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo VI. Do quinto fruto da quarta palavra"
           }
         },
         {
           "id": "b2c07",
           "title": {
             "la": "Caput VII. De verbo quinto, Sitio, ad litteram",
-            "en-US": "Chapter 7. The literal explanation of the fifth word, “ L thirst.”"
+            "en-US": "Chapter 7. The literal explanation of the fifth word, “ L thirst.”",
+            "pt-BR": "Capítulo VII. Do sentido literal da quinta palavra: Tenho sede"
           }
         },
         {
           "id": "b2c08",
           "title": {
             "la": "Caput VIII. De primo fructu libri quinti",
-            "en-US": "Chapter 8. The first fruit to be derived from the consideration of the fifth word spoken by Christ upon the Cross"
+            "en-US": "Chapter 8. The first fruit to be derived from the consideration of the fifth word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo VIII. Do primeiro fruto da quinta palavra"
           }
         },
         {
           "id": "b2c09",
           "title": {
             "la": "Caput IX. De secundo fructu verbi quinti",
-            "en-US": "Chapter 9. The second fruit to be derived from the consideration of the fifth word spoken by Christ upon the Cross"
+            "en-US": "Chapter 9. The second fruit to be derived from the consideration of the fifth word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo IX. Do segundo fruto da quinta palavra"
           }
         },
         {
           "id": "b2c10",
           "title": {
             "la": "Caput X. De tertio fructu verbi quinti",
-            "en-US": "Chapter 10. ,"
+            "en-US": "Chapter 10. ,",
+            "pt-BR": "Capítulo X. Do terceiro fruto da quinta palavra"
           }
         },
         {
           "id": "b2c11",
           "title": {
             "la": "Caput XI. De quarto fructu verbi quinti",
-            "en-US": "Chapter 11. The fourth fruit to be drawn from the consideration of the fifth word spoken by Christ upon the Cross"
+            "en-US": "Chapter 11. The fourth fruit to be drawn from the consideration of the fifth word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo XI. Do quarto fruto da quinta palavra"
           }
         },
         {
           "id": "b2c12",
           "title": {
             "la": "Caput XII. Exponitur ad litteram verbum sextum Consummatum est. Joan. xix",
-            "en-US": "Chapter 12. The literal explanation of the sixth word, “It 7s consummated.”"
+            "en-US": "Chapter 12. The literal explanation of the sixth word, “It 7s consummated.”",
+            "pt-BR": "Capítulo XII. Expõe-se o sentido literal da sexta palavra: Está consumado. João 19"
           }
         },
         {
           "id": "b2c13",
           "title": {
             "la": "Caput XIII. De primo fructu verbi sexti",
-            "en-US": "Chapter 13. The first fruit to be drawn from the consideration of the sixth word shoken by Christ upon the Cross"
+            "en-US": "Chapter 13. The first fruit to be drawn from the consideration of the sixth word shoken by Christ upon the Cross",
+            "pt-BR": "Capítulo XIII. Do primeiro fruto da sexta palavra"
           }
         },
         {
           "id": "b2c14",
           "title": {
             "la": "Caput XIV. De secundo fructu verbi sexti",
-            "en-US": "Chapter 14. The second fruit to be drawn from the consideration of the sixth word spoken by Christ upon the Cross"
+            "en-US": "Chapter 14. The second fruit to be drawn from the consideration of the sixth word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo XIV. Do segundo fruto da sexta palavra"
           }
         },
         {
           "id": "b2c15",
           "title": {
             "la": "Caput XV. De tertio fructu verbi sexti",
-            "en-US": "Chapter 15. Lhe third fruit to be drawn from the consideration of the sixth word spoken by Christ upon the Cross. |"
+            "en-US": "Chapter 15. Lhe third fruit to be drawn from the consideration of the sixth word spoken by Christ upon the Cross. |",
+            "pt-BR": "Capítulo XV. Do terceiro fruto da sexta palavra"
           }
         },
         {
           "id": "b2c16",
           "title": {
             "la": "Caput XVI. De quarto f mictu verbi sexti",
-            "en-US": "Chapter 16. The fourth fruit to be drawn from the consideration of the sixth word spoken by Christ upon the Cross"
+            "en-US": "Chapter 16. The fourth fruit to be drawn from the consideration of the sixth word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo XVI. Do quarto fruto da sexta palavra"
           }
         },
         {
           "id": "b2c17",
           "title": {
             "la": "Caput XVII. De quinto fructu verbi sexti",
-            "en-US": "Chapter 17. The fifth frurt to be drawn from the consideration of the sixth word spoken by Christ upon the Cross. ;"
+            "en-US": "Chapter 17. The fifth frurt to be drawn from the consideration of the sixth word spoken by Christ upon the Cross. ;",
+            "pt-BR": "Capítulo XVII. Do quinto fruto da sexta palavra"
           }
         },
         {
           "id": "b2c18",
           "title": {
             "la": "Caput XVIII. De sexto fructu verbi sexti",
-            "en-US": "Chapter 18. The sixth fruit to be drawn from the consideration of the sixth word | spoken by Christ upon the Cross"
+            "en-US": "Chapter 18. The sixth fruit to be drawn from the consideration of the sixth word | spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo XVIII. Do sexto fruto da sexta palavra"
           }
         },
         {
           "id": "b2c19",
           "title": {
             "la": "Caput XIX. Explicatur ad litteram verbum septimum, Pater, in manus tuas commendo spiritum meum. Luc. xxm",
-            "en-US": "Chapter 19. Lhe literal explanation of the seventh word, “ Father, into Thy hands L commend My spirit.”"
+            "en-US": "Chapter 19. Lhe literal explanation of the seventh word, “ Father, into Thy hands L commend My spirit.”",
+            "pt-BR": "Capítulo XIX. Explica-se o sentido literal da sétima palavra: Pai, em vossas mãos entrego meu espírito. Lucas 23"
           }
         },
         {
           "id": "b2c20",
           "title": {
             "la": "Caput XX. De primo fructu verbi septimi",
-            "en-US": "Chapter 20. The first fruit to be drawn from the consideration of the seventh word spoken by Christ upon the Cross"
+            "en-US": "Chapter 20. The first fruit to be drawn from the consideration of the seventh word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo XX. Do primeiro fruto da sétima palavra"
           }
         },
         {
           "id": "b2c21",
           "title": {
             "la": "Caput XXI. De secundo fructu verbi septimi",
-            "en-US": "Chapter 21. The second fruit to be drawn from the consideration of the seventh word spoken by Christ upon the Cross"
+            "en-US": "Chapter 21. The second fruit to be drawn from the consideration of the seventh word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo XXI. Do segundo fruto da sétima palavra"
           }
         },
         {
           "id": "b2c22",
           "title": {
             "la": "Caput XXII. De fructu tertio verbi septimi",
-            "en-US": "Chapter 22. The third fruit to be drawn Srom the ee of the seventh word spoken by Christ upon the Cross"
+            "en-US": "Chapter 22. The third fruit to be drawn Srom the ee of the seventh word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo XXII. Do terceiro fruto da sétima palavra"
           }
         },
         {
           "id": "b2c23",
           "title": {
             "la": "Caput XXIII. De fructu quarto verbi septimi",
-            "en-US": "Caput XXIII. De fructu quarto verbi septimi"
+            "en-US": "Caput XXIII. De fructu quarto verbi septimi",
+            "pt-BR": "Capítulo XXIII. Do quarto fruto da sétima palavra"
           }
         },
         {
           "id": "b2c24",
           "title": {
             "la": "Caput XXIV. De ultimo fructu verbi septimi",
-            "en-US": "Chapter 24. The last fruit to be drawn from the consideration of the seventh word spoken by Christ upon the Cross"
+            "en-US": "Chapter 24. The last fruit to be drawn from the consideration of the seventh word spoken by Christ upon the Cross",
+            "pt-BR": "Capítulo XXIV. Do último fruto da sétima palavra"
           }
         }
       ]
