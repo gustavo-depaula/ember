@@ -18,20 +18,26 @@
   },
   "composed": "1700–1712",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/existence-de-dieu",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvresdefenelon01fn",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 1, p. 1–88; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 1, p. 1–88; archive.org OCR (ABBYY). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary; period spelling kept. Residual OCR errors remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -41,67 +47,78 @@
     {
       "id": "p1-ch1",
       "title": {
-        "fr-FR": "Première partie, chapitre 1 : preuve de l’existence de Dieu tirée de la nature"
+        "fr-FR": "Première partie, chapitre 1 : preuve de l’existence de Dieu tirée de la nature",
+        "pt-BR": "Primeira parte, capítulo 1: prova da existência de Deus tirada da natureza"
       }
     },
     {
       "id": "p1-ch2-01",
       "title": {
-        "fr-FR": "Première partie, chapitre 2, partie 1"
+        "fr-FR": "Première partie, chapitre 2, partie 1",
+        "pt-BR": "Primeira parte, capítulo 2, parte 1"
       }
     },
     {
       "id": "p1-ch2-02",
       "title": {
-        "fr-FR": "Première partie, chapitre 2, partie 2"
+        "fr-FR": "Première partie, chapitre 2, partie 2",
+        "pt-BR": "Primeira parte, capítulo 2, parte 2"
       }
     },
     {
       "id": "p1-ch2-03",
       "title": {
-        "fr-FR": "Première partie, chapitre 2, partie 3"
+        "fr-FR": "Première partie, chapitre 2, partie 3",
+        "pt-BR": "Primeira parte, capítulo 2, parte 3"
       }
     },
     {
       "id": "p1-ch3",
       "title": {
-        "fr-FR": "Première partie, chapitre 3"
+        "fr-FR": "Première partie, chapitre 3",
+        "pt-BR": "Primeira parte, capítulo 3"
       }
     },
     {
       "id": "p2-ch1",
       "title": {
-        "fr-FR": "Seconde partie, chapitre 1"
+        "fr-FR": "Seconde partie, chapitre 1",
+        "pt-BR": "Segunda parte, capítulo 1"
       }
     },
     {
       "id": "p2-ch2",
       "title": {
-        "fr-FR": "Seconde partie, chapitre 2 : les trois preuves"
+        "fr-FR": "Seconde partie, chapitre 2 : les trois preuves",
+        "pt-BR": "Segunda parte, capítulo 2: as três provas"
       }
     },
     {
       "id": "p2-ch3",
       "title": {
-        "fr-FR": "Seconde partie, chapitre 3"
+        "fr-FR": "Seconde partie, chapitre 3",
+        "pt-BR": "Segunda parte, capítulo 3"
       }
     },
     {
       "id": "p2-ch4",
       "title": {
-        "fr-FR": "Seconde partie, chapitre 4"
+        "fr-FR": "Seconde partie, chapitre 4",
+        "pt-BR": "Segunda parte, capítulo 4"
       }
     },
     {
       "id": "p2-ch5-01",
       "title": {
-        "fr-FR": "Seconde partie, chapitre 5 : les attributs de Dieu, partie 1"
+        "fr-FR": "Seconde partie, chapitre 5 : les attributs de Dieu, partie 1",
+        "pt-BR": "Segunda parte, capítulo 5: os atributos de Deus, parte 1"
       }
     },
     {
       "id": "p2-ch5-02",
       "title": {
-        "fr-FR": "Seconde partie, chapitre 5 : les attributs de Dieu, partie 2"
+        "fr-FR": "Seconde partie, chapitre 5 : les attributs de Dieu, partie 2",
+        "pt-BR": "Segunda parte, capítulo 5: os atributos de Deus, parte 2"
       }
     }
   ]
