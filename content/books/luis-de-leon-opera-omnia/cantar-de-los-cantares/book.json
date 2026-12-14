@@ -13,13 +13,19 @@
   },
   "composed": "1561",
   "languages": [
-    "es-ES"
+    "es-ES",
+    "pt-BR"
   ],
   "work": "luis-de-leon/cantar-de-los-cantares",
   "editions": {
     "es-ES": {
       "editor": "es.wikisource transcription of the text in BAE 37",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "es-ES",
+      "year": 2026
     }
   },
   "sources": [
@@ -40,61 +46,71 @@
     {
       "id": "prologo",
       "title": {
-        "es-ES": "Prólogo"
+        "es-ES": "Prólogo",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "introduccion",
       "title": {
-        "es-ES": "Introducción"
+        "es-ES": "Introducción",
+        "pt-BR": "Introdução"
       }
     },
     {
       "id": "cap-01",
       "title": {
-        "es-ES": "Capítulo 1"
+        "es-ES": "Capítulo 1",
+        "pt-BR": "Capítulo 1"
       }
     },
     {
       "id": "cap-02",
       "title": {
-        "es-ES": "Capítulo 2"
+        "es-ES": "Capítulo 2",
+        "pt-BR": "Capítulo 2"
       }
     },
     {
       "id": "cap-03",
       "title": {
-        "es-ES": "Capítulo 3"
+        "es-ES": "Capítulo 3",
+        "pt-BR": "Capítulo 3"
       }
     },
     {
       "id": "cap-04",
       "title": {
-        "es-ES": "Capítulo 4"
+        "es-ES": "Capítulo 4",
+        "pt-BR": "Capítulo 4"
       }
     },
     {
       "id": "cap-05",
       "title": {
-        "es-ES": "Capítulo 5"
+        "es-ES": "Capítulo 5",
+        "pt-BR": "Capítulo 5"
       }
     },
     {
       "id": "cap-06",
       "title": {
-        "es-ES": "Capítulo 6"
+        "es-ES": "Capítulo 6",
+        "pt-BR": "Capítulo 6"
       }
     },
     {
       "id": "cap-07",
       "title": {
-        "es-ES": "Capítulo 7"
+        "es-ES": "Capítulo 7",
+        "pt-BR": "Capítulo 7"
       }
     },
     {
       "id": "cap-08",
       "title": {
-        "es-ES": "Capítulo 8"
+        "es-ES": "Capítulo 8",
+        "pt-BR": "Capítulo 8"
       }
     }
   ]
