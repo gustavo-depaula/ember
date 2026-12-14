@@ -18,13 +18,19 @@
   },
   "composed": "c. 1260",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/de-praeparatione-ad-missam",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1900
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,19 +47,22 @@
     {
       "id": "prologus",
       "title": {
-        "la": "Prologus"
+        "la": "Prologus",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "c01",
       "title": {
-        "la": "Caput I. De pyaemittenda quadruplici sui ipsius prohatione"
+        "la": "Caput I. De pyaemittenda quadruplici sui ipsius prohatione",
+        "pt-BR": "Capítulo I. Do quádruplo exame de si mesmo que deve preceder a celebração"
       }
     },
     {
       "id": "c02",
       "title": {
-        "la": "Caput II. De contritione et confessione , de praepaiatione immediata et de ipsa celebratione"
+        "la": "Caput II. De contritione et confessione , de praepaiatione immediata et de ipsa celebratione",
+        "pt-BR": "Capítulo II. Da contrição e da confissão, da preparação imediata e da própria celebração"
       }
     }
   ]
