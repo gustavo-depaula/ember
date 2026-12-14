@@ -10,17 +10,23 @@
   },
   "description": {
     "en-US": "The Redemptorist Ferreol Girardey’s 1918 English version of L’Âme de tout apostolat, somewhat condensed (about half the length) and made from the 6th French edition of 1916: the interior life as the soul of all apostolic works, in six parts. A separate book from the French because it does not follow the French chapter for chapter; see the French edition for the complete text.",
-    "pt-BR": "A versão inglesa de 1918 do redentorista Ferreol Girardey de «L’Âme de tout apostolat», resumida (cerca de metade da extensão) e feita a partir da 6ª edição francesa de 1916: a vida interior como alma de todas as obras de apostolado, em seis partes. Livro à parte do francês porque não acompanha seus capítulos."
+    "pt-BR": "A versão inglesa de 1918 do redentorista Ferreol Girardey de «L’Âme de tout apostolat», resumida (cerca de metade da extensão) e feita a partir da 6ª edição francesa de 1916: a vida interior como alma de todas as obras de apostolado, em seis partes. Livro à parte do francês porque não o acompanha capítulo por capítulo; veja a edição francesa para o texto completo."
   },
   "composed": "1912",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "chautard/ame-de-tout-apostolat",
   "editions": {
     "en-US": {
       "translator": "Ferreol Girardey, C.Ss.R. (condensed; from the 6th French edition, 1916)",
       "year": 1918
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -37,43 +43,50 @@
     {
       "id": "preface",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "1-god-wills-works-and-interior-life",
       "title": {
-        "en-US": "Part I. God Wills Not Only the Apostolic Works, but Also the Interior Life of the Apostolic Laborer"
+        "en-US": "Part I. God Wills Not Only the Apostolic Works, but Also the Interior Life of the Apostolic Laborer",
+        "pt-BR": "Parte I. Deus quer não somente as obras de apostolado, mas também a vida interior do operário apostólico"
       }
     },
     {
       "id": "2-union-of-active-and-interior-life",
       "title": {
-        "en-US": "Part II. Union of the Active Life with the Interior"
+        "en-US": "Part II. Union of the Active Life with the Interior",
+        "pt-BR": "Parte II. União da vida ativa com a vida interior"
       }
     },
     {
       "id": "3-works-means-of-holiness-and-danger",
       "title": {
-        "en-US": "Part III. The Apostolic Works, a Means of Holiness to Interior Souls, but a Danger to Those Who Lack the Interior Life"
+        "en-US": "Part III. The Apostolic Works, a Means of Holiness to Interior Souls, but a Danger to Those Who Lack the Interior Life",
+        "pt-BR": "Parte III. As obras de apostolado, meio de santificação para as almas interiores, mas perigo para as que carecem de vida interior"
       }
     },
     {
       "id": "4-interior-life-imparts-fertility",
       "title": {
-        "en-US": "Part IV. The Interior Life Imparts Fertility to the Works of the Active Life"
+        "en-US": "Part IV. The Interior Life Imparts Fertility to the Works of the Active Life",
+        "pt-BR": "Parte IV. A vida interior dá fecundidade às obras da vida ativa"
       }
     },
     {
       "id": "5-principles-and-counsels",
       "title": {
-        "en-US": "Part V. Principles and Counsels Concerning the Interior Life"
+        "en-US": "Part V. Principles and Counsels Concerning the Interior Life",
+        "pt-BR": "Parte V. Princípios e conselhos sobre a vida interior"
       }
     },
     {
       "id": "6-priests-liturgical-life-and-devotion-to-mary",
       "title": {
-        "en-US": "Part VI. The Priest’s Liturgical Life; Devotion to Mary"
+        "en-US": "Part VI. The Priest’s Liturgical Life; Devotion to Mary",
+        "pt-BR": "Parte VI. A vida litúrgica do sacerdote; a devoção a Maria"
       }
     }
   ]
