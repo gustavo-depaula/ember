@@ -18,20 +18,26 @@
   },
   "composed": "1704",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/cas-de-conscience-1704",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvrescomplte03fnuoft",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 3, p. 573–fin; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 3, p. 573–fin; archive.org OCR (ABBYY). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary; period spelling kept. Residual OCR errors remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -41,49 +47,57 @@
     {
       "id": "01-ordonnance-et-instruction-pastorale",
       "title": {
-        "fr-FR": "Ordonnance et Instruction pastorale portant condamnation d’un imprimé intitulé Cas de conscience"
+        "fr-FR": "Ordonnance et Instruction pastorale portant condamnation d’un imprimé intitulé Cas de conscience",
+        "pt-BR": "Ordenança e Instrução pastoral que condena um impresso intitulado Caso de consciência"
       },
       "children": [
         {
           "id": "01-ordonnance-et-instruction-pastorale-01",
           "title": {
-            "fr-FR": "Ordonnance et Instruction pastorale portant condamnation d’un imprimé intitulé Cas de conscience, partie 1"
+            "fr-FR": "Ordonnance et Instruction pastorale portant condamnation d’un imprimé intitulé Cas de conscience, partie 1",
+            "pt-BR": "Ordenança e Instrução pastoral que condena um impresso intitulado Caso de consciência, parte 1"
           }
         },
         {
           "id": "01-ordonnance-et-instruction-pastorale-02",
           "title": {
-            "fr-FR": "Ordonnance et Instruction pastorale portant condamnation d’un imprimé intitulé Cas de conscience, partie 2"
+            "fr-FR": "Ordonnance et Instruction pastorale portant condamnation d’un imprimé intitulé Cas de conscience, partie 2",
+            "pt-BR": "Ordenança e Instrução pastoral que condena um impresso intitulado Caso de consciência, parte 2"
           }
         },
         {
           "id": "01-ordonnance-et-instruction-pastorale-03",
           "title": {
-            "fr-FR": "Ordonnance et Instruction pastorale portant condamnation d’un imprimé intitulé Cas de conscience, partie 3"
+            "fr-FR": "Ordonnance et Instruction pastorale portant condamnation d’un imprimé intitulé Cas de conscience, partie 3",
+            "pt-BR": "Ordenança e Instrução pastoral que condena um impresso intitulado Caso de consciência, parte 3"
           }
         },
         {
           "id": "01-ordonnance-et-instruction-pastorale-04",
           "title": {
-            "fr-FR": "Ordonnance et Instruction pastorale portant condamnation d’un imprimé intitulé Cas de conscience, partie 4"
+            "fr-FR": "Ordonnance et Instruction pastorale portant condamnation d’un imprimé intitulé Cas de conscience, partie 4",
+            "pt-BR": "Ordenança e Instrução pastoral que condena um impresso intitulado Caso de consciência, parte 4"
           }
         },
         {
           "id": "01-ordonnance-et-instruction-pastorale-05",
           "title": {
-            "fr-FR": "Ordonnance et Instruction pastorale portant condamnation d’un imprimé intitulé Cas de conscience, partie 5"
+            "fr-FR": "Ordonnance et Instruction pastorale portant condamnation d’un imprimé intitulé Cas de conscience, partie 5",
+            "pt-BR": "Ordenança e Instrução pastoral que condena um impresso intitulado Caso de consciência, parte 5"
           }
         },
         {
           "id": "01-ordonnance-et-instruction-pastorale-06",
           "title": {
-            "fr-FR": "Ordonnance et Instruction pastorale portant condamnation d’un imprimé intitulé Cas de conscience, partie 6"
+            "fr-FR": "Ordonnance et Instruction pastorale portant condamnation d’un imprimé intitulé Cas de conscience, partie 6",
+            "pt-BR": "Ordenança e Instrução pastoral que condena um impresso intitulado Caso de consciência, parte 6"
           }
         },
         {
           "id": "01-ordonnance-et-instruction-pastorale-07",
           "title": {
-            "fr-FR": "Ordonnance et Instruction pastorale portant condamnation d’un imprimé intitulé Cas de conscience, partie 7"
+            "fr-FR": "Ordonnance et Instruction pastorale portant condamnation d’un imprimé intitulé Cas de conscience, partie 7",
+            "pt-BR": "Ordenança e Instrução pastoral que condena um impresso intitulado Caso de consciência, parte 7"
           }
         }
       ]
