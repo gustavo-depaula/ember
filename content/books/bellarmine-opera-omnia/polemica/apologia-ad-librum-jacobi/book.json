@@ -18,13 +18,19 @@
   },
   "composed": "1609",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/responsio-ad-apologiam-jacobi-regis",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,112 +48,128 @@
       "id": "praefatio",
       "title": {
         "la": "Praefatio",
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "c01",
       "title": {
         "la": "Caput I. DE INSCRIPTIONE PR^FATIONE",
-        "en-US": "Caput I. DE INSCRIPTIONE PR^FATIONE"
+        "en-US": "Caput I. DE INSCRIPTIONE PR^FATIONE",
+        "pt-BR": "Capítulo I. Da dedicatória e do prefácio"
       }
     },
     {
       "id": "c02",
       "title": {
         "la": "Caput II. Quod, non sit communis causa regis A ng lorum, cum regibus, et principibus orthodoxis, et Catholicis",
-        "en-US": "Caput II. Quod, non sit communis causa regis A ng lorum, cum regibus, et principibus orthodoxis, et Catholicis"
+        "en-US": "Caput II. Quod, non sit communis causa regis A ng lorum, cum regibus, et principibus orthodoxis, et Catholicis",
+        "pt-BR": "Capítulo II. A causa do rei dos ingleses não é comum aos reis e príncipes ortodoxos e católicos"
       }
     },
     {
       "id": "c03",
       "title": {
         "la": "Caput III. De comparatione regis, et Pontificis",
-        "en-US": "Caput III. De comparatione regis, et Pontificis"
+        "en-US": "Caput III. De comparatione regis, et Pontificis",
+        "pt-BR": "Capítulo III. Da comparação entre o rei e o Pontífice"
       }
     },
     {
       "id": "c04",
       "title": {
         "la": "Caput IV. De comparatione regis, et Cardinalis",
-        "en-US": "Caput IV. De comparatione regis, et Cardinalis"
+        "en-US": "Caput IV. De comparatione regis, et Cardinalis",
+        "pt-BR": "Capítulo IV. Da comparação entre o rei e o Cardeal"
       }
     },
     {
       "id": "c05",
       "title": {
         "la": "Caput V",
-        "en-US": "Caput V"
+        "en-US": "Caput V",
+        "pt-BR": "Capítulo V"
       }
     },
     {
       "id": "c06",
       "title": {
         "la": "Caput VI. Quod Card. Bello, rminus directe responderit ad Apologiam pro juramento fidelitatis adversarius vero statum causae mutet, et ad alia extra rem digrediatur",
-        "en-US": "Caput VI. Quod Card. Bello, rminus directe responderit ad Apologiam pro juramento fidelitatis adversarius vero statum causae mutet, et ad alia extra rem digrediatur"
+        "en-US": "Caput VI. Quod Card. Bello, rminus directe responderit ad Apologiam pro juramento fidelitatis adversarius vero statum causae mutet, et ad alia extra rem digrediatur",
+        "pt-BR": "Capítulo VI. O Cardeal Belarmino respondeu diretamente à Apologia do juramento de fidelidade, mas o adversário muda os termos da questão e se desvia para assuntos alheios"
       }
     },
     {
       "id": "c07",
       "title": {
         "la": "Caput VII. Jacobum regem ab hseresi excusari nulla ratione posse",
-        "en-US": "Caput VII. Jacobum regem ab hseresi excusari nulla ratione posse"
+        "en-US": "Caput VII. Jacobum regem ab hseresi excusari nulla ratione posse",
+        "pt-BR": "Capítulo VII. De modo algum se pode eximir o rei Tiago da acusação de heresia"
       }
     },
     {
       "id": "c08",
       "title": {
         "la": "Caput VIII. Non esse recentia dogmata, sed antiquissima, intercessionem Sanctorum, Missam privatam, transsubstantiationem, et alia, quse rex Anglise novitia et nupera vocat",
-        "en-US": "Caput VIII. Non esse recentia dogmata, sed antiquissima, intercessionem Sanctorum, Missam privatam, transsubstantiationem, et alia, quse rex Anglise novitia et nupera vocat"
+        "en-US": "Caput VIII. Non esse recentia dogmata, sed antiquissima, intercessionem Sanctorum, Missam privatam, transsubstantiationem, et alia, quse rex Anglise novitia et nupera vocat",
+        "pt-BR": "Capítulo VIII. A intercessão dos Santos, a Missa privada, a transubstanciação e outras coisas que o rei da Inglaterra chama novas e recentes são dogmas antiquíssimos"
       }
     },
     {
       "id": "c09",
       "title": {
         "la": "Caput IX. Nulla probabilitate ex cap. ii. Epist. secundae ad Thessal. colligi posse Romanum Pontificem esse Antichristum,",
-        "en-US": "Caput IX. Nulla probabilitate ex cap. ii. Epist. secundae ad Thessal. colligi posse Romanum Pontificem esse Antichristum,"
+        "en-US": "Caput IX. Nulla probabilitate ex cap. ii. Epist. secundae ad Thessal. colligi posse Romanum Pontificem esse Antichristum,",
+        "pt-BR": "Capítulo IX. Do capítulo 2 da Segunda Carta aos Tessalonicenses não se pode concluir com nenhuma probabilidade que o Romano Pontífice seja o Anticristo"
       }
     },
     {
       "id": "c11",
       "title": {
         "la": "Caput XI. De Henoch, et Elia,",
-        "en-US": "Caput XI. De Henoch, et Elia,"
+        "en-US": "Caput XI. De Henoch, et Elia,",
+        "pt-BR": "Capítulo XI. De Henoc e Elias"
       }
     },
     {
       "id": "c12",
       "title": {
         "la": "Caput XII. De qua tuor visionibus S. Joannis in Apocalypsi, quibus Antichristus designatur ex sententia regis",
-        "en-US": "Caput XII. De qua tuor visionibus S. Joannis in Apocalypsi, quibus Antichristus designatur ex sententia regis"
+        "en-US": "Caput XII. De qua tuor visionibus S. Joannis in Apocalypsi, quibus Antichristus designatur ex sententia regis",
+        "pt-BR": "Capítulo XII. Das quatro visões de São João no Apocalipse pelas quais, segundo o rei, se designa o Anticristo"
       }
     },
     {
       "id": "c13",
       "title": {
         "la": "Caput XIII. Diluuntur variae calumniae",
-        "en-US": "Caput XIII. Diluuntur variae calumniae"
+        "en-US": "Caput XIII. Diluuntur variae calumniae",
+        "pt-BR": "Capítulo XIII. Refutam-se várias calúnias"
       }
     },
     {
       "id": "c15",
       "title": {
         "la": "Caput XV",
-        "en-US": "Caput XV"
+        "en-US": "Caput XV",
+        "pt-BR": "Capítulo XV"
       }
     },
     {
       "id": "c16",
       "title": {
         "la": "Caput XVI. Sequuntur Historiae, quas rex ementitas dicit cum responsione",
-        "en-US": "Caput XVI. Sequuntur Historiae, quas rex ementitas dicit cum responsione"
+        "en-US": "Caput XVI. Sequuntur Historiae, quas rex ementitas dicit cum responsione",
+        "pt-BR": "Capítulo XVI. Seguem-se os relatos que o rei diz serem inventados, com a resposta"
       }
     },
     {
       "id": "c17",
       "title": {
         "la": "Caput XVII. Sequuntur nova dogmata, quae rex notavit in meo libello",
-        "en-US": "Caput XVII. Sequuntur nova dogmata, quae rex notavit in meo libello"
+        "en-US": "Caput XVII. Sequuntur nova dogmata, quae rex notavit in meo libello",
+        "pt-BR": "Capítulo XVII. Seguem-se os novos dogmas que o rei assinalou em meu opúsculo"
       }
     }
   ]
