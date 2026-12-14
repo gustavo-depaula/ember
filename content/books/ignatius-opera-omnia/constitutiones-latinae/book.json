@@ -19,7 +19,8 @@
   "composed": "1558",
   "languages": [
     "la",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "ignatius-of-loyola/constituciones-latinas",
   "editions": {
@@ -30,13 +31,18 @@
     "en-US": {
       "translator": "anonymous (London: Tegg / Rivington)",
       "year": 1838
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "la",
       "url": "https://archive.org/details/constitutionesso00jesuuoft",
-      "edition": "Constitutiones Societatis Jesu, Latin text of the Rome 1558 edition, in: Constitutiones Societatis Jesu, latine et anglice, London 1838; archive.org OCR, Proemium and Parts I-X. Page heads, signatures and the collation of the 1702 Antwerp edition are left out. Paragraph numbers [n] are those of the printed chapters.",
+      "edition": "Constitutiones Societatis Jesu, Latin text of the Rome 1558 edition, in: Constitutiones Societatis Jesu, latine et anglice, London 1838; archive.org OCR, Proemium and Parts I-X. Page heads, signatures and the collation of the 1702 Antwerp edition are left out. Paragraph numbers [n] are those of the printed chapters. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Latin version of Ignatius's Spanish Constitutions, approved by the First General Congregation (1558). OCR corrected only where the error was recognisable (see PROBLEMS.md); initial drop-cap words were repaired by hand.",
       "tier": "A",
       "tierEvidence": "Printed in Rome in 1558; the 1838 London reprint is public domain."
@@ -55,77 +61,88 @@
       "id": "proemium",
       "title": {
         "la": "Proemium",
-        "en-US": "Introduction"
+        "en-US": "Introduction",
+        "pt-BR": "Proêmio"
       }
     },
     {
       "id": "pars-1",
       "title": {
         "la": "Prima Pars",
-        "en-US": "The First Part"
+        "en-US": "The First Part",
+        "pt-BR": "Primeira Parte"
       }
     },
     {
       "id": "pars-2",
       "title": {
         "la": "Secunda Pars",
-        "en-US": "The Second Part"
+        "en-US": "The Second Part",
+        "pt-BR": "Segunda Parte"
       }
     },
     {
       "id": "pars-3",
       "title": {
         "la": "Tertia Pars",
-        "en-US": "The Third Part"
+        "en-US": "The Third Part",
+        "pt-BR": "Terceira Parte"
       }
     },
     {
       "id": "pars-4",
       "title": {
         "la": "Quarta Pars",
-        "en-US": "The Fourth Part"
+        "en-US": "The Fourth Part",
+        "pt-BR": "Quarta Parte"
       }
     },
     {
       "id": "pars-5",
       "title": {
         "la": "Quinta Pars",
-        "en-US": "The Fifth Part"
+        "en-US": "The Fifth Part",
+        "pt-BR": "Quinta Parte"
       }
     },
     {
       "id": "pars-6",
       "title": {
         "la": "Sexta Pars",
-        "en-US": "The Sixth Part"
+        "en-US": "The Sixth Part",
+        "pt-BR": "Sexta Parte"
       }
     },
     {
       "id": "pars-7",
       "title": {
         "la": "Septima Pars",
-        "en-US": "The Seventh Part"
+        "en-US": "The Seventh Part",
+        "pt-BR": "Sétima Parte"
       }
     },
     {
       "id": "pars-8",
       "title": {
         "la": "Octava Pars",
-        "en-US": "The Eighth Part"
+        "en-US": "The Eighth Part",
+        "pt-BR": "Oitava Parte"
       }
     },
     {
       "id": "pars-9",
       "title": {
         "la": "Nona Pars",
-        "en-US": "The Ninth Part"
+        "en-US": "The Ninth Part",
+        "pt-BR": "Nona Parte"
       }
     },
     {
       "id": "pars-10",
       "title": {
         "la": "Decima Pars",
-        "en-US": "The Tenth Part"
+        "en-US": "The Tenth Part",
+        "pt-BR": "Décima Parte"
       }
     }
   ]
