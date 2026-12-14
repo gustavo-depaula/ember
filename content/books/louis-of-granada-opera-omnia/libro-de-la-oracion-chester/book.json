@@ -16,13 +16,19 @@
   },
   "composed": "1554",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "louis-of-granada/libro-de-la-oracion",
   "editions": {
     "en-US": {
       "translator": "anonymous, one of the congregation of the Capuchin oratory of St. Francis, Chester",
       "year": 1862
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,187 +45,218 @@
     {
       "id": "c01",
       "title": {
-        "en-US": "Chapter 1. On the Fruits to Be Gathered from Prayer and Meditation"
+        "en-US": "Chapter 1. On the Fruits to Be Gathered from Prayer and Meditation",
+        "pt-BR": "Capítulo 1. Dos frutos que se colhem da oração e da meditação"
       }
     },
     {
       "id": "c02",
       "title": {
-        "en-US": "Chapter 2. On Six Points Belonging to the Exercise of Prayer"
+        "en-US": "Chapter 2. On Six Points Belonging to the Exercise of Prayer",
+        "pt-BR": "Capítulo 2. Dos seis pontos que pertencem ao exercício da oração"
       }
     },
     {
       "id": "c03",
       "title": {
-        "en-US": "Chapter 3. On the Subjects for Prayer and Meditation"
+        "en-US": "Chapter 3. On the Subjects for Prayer and Meditation",
+        "pt-BR": "Capítulo 3. Dos assuntos para a oração e a meditação"
       }
     },
     {
       "id": "c04",
       "title": {
-        "en-US": "Chapter 4. On the Seasonableness and Advantage of the First Seven Meditations for the Days of the Week at Night"
+        "en-US": "Chapter 4. On the Seasonableness and Advantage of the First Seven Meditations for the Days of the Week at Night",
+        "pt-BR": "Capítulo 4. Da oportunidade e do proveito das primeiras sete meditações para as noites dos dias da semana"
       }
     },
     {
       "id": "c05",
       "title": {
-        "en-US": "Chapter 5. On Knowing One's-Self, and on the Sins of Our Past Life; for Monday Night"
+        "en-US": "Chapter 5. On Knowing One's-Self, and on the Sins of Our Past Life; for Monday Night",
+        "pt-BR": "Capítulo 5. Do conhecimento de si mesmo e dos pecados de nossa vida passada; para a noite de segunda-feira"
       }
     },
     {
       "id": "c06",
       "title": {
-        "en-US": "Chapter 6. On Sin; Being a Lengthened Consideration of the Subject of the Last Meditation"
+        "en-US": "Chapter 6. On Sin; Being a Lengthened Consideration of the Subject of the Last Meditation",
+        "pt-BR": "Capítulo 6. Do pecado; consideração mais extensa do assunto da última meditação"
       }
     },
     {
       "id": "c07",
       "title": {
-        "en-US": "Chapter 7. On the Condition and the Miseries of Human Life.— for Tuesday Night"
+        "en-US": "Chapter 7. On the Condition and the Miseries of Human Life.— for Tuesday Night",
+        "pt-BR": "Capítulo 7. Da condição e das misérias da vida humana; para a noite de terça-feira"
       }
     },
     {
       "id": "c08",
       "title": {
-        "en-US": "Chapter 8. On the Miseries of Human Life; Being a Lengthened Consideration of the Subject of the Last Meditation"
+        "en-US": "Chapter 8. On the Miseries of Human Life; Being a Lengthened Consideration of the Subject of the Last Meditation",
+        "pt-BR": "Capítulo 8. Das misérias da vida humana; consideração mais extensa do assunto da última meditação"
       }
     },
     {
       "id": "c09",
       "title": {
-        "en-US": "Chapter 9. Meditation for Wednesday Night, on Death"
+        "en-US": "Chapter 9. Meditation for Wednesday Night, on Death",
+        "pt-BR": "Capítulo 9. Meditação para a noite de quarta-feira, sobre a morte"
       }
     },
     {
       "id": "c10",
       "title": {
-        "en-US": "Chapter 10. On Death; Being a Lengthened Consideration of the Subject As Opened in the Previous Chapter"
+        "en-US": "Chapter 10. On Death; Being a Lengthened Consideration of the Subject As Opened in the Previous Chapter",
+        "pt-BR": "Capítulo 10. Da morte; consideração mais extensa do assunto apresentado no capítulo anterior"
       }
     },
     {
       "id": "c11",
       "title": {
-        "en-US": "Chapter 11. Meditation for Thursday Night, on the Last Judgment"
+        "en-US": "Chapter 11. Meditation for Thursday Night, on the Last Judgment",
+        "pt-BR": "Capítulo 11. Meditação para a noite de quinta-feira, sobre o Juízo Final"
       }
     },
     {
       "id": "c12",
       "title": {
-        "en-US": "Chapter 12. On the Last Judgment ; Being a More Lengthened Consideration of the Subject of the Last Meditation"
+        "en-US": "Chapter 12. On the Last Judgment ; Being a More Lengthened Consideration of the Subject of the Last Meditation",
+        "pt-BR": "Capítulo 12. Do Juízo Final; consideração mais extensa do assunto da última meditação"
       }
     },
     {
       "id": "c13",
       "title": {
-        "en-US": "Chapter 13. Meditation for Friday Night, on the Pains of Hell"
+        "en-US": "Chapter 13. Meditation for Friday Night, on the Pains of Hell",
+        "pt-BR": "Capítulo 13. Meditação para a noite de sexta-feira, sobre as penas do inferno"
       }
     },
     {
       "id": "c14",
       "title": {
-        "en-US": "Chapter 14. On the Pains of Hell, Where the Subject of the Last Meditation is Considered at Greater Length"
+        "en-US": "Chapter 14. On the Pains of Hell, Where the Subject of the Last Meditation is Considered at Greater Length",
+        "pt-BR": "Capítulo 14. Das penas do inferno, onde se considera mais extensamente o assunto da última meditação"
       }
     },
     {
       "id": "c15",
       "title": {
-        "en-US": "Chapter 15. Meditation for Saturday Night, on the Happiness of Eternal Glory"
+        "en-US": "Chapter 15. Meditation for Saturday Night, on the Happiness of Eternal Glory",
+        "pt-BR": "Capítulo 15. Meditação para a noite de sábado, sobre a felicidade da glória eterna"
       }
     },
     {
       "id": "c16",
       "title": {
-        "en-US": "Chapter 16. On the Glory of Paradise, Being an Extension of the Last Meditation"
+        "en-US": "Chapter 16. On the Glory of Paradise, Being an Extension of the Last Meditation",
+        "pt-BR": "Capítulo 16. Da glória do paraíso, como desenvolvimento da última meditação"
       }
     },
     {
       "id": "c17",
       "title": {
-        "en-US": "Chapter 17. Meditation for Sunday Night, on the Divine Benefits"
+        "en-US": "Chapter 17. Meditation for Sunday Night, on the Divine Benefits",
+        "pt-BR": "Capítulo 17. Meditação para a noite de domingo, sobre os benefícios divinos"
       }
     },
     {
       "id": "c18",
       "title": {
-        "en-US": "Chapter 18. On the Divine Benefits, Where the Subject of the Last Meditation is Considered at Greater Length"
+        "en-US": "Chapter 18. On the Divine Benefits, Where the Subject of the Last Meditation is Considered at Greater Length",
+        "pt-BR": "Capítulo 18. Dos benefícios divinos, onde se considera mais extensamente o assunto da última meditação"
       }
     },
     {
       "id": "c19",
       "title": {
-        "en-US": "Chapter 19. Treating Upon the Seven Other Meditations on the Sacred Passion, and on the Manner of Making Them"
+        "en-US": "Chapter 19. Treating Upon the Seven Other Meditations on the Sacred Passion, and on the Manner of Making Them",
+        "pt-BR": "Capítulo 19. Das outras sete meditações sobre a sagrada paixão e do modo de fazê-las"
       }
     },
     {
       "id": "c20",
       "title": {
-        "en-US": "Chapter 20. Meditation on the Washing of the Feet of the Disciples and on the Institution of the Blessed Sacrament ; for Monday Morning"
+        "en-US": "Chapter 20. Meditation on the Washing of the Feet of the Disciples and on the Institution of the Blessed Sacrament ; for Monday Morning",
+        "pt-BR": "Capítulo 20. Meditação sobre o lava-pés dos discípulos e a instituição do Santíssimo Sacramento; para a manhã de segunda-feira"
       }
     },
     {
       "id": "c21",
       "title": {
-        "en-US": "Chapter 21. Meditation on the Prayer in the Garden and the Apprehension of Our Saviour; for Tuesday Morning"
+        "en-US": "Chapter 21. Meditation on the Prayer in the Garden and the Apprehension of Our Saviour; for Tuesday Morning",
+        "pt-BR": "Capítulo 21. Meditação sobre a oração no horto e a prisão de nosso Salvador; para a manhã de terça-feira"
       }
     },
     {
       "id": "c22",
       "title": {
-        "en-US": "Chapter 22. Meditation on the Behaviour of Our Redeemer When Taken Before the High Priest and Judges, and on the Scourging at the Pillar; for Wednesday Morning"
+        "en-US": "Chapter 22. Meditation on the Behaviour of Our Redeemer When Taken Before the High Priest and Judges, and on the Scourging at the Pillar; for Wednesday Morning",
+        "pt-BR": "Capítulo 22. Meditação sobre a conduta de nosso Redentor ao ser levado diante do sumo sacerdote e dos juízes e sobre a flagelação à coluna; para a manhã de quarta-feira"
       }
     },
     {
       "id": "c23",
       "title": {
-        "en-US": "Chapter 23. Meditation on the Crown of Thorns Worn by the Son of God, on the Ecce Homo, and on the Carrying of the Cross; for Thursday Morning"
+        "en-US": "Chapter 23. Meditation on the Crown of Thorns Worn by the Son of God, on the Ecce Homo, and on the Carrying of the Cross; for Thursday Morning",
+        "pt-BR": "Capítulo 23. Meditação sobre a coroa de espinhos usada pelo Filho de Deus, o Ecce Homo e o carregamento da cruz; para a manhã de quinta-feira"
       }
     },
     {
       "id": "c24",
       "title": {
-        "en-US": "Chapter 24. Meditation on the Sacred Mystery of Our Lord's Crucifixion and on His Seven Last Words; for Friday Morning"
+        "en-US": "Chapter 24. Meditation on the Sacred Mystery of Our Lord's Crucifixion and on His Seven Last Words; for Friday Morning",
+        "pt-BR": "Capítulo 24. Meditação sobre o sagrado mistério da crucificação de nosso Senhor e suas sete últimas palavras; para a manhã de sexta-feira"
       }
     },
     {
       "id": "c25",
       "title": {
-        "en-US": "Chapter 25. Meditation on the Wound in Our Saviour's Side; on the Descent from the Cross; on the Sorrows of the Blessed Virgin; and on the Burial of Christ; for Saturday Morning"
+        "en-US": "Chapter 25. Meditation on the Wound in Our Saviour's Side; on the Descent from the Cross; on the Sorrows of the Blessed Virgin; and on the Burial of Christ; for Saturday Morning",
+        "pt-BR": "Capítulo 25. Meditação sobre a chaga do lado de nosso Salvador, a descida da cruz, as dores da Santíssima Virgem e a sepultura de Cristo; para a manhã de sábado"
       }
     },
     {
       "id": "c26",
       "title": {
-        "en-US": "Chapter 26. Meditation on the Descent of Our Saviour Into Limbo on His Glorious Resurrection ; on His Appearance to Our Blessed Lady to Mary Magdalen and the Disciples ; for Sunday Morning"
+        "en-US": "Chapter 26. Meditation on the Descent of Our Saviour Into Limbo on His Glorious Resurrection ; on His Appearance to Our Blessed Lady to Mary Magdalen and the Disciples ; for Sunday Morning",
+        "pt-BR": "Capítulo 26. Meditação sobre a descida de nosso Salvador ao limbo, sua gloriosa ressurreição e sua aparição a Nossa Senhora, a Maria Madalena e aos discípulos; para a manhã de domingo"
       }
     },
     {
       "id": "c27",
       "title": {
-        "en-US": "Chapter 27. A Few Practical Instructions for the Exercise of Mental Prayer"
+        "en-US": "Chapter 27. A Few Practical Instructions for the Exercise of Mental Prayer",
+        "pt-BR": "Capítulo 27. Algumas instruções práticas para o exercício da oração mental"
       }
     },
     {
       "id": "c28",
       "title": {
-        "en-US": "Chapter 28. On Devotion"
+        "en-US": "Chapter 28. On Devotion",
+        "pt-BR": "Capítulo 28. Da devoção"
       }
     },
     {
       "id": "c29",
       "title": {
-        "en-US": "Chapter 29. On Nine Different Helps to Devotion"
+        "en-US": "Chapter 29. On Nine Different Helps to Devotion",
+        "pt-BR": "Capítulo 29. De nove auxílios à devoção"
       }
     },
     {
       "id": "c30",
       "title": {
-        "en-US": "Chapter 30. On Nine Things Injurious to Devotion"
+        "en-US": "Chapter 30. On Nine Things Injurious to Devotion",
+        "pt-BR": "Capítulo 30. De nove coisas prejudiciais à devoção"
       }
     },
     {
       "id": "c31",
       "title": {
-        "en-US": "Chapter 31. On the Ordinary Temptations to Which Those Are Subject Who Devote Themselves to A Life of Prayer, and on the Manner of Resisting Them"
+        "en-US": "Chapter 31. On the Ordinary Temptations to Which Those Are Subject Who Devote Themselves to A Life of Prayer, and on the Manner of Resisting Them",
+        "pt-BR": "Capítulo 31. Das tentações comuns a que estão sujeitos os que se dedicam à vida de oração e do modo de resistir a elas"
       }
     }
   ]
