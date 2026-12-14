@@ -15,13 +15,19 @@
   },
   "composed": 1907,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "benson/lord-of-the-world",
   "editions": {
     "en-US": {
       "editor": "Robert Hugh Benson (London: Hutchinson, 1907)",
       "year": 1907
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,43 +44,50 @@
     {
       "id": "prologue",
       "title": {
-        "en-US": "Prologue"
+        "en-US": "Prologue",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "part-1",
       "title": {
-        "en-US": "Book I-the Advent"
+        "en-US": "Book I-the Advent",
+        "pt-BR": "Livro I — O Advento"
       },
       "children": [
         {
           "id": "chapter-01",
           "title": {
-            "en-US": "Chapter I"
+            "en-US": "Chapter I",
+            "pt-BR": "Capítulo I"
           }
         },
         {
           "id": "chapter-02",
           "title": {
-            "en-US": "Chapter II"
+            "en-US": "Chapter II",
+            "pt-BR": "Capítulo II"
           }
         },
         {
           "id": "chapter-03",
           "title": {
-            "en-US": "Chapter III"
+            "en-US": "Chapter III",
+            "pt-BR": "Capítulo III"
           }
         },
         {
           "id": "chapter-04",
           "title": {
-            "en-US": "Chapter IV"
+            "en-US": "Chapter IV",
+            "pt-BR": "Capítulo IV"
           }
         },
         {
           "id": "chapter-05",
           "title": {
-            "en-US": "Chapter V"
+            "en-US": "Chapter V",
+            "pt-BR": "Capítulo V"
           }
         }
       ]
@@ -82,55 +95,64 @@
     {
       "id": "part-2",
       "title": {
-        "en-US": "Book Ii-the Encounter"
+        "en-US": "Book Ii-the Encounter",
+        "pt-BR": "Livro II — O Encontro"
       },
       "children": [
         {
           "id": "chapter-06",
           "title": {
-            "en-US": "Chapter I"
+            "en-US": "Chapter I",
+            "pt-BR": "Capítulo I"
           }
         },
         {
           "id": "chapter-07",
           "title": {
-            "en-US": "Chapter II"
+            "en-US": "Chapter II",
+            "pt-BR": "Capítulo II"
           }
         },
         {
           "id": "chapter-08",
           "title": {
-            "en-US": "Chapter III"
+            "en-US": "Chapter III",
+            "pt-BR": "Capítulo III"
           }
         },
         {
           "id": "chapter-09",
           "title": {
-            "en-US": "Chapter IV"
+            "en-US": "Chapter IV",
+            "pt-BR": "Capítulo IV"
           }
         },
         {
           "id": "chapter-10",
           "title": {
-            "en-US": "Chapter V"
+            "en-US": "Chapter V",
+            "pt-BR": "Capítulo V"
           }
         },
         {
           "id": "chapter-11",
           "title": {
-            "en-US": "Chapter VI"
+            "en-US": "Chapter VI",
+            "pt-BR": "Capítulo VI"
           }
         },
         {
           "id": "chapter-12",
           "title": {
-            "en-US": "Chapter VII"
+            "en-US": "Chapter VII",
+            "pt-BR": "Capítulo VII"
           }
         },
         {
           "id": "chapter-13",
           "title": {
-            "en-US": "Chapter VIII"
+            "en-US": "Chapter VIII",
+            "pt-BR": "Capítulo VIII"
           }
         }
       ]
@@ -138,43 +160,50 @@
     {
       "id": "part-3",
       "title": {
-        "en-US": "Book Iii-the Victory"
+        "en-US": "Book Iii-the Victory",
+        "pt-BR": "Livro III — A Vitória"
       },
       "children": [
         {
           "id": "chapter-14",
           "title": {
-            "en-US": "Chapter I"
+            "en-US": "Chapter I",
+            "pt-BR": "Capítulo I"
           }
         },
         {
           "id": "chapter-15",
           "title": {
-            "en-US": "Chapter II"
+            "en-US": "Chapter II",
+            "pt-BR": "Capítulo II"
           }
         },
         {
           "id": "chapter-16",
           "title": {
-            "en-US": "Chapter III"
+            "en-US": "Chapter III",
+            "pt-BR": "Capítulo III"
           }
         },
         {
           "id": "chapter-17",
           "title": {
-            "en-US": "Chapter IV"
+            "en-US": "Chapter IV",
+            "pt-BR": "Capítulo IV"
           }
         },
         {
           "id": "chapter-18",
           "title": {
-            "en-US": "Chapter V"
+            "en-US": "Chapter V",
+            "pt-BR": "Capítulo V"
           }
         },
         {
           "id": "chapter-19",
           "title": {
-            "en-US": "Chapter VI"
+            "en-US": "Chapter VI",
+            "pt-BR": "Capítulo VI"
           }
         }
       ]
