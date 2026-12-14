@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "Thirty-one chapters of Fénelon's counsel on the inner life: the knowledge and love of God, pure love, prayer and meditation, mortification, self-abandonment, temptations, silence, the cross and the presence of God, in the Metcalf version of Spiritual Progress.",
-    "pt-BR": "Trinta e um capítulos de Fénelon sobre a vida interior: conhecimento e amor de Deus, amor puro, oração e meditação, mortificação, abandono, tentações, silêncio, a cruz e a presença de Deus, na versão de Metcalf."
+    "pt-BR": "Trinta e um capítulos de Fénelon sobre a vida interior: conhecimento e amor de Deus, puro amor, oração e meditação, mortificação, abandono, tentações, silêncio, a cruz e a presença de Deus, na versão de Metcalf."
   },
   "composed": 1700,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "fenelon/instructions-et-avis",
   "editions": {
     "en-US": {
       "editor": "James W. Metcalf (New York: M. W. Dodd, 1853)",
       "year": 1853
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,187 +44,218 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Chapter I. Of the Little Knowledge of God There is in the World"
+        "en-US": "Chapter I. Of the Little Knowledge of God There is in the World",
+        "pt-BR": "Capítulo I. Do pouco conhecimento de Deus que há no mundo"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "Chapter II. Of the Necessity of Knowing and Loving God"
+        "en-US": "Chapter II. Of the Necessity of Knowing and Loving God",
+        "pt-BR": "Capítulo II. Da necessidade de conhecer e amar a Deus"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "Chapter III. On Pure Love"
+        "en-US": "Chapter III. On Pure Love",
+        "pt-BR": "Capítulo III. Do puro amor"
       }
     },
     {
       "id": "chapter-04",
       "title": {
-        "en-US": "Chapter IV. On Prayer and the Principal Exercises of Piety"
+        "en-US": "Chapter IV. On Prayer and the Principal Exercises of Piety",
+        "pt-BR": "Capítulo IV. Da oração e dos principais exercícios de piedade"
       }
     },
     {
       "id": "chapter-05",
       "title": {
-        "en-US": "Chapter V. On Conformity to the Life of Jesus Christ"
+        "en-US": "Chapter V. On Conformity to the Life of Jesus Christ",
+        "pt-BR": "Capítulo V. Da conformidade com a vida de Jesus Cristo"
       }
     },
     {
       "id": "chapter-06",
       "title": {
-        "en-US": "Chapter VI. On Humility"
+        "en-US": "Chapter VI. On Humility",
+        "pt-BR": "Capítulo VI. Da humildade"
       }
     },
     {
       "id": "chapter-07",
       "title": {
-        "en-US": "Chapter VII. On Prayer"
+        "en-US": "Chapter VII. On Prayer",
+        "pt-BR": "Capítulo VII. Da oração"
       }
     },
     {
       "id": "chapter-08",
       "title": {
-        "en-US": "Chapter VIII. On Meditation"
+        "en-US": "Chapter VIII. On Meditation",
+        "pt-BR": "Capítulo VIII. Da meditação"
       }
     },
     {
       "id": "chapter-09",
       "title": {
-        "en-US": "Chapter IX. On Mortification"
+        "en-US": "Chapter IX. On Mortification",
+        "pt-BR": "Capítulo IX. Da mortificação"
       }
     },
     {
       "id": "chapter-10",
       "title": {
-        "en-US": "Chapter X. On Self-abandonment"
+        "en-US": "Chapter X. On Self-abandonment",
+        "pt-BR": "Capítulo X. Do abandono de si"
       }
     },
     {
       "id": "chapter-11",
       "title": {
-        "en-US": "Chapter XI. On Temptations"
+        "en-US": "Chapter XI. On Temptations",
+        "pt-BR": "Capítulo XI. Das tentações"
       }
     },
     {
       "id": "chapter-12",
       "title": {
-        "en-US": "Chapter XII. On Wandering Thoughts and Dejection"
+        "en-US": "Chapter XII. On Wandering Thoughts and Dejection",
+        "pt-BR": "Capítulo XII. Dos pensamentos errantes e do abatimento"
       }
     },
     {
       "id": "chapter-13",
       "title": {
-        "en-US": "Chapter XIII. On Confidence in God"
+        "en-US": "Chapter XIII. On Confidence in God",
+        "pt-BR": "Capítulo XIII. Da confiança em Deus"
       }
     },
     {
       "id": "chapter-14",
       "title": {
-        "en-US": "Chapter XIV. In What Manner We Are to Watch Ourselves"
+        "en-US": "Chapter XIV. In What Manner We Are to Watch Ourselves",
+        "pt-BR": "Capítulo XIV. De que maneira devemos vigiar a nós mesmos"
       }
     },
     {
       "id": "chapter-15",
       "title": {
-        "en-US": "Chapter XV. On the Inward Teaching of the Spirit of God"
+        "en-US": "Chapter XV. On the Inward Teaching of the Spirit of God",
+        "pt-BR": "Capítulo XV. Do ensinamento interior do Espírito de Deus"
       }
     },
     {
       "id": "chapter-16",
       "title": {
-        "en-US": "Chapter XVI. On Daily Faults and the Toleration of Ourselves"
+        "en-US": "Chapter XVI. On Daily Faults and the Toleration of Ourselves",
+        "pt-BR": "Capítulo XVI. Das faltas cotidianas e da tolerância para conosco mesmos"
       }
     },
     {
       "id": "chapter-17",
       "title": {
-        "en-US": "Chapter XVII. On Fidelity in Small Matters"
+        "en-US": "Chapter XVII. On Fidelity in Small Matters",
+        "pt-BR": "Capítulo XVII. Da fidelidade nas pequenas coisas"
       }
     },
     {
       "id": "chapter-18",
       "title": {
-        "en-US": "Chapter XVIII. On Transitory Emotions, Fidelity, and Simplicity"
+        "en-US": "Chapter XVIII. On Transitory Emotions, Fidelity, and Simplicity",
+        "pt-BR": "Capítulo XVIII. Das emoções passageiras, da fidelidade e da simplicidade"
       }
     },
     {
       "id": "chapter-19",
       "title": {
-        "en-US": "Chapter XIX. On the Advantages of Silence and Recollection"
+        "en-US": "Chapter XIX. On the Advantages of Silence and Recollection",
+        "pt-BR": "Capítulo XIX. Das vantagens do silêncio e do recolhimento"
       }
     },
     {
       "id": "chapter-20",
       "title": {
-        "en-US": "Chapter XX. Privation and Annihilation, a Terror Even to the Spiritually-minded"
+        "en-US": "Chapter XX. Privation and Annihilation, a Terror Even to the Spiritually-minded",
+        "pt-BR": "Capítulo XX. A privação e o aniquilamento, motivo de terror até para as almas espirituais"
       }
     },
     {
       "id": "chapter-21",
       "title": {
-        "en-US": "Chapter XXI. On the Proper Use of Crosses"
+        "en-US": "Chapter XXI. On the Proper Use of Crosses",
+        "pt-BR": "Capítulo XXI. Do bom uso das cruzes"
       }
     },
     {
       "id": "chapter-22",
       "title": {
-        "en-US": "Chapter XXII. On the Interior Operations of God to Bring Man to the True End of his Creation"
+        "en-US": "Chapter XXII. On the Interior Operations of God to Bring Man to the True End of his Creation",
+        "pt-BR": "Capítulo XXII. Das operações interiores de Deus para conduzir o homem ao verdadeiro fim de sua criação"
       }
     },
     {
       "id": "chapter-23",
       "title": {
-        "en-US": "Chapter XXIII. On Christian Perfection"
+        "en-US": "Chapter XXIII. On Christian Perfection",
+        "pt-BR": "Capítulo XXIII. Da perfeição cristã"
       }
     },
     {
       "id": "chapter-24",
       "title": {
-        "en-US": "Chapter XXIV. The Way of Naked Faith and Pure Love is Better and More Certain Than That of Illuminations and Sensible Delights"
+        "en-US": "Chapter XXIV. The Way of Naked Faith and Pure Love is Better and More Certain Than That of Illuminations and Sensible Delights",
+        "pt-BR": "Capítulo XXIV. O caminho da fé nua e do puro amor é melhor e mais seguro que o das iluminações e das delícias sensíveis"
       }
     },
     {
       "id": "chapter-25",
       "title": {
-        "en-US": "Chapter XXV. On the Presence of God"
+        "en-US": "Chapter XXV. On the Presence of God",
+        "pt-BR": "Capítulo XXV. Da presença de Deus"
       }
     },
     {
       "id": "chapter-26",
       "title": {
-        "en-US": "Chapter XXVI. On Conformity to the Will of God"
+        "en-US": "Chapter XXVI. On Conformity to the Will of God",
+        "pt-BR": "Capítulo XXVI. Da conformidade com a vontade de Deus"
       }
     },
     {
       "id": "chapter-27",
       "title": {
-        "en-US": "Chapter XXVII. General Directions for Attaining Inward Peace"
+        "en-US": "Chapter XXVII. General Directions for Attaining Inward Peace",
+        "pt-BR": "Capítulo XXVII. Orientações gerais para alcançar a paz interior"
       }
     },
     {
       "id": "chapter-28",
       "title": {
-        "en-US": "Chapter XXVIII. Pure Love Only Can Suffer Aright and Love its Sufferings"
+        "en-US": "Chapter XXVIII. Pure Love Only Can Suffer Aright and Love its Sufferings",
+        "pt-BR": "Capítulo XXVIII. Só o puro amor sabe sofrer como convém e amar os seus sofrimentos"
       }
     },
     {
       "id": "chapter-29",
       "title": {
-        "en-US": "Chapter XXIX. Interested and Disinterested Love Have Each its Appropriate Season"
+        "en-US": "Chapter XXIX. Interested and Disinterested Love Have Each its Appropriate Season",
+        "pt-BR": "Capítulo XXIX. O amor interessado e o desinteressado têm cada um o seu tempo próprio"
       }
     },
     {
       "id": "chapter-30",
       "title": {
-        "en-US": "Chapter XXX. On True Liberty"
+        "en-US": "Chapter XXX. On True Liberty",
+        "pt-BR": "Capítulo XXX. Da verdadeira liberdade"
       }
     },
     {
       "id": "chapter-31",
       "title": {
-        "en-US": "Chapter XXXI. On the Employment of Time"
+        "en-US": "Chapter XXXI. On the Employment of Time",
+        "pt-BR": "Capítulo XXXI. Do emprego do tempo"
       }
     }
   ]

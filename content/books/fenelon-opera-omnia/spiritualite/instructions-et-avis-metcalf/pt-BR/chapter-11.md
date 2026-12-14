@@ -1,0 +1,17 @@
+# Capítulo XI. Das tentações
+
+Conheço apenas dois recursos contra as tentações. Um é seguir fielmente a luz interior, cortando com firmeza e de imediato tudo o que temos liberdade de afastar e que pode excitar ou fortalecer a tentação. Digo tudo o que temos liberdade de afastar, porque nem sempre nos é permitido evitar as ocasiões do mal. As que estão inevitavelmente ligadas à posição particular em que a Providência nos colocou não se consideram em nosso poder.
+
+O outro expediente consiste em voltar-nos para Deus em toda tentação, sem nos perturbarmos nem nos inquietarmos por saber se já não demos uma espécie de meio consentimento, e sem interromper o nosso recurso imediato a Deus. Examinando com demasiada minúcia se não fomos culpados de alguma infidelidade, corremos o risco de nos enredarmos de novo na tentação. O caminho mais curto e mais seguro é agir como uma criancinha ao peito: quando lhe mostramos um monstro horrível, ela se encolhe e esconde o rosto no seio da mãe, para não o ver mais.
+
+O remédio soberano é o hábito de permanecer continuamente na presença de Deus. Ele nos sustenta, consola e acalma.
+
+Nunca devemos espantar-nos com as tentações, por mais violentas que sejam. Nesta terra tudo é tentação. As cruzes nos tentam irritando o nosso orgulho, e a prosperidade lisonjeando-o. A nossa vida é um combate contínuo, mas um combate em que Jesus Cristo luta por nós. Devemos seguir adiante sem nos abalar, enquanto as tentações rugem à nossa volta, como o viajante surpreendido por uma tempestade simplesmente se envolve mais no seu manto e avança com mais vigor para a casa a que se destina.
+
+Se for permitido que a lembrança dos pecados e misérias passados se apresente diante de nós, devemos permanecer confundidos e envergonhados diante de Deus, suportando tranquilamente na sua adorável presença toda a vergonha e ignomínia das nossas transgressões. Não devemos, contudo, procurar entreter nem evocar uma lembrança tão perigosa.
+
+Para concluir, pode-se dizer que, ao fazer o que Deus quer, há muito pouco a fazer da nossa parte; e no entanto há uma obra maravilhosa a realizar, nada menos que não reservar nada e não opor resistência por um só momento àquele amor ciumento que perscruta inexoravelmente os recessos mais secretos da alma em busca do menor vestígio do eu, dos mais leves indícios de uma afeição de que ele mesmo não é autor. Assim também, por outro lado, o verdadeiro progresso não consiste numa multidão de vistas, nem em austeridades, perturbação e luta; consiste simplesmente em nada querer e tudo querer, sem reserva e sem escolha, cumprindo com alegria a jornada de cada dia tal como a Providência a determina para nós; nada buscando, nada recusando; encontrando tudo no momento presente e deixando que Deus, que faz tudo, faça o que lhe apraz em nós e por nós, sem a menor resistência. Oh! quão feliz é aquele que chegou a este estado! E quão cheia de bens está a sua alma, quando parece vazia de tudo!
+
+Peçamos ao Senhor que nos abra toda a infinitude do seu coração paterno, para que o nosso seja nele submerso e perdido, de modo a formar um só com o seu! Tal era o desejo de Paulo para os fiéis, quando suspirava por eles nas entranhas de Jesus Cristo.[^1]
+
+[^1]: *Nota do tradutor:* Eco de Filipenses 1:8, onde São Paulo diz aos filipenses que os deseja a todos “nas entranhas de Jesus Cristo”. No uso bíblico, as entranhas designam a sede da ternura e da compaixão.
