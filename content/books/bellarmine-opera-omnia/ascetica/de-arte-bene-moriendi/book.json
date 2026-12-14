@@ -19,7 +19,8 @@
   "composed": "1620",
   "languages": [
     "la",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bellarmine/de-arte-bene-moriendi",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "John Dalton",
       "year": 1847
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,126 +61,144 @@
       "id": "praefatio",
       "title": {
         "la": "Praefatio",
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "b1",
       "title": {
         "la": "Liber I",
-        "en-US": "Book I"
+        "en-US": "Book I",
+        "pt-BR": "Livro I"
       },
       "children": [
         {
           "id": "b1c01",
           "title": {
             "la": "Caput I. De primo praecepto artis bene moriendi, quod est, ut qui cupit bene mori bene vivat",
-            "en-US": "Chapter 1. He Who Desires to Die Well, Must Live Well"
+            "en-US": "Chapter 1. He Who Desires to Die Well, Must Live Well",
+            "pt-BR": "Capítulo I. Do primeiro preceito da arte de bem morrer: que viva bem quem deseja morrer bem"
           }
         },
         {
           "id": "b1c02",
           "title": {
             "la": "Caput II. De secundo praecepto artis bene moriendi, quod est, mori mundo",
-            "en-US": "Chapter 2. The Second Precept, Which Is, to Die to the World."
+            "en-US": "Chapter 2. The Second Precept, Which Is, to Die to the World.",
+            "pt-BR": "Capítulo II. Do segundo preceito da arte de bem morrer: morrer para o mundo"
           }
         },
         {
           "id": "b1c03",
           "title": {
             "la": "Caput III. De tertio praecepto artis bene moriendi, quod est, de tribus virtutibus theologicis",
-            "en-US": "Chapter 3. The Third Precept, Which Is Concerning the Three Theological Virtues."
+            "en-US": "Chapter 3. The Third Precept, Which Is Concerning the Three Theological Virtues.",
+            "pt-BR": "Capítulo III. Do terceiro preceito da arte de bem morrer: as três virtudes teologais"
           }
         },
         {
           "id": "b1c04",
           "title": {
             "la": "Caput IV. De quarto praecepto artis bene moriendi, quod continet tria documenta Evangelica",
-            "en-US": "Chapter 4. The Fourth Precept, Containing Three Evangelical Counsels."
+            "en-US": "Chapter 4. The Fourth Precept, Containing Three Evangelical Counsels.",
+            "pt-BR": "Capítulo IV. Do quarto preceito da arte de bem morrer, que contém três ensinamentos evangélicos"
           }
         },
         {
           "id": "b1c05",
           "title": {
             "la": "Caput V. De quinto praecepto artis bene moriendi in quo detegitur error divilum hujus mundi",
-            "en-US": "Chapter 5. The Fifth Precept, in Which the De Ceitful Error of the Rich of This World Is Exposed."
+            "en-US": "Chapter 5. The Fifth Precept, in Which the De Ceitful Error of the Rich of This World Is Exposed.",
+            "pt-BR": "Capítulo V. Do quinto preceito da arte de bem morrer, no qual se revela o erro dos ricos deste mundo"
           }
         },
         {
           "id": "b1c06",
           "title": {
             "la": "Caput VI. De praecepto sexto artis bene moriendi quo explicantur tres virtutes morales",
-            "en-US": "Chapter 6. The Sixth Precept, in Which Three Moral Virtues Are Explained."
+            "en-US": "Chapter 6. The Sixth Precept, in Which Three Moral Virtues Are Explained.",
+            "pt-BR": "Capítulo VI. Do sexto preceito da arte de bem morrer, no qual se explicam três virtudes morais"
           }
         },
         {
           "id": "b1c07",
           "title": {
             "la": "Caput VII. De septimo praecepto artis bene moriendi, quod est de oratione",
-            "en-US": "Chapter 7. The Seventh Precept, Which Is on Prayer."
+            "en-US": "Chapter 7. The Seventh Precept, Which Is on Prayer.",
+            "pt-BR": "Capítulo VII. Do sétimo preceito da arte de bem morrer: a oração"
           }
         },
         {
           "id": "b1c08",
           "title": {
             "la": "Caput VIII. De octavo praecepto artis bene moriendi, quod est de jejunio",
-            "en-US": "Chapter 8. The Eighth Precept, on Fasting."
+            "en-US": "Chapter 8. The Eighth Precept, on Fasting.",
+            "pt-BR": "Capítulo VIII. Do oitavo preceito da arte de bem morrer: o jejum"
           }
         },
         {
           "id": "b1c09",
           "title": {
             "la": "Caput IX. De nono prsecepto artis bene moriendi, quod est de eleemosyna",
-            "en-US": "Chapter 9. Ti1e Ntxtii Precept, Ox Almsdeeds."
+            "en-US": "Chapter 9. Ti1e Ntxtii Precept, Ox Almsdeeds.",
+            "pt-BR": "Capítulo IX. Do nono preceito da arte de bem morrer: a esmola"
           }
         },
         {
           "id": "b1c10",
           "title": {
             "la": "Caput X. De decimo praecepto artis bene moriendi, quod est de sacramento Baptismi",
-            "en-US": "Caput X. De decimo praecepto artis bene moriendi, quod est de sacramento Baptismi"
+            "en-US": "Caput X. De decimo praecepto artis bene moriendi, quod est de sacramento Baptismi",
+            "pt-BR": "Capítulo X. Do décimo preceito da arte de bem morrer: o sacramento do Batismo"
           }
         },
         {
           "id": "b1c11",
           "title": {
             "la": "Caput XI. De praecepto undecimo artis bene moriendi, quod est de Confirmatione",
-            "en-US": "Chapter 11. On Confirmation."
+            "en-US": "Chapter 11. On Confirmation.",
+            "pt-BR": "Capítulo XI. Do décimo primeiro preceito da arte de bem morrer: a Confirmação"
           }
         },
         {
           "id": "b1c12",
           "title": {
             "la": "Caput XII. De duodecimo praecepto artis bene moriendi, quod est de Eucharistia",
-            "en-US": "Chapter 12. On the Holy Eucharist."
+            "en-US": "Chapter 12. On the Holy Eucharist.",
+            "pt-BR": "Capítulo XII. Do décimo segundo preceito da arte de bem morrer: a Eucaristia"
           }
         },
         {
           "id": "b1c13",
           "title": {
             "la": "Caput XIII. De praecepto tertio decimo artis bene moriendi, quod est de Poenitentia",
-            "en-US": "Chapter 13. On Tiie Sacrament of Penance."
+            "en-US": "Chapter 13. On Tiie Sacrament of Penance.",
+            "pt-BR": "Capítulo XIII. Do décimo terceiro preceito da arte de bem morrer: a Penitência"
           }
         },
         {
           "id": "b1c14",
           "title": {
             "la": "Caput XIV. De praecepto quarto decimo artis bene moriendi, quod est de Sacramento Ordinis",
-            "en-US": "Chapter 14. ;tiie Fourteenth Precept, on the Sacrament of Holy Orders."
+            "en-US": "Chapter 14. ;tiie Fourteenth Precept, on the Sacrament of Holy Orders.",
+            "pt-BR": "Capítulo XIV. Do décimo quarto preceito da arte de bem morrer: o Sacramento da Ordem"
           }
         },
         {
           "id": "b1c15",
           "title": {
             "la": "Caput XV. De quinto decimo praecepto artis bene moriendi, quod continet tria documenta Evangelica",
-            "en-US": "Chapter 15. The Fifteenth Precept, on Matrimony."
+            "en-US": "Chapter 15. The Fifteenth Precept, on Matrimony.",
+            "pt-BR": "Capítulo XV. Do décimo quinto preceito da arte de bem morrer, que contém três ensinamentos evangélicos"
           }
         },
         {
           "id": "b1c16",
           "title": {
             "la": "Caput XVI. De sexto decimo praecepto artis bene mordendi, quod est de Sacramento Unctionis extremae",
-            "en-US": "Chapter 16. The Sixteenth Precept, on the Sacra Ment of Extreme Unction"
+            "en-US": "Chapter 16. The Sixteenth Precept, on the Sacra Ment of Extreme Unction",
+            "pt-BR": "Capítulo XVI. Do décimo sexto preceito da arte de bem morrer: o Sacramento da Extrema-Unção"
           }
         }
       ]
@@ -183,126 +207,144 @@
       "id": "b2",
       "title": {
         "la": "Liber II",
-        "en-US": "Book II"
+        "en-US": "Book II",
+        "pt-BR": "Livro II"
       },
       "children": [
         {
           "id": "b2c01",
           "title": {
             "la": "Caput I. De primo praecepto artis bene moriendi vicina jam morte, quod est de meditatione mortis",
-            "en-US": "Caput I. De primo praecepto artis bene moriendi vicina jam morte, quod est de meditatione mortis"
+            "en-US": "Caput I. De primo praecepto artis bene moriendi vicina jam morte, quod est de meditatione mortis",
+            "pt-BR": "Capítulo I. Do primeiro preceito da arte de bem morrer, estando já próxima a morte: a meditação da morte"
           }
         },
         {
           "id": "b2c02",
           "title": {
             "la": "Caput II. De secundo praecepto artis bene moriendi vicina jam morte, quod est de judicio extremo",
-            "en-US": "Caput II. De secundo praecepto artis bene moriendi vicina jam morte, quod est de judicio extremo"
+            "en-US": "Caput II. De secundo praecepto artis bene moriendi vicina jam morte, quod est de judicio extremo",
+            "pt-BR": "Capítulo II. Do segundo preceito da arte de bem morrer, estando já próxima a morte: o juízo final"
           }
         },
         {
           "id": "b2c03",
           "title": {
             "la": "Caput III. De tertio praecepto artis bene moriendi, vicina jam morte, quod est de gehenna",
-            "en-US": "Caput III. De tertio praecepto artis bene moriendi, vicina jam morte, quod est de gehenna"
+            "en-US": "Caput III. De tertio praecepto artis bene moriendi, vicina jam morte, quod est de gehenna",
+            "pt-BR": "Capítulo III. Do terceiro preceito da arte de bem morrer, estando já próxima a morte: a geena"
           }
         },
         {
           "id": "b2c04",
           "title": {
             "la": "Caput IV. De quarto praecepto artis bene' moriendi, vicina jam morte, quod est de gloria beatorum",
-            "en-US": "Caput IV. De quarto praecepto artis bene' moriendi, vicina jam morte, quod est de gloria beatorum"
+            "en-US": "Caput IV. De quarto praecepto artis bene' moriendi, vicina jam morte, quod est de gloria beatorum",
+            "pt-BR": "Capítulo IV. Do quarto preceito da arte de bem morrer, estando já próxima a morte: a glória dos bem-aventurados"
           }
         },
         {
           "id": "b2c05",
           "title": {
             "la": "Caput V. De quinto praecepto artis bene moriendi, vicina jam morte, quod est de testamento condendo",
-            "en-US": "Caput V. De quinto praecepto artis bene moriendi, vicina jam morte, quod est de testamento condendo"
+            "en-US": "Caput V. De quinto praecepto artis bene moriendi, vicina jam morte, quod est de testamento condendo",
+            "pt-BR": "Capítulo V. Do quinto preceito da arte de bem morrer, estando já próxima a morte: a elaboração do testamento"
           }
         },
         {
           "id": "b2c06",
           "title": {
             "la": "Caput VI. De sexto prxcepto artis bene moriendi, vicina jam morte, quod de confessione peccatorum",
-            "en-US": "Caput VI. De sexto prxcepto artis bene moriendi, vicina jam morte, quod de confessione peccatorum"
+            "en-US": "Caput VI. De sexto prxcepto artis bene moriendi, vicina jam morte, quod de confessione peccatorum",
+            "pt-BR": "Capítulo VI. Do sexto preceito da arte de bem morrer, estando já próxima a morte: a confissão dos pecados"
           }
         },
         {
           "id": "b2c07",
           "title": {
             "la": "Caput VII. De septimo praecepto artis bene moriendi, vicina jam morte, quod est de sacrosancto",
-            "en-US": "Caput VII. De septimo praecepto artis bene moriendi, vicina jam morte, quod est de sacrosancto"
+            "en-US": "Caput VII. De septimo praecepto artis bene moriendi, vicina jam morte, quod est de sacrosancto",
+            "pt-BR": "Capítulo VII. Do sétimo preceito da arte de bem morrer, estando já próxima a morte: o sacrossanto"
           }
         },
         {
           "id": "b2c08",
           "title": {
             "la": "Caput VIII. De octavo prxceplo artis bene moriendi, vicina jam morte, quod est de Unctione",
-            "en-US": "Caput VIII. De octavo prxceplo artis bene moriendi, vicina jam morte, quod est de Unctione"
+            "en-US": "Caput VIII. De octavo prxceplo artis bene moriendi, vicina jam morte, quod est de Unctione",
+            "pt-BR": "Capítulo VIII. Do oitavo preceito da arte de bem morrer, estando já próxima a morte: a Unção"
           }
         },
         {
           "id": "b2c09",
           "title": {
             "la": "Caput IX. De nono prsecepto artis bene moriendi, vicina jam morte, quod est de prima tentatione",
-            "en-US": "Caput IX. De nono prsecepto artis bene moriendi, vicina jam morte, quod est de prima tentatione"
+            "en-US": "Caput IX. De nono prsecepto artis bene moriendi, vicina jam morte, quod est de prima tentatione",
+            "pt-BR": "Capítulo IX. Do nono preceito da arte de bem morrer, estando já próxima a morte: a primeira tentação"
           }
         },
         {
           "id": "b2c10",
           "title": {
             "la": "Caput X. De decimo praecepto artis bene moriendi, vicina jam morte, quod est de secunda tentatione, id est, de desperatione",
-            "en-US": "Caput X. De decimo praecepto artis bene moriendi, vicina jam morte, quod est de secunda tentatione, id est, de desperatione"
+            "en-US": "Caput X. De decimo praecepto artis bene moriendi, vicina jam morte, quod est de secunda tentatione, id est, de desperatione",
+            "pt-BR": "Capítulo X. Do décimo preceito da arte de bem morrer, estando já próxima a morte: a segunda tentação, isto é, o desespero"
           }
         },
         {
           "id": "b2c11",
           "title": {
             "la": "Caput XI. De undecimo praecepto artis bene moriendi, vicina jam morte, quod est de tertia tentatione, id est, de odio Dei",
-            "en-US": "Caput XI. De undecimo praecepto artis bene moriendi, vicina jam morte, quod est de tertia tentatione, id est, de odio Dei"
+            "en-US": "Caput XI. De undecimo praecepto artis bene moriendi, vicina jam morte, quod est de tertia tentatione, id est, de odio Dei",
+            "pt-BR": "Capítulo XI. Do décimo primeiro preceito da arte de bem morrer, estando já próxima a morte: a terceira tentação, isto é, o ódio a Deus"
           }
         },
         {
           "id": "b2c12",
           "title": {
             "la": "Caput XII. De duodecimo praecepto artis bene moriendi, vicina jam morte, quod est de remedio primo adversus tentationes Diaboli",
-            "en-US": "Caput XII. De duodecimo praecepto artis bene moriendi, vicina jam morte, quod est de remedio primo adversus tentationes Diaboli"
+            "en-US": "Caput XII. De duodecimo praecepto artis bene moriendi, vicina jam morte, quod est de remedio primo adversus tentationes Diaboli",
+            "pt-BR": "Capítulo XII. Do décimo segundo preceito da arte de bem morrer, estando já próxima a morte: o primeiro remédio contra as tentações do Diabo"
           }
         },
         {
           "id": "b2c13",
           "title": {
             "la": "Caput XIII. De tertio decimo praecepto artis bene moriendi, vicina jam morte, quod est de secundo remedio adversus tentationes Diaboli",
-            "en-US": "Caput XIII. De tertio decimo praecepto artis bene moriendi, vicina jam morte, quod est de secundo remedio adversus tentationes Diaboli"
+            "en-US": "Caput XIII. De tertio decimo praecepto artis bene moriendi, vicina jam morte, quod est de secundo remedio adversus tentationes Diaboli",
+            "pt-BR": "Capítulo XIII. Do décimo terceiro preceito da arte de bem morrer, estando já próxima a morte: o segundo remédio contra as tentações do Diabo"
           }
         },
         {
           "id": "b2c14",
           "title": {
             "la": "Caput XIV. De quarto decimo praecepto artis bene moriendi., vicina jam morte, quod est de iis, qui non ex consueto morbo, sed ex alia causa moriuntur",
-            "en-US": "Caput XIV. De quarto decimo praecepto artis bene moriendi., vicina jam morte, quod est de iis, qui non ex consueto morbo, sed ex alia causa moriuntur"
+            "en-US": "Caput XIV. De quarto decimo praecepto artis bene moriendi., vicina jam morte, quod est de iis, qui non ex consueto morbo, sed ex alia causa moriuntur",
+            "pt-BR": "Capítulo XIV. Do décimo quarto preceito da arte de bem morrer, estando já próxima a morte: os que morrem por outra causa que não uma doença habitual"
           }
         },
         {
           "id": "b2c15",
           "title": {
             "la": "Caput XV. De felici morte eorum, qui artem bene moriendi didicerunt",
-            "en-US": "Caput XV. De felici morte eorum, qui artem bene moriendi didicerunt"
+            "en-US": "Caput XV. De felici morte eorum, qui artem bene moriendi didicerunt",
+            "pt-BR": "Capítulo XV. Da morte feliz daqueles que aprenderam a arte de bem morrer"
           }
         },
         {
           "id": "b2c16",
           "title": {
             "la": "Caput XVI. De infelici morte eorum, qui artem bene moriendi discere neglexerunt",
-            "en-US": "Caput XVI. De infelici morte eorum, qui artem bene moriendi discere neglexerunt"
+            "en-US": "Caput XVI. De infelici morte eorum, qui artem bene moriendi discere neglexerunt",
+            "pt-BR": "Capítulo XVI. Da morte infeliz daqueles que negligenciaram aprender a arte de bem morrer"
           }
         },
         {
           "id": "b2c17",
           "title": {
             "la": "Caput XVII. Summa lotius artis bene moriendi",
-            "en-US": "Caput XVII. Summa lotius artis bene moriendi"
+            "en-US": "Caput XVII. Summa lotius artis bene moriendi",
+            "pt-BR": "Capítulo XVII. Síntese de toda a arte de bem morrer"
           }
         }
       ]
