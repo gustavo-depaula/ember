@@ -1,0 +1,5 @@
+# 75. A Henrique, rei dos ingleses
+
+Ao seu ilustre senhor Henrique, pela graça de Deus rei dos ingleses, Anselmo, arcebispo, apresenta fiel serviço e orações.
+
+Peço-vos, meu caríssimo senhor, como senhor, rei e guardião da Igreja de Deus que vos foi confiada, que ouçais com atenção a queixa deste monge de M., e rogo-vos que, conforme julgardes conveniente para vós e proveitoso para a Igreja, ele sinta a vossa leal e paterna assistência e consolação. Quanto a mim, como quem vos é muito devotado, à vossa alma, ao vosso corpo e à vossa verdadeira honra, aconselho-vos e exorto-vos a que, pondo à frente das Igrejas de Deus quem não deveis, e de outro modo que não o devido, e por conselho daqueles por cujo conselho não deveis, não atraiais sobre vós, digo, o que Deus não permita!, a ira de Deus. É um fato que já em algumas questões conselheiros maus e infiéis quanto ao bem da vossa alma vos aconselharam de modo diferente do que convinha. Que Deus todo-poderoso vos conceda governar o que confiou ao vosso cuidado de tal modo que ele vos governe e vos guarde a salvo de todo mal.

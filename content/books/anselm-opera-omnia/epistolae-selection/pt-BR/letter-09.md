@@ -1,0 +1,7 @@
+# 9. A Lanfranco
+
+O irmão Anselmo a seu respeitado senhor e pai, o arcebispo Lanfranco, seu porque seu.
+
+Assim como o profeta Zacarias, para exaltar a autoridade da sua profecia, repete quase a cada versículo: “Assim diz o Senhor”, assim também eu, para gravar em mim mesmo quem é que fala, a quem e com que espírito, gosto que as nossas cartas, que tantas vezes dirijo à vossa alteza paterna, levem estampado logo no início: “Senhor e Mestre” e “Seu porque seu”. Isto eu — não digo que saiba copiá-lo, mas — gravei tão profundamente na mente que, seja qual for a minha intenção ao começar a saudação, isto sempre aparece na frase acabada. Por isso, já que tantas vezes vos escrevo com este título, agora, pedindo, queixo-me e, queixando-me, pergunto por que me respondeis agora assim: mas não sei a que senhor e pai vosso; indicai-o no início da carta. Mas, se escreveis ao vosso servo e filho, por que procurais subverter por uma oposição relativa o que não podeis destruir pela negação oposta? Peço, pois, que, todas as vezes que eu receber uma carta da vossa grandeza, ou veja claramente a quem escreveis, ou não veja a quem não escreveis.[^1]
+
+[^1]: *Nota do tradutor:* Termos da dialética. “Senhor” e “servo”, “pai” e “filho” são opostos relativos, que se exigem mutuamente. Lanfranco, ao que a carta deixa entender, tratara Anselmo por senhor e pai, fazendo-se assim seu servo e filho; Anselmo responde que essa inversão dos títulos não desfaz a relação verdadeira entre os dois.

@@ -1,0 +1,5 @@
+# 7. A Gondulfo
+
+Seu ao seu, amigo ao amigo, Anselmo a Gondulfo deseja, por amor da bem-aventurança, a perseverança na santidade e, como recompensa da santidade, a eternidade da bem-aventurança.
+
+Ora, este “Gondulfo e Anselmo” é testemunha de que eu e tu nunca carecemos tanto um do outro a ponto de precisarmos provar por cartas o nosso afeto mútuo. Pois, como o teu espírito e o meu jamais suportam estar ausentes um do outro, mas incessantemente se entrelaçam, nada nos falta um do outro senão estarmos juntos em presença corporal. Mas por que haveria eu de pintar-te no papel o meu afeto, quando guardas com cuidado a sua imagem exata na cela do teu coração? Pois que é o teu amor por mim senão a imagem do meu por ti? Assim, o teu desejo, que conheço, me leva a escrever-te alguma coisa por causa da nossa separação corporal; mas, como nos conhecemos um ao outro pela presença conjunta dos nossos espíritos, não sei que te dizer senão: Deus faça contigo como sabe que lhe agradará e te será proveitoso. Passa bem.

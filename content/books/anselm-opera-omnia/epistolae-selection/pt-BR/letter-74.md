@@ -1,0 +1,7 @@
+# 74. A Tomás, arcebispo de York
+
+Anselmo, servo da Igreja de Cantuária, a Tomás, arcebispo.
+
+A ti falo, Tomás, diante de Deus todo-poderoso, eu, Anselmo, arcebispo de Cantuária, primaz de toda a Britânia, falando na causa do próprio Deus: o ofício sacerdotal que, por ordem minha, recebeste na minha diocese das mãos do meu sufragâneo, proíbo-te de exercê-lo, e ordeno-te que não ouses intrometer-te de maneira alguma em nenhum cuidado pastoral até que te retires da rebelião que começaste contra a Igreja de Cantuária e tenhas feito a essa sé a submissão que os teus predecessores Tomás e Gerardo professaram, segundo o antigo costume dos seus predecessores.[^1] E, se preferires persistir nos desígnios em que entraste a abandoná-los, proíbo a todos os bispos de toda a Britânia, sob anátema perpétuo, que algum deles te imponha as mãos para te promover ao episcopado, ou, se fores promovido por estrangeiros, que te reconheça como bispo em qualquer comunhão cristã que seja. A ti, Tomás, também te proíbo, sob pena do mesmo anátema, que jamais recebas a sagração para o bispado de York até que tenhas feito primeiro a submissão que os teus predecessores Tomás e Gerardo fizeram à Igreja de Cantuária. Mas, se renunciares inteiramente ao bispado de York, permito-te exercer o ofício sacerdotal que antes recebeste.
+
+[^1]: *Nota do tradutor:* O destinatário é Tomás II de York, sobrinho de Tomás de Bayeux, que fizera profissão de obediência a Lanfranco; Gerardo, seu predecessor imediato, a fizera a Anselmo.

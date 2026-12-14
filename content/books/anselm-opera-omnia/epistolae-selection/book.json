@@ -16,13 +16,19 @@
   },
   "composed": "1070–1109",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "anselm/epistolae",
   "editions": {
     "en-US": {
       "translator": "Anonymous",
       "year": 1909
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -46,85 +52,99 @@
         {
           "id": "letter-01",
           "title": {
-            "en-US": "1. To Lanfranc"
+            "en-US": "1. To Lanfranc",
+            "pt-BR": "1. A Lanfranco"
           }
         },
         {
           "id": "letter-02",
           "title": {
-            "en-US": "2. To Odo and Lanzo"
+            "en-US": "2. To Odo and Lanzo",
+            "pt-BR": "2. A Odo e Lanzão"
           }
         },
         {
           "id": "letter-03",
           "title": {
-            "en-US": "3. To Hernostus"
+            "en-US": "3. To Hernostus",
+            "pt-BR": "3. A Ernosto"
           }
         },
         {
           "id": "letter-04",
           "title": {
-            "en-US": "4. To Gondulph"
+            "en-US": "4. To Gondulph",
+            "pt-BR": "4. A Gondulfo"
           }
         },
         {
           "id": "letter-05",
           "title": {
-            "en-US": "5. To Henry"
+            "en-US": "5. To Henry",
+            "pt-BR": "5. A Henrique"
           }
         },
         {
           "id": "letter-06",
           "title": {
-            "en-US": "6. To Hugo"
+            "en-US": "6. To Hugo",
+            "pt-BR": "6. A Hugo"
           }
         },
         {
           "id": "letter-07",
           "title": {
-            "en-US": "7. To Gondulph"
+            "en-US": "7. To Gondulph",
+            "pt-BR": "7. A Gondulfo"
           }
         },
         {
           "id": "letter-08",
           "title": {
-            "en-US": "8. To Lambert and Falcerald"
+            "en-US": "8. To Lambert and Falcerald",
+            "pt-BR": "8. A Lamberto e Folceraldo"
           }
         },
         {
           "id": "letter-09",
           "title": {
-            "en-US": "9. To Lanfranc"
+            "en-US": "9. To Lanfranc",
+            "pt-BR": "9. A Lanfranco"
           }
         },
         {
           "id": "letter-10",
           "title": {
-            "en-US": "10. To Maurice"
+            "en-US": "10. To Maurice",
+            "pt-BR": "10. A Maurício"
           }
         },
         {
           "id": "letter-11",
           "title": {
-            "en-US": "11. To Henry"
+            "en-US": "11. To Henry",
+            "pt-BR": "11. A Henrique"
           }
         },
         {
           "id": "letter-12",
           "title": {
-            "en-US": "12. To Rainald"
+            "en-US": "12. To Rainald",
+            "pt-BR": "12. A Reinaldo"
           }
         },
         {
           "id": "letter-13",
           "title": {
-            "en-US": "13. To Gilbert"
+            "en-US": "13. To Gilbert",
+            "pt-BR": "13. A Gilberto"
           }
         },
         {
           "id": "letter-14",
           "title": {
-            "en-US": "14. To Adelide"
+            "en-US": "14. To Adelide",
+            "pt-BR": "14. A Adelaide"
           }
         }
       ]
@@ -139,13 +159,15 @@
         {
           "id": "letter-15",
           "title": {
-            "en-US": "15. To William"
+            "en-US": "15. To William",
+            "pt-BR": "15. A Guilherme"
           }
         },
         {
           "id": "letter-16",
           "title": {
-            "en-US": "16. To Henry"
+            "en-US": "16. To Henry",
+            "pt-BR": "16. A Henrique"
           }
         }
       ]
@@ -160,439 +182,512 @@
         {
           "id": "letter-17",
           "title": {
-            "en-US": "17. To the Monks of Bec"
+            "en-US": "17. To the Monks of Bec",
+            "pt-BR": "17. Aos monges do Bec"
           }
         },
         {
           "id": "letter-18",
           "title": {
-            "en-US": "18. To the Monks of Bec"
+            "en-US": "18. To the Monks of Bec",
+            "pt-BR": "18. Aos monges do Bec"
           }
         },
         {
           "id": "letter-19",
           "title": {
-            "en-US": "19. To Fulk, Bishop"
+            "en-US": "19. To Fulk, Bishop",
+            "pt-BR": "19. A Fulco, bispo"
           }
         },
         {
           "id": "letter-20",
           "title": {
-            "en-US": "20. To the Monks of Bec"
+            "en-US": "20. To the Monks of Bec",
+            "pt-BR": "20. Aos monges do Bec"
           }
         },
         {
           "id": "letter-21",
           "title": {
-            "en-US": "21. To Hugh, Archbishop of Lyons"
+            "en-US": "21. To Hugh, Archbishop of Lyons",
+            "pt-BR": "21. A Hugo, arcebispo de Lyon"
           }
         },
         {
           "id": "letter-22",
           "title": {
-            "en-US": "22. To Boso"
+            "en-US": "22. To Boso",
+            "pt-BR": "22. A Boso"
           }
         },
         {
           "id": "letter-23",
           "title": {
-            "en-US": "23. To Lanfrid, Abbot of St Ulmar"
+            "en-US": "23. To Lanfrid, Abbot of St Ulmar",
+            "pt-BR": "23. A Lanfrido, abade de Santo Ulmaro"
           }
         },
         {
           "id": "letter-24",
           "title": {
-            "en-US": "24. To Pope Pascal"
+            "en-US": "24. To Pope Pascal",
+            "pt-BR": "24. Ao papa Pascoal"
           }
         },
         {
           "id": "letter-25",
           "title": {
-            "en-US": "25. To the Prior and Brethren of the Church at Canterbury"
+            "en-US": "25. To the Prior and Brethren of the Church at Canterbury",
+            "pt-BR": "25. Ao prior e aos irmãos da Igreja de Cantuária"
           }
         },
         {
           "id": "letter-26",
           "title": {
-            "en-US": "26. To Donald, Donatus, and other Bishops"
+            "en-US": "26. To Donald, Donatus, and other Bishops",
+            "pt-BR": "26. A Donaldo, Donato e outros bispos"
           }
         },
         {
           "id": "letter-27",
           "title": {
-            "en-US": "27. To Pope Pascal"
+            "en-US": "27. To Pope Pascal",
+            "pt-BR": "27. Ao papa Pascoal"
           }
         },
         {
           "id": "letter-28",
           "title": {
-            "en-US": "28. To Pope Pascal"
+            "en-US": "28. To Pope Pascal",
+            "pt-BR": "28. Ao papa Pascoal"
           }
         },
         {
           "id": "letter-29",
           "title": {
-            "en-US": "29. To Matilda, Queen of the English"
+            "en-US": "29. To Matilda, Queen of the English",
+            "pt-BR": "29. A Matilde, rainha dos ingleses"
           }
         },
         {
           "id": "letter-30",
           "title": {
-            "en-US": "30. To Roger, Robert, and other Abbots"
+            "en-US": "30. To Roger, Robert, and other Abbots",
+            "pt-BR": "30. A Rogério, Roberto e outros abades"
           }
         },
         {
           "id": "letter-31",
           "title": {
-            "en-US": "31. To Gondulph"
+            "en-US": "31. To Gondulph",
+            "pt-BR": "31. A Gondulfo"
           }
         },
         {
           "id": "letter-32",
           "title": {
-            "en-US": "32. To his Nephew Anselm"
+            "en-US": "32. To his Nephew Anselm",
+            "pt-BR": "32. A seu sobrinho Anselmo"
           }
         },
         {
           "id": "letter-33",
           "title": {
-            "en-US": "33. To Matilda, Queen of the English"
+            "en-US": "33. To Matilda, Queen of the English",
+            "pt-BR": "33. A Matilde, rainha dos ingleses"
           }
         },
         {
           "id": "letter-34",
           "title": {
-            "en-US": "34. To Gondulph, Bishop"
+            "en-US": "34. To Gondulph, Bishop",
+            "pt-BR": "34. A Gondulfo, bispo"
           }
         },
         {
           "id": "letter-35",
           "title": {
-            "en-US": "35. Anselm to his dearest Adruin"
+            "en-US": "35. Anselm to his dearest Adruin",
+            "pt-BR": "35. Anselmo a seu caríssimo Adruíno"
           }
         },
         {
           "id": "letter-36",
           "title": {
-            "en-US": "36. To Pope Pascal"
+            "en-US": "36. To Pope Pascal",
+            "pt-BR": "36. Ao papa Pascoal"
           }
         },
         {
           "id": "letter-37",
           "title": {
-            "en-US": "37. To Burgundius and his wife Richera"
+            "en-US": "37. To Burgundius and his wife Richera",
+            "pt-BR": "37. A Burgúndio e a sua esposa Riquera"
           }
         },
         {
           "id": "letter-38",
           "title": {
-            "en-US": "38. To Richera"
+            "en-US": "38. To Richera",
+            "pt-BR": "38. A Riquera"
           }
         },
         {
           "id": "letter-39",
           "title": {
-            "en-US": "39. To Pope Pascal"
+            "en-US": "39. To Pope Pascal",
+            "pt-BR": "39. Ao papa Pascoal"
           }
         },
         {
           "id": "letter-40",
           "title": {
-            "en-US": "40. To Pope Pascal"
+            "en-US": "40. To Pope Pascal",
+            "pt-BR": "40. Ao papa Pascoal"
           }
         },
         {
           "id": "letter-41",
           "title": {
-            "en-US": "41. To William the Abbot and to the community of Bec"
+            "en-US": "41. To William the Abbot and to the community of Bec",
+            "pt-BR": "41. Ao abade Guilherme e à comunidade do Bec"
           }
         },
         {
           "id": "letter-42",
           "title": {
-            "en-US": "42. To his friend Cuno"
+            "en-US": "42. To his friend Cuno",
+            "pt-BR": "42. A seu amigo Cuno"
           }
         },
         {
           "id": "letter-43",
           "title": {
-            "en-US": "43. To Gondulph, Archbishop"
+            "en-US": "43. To Gondulph, Archbishop",
+            "pt-BR": "43. A Gondulfo, arcebispo"
           }
         },
         {
           "id": "letter-44",
           "title": {
-            "en-US": "44. To Henry, King of the English"
+            "en-US": "44. To Henry, King of the English",
+            "pt-BR": "44. A Henrique, rei dos ingleses"
           }
         },
         {
           "id": "letter-45",
           "title": {
-            "en-US": "45. To Ernulph and the Monks of Canterbury"
+            "en-US": "45. To Ernulph and the Monks of Canterbury",
+            "pt-BR": "45. A Ernulfo e aos monges de Cantuária"
           }
         },
         {
           "id": "letter-46",
           "title": {
-            "en-US": "46. To Abbot Gerontius"
+            "en-US": "46. To Abbot Gerontius",
+            "pt-BR": "46. Ao abade Gerôncio"
           }
         },
         {
           "id": "letter-47",
           "title": {
-            "en-US": "47. To Henry, King of the English"
+            "en-US": "47. To Henry, King of the English",
+            "pt-BR": "47. A Henrique, rei dos ingleses"
           }
         },
         {
           "id": "letter-48",
           "title": {
-            "en-US": "48. To Orduvinus"
+            "en-US": "48. To Orduvinus",
+            "pt-BR": "48. A Orduíno"
           }
         },
         {
           "id": "letter-49",
           "title": {
-            "en-US": "49. To Warner"
+            "en-US": "49. To Warner",
+            "pt-BR": "49. A Guarnério"
           }
         },
         {
           "id": "letter-50",
           "title": {
-            "en-US": "50. To Rainald"
+            "en-US": "50. To Rainald",
+            "pt-BR": "50. A Reinaldo"
           }
         },
         {
           "id": "letter-51",
           "title": {
-            "en-US": "51. To Farman, Orduvinus, and Benjamin"
+            "en-US": "51. To Farman, Orduvinus, and Benjamin",
+            "pt-BR": "51. A Farmano, Orduíno e Benjamim"
           }
         },
         {
           "id": "letter-52",
           "title": {
-            "en-US": "52. To Henry, King of the English"
+            "en-US": "52. To Henry, King of the English",
+            "pt-BR": "52. A Henrique, rei dos ingleses"
           }
         },
         {
           "id": "letter-53",
           "title": {
-            "en-US": "53. To Henry, King of the English"
+            "en-US": "53. To Henry, King of the English",
+            "pt-BR": "53. A Henrique, rei dos ingleses"
           }
         },
         {
           "id": "letter-54",
           "title": {
-            "en-US": "54. Anselm to Guarnerius"
+            "en-US": "54. Anselm to Guarnerius",
+            "pt-BR": "54. Anselmo a Guarnério"
           }
         },
         {
           "id": "letter-55",
           "title": {
-            "en-US": "55. To Henry, King of the English"
+            "en-US": "55. To Henry, King of the English",
+            "pt-BR": "55. A Henrique, rei dos ingleses"
           }
         },
         {
           "id": "letter-56",
           "title": {
-            "en-US": "56. Anselm to his Bishops"
+            "en-US": "56. Anselm to his Bishops",
+            "pt-BR": "56. Anselmo a seus bispos"
           }
         },
         {
           "id": "letter-57",
           "title": {
-            "en-US": "57. To Hugh, Archbishop of Lyons"
+            "en-US": "57. To Hugh, Archbishop of Lyons",
+            "pt-BR": "57. A Hugo, arcebispo de Lyon"
           }
         },
         {
           "id": "letter-58",
           "title": {
-            "en-US": "58. To Eulalia, Abbess"
+            "en-US": "58. To Eulalia, Abbess",
+            "pt-BR": "58. A Eulália, abadessa"
           }
         },
         {
           "id": "letter-59",
           "title": {
-            "en-US": "59. To Henry, King of the English"
+            "en-US": "59. To Henry, King of the English",
+            "pt-BR": "59. A Henrique, rei dos ingleses"
           }
         },
         {
           "id": "letter-60",
           "title": {
-            "en-US": "60. To Mabilia, a Nun"
+            "en-US": "60. To Mabilia, a Nun",
+            "pt-BR": "60. A Mabília, monja"
           }
         },
         {
           "id": "letter-61",
           "title": {
-            "en-US": "61. To Matilda, Queen of the English"
+            "en-US": "61. To Matilda, Queen of the English",
+            "pt-BR": "61. A Matilde, rainha dos ingleses"
           }
         },
         {
           "id": "letter-62",
           "title": {
-            "en-US": "62. To Helgotus, Abbot of St Andaenus"
+            "en-US": "62. To Helgotus, Abbot of St Andaenus",
+            "pt-BR": "62. A Helgoto, abade de Santo Audoeno"
           }
         },
         {
           "id": "letter-63",
           "title": {
-            "en-US": "63. To Alexander, King of the Scots"
+            "en-US": "63. To Alexander, King of the Scots",
+            "pt-BR": "63. A Alexandre, rei dos escoceses"
           }
         },
         {
           "id": "letter-64",
           "title": {
-            "en-US": "64. To Robert and his Sisters and Daughters"
+            "en-US": "64. To Robert and his Sisters and Daughters",
+            "pt-BR": "64. A Roberto e a suas irmãs e filhas"
           }
         },
         {
           "id": "letter-65",
           "title": {
-            "en-US": "65. To Turold, a Monk of Bec"
+            "en-US": "65. To Turold, a Monk of Bec",
+            "pt-BR": "65. A Turoldo, monge do Bec"
           }
         },
         {
           "id": "letter-66",
           "title": {
-            "en-US": "66. To Basilia"
+            "en-US": "66. To Basilia",
+            "pt-BR": "66. A Basília"
           }
         },
         {
           "id": "letter-67",
           "title": {
-            "en-US": "67. To Lambert, Abbot of St Bertinus"
+            "en-US": "67. To Lambert, Abbot of St Bertinus",
+            "pt-BR": "67. A Lamberto, abade de São Bertino"
           }
         },
         {
           "id": "letter-68",
           "title": {
-            "en-US": "68. To Muriardachus, King of Ireland"
+            "en-US": "68. To Muriardachus, King of Ireland",
+            "pt-BR": "68. A Muriardaco, rei da Irlanda"
           }
         },
         {
           "id": "letter-69",
           "title": {
-            "en-US": "69. To Muriardachus, King of Ireland"
+            "en-US": "69. To Muriardachus, King of Ireland",
+            "pt-BR": "69. A Muriardaco, rei da Irlanda"
           }
         },
         {
           "id": "letter-70",
           "title": {
-            "en-US": "70. To Odo, Monk"
+            "en-US": "70. To Odo, Monk",
+            "pt-BR": "70. A Odo, monge"
           }
         },
         {
           "id": "letter-71",
           "title": {
-            "en-US": "71. To Thomas, Archbishop of York"
+            "en-US": "71. To Thomas, Archbishop of York",
+            "pt-BR": "71. A Tomás, arcebispo de York"
           }
         },
         {
           "id": "letter-72",
           "title": {
-            "en-US": "72. To Godfrid"
+            "en-US": "72. To Godfrid",
+            "pt-BR": "72. A Godofredo"
           }
         },
         {
           "id": "letter-73",
           "title": {
-            "en-US": "73. To Pope Paschal the Second"
+            "en-US": "73. To Pope Paschal the Second",
+            "pt-BR": "73. Ao papa Pascoal II"
           }
         },
         {
           "id": "letter-74",
           "title": {
-            "en-US": "74. To Thomas, Archbishop of York"
+            "en-US": "74. To Thomas, Archbishop of York",
+            "pt-BR": "74. A Tomás, arcebispo de York"
           }
         },
         {
           "id": "letter-75",
           "title": {
-            "en-US": "75. To Henry, King of the English"
+            "en-US": "75. To Henry, King of the English",
+            "pt-BR": "75. A Henrique, rei dos ingleses"
           }
         },
         {
           "id": "letter-76",
           "title": {
-            "en-US": "76. To a Certain Lady"
+            "en-US": "76. To a Certain Lady",
+            "pt-BR": "76. A uma senhora"
           }
         },
         {
           "id": "letter-77",
           "title": {
-            "en-US": "77. To William, Bishop-Elect of Winchester"
+            "en-US": "77. To William, Bishop-Elect of Winchester",
+            "pt-BR": "77. A Guilherme, bispo eleito de Winchester"
           }
         },
         {
           "id": "letter-78",
           "title": {
-            "en-US": "78. To Malchus, Bishop of Waterford"
+            "en-US": "78. To Malchus, Bishop of Waterford",
+            "pt-BR": "78. A Malco, bispo de Waterford"
           }
         },
         {
           "id": "letter-79",
           "title": {
-            "en-US": "79. To Baldwin, King of Jerusalem"
+            "en-US": "79. To Baldwin, King of Jerusalem",
+            "pt-BR": "79. A Balduíno, rei de Jerusalém"
           }
         },
         {
           "id": "letter-80",
           "title": {
-            "en-US": "80. To G., Canon of St Quintin"
+            "en-US": "80. To G., Canon of St Quintin",
+            "pt-BR": "80. A G., cônego de São Quintino"
           }
         },
         {
           "id": "letter-81",
           "title": {
-            "en-US": "81. To Matilda, Queen of the English"
+            "en-US": "81. To Matilda, Queen of the English",
+            "pt-BR": "81. A Matilde, rainha dos ingleses"
           }
         },
         {
           "id": "letter-82",
           "title": {
-            "en-US": "82. To Count Hugo"
+            "en-US": "82. To Count Hugo",
+            "pt-BR": "82. Ao conde Hugo"
           }
         },
         {
           "id": "letter-83",
           "title": {
-            "en-US": "83. To Count Haco"
+            "en-US": "83. To Count Haco",
+            "pt-BR": "83. Ao conde Haco"
           }
         },
         {
           "id": "letter-84",
           "title": {
-            "en-US": "84. To Henry, King of the English"
+            "en-US": "84. To Henry, King of the English",
+            "pt-BR": "84. A Henrique, rei dos ingleses"
           }
         },
         {
           "id": "letter-85",
           "title": {
-            "en-US": "85. To Richard, a Monk"
+            "en-US": "85. To Richard, a Monk",
+            "pt-BR": "85. A Ricardo, monge"
           }
         },
         {
           "id": "letter-86",
           "title": {
-            "en-US": "86. To Willermus"
+            "en-US": "86. To Willermus",
+            "pt-BR": "86. A Guilherme"
           }
         },
         {
           "id": "letter-87",
           "title": {
-            "en-US": "87. To Herbert, Bishop of Thioford"
+            "en-US": "87. To Herbert, Bishop of Thioford",
+            "pt-BR": "87. A Herberto, bispo de Thetford"
           }
         },
         {
           "id": "letter-88",
           "title": {
-            "en-US": "88. To his Nephew"
+            "en-US": "88. To his Nephew",
+            "pt-BR": "88. A seu sobrinho"
           }
         },
         {
           "id": "letter-89",
           "title": {
-            "en-US": "89. To Bernard and his Monks , , *"
+            "en-US": "89. To Bernard and his Monks , , *",
+            "pt-BR": "89. A Bernardo e seus monges"
           }
         }
       ]

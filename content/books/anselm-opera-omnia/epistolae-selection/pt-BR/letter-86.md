@@ -1,0 +1,5 @@
+# 86. A Guilherme
+
+Anselmo, arcebispo, ao seu amado filho Guilherme, saudação, e a bênção de Deus, e a sua.
+
+Sei bem que me amas com grande e profundo afeto, e por isso não posso deixar de corresponder ao teu amor. Amas-me como a um pai em Deus a quem te entregaste por inteiro, sem reserva, e eu, que te recebi com sincero afeto, amo-te como a um filho. De Deus aprendeste a amar-me, e Deus me deu amar-te. Portanto, visto que o nosso mútuo afeto vem de Deus, não pode ser destruído, nem o deve ser, a não ser que alguma ofensa a Deus o cause. Por isso, se queres conservar o meu afeto, esforça-te com todas as tuas forças por evitar ofender a Deus. Gosto que me ames, mas gosto mais que te ames a ti mesmo. Ama-te a ti mesmo e, quanto ao afeto, tu me possuis. Guardando na memória a minha exortação, guardarás sempre na memória o amor de Deus e, nele, o meu amor; eu não posso estar sempre presente contigo. Que Deus, que está presente em toda parte, te guarde. Exorto-te a estares sempre na sua presença.

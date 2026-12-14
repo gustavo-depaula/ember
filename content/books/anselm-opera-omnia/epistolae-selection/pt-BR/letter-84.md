@@ -1,0 +1,5 @@
+# 84. A Henrique, rei dos ingleses
+
+Ao seu caríssimo senhor Henrique, pela graça de Deus rei dos ingleses, Anselmo, arcebispo de Cantuária, oferece o seu fiel serviço e as suas fiéis orações.
+
+Ouço que ordenais a Guilherme, bispo eleito de Winchester, que saia da diocese e da Inglaterra, porque não recebeu a sagração que o arcebispo de York e os outros bispos lhe queriam conferir. Por isso vos suplico e aconselho, e isto como fiel arcebispo que se dirige ao seu senhor e rei, que não deis crédito ao conselho dos que assim vos aconselham, pois, a meu ver, não vejo que isto seja para a vossa honra. Pois é bem sabido que a mim pertence a sua sagração, e nenhum outro a deve fazer senão com a minha autoridade; e isto estou pronto, se for preciso, a provar com argumentos, como tal matéria deve ser provada. Se, pois, o expulsardes do vosso reino de modo que eu não possa realizar canonicamente essa sagração, parece-me que me privais do meu ofício sem nenhuma razão legal para o fazerdes. Por isso vos peço que lhe permitais permanecer em paz na sua diocese, ao menos até o fim da minha viagem de visitação, para que entretanto me seja permitido dar-lhe a sagração que devo.

@@ -1,0 +1,5 @@
+# 59. A Henrique, rei dos ingleses
+
+Anselmo, arcebispo, ao seu amado senhor Henrique, pela graça de Deus rei da Inglaterra e duque da Normandia, envia fiel serviço e orações.
+
+Vossa alteza mandou-me dizer pelo bispo eleito de Winchester que vos escrevesse se o senhor Hervé, bispo de Bangor, podia ser feito bispo na diocese de Lyon. Não vejo como isto se possa fazer facilmente. Nenhum bispo deve ser sagrado para igreja alguma sem o assentimento e o acordo dos arcebispos e dos outros bispos de toda a província. Do mesmo modo, quem foi sagrado bispo não pode ser feito bispo de outra província sem o acordo e o consentimento do arcebispo e dos bispos dessa mesma província e a autoridade da Sé Apostólica. Também não o pode sem licença dos arcebispos e bispos da província em que foi sagrado. E essa permissão não pode ser dada sem longa investigação e deliberação conjunta daqueles sem os quais, como disse, ele não podia ser sagrado, ainda que o seu bispado parecesse tão completamente aniquilado que ele não pudesse permanecer lá. Que Deus todo-poderoso vos dirija nisto e em todas as vossas ações. Amém.

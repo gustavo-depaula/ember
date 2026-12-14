@@ -1,0 +1,5 @@
+# 29. A Matilde, rainha dos ingleses
+
+À sua senhora e caríssima filha Matilde, rainha dos ingleses, Anselmo, arcebispo de Cantuária, oferece as suas fiéis orações e fiel serviço, e a bênção de Deus e a sua.
+
+Dou graças a Deus e a vossa alteza pela boa vontade que tendes para comigo e para com a Igreja de Deus. Peço a Deus todo-poderoso que, por seu amor, aumente a vossa piedade e assim vos faça perseverar até receberdes dele a recompensa eterna. Peço também que faça prosperar as vossas boas intenções, de modo que, por vosso meio, desvie o coração do nosso senhor, o rei, daquele conselho dos nobres que ele reprova, e faça o rei permanecer no seu conselho, que é para sempre seguro. Aceito com gratidão o vosso consolo e conselho como de uma senhora e de uma amiga aos olhos de Deus, pois sei que a vossa afeição me é dada por Deus. Se a vossa afeição houver por bem mandar-me dizer alguma coisa, podeis dizê-la com segurança, de viva voz, ao portador desta. Deus todo-poderoso dirija todas as vossas ações e vos guarde de todo o mal.
