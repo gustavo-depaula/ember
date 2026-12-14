@@ -13,13 +13,14 @@
   },
   "description": {
     "la": "Vita S. Francisci a S. Bonaventura, ministro generali, ex mandato Capituli Narbonensis (1260) conscripta, anno 1266 ab Ordine unica legenda recepta. ",
-    "en-US": "The official life of St. Francis, written by the Minister General St. Bonaventure for the Chapter of Narbonne (1260) and adopted in 1266 as the only legend of the Order: fifteen chapters on his life, with ten chapters of miracles after his death. The Latin is the text of the Fonti francescane, with its scriptural cross-references. The English of the prologue and the fifteen chapters is E. Gurney Salter's (1904). The English of the prologue and the fifteen chapters is E. Gurney Salter's (1904). The English of the prologue and the fifteen chapters is E. Gurney Salter's (1904). The English of the prologue and the fifteen chapters is E. Gurney Salter's (1904).",
+    "en-US": "The official life of St. Francis, written by the Minister General St. Bonaventure for the Chapter of Narbonne (1260) and adopted in 1266 as the only legend of the Order: fifteen chapters on his life, with ten chapters of miracles after his death. The Latin is the text of the Fonti francescane, with its scriptural cross-references. The English of the prologue and the fifteen chapters is E. Gurney Salter's (1904).",
     "pt-BR": "A biografia oficial de São Francisco, escrita por São Boaventura, ministro geral, e adotada pela Ordem em 1266 como única legenda: quinze capítulos sobre a vida e dez sobre os milagres póstumos."
   },
   "composed": "1260-1263",
   "languages": [
     "la",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bonaventure/legenda-maior",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "E. Gurney Salter",
       "year": 1904
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,178 +61,205 @@
       "id": "prologus",
       "title": {
         "la": "Prologus in vitam beati Francisci",
-        "en-US": "Prologue"
+        "en-US": "Prologue",
+        "pt-BR": "Prólogo à vida do bem-aventurado Francisco"
       }
     },
     {
       "id": "c01",
       "title": {
         "la": "Caput I. De conversatione sancti Francisci in habitu saeculari",
-        "en-US": "Chapter I. Of his Manner of Life in the Secular State"
+        "en-US": "Chapter I. Of his Manner of Life in the Secular State",
+        "pt-BR": "Capítulo I. Do modo de viver de São Francisco em hábito secular"
       }
     },
     {
       "id": "c02",
       "title": {
         "la": "Caput II. De perfecta conversione eius ad Deum et de reparatione trium ecclesiarum",
-        "en-US": "Chapter II. Of his Perfect Conversion unto God, and of the Repairing of the Three Churches"
+        "en-US": "Chapter II. Of his Perfect Conversion unto God, and of the Repairing of the Three Churches",
+        "pt-BR": "Capítulo II. Da sua perfeita conversão a Deus e da reparação das três igrejas"
       }
     },
     {
       "id": "c03",
       "title": {
         "la": "Caput III. De institutione Religionis et approbatione Regulae",
-        "en-US": "Chapter III. Of the Founding of His Religion, and Sanction of the Rule"
+        "en-US": "Chapter III. Of the Founding of His Religion, and Sanction of the Rule",
+        "pt-BR": "Capítulo III. Da instituição da Religião e da aprovação da Regra"
       }
     },
     {
       "id": "c04",
       "title": {
         "la": "Caput IV. De profectu Ordinis sub manu ipsius et confirmatione Regulae prius approbatae",
-        "en-US": "Chapter IV. Of the Advancement of the Order Under his Hand, and of the Confirmation of the Rule Already Sanctioned"
+        "en-US": "Chapter IV. Of the Advancement of the Order Under his Hand, and of the Confirmation of the Rule Already Sanctioned",
+        "pt-BR": "Capítulo IV. Do progresso da Ordem sob a sua mão e da confirmação da Regra antes aprovada"
       }
     },
     {
       "id": "c05",
       "title": {
         "la": "Caput V. De austeritate vitae et quomodo creaturae praebebant ei solatium",
-        "en-US": "Chapter V. Of the Austerity of his Life, and of how All Created Things Afforded him Comfort"
+        "en-US": "Chapter V. Of the Austerity of his Life, and of how All Created Things Afforded him Comfort",
+        "pt-BR": "Capítulo V. Da austeridade da sua vida e de como as criaturas lhe davam consolo"
       }
     },
     {
       "id": "c06",
       "title": {
         "la": "Caput VI. De humilitate et obedientia et de condescensionibus divinis sibi factis ad nutum",
-        "en-US": "Chapter VI. Of his Humility and Obedience, and of the Divine Condescensions Shown unto him at Will"
+        "en-US": "Chapter VI. Of his Humility and Obedience, and of the Divine Condescensions Shown unto him at Will",
+        "pt-BR": "Capítulo VI. Da humildade e da obediência, e das condescendências divinas que lhe eram feitas a seu aceno"
       }
     },
     {
       "id": "c07",
       "title": {
         "la": "Caput VII. De amore paupertatis et mira suppletione defectuum",
-        "en-US": "Chapter VII. Of his Love for Poverty, and of the Wondrous Supplying of his Needs"
+        "en-US": "Chapter VII. Of his Love for Poverty, and of the Wondrous Supplying of his Needs",
+        "pt-BR": "Capítulo VII. Do amor à pobreza e do admirável suprimento das necessidades"
       }
     },
     {
       "id": "c08",
       "title": {
         "la": "Caput VIII. De pietatis affectu et quomodo ratione carentia videbantur ad ipsum affici",
-        "en-US": "Chapter VIII. Of the Kindly Impulses of his Piety, and of how the Creatures Lacking Understanding Seemed to be Made Subject unto him"
+        "en-US": "Chapter VIII. Of the Kindly Impulses of his Piety, and of how the Creatures Lacking Understanding Seemed to be Made Subject unto him",
+        "pt-BR": "Capítulo VIII. Do afeto de piedade e de como os seres privados de razão pareciam afeiçoar-se a ele"
       }
     },
     {
       "id": "c09",
       "title": {
         "la": "Caput IX. De fervore caritatis et desiderio martyrii",
-        "en-US": "Chapter IX. Of his Ardent Love, and Yearning for Martyrdom"
+        "en-US": "Chapter IX. Of his Ardent Love, and Yearning for Martyrdom",
+        "pt-BR": "Capítulo IX. Do fervor da caridade e do desejo do martírio"
       }
     },
     {
       "id": "c10",
       "title": {
         "la": "Caput X. De studio et virtute orationis",
-        "en-US": "Chapter X. Of his Zeal and Efficacy in Prayer"
+        "en-US": "Chapter X. Of his Zeal and Efficacy in Prayer",
+        "pt-BR": "Capítulo X. Do zelo e da força da oração"
       }
     },
     {
       "id": "c11",
       "title": {
         "la": "Caput XI. De intelligentia Scripturarum et spiritu prophetiae",
-        "en-US": "Chapter XI. Of his Understanding of the Scriptures, and of his Spirit of Prophecy"
+        "en-US": "Chapter XI. Of his Understanding of the Scriptures, and of his Spirit of Prophecy",
+        "pt-BR": "Capítulo XI. Da inteligência das Escrituras e do espírito de profecia"
       }
     },
     {
       "id": "c12",
       "title": {
         "la": "Caput XII. De efficacia praedicandi et gratia sanitatum",
-        "en-US": "Chapter XII. Of the Efficacy of his Preaching, and of his Gift of Healing"
+        "en-US": "Chapter XII. Of the Efficacy of his Preaching, and of his Gift of Healing",
+        "pt-BR": "Capítulo XII. Da eficácia da pregação e da graça das curas"
       }
     },
     {
       "id": "c13",
       "title": {
         "la": "Caput XIII. De stigmatibus sacris",
-        "en-US": "Chapter XIII. Of the Sacred Stigmata"
+        "en-US": "Chapter XIII. Of the Sacred Stigmata",
+        "pt-BR": "Capítulo XIII. Dos sagrados estigmas"
       }
     },
     {
       "id": "c14",
       "title": {
         "la": "Caput XIV. De patientia ipsius et transitu mortis",
-        "en-US": "Chapter XIV. Of his Sufferings and Death"
+        "en-US": "Chapter XIV. Of his Sufferings and Death",
+        "pt-BR": "Capítulo XIV. Da sua paciência e do trânsito da morte"
       }
     },
     {
       "id": "c15",
       "title": {
         "la": "Caput XV. De canonizatione et translatione ipsius",
-        "en-US": "Chapter XV. Of his Canonisation, and the Translation of his Body"
+        "en-US": "Chapter XV. Of his Canonisation, and the Translation of his Body",
+        "pt-BR": "Capítulo XV. Da sua canonização e trasladação"
       }
     },
     {
       "id": "miracula",
       "title": {
-        "la": "De miraculis post mortem ostensis"
+        "la": "De miraculis post mortem ostensis",
+        "pt-BR": "Dos milagres manifestados depois da morte"
       },
       "children": [
         {
           "id": "m01",
           "title": {
-            "la": "Miracula I. Et primo de virtutibus sacrorum stigmatum"
+            "la": "Miracula I. Et primo de virtutibus sacrorum stigmatum",
+            "pt-BR": "Milagres I. E primeiro, do poder dos sagrados estigmas"
           }
         },
         {
           "id": "m02",
           "title": {
-            "la": "Miracula II. De mortuis suscitatis"
+            "la": "Miracula II. De mortuis suscitatis",
+            "pt-BR": "Milagres II. Dos mortos ressuscitados"
           }
         },
         {
           "id": "m03",
           "title": {
-            "la": "Miracula III. De iis quos a mortis periculo liberavit"
+            "la": "Miracula III. De iis quos a mortis periculo liberavit",
+            "pt-BR": "Milagres III. Daqueles que livrou do perigo de morte"
           }
         },
         {
           "id": "m04",
           "title": {
-            "la": "Miracula IV. De naufragis liberatis"
+            "la": "Miracula IV. De naufragis liberatis",
+            "pt-BR": "Milagres IV. Dos náufragos libertados"
           }
         },
         {
           "id": "m05",
           "title": {
-            "la": "Miracula V. De liberatis a vinculis et carceribus"
+            "la": "Miracula V. De liberatis a vinculis et carceribus",
+            "pt-BR": "Milagres V. Dos libertados das cadeias e dos cárceres"
           }
         },
         {
           "id": "m06",
           "title": {
-            "la": "Miracula VI. De liberatis a periculo partus"
+            "la": "Miracula VI. De liberatis a periculo partus",
+            "pt-BR": "Milagres VI. Das libertadas do perigo do parto"
           }
         },
         {
           "id": "m07",
           "title": {
-            "la": "Miracula VII. De caecis illuminatis"
+            "la": "Miracula VII. De caecis illuminatis",
+            "pt-BR": "Milagres VII. Dos cegos iluminados"
           }
         },
         {
           "id": "m08",
           "title": {
-            "la": "Miracula VIII. De liberatis a variis morbis"
+            "la": "Miracula VIII. De liberatis a variis morbis",
+            "pt-BR": "Milagres VIII. Dos libertados de diversas doenças"
           }
         },
         {
           "id": "m09",
           "title": {
-            "la": "Miracula IX. De non servantibus festum et inhonorantibus Sanctum"
+            "la": "Miracula IX. De non servantibus festum et inhonorantibus Sanctum",
+            "pt-BR": "Milagres IX. Dos que não guardam a festa e desonram o Santo"
           }
         },
         {
           "id": "m10",
           "title": {
-            "la": "Miracula X. De quibusdam aliis miraculis diversimodi generis"
+            "la": "Miracula X. De quibusdam aliis miraculis diversimodi generis",
+            "pt-BR": "Milagres X. De alguns outros milagres de gênero diverso"
           }
         }
       ]
