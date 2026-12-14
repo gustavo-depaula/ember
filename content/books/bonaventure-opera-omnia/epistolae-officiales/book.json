@@ -14,17 +14,23 @@
   "description": {
     "la": "Epistolae officiales Ministri Generalis ad Ordinem. Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis.",
     "en-US": "The official letters of Bonaventure as Minister General to the Order. The Latin is the Quaracchi edition (Opera omnia VIII, 1898) from an OCR scan, without the editors’ critical notes.",
-    "pt-BR": "Cartas oficiais."
+    "pt-BR": "As cartas oficiais de Boaventura à Ordem como Ministro geral. O texto latino provém da edição de Quaracchi (Opera omnia VIII, 1898), a partir de uma digitalização com OCR, sem as notas críticas dos editores."
   },
   "composed": "1257-1274",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/epistolae-officiales",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1898
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "text",
       "title": {
-        "la": "Epistolae officiales"
+        "la": "Epistolae officiales",
+        "pt-BR": "Cartas oficiais"
       }
     }
   ]
