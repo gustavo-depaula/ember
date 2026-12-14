@@ -18,13 +18,19 @@
   },
   "composed": 1655,
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "olier/journee-chretienne",
   "editions": {
     "fr-FR": {
       "editor": "Jacques-Paul Migne",
       "year": 1856
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,61 +47,71 @@
     {
       "id": "avant-propos",
       "title": {
-        "fr-FR": "Avant-propos"
+        "fr-FR": "Avant-propos",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "partie-1-01",
       "title": {
-        "fr-FR": "Première partie, partie 1"
+        "fr-FR": "Première partie, partie 1",
+        "pt-BR": "Primeira parte, parte 1"
       }
     },
     {
       "id": "partie-1-02",
       "title": {
-        "fr-FR": "Première partie, partie 2"
+        "fr-FR": "Première partie, partie 2",
+        "pt-BR": "Primeira parte, parte 2"
       }
     },
     {
       "id": "partie-1-03",
       "title": {
-        "fr-FR": "Première partie, partie 3"
+        "fr-FR": "Première partie, partie 3",
+        "pt-BR": "Primeira parte, parte 3"
       }
     },
     {
       "id": "partie-1-04",
       "title": {
-        "fr-FR": "Première partie, partie 4"
+        "fr-FR": "Première partie, partie 4",
+        "pt-BR": "Primeira parte, parte 4"
       }
     },
     {
       "id": "partie-1-05",
       "title": {
-        "fr-FR": "Première partie, partie 5"
+        "fr-FR": "Première partie, partie 5",
+        "pt-BR": "Primeira parte, parte 5"
       }
     },
     {
       "id": "partie-2-01",
       "title": {
-        "fr-FR": "Seconde partie, partie 1"
+        "fr-FR": "Seconde partie, partie 1",
+        "pt-BR": "Segunda parte, parte 1"
       }
     },
     {
       "id": "partie-2-02",
       "title": {
-        "fr-FR": "Seconde partie, partie 2"
+        "fr-FR": "Seconde partie, partie 2",
+        "pt-BR": "Segunda parte, parte 2"
       }
     },
     {
       "id": "partie-2-03",
       "title": {
-        "fr-FR": "Seconde partie, partie 3"
+        "fr-FR": "Seconde partie, partie 3",
+        "pt-BR": "Segunda parte, parte 3"
       }
     },
     {
       "id": "partie-2-04",
       "title": {
-        "fr-FR": "Seconde partie, partie 4"
+        "fr-FR": "Seconde partie, partie 4",
+        "pt-BR": "Segunda parte, parte 4"
       }
     }
   ]
