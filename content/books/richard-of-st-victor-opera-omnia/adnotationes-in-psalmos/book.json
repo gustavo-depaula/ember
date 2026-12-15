@@ -18,13 +18,19 @@
   },
   "composed": "c. 1150-1173",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "richard/adnotationes-in-psalmos",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 196)",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,181 +47,211 @@
     {
       "id": "c001",
       "title": {
-        "la": "Adnotatio in psalmum II."
+        "la": "Adnotatio in psalmum II.",
+        "pt-BR": "Anotação sobre o Salmo II."
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "Adnotatio in psalmum XXX."
+        "la": "Adnotatio in psalmum XXX.",
+        "pt-BR": "Anotação sobre o Salmo XXX."
       }
     },
     {
       "id": "c003",
       "title": {
-        "la": "Adnotatio in psalmum XXV."
+        "la": "Adnotatio in psalmum XXV.",
+        "pt-BR": "Anotação sobre o Salmo XXV."
       }
     },
     {
       "id": "c004",
       "title": {
-        "la": "Adnotatio in psalmum XXVIII. (pars 1)"
+        "la": "Adnotatio in psalmum XXVIII. (pars 1)",
+        "pt-BR": "Anotação sobre o Salmo XXVIII. (parte 1)"
       }
     },
     {
       "id": "c005",
       "title": {
-        "la": "Adnotatio in psalmum XXVIII. (pars 2)"
+        "la": "Adnotatio in psalmum XXVIII. (pars 2)",
+        "pt-BR": "Anotação sobre o Salmo XXVIII. (parte 2)"
       }
     },
     {
       "id": "c006",
       "title": {
-        "la": "Adnotatio in psalmum XXVIII. (pars 3)"
+        "la": "Adnotatio in psalmum XXVIII. (pars 3)",
+        "pt-BR": "Anotação sobre o Salmo XXVIII. (parte 3)"
       }
     },
     {
       "id": "c007",
       "title": {
-        "la": "Adnotatio in psalmum XXVIII. (pars 4)"
+        "la": "Adnotatio in psalmum XXVIII. (pars 4)",
+        "pt-BR": "Anotação sobre o Salmo XXVIII. (parte 4)"
       }
     },
     {
       "id": "c008",
       "title": {
-        "la": "Adnotatio in psalmum XL."
+        "la": "Adnotatio in psalmum XL.",
+        "pt-BR": "Anotação sobre o Salmo XL."
       }
     },
     {
       "id": "c009",
       "title": {
-        "la": "Adnotatio in psalmum XLIV."
+        "la": "Adnotatio in psalmum XLIV.",
+        "pt-BR": "Anotação sobre o Salmo XLIV."
       }
     },
     {
       "id": "c010",
       "title": {
-        "la": "Adnotatio in psalmum LXXIV."
+        "la": "Adnotatio in psalmum LXXIV.",
+        "pt-BR": "Anotação sobre o Salmo LXXIV."
       }
     },
     {
       "id": "c011",
       "title": {
-        "la": "Adnotatio in psalmum LXXX."
+        "la": "Adnotatio in psalmum LXXX.",
+        "pt-BR": "Anotação sobre o Salmo LXXX."
       }
     },
     {
       "id": "c012",
       "title": {
-        "la": "Adnotatio in psalmum LXXX."
+        "la": "Adnotatio in psalmum LXXX.",
+        "pt-BR": "Anotação sobre o Salmo LXXX."
       }
     },
     {
       "id": "c013",
       "title": {
-        "la": "Adnotatio in psalmum LXXXIV."
+        "la": "Adnotatio in psalmum LXXXIV.",
+        "pt-BR": "Anotação sobre o Salmo LXXXIV."
       }
     },
     {
       "id": "c014",
       "title": {
-        "la": "Adnotatio in psalmum XCVIII."
+        "la": "Adnotatio in psalmum XCVIII.",
+        "pt-BR": "Anotação sobre o Salmo XCVIII."
       }
     },
     {
       "id": "c015",
       "title": {
-        "la": "Adnotatio in psalmum CIV."
+        "la": "Adnotatio in psalmum CIV.",
+        "pt-BR": "Anotação sobre o Salmo CIV."
       }
     },
     {
       "id": "c016",
       "title": {
-        "la": "Adnotatio in psalmum CXIII."
+        "la": "Adnotatio in psalmum CXIII.",
+        "pt-BR": "Anotação sobre o Salmo CXIII."
       }
     },
     {
       "id": "c017",
       "title": {
-        "la": "Adnotatio in psalmum CXVII."
+        "la": "Adnotatio in psalmum CXVII.",
+        "pt-BR": "Anotação sobre o Salmo CXVII."
       }
     },
     {
       "id": "c018",
       "title": {
-        "la": "Adnotatio in psalmum CXVIII."
+        "la": "Adnotatio in psalmum CXVIII.",
+        "pt-BR": "Anotação sobre o Salmo CXVIII."
       }
     },
     {
       "id": "c019",
       "title": {
-        "la": "Adnotatio in psalmum CXVIII."
+        "la": "Adnotatio in psalmum CXVIII.",
+        "pt-BR": "Anotação sobre o Salmo CXVIII."
       }
     },
     {
       "id": "c020",
       "title": {
-        "la": "Adnotatio in psalmum CXVIII."
+        "la": "Adnotatio in psalmum CXVIII.",
+        "pt-BR": "Anotação sobre o Salmo CXVIII."
       }
     },
     {
       "id": "c021",
       "title": {
-        "la": "Adnotatio in psalmum CXXI."
+        "la": "Adnotatio in psalmum CXXI.",
+        "pt-BR": "Anotação sobre o Salmo CXXI."
       }
     },
     {
       "id": "c022",
       "title": {
-        "la": "Adnotatio in psalmum CXXXIV."
+        "la": "Adnotatio in psalmum CXXXIV.",
+        "pt-BR": "Anotação sobre o Salmo CXXXIV."
       }
     },
     {
       "id": "c023",
       "title": {
-        "la": "Adnotatio in psalmum CXXXIV."
+        "la": "Adnotatio in psalmum CXXXIV.",
+        "pt-BR": "Anotação sobre o Salmo CXXXIV."
       }
     },
     {
       "id": "c024",
       "title": {
-        "la": "Adnotatio in psalmum CXXXVIII."
+        "la": "Adnotatio in psalmum CXXXVIII.",
+        "pt-BR": "Anotação sobre o Salmo CXXXVIII."
       }
     },
     {
       "id": "c025",
       "title": {
-        "la": "Adnotatio in psalmum CXXXVI."
+        "la": "Adnotatio in psalmum CXXXVI.",
+        "pt-BR": "Anotação sobre o Salmo CXXXVI."
       }
     },
     {
       "id": "c026",
       "title": {
-        "la": "Adnotatio in psalmum CXXXIX."
+        "la": "Adnotatio in psalmum CXXXIX.",
+        "pt-BR": "Anotação sobre o Salmo CXXXIX."
       }
     },
     {
       "id": "c027",
       "title": {
-        "la": "Adnotatio in psalmum CXLIII."
+        "la": "Adnotatio in psalmum CXLIII.",
+        "pt-BR": "Anotação sobre o Salmo CXLIII."
       }
     },
     {
       "id": "c028",
       "title": {
-        "la": "Adnotatio in psalmum LXXI."
+        "la": "Adnotatio in psalmum LXXI.",
+        "pt-BR": "Anotação sobre o Salmo LXXI."
       }
     },
     {
       "id": "c029",
       "title": {
-        "la": "Adnotatio in psalmum XC."
+        "la": "Adnotatio in psalmum XC.",
+        "pt-BR": "Anotação sobre o Salmo XC."
       }
     },
     {
       "id": "c030",
       "title": {
-        "la": "Expositio cantici habacuc."
+        "la": "Expositio cantici habacuc.",
+        "pt-BR": "Exposição do cântico de Habacuc."
       }
     }
   ]
