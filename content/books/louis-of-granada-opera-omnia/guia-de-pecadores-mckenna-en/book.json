@@ -15,13 +15,19 @@
   },
   "composed": "1567",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "louis-of-granada/guia-de-pecadores",
   "editions": {
     "en-US": {
       "translator": "C. H. McKenna OP (\"a Dominican Father\")",
       "year": 1883
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,289 +44,337 @@
     {
       "id": "c1",
       "title": {
-        "en-US": "Chapter 1. The First Motive which obliges us to practice Virtue and to serve God: His Being in itself, and the excellence of His Perfections"
+        "en-US": "Chapter 1. The First Motive which obliges us to practice Virtue and to serve God: His Being in itself, and the excellence of His Perfections",
+        "pt-BR": "Capítulo 1. O primeiro motivo que nos obriga a praticar a virtude e a servir a Deus: seu próprio ser e a excelência de suas perfeições"
       }
     },
     {
       "id": "c2",
       "title": {
-        "en-US": "Chapter 2. The Second Motive which obliges us to practice virtue and to serve God: Gratitude for our Creation"
+        "en-US": "Chapter 2. The Second Motive which obliges us to practice virtue and to serve God: Gratitude for our Creation",
+        "pt-BR": "Capítulo 2. O segundo motivo que nos obriga a praticar a virtude e a servir a Deus: gratidão por nossa criação"
       }
     },
     {
       "id": "c3",
       "title": {
-        "en-US": "Chapter 3. The Third Motive which obliges us to serve God: Gratitude for our Preservation and for the Government of His Providence"
+        "en-US": "Chapter 3. The Third Motive which obliges us to serve God: Gratitude for our Preservation and for the Government of His Providence",
+        "pt-BR": "Capítulo 3. O terceiro motivo que nos obriga a servir a Deus: gratidão por nossa conservação e pelo governo de sua Providência"
       }
     },
     {
       "id": "c4",
       "title": {
-        "en-US": "Chapter 4. The Fourth Motive which obliges us to practice Virtue: Gratitude for the Inestimable Benefit of our Redemption"
+        "en-US": "Chapter 4. The Fourth Motive which obliges us to practice Virtue: Gratitude for the Inestimable Benefit of our Redemption",
+        "pt-BR": "Capítulo 4. O quarto motivo que nos obriga a praticar a virtude: gratidão pelo inestimável benefício de nossa redenção"
       }
     },
     {
       "id": "c5",
       "title": {
-        "en-US": "Chapter 5. The Fifth Motive which obliges us to practice Virtue: Gratitude for our Justification"
+        "en-US": "Chapter 5. The Fifth Motive which obliges us to practice Virtue: Gratitude for our Justification",
+        "pt-BR": "Capítulo 5. O quinto motivo que nos obriga a praticar a virtude: gratidão por nossa justificação"
       }
     },
     {
       "id": "c6",
       "title": {
-        "en-US": "Chapter 6. The Sixth Motive which obliges us to practice Virtue: Gratitude for the Incomprehensible Benefit of Election"
+        "en-US": "Chapter 6. The Sixth Motive which obliges us to practice Virtue: Gratitude for the Incomprehensible Benefit of Election",
+        "pt-BR": "Capítulo 6. O sexto motivo que nos obriga a praticar a virtude: gratidão pelo incompreensível benefício da eleição"
       }
     },
     {
       "id": "c7",
       "title": {
-        "en-US": "Chapter 7. The Seventh Motive for practicing Virtue: The Thought of Death, the First of the Four Last Things"
+        "en-US": "Chapter 7. The Seventh Motive for practicing Virtue: The Thought of Death, the First of the Four Last Things",
+        "pt-BR": "Capítulo 7. O sétimo motivo para praticar a virtude: a lembrança da morte, o primeiro dos quatro novíssimos"
       }
     },
     {
       "id": "c8",
       "title": {
-        "en-US": "Chapter 8. The Eighth Motive for practicing Virtue: The Thought of the Last Judgment, the Second of the Four Last Things"
+        "en-US": "Chapter 8. The Eighth Motive for practicing Virtue: The Thought of the Last Judgment, the Second of the Four Last Things",
+        "pt-BR": "Capítulo 8. O oitavo motivo para praticar a virtude: a lembrança do Juízo Final, o segundo dos quatro novíssimos"
       }
     },
     {
       "id": "c9",
       "title": {
-        "en-US": "Chapter 9. The Ninth Motive for practicing Virtue: The Thought of Heaven, the Third of the Four Last Things"
+        "en-US": "Chapter 9. The Ninth Motive for practicing Virtue: The Thought of Heaven, the Third of the Four Last Things",
+        "pt-BR": "Capítulo 9. O nono motivo para praticar a virtude: a lembrança do céu, o terceiro dos quatro novíssimos"
       }
     },
     {
       "id": "c10",
       "title": {
-        "en-US": "Chapter 10. The Tenth Motive for practicing Virtue: The Thought of Hell, the Fourth of the Four Last Things"
+        "en-US": "Chapter 10. The Tenth Motive for practicing Virtue: The Thought of Hell, the Fourth of the Four Last Things",
+        "pt-BR": "Capítulo 10. O décimo motivo para praticar a virtude: a lembrança do inferno, o quarto dos quatro novíssimos"
       }
     },
     {
       "id": "c11",
       "title": {
-        "en-US": "Chapter 11. The Eleventh Motive for practicing Virtue: The Inestimable Advantages promised it even in this Life"
+        "en-US": "Chapter 11. The Eleventh Motive for practicing Virtue: The Inestimable Advantages promised it even in this Life",
+        "pt-BR": "Capítulo 11. O décimo primeiro motivo para praticar a virtude: as inestimáveis vantagens que lhe são prometidas já nesta vida"
       }
     },
     {
       "id": "c12",
       "title": {
-        "en-US": "Chapter 12. The First Privilege of Virtue: God’s fatherly | Care of the Just |"
+        "en-US": "Chapter 12. The First Privilege of Virtue: God’s fatherly | Care of the Just |",
+        "pt-BR": "Capítulo 12. O primeiro privilégio da virtude: o cuidado paternal de Deus para com os justos"
       }
     },
     {
       "id": "c13",
       "title": {
-        "en-US": "Chapter 13. The Second Privilege of Virtue: The Grace with which the Holy Spirit fills Devout Souls"
+        "en-US": "Chapter 13. The Second Privilege of Virtue: The Grace with which the Holy Spirit fills Devout Souls",
+        "pt-BR": "Capítulo 13. O segundo privilégio da virtude: a graça com que o Espírito Santo enche as almas devotas"
       }
     },
     {
       "id": "c14",
       "title": {
-        "en-US": "Chapter 14. The Third Privilege of Virtue: The Supernatural Light and Knowledge granted to Virtuous Souls"
+        "en-US": "Chapter 14. The Third Privilege of Virtue: The Supernatural Light and Knowledge granted to Virtuous Souls",
+        "pt-BR": "Capítulo 14. O terceiro privilégio da virtude: a luz e o conhecimento sobrenaturais concedidos às almas virtuosas"
       }
     },
     {
       "id": "c15",
       "title": {
-        "en-US": "Chapter 15. The Fourth Privilege of Virtue: The Consolations with which the Holy Spirit visits the Just"
+        "en-US": "Chapter 15. The Fourth Privilege of Virtue: The Consolations with which the Holy Spirit visits the Just",
+        "pt-BR": "Capítulo 15. O quarto privilégio da virtude: as consolações com que o Espírito Santo visita os justos"
       }
     },
     {
       "id": "c16",
       "title": {
-        "en-US": "Chapter 16. The Fifth Privilege of Virtue: The Peace of a Good Conscience"
+        "en-US": "Chapter 16. The Fifth Privilege of Virtue: The Peace of a Good Conscience",
+        "pt-BR": "Capítulo 16. O quinto privilégio da virtude: a paz de uma boa consciência"
       }
     },
     {
       "id": "c17",
       "title": {
-        "en-US": "Chapter 17. The Sixth Privilege of Virtue: The Confidence of the Just"
+        "en-US": "Chapter 17. The Sixth Privilege of Virtue: The Confidence of the Just",
+        "pt-BR": "Capítulo 17. O sexto privilégio da virtude: a confiança dos justos"
       }
     },
     {
       "id": "c18",
       "title": {
-        "en-US": "Chapter 18. The Seventh Privilege of Virtue: The True Liberty of the Just"
+        "en-US": "Chapter 18. The Seventh Privilege of Virtue: The True Liberty of the Just",
+        "pt-BR": "Capítulo 18. O sétimo privilégio da virtude: a verdadeira liberdade dos justos"
       }
     },
     {
       "id": "c19",
       "title": {
-        "en-US": "Chapter 19. The Eighth Privilege of Virtue: The Peace enjoyed by the Just"
+        "en-US": "Chapter 19. The Eighth Privilege of Virtue: The Peace enjoyed by the Just",
+        "pt-BR": "Capítulo 19. O oitavo privilégio da virtude: a paz de que gozam os justos"
       }
     },
     {
       "id": "c20",
       "title": {
-        "en-US": "Chapter 20. The Ninth Privilege of Virtue: The Manner in which God hears the Prayers of the Just"
+        "en-US": "Chapter 20. The Ninth Privilege of Virtue: The Manner in which God hears the Prayers of the Just",
+        "pt-BR": "Capítulo 20. O nono privilégio da virtude: a maneira como Deus ouve as orações dos justos"
       }
     },
     {
       "id": "c21",
       "title": {
-        "en-US": "Chapter 21. The Tenth Privilege of Virtue: The Consolation and Assistance with which God sustains the Just in their Afflictions"
+        "en-US": "Chapter 21. The Tenth Privilege of Virtue: The Consolation and Assistance with which God sustains the Just in their Afflictions",
+        "pt-BR": "Capítulo 21. O décimo privilégio da virtude: a consolação e o auxílio com que Deus sustenta os justos em suas aflições"
       }
     },
     {
       "id": "c22",
       "title": {
-        "en-US": "Chapter 22. The Eleventh Privilege of Virtue: God’s Care for the Temporal Needs of the Just"
+        "en-US": "Chapter 22. The Eleventh Privilege of Virtue: God’s Care for the Temporal Needs of the Just",
+        "pt-BR": "Capítulo 22. O décimo primeiro privilégio da virtude: o cuidado de Deus com as necessidades temporais dos justos"
       }
     },
     {
       "id": "c23",
       "title": {
-        "en-US": "Chapter 23. The Twelfth Privilege of Virtue: The Happy Death of the Just"
+        "en-US": "Chapter 23. The Twelfth Privilege of Virtue: The Happy Death of the Just",
+        "pt-BR": "Capítulo 23. O décimo segundo privilégio da virtude: a morte feliz dos justos"
       }
     },
     {
       "id": "c24",
       "title": {
-        "en-US": "Chapter 24. The Folly of those who Defer their Conversion"
+        "en-US": "Chapter 24. The Folly of those who Defer their Conversion",
+        "pt-BR": "Capítulo 24. A loucura daqueles que adiam sua conversão"
       }
     },
     {
       "id": "c25",
       "title": {
-        "en-US": "Chapter 25. Of those who Defer their Conversion until the Hour of Death"
+        "en-US": "Chapter 25. Of those who Defer their Conversion until the Hour of Death",
+        "pt-BR": "Capítulo 25. Daqueles que adiam sua conversão até a hora da morte"
       }
     },
     {
       "id": "c26",
       "title": {
-        "en-US": "Chapter 26. Of those who Continue in Sin, trusting in the Mercy of God"
+        "en-US": "Chapter 26. Of those who Continue in Sin, trusting in the Mercy of God",
+        "pt-BR": "Capítulo 26. Daqueles que continuam no pecado, confiando na misericórdia de Deus"
       }
     },
     {
       "id": "c27",
       "title": {
-        "en-US": "Chapter 27. Of those who allege that the Path of Virtue is too Difficult"
+        "en-US": "Chapter 27. Of those who allege that the Path of Virtue is too Difficult",
+        "pt-BR": "Capítulo 27. Daqueles que alegam ser demasiado difícil o caminho da virtude"
       }
     },
     {
       "id": "c28",
       "title": {
-        "en-US": "Chapter 28. Of those who refuse to practice Virtue because they love the World"
+        "en-US": "Chapter 28. Of those who refuse to practice Virtue because they love the World",
+        "pt-BR": "Capítulo 28. Daqueles que se recusam a praticar a virtude porque amam o mundo"
       }
     },
     {
       "id": "c29",
       "title": {
-        "en-US": "Chapter 29. The First Remedy against Sin: A Firm Resolution not to commit it"
+        "en-US": "Chapter 29. The First Remedy against Sin: A Firm Resolution not to commit it",
+        "pt-BR": "Capítulo 29. O primeiro remédio contra o pecado: a firme resolução de não o cometer"
       }
     },
     {
       "id": "c30",
       "title": {
-        "en-US": "Chapter 30. Remedies against Pride"
+        "en-US": "Chapter 30. Remedies against Pride",
+        "pt-BR": "Capítulo 30. Remédios contra a soberba"
       }
     },
     {
       "id": "c31",
       "title": {
-        "en-US": "Chapter 31. Remedies against Covetousness"
+        "en-US": "Chapter 31. Remedies against Covetousness",
+        "pt-BR": "Capítulo 31. Remédios contra a avareza"
       }
     },
     {
       "id": "c32",
       "title": {
-        "en-US": "Chapter 32. Remedies against Lust"
+        "en-US": "Chapter 32. Remedies against Lust",
+        "pt-BR": "Capítulo 32. Remédios contra a luxúria"
       }
     },
     {
       "id": "c33",
       "title": {
-        "en-US": "Chapter 33. e Remedies against Envy"
+        "en-US": "Chapter 33. e Remedies against Envy",
+        "pt-BR": "Capítulo 33. Remédios contra a inveja"
       }
     },
     {
       "id": "c34",
       "title": {
-        "en-US": "Chapter 34. Remedies against Gluttony"
+        "en-US": "Chapter 34. Remedies against Gluttony",
+        "pt-BR": "Capítulo 34. Remédios contra a gula"
       }
     },
     {
       "id": "c35",
       "title": {
-        "en-US": "Chapter 35. Remedies against Anger and Hatred"
+        "en-US": "Chapter 35. Remedies against Anger and Hatred",
+        "pt-BR": "Capítulo 35. Remédios contra a ira e o ódio"
       }
     },
     {
       "id": "c36",
       "title": {
-        "en-US": "Chapter 36. Remedies against Sloth"
+        "en-US": "Chapter 36. Remedies against Sloth",
+        "pt-BR": "Capítulo 36. Remédios contra a preguiça"
       }
     },
     {
       "id": "c37",
       "title": {
-        "en-US": "Chapter 37. Other Sins to be avoided"
+        "en-US": "Chapter 37. Other Sins to be avoided",
+        "pt-BR": "Capítulo 37. Outros pecados que se devem evitar"
       }
     },
     {
       "id": "c38",
       "title": {
-        "en-US": "Chapter 38. Venial Sins"
+        "en-US": "Chapter 38. Venial Sins",
+        "pt-BR": "Capítulo 38. Pecados veniais"
       }
     },
     {
       "id": "c39",
       "title": {
-        "en-US": "Chapter 39. Shorter Remedies against Sins, particularly the Seven Deadly Sins"
+        "en-US": "Chapter 39. Shorter Remedies against Sins, particularly the Seven Deadly Sins",
+        "pt-BR": "Capítulo 39. Remédios mais breves contra os pecados, particularmente os sete pecados capitais"
       }
     },
     {
       "id": "c40",
       "title": {
-        "en-US": "Chapter 40. The Three Kinds of Virtues in which the Fullness of Justice Consists; and first, Man’s Duty to Himself"
+        "en-US": "Chapter 40. The Three Kinds of Virtues in which the Fullness of Justice Consists; and first, Man’s Duty to Himself",
+        "pt-BR": "Capítulo 40. As três espécies de virtudes em que consiste a plenitude da justiça; e, em primeiro lugar, o dever do homem para consigo mesmo"
       }
     },
     {
       "id": "c41",
       "title": {
-        "en-US": "Chapter 41. Man’s Duty to his Neighbor"
+        "en-US": "Chapter 41. Man’s Duty to his Neighbor",
+        "pt-BR": "Capítulo 41. O dever do homem para com o próximo"
       }
     },
     {
       "id": "c42",
       "title": {
-        "en-US": "Chapter 42. Man’s Duty to God"
+        "en-US": "Chapter 42. Man’s Duty to God",
+        "pt-BR": "Capítulo 42. O dever do homem para com Deus"
       }
     },
     {
       "id": "c43",
       "title": {
-        "en-US": "Chapter 43. The Obligations of our State"
+        "en-US": "Chapter 43. The Obligations of our State",
+        "pt-BR": "Capítulo 43. As obrigações de nosso estado"
       }
     },
     {
       "id": "c44",
       "title": {
-        "en-US": "Chapter 44. e The Relative Importance and Values of the Virtues"
+        "en-US": "Chapter 44. e The Relative Importance and Values of the Virtues",
+        "pt-BR": "Capítulo 44. A importância e o valor relativos das virtudes"
       }
     },
     {
       "id": "c45",
       "title": {
-        "en-US": "Chapter 45. Four Important Corollaries of the preceding Doctrine"
+        "en-US": "Chapter 45. Four Important Corollaries of the preceding Doctrine",
+        "pt-BR": "Capítulo 45. Quatro corolários importantes da doutrina precedente"
       }
     },
     {
       "id": "c46",
       "title": {
-        "en-US": "Chapter 46. e The Different Vocations in the Church"
+        "en-US": "Chapter 46. e The Different Vocations in the Church",
+        "pt-BR": "Capítulo 46. As diferentes vocações na Igreja"
       }
     },
     {
       "id": "c47",
       "title": {
-        "en-US": "Chapter 47. e The Vigilance and Care necessary in the Practice of Virtue"
+        "en-US": "Chapter 47. e The Vigilance and Care necessary in the Practice of Virtue",
+        "pt-BR": "Capítulo 47. A vigilância e o cuidado necessários na prática da virtude"
       }
     },
     {
       "id": "c48",
       "title": {
-        "en-US": "Chapter 48. The Courage necessary in the Practice of Virtue"
+        "en-US": "Chapter 48. The Courage necessary in the Practice of Virtue",
+        "pt-BR": "Capítulo 48. A coragem necessária na prática da virtude"
       }
     }
   ]
