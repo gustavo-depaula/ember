@@ -15,13 +15,19 @@
   },
   "composed": 1867,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "manning/sermons-ecclesiastical-subjects",
   "editions": {
     "en-US": {
       "editor": "Henry Edward Manning (London: Burns, Oates and Co., 1867)",
       "year": 1867
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,85 +44,99 @@
     {
       "id": "sermon-1",
       "title": {
-        "en-US": "Sermon I. The Church, the Spirit, and the Word"
+        "en-US": "Sermon I. The Church, the Spirit, and the Word",
+        "pt-BR": "Sermão I. A Igreja, o Espírito e a Palavra"
       }
     },
     {
       "id": "sermon-2",
       "title": {
-        "en-US": "Sermon II. The Apostolate of St. Vincent of Paul"
+        "en-US": "Sermon II. The Apostolate of St. Vincent of Paul",
+        "pt-BR": "Sermão II. O Apostolado de São Vicente de Paulo"
       }
     },
     {
       "id": "sermon-3",
       "title": {
-        "en-US": "Sermon III. St. Vincent's Love of Souls"
+        "en-US": "Sermon III. St. Vincent's Love of Souls",
+        "pt-BR": "Sermão III. O Amor de São Vicente pelas Almas"
       }
     },
     {
       "id": "sermon-4",
       "title": {
-        "en-US": "Sermon IV. The Death of St. Vincent"
+        "en-US": "Sermon IV. The Death of St. Vincent",
+        "pt-BR": "Sermão IV. A Morte de São Vicente"
       }
     },
     {
       "id": "sermon-5",
       "title": {
-        "en-US": "Sermon V. The Restoration of the Church of St. Thomas"
+        "en-US": "Sermon V. The Restoration of the Church of St. Thomas",
+        "pt-BR": "Sermão V. A Restauração da Igreja de São Tomás"
       }
     },
     {
       "id": "sermon-6",
       "title": {
-        "en-US": "Sermon VI. The Blessed Sacrament the Centre of Immutable Truth"
+        "en-US": "Sermon VI. The Blessed Sacrament the Centre of Immutable Truth",
+        "pt-BR": "Sermão VI. O Santíssimo Sacramento, Centro da Verdade Imutável"
       }
     },
     {
       "id": "sermon-7",
       "title": {
-        "en-US": "Sermon VII. The Mission of St. Alphonsus"
+        "en-US": "Sermon VII. The Mission of St. Alphonsus",
+        "pt-BR": "Sermão VII. A Missão de Santo Afonso"
       }
     },
     {
       "id": "sermon-8",
       "title": {
-        "en-US": "Sermon VIII. Truth before Peace"
+        "en-US": "Sermon VIII. Truth before Peace",
+        "pt-BR": "Sermão VIII. A Verdade antes da Paz"
       }
     },
     {
       "id": "sermon-9",
       "title": {
-        "en-US": "Sermon IX. Omnia pro Christo"
+        "en-US": "Sermon IX. Omnia pro Christo",
+        "pt-BR": "Sermão IX. Omnia pro Christo"
       }
     },
     {
       "id": "sermon-10",
       "title": {
-        "en-US": "Sermon X. The Disciples of the Holy Ghost"
+        "en-US": "Sermon X. The Disciples of the Holy Ghost",
+        "pt-BR": "Sermão X. Os Discípulos do Espírito Santo"
       }
     },
     {
       "id": "sermon-11",
       "title": {
-        "en-US": "Sermon XI. Our Duty to the Heathen"
+        "en-US": "Sermon XI. Our Duty to the Heathen",
+        "pt-BR": "Sermão XI. Nosso Dever para com os Pagãos"
       }
     },
     {
       "id": "sermon-12",
       "title": {
-        "en-US": "Sermon XII. Missions to the Heathen a Test of Love"
+        "en-US": "Sermon XII. Missions to the Heathen a Test of Love",
+        "pt-BR": "Sermão XII. As Missões aos Pagãos como Prova de Amor"
       }
     },
     {
       "id": "sermon-13",
       "title": {
-        "en-US": "Sermon XIII. The Negro Mission"
+        "en-US": "Sermon XIII. The Negro Mission",
+        "pt-BR": "Sermão XIII. A Missão aos Negros"
       }
     },
     {
       "id": "sermon-14",
       "title": {
-        "en-US": "Sermon XIV. St. Edmund's Heirloom"
+        "en-US": "Sermon XIV. St. Edmund's Heirloom",
+        "pt-BR": "Sermão XIV. A Herança de Santo Edmundo"
       }
     }
   ]
