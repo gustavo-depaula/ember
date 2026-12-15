@@ -12,19 +12,25 @@
     "pt-BR": "São Boaventura"
   },
   "description": {
-    "la": "Collationes in Hexaemeron, quas Parisiis anno 1273 habuit Bonaventura, unde de lumine fidei per sex visiones intellectus ad sapientiam ascendit. Textus ex editione Quaracchi (Opera omnia V, 1891), ex scanno OCR, sine notis criticis.",
+    "la": "Collationes in Hexaemeron, quas Parisiis anno 1273 habuit Bonaventura, unde de lumine fidei per sex visiones intellectus ad sapientiam ascendit. Textus ex editione Quaracchi (Opera omnia V, 1891), ex scanno OCR, sine notis criticis. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
     "en-US": "The Collations on the Hexaemeron, Bonaventure’s unfinished Paris lectures of 1273 on the six days of creation, which lead the intellect through six visions toward wisdom. The text is the Quaracchi edition (Opera omnia V, 1891) from an OCR scan, without the editors’ critical notes.",
-    "pt-BR": "As Colações sobre o Hexâmeron, conferências inacabadas de Boaventura em Paris (1273) sobre os seis dias da criação."
+    "pt-BR": "As Colações sobre o Hexâmeron, conferências inacabadas de Boaventura em Paris, em 1273, sobre os seis dias da criação, que conduzem o intelecto, a partir da luz da fé, por seis visões até a sabedoria. Texto da edição de Quaracchi (Opera omnia V, 1891), obtido por OCR de uma digitalização, sem as notas críticas dos editores."
   },
   "composed": "1273",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/collationes-in-hexaemeron",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1891
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,139 +47,162 @@
     {
       "id": "c01",
       "title": {
-        "la": "Collatio I"
+        "la": "Collatio I",
+        "pt-BR": "Colação I"
       }
     },
     {
       "id": "c02",
       "title": {
-        "la": "Collatio II"
+        "la": "Collatio II",
+        "pt-BR": "Colação II"
       }
     },
     {
       "id": "c03",
       "title": {
-        "la": "Collatio III"
+        "la": "Collatio III",
+        "pt-BR": "Colação III"
       }
     },
     {
       "id": "c04",
       "title": {
-        "la": "Collatio IV"
+        "la": "Collatio IV",
+        "pt-BR": "Colação IV"
       }
     },
     {
       "id": "c05",
       "title": {
-        "la": "Collatio V"
+        "la": "Collatio V",
+        "pt-BR": "Colação V"
       }
     },
     {
       "id": "c06",
       "title": {
-        "la": "Collatio VI"
+        "la": "Collatio VI",
+        "pt-BR": "Colação VI"
       }
     },
     {
       "id": "c07",
       "title": {
-        "la": "Collatio VII"
+        "la": "Collatio VII",
+        "pt-BR": "Colação VII"
       }
     },
     {
       "id": "c08",
       "title": {
-        "la": "Collatio VIII"
+        "la": "Collatio VIII",
+        "pt-BR": "Colação VIII"
       }
     },
     {
       "id": "c09",
       "title": {
-        "la": "Collatio IX"
+        "la": "Collatio IX",
+        "pt-BR": "Colação IX"
       }
     },
     {
       "id": "c10",
       "title": {
-        "la": "Collatio X"
+        "la": "Collatio X",
+        "pt-BR": "Colação X"
       }
     },
     {
       "id": "c11",
       "title": {
-        "la": "Collatio XI"
+        "la": "Collatio XI",
+        "pt-BR": "Colação XI"
       }
     },
     {
       "id": "c12",
       "title": {
-        "la": "Collatio XII"
+        "la": "Collatio XII",
+        "pt-BR": "Colação XII"
       }
     },
     {
       "id": "c13",
       "title": {
-        "la": "Collatio XIII"
+        "la": "Collatio XIII",
+        "pt-BR": "Colação XIII"
       }
     },
     {
       "id": "c14",
       "title": {
-        "la": "Collatio XIV"
+        "la": "Collatio XIV",
+        "pt-BR": "Colação XIV"
       }
     },
     {
       "id": "c15",
       "title": {
-        "la": "Collatio XV"
+        "la": "Collatio XV",
+        "pt-BR": "Colação XV"
       }
     },
     {
       "id": "c16",
       "title": {
-        "la": "Collatio XVI"
+        "la": "Collatio XVI",
+        "pt-BR": "Colação XVI"
       }
     },
     {
       "id": "c17",
       "title": {
-        "la": "Collatio XVII"
+        "la": "Collatio XVII",
+        "pt-BR": "Colação XVII"
       }
     },
     {
       "id": "c18",
       "title": {
-        "la": "Collatio XVIII"
+        "la": "Collatio XVIII",
+        "pt-BR": "Colação XVIII"
       }
     },
     {
       "id": "c19",
       "title": {
-        "la": "Collatio XIX"
+        "la": "Collatio XIX",
+        "pt-BR": "Colação XIX"
       }
     },
     {
       "id": "c20",
       "title": {
-        "la": "Collatio XX"
+        "la": "Collatio XX",
+        "pt-BR": "Colação XX"
       }
     },
     {
       "id": "c21",
       "title": {
-        "la": "Collatio XXI"
+        "la": "Collatio XXI",
+        "pt-BR": "Colação XXI"
       }
     },
     {
       "id": "c22",
       "title": {
-        "la": "Collatio XXII"
+        "la": "Collatio XXII",
+        "pt-BR": "Colação XXII"
       }
     },
     {
       "id": "c23",
       "title": {
-        "la": "Collatio XXIII"
+        "la": "Collatio XXIII",
+        "pt-BR": "Colação XXIII"
       }
     }
   ]
