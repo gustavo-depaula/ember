@@ -1,0 +1,3 @@
+# Capítulo XXIX. Tudo é individual e particular na natureza
+
+Depois de conhecer a universalidade das ideias, é preciso agora considerar de onde ela vem; e para isso é preciso supor, antes de tudo, que na natureza tudo é individual e particular. Não há triângulo que subsista em geral; há apenas triângulos particulares que se podem mostrar com o dedo e ver com os olhos. Não há alma racional em geral; toda alma racional que subsiste é algo determinado, que jamais pode compor senão um só e mesmo homem, distinto de todos os outros. Ensina-se na metafísica que a primeira propriedade que convém a uma coisa existente é a unidade individual e, por isso, incomunicável. Essa verdade não pede prova, e não requer senão um momento de reflexão para ser entendida.

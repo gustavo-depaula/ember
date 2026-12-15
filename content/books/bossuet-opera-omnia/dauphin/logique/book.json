@@ -18,13 +18,19 @@
   },
   "composed": "1677",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/logique",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,397 +47,463 @@
     {
       "id": "livre-1",
       "title": {
-        "fr-FR": "Livre premier : de la première opération de l’esprit"
+        "fr-FR": "Livre premier : de la première opération de l’esprit",
+        "pt-BR": "Livro primeiro: da primeira operação do espírito"
       },
       "children": [
         {
           "id": "livre1-chap-0",
           "title": {
-            "fr-FR": "Préambule"
+            "fr-FR": "Préambule",
+            "pt-BR": "Preâmbulo"
           }
         },
         {
           "id": "livre1-chap-001",
           "title": {
-            "fr-FR": "Chapitre Premier. De l'entendement"
+            "fr-FR": "Chapitre Premier. De l'entendement",
+            "pt-BR": "Capítulo Primeiro. Do entendimento"
           }
         },
         {
           "id": "livre1-chap-002",
           "title": {
-            "fr-FR": "Chapitre II. Des idées et de leur définition"
+            "fr-FR": "Chapitre II. Des idées et de leur définition",
+            "pt-BR": "Capítulo II. Das ideias e de sua definição"
           }
         },
         {
           "id": "livre1-chap-003",
           "title": {
-            "fr-FR": "Chapitre III. Des termes, et de leur liaison avec les idées"
+            "fr-FR": "Chapitre III. Des termes, et de leur liaison avec les idées",
+            "pt-BR": "Capítulo III. Dos termos, e de sua ligação com as ideias"
           }
         },
         {
           "id": "livre1-chap-004",
           "title": {
-            "fr-FR": "Chapitre IV. Des trois opérations de l’entendement, et de leur rapport avec les idées"
+            "fr-FR": "Chapitre IV. Des trois opérations de l’entendement, et de leur rapport avec les idées",
+            "pt-BR": "Capítulo IV. Das três operações do entendimento, e de sua relação com as ideias"
           }
         },
         {
           "id": "livre1-chap-005",
           "title": {
-            "fr-FR": "Chapitre V. De l'attention, qui est commune aux trois opérations de l'esprit"
+            "fr-FR": "Chapitre V. De l'attention, qui est commune aux trois opérations de l'esprit",
+            "pt-BR": "Capítulo V. Da atenção, que é comum às três operações do espírito"
           }
         },
         {
           "id": "livre1-chap-006",
           "title": {
-            "fr-FR": "Chapitre VI. De la première opération de l'esprit, qui est la conception des idées"
+            "fr-FR": "Chapitre VI. De la première opération de l'esprit, qui est la conception des idées",
+            "pt-BR": "Capítulo VI. Da primeira operação do espírito, que é a concepção das ideias"
           }
         },
         {
           "id": "livre1-chap-007",
           "title": {
-            "fr-FR": "Chapitre VII. Dénombrement de plusieurs idées"
+            "fr-FR": "Chapitre VII. Dénombrement de plusieurs idées",
+            "pt-BR": "Capítulo VII. Enumeração de várias ideias"
           }
         },
         {
           "id": "livre1-chap-008",
           "title": {
-            "fr-FR": "Chapitre VIII. Division générale des idées"
+            "fr-FR": "Chapitre VIII. Division générale des idées",
+            "pt-BR": "Capítulo VIII. Divisão geral das ideias"
           }
         },
         {
           "id": "livre1-chap-009",
           "title": {
-            "fr-FR": "Chapitre IX. Autre division générale des idées"
+            "fr-FR": "Chapitre IX. Autre division générale des idées",
+            "pt-BR": "Capítulo IX. Outra divisão geral das ideias"
           }
         },
         {
           "id": "livre1-chap-010",
           "title": {
-            "fr-FR": "Chapitre X. Plusieurs exemples d'idées claires et obscures"
+            "fr-FR": "Chapitre X. Plusieurs exemples d'idées claires et obscures",
+            "pt-BR": "Capítulo X. Vários exemplos de ideias claras e obscuras"
           }
         },
         {
           "id": "livre1-chap-011",
           "title": {
-            "fr-FR": "Chapitre XI. Diverses propriétés des idées, et premièrement qu'elles ont toutes un objet réel et véritable"
+            "fr-FR": "Chapitre XI. Diverses propriétés des idées, et premièrement qu'elles ont toutes un objet réel et véritable",
+            "pt-BR": "Capítulo XI. Diversas propriedades das ideias, e primeiramente que todas têm um objeto real e verdadeiro"
           }
         },
         {
           "id": "livre1-chap-012",
           "title": {
-            "fr-FR": "Chapitre XII. Si, et comment on peut dire qu'on a de fausses idées"
+            "fr-FR": "Chapitre XII. Si, et comment on peut dire qu'on a de fausses idées",
+            "pt-BR": "Capítulo XII. Se, e como, se pode dizer que se têm ideias falsas"
           }
         },
         {
           "id": "livre1-chap-013",
           "title": {
-            "fr-FR": "Chapitre XIII. De ce qu'on appelle êtres de raison, et quelle idée on en a"
+            "fr-FR": "Chapitre XIII. De ce qu'on appelle êtres de raison, et quelle idée on en a",
+            "pt-BR": "Capítulo XIII. Do que se chama entes de razão, e que ideia se tem deles"
           }
         },
         {
           "id": "livre1-chap-014",
           "title": {
-            "fr-FR": "Chapitre XIV. Le néant n'est pas entendu, et n'a point d'idée"
+            "fr-FR": "Chapitre XIV. Le néant n'est pas entendu, et n'a point d'idée",
+            "pt-BR": "Capítulo XIV. O nada não é entendido, e não tem ideia"
           }
         },
         {
           "id": "livre1-chap-015",
           "title": {
-            "fr-FR": "Chapitre XV. Des êtres appelés négatifs et privatifs"
+            "fr-FR": "Chapitre XV. Des êtres appelés négatifs et privatifs",
+            "pt-BR": "Capítulo XV. Dos entes chamados negativos e privativos"
           }
         },
         {
           "id": "livre1-chap-016",
           "title": {
-            "fr-FR": "Chapitre XVI. Les idées sont positives, quoique souvent exprimées en termes négatifs"
+            "fr-FR": "Chapitre XVI. Les idées sont positives, quoique souvent exprimées en termes négatifs",
+            "pt-BR": "Capítulo XVI. As ideias são positivas, embora muitas vezes expressas em termos negativos"
           }
         },
         {
           "id": "livre1-chap-017",
           "title": {
-            "fr-FR": "Chapitre XVII. Dans les termes négatifs, il faut toujours regarder ce qui leur répond de positif dans l'esprit"
+            "fr-FR": "Chapitre XVII. Dans les termes négatifs, il faut toujours regarder ce qui leur répond de positif dans l'esprit",
+            "pt-BR": "Capítulo XVII. Nos termos negativos, é preciso sempre olhar o que lhes corresponde de positivo no espírito"
           }
         },
         {
           "id": "livre1-chap-018",
           "title": {
-            "fr-FR": "Chapitre XVIII. A chaque objet chaque idée"
+            "fr-FR": "Chapitre XVIII. A chaque objet chaque idée",
+            "pt-BR": "Capítulo XVIII. A cada objeto, sua ideia"
           }
         },
         {
           "id": "livre1-chap-019",
           "title": {
-            "fr-FR": "Chapitre XIX. Un même objet peut être considéré diversement"
+            "fr-FR": "Chapitre XIX. Un même objet peut être considéré diversement",
+            "pt-BR": "Capítulo XIX. Um mesmo objeto pode ser considerado diversamente"
           }
         },
         {
           "id": "livre1-chap-020",
           "title": {
-            "fr-FR": "Chapitre XX. Un même objet considéré diversement se multiplie en quelque façon et multiplie les idées"
+            "fr-FR": "Chapitre XX. Un même objet considéré diversement se multiplie en quelque façon et multiplie les idées",
+            "pt-BR": "Capítulo XX. Um mesmo objeto considerado diversamente multiplica-se de certo modo e multiplica as ideias"
           }
         },
         {
           "id": "livre1-chap-021",
           "title": {
-            "fr-FR": "Chapitre XXI. Divers objets peuvent être considérés sous une même raison, et être entendus par une seule idée"
+            "fr-FR": "Chapitre XXI. Divers objets peuvent être considérés sous une même raison, et être entendus par une seule idée",
+            "pt-BR": "Capítulo XXI. Diversos objetos podem ser considerados sob uma mesma razão, e ser entendidos por uma só ideia"
           }
         },
         {
           "id": "livre1-chap-022",
           "title": {
-            "fr-FR": "Chapitre XXII. Ce que c'est que précision et idée ou raison précise"
+            "fr-FR": "Chapitre XXII. Ce que c'est que précision et idée ou raison précise",
+            "pt-BR": "Capítulo XXII. O que é precisão, e ideia ou razão precisa"
           }
         },
         {
           "id": "livre1-chap-023",
           "title": {
-            "fr-FR": "Chapitre XXIII. La précision n'est point une erreur"
+            "fr-FR": "Chapitre XXIII. La précision n'est point une erreur",
+            "pt-BR": "Capítulo XXIII. A precisão não é um erro"
           }
         },
         {
           "id": "livre1-chap-024",
           "title": {
-            "fr-FR": "Chapitre XXIV. La précision loin d’être une erreur, est le secours le plus nécessaire pour nous faire connaître distinctement la vérité"
+            "fr-FR": "Chapitre XXIV. La précision loin d’être une erreur, est le secours le plus nécessaire pour nous faire connaître distinctement la vérité",
+            "pt-BR": "Capítulo XXIV. A precisão, longe de ser um erro, é o auxílio mais necessário para nos fazer conhecer distintamente a verdade"
           }
         },
         {
           "id": "livre1-chap-025",
           "title": {
-            "fr-FR": "Chapitre XXV. De la distinction de raison, et de la distinction réelle"
+            "fr-FR": "Chapitre XXV. De la distinction de raison, et de la distinction réelle",
+            "pt-BR": "Capítulo XXV. Da distinção de razão, e da distinção real"
           }
         },
         {
           "id": "livre1-chap-026",
           "title": {
-            "fr-FR": "Chapitre XXVI. Toute multiplicité dans les idées présuppose multiplicité du côté des choses mêmes"
+            "fr-FR": "Chapitre XXVI. Toute multiplicité dans les idées présuppose multiplicité du côté des choses mêmes",
+            "pt-BR": "Capítulo XXVI. Toda multiplicidade nas ideias pressupõe multiplicidade do lado das próprias coisas"
           }
         },
         {
           "id": "livre1-chap-027",
           "title": {
-            "fr-FR": "Chapitre XXVII. Nous aurions moins d'idées, si notre esprit était plus parfait"
+            "fr-FR": "Chapitre XXVII. Nous aurions moins d'idées, si notre esprit était plus parfait",
+            "pt-BR": "Capítulo XXVII. Teríamos menos ideias se nosso espírito fosse mais perfeito"
           }
         },
         {
           "id": "livre1-chap-028",
           "title": {
-            "fr-FR": "Chapitre XXVIII. Les idées gui représentent plusieurs objets sous une même raison, sont universelles"
+            "fr-FR": "Chapitre XXVIII. Les idées gui représentent plusieurs objets sous une même raison, sont universelles",
+            "pt-BR": "Capítulo XXVIII. As ideias que representam vários objetos sob uma mesma razão são universais"
           }
         },
         {
           "id": "livre1-chap-029",
           "title": {
-            "fr-FR": "Chapitre XXIX. Tout est individuel et particulier dans la nature"
+            "fr-FR": "Chapitre XXIX. Tout est individuel et particulier dans la nature",
+            "pt-BR": "Capítulo XXIX. Tudo é individual e particular na natureza"
           }
         },
         {
           "id": "livre1-chap-030",
           "title": {
-            "fr-FR": "Chapitre XXX. L'universel est dans la pensée ou dans l’idée"
+            "fr-FR": "Chapitre XXX. L'universel est dans la pensée ou dans l’idée",
+            "pt-BR": "Capítulo XXX. O universal está no pensamento ou na ideia"
           }
         },
         {
           "id": "livre1-chap-031",
           "title": {
-            "fr-FR": "Chapitre XXXI. La nature de l'universel expliquée par la doctrine précédente"
+            "fr-FR": "Chapitre XXXI. La nature de l'universel expliquée par la doctrine précédente",
+            "pt-BR": "Capítulo XXXI. A natureza do universal explicada pela doutrina precedente"
           }
         },
         {
           "id": "livre1-chap-032",
           "title": {
-            "fr-FR": "Chapitre XXXII. Des êtres qui différent en espèce, et de ceux qui ne diffèrent qu'en nombre"
+            "fr-FR": "Chapitre XXXII. Des êtres qui différent en espèce, et de ceux qui ne diffèrent qu'en nombre",
+            "pt-BR": "Capítulo XXXII. Dos seres que diferem em espécie, e dos que só diferem em número"
           }
         },
         {
           "id": "livre1-chap-033",
           "title": {
-            "fr-FR": "Chapitre XXXIII. Nous ne connaissons pas ce qui fait précisément la différence numérique ou individuelle"
+            "fr-FR": "Chapitre XXXIII. Nous ne connaissons pas ce qui fait précisément la différence numérique ou individuelle",
+            "pt-BR": "Capítulo XXXIII. Não conhecemos o que faz precisamente a diferença numérica ou individual"
           }
         },
         {
           "id": "livre1-chap-034",
           "title": {
-            "fr-FR": "Chapitre XXXIV. Toutes nos idées sont universelles, et les unes plus que les autres"
+            "fr-FR": "Chapitre XXXIV. Toutes nos idées sont universelles, et les unes plus que les autres",
+            "pt-BR": "Capítulo XXXIV. Todas as nossas ideias são universais, e umas mais que as outras"
           }
         },
         {
           "id": "livre1-chap-035",
           "title": {
-            "fr-FR": "Chapitre XXXV. Comment nous connaissons les choses qui différent seulement en nombre"
+            "fr-FR": "Chapitre XXXV. Comment nous connaissons les choses qui différent seulement en nombre",
+            "pt-BR": "Capítulo XXXV. Como conhecemos as coisas que diferem somente em número"
           }
         },
         {
           "id": "livre1-chap-036",
           "title": {
-            "fr-FR": "Chapitre XXXVI. Les idées regardent des vérités éternelles, et non ce qui existe et ce qui se fait dans le temps"
+            "fr-FR": "Chapitre XXXVI. Les idées regardent des vérités éternelles, et non ce qui existe et ce qui se fait dans le temps",
+            "pt-BR": "Capítulo XXXVI. As ideias dizem respeito a verdades eternas, e não ao que existe e ao que se faz no tempo"
           }
         },
         {
           "id": "livre1-chap-037",
           "title": {
-            "fr-FR": "Chapitre XXXVII. Ce que c'est que les essences, et comment elles sont éternelles"
+            "fr-FR": "Chapitre XXXVII. Ce que c'est que les essences, et comment elles sont éternelles",
+            "pt-BR": "Capítulo XXXVII. O que são as essências, e como são eternas"
           }
         },
         {
           "id": "livre1-chap-038",
           "title": {
-            "fr-FR": "Chapitre XXXVIII. Quand on a trouvé l'essence, et ce qui répond aux idées, on peut dire qu'il est impossible que les choses soient autrement"
+            "fr-FR": "Chapitre XXXVIII. Quand on a trouvé l'essence, et ce qui répond aux idées, on peut dire qu'il est impossible que les choses soient autrement",
+            "pt-BR": "Capítulo XXXVIII. Quando se encontrou a essência, e o que corresponde às ideias, pode-se dizer que é impossível que as coisas sejam de outro modo"
           }
         },
         {
           "id": "livre1-chap-039",
           "title": {
-            "fr-FR": "Chapitre XXXIX. Par quelle idée nous connaissons l'existence actuelle des choses"
+            "fr-FR": "Chapitre XXXIX. Par quelle idée nous connaissons l'existence actuelle des choses",
+            "pt-BR": "Capítulo XXXIX. Por que ideia conhecemos a existência atual das coisas"
           }
         },
         {
           "id": "livre1-chap-040",
           "title": {
-            "fr-FR": "Chapitre XL. En toutes choses, excepté en Dieu, l'idée de l'essence et l'idée de l'existence sont distinguées"
+            "fr-FR": "Chapitre XL. En toutes choses, excepté en Dieu, l'idée de l'essence et l'idée de l'existence sont distinguées",
+            "pt-BR": "Capítulo XL. Em todas as coisas, exceto em Deus, a ideia da essência e a ideia da existência são distintas"
           }
         },
         {
           "id": "livre1-chap-041",
           "title": {
-            "fr-FR": "Chapitre XLI. De ce que dans la créature les idées de l'essence et de l'existence sont différentes, il ne s'ensuit pas que l'essence des créatures soit distinguée réellement de leur existence"
+            "fr-FR": "Chapitre XLI. De ce que dans la créature les idées de l'essence et de l'existence sont différentes, il ne s'ensuit pas que l'essence des créatures soit distinguée réellement de leur existence",
+            "pt-BR": "Capítulo XLI. Do fato de que na criatura as ideias da essência e da existência são diferentes, não se segue que a essência das criaturas seja realmente distinta de sua existência"
           }
         },
         {
           "id": "livre1-chap-042",
           "title": {
-            "fr-FR": "Chapitre XLII. Des différents genres de termes, et en particulier des termes abstraits et concrets"
+            "fr-FR": "Chapitre XLII. Des différents genres de termes, et en particulier des termes abstraits et concrets",
+            "pt-BR": "Capítulo XLII. Dos diferentes gêneros de termos, e em particular dos termos abstratos e concretos"
           }
         },
         {
           "id": "livre1-chap-043",
           "title": {
-            "fr-FR": "Chapitre XLIII. Quelle est la force de ces termes"
+            "fr-FR": "Chapitre XLIII. Quelle est la force de ces termes",
+            "pt-BR": "Capítulo XLIII. Qual é a força desses termos"
           }
         },
         {
           "id": "livre1-chap-044",
           "title": {
-            "fr-FR": "Chapitre XLIV. Les cinq termes de Porphyre, ou les cinq universaux"
+            "fr-FR": "Chapitre XLIV. Les cinq termes de Porphyre, ou les cinq universaux",
+            "pt-BR": "Capítulo XLIV. Os cinco termos de Porfírio, ou os cinco universais"
           }
         },
         {
           "id": "livre1-chap-045",
           "title": {
-            "fr-FR": "Chapitre XLV. Explication particulière des cinq universaux; et premièrement du genre, de l’espèce et de la différence"
+            "fr-FR": "Chapitre XLV. Explication particulière des cinq universaux; et premièrement du genre, de l’espèce et de la différence",
+            "pt-BR": "Capítulo XLV. Explicação particular dos cinco universais; e primeiramente do gênero, da espécie e da diferença"
           }
         },
         {
           "id": "livre1-chap-046",
           "title": {
-            "fr-FR": "Chapitre XLVI. De la propriété et de l'accident"
+            "fr-FR": "Chapitre XLVI. De la propriété et de l'accident",
+            "pt-BR": "Capítulo XLVI. Da propriedade e do acidente"
           }
         },
         {
           "id": "livre1-chap-047",
           "title": {
-            "fr-FR": "Chapitre XLVII. Diverses façons d'exprimer la nature des universaux"
+            "fr-FR": "Chapitre XLVII. Diverses façons d'exprimer la nature des universaux",
+            "pt-BR": "Capítulo XLVII. Diversas maneiras de exprimir a natureza dos universais"
           }
         },
         {
           "id": "livre1-chap-048",
           "title": {
-            "fr-FR": "Chapitre XL VIII. Autres façons d'exprimer l'universalité, où est expliqué ce qui s'appelle univoque, analogue, et équivoque"
+            "fr-FR": "Chapitre XL VIII. Autres façons d'exprimer l'universalité, où est expliqué ce qui s'appelle univoque, analogue, et équivoque",
+            "pt-BR": "Capítulo XLVIII. Outras maneiras de exprimir a universalidade, onde se explica o que se chama unívoco, análogo e equívoco"
           }
         },
         {
           "id": "livre1-chap-049",
           "title": {
-            "fr-FR": "Chapitre XLIX. Suite, où sont expliquées d'autres expressions accommodées à l'universel"
+            "fr-FR": "Chapitre XLIX. Suite, où sont expliquées d'autres expressions accommodées à l'universel",
+            "pt-BR": "Capítulo XLIX. Continuação, onde se explicam outras expressões acomodadas ao universal"
           }
         },
         {
           "id": "livre1-chap-050",
           "title": {
-            "fr-FR": "Chapitre L. De quelle manière chaque terme universel est énoncé de ses inférieurs"
+            "fr-FR": "Chapitre L. De quelle manière chaque terme universel est énoncé de ses inférieurs",
+            "pt-BR": "Capítulo L. De que maneira cada termo universal é enunciado de seus inferiores"
           }
         },
         {
           "id": "livre1-chap-051",
           "title": {
-            "fr-FR": "Chapitre LI. Des dix catégories ou prédicaments d'Aristote"
+            "fr-FR": "Chapitre LI. Des dix catégories ou prédicaments d'Aristote",
+            "pt-BR": "Capítulo LI. Das dez categorias ou predicamentos de Aristóteles"
           }
         },
         {
           "id": "livre1-chap-052",
           "title": {
-            "fr-FR": "Chapitre LII. De la substance et de l’accident, en général"
+            "fr-FR": "Chapitre LII. De la substance et de l’accident, en général",
+            "pt-BR": "Capítulo LII. Da substância e do acidente, em geral"
           }
         },
         {
           "id": "livre1-chap-053",
           "title": {
-            "fr-FR": "Chapitre LIII. De la substance en particulier"
+            "fr-FR": "Chapitre LIII. De la substance en particulier",
+            "pt-BR": "Capítulo LIII. Da substância em particular"
           }
         },
         {
           "id": "livre1-chap-054",
           "title": {
-            "fr-FR": "Chapitre LIV. De la quantité"
+            "fr-FR": "Chapitre LIV. De la quantité",
+            "pt-BR": "Capítulo LIV. Da quantidade"
           }
         },
         {
           "id": "livre1-chap-055",
           "title": {
-            "fr-FR": "Chapitre LV. De la relation"
+            "fr-FR": "Chapitre LV. De la relation",
+            "pt-BR": "Capítulo LV. Da relação"
           }
         },
         {
           "id": "livre1-chap-056",
           "title": {
-            "fr-FR": "Chapitre LVI. De la qualité"
+            "fr-FR": "Chapitre LVI. De la qualité",
+            "pt-BR": "Capítulo LVI. Da qualidade"
           }
         },
         {
           "id": "livre1-chap-057",
           "title": {
-            "fr-FR": "Chapitre LVII. Des six autres catégories"
+            "fr-FR": "Chapitre LVII. Des six autres catégories",
+            "pt-BR": "Capítulo LVII. Das seis outras categorias"
           }
         },
         {
           "id": "livre1-chap-058",
           "title": {
-            "fr-FR": "Chapitre LVIII. Des opposés"
+            "fr-FR": "Chapitre LVIII. Des opposés",
+            "pt-BR": "Capítulo LVIII. Dos opostos"
           }
         },
         {
           "id": "livre1-chap-059",
           "title": {
-            "fr-FR": "Chapitre LIX. De la priorité et postériorité"
+            "fr-FR": "Chapitre LIX. De la priorité et postériorité",
+            "pt-BR": "Capítulo LIX. Da prioridade e posterioridade"
           }
         },
         {
           "id": "livre1-chap-060",
           "title": {
-            "fr-FR": "Chapitre LX. Des termes complexes et incomplexes"
+            "fr-FR": "Chapitre LX. Des termes complexes et incomplexes",
+            "pt-BR": "Capítulo LX. Dos termos complexos e incomplexos"
           }
         },
         {
           "id": "livre1-chap-061",
           "title": {
-            "fr-FR": "Chapitre LXI. Récapitulation: et premièrement des idées"
+            "fr-FR": "Chapitre LXI. Récapitulation: et premièrement des idées",
+            "pt-BR": "Capítulo LXI. Recapitulação: e primeiramente das ideias"
           }
         },
         {
           "id": "livre1-chap-062",
           "title": {
-            "fr-FR": "Chapitre LXII. Propriété des idées, en tant qu'elles sont universelles"
+            "fr-FR": "Chapitre LXII. Propriété des idées, en tant qu'elles sont universelles",
+            "pt-BR": "Capítulo LXII. Propriedade das ideias, enquanto são universais"
           }
         },
         {
           "id": "livre1-chap-063",
           "title": {
-            "fr-FR": "Chapitre LXIII. Des termes"
+            "fr-FR": "Chapitre LXIII. Des termes",
+            "pt-BR": "Capítulo LXIII. Dos termos"
           }
         },
         {
           "id": "livre1-chap-064",
           "title": {
-            "fr-FR": "Chapitre LXIV. Préceptes de la logique tirés de doctrine précédente"
+            "fr-FR": "Chapitre LXIV. Préceptes de la logique tirés de doctrine précédente",
+            "pt-BR": "Capítulo LXIV. Preceitos da lógica tirados da doutrina precedente"
           }
         }
       ]
@@ -439,97 +511,113 @@
     {
       "id": "livre-2",
       "title": {
-        "fr-FR": "Livre II : de la seconde opération de l’esprit"
+        "fr-FR": "Livre II : de la seconde opération de l’esprit",
+        "pt-BR": "Livro II: da segunda operação do espírito"
       },
       "children": [
         {
           "id": "livre2-chap-001",
           "title": {
-            "fr-FR": "Chapitre Premier. Les idées peuvent être unies ou séparées, c'est-à-dire ou affirmées ou niées, les unes des autres; et cela s'appelle proposition, ou énonciation"
+            "fr-FR": "Chapitre Premier. Les idées peuvent être unies ou séparées, c'est-à-dire ou affirmées ou niées, les unes des autres; et cela s'appelle proposition, ou énonciation",
+            "pt-BR": "Capítulo Primeiro. As ideias podem ser unidas ou separadas, isto é, afirmadas ou negadas umas das outras; e isso se chama proposição, ou enunciação"
           }
         },
         {
           "id": "livre2-chap-002",
           "title": {
-            "fr-FR": "Chapitre II. Quelle est la signification du Verbe est dans la proposition"
+            "fr-FR": "Chapitre II. Quelle est la signification du Verbe est dans la proposition",
+            "pt-BR": "Capítulo II. Qual é a significação do verbo “é” na proposição"
           }
         },
         {
           "id": "livre2-chap-003",
           "title": {
-            "fr-FR": "Chapitre III. Divisions des propositions"
+            "fr-FR": "Chapitre III. Divisions des propositions",
+            "pt-BR": "Capítulo III. Divisões das proposições"
           }
         },
         {
           "id": "livre2-chap-004",
           "title": {
-            "fr-FR": "Chapitre IV. — Des propositions complexes et incomplexes"
+            "fr-FR": "Chapitre IV. — Des propositions complexes et incomplexes",
+            "pt-BR": "Capítulo IV. Das proposições complexas e incomplexas"
           }
         },
         {
           "id": "livre2-chap-005",
           "title": {
-            "fr-FR": "Chapitre V. Des propositions simples et composées, et des propositions modales"
+            "fr-FR": "Chapitre V. Des propositions simples et composées, et des propositions modales",
+            "pt-BR": "Capítulo V. Das proposições simples e compostas, e das proposições modais"
           }
         },
         {
           "id": "livre2-chap-006",
           "title": {
-            "fr-FR": "Chapitre VI. Des propositions absolues et conditionnées"
+            "fr-FR": "Chapitre VI. Des propositions absolues et conditionnées",
+            "pt-BR": "Capítulo VI. Das proposições absolutas e condicionadas"
           }
         },
         {
           "id": "livre2-chap-007",
           "title": {
-            "fr-FR": "Chapitre VII. Des propositions universelles et particulières, affirmatives et négatives"
+            "fr-FR": "Chapitre VII. Des propositions universelles et particulières, affirmatives et négatives",
+            "pt-BR": "Capítulo VII. Das proposições universais e particulares, afirmativas e negativas"
           }
         },
         {
           "id": "livre2-chap-008",
           "title": {
-            "fr-FR": "Chapitre VIII. Propriétés remarquables des propositions précédentes"
+            "fr-FR": "Chapitre VIII. Propriétés remarquables des propositions précédentes",
+            "pt-BR": "Capítulo VIII. Propriedades notáveis das proposições precedentes"
           }
         },
         {
           "id": "livre2-chap-009",
           "title": {
-            "fr-FR": "Chapitre IX. Des propositions qui se convertissent"
+            "fr-FR": "Chapitre IX. Des propositions qui se convertissent",
+            "pt-BR": "Capítulo IX. Das proposições que se convertem"
           }
         },
         {
           "id": "livre2-chap-010",
           "title": {
-            "fr-FR": "Chapitre X. Comment les propositions universelles et particulières, affirmatives et négatives, conviennent ou s'excluent universellement; et des propositions équipollentes"
+            "fr-FR": "Chapitre X. Comment les propositions universelles et particulières, affirmatives et négatives, conviennent ou s'excluent universellement; et des propositions équipollentes",
+            "pt-BR": "Capítulo X. Como as proposições universais e particulares, afirmativas e negativas, concordam ou se excluem universalmente; e das proposições equipolentes"
           }
         },
         {
           "id": "livre2-chap-011",
           "title": {
-            "fr-FR": "Chapitre XI. Des propositions véritables et fausses"
+            "fr-FR": "Chapitre XI. Des propositions véritables et fausses",
+            "pt-BR": "Capítulo XI. Das proposições verdadeiras e falsas"
           }
         },
         {
           "id": "livre2-chap-012",
           "title": {
-            "fr-FR": "Chapitre XII. Des propositions connues par elles-mêmes"
+            "fr-FR": "Chapitre XII. Des propositions connues par elles-mêmes",
+            "pt-BR": "Capítulo XII. Das proposições conhecidas por si mesmas"
           }
         },
         {
           "id": "livre2-chap-013",
           "title": {
-            "fr-FR": "Chapitre XIII. De la définition et de son usage"
+            "fr-FR": "Chapitre XIII. De la définition et de son usage",
+            "pt-BR": "Capítulo XIII. Da definição e de seu uso"
           }
         },
         {
           "id": "livre2-chap-014",
           "title": {
-            "fr-FR": "Chapitre XIV. De la division et de son usage"
+            "fr-FR": "Chapitre XIV. De la division et de son usage",
+            "pt-BR": "Capítulo XIV. Da divisão e de seu uso"
           }
         },
         {
           "id": "livre2-chap-015",
           "title": {
-            "fr-FR": "Chapitre XV. Préceptes tirés de la doctrine précédente"
+            "fr-FR": "Chapitre XV. Préceptes tirés de la doctrine précédente",
+            "pt-BR": "Capítulo XV. Preceitos tirados da doutrina precedente"
           }
         }
       ]
@@ -537,145 +625,169 @@
     {
       "id": "livre-3",
       "title": {
-        "fr-FR": "Livre III : de la troisième opération de l’esprit"
+        "fr-FR": "Livre III : de la troisième opération de l’esprit",
+        "pt-BR": "Livro III: da terceira operação do espírito"
       },
       "children": [
         {
           "id": "livre3-chap-0",
           "title": {
-            "fr-FR": "Préambule"
+            "fr-FR": "Préambule",
+            "pt-BR": "Preâmbulo"
           }
         },
         {
           "id": "livre3-chap-001",
           "title": {
-            "fr-FR": "Chapitre II. En quoi consiste la force du raisonnement"
+            "fr-FR": "Chapitre II. En quoi consiste la force du raisonnement",
+            "pt-BR": "Capítulo II. Em que consiste a força do raciocínio"
           }
         },
         {
           "id": "livre3-chap-002",
           "title": {
-            "fr-FR": "Chapitre III. De la structure du raisonnement"
+            "fr-FR": "Chapitre III. De la structure du raisonnement",
+            "pt-BR": "Capítulo III. Da estrutura do raciocínio"
           }
         },
         {
           "id": "livre3-chap-003",
           "title": {
-            "fr-FR": "Chapitre IV. Première division de l'argument, en régulier et irrégulier"
+            "fr-FR": "Chapitre IV. Première division de l'argument, en régulier et irrégulier",
+            "pt-BR": "Capítulo IV. Primeira divisão do argumento, em regular e irregular"
           }
         },
         {
           "id": "livre3-chap-004",
           "title": {
-            "fr-FR": "Chapitre V. Régies générales des syllogismes"
+            "fr-FR": "Chapitre V. Régies générales des syllogismes",
+            "pt-BR": "Capítulo V. Regras gerais dos silogismos"
           }
         },
         {
           "id": "livre3-chap-005",
           "title": {
-            "fr-FR": "Chapitre VI. Des figures du syllogisme"
+            "fr-FR": "Chapitre VI. Des figures du syllogisme",
+            "pt-BR": "Capítulo VI. Das figuras do silogismo"
           }
         },
         {
           "id": "livre3-chap-006",
           "title": {
-            "fr-FR": "Chapitre VII. Des modes des syllogismes"
+            "fr-FR": "Chapitre VII. Des modes des syllogismes",
+            "pt-BR": "Capítulo VII. Dos modos dos silogismos"
           }
         },
         {
           "id": "livre3-chap-007",
           "title": {
-            "fr-FR": "Chapitre VIII. Des moyens de prouver la bonté des arguments, et premièrement de la réduction à l'impossible"
+            "fr-FR": "Chapitre VIII. Des moyens de prouver la bonté des arguments, et premièrement de la réduction à l'impossible",
+            "pt-BR": "Capítulo VIII. Dos meios de provar a validade dos argumentos, e primeiramente da redução ao impossível"
           }
         },
         {
           "id": "livre3-chap-008",
           "title": {
-            "fr-FR": "Chapitre IX. Autre moyen de prouver la bonté des arguments, en les réduisant à la première figure"
+            "fr-FR": "Chapitre IX. Autre moyen de prouver la bonté des arguments, en les réduisant à la première figure",
+            "pt-BR": "Capítulo IX. Outro meio de provar a validade dos argumentos, reduzindo-os à primeira figura"
           }
         },
         {
           "id": "livre3-chap-009",
           "title": {
-            "fr-FR": "Chapitre X. Troisième moyen de prouver la bonté d'un argument par le syllogisme expositoire"
+            "fr-FR": "Chapitre X. Troisième moyen de prouver la bonté d'un argument par le syllogisme expositoire",
+            "pt-BR": "Capítulo X. Terceiro meio de provar a validade de um argumento pelo silogismo expositório"
           }
         },
         {
           "id": "livre3-chap-010",
           "title": {
-            "fr-FR": "Chapitre XI. De l'enthymème"
+            "fr-FR": "Chapitre XI. De l'enthymème",
+            "pt-BR": "Capítulo XI. Do entimema"
           }
         },
         {
           "id": "livre3-chap-011",
           "title": {
-            "fr-FR": "Chapitre XII. Du sorite"
+            "fr-FR": "Chapitre XII. Du sorite",
+            "pt-BR": "Capítulo XII. Do sorites"
           }
         },
         {
           "id": "livre3-chap-012",
           "title": {
-            "fr-FR": "Chapitre XIII. De l'argument hypothétique, ou par supposition"
+            "fr-FR": "Chapitre XIII. De l'argument hypothétique, ou par supposition",
+            "pt-BR": "Capítulo XIII. Do argumento hipotético, ou por suposição"
           }
         },
         {
           "id": "livre3-chap-013",
           "title": {
-            "fr-FR": "Chapitre XIV. De l'argument qui jette dans l'inconvénient"
+            "fr-FR": "Chapitre XIV. De l'argument qui jette dans l'inconvénient",
+            "pt-BR": "Capítulo XIV. Do argumento que lança no inconveniente"
           }
         },
         {
           "id": "livre3-chap-014",
           "title": {
-            "fr-FR": "Chapitre XV. Du dilemme, ou syllogisme disjonctif"
+            "fr-FR": "Chapitre XV. Du dilemme, ou syllogisme disjonctif",
+            "pt-BR": "Capítulo XV. Do dilema, ou silogismo disjuntivo"
           }
         },
         {
           "id": "livre3-chap-015",
           "title": {
-            "fr-FR": "Chapitre XVI. Division de l'argument en démonstratif et probable, et premièrement du démonstratif"
+            "fr-FR": "Chapitre XVI. Division de l'argument en démonstratif et probable, et premièrement du démonstratif",
+            "pt-BR": "Capítulo XVI. Divisão do argumento em demonstrativo e provável, e primeiramente do demonstrativo"
           }
         },
         {
           "id": "livre3-chap-016",
           "title": {
-            "fr-FR": "Chapitre XVII. De l'argument probable"
+            "fr-FR": "Chapitre XVII. De l'argument probable",
+            "pt-BR": "Capítulo XVII. Do argumento provável"
           }
         },
         {
           "id": "livre3-chap-017",
           "title": {
-            "fr-FR": "Chapitre XVIII. Autre division de l'argument, en argument tiré de raison, et en argument tiré de l'autorité"
+            "fr-FR": "Chapitre XVIII. Autre division de l'argument, en argument tiré de raison, et en argument tiré de l'autorité",
+            "pt-BR": "Capítulo XVIII. Outra divisão do argumento, em argumento tirado da razão e em argumento tirado da autoridade"
           }
         },
         {
           "id": "livre3-chap-018",
           "title": {
-            "fr-FR": "Chapitre XIX. Du consentement de l'esprit, qui est le fruit du raisonnement"
+            "fr-FR": "Chapitre XIX. Du consentement de l'esprit, qui est le fruit du raisonnement",
+            "pt-BR": "Capítulo XIX. Do consentimento do espírito, que é o fruto do raciocínio"
           }
         },
         {
           "id": "livre3-chap-019",
           "title": {
-            "fr-FR": "Chapitre XX. Des moyens de preuve tirés de la nature de la chose"
+            "fr-FR": "Chapitre XX. Des moyens de preuve tirés de la nature de la chose",
+            "pt-BR": "Capítulo XX. Dos meios de prova tirados da natureza da coisa"
           }
         },
         {
           "id": "livre3-chap-020",
           "title": {
-            "fr-FR": "Chapitre XXI. De l'exemple ou induction"
+            "fr-FR": "Chapitre XXI. De l'exemple ou induction",
+            "pt-BR": "Capítulo XXI. Do exemplo ou indução"
           }
         },
         {
           "id": "livre3-chap-021",
           "title": {
-            "fr-FR": "Chapitre XXII. Des lieux extérieurs, c'est-à-dire des lieux tirés de l’autorité"
+            "fr-FR": "Chapitre XXII. Des lieux extérieurs, c'est-à-dire des lieux tirés de l’autorité",
+            "pt-BR": "Capítulo XXII. Dos lugares extrínsecos, isto é, dos lugares tirados da autoridade"
           }
         },
         {
           "id": "livre3-chap-022",
           "title": {
-            "fr-FR": "Chapitre XXIII. Des diverses habitudes gui se forment dans l'esprit en vertu des preuves"
+            "fr-FR": "Chapitre XXIII. Des diverses habitudes gui se forment dans l'esprit en vertu des preuves",
+            "pt-BR": "Capítulo XXIII. Dos diversos hábitos que se formam no espírito em virtude das provas"
           }
         }
       ]

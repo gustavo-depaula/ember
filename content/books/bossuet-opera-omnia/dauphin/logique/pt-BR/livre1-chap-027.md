@@ -1,0 +1,5 @@
+# Capítulo XXVII. Teríamos menos ideias se nosso espírito fosse mais perfeito
+
+É verdade, contudo, que teríamos menos ideias se nosso espírito fosse mais perfeito. Pois a quem conhecesse as coisas plena e perfeitamente em si mesmas, isto é, em sua substância, não seria necessária senão uma mesma ideia para uma mesma coisa; e essa ideia faria entender, por um só olhar do espírito, tudo o que houvesse em seu objeto.
+
+Mas como nosso modo de conhecer as coisas é imperfeito, e precisamos considerá-las em relação às outras coisas, daí vem que a mesma coisa não nos pode ser conhecida senão por ideias diferentes, como acabamos de dizer. Se eu conhecesse plena e perfeitamente a natureza ou a substância da alma, não precisaria, para concebê-la, senão de uma só ideia, na qual descobriria todas as suas propriedades e todas as suas operações. Mas como não conheço a mim mesmo, e com mais razão as outras coisas, senão muito imperfeitamente, represento-me minha alma sob ideias diferentes em relação a suas diferentes operações, e procuro recuperar por essa diversidade o que eu quisera poder encontrar pela unidade indivisível de uma ideia perfeita.

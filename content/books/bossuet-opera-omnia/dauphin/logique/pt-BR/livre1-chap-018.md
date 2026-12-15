@@ -1,0 +1,3 @@
+# Capítulo XVIII. A cada objeto, sua ideia
+
+Do fato de que a ideia é feita para representar seu objeto, segue-se que cada objeto, tomado precisamente, só pode ter uma ideia que lhe corresponda no espírito, porque, enquanto o objeto for considerado como um, uma só ideia o esgotará todo, isto é, lhe descobrirá a verdade inteira. Assim, não considerando o triângulo senão como triângulo e sob a razão de triângulo, não posso ter dele senão uma só ideia, porque uma só contém de tal modo o todo que o que está além não é nada; donde se segue esta verdade incontestável: *A cada objeto, sua ideia*; isto é: *Ao mesmo objeto, tomado do mesmo modo, só corresponde no espírito uma ideia*.

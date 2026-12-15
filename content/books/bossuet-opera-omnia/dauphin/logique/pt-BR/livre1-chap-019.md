@@ -1,0 +1,5 @@
+# Capítulo XIX. Um mesmo objeto pode ser considerado diversamente
+
+Mas, assim como se podem traçar várias linhas a partir do mesmo ponto, assim se pode referir um mesmo objeto a diversas coisas. É a mesma alma que concebe, que quer, que sente e que imagina; mas pode-se considerá-la enquanto sente, enquanto imagina, enquanto entende ou quer; e, segundo essas diversas considerações, dar-lhe não só diversos nomes, mas também diversos atributos; chamá-la, por exemplo, parte racional, parte sensitiva, parte imaginativa, e determinar o que lhe convém sob cada uma das ideias que esses nomes trazem ao espírito.
+
+É a mesma substância chamada corpo que é extensa em comprimento, largura e profundidade; mas pode-se considerá-la enquanto longa somente, ou enquanto longa e larga, ou enquanto longa, larga e profunda ao mesmo tempo. Por exemplo, para medir um caminho, não se tem nada que ver com sua largura, e basta considerá-lo como longo; para conceber um plano, não se precisa de sua profundidade, basta olhá-lo como longo e largo, isto é, considerar sua superfície; e assim do resto.
