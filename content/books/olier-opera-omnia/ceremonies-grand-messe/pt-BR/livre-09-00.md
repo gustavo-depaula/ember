@@ -1,0 +1,25 @@
+# Livro 9: abertura
+
+Da antífona que se chama Comunhão e das orações que a seguem.
+
+A antífona ou o versículo que se segue à santíssima comunhão e dela recebe o nome, com as orações que se dizem depois e que se chamam Pós-comunhão, significam, além da explicação que já demos, as preces da Igreja que se seguiram à morte de Jesus Cristo e que serão apresentadas até o fim dos séculos; por isso, depois disso, termina-se a Missa e diz-se em voz alta: */Je, missae*: “Ide, a Missa está dita”.
+
+O fim do sacrifício significa o fim da Igreja, o fim de seus deveres para com Deus. Tudo o que se fez para a glória de Deus, desde o começo do mundo até o fim, está compreendido neste sacrifício. Jesus Cristo, que se ofereceu a Deus, é nele apresentado em todos os seus membros e em todo o seu mistério, que significa o Cristo inteiro, o qual teve início desde os primeiros dias do mundo e continuará até o último. Isso deve tornar admirável o augusto sacrifício da Missa, no qual se vê apresentar a Deus uma hóstia tão terrível, a saber, Jesus Cristo, todas as suas preces e todos os seus méritos; Jesus Cristo com todos os fiéis, com esse grande corpo tão difundido e tão dilatado. Um Jesus difundido nos membros que são incontáveis é a vítima de nosso altar; e seus membros, cheios de orações e de méritos, são apresentados a Deus em Jesus Cristo, vítima principal; o que se exprime pelas cerimônias que se fazem na Missa e pelas coisas que nela se cantam.
+
+Essas orações são, portanto, as preces da Igreja presente, que não cessará, até o fim, de pedir a Deus, por Jesus Cristo, aquilo de que necessita, como fazia outrora a Sinagoga, que não cessava de gemer e de rezar. Por isso, durante as orações do começo e do fim da santa Missa, e mesmo durante as Secretas, o sacerdote tem sempre as mãos abertas; pois essas mãos abertas e elevadas para o céu significam que mendigamos as graças e as libera
+
+[Ruído de OCR sem texto recuperável.]
+
+DAS CERIMÔNIAS DA lidades de Deus, e que as esperamos com confiança e abertura de coração.
+
+O sacerdote, contudo, une as mãos, e o faz quatro vezes durante a oração. Primeiramente, antes de se inclinar e de beijar o altar, para confessar, aniquilando-se diante de Deus, que é dele, residente no altar, que Nosso Senhor e toda a sua Igreja recebem a graça de rezar.
+
+Em segundo lugar, o sacerdote une as mãos estando voltado para o povo, antes de dizer: *Domino vobiscum*. Isso significa que o Espírito que nos é dado e as graças que são derramadas na Igreja são tirados do seio de Jesus Cristo, que tudo recebeu de seu Pai e tudo obteve dele: pois é em Jesus Cristo que habita a plenitude da divindade emanada de seu Pai.
+
+Em terceiro lugar, unem-se as mãos ao dizer: *Or émus*, para mostrar a unidade que devemos ter com Jesus Cristo Nosso Senhor em nossas preces, aproximando-nos dele em espírito e dirigindo-nos nele a Deus Pai.
+
+Em quarto lugar, o sacerdote une as mãos ao concluir a oração e proferir estas palavras: *l’er Dominum nostrum*, etc., *in unitate Spiritus sancti*, para testemunhar que esperamos o efeito de todas as nossas preces pelos méritos de Jesus Cristo; que nossa confiança se funda unicamente nele, como também na unidade de espírito que temos nele; e que fundamos o valor de nossas preces no fato de que o mesmo Espírito que reza em Jesus Cristo é aquele que reza em nós; e, como ele merece ser atendido, temos confiança de que também o seremos, oferecendo a Deus a nós mesmos e nossas preces nele.
+
+É preciso observar também que se deveriam cantar as últimas orações do lado do Evangelho, porque elas nos representam as preces do Novo Testamento, que o sacrifício contém ainda para oferecê-las a Deus; mas, como se quer exprimir que o Novo e o Antigo Testamento, depois da Comunhão e depois que Jesus Cristo consumou tudo em si, já não são senão um, e até que o Evangelho, no fim da Igreja, voltará aos judeus, e que, onde a Igreja começou, ela terminará, e onde o sacrifício começou, ele terminará, cantam-se essas orações do lado da Epístola, para que, onde se abriu o livro, ali ele seja fechado, dizendo que os mistérios terminaram. E até se volta o livro em sentido diferente, no fim, daquele em que estava no começo, voltando-se a lombada do livro para o altar, ao passo que, no começo, se voltava para ele o lado das folhas, para testemunhar que, antes do sacrifício, os mistérios ainda não estavam abertos e que Jesus Cristo, aparecendo, os desvendaria; ao contrário, no fim, depois de todo o mistério explicado, fecha-se o livro, voltando a lombada para o meio do altar e as folhas para o lado do povo, para testemunhar que tudo foi explicado e que nada mais há a esperar. E tudo isso se faz depois de dizer: *Per Dominum nostrum*, etc. *Qui vivit et régnât in unitate Spiritus sancti Deus, per omnia sœcula sœculurum*; para dizer que Je
+
+MISSA SOLENE. — LIV. IX. sus Cristo é aquele que abriu e fecha; que é por ele que tudo começa e tudo se conclui, ele que agora reina, depois da conclusão de seus mistérios, pelos séculos dos séculos.

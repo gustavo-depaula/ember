@@ -18,13 +18,19 @@
   },
   "composed": 1657,
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "olier/ceremonies-grand-messe",
   "editions": {
     "fr-FR": {
       "editor": "Jacques-Paul Migne",
       "year": 1856
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,331 +47,386 @@
     {
       "id": "livre-01-00",
       "title": {
-        "fr-FR": "Livre 1 : ouverture"
+        "fr-FR": "Livre 1 : ouverture",
+        "pt-BR": "Livro 1: abertura"
       }
     },
     {
       "id": "livre-01-02",
       "title": {
-        "fr-FR": "Livre 1, chapitre 2"
+        "fr-FR": "Livre 1, chapitre 2",
+        "pt-BR": "Livro 1, capítulo 2"
       }
     },
     {
       "id": "livre-01-03",
       "title": {
-        "fr-FR": "Livre 1, chapitre 3"
+        "fr-FR": "Livre 1, chapitre 3",
+        "pt-BR": "Livro 1, capítulo 3"
       }
     },
     {
       "id": "livre-01-04",
       "title": {
-        "fr-FR": "Livre 1, chapitre 4"
+        "fr-FR": "Livre 1, chapitre 4",
+        "pt-BR": "Livro 1, capítulo 4"
       }
     },
     {
       "id": "livre-01-05",
       "title": {
-        "fr-FR": "Livre 1, chapitre 5"
+        "fr-FR": "Livre 1, chapitre 5",
+        "pt-BR": "Livro 1, capítulo 5"
       }
     },
     {
       "id": "livre-02-01",
       "title": {
-        "fr-FR": "Livre 2, chapitre 1"
+        "fr-FR": "Livre 2, chapitre 1",
+        "pt-BR": "Livro 2, capítulo 1"
       }
     },
     {
       "id": "livre-02-02",
       "title": {
-        "fr-FR": "Livre 2, chapitre 2"
+        "fr-FR": "Livre 2, chapitre 2",
+        "pt-BR": "Livro 2, capítulo 2"
       }
     },
     {
       "id": "livre-02-03",
       "title": {
-        "fr-FR": "Livre 2, chapitre 3"
+        "fr-FR": "Livre 2, chapitre 3",
+        "pt-BR": "Livro 2, capítulo 3"
       }
     },
     {
       "id": "livre-02-04",
       "title": {
-        "fr-FR": "Livre 2, chapitre 4"
+        "fr-FR": "Livre 2, chapitre 4",
+        "pt-BR": "Livro 2, capítulo 4"
       }
     },
     {
       "id": "livre-02-05",
       "title": {
-        "fr-FR": "Livre 2, chapitre 5"
+        "fr-FR": "Livre 2, chapitre 5",
+        "pt-BR": "Livro 2, capítulo 5"
       }
     },
     {
       "id": "livre-02-06",
       "title": {
-        "fr-FR": "Livre 2, chapitre 6"
+        "fr-FR": "Livre 2, chapitre 6",
+        "pt-BR": "Livro 2, capítulo 6"
       }
     },
     {
       "id": "livre-02-07",
       "title": {
-        "fr-FR": "Livre 2, chapitre 7"
+        "fr-FR": "Livre 2, chapitre 7",
+        "pt-BR": "Livro 2, capítulo 7"
       }
     },
     {
       "id": "livre-02-08",
       "title": {
-        "fr-FR": "Livre 2, chapitre 8"
+        "fr-FR": "Livre 2, chapitre 8",
+        "pt-BR": "Livro 2, capítulo 8"
       }
     },
     {
       "id": "livre-02-09",
       "title": {
-        "fr-FR": "Livre 2, chapitre 9"
+        "fr-FR": "Livre 2, chapitre 9",
+        "pt-BR": "Livro 2, capítulo 9"
       }
     },
     {
       "id": "livre-03-01",
       "title": {
-        "fr-FR": "Livre 3, chapitre 1"
+        "fr-FR": "Livre 3, chapitre 1",
+        "pt-BR": "Livro 3, capítulo 1"
       }
     },
     {
       "id": "livre-03-02",
       "title": {
-        "fr-FR": "Livre 3, chapitre 2"
+        "fr-FR": "Livre 3, chapitre 2",
+        "pt-BR": "Livro 3, capítulo 2"
       }
     },
     {
       "id": "livre-03-03",
       "title": {
-        "fr-FR": "Livre 3, chapitre 3"
+        "fr-FR": "Livre 3, chapitre 3",
+        "pt-BR": "Livro 3, capítulo 3"
       }
     },
     {
       "id": "livre-03-04",
       "title": {
-        "fr-FR": "Livre 3, chapitre 4"
+        "fr-FR": "Livre 3, chapitre 4",
+        "pt-BR": "Livro 3, capítulo 4"
       }
     },
     {
       "id": "livre-03-05",
       "title": {
-        "fr-FR": "Livre 3, chapitre 5"
+        "fr-FR": "Livre 3, chapitre 5",
+        "pt-BR": "Livro 3, capítulo 5"
       }
     },
     {
       "id": "livre-04-01",
       "title": {
-        "fr-FR": "Livre 4, chapitre 1"
+        "fr-FR": "Livre 4, chapitre 1",
+        "pt-BR": "Livro 4, capítulo 1"
       }
     },
     {
       "id": "livre-04-02",
       "title": {
-        "fr-FR": "Livre 4, chapitre 2"
+        "fr-FR": "Livre 4, chapitre 2",
+        "pt-BR": "Livro 4, capítulo 2"
       }
     },
     {
       "id": "livre-04-03",
       "title": {
-        "fr-FR": "Livre 4, chapitre 3"
+        "fr-FR": "Livre 4, chapitre 3",
+        "pt-BR": "Livro 4, capítulo 3"
       }
     },
     {
       "id": "livre-04-04",
       "title": {
-        "fr-FR": "Livre 4, chapitre 4"
+        "fr-FR": "Livre 4, chapitre 4",
+        "pt-BR": "Livro 4, capítulo 4"
       }
     },
     {
       "id": "livre-04-05",
       "title": {
-        "fr-FR": "Livre 4, chapitre 5"
+        "fr-FR": "Livre 4, chapitre 5",
+        "pt-BR": "Livro 4, capítulo 5"
       }
     },
     {
       "id": "livre-05-00",
       "title": {
-        "fr-FR": "Livre 5 : ouverture"
+        "fr-FR": "Livre 5 : ouverture",
+        "pt-BR": "Livro 5: abertura"
       }
     },
     {
       "id": "livre-05-02",
       "title": {
-        "fr-FR": "Livre 5, chapitre 2–3"
+        "fr-FR": "Livre 5, chapitre 2–3",
+        "pt-BR": "Livro 5, capítulo 2–3"
       }
     },
     {
       "id": "livre-05-04",
       "title": {
-        "fr-FR": "Livre 5, chapitre 4"
+        "fr-FR": "Livre 5, chapitre 4",
+        "pt-BR": "Livro 5, capítulo 4"
       }
     },
     {
       "id": "livre-05-05",
       "title": {
-        "fr-FR": "Livre 5, chapitre 5"
+        "fr-FR": "Livre 5, chapitre 5",
+        "pt-BR": "Livro 5, capítulo 5"
       }
     },
     {
       "id": "livre-06-01",
       "title": {
-        "fr-FR": "Livre 6, chapitre 1"
+        "fr-FR": "Livre 6, chapitre 1",
+        "pt-BR": "Livro 6, capítulo 1"
       }
     },
     {
       "id": "livre-06-02",
       "title": {
-        "fr-FR": "Livre 6, chapitre 2"
+        "fr-FR": "Livre 6, chapitre 2",
+        "pt-BR": "Livro 6, capítulo 2"
       }
     },
     {
       "id": "livre-06-03",
       "title": {
-        "fr-FR": "Livre 6, chapitre 3"
+        "fr-FR": "Livre 6, chapitre 3",
+        "pt-BR": "Livro 6, capítulo 3"
       }
     },
     {
       "id": "livre-06-04",
       "title": {
-        "fr-FR": "Livre 6, chapitre 4"
+        "fr-FR": "Livre 6, chapitre 4",
+        "pt-BR": "Livro 6, capítulo 4"
       }
     },
     {
       "id": "livre-06-05",
       "title": {
-        "fr-FR": "Livre 6, chapitre 5"
+        "fr-FR": "Livre 6, chapitre 5",
+        "pt-BR": "Livro 6, capítulo 5"
       }
     },
     {
       "id": "livre-06-06",
       "title": {
-        "fr-FR": "Livre 6, chapitre 6"
+        "fr-FR": "Livre 6, chapitre 6",
+        "pt-BR": "Livro 6, capítulo 6"
       }
     },
     {
       "id": "livre-06-07",
       "title": {
-        "fr-FR": "Livre 6, chapitre 7"
+        "fr-FR": "Livre 6, chapitre 7",
+        "pt-BR": "Livro 6, capítulo 7"
       }
     },
     {
       "id": "livre-06-08",
       "title": {
-        "fr-FR": "Livre 6, chapitre 8"
+        "fr-FR": "Livre 6, chapitre 8",
+        "pt-BR": "Livro 6, capítulo 8"
       }
     },
     {
       "id": "livre-07-00",
       "title": {
-        "fr-FR": "Livre 7 : ouverture"
+        "fr-FR": "Livre 7 : ouverture",
+        "pt-BR": "Livro 7: abertura"
       }
     },
     {
       "id": "livre-07-02",
       "title": {
-        "fr-FR": "Livre 7, chapitre 2–4"
+        "fr-FR": "Livre 7, chapitre 2–4",
+        "pt-BR": "Livro 7, capítulo 2–4"
       }
     },
     {
       "id": "livre-07-05",
       "title": {
-        "fr-FR": "Livre 7, chapitre 5"
+        "fr-FR": "Livre 7, chapitre 5",
+        "pt-BR": "Livro 7, capítulo 5"
       }
     },
     {
       "id": "livre-07-06",
       "title": {
-        "fr-FR": "Livre 7, chapitre 6"
+        "fr-FR": "Livre 7, chapitre 6",
+        "pt-BR": "Livro 7, capítulo 6"
       }
     },
     {
       "id": "livre-07-07",
       "title": {
-        "fr-FR": "Livre 7, chapitre 7"
+        "fr-FR": "Livre 7, chapitre 7",
+        "pt-BR": "Livro 7, capítulo 7"
       }
     },
     {
       "id": "livre-07-08",
       "title": {
-        "fr-FR": "Livre 7, chapitre 8"
+        "fr-FR": "Livre 7, chapitre 8",
+        "pt-BR": "Livro 7, capítulo 8"
       }
     },
     {
       "id": "livre-07-09",
       "title": {
-        "fr-FR": "Livre 7, chapitre 9"
+        "fr-FR": "Livre 7, chapitre 9",
+        "pt-BR": "Livro 7, capítulo 9"
       }
     },
     {
       "id": "livre-07-10",
       "title": {
-        "fr-FR": "Livre 7, chapitre 10"
+        "fr-FR": "Livre 7, chapitre 10",
+        "pt-BR": "Livro 7, capítulo 10"
       }
     },
     {
       "id": "livre-08-00",
       "title": {
-        "fr-FR": "Livre 8 : ouverture"
+        "fr-FR": "Livre 8 : ouverture",
+        "pt-BR": "Livro 8: abertura"
       }
     },
     {
       "id": "livre-08-02",
       "title": {
-        "fr-FR": "Livre 8, chapitre 2"
+        "fr-FR": "Livre 8, chapitre 2",
+        "pt-BR": "Livro 8, capítulo 2"
       }
     },
     {
       "id": "livre-08-03",
       "title": {
-        "fr-FR": "Livre 8, chapitre 3"
+        "fr-FR": "Livre 8, chapitre 3",
+        "pt-BR": "Livro 8, capítulo 3"
       }
     },
     {
       "id": "livre-08-04",
       "title": {
-        "fr-FR": "Livre 8, chapitre 4"
+        "fr-FR": "Livre 8, chapitre 4",
+        "pt-BR": "Livro 8, capítulo 4"
       }
     },
     {
       "id": "livre-08-05",
       "title": {
-        "fr-FR": "Livre 8, chapitre 5"
+        "fr-FR": "Livre 8, chapitre 5",
+        "pt-BR": "Livro 8, capítulo 5"
       }
     },
     {
       "id": "livre-09-00",
       "title": {
-        "fr-FR": "Livre 9 : ouverture"
+        "fr-FR": "Livre 9 : ouverture",
+        "pt-BR": "Livro 9: abertura"
       }
     },
     {
       "id": "livre-09-02",
       "title": {
-        "fr-FR": "Livre 9, chapitre 2"
+        "fr-FR": "Livre 9, chapitre 2",
+        "pt-BR": "Livro 9, capítulo 2"
       }
     },
     {
       "id": "livre-09-03",
       "title": {
-        "fr-FR": "Livre 9, chapitre 3"
+        "fr-FR": "Livre 9, chapitre 3",
+        "pt-BR": "Livro 9, capítulo 3"
       }
     },
     {
       "id": "livre-10-00",
       "title": {
-        "fr-FR": "Messe des morts : ouverture"
+        "fr-FR": "Messe des morts : ouverture",
+        "pt-BR": "Missa dos mortos: abertura"
       }
     },
     {
       "id": "livre-10-02",
       "title": {
-        "fr-FR": "Messe des morts, chapitre 2"
+        "fr-FR": "Messe des morts, chapitre 2",
+        "pt-BR": "Missa dos mortos, capítulo 2"
       }
     },
     {
       "id": "preface",
       "title": {
-        "fr-FR": "Préface"
+        "fr-FR": "Préface",
+        "pt-BR": "Prefácio"
       }
     }
   ]
