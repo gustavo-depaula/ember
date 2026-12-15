@@ -15,13 +15,19 @@
   },
   "composed": 1860,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "faber/precious-blood",
   "editions": {
     "en-US": {
       "editor": "Fr. Frederick William Faber (tenth American edition, Baltimore: John Murphy)",
       "year": 1860
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -29,7 +35,7 @@
       "language": "en-US",
       "url": "https://archive.org/details/a5807812fabe00uoft",
       "edition": "The Precious Blood, or the Price of our Salvation (Baltimore: John Murphy, tenth American edition, 1860), University of Toronto scan, Internet Archive full-text OCR.",
-      "description": "The dedicatory letter to the members of the Confraternity is kept; the contents page and the index are dropped. Running heads and page numbers are dropped; the OCR was cleaned of line-break hyphens and the commonest recognition slips, and isolated slips remain. Raw OCR in sources/en-US-originals/.",
+      "description": "The dedicatory letter to the members of the Confraternity is kept; the contents page is dropped; the index is kept. Running heads and page numbers are dropped; the OCR was cleaned of line-break hyphens and the commonest recognition slips, and isolated slips remain. Raw OCR in sources/en-US-originals/.",
       "tier": "A",
       "tierEvidence": "Fr. Frederick William Faber died in 1863 and the edition is of 1860, so the text is public domain."
     }
@@ -38,43 +44,50 @@
     {
       "id": "dedication",
       "title": {
-        "en-US": "To the Members of the Confraternity"
+        "en-US": "To the Members of the Confraternity",
+        "pt-BR": "Aos Membros da Confraria"
       }
     },
     {
       "id": "chapter-1",
       "title": {
-        "en-US": "Chapter I. The Mystery of the Precious Blood"
+        "en-US": "Chapter I. The Mystery of the Precious Blood",
+        "pt-BR": "Capítulo I. O Mistério do Preciosíssimo Sangue"
       }
     },
     {
       "id": "chapter-2",
       "title": {
-        "en-US": "Chapter II. The Necessity of the Precious Blood"
+        "en-US": "Chapter II. The Necessity of the Precious Blood",
+        "pt-BR": "Capítulo II. A Necessidade do Preciosíssimo Sangue"
       }
     },
     {
       "id": "chapter-3",
       "title": {
-        "en-US": "Chapter III. The Empire of the Precious Blood"
+        "en-US": "Chapter III. The Empire of the Precious Blood",
+        "pt-BR": "Capítulo III. O Império do Preciosíssimo Sangue"
       }
     },
     {
       "id": "chapter-4",
       "title": {
-        "en-US": "Chapter IV. The History of the Precious Blood"
+        "en-US": "Chapter IV. The History of the Precious Blood",
+        "pt-BR": "Capítulo IV. A História do Preciosíssimo Sangue"
       }
     },
     {
       "id": "chapter-5",
       "title": {
-        "en-US": "Chapter V. The Prodigality of the Precious Blood"
+        "en-US": "Chapter V. The Prodigality of the Precious Blood",
+        "pt-BR": "Capítulo V. A Prodigalidade do Preciosíssimo Sangue"
       }
     },
     {
       "id": "chapter-6",
       "title": {
-        "en-US": "Chapter VI. The Devotion to the Precious Blood"
+        "en-US": "Chapter VI. The Devotion to the Precious Blood",
+        "pt-BR": "Capítulo VI. A Devoção ao Preciosíssimo Sangue"
       }
     }
   ]
