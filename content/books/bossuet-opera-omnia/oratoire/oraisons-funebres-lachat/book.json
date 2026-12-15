@@ -18,13 +18,19 @@
   },
   "composed": "1656–1687",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/oraisons-funebres-lachat",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1863
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,61 +47,71 @@
     {
       "id": "of-024",
       "title": {
-        "fr-FR": "Oraison funèbre de Henriette-Marie de France, reine de Grande-Bretagne"
+        "fr-FR": "Oraison funèbre de Henriette-Marie de France, reine de Grande-Bretagne",
+        "pt-BR": "Oração fúnebre de Henriqueta Maria de França, rainha da Grã-Bretanha"
       }
     },
     {
       "id": "of-025",
       "title": {
-        "fr-FR": "Oraison Funèbre de Henriette d'Angleterre"
+        "fr-FR": "Oraison Funèbre de Henriette d'Angleterre",
+        "pt-BR": "Oração fúnebre de Henriqueta da Inglaterra"
       }
     },
     {
       "id": "of-026",
       "title": {
-        "fr-FR": "Oraison Funèbre de Marie-Thérèse d'Autriche, infante d'Espagne, Reine de France et de Navarre"
+        "fr-FR": "Oraison Funèbre de Marie-Thérèse d'Autriche, infante d'Espagne, Reine de France et de Navarre",
+        "pt-BR": "Oração fúnebre de Maria Teresa da Áustria, infanta da Espanha, rainha de França e de Navarra"
       }
     },
     {
       "id": "of-027",
       "title": {
-        "fr-FR": "Oraison Funèbre de Anne de Gonzague de Clèves, Princesse Palatine"
+        "fr-FR": "Oraison Funèbre de Anne de Gonzague de Clèves, Princesse Palatine",
+        "pt-BR": "Oração fúnebre de Ana de Gonzaga de Clèves, princesa Palatina"
       }
     },
     {
       "id": "of-028",
       "title": {
-        "fr-FR": "Oraison Funèbre de Michel Le Tellier, Chevalier, Chancelier de France"
+        "fr-FR": "Oraison Funèbre de Michel Le Tellier, Chevalier, Chancelier de France",
+        "pt-BR": "Oração fúnebre de Michel Le Tellier, cavaleiro, chanceler de França"
       }
     },
     {
       "id": "of-029",
       "title": {
-        "fr-FR": "Oraison Funèbre de Louis de Bourbon, Prince de Condé, Premier Prince du Sang"
+        "fr-FR": "Oraison Funèbre de Louis de Bourbon, Prince de Condé, Premier Prince du Sang",
+        "pt-BR": "Oração fúnebre de Luís de Bourbon, príncipe de Condé, primeiro príncipe de sangue"
       }
     },
     {
       "id": "of-030",
       "title": {
-        "fr-FR": "Oraison Funèbre du R. P. Bourgoing Supérieur Général de la Congrégation de l'Oratoire"
+        "fr-FR": "Oraison Funèbre du R. P. Bourgoing Supérieur Général de la Congrégation de l'Oratoire",
+        "pt-BR": "Oração fúnebre do R. P. Bourgoing, superior geral da Congregação do Oratório"
       }
     },
     {
       "id": "of-031",
       "title": {
-        "fr-FR": "Oraison Funèbre de Messire Nicolas Cornet, Grand Maître du Collège de Navarre"
+        "fr-FR": "Oraison Funèbre de Messire Nicolas Cornet, Grand Maître du Collège de Navarre",
+        "pt-BR": "Oração fúnebre do senhor Nicolas Cornet, grão-mestre do Colégio de Navarra"
       }
     },
     {
       "id": "of-032",
       "title": {
-        "fr-FR": "Oraison Funèbre de Madame Yolande de Monterby, Abbesse des Religieuses Bernardines"
+        "fr-FR": "Oraison Funèbre de Madame Yolande de Monterby, Abbesse des Religieuses Bernardines",
+        "pt-BR": "Oração fúnebre da senhora Yolande de Monterby, abadessa das religiosas bernardinas"
       }
     },
     {
       "id": "of-033",
       "title": {
-        "fr-FR": "Oraison Funèbre de Messire Henri de Gornay"
+        "fr-FR": "Oraison Funèbre de Messire Henri de Gornay",
+        "pt-BR": "Oração fúnebre do senhor Henri de Gornay"
       }
     }
   ]
