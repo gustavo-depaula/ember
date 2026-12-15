@@ -18,13 +18,19 @@
   },
   "composed": "1257",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/breviloquium",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1911
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,67 +47,78 @@
     {
       "id": "prologus",
       "title": {
-        "la": "Prologus"
+        "la": "Prologus",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "pars1",
       "title": {
-        "la": "Pars I. De Trinitate Dei"
+        "la": "Pars I. De Trinitate Dei",
+        "pt-BR": "Parte I. Da Trindade de Deus"
       },
       "children": [
         {
           "id": "p1c01",
           "title": {
-            "la": "Caput I. De illis septem, de quibus est theologia, in summa"
+            "la": "Caput I. De illis septem, de quibus est theologia, in summa",
+            "pt-BR": "Capítulo I. Das sete coisas de que trata a teologia, em suma"
           }
         },
         {
           "id": "p1c02",
           "title": {
-            "la": "Caput II. Quid tenendum est de trinitate personarum et unitate essentiae"
+            "la": "Caput II. Quid tenendum est de trinitate personarum et unitate essentiae",
+            "pt-BR": "Capítulo II. O que se deve sustentar sobre a trindade das pessoas e a unidade da essência"
           }
         },
         {
           "id": "p1c03",
           "title": {
-            "la": "Caput III. De istius fidei intelligentia sana"
+            "la": "Caput III. De istius fidei intelligentia sana",
+            "pt-BR": "Capítulo III. Da sã inteligência desta fé"
           }
         },
         {
           "id": "p1c04",
           "title": {
-            "la": "Caput IV. De istius fidei expressione catholica"
+            "la": "Caput IV. De istius fidei expressione catholica",
+            "pt-BR": "Capítulo IV. Da expressão católica desta fé"
           }
         },
         {
           "id": "p1c05",
           "title": {
-            "la": "Caput V. De unitate divinae naturae in multiformitate apparitionum"
+            "la": "Caput V. De unitate divinae naturae in multiformitate apparitionum",
+            "pt-BR": "Capítulo V. Da unidade da natureza divina na multiformidade das aparições"
           }
         },
         {
           "id": "p1c06",
           "title": {
-            "la": "Caput VI. De unitate divinae naturae in multiplicitate appropriatorum"
+            "la": "Caput VI. De unitate divinae naturae in multiplicitate appropriatorum",
+            "pt-BR": "Capítulo VI. Da unidade da natureza divina na multiplicidade dos apropriados"
           }
         },
         {
           "id": "p1c07",
           "title": {
-            "la": "Caput VII. De omnipotentia Dei"
+            "la": "Caput VII. De omnipotentia Dei",
+            "pt-BR": "Capítulo VII. Da onipotência de Deus"
           }
         },
         {
           "id": "p1c08",
           "title": {
-            "la": "Caput VIII. De Dei sapientia, praedestinatione et praescientia"
+            "la": "Caput VIII. De Dei sapientia, praedestinatione et praescientia",
+            "pt-BR": "Capítulo VIII. Da sabedoria de Deus, da predestinação e da presciência"
           }
         },
         {
           "id": "p1c09",
           "title": {
-            "la": "Caput IX. De voluntate Dei et providentia"
+            "la": "Caput IX. De voluntate Dei et providentia",
+            "pt-BR": "Capítulo IX. Da vontade de Deus e da providência"
           }
         }
       ]
@@ -109,79 +126,92 @@
     {
       "id": "pars2",
       "title": {
-        "la": "Pars II. De creatura mundi"
+        "la": "Pars II. De creatura mundi",
+        "pt-BR": "Parte II. Da criação do mundo"
       },
       "children": [
         {
           "id": "p2c01",
           "title": {
-            "la": "Caput I. De productione mundi totalis"
+            "la": "Caput I. De productione mundi totalis",
+            "pt-BR": "Capítulo I. Da produção do mundo inteiro"
           }
         },
         {
           "id": "p2c02",
           "title": {
-            "la": "Caput II. De natura corporali quantum ad fieri"
+            "la": "Caput II. De natura corporali quantum ad fieri",
+            "pt-BR": "Capítulo II. Da natureza corporal quanto ao vir a ser"
           }
         },
         {
           "id": "p2c03",
           "title": {
-            "la": "Caput III. De natura corporali quantum ad esse"
+            "la": "Caput III. De natura corporali quantum ad esse",
+            "pt-BR": "Capítulo III. Da natureza corporal quanto ao ser"
           }
         },
         {
           "id": "p2c04",
           "title": {
-            "la": "Caput IV. De natura corporali quantum ad operari et influere"
+            "la": "Caput IV. De natura corporali quantum ad operari et influere",
+            "pt-BR": "Capítulo IV. Da natureza corporal quanto ao operar e influir"
           }
         },
         {
           "id": "p2c05",
           "title": {
-            "la": "Caput V. De modo describendi praedicta in sacra Scriptura"
+            "la": "Caput V. De modo describendi praedicta in sacra Scriptura",
+            "pt-BR": "Capítulo V. Do modo como a Sagrada Escritura descreve o que foi dito"
           }
         },
         {
           "id": "p2c06",
           "title": {
-            "la": "Caput VI. De productione superiorum spirituum"
+            "la": "Caput VI. De productione superiorum spirituum",
+            "pt-BR": "Capítulo VI. Da produção dos espíritos superiores"
           }
         },
         {
           "id": "p2c07",
           "title": {
-            "la": "Caput VII. De apostasia daemonum"
+            "la": "Caput VII. De apostasia daemonum",
+            "pt-BR": "Capítulo VII. Da apostasia dos demônios"
           }
         },
         {
           "id": "p2c08",
           "title": {
-            "la": "Caput VIII. De confirmatione bonorum Angelorum"
+            "la": "Caput VIII. De confirmatione bonorum Angelorum",
+            "pt-BR": "Capítulo VIII. Da confirmação dos Anjos bons"
           }
         },
         {
           "id": "p2c09",
           "title": {
-            "la": "Caput IX. De productione hominis quantum ad spiritum"
+            "la": "Caput IX. De productione hominis quantum ad spiritum",
+            "pt-BR": "Capítulo IX. Da produção do homem quanto ao espírito"
           }
         },
         {
           "id": "p2c10",
           "title": {
-            "la": "Caput X. De productione hominis quantum ad corpus"
+            "la": "Caput X. De productione hominis quantum ad corpus",
+            "pt-BR": "Capítulo X. Da produção do homem quanto ao corpo"
           }
         },
         {
           "id": "p2c11",
           "title": {
-            "la": "Caput XI. De productione hominis quantum ad totum coniunctum"
+            "la": "Caput XI. De productione hominis quantum ad totum coniunctum",
+            "pt-BR": "Capítulo XI. Da produção do homem quanto ao todo unido"
           }
         },
         {
           "id": "p2c12",
           "title": {
-            "la": "Caput XII. De completione et ordinatione totius mundi consummati"
+            "la": "Caput XII. De completione et ordinatione totius mundi consummati",
+            "pt-BR": "Capítulo XII. Do acabamento e da ordenação de todo o mundo consumado"
           }
         }
       ]
@@ -189,73 +219,85 @@
     {
       "id": "pars3",
       "title": {
-        "la": "Pars III. De corruptela peccati"
+        "la": "Pars III. De corruptela peccati",
+        "pt-BR": "Parte III. Da corrupção do pecado"
       },
       "children": [
         {
           "id": "p3c01",
           "title": {
-            "la": "Caput I. De origine mali in communi"
+            "la": "Caput I. De origine mali in communi",
+            "pt-BR": "Capítulo I. Da origem do mal em geral"
           }
         },
         {
           "id": "p3c02",
           "title": {
-            "la": "Caput II. De primorum parentum tentatione"
+            "la": "Caput II. De primorum parentum tentatione",
+            "pt-BR": "Capítulo II. Da tentação dos primeiros pais"
           }
         },
         {
           "id": "p3c03",
           "title": {
-            "la": "Caput III. De primorum parentum transgressione"
+            "la": "Caput III. De primorum parentum transgressione",
+            "pt-BR": "Capítulo III. Da transgressão dos primeiros pais"
           }
         },
         {
           "id": "p3c04",
           "title": {
-            "la": "Caput IV. De primorum parentum punitione"
+            "la": "Caput IV. De primorum parentum punitione",
+            "pt-BR": "Capítulo IV. Da punição dos primeiros pais"
           }
         },
         {
           "id": "p3c05",
           "title": {
-            "la": "Caput V. De originalis peccati corruptione"
+            "la": "Caput V. De originalis peccati corruptione",
+            "pt-BR": "Capítulo V. Da corrupção do pecado original"
           }
         },
         {
           "id": "p3c06",
           "title": {
-            "la": "Caput VI. De originalis peccati transfusione"
+            "la": "Caput VI. De originalis peccati transfusione",
+            "pt-BR": "Capítulo VI. Da transmissão do pecado original"
           }
         },
         {
           "id": "p3c07",
           "title": {
-            "la": "Caput VII. De originalis peccati curatione"
+            "la": "Caput VII. De originalis peccati curatione",
+            "pt-BR": "Capítulo VII. Da cura do pecado original"
           }
         },
         {
           "id": "p3c08",
           "title": {
-            "la": "Caput VIII. De origine peccatorum actualium"
+            "la": "Caput VIII. De origine peccatorum actualium",
+            "pt-BR": "Capítulo VIII. Da origem dos pecados atuais"
           }
         },
         {
           "id": "p3c09",
           "title": {
-            "la": "Caput IX. De origine et distinctione capitalium peccatorum"
+            "la": "Caput IX. De origine et distinctione capitalium peccatorum",
+            "pt-BR": "Capítulo IX. Da origem e da distinção dos pecados capitais"
           }
         },
         {
           "id": "p3c10",
           "title": {
-            "la": "Caput X. De origine et qualitate peccatorum poenalium"
+            "la": "Caput X. De origine et qualitate peccatorum poenalium",
+            "pt-BR": "Capítulo X. Da origem e da qualidade dos pecados penais"
           }
         },
         {
           "id": "p3c11",
           "title": {
-            "la": "Caput XI. De origine peccatorum finalium, quae sunt peccata in Spiritum sanctum"
+            "la": "Caput XI. De origine peccatorum finalium, quae sunt peccata in Spiritum sanctum",
+            "pt-BR": "Capítulo XI. Da origem dos pecados finais, que são os pecados contra o Espírito Santo"
           }
         }
       ]
@@ -263,55 +305,64 @@
     {
       "id": "pars4",
       "title": {
-        "la": "Pars IV. De incarnatione Verbi"
+        "la": "Pars IV. De incarnatione Verbi",
+        "pt-BR": "Parte IV. Da encarnação do Verbo"
       },
       "children": [
         {
           "id": "p4c01",
           "title": {
-            "la": "Capita I-II. De ratione, qua Verbum Dei debuit incarnari vel decuit; De incarnatione quantum ad unionem naturarum"
+            "la": "Capita I-II. De ratione, qua Verbum Dei debuit incarnari vel decuit; De incarnatione quantum ad unionem naturarum",
+            "pt-BR": "Capítulos I-II. Da razão pela qual o Verbo de Deus devia ou convinha encarnar-se; Da encarnação quanto à união das naturezas"
           }
         },
         {
           "id": "p4c03",
           "title": {
-            "la": "Caput III. De incarnatione quantum ad modum"
+            "la": "Caput III. De incarnatione quantum ad modum",
+            "pt-BR": "Capítulo III. Da encarnação quanto ao modo"
           }
         },
         {
           "id": "p4c04",
           "title": {
-            "la": "Capita IV-V. De incarnatione quantum ad plenitudinem temporum; De plenitudine gratiae Christi quantum ad charismata in affectu"
+            "la": "Capita IV-V. De incarnatione quantum ad plenitudinem temporum; De plenitudine gratiae Christi quantum ad charismata in affectu",
+            "pt-BR": "Capítulos IV-V. Da encarnação quanto à plenitude dos tempos; Da plenitude da graça de Cristo quanto aos carismas no afeto"
           }
         },
         {
           "id": "p4c06",
           "title": {
-            "la": "Caput VI. De plenitudine sapientiae in intellectu"
+            "la": "Caput VI. De plenitudine sapientiae in intellectu",
+            "pt-BR": "Capítulo VI. Da plenitude da sabedoria no intelecto"
           }
         },
         {
           "id": "p4c07",
           "title": {
-            "la": "Caput VII. De perfectione meriti in effectu"
+            "la": "Caput VII. De perfectione meriti in effectu",
+            "pt-BR": "Capítulo VII. Da perfeição do mérito no efeito"
           }
         },
         {
           "id": "p4c08",
           "title": {
-            "la": "Caput VIII. De passione Christi quantum ad statum patientis"
+            "la": "Caput VIII. De passione Christi quantum ad statum patientis",
+            "pt-BR": "Capítulo VIII. Da paixão de Cristo quanto ao estado de quem padece"
           }
         },
         {
           "id": "p4c09",
           "title": {
-            "la": "Caput IX. De passione Christi quantum ad modum patiendi"
+            "la": "Caput IX. De passione Christi quantum ad modum patiendi",
+            "pt-BR": "Capítulo IX. Da paixão de Cristo quanto ao modo de padecer"
           }
         },
         {
           "id": "p4c10",
           "title": {
-            "la": "Caput X. De passione Christi quantum ad exitum passionis"
+            "la": "Caput X. De passione Christi quantum ad exitum passionis",
+            "pt-BR": "Capítulo X. Da paixão de Cristo quanto ao desfecho da paixão"
           }
         }
       ]
@@ -319,31 +370,36 @@
     {
       "id": "pars5",
       "title": {
-        "la": "Pars V. De gratia Spiritus sancti"
+        "la": "Pars V. De gratia Spiritus sancti",
+        "pt-BR": "Parte V. Da graça do Espírito Santo"
       },
       "children": [
         {
           "id": "p5c01",
           "title": {
-            "la": "Capita I-II. De gratia, in quantum est donum divinitus datum; De gratia, in quantum educit liberum arbitrium extra peccatum"
+            "la": "Capita I-II. De gratia, in quantum est donum divinitus datum; De gratia, in quantum educit liberum arbitrium extra peccatum",
+            "pt-BR": "Capítulos I-II. Da graça enquanto é dom divinamente dado; Da graça enquanto tira o livre-arbítrio do pecado"
           }
         },
         {
           "id": "p5c03",
           "title": {
-            "la": "Capita III-VI. De gratia, in quantum iuvat ad bonum; De ramificatione gratiae in habitus virtutum; De ramificatione gratiae in habitus donorum; De ramificatione gratiae in habitus beatitudinum et per consequens fructuum et sensuum"
+            "la": "Capita III-VI. De gratia, in quantum iuvat ad bonum; De ramificatione gratiae in habitus virtutum; De ramificatione gratiae in habitus donorum; De ramificatione gratiae in habitus beatitudinum et per consequens fructuum et sensuum",
+            "pt-BR": "Capítulos III-VI. Da graça enquanto ajuda para o bem; Da ramificação da graça nos hábitos das virtudes; Da ramificação da graça nos hábitos dos dons; Da ramificação da graça nos hábitos das bem-aventuranças e, por consequência, dos frutos e dos sentidos"
           }
         },
         {
           "id": "p5c07",
           "title": {
-            "la": "Capita VII-VIII. De exercitio gratiae respectu credendorum; De exercitio gratiae respectu diligendorum"
+            "la": "Capita VII-VIII. De exercitio gratiae respectu credendorum; De exercitio gratiae respectu diligendorum",
+            "pt-BR": "Capítulos VII-VIII. Do exercício da graça quanto ao que se deve crer; Do exercício da graça quanto ao que se deve amar"
           }
         },
         {
           "id": "p5c09",
           "title": {
-            "la": "Capita IX-X. De exercitio gratiae respectu agendorum, praeceptorum et consiliorum; De exercitio gratiae respectu petendorum et orandorum"
+            "la": "Capita IX-X. De exercitio gratiae respectu agendorum, praeceptorum et consiliorum; De exercitio gratiae respectu petendorum et orandorum",
+            "pt-BR": "Capítulos IX-X. Do exercício da graça quanto ao que se deve fazer, preceitos e conselhos; Do exercício da graça quanto ao que se deve pedir e orar"
           }
         }
       ]
@@ -351,85 +407,99 @@
     {
       "id": "pars6",
       "title": {
-        "la": "Pars VI. De medicina sacramentali"
+        "la": "Pars VI. De medicina sacramentali",
+        "pt-BR": "Parte VI. Do remédio sacramental"
       },
       "children": [
         {
           "id": "p6c01",
           "title": {
-            "la": "Caput I. De Sacramentorum origine"
+            "la": "Caput I. De Sacramentorum origine",
+            "pt-BR": "Capítulo I. Da origem dos Sacramentos"
           }
         },
         {
           "id": "p6c02",
           "title": {
-            "la": "Caput II. De Sacramentorum variatione"
+            "la": "Caput II. De Sacramentorum variatione",
+            "pt-BR": "Capítulo II. Da variação dos Sacramentos"
           }
         },
         {
           "id": "p6c03",
           "title": {
-            "la": "Caput III. De Sacramentorum numero et distinctione"
+            "la": "Caput III. De Sacramentorum numero et distinctione",
+            "pt-BR": "Capítulo III. Do número e da distinção dos Sacramentos"
           }
         },
         {
           "id": "p6c04",
           "title": {
-            "la": "Caput IV. De Sacramentorum institutione"
+            "la": "Caput IV. De Sacramentorum institutione",
+            "pt-BR": "Capítulo IV. Da instituição dos Sacramentos"
           }
         },
         {
           "id": "p6c05",
           "title": {
-            "la": "Caput V. De Sacramentorum dispensatione"
+            "la": "Caput V. De Sacramentorum dispensatione",
+            "pt-BR": "Capítulo V. Da dispensação dos Sacramentos"
           }
         },
         {
           "id": "p6c06",
           "title": {
-            "la": "Caput VI. De Sacramentorum iteratione"
+            "la": "Caput VI. De Sacramentorum iteratione",
+            "pt-BR": "Capítulo VI. Da reiteração dos Sacramentos"
           }
         },
         {
           "id": "p6c07",
           "title": {
-            "la": "Caput VII. De constitutione et integritate baptismi"
+            "la": "Caput VII. De constitutione et integritate baptismi",
+            "pt-BR": "Capítulo VII. Da constituição e da integridade do batismo"
           }
         },
         {
           "id": "p6c08",
           "title": {
-            "la": "Caput VIII. De integritate confirmationis"
+            "la": "Caput VIII. De integritate confirmationis",
+            "pt-BR": "Capítulo VIII. Da integridade da confirmação"
           }
         },
         {
           "id": "p6c09",
           "title": {
-            "la": "Caput IX. De integritate eucharistiae"
+            "la": "Caput IX. De integritate eucharistiae",
+            "pt-BR": "Capítulo IX. Da integridade da eucaristia"
           }
         },
         {
           "id": "p6c10",
           "title": {
-            "la": "Caput X. De integritate poenitentiae"
+            "la": "Caput X. De integritate poenitentiae",
+            "pt-BR": "Capítulo X. Da integridade da penitência"
           }
         },
         {
           "id": "p6c11",
           "title": {
-            "la": "Caput XI. De integritate unctionis extremae"
+            "la": "Caput XI. De integritate unctionis extremae",
+            "pt-BR": "Capítulo XI. Da integridade da extrema-unção"
           }
         },
         {
           "id": "p6c12",
           "title": {
-            "la": "Caput XII. De integritate ordinis"
+            "la": "Caput XII. De integritate ordinis",
+            "pt-BR": "Capítulo XII. Da integridade da ordem"
           }
         },
         {
           "id": "p6c13",
           "title": {
-            "la": "Caput XIII. De integritate matrimonii"
+            "la": "Caput XIII. De integritate matrimonii",
+            "pt-BR": "Capítulo XIII. Da integridade do matrimônio"
           }
         }
       ]
@@ -437,49 +507,57 @@
     {
       "id": "pars7",
       "title": {
-        "la": "Pars VII. De statu finalis iudicii"
+        "la": "Pars VII. De statu finalis iudicii",
+        "pt-BR": "Parte VII. Do estado do juízo final"
       },
       "children": [
         {
           "id": "p7c01",
           "title": {
-            "la": "Caput I. De iudicio in communi"
+            "la": "Caput I. De iudicio in communi",
+            "pt-BR": "Capítulo I. Do juízo em geral"
           }
         },
         {
           "id": "p7c02",
           "title": {
-            "la": "Caput II. De antecedentibus ad iudicium, cuiusmodi est poena purgatorii"
+            "la": "Caput II. De antecedentibus ad iudicium, cuiusmodi est poena purgatorii",
+            "pt-BR": "Capítulo II. Do que antecede o juízo, como é a pena do purgatório"
           }
         },
         {
           "id": "p7c03",
           "title": {
-            "la": "Caput III. De antecedentibus ad iudicium, cuiusmodi sunt suffragia ecclesiastica"
+            "la": "Caput III. De antecedentibus ad iudicium, cuiusmodi sunt suffragia ecclesiastica",
+            "pt-BR": "Capítulo III. Do que antecede o juízo, como são os sufrágios eclesiásticos"
           }
         },
         {
           "id": "p7c04",
           "title": {
-            "la": "Caput IV. De concomitantibus iudicium, sicut est conflagratio ignium"
+            "la": "Caput IV. De concomitantibus iudicium, sicut est conflagratio ignium",
+            "pt-BR": "Capítulo IV. Do que acompanha o juízo, como é a conflagração dos fogos"
           }
         },
         {
           "id": "p7c05",
           "title": {
-            "la": "Caput V. De concomitantibus iudicium, sicut est resurrectio corporum"
+            "la": "Caput V. De concomitantibus iudicium, sicut est resurrectio corporum",
+            "pt-BR": "Capítulo V. Do que acompanha o juízo, como é a ressurreição dos corpos"
           }
         },
         {
           "id": "p7c06",
           "title": {
-            "la": "Caput VI. De consequentibus ad iudicium, sicut est poena infernalis"
+            "la": "Caput VI. De consequentibus ad iudicium, sicut est poena infernalis",
+            "pt-BR": "Capítulo VI. Do que se segue ao juízo, como é a pena do inferno"
           }
         },
         {
           "id": "p7c07",
           "title": {
-            "la": "Caput VII. De gloria paradisi"
+            "la": "Caput VII. De gloria paradisi",
+            "pt-BR": "Capítulo VII. Da glória do paraíso"
           }
         }
       ]
