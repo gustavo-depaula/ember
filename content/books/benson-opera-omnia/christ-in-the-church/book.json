@@ -15,20 +15,26 @@
   },
   "composed": 1911,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "benson/christ-in-the-church",
   "editions": {
     "en-US": {
       "editor": "Robert Hugh Benson (London: Longmans, Green, 1911)",
       "year": 1911
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "en-US",
       "url": "https://archive.org/details/christinchurchv00bens",
-      "edition": "Christ in the Church: A Volume of Religious Essays (London: Longmans, Green, 1911), Internet Archive full-text OCR (christinchurchv00bens).",
+      "edition": "Christ in the Church: A Volume of Religious Essays (London: Longmans, Green, 1911), Internet Archive full-text OCR (christinchurchv00bens). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": " Running heads and page numbers are dropped; the OCR was cleaned of line-break hyphens and the commonest recognition slips, and isolated slips remain. Raw text in sources/en-US-originals/.",
       "tier": "A",
       "tierEvidence": "Mgr. Robert Hugh Benson died in 1914 and the edition is of 1911, so the text is public domain."
@@ -38,37 +44,43 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "part-1",
       "title": {
-        "en-US": "Part I: The Thesis: Christ in the Church"
+        "en-US": "Part I: The Thesis: Christ in the Church",
+        "pt-BR": "Parte I: A Tese: Cristo na Igreja"
       },
       "children": [
         {
           "id": "chapter-02",
           "title": {
-            "en-US": "I. Introductory"
+            "en-US": "I. Introductory",
+            "pt-BR": "I. Introdução"
           }
         },
         {
           "id": "chapter-03",
           "title": {
-            "en-US": "Chapter II"
+            "en-US": "Chapter II",
+            "pt-BR": "Capítulo II"
           }
         },
         {
           "id": "chapter-04",
           "title": {
-            "en-US": "Chapter III"
+            "en-US": "Chapter III",
+            "pt-BR": "Capítulo III"
           }
         },
         {
           "id": "chapter-05",
           "title": {
-            "en-US": "Chapter IV"
+            "en-US": "Chapter IV",
+            "pt-BR": "Capítulo IV"
           }
         }
       ]
@@ -76,37 +88,43 @@
     {
       "id": "part-2",
       "title": {
-        "en-US": "Part II: Life and Ministry"
+        "en-US": "Part II: Life and Ministry",
+        "pt-BR": "Parte II: Vida e Ministério"
       },
       "children": [
         {
           "id": "chapter-06",
           "title": {
-            "en-US": "I. Shepherds and Kings"
+            "en-US": "I. Shepherds and Kings",
+            "pt-BR": "I. Pastores e Reis"
           }
         },
         {
           "id": "chapter-07",
           "title": {
-            "en-US": "II. The Hidden Life"
+            "en-US": "II. The Hidden Life",
+            "pt-BR": "II. A Vida Oculta"
           }
         },
         {
           "id": "chapter-08",
           "title": {
-            "en-US": "III. The Temptation"
+            "en-US": "III. The Temptation",
+            "pt-BR": "III. A Tentação"
           }
         },
         {
           "id": "chapter-09",
           "title": {
-            "en-US": "IV. A Characteristic of the Public Ministry"
+            "en-US": "IV. A Characteristic of the Public Ministry",
+            "pt-BR": "IV. Uma Característica do Ministério Público"
           }
         },
         {
           "id": "chapter-10",
           "title": {
-            "en-US": "V. Miracles, and Summary"
+            "en-US": "V. Miracles, and Summary",
+            "pt-BR": "V. Milagres e Síntese"
           }
         }
       ]
@@ -114,49 +132,57 @@
     {
       "id": "part-3",
       "title": {
-        "en-US": "Part III: Passion and Rejection"
+        "en-US": "Part III: Passion and Rejection",
+        "pt-BR": "Parte III: Paixão e Rejeição"
       },
       "children": [
         {
           "id": "chapter-11",
           "title": {
-            "en-US": "I. Gethsemane"
+            "en-US": "I. Gethsemane",
+            "pt-BR": "I. Getsêmani"
           }
         },
         {
           "id": "chapter-12",
           "title": {
-            "en-US": "II. Christ’s Failure"
+            "en-US": "II. Christ’s Failure",
+            "pt-BR": "II. O Fracasso de Cristo"
           }
         },
         {
           "id": "chapter-13",
           "title": {
-            "en-US": "III. Judas"
+            "en-US": "III. Judas",
+            "pt-BR": "III. Judas"
           }
         },
         {
           "id": "chapter-14",
           "title": {
-            "en-US": "IV. Caiphas"
+            "en-US": "IV. Caiphas",
+            "pt-BR": "IV. Caifás"
           }
         },
         {
           "id": "chapter-15",
           "title": {
-            "en-US": "V. Pilate"
+            "en-US": "V. Pilate",
+            "pt-BR": "V. Pilatos"
           }
         },
         {
           "id": "chapter-16",
           "title": {
-            "en-US": "VI. Herod"
+            "en-US": "VI. Herod",
+            "pt-BR": "VI. Herodes"
           }
         },
         {
           "id": "chapter-17",
           "title": {
-            "en-US": "VII. The Way of the Cross, and Summary"
+            "en-US": "VII. The Way of the Cross, and Summary",
+            "pt-BR": "VII. A Via-Sacra e Síntese"
           }
         }
       ]
@@ -164,25 +190,29 @@
     {
       "id": "part-4",
       "title": {
-        "en-US": "Part IV: Failure and Triumph"
+        "en-US": "Part IV: Failure and Triumph",
+        "pt-BR": "Parte IV: Fracasso e Triunfo"
       },
       "children": [
         {
           "id": "chapter-18",
           "title": {
-            "en-US": "I. The Cross"
+            "en-US": "I. The Cross",
+            "pt-BR": "I. A Cruz"
           }
         },
         {
           "id": "chapter-19",
           "title": {
-            "en-US": "II. The Sepulture"
+            "en-US": "II. The Sepulture",
+            "pt-BR": "II. A Sepultura"
           }
         },
         {
           "id": "chapter-20",
           "title": {
-            "en-US": "III. The Resurrection"
+            "en-US": "III. The Resurrection",
+            "pt-BR": "III. A Ressurreição"
           }
         }
       ]
