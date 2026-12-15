@@ -4,7 +4,7 @@
   "name": {
     "la": "Liber exceptionum, pars secunda (Posteriores excerptiones)",
     "en-US": "Book of Excerpts, Part Two (Posteriores excerptiones)",
-    "pt-BR": "Livro das exceções, segunda parte"
+    "pt-BR": "Livro dos excertos, segunda parte"
   },
   "author": {
     "la": "Richardus de Sancto Victore",
@@ -18,13 +18,19 @@
   },
   "composed": "c. 1160-1170",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "richard/liber-exceptionum-pars-ii",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 175)",
       "year": 1854
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,127 +47,148 @@
     {
       "id": "c001",
       "title": {
-        "la": "Prologus."
+        "la": "Prologus.",
+        "pt-BR": "Prólogo."
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "Prologus alter."
+        "la": "Prologus alter.",
+        "pt-BR": "Outro prólogo."
       }
     },
     {
       "id": "g01",
       "title": {
-        "la": "Liber primus. In librum geneseos.—ab initio mundi usque ad abraham"
+        "la": "Liber primus. In librum geneseos.—ab initio mundi usque ad abraham",
+        "pt-BR": "Livro primeiro. Sobre o livro do Gênesis.— Do início do mundo até Abraão"
       },
       "children": [
         {
           "id": "c003",
           "title": {
-            "la": "Caput i.— De significatione coeli et terrae."
+            "la": "Caput i.— De significatione coeli et terrae.",
+            "pt-BR": "Capítulo I.— Sobre o significado do céu e da terra."
           }
         },
         {
           "id": "c004",
           "title": {
-            "la": "Caput ii.— De coelo, terra, et operibus sex dierum."
+            "la": "Caput ii.— De coelo, terra, et operibus sex dierum.",
+            "pt-BR": "Capítulo II.— Sobre o céu, a terra e as obras dos seis dias."
           }
         },
         {
           "id": "c005",
           "title": {
-            "la": "Caput iii.— De aquis superioribus et inferioribus."
+            "la": "Caput iii.— De aquis superioribus et inferioribus.",
+            "pt-BR": "Capítulo III.— Sobre as águas superiores e inferiores."
           }
         },
         {
           "id": "c006",
           "title": {
-            "la": "Caput iv.— De sole, luna et stellis."
+            "la": "Caput iv.— De sole, luna et stellis.",
+            "pt-BR": "Capítulo IV.— Sobre o sol, a lua e as estrelas."
           }
         },
         {
           "id": "c007",
           "title": {
-            "la": "Caput v.— De piscibus et avibus."
+            "la": "Caput v.— De piscibus et avibus.",
+            "pt-BR": "Capítulo V.— Sobre os peixes e as aves."
           }
         },
         {
           "id": "c008",
           "title": {
-            "la": "Caput vi.— De paradiso voluptatis."
+            "la": "Caput vi.— De paradiso voluptatis.",
+            "pt-BR": "Capítulo VI.— Sobre o paraíso de delícias."
           }
         },
         {
           "id": "c009",
           "title": {
-            "la": "Caput vii.— De formatione primi hominis."
+            "la": "Caput vii.— De formatione primi hominis.",
+            "pt-BR": "Capítulo VII.— Sobre a formação do primeiro homem."
           }
         },
         {
           "id": "c010",
           "title": {
-            "la": "Caput viii.— De Adam, Eva et serpente."
+            "la": "Caput viii.— De Adam, Eva et serpente.",
+            "pt-BR": "Capítulo VIII.— Sobre Adão, Eva e a serpente."
           }
         },
         {
           "id": "c011",
           "title": {
-            "la": "Caput IX. De sex diebus operationis divinae, et de septimo quietis."
+            "la": "Caput IX. De sex diebus operationis divinae, et de septimo quietis.",
+            "pt-BR": "Capítulo IX. Sobre os seis dias da ação divina e o sétimo, do repouso."
           }
         },
         {
           "id": "c012",
           "title": {
-            "la": "Caput x.— De Adam, Eva et filiis eorum."
+            "la": "Caput x.— De Adam, Eva et filiis eorum.",
+            "pt-BR": "Capítulo X.— Sobre Adão, Eva e seus filhos."
           }
         },
         {
           "id": "c013",
           "title": {
-            "la": "Caput xi.— De Seth, Cain et filiis eorum."
+            "la": "Caput xi.— De Seth, Cain et filiis eorum.",
+            "pt-BR": "Capítulo XI.— Sobre Set, Caim e seus filhos."
           }
         },
         {
           "id": "c014",
           "title": {
-            "la": "Caput xii.— De Enos, Henoch, et Noe."
+            "la": "Caput xii.— De Enos, Henoch, et Noe.",
+            "pt-BR": "Capítulo XII.— Sobre Enós, Henoc e Noé."
           }
         },
         {
           "id": "c015",
           "title": {
-            "la": "Caput xiii.— De arca et diluvio."
+            "la": "Caput xiii.— De arca et diluvio.",
+            "pt-BR": "Capítulo XIII.— Sobre a arca e o dilúvio."
           }
         },
         {
           "id": "c016",
           "title": {
-            "la": "Caput xiv.— Moralis sententia de arca."
+            "la": "Caput xiv.— Moralis sententia de arca.",
+            "pt-BR": "Capítulo XIV.— Sentido moral da arca."
           }
         },
         {
           "id": "c017",
           "title": {
-            "la": "Caput xv.— De corvo, et columba."
+            "la": "Caput xv.— De corvo, et columba.",
+            "pt-BR": "Capítulo XV.— Sobre o corvo e a pomba."
           }
         },
         {
           "id": "c018",
           "title": {
-            "la": "Caput xvi.— De Iridis coloribus."
+            "la": "Caput xvi.— De Iridis coloribus.",
+            "pt-BR": "Capítulo XVI.— Sobre as cores do arco-íris."
           }
         },
         {
           "id": "c019",
           "title": {
-            "la": "Caput xvii.— De vinea Noe, et ejus inebriatione."
+            "la": "Caput xvii.— De vinea Noe, et ejus inebriatione.",
+            "pt-BR": "Capítulo XVII.— Sobre a vinha de Noé e sua embriaguez."
           }
         },
         {
           "id": "c020",
           "title": {
-            "la": "Caput xviii.— Moralis sententia de eodem."
+            "la": "Caput xviii.— Moralis sententia de eodem.",
+            "pt-BR": "Capítulo XVIII.— Sentido moral do mesmo assunto."
           }
         }
       ]
@@ -169,121 +196,141 @@
     {
       "id": "g02",
       "title": {
-        "la": "Liber secundus. De reliquis mysteriis geneseos ab abraham usque ad moysen"
+        "la": "Liber secundus. De reliquis mysteriis geneseos ab abraham usque ad moysen",
+        "pt-BR": "Livro segundo. Sobre os demais mistérios do Gênesis, de Abraão até Moisés"
       },
       "children": [
         {
           "id": "c021",
           "title": {
-            "la": "Caput i.— De exitu Abraham de terra sua."
+            "la": "Caput i.— De exitu Abraham de terra sua.",
+            "pt-BR": "Capítulo I.— Sobre a saída de Abraão de sua terra."
           }
         },
         {
           "id": "c022",
           "title": {
-            "la": "Caput ii.— Moralis explicatio de eodem."
+            "la": "Caput ii.— Moralis explicatio de eodem.",
+            "pt-BR": "Capítulo II.— Explicação moral do mesmo assunto."
           }
         },
         {
           "id": "c023",
           "title": {
-            "la": "Caput iii.— De sacrificio Abrahae."
+            "la": "Caput iii.— De sacrificio Abrahae.",
+            "pt-BR": "Capítulo III.— Sobre o sacrifício de Abraão."
           }
         },
         {
           "id": "c024",
           "title": {
-            "la": "Caput iv.— Moralis expositio de eodem."
+            "la": "Caput iv.— Moralis expositio de eodem.",
+            "pt-BR": "Capítulo IV.— Exposição moral do mesmo assunto."
           }
         },
         {
           "id": "c025",
           "title": {
-            "la": "Caput v.— De triplici circumcisione."
+            "la": "Caput v.— De triplici circumcisione.",
+            "pt-BR": "Capítulo V.— Sobre a tríplice circuncisão."
           }
         },
         {
           "id": "c026",
           "title": {
-            "la": "Caput vi.— De exitu Lot e Sodomis."
+            "la": "Caput vi.— De exitu Lot e Sodomis.",
+            "pt-BR": "Capítulo VI.— Sobre a saída de Ló de Sodoma."
           }
         },
         {
           "id": "c027",
           "title": {
-            "la": "Caput vii.— De hoc, quod tentavit Deus Abraham."
+            "la": "Caput vii.— De hoc, quod tentavit Deus Abraham.",
+            "pt-BR": "Capítulo VII.— Sobre o fato de Deus ter posto Abraão à prova."
           }
         },
         {
           "id": "c028",
           "title": {
-            "la": "Caput viii.— De Sara, et morte, ac sepultura ejus."
+            "la": "Caput viii.— De Sara, et morte, ac sepultura ejus.",
+            "pt-BR": "Capítulo VIII.— Sobre Sara, sua morte e sua sepultura."
           }
         },
         {
           "id": "c029",
           "title": {
-            "la": "Caput ix.— Quomodo adducta est Rebecca ad Isaac."
+            "la": "Caput ix.— Quomodo adducta est Rebecca ad Isaac.",
+            "pt-BR": "Capítulo IX.— Como Rebeca foi conduzida a Isaac."
           }
         },
         {
           "id": "c030",
           "title": {
-            "la": "Caput x.— De Abraham, Isaac, et pueris eorum, ac puteis."
+            "la": "Caput x.— De Abraham, Isaac, et pueris eorum, ac puteis.",
+            "pt-BR": "Capítulo X.— Sobre Abraão, Isaac, seus servos e os poços."
           }
         },
         {
           "id": "c031",
           "title": {
-            "la": "Caput XI. De benedictione Jacob."
+            "la": "Caput XI. De benedictione Jacob.",
+            "pt-BR": "Capítulo XI. Sobre a bênção de Jacó."
           }
         },
         {
           "id": "c032",
           "title": {
-            "la": "Caput XII. Quomodo perrexit Jacob ad Laban."
+            "la": "Caput XII. Quomodo perrexit Jacob ad Laban.",
+            "pt-BR": "Capítulo XII. Como Jacó se dirigiu a Labão."
           }
         },
         {
           "id": "c033",
           "title": {
-            "la": "Caput XIII. De virgis, quas decorticavit Jacob."
+            "la": "Caput XIII. De virgis, quas decorticavit Jacob.",
+            "pt-BR": "Capítulo XIII. Sobre as varas que Jacó descascou."
           }
         },
         {
           "id": "c034",
           "title": {
-            "la": "Caput XIV. De Dina filia Jacob."
+            "la": "Caput XIV. De Dina filia Jacob.",
+            "pt-BR": "Capítulo XIV. Sobre Dina, filha de Jacó."
           }
         },
         {
           "id": "c035",
           "title": {
-            "la": "Caput XV. Historia de Joseph."
+            "la": "Caput XV. Historia de Joseph.",
+            "pt-BR": "Capítulo XV. História de José."
           }
         },
         {
           "id": "c036",
           "title": {
-            "la": "Caput XVI. De Jacob, et filiis ejus."
+            "la": "Caput XVI. De Jacob, et filiis ejus.",
+            "pt-BR": "Capítulo XVI. Sobre Jacó e seus filhos."
           }
         },
         {
           "id": "c037",
           "title": {
-            "la": "Caput XVII. De Juda, ac filiis ejus, et Thamar."
+            "la": "Caput XVII. De Juda, ac filiis ejus, et Thamar.",
+            "pt-BR": "Capítulo XVII. Sobre Judá, seus filhos e Tamar."
           }
         },
         {
           "id": "c038",
           "title": {
-            "la": "Caput XVIII. De duobus servis Pharaonis."
+            "la": "Caput XVIII. De duobus servis Pharaonis.",
+            "pt-BR": "Capítulo XVIII. Sobre os dois servos do faraó."
           }
         },
         {
           "id": "c039",
           "title": {
-            "la": "Caput XIX. De aromatibus quibus conditus est Jacob."
+            "la": "Caput XIX. De aromatibus quibus conditus est Jacob.",
+            "pt-BR": "Capítulo XIX. Sobre os aromas com que Jacó foi embalsamado."
           }
         }
       ]
@@ -291,139 +338,162 @@
     {
       "id": "g03",
       "title": {
-        "la": "Liber tertius. In reliquos pentateuchi libros et primo in exodum"
+        "la": "Liber tertius. In reliquos pentateuchi libros et primo in exodum",
+        "pt-BR": "Livro terceiro. Sobre os demais livros do Pentateuco e primeiro sobre o Êxodo"
       },
       "children": [
         {
           "id": "c040",
           "title": {
-            "la": "Caput I. De nativitate Moysi, et exitu Israel de Aegypto."
+            "la": "Caput I. De nativitate Moysi, et exitu Israel de Aegypto.",
+            "pt-BR": "Capítulo I. Sobre o nascimento de Moisés e a saída de Israel do Egito."
           }
         },
         {
           "id": "c041",
           "title": {
-            "la": "Caput II. De iis quae spiritualiter Dominum vel Christum significant."
+            "la": "Caput II. De iis quae spiritualiter Dominum vel Christum significant.",
+            "pt-BR": "Capítulo II. Sobre as coisas que significam espiritualmente o Senhor ou Cristo."
           }
         },
         {
           "id": "c042",
           "title": {
-            "la": "Caput iii.— De Aegypto, deserto et terra promissionis."
+            "la": "Caput iii.— De Aegypto, deserto et terra promissionis.",
+            "pt-BR": "Capítulo III.— Sobre o Egito, o deserto e a terra da promessa."
           }
         },
         {
           "id": "c043",
           "title": {
-            "la": "Caput IV. De mandato dilectionis."
+            "la": "Caput IV. De mandato dilectionis.",
+            "pt-BR": "Capítulo IV. Sobre o mandamento da dileção."
           }
         },
         {
           "id": "c044",
           "title": {
-            "la": "Caput V. De praeceptis legis naturalis et scriptae."
+            "la": "Caput V. De praeceptis legis naturalis et scriptae.",
+            "pt-BR": "Capítulo V. Sobre os preceitos da lei natural e da lei escrita."
           }
         },
         {
           "id": "c045",
           "title": {
-            "la": "Caput VI. De duabus tabulis."
+            "la": "Caput VI. De duabus tabulis.",
+            "pt-BR": "Capítulo VI. Sobre as duas tábuas."
           }
         },
         {
           "id": "c046",
           "title": {
-            "la": "Caput VII. De quatuor Sabbatis."
+            "la": "Caput VII. De quatuor Sabbatis.",
+            "pt-BR": "Capítulo VII. Sobre os quatro sábados."
           }
         },
         {
           "id": "c047",
           "title": {
-            "la": "Caput VIII. De furto, mendacio et perjurio."
+            "la": "Caput VIII. De furto, mendacio et perjurio.",
+            "pt-BR": "Capítulo VIII. Sobre o furto, a mentira e o perjúrio."
           }
         },
         {
           "id": "c048",
           "title": {
-            "la": "Caput IX. De constructione tabernaculi, et de offerendis in eo."
+            "la": "Caput IX. De constructione tabernaculi, et de offerendis in eo.",
+            "pt-BR": "Capítulo IX. Sobre a construção do tabernáculo e o que nele deve ser oferecido."
           }
         },
         {
           "id": "c049",
           "title": {
-            "la": "Caput X. De sacrificiis."
+            "la": "Caput X. De sacrificiis.",
+            "pt-BR": "Capítulo X. Sobre os sacrifícios."
           }
         },
         {
           "id": "c050",
           "title": {
-            "la": "Caput XI. De mensa propositionis."
+            "la": "Caput XI. De mensa propositionis.",
+            "pt-BR": "Capítulo XI. Sobre a mesa da proposição."
           }
         },
         {
           "id": "c051",
           "title": {
-            "la": "Caput XII. De via trium dierum"
+            "la": "Caput XII. De via trium dierum",
+            "pt-BR": "Capítulo XII. Sobre o caminho de três dias"
           }
         },
         {
           "id": "c052",
           "title": {
-            "la": "Caput XIII. De duobus Testamentis."
+            "la": "Caput XIII. De duobus Testamentis.",
+            "pt-BR": "Capítulo XIII. Sobre os dois Testamentos."
           }
         },
         {
           "id": "c053",
           "title": {
-            "la": "Caput XIV. De duabus tabulis, duobus cherubim, et duabus tubis."
+            "la": "Caput XIV. De duabus tabulis, duobus cherubim, et duabus tubis.",
+            "pt-BR": "Capítulo XIV. Sobre as duas tábuas, os dois querubins e as duas trombetas."
           }
         },
         {
           "id": "c054",
           "title": {
-            "la": "Caput XV. De unctione et vestibus sacerdotis."
+            "la": "Caput XV. De unctione et vestibus sacerdotis.",
+            "pt-BR": "Capítulo XV. Sobre a unção e as vestes do sacerdote."
           }
         },
         {
           "id": "c055",
           "title": {
-            "la": "Caput XVI. De praeputiis arborum."
+            "la": "Caput XVI. De praeputiis arborum.",
+            "pt-BR": "Capítulo XVI. Sobre os prepúcios das árvores."
           }
         },
         {
           "id": "c056",
           "title": {
-            "la": "Caput XVII. De sacerdotibus reprobandis ex libro Pastoralis Curae beati Gregorii."
+            "la": "Caput XVII. De sacerdotibus reprobandis ex libro Pastoralis Curae beati Gregorii.",
+            "pt-BR": "Capítulo XVII. Sobre os sacerdotes que devem ser reprovados, a partir do livro do Cuidado pastoral do bem-aventurado Gregório."
           }
         },
         {
           "id": "c057",
           "title": {
-            "la": "Caput XVIII. De victimis ex libro Isidori."
+            "la": "Caput XVIII. De victimis ex libro Isidori.",
+            "pt-BR": "Capítulo XVIII. Sobre as vítimas, a partir do livro de Isidoro."
           }
         },
         {
           "id": "c058",
           "title": {
-            "la": "Caput XIX. De primogenito bovis, et ovis."
+            "la": "Caput XIX. De primogenito bovis, et ovis.",
+            "pt-BR": "Capítulo XIX. Sobre o primogênito do boi e da ovelha."
           }
         },
         {
           "id": "c059",
           "title": {
-            "la": "Caput XX. De muliere capta in bello."
+            "la": "Caput XX. De muliere capta in bello.",
+            "pt-BR": "Capítulo XX. Sobre a mulher capturada na guerra."
           }
         },
         {
           "id": "c060",
           "title": {
-            "la": "Caput XXI. Non arandum in bove simul et asino."
+            "la": "Caput XXI. Non arandum in bove simul et asino.",
+            "pt-BR": "Capítulo XXI. Não se deve arar com um boi e um jumento juntos."
           }
         },
         {
           "id": "c061",
           "title": {
-            "la": "Caput XXII. De veste ex lana et lino contexta."
+            "la": "Caput XXII. De veste ex lana et lino contexta.",
+            "pt-BR": "Capítulo XXII. Sobre a veste tecida de lã e linho."
           }
         }
       ]
@@ -431,121 +501,141 @@
     {
       "id": "g04",
       "title": {
-        "la": "Liber quartus. In libros josue, judicum et ruth"
+        "la": "Liber quartus. In libros josue, judicum et ruth",
+        "pt-BR": "Livro quarto. Sobre os livros de Josué, Juízes e Rute"
       },
       "children": [
         {
           "id": "c062",
           "title": {
-            "la": "Prologus."
+            "la": "Prologus.",
+            "pt-BR": "Prólogo."
           }
         },
         {
           "id": "c063",
           "title": {
-            "la": "Caput I. De Josue et transitu Jordanis."
+            "la": "Caput I. De Josue et transitu Jordanis.",
+            "pt-BR": "Capítulo I. Sobre Josué e a travessia do Jordão."
           }
         },
         {
           "id": "c064",
           "title": {
-            "la": "Caput II. De filiis Ruben, et Gad, et de dimidia tribu Manasse."
+            "la": "Caput II. De filiis Ruben, et Gad, et de dimidia tribu Manasse.",
+            "pt-BR": "Capítulo II. Sobre os filhos de Rúben e de Gad e sobre a meia tribo de Manassés."
           }
         },
         {
           "id": "c065",
           "title": {
-            "la": "Caput III. De subversione Jericho."
+            "la": "Caput III. De subversione Jericho.",
+            "pt-BR": "Capítulo III. Sobre a destruição de Jericó."
           }
         },
         {
           "id": "c066",
           "title": {
-            "la": "Caput IV. De civitate Hai."
+            "la": "Caput IV. De civitate Hai.",
+            "pt-BR": "Capítulo IV. Sobre a cidade de Hai."
           }
         },
         {
           "id": "c067",
           "title": {
-            "la": "Caput V. De altari quod construxit osue."
+            "la": "Caput V. De altari quod construxit osue.",
+            "pt-BR": "Capítulo V. Sobre o altar que Josué construiu."
           }
         },
         {
           "id": "c068",
           "title": {
-            "la": "Caput VI. De dolo Gabaonitarum."
+            "la": "Caput VI. De dolo Gabaonitarum.",
+            "pt-BR": "Capítulo VI. Sobre o ardil dos gabaonitas."
           }
         },
         {
           "id": "c069",
           "title": {
-            "la": "Caput VII. De levitis."
+            "la": "Caput VII. De levitis.",
+            "pt-BR": "Capítulo VII. Sobre os levitas."
           }
         },
         {
           "id": "c070",
           "title": {
-            "la": "Caput VIII. De Chananaeis tributariis."
+            "la": "Caput VIII. De Chananaeis tributariis.",
+            "pt-BR": "Capítulo VIII. Sobre os cananeus tributários."
           }
         },
         {
           "id": "c071",
           "title": {
-            "la": "Caput IX. De successoribus Josue."
+            "la": "Caput IX. De successoribus Josue.",
+            "pt-BR": "Capítulo IX. Sobre os sucessores de Josué."
           }
         },
         {
           "id": "c072",
           "title": {
-            "la": "Caput X. De Debora."
+            "la": "Caput X. De Debora.",
+            "pt-BR": "Capítulo X. Sobre Débora."
           }
         },
         {
           "id": "c073",
           "title": {
-            "la": "Caput XI. Sensus allegoricus de Area."
+            "la": "Caput XI. Sensus allegoricus de Area.",
+            "pt-BR": "Capítulo XI. Sentido alegórico da eira."
           }
         },
         {
           "id": "c074",
           "title": {
-            "la": "Caput XII. Sensus moralis de Area."
+            "la": "Caput XII. Sensus moralis de Area.",
+            "pt-BR": "Capítulo XII. Sentido moral da eira."
           }
         },
         {
           "id": "c075",
           "title": {
-            "la": "Caput XIII. De Gedeone et bello Madianitarum."
+            "la": "Caput XIII. De Gedeone et bello Madianitarum.",
+            "pt-BR": "Capítulo XIII. Sobre Gedeão e a guerra dos madianitas."
           }
         },
         {
           "id": "c076",
           "title": {
-            "la": "Caput XIV. De Gedeone, et uxoribus ejus, et filiis."
+            "la": "Caput XIV. De Gedeone, et uxoribus ejus, et filiis.",
+            "pt-BR": "Capítulo XIV. Sobre Gedeão, suas mulheres e seus filhos."
           }
         },
         {
           "id": "c077",
           "title": {
-            "la": "Caput XV. De Jephte."
+            "la": "Caput XV. De Jephte.",
+            "pt-BR": "Capítulo XV. Sobre Jefté."
           }
         },
         {
           "id": "c078",
           "title": {
-            "la": "Caput XVI. De Samsone."
+            "la": "Caput XVI. De Samsone.",
+            "pt-BR": "Capítulo XVI. Sobre Sansão."
           }
         },
         {
           "id": "c079",
           "title": {
-            "la": "Caput XVII. Moralitas de eodem."
+            "la": "Caput XVII. Moralitas de eodem.",
+            "pt-BR": "Capítulo XVII. Interpretação moral do mesmo assunto."
           }
         },
         {
           "id": "c080",
           "title": {
-            "la": "Caput XVIII. De Ruth."
+            "la": "Caput XVIII. De Ruth.",
+            "pt-BR": "Capítulo XVIII. Sobre Rute."
           }
         }
       ]
@@ -553,127 +643,148 @@
     {
       "id": "g05",
       "title": {
-        "la": "Liber quintus. In librum I regum.—ab helcana usque ad david"
+        "la": "Liber quintus. In librum I regum.—ab helcana usque ad david",
+        "pt-BR": "Livro quinto. Sobre o livro de 1 Samuel.— De Elcana até Davi"
       },
       "children": [
         {
           "id": "c081",
           "title": {
-            "la": "Prologus."
+            "la": "Prologus.",
+            "pt-BR": "Prólogo."
           }
         },
         {
           "id": "c082",
           "title": {
-            "la": "Caput I. De Helcana et uxoribus ejus."
+            "la": "Caput I. De Helcana et uxoribus ejus.",
+            "pt-BR": "Capítulo I. Sobre Elcana e suas mulheres."
           }
         },
         {
           "id": "c083",
           "title": {
-            "la": "Caput II. Moralitas de eodem."
+            "la": "Caput II. Moralitas de eodem.",
+            "pt-BR": "Capítulo II. Interpretação moral do mesmo assunto."
           }
         },
         {
           "id": "c084",
           "title": {
-            "la": "Caput III. De Anna, et Samuele."
+            "la": "Caput III. De Anna, et Samuele.",
+            "pt-BR": "Capítulo III. Sobre Ana e Samuel."
           }
         },
         {
           "id": "c085",
           "title": {
-            "la": "Caput IV. De Ophni, et Phinees filiis Heli."
+            "la": "Caput IV. De Ophni, et Phinees filiis Heli.",
+            "pt-BR": "Capítulo IV. Sobre Hofni e Fineias, filhos de Eli."
           }
         },
         {
           "id": "c086",
           "title": {
-            "la": "Caput V. De Heli et filiis ejus rursum."
+            "la": "Caput V. De Heli et filiis ejus rursum.",
+            "pt-BR": "Capítulo V. Novamente sobre Eli e seus filhos."
           }
         },
         {
           "id": "c087",
           "title": {
-            "la": "Caput VI. De castris Israel, et Philisthiim."
+            "la": "Caput VI. De castris Israel, et Philisthiim.",
+            "pt-BR": "Capítulo VI. Sobre os acampamentos de Israel e dos filisteus."
           }
         },
         {
           "id": "c088",
           "title": {
-            "la": "Caput VII. De arca Dei, et filiis Heli mortuis."
+            "la": "Caput VII. De arca Dei, et filiis Heli mortuis.",
+            "pt-BR": "Capítulo VII. Sobre a arca de Deus e os filhos mortos de Eli."
           }
         },
         {
           "id": "c089",
           "title": {
-            "la": "Caput VIII. De arca Dei, et Dagon."
+            "la": "Caput VIII. De arca Dei, et Dagon.",
+            "pt-BR": "Capítulo VIII. Sobre a arca de Deus e Dagon."
           }
         },
         {
           "id": "c090",
           "title": {
-            "la": "Caput IX. De aggravatione manus Domini super Azotios."
+            "la": "Caput IX. De aggravatione manus Domini super Azotios.",
+            "pt-BR": "Capítulo IX. Sobre o peso da mão do Senhor sobre os habitantes de Azoto."
           }
         },
         {
           "id": "c091",
           "title": {
-            "la": "Caput X. De duabus vaccis quae reportaverunt arcam."
+            "la": "Caput X. De duabus vaccis quae reportaverunt arcam.",
+            "pt-BR": "Capítulo X. Sobre as duas vacas que trouxeram a arca de volta."
           }
         },
         {
           "id": "c092",
           "title": {
-            "la": "Caput XI. Quod filii Israel postulaverunt regem."
+            "la": "Caput XI. Quod filii Israel postulaverunt regem.",
+            "pt-BR": "Capítulo XI. Que os filhos de Israel pediram um rei."
           }
         },
         {
           "id": "c093",
           "title": {
-            "la": "Caput XII. Item de Saul."
+            "la": "Caput XII. Item de Saul.",
+            "pt-BR": "Capítulo XII. Ainda sobre Saul."
           }
         },
         {
           "id": "c094",
           "title": {
-            "la": "Caput XIII De Naas rege Ammonitarum, et de Jabe Galaad."
+            "la": "Caput XIII De Naas rege Ammonitarum, et de Jabe Galaad.",
+            "pt-BR": "Capítulo XIII Sobre Naás, rei dos amonitas, e sobre Jabes de Galaad."
           }
         },
         {
           "id": "c095",
           "title": {
-            "la": "Caput XIV. De tribus millibus electis a Saule."
+            "la": "Caput XIV. De tribus millibus electis a Saule.",
+            "pt-BR": "Capítulo XIV. Sobre os três mil escolhidos por Saul."
           }
         },
         {
           "id": "c096",
           "title": {
-            "la": "Caput XV. De eo quod non inveniebatur faber ferrarius in terra Israel."
+            "la": "Caput XV. De eo quod non inveniebatur faber ferrarius in terra Israel.",
+            "pt-BR": "Capítulo XV. Sobre o fato de não se encontrar ferreiro na terra de Israel."
           }
         },
         {
           "id": "c097",
           "title": {
-            "la": "Caput XVI. De Jonatha et armigero ejus"
+            "la": "Caput XVI. De Jonatha et armigero ejus",
+            "pt-BR": "Capítulo XVI. Sobre Jônatas e seu escudeiro"
           }
         },
         {
           "id": "c098",
           "title": {
-            "la": "Caput xvii.— De Jonatha et melle quod gustavit."
+            "la": "Caput xvii.— De Jonatha et melle quod gustavit.",
+            "pt-BR": "Capítulo XVII.— Sobre Jônatas e o mel que provou."
           }
         },
         {
           "id": "c099",
           "title": {
-            "la": "Caput XVIII. De reprobatione Saulis."
+            "la": "Caput XVIII. De reprobatione Saulis.",
+            "pt-BR": "Capítulo XVIII. Sobre a reprovação de Saul."
           }
         },
         {
           "id": "c100",
           "title": {
-            "la": "Caput XIX. De virtute obedientiae."
+            "la": "Caput XIX. De virtute obedientiae.",
+            "pt-BR": "Capítulo XIX. Sobre a virtude da obediência."
           }
         }
       ]
@@ -681,157 +792,183 @@
     {
       "id": "g06",
       "title": {
-        "la": "Liber sextus. In I et II regum.—a david usque ad salomonem"
+        "la": "Liber sextus. In I et II regum.—a david usque ad salomonem",
+        "pt-BR": "Livro sexto. Sobre 1 e 2 Samuel.— De Davi até Salomão"
       },
       "children": [
         {
           "id": "c101",
           "title": {
-            "la": "Caput I. De scissione pallii Samuelis."
+            "la": "Caput I. De scissione pallii Samuelis.",
+            "pt-BR": "Capítulo I. Sobre o rasgamento do manto de Samuel."
           }
         },
         {
           "id": "c102",
           "title": {
-            "la": "Caput II. De Saule, David et cithara ejus."
+            "la": "Caput II. De Saule, David et cithara ejus.",
+            "pt-BR": "Capítulo II. Sobre Saul, Davi e sua cítara."
           }
         },
         {
           "id": "c103",
           "title": {
-            "la": "Caput III. De acie Israel et Philisthiim."
+            "la": "Caput III. De acie Israel et Philisthiim.",
+            "pt-BR": "Capítulo III. Sobre as fileiras de Israel e dos filisteus."
           }
         },
         {
           "id": "c104",
           "title": {
-            "la": "Caput IV. De Philisthiim et de Golia iterum."
+            "la": "Caput IV. De Philisthiim et de Golia iterum.",
+            "pt-BR": "Capítulo IV. Novamente sobre os filisteus e Golias."
           }
         },
         {
           "id": "c105",
           "title": {
-            "la": "Caput V. De dilectione Jonathae et David."
+            "la": "Caput V. De dilectione Jonathae et David.",
+            "pt-BR": "Capítulo V. Sobre a dileção de Jônatas e Davi."
           }
         },
         {
           "id": "c106",
           "title": {
-            "la": "Caput VI. De Jonatha et David abscondito in agro."
+            "la": "Caput VI. De Jonatha et David abscondito in agro.",
+            "pt-BR": "Capítulo VI. Sobre Jônatas e Davi escondido no campo."
           }
         },
         {
           "id": "c107",
           "title": {
-            "la": "Caput VII. De eo quod David mutavit os suum coram Achis."
+            "la": "Caput VII. De eo quod David mutavit os suum coram Achis.",
+            "pt-BR": "Capítulo VII. Sobre o fato de Davi ter mudado seu semblante diante de Aquis."
           }
         },
         {
           "id": "c108",
           "title": {
-            "la": "Caput VIII. De iis qui convenerant ad David."
+            "la": "Caput VIII. De iis qui convenerant ad David.",
+            "pt-BR": "Capítulo VIII. Sobre os que se reuniram a Davi."
           }
         },
         {
           "id": "c109",
           "title": {
-            "la": "Caput IX. De Zipheis."
+            "la": "Caput IX. De Zipheis.",
+            "pt-BR": "Capítulo IX. Sobre os zifeus."
           }
         },
         {
           "id": "c110",
           "title": {
-            "la": "Caput X. De eo quod David praecidit oram chlamydis Saul."
+            "la": "Caput X. De eo quod David praecidit oram chlamydis Saul.",
+            "pt-BR": "Capítulo X. Sobre o fato de Davi ter cortado a orla do manto de Saul."
           }
         },
         {
           "id": "c111",
           "title": {
-            "la": "Caput XI. De verbis Abigail ad David."
+            "la": "Caput XI. De verbis Abigail ad David.",
+            "pt-BR": "Capítulo XI. Sobre as palavras de Abigail a Davi."
           }
         },
         {
           "id": "c112",
           "title": {
-            "la": "Caput XII. De Abigail et Nabal."
+            "la": "Caput XII. De Abigail et Nabal.",
+            "pt-BR": "Capítulo XII. Sobre Abigail e Nabal."
           }
         },
         {
           "id": "c113",
           "title": {
-            "la": "Caput XIII. De Amalecitis."
+            "la": "Caput XIII. De Amalecitis.",
+            "pt-BR": "Capítulo XIII. Sobre os amalecitas."
           }
         },
         {
           "id": "c114",
           "title": {
-            "la": "Caput XIV. De montibus Gelboe."
+            "la": "Caput XIV. De montibus Gelboe.",
+            "pt-BR": "Capítulo XIV. Sobre os montes de Gelboé."
           }
         },
         {
           "id": "c115",
           "title": {
-            "la": "Caput XV. De eisdem."
+            "la": "Caput XV. De eisdem.",
+            "pt-BR": "Capítulo XV. Sobre os mesmos."
           }
         },
         {
           "id": "c116",
           "title": {
-            "la": "Caput XVI. De Ascensione David in Hebron."
+            "la": "Caput XVI. De Ascensione David in Hebron.",
+            "pt-BR": "Capítulo XVI. Sobre a subida de Davi a Hebron."
           }
         },
         {
           "id": "c117",
           "title": {
-            "la": "Caput XVII. De Abner et Asael."
+            "la": "Caput XVII. De Abner et Asael.",
+            "pt-BR": "Capítulo XVII. Sobre Abner e Asael."
           }
         },
         {
           "id": "c118",
           "title": {
-            "la": "Caput XVIII. De longa concertatione inter domum David et domum Saul."
+            "la": "Caput XVIII. De longa concertatione inter domum David et domum Saul.",
+            "pt-BR": "Capítulo XVIII. Sobre a longa disputa entre a casa de Davi e a casa de Saul."
           }
         },
         {
           "id": "c119",
           "title": {
-            "la": "Caput XIX. De sermone quem intulit Abner ad seniores Israel."
+            "la": "Caput XIX. De sermone quem intulit Abner ad seniores Israel.",
+            "pt-BR": "Capítulo XIX. Sobre o discurso que Abner dirigiu aos anciãos de Israel."
           }
         },
         {
           "id": "c120",
           "title": {
-            "la": "Caput XX. De filiis Remmon et morte Isboseth."
+            "la": "Caput XX. De filiis Remmon et morte Isboseth.",
+            "pt-BR": "Capítulo XX. Sobre os filhos de Remon e a morte de Isboset."
           }
         },
         {
           "id": "c121",
           "title": {
-            "la": "Caput XXI. Quomodo David expugnavit Jerusalem."
+            "la": "Caput XXI. Quomodo David expugnavit Jerusalem.",
+            "pt-BR": "Capítulo XXI. Como Davi conquistou Jerusalém."
           }
         },
         {
           "id": "c122",
           "title": {
-            "la": "Caput XXII. De superbia Michol et humilitate David."
+            "la": "Caput XXII. De superbia Michol et humilitate David.",
+            "pt-BR": "Capítulo XXII. Sobre a soberba de Micol e a humildade de Davi."
           }
         },
         {
           "id": "c123",
           "title": {
-            "la": "Caput XXIII. De Hanon et servis David."
+            "la": "Caput XXIII. De Hanon et servis David.",
+            "pt-BR": "Capítulo XXIII. Sobre Hanon e os servos de Davi."
           }
         },
         {
           "id": "c124",
           "title": {
-            "la": "Caput XXIV. De Rabath et diademate regis ejus."
+            "la": "Caput XXIV. De Rabath et diademate regis ejus.",
+            "pt-BR": "Capítulo XXIV. Sobre Rabá e o diadema de seu rei."
           }
         },
         {
           "id": "c125",
           "title": {
-            "la": "Caput XXV. Quomodo David numeravit Israel."
+            "la": "Caput XXV. Quomodo David numeravit Israel.",
+            "pt-BR": "Capítulo XXV. Como Davi recenseou Israel."
           }
         }
       ]
@@ -839,265 +976,309 @@
     {
       "id": "g07",
       "title": {
-        "la": "Liber septimus"
+        "la": "Liber septimus",
+        "pt-BR": "Livro sétimo"
       },
       "children": [
         {
           "id": "c126",
           "title": {
-            "la": "Caput I. De Diversis ferculis et equis Salomonis."
+            "la": "Caput I. De Diversis ferculis et equis Salomonis.",
+            "pt-BR": "Capítulo I. Sobre os diversos pratos e os cavalos de Salomão."
           }
         },
         {
           "id": "c127",
           "title": {
-            "la": "Caput II. De sapientia, praefectis, subjectis, et uxoribus Salomonis."
+            "la": "Caput II. De sapientia, praefectis, subjectis, et uxoribus Salomonis.",
+            "pt-BR": "Capítulo II. Sobre a sabedoria, os governadores, os súditos e as mulheres de Salomão."
           }
         },
         {
           "id": "c128",
           "title": {
-            "la": "Caput III. De aedificatione templi."
+            "la": "Caput III. De aedificatione templi.",
+            "pt-BR": "Capítulo III. Sobre a edificação do templo."
           }
         },
         {
           "id": "c129",
           "title": {
-            "la": "Caput IV. De libertate Israel et servitute alienigenarum."
+            "la": "Caput IV. De libertate Israel et servitute alienigenarum.",
+            "pt-BR": "Capítulo IV. Sobre a liberdade de Israel e a servidão dos estrangeiros."
           }
         },
         {
           "id": "c130",
           "title": {
-            "la": "Caput V. De throno Salomonis."
+            "la": "Caput V. De throno Salomonis.",
+            "pt-BR": "Capítulo V. Sobre o trono de Salomão."
           }
         },
         {
           "id": "c131",
           "title": {
-            "la": "Caput VI. De Roboam."
+            "la": "Caput VI. De Roboam.",
+            "pt-BR": "Capítulo VI. Sobre Roboão."
           }
         },
         {
           "id": "c132",
           "title": {
-            "la": "Caput VII. De Jeroboam."
+            "la": "Caput VII. De Jeroboam.",
+            "pt-BR": "Capítulo VII. Sobre Jeroboão."
           }
         },
         {
           "id": "c133",
           "title": {
-            "la": "Caput VIII. De eo quod scriptum est: « Demetam posteriora Baasa. »"
+            "la": "Caput VIII. De eo quod scriptum est: « Demetam posteriora Baasa. »",
+            "pt-BR": "Capítulo VIII. Sobre o que está escrito: “Ceifarei a posteridade de Baasa.”"
           }
         },
         {
           "id": "c134",
           "title": {
-            "la": "Caput IX. De reaedeficatione Jericho."
+            "la": "Caput IX. De reaedeficatione Jericho.",
+            "pt-BR": "Capítulo IX. Sobre a reconstrução de Jericó."
           }
         },
         {
           "id": "c135",
           "title": {
-            "la": "Caput X. De Elia et torrenti Carith."
+            "la": "Caput X. De Elia et torrenti Carith.",
+            "pt-BR": "Capítulo X. Sobre Elias e a torrente de Carit."
           }
         },
         {
           "id": "c136",
           "title": {
-            "la": "Caput XI. De Elia et vidua Sareptana."
+            "la": "Caput XI. De Elia et vidua Sareptana.",
+            "pt-BR": "Capítulo XI. Sobre Elias e a viúva de Sarepta."
           }
         },
         {
           "id": "c137",
           "title": {
-            "la": "Caput XII. De Elia et prophetis Baal."
+            "la": "Caput XII. De Elia et prophetis Baal.",
+            "pt-BR": "Capítulo XII. Sobre Elias e os profetas de Baal."
           }
         },
         {
           "id": "c138",
           "title": {
-            "la": "Caput XIII. De interfectione prophetarum Baal."
+            "la": "Caput XIII. De interfectione prophetarum Baal.",
+            "pt-BR": "Capítulo XIII. Sobre a morte dos profetas de Baal."
           }
         },
         {
           "id": "c139",
           "title": {
-            "la": "Caput XIV. De fuga Eliae coram Jezabel, et de junipero."
+            "la": "Caput XIV. De fuga Eliae coram Jezabel, et de junipero.",
+            "pt-BR": "Capítulo XIV. Sobre a fuga de Elias diante de Jezabel e sobre o zimbro."
           }
         },
         {
           "id": "c140",
           "title": {
-            "la": "Caput XV. De visione Eliae in monte."
+            "la": "Caput XV. De visione Eliae in monte.",
+            "pt-BR": "Capítulo XV. Sobre a visão de Elias no monte."
           }
         },
         {
           "id": "c141",
           "title": {
-            "la": "Caput XVI. De custodia humilitatis."
+            "la": "Caput XVI. De custodia humilitatis.",
+            "pt-BR": "Capítulo XVI. Sobre a guarda da humildade."
           }
         },
         {
           "id": "c142",
           "title": {
-            "la": "Caput XVII. De eo quod Elias unxit Eliseum."
+            "la": "Caput XVII. De eo quod Elias unxit Eliseum.",
+            "pt-BR": "Capítulo XVII. Sobre o fato de Elias ter ungido Eliseu."
           }
         },
         {
           "id": "c143",
           "title": {
-            "la": "Caput XVIII. De pugna Benadab contra Israel."
+            "la": "Caput XVIII. De pugna Benadab contra Israel.",
+            "pt-BR": "Capítulo XVIII. Sobre a luta de Benadad contra Israel."
           }
         },
         {
           "id": "c144",
           "title": {
-            "la": "Caput XIX. De eo quod dictum est a servis regis Syriae: « Dii montium, sunt dii Israel. »"
+            "la": "Caput XIX. De eo quod dictum est a servis regis Syriae: « Dii montium, sunt dii Israel. »",
+            "pt-BR": "Capítulo XIX. Sobre o que foi dito pelos servos do rei da Síria: “Os deuses de Israel são deuses dos montes.”"
           }
         },
         {
           "id": "c145",
           "title": {
-            "la": "Caput XX. De Eliseo, et pallio Eliae."
+            "la": "Caput XX. De Eliseo, et pallio Eliae.",
+            "pt-BR": "Capítulo XX. Sobre Eliseu e o manto de Elias."
           }
         },
         {
           "id": "c146",
           "title": {
-            "la": "Caput XXI. De eo quod vir Dei maledixit pueris in Bethel."
+            "la": "Caput XXI. De eo quod vir Dei maledixit pueris in Bethel.",
+            "pt-BR": "Capítulo XXI. Sobre o fato de o homem de Deus ter amaldiçoado os meninos em Betel."
           }
         },
         {
           "id": "c147",
           "title": {
-            "la": "Caput XXII. De aqua trium regum exercitibus a Domino data."
+            "la": "Caput XXII. De aqua trium regum exercitibus a Domino data.",
+            "pt-BR": "Capítulo XXII. Sobre a água dada pelo Senhor aos exércitos dos três reis."
           }
         },
         {
           "id": "c148",
           "title": {
-            "la": "Caput XXIII. De muliere, quae clamavit ad Eliseum."
+            "la": "Caput XXIII. De muliere, quae clamavit ad Eliseum.",
+            "pt-BR": "Capítulo XXIII. Sobre a mulher que clamou a Eliseu."
           }
         },
         {
           "id": "c149",
           "title": {
-            "la": "Caput XXIV. De tabernaculo, quod aedificaverunt Sunamitis et vir ejus Eliseo."
+            "la": "Caput XXIV. De tabernaculo, quod aedificaverunt Sunamitis et vir ejus Eliseo.",
+            "pt-BR": "Capítulo XXIV. Sobre a morada que a sunamita e seu marido construíram para Eliseu."
           }
         },
         {
           "id": "c150",
           "title": {
-            "la": "Caput XXV. De resuscitatione filii mulieris Sunamitidis."
+            "la": "Caput XXV. De resuscitatione filii mulieris Sunamitidis.",
+            "pt-BR": "Capítulo XXV. Sobre a ressurreição do filho da mulher sunamita."
           }
         },
         {
           "id": "c151",
           "title": {
-            "la": "Caput XXVI. De eo quod scriptum est: « Mors in olla. »"
+            "la": "Caput XXVI. De eo quod scriptum est: « Mors in olla. »",
+            "pt-BR": "Capítulo XXVI. Sobre o que está escrito: “A morte na panela.”"
           }
         },
         {
           "id": "c152",
           "title": {
-            "la": "Caput XXVII. De eo qui viro Dei panes primitiarum tulit."
+            "la": "Caput XXVII. De eo qui viro Dei panes primitiarum tulit.",
+            "pt-BR": "Capítulo XXVII. Sobre aquele que levou pães das primícias ao homem de Deus."
           }
         },
         {
           "id": "c153",
           "title": {
-            "la": "Caput XXVIII. De captiva puella, et de Naaman Syro."
+            "la": "Caput XXVIII. De captiva puella, et de Naaman Syro.",
+            "pt-BR": "Capítulo XXVIII. Sobre a jovem cativa e Naamã, o sírio."
           }
         },
         {
           "id": "c154",
           "title": {
-            "la": "Caput XXIX. De lepra Naaman, quae adhaesit Giezi."
+            "la": "Caput XXIX. De lepra Naaman, quae adhaesit Giezi.",
+            "pt-BR": "Capítulo XXIX. Sobre a lepra de Naamã, que se apegou a Giezi."
           }
         },
         {
           "id": "c155",
           "title": {
-            "la": "Caput XXX. De obsidione, et fame Samariae."
+            "la": "Caput XXX. De obsidione, et fame Samariae.",
+            "pt-BR": "Capítulo XXX. Sobre o cerco e a fome de Samaria."
           }
         },
         {
           "id": "c156",
           "title": {
-            "la": "Caput XXXI. De Jehu."
+            "la": "Caput XXXI. De Jehu.",
+            "pt-BR": "Capítulo XXXI. Sobre Jeú."
           }
         },
         {
           "id": "c157",
           "title": {
-            "la": "Caput XXXII. Quomodo Joas instauravit sartatecta."
+            "la": "Caput XXXII. Quomodo Joas instauravit sartatecta.",
+            "pt-BR": "Capítulo XXXII. Como Joás reparou as partes danificadas."
           }
         },
         {
           "id": "c158",
           "title": {
-            "la": "Caput XXXIII. De scriba, et pontifice, et pecunia, et operariis."
+            "la": "Caput XXXIII. De scriba, et pontifice, et pecunia, et operariis.",
+            "pt-BR": "Capítulo XXXIII. Sobre o escriba, o pontífice, o dinheiro e os operários."
           }
         },
         {
           "id": "c159",
           "title": {
-            "la": "Caput XXXIV. De sagitta salutis."
+            "la": "Caput XXXIV. De sagitta salutis.",
+            "pt-BR": "Capítulo XXXIV. Sobre a flecha da salvação."
           }
         },
         {
           "id": "c160",
           "title": {
-            "la": "Caput XXXV. De projectione Israel."
+            "la": "Caput XXXV. De projectione Israel.",
+            "pt-BR": "Capítulo XXXV. Sobre a expulsão de Israel."
           }
         },
         {
           "id": "c161",
           "title": {
-            "la": "Caput XXXVI. De Samaritanis."
+            "la": "Caput XXXVI. De Samaritanis.",
+            "pt-BR": "Capítulo XXXVI. Sobre os samaritanos."
           }
         },
         {
           "id": "c162",
           "title": {
-            "la": "Caput XXXVII. De Josia, et phase quod celebravit."
+            "la": "Caput XXXVII. De Josia, et phase quod celebravit.",
+            "pt-BR": "Capítulo XXXVII. Sobre Josias e a Páscoa que celebrou."
           }
         },
         {
           "id": "c163",
           "title": {
-            "la": "Caput XXXVIII. De censu, quem solvit populus Pharaoni sub Joachim."
+            "la": "Caput XXXVIII. De censu, quem solvit populus Pharaoni sub Joachim.",
+            "pt-BR": "Capítulo XXXVIII. Sobre o tributo que o povo pagou ao faraó sob Joaquim."
           }
         },
         {
           "id": "c164",
           "title": {
-            "la": "Caput XXXIX. De prima obsidione Hierusalem."
+            "la": "Caput XXXIX. De prima obsidione Hierusalem.",
+            "pt-BR": "Capítulo XXXIX. Sobre o primeiro cerco de Jerusalém."
           }
         },
         {
           "id": "c165",
           "title": {
-            "la": "Caput XL. De secunda obsidione Hierusalem, et fame."
+            "la": "Caput XL. De secunda obsidione Hierusalem, et fame.",
+            "pt-BR": "Capítulo XL. Sobre o segundo cerco de Jerusalém e a fome."
           }
         },
         {
           "id": "c166",
           "title": {
-            "la": "Caput XLI. De interruptione muri, et fuga Sedechiae."
+            "la": "Caput XLI. De interruptione muri, et fuga Sedechiae.",
+            "pt-BR": "Capítulo XLI. Sobre a abertura da muralha e a fuga de Sedecias."
           }
         },
         {
           "id": "c167",
           "title": {
-            "la": "Caput XLII. De Nabuzardan."
+            "la": "Caput XLII. De Nabuzardan.",
+            "pt-BR": "Capítulo XLII. Sobre Nabuzardã."
           }
         },
         {
           "id": "c168",
           "title": {
-            "la": "Caput XLIII. De translatione Juda."
+            "la": "Caput XLIII. De translatione Juda.",
+            "pt-BR": "Capítulo XLIII. Sobre a deportação de Judá."
           }
         }
       ]
@@ -1105,103 +1286,120 @@
     {
       "id": "g08",
       "title": {
-        "la": "Liber octavus. In duos priores libros esdrae"
+        "la": "Liber octavus. In duos priores libros esdrae",
+        "pt-BR": "Livro oitavo. Sobre os dois primeiros livros de Esdras"
       },
       "children": [
         {
           "id": "c169",
           "title": {
-            "la": "Caput I. De Cyro, et liberatione captivorum et restauratione templi. In primum Esdrae."
+            "la": "Caput I. De Cyro, et liberatione captivorum et restauratione templi. In primum Esdrae.",
+            "pt-BR": "Capítulo I. Sobre Ciro, a libertação dos cativos e a restauração do templo. Sobre o primeiro livro de Esdras."
           }
         },
         {
           "id": "c170",
           "title": {
-            "la": "Caput II. Quid notet, quod Judaei post septuaginta annos liberantur."
+            "la": "Caput II. Quid notet, quod Judaei post septuaginta annos liberantur.",
+            "pt-BR": "Capítulo II. O que significa serem os judeus libertados depois de setenta anos."
           }
         },
         {
           "id": "c171",
           "title": {
-            "la": "Caput III. De numero vasorum, quae relata sunt de Babylone."
+            "la": "Caput III. De numero vasorum, quae relata sunt de Babylone.",
+            "pt-BR": "Capítulo III. Sobre o número dos vasos que foram trazidos de volta da Babilônia."
           }
         },
         {
           "id": "c172",
           "title": {
-            "la": "Caput IV. De numero revertentium de Babylone."
+            "la": "Caput IV. De numero revertentium de Babylone.",
+            "pt-BR": "Capítulo IV. Sobre o número dos que voltaram da Babilônia."
           }
         },
         {
           "id": "c173",
           "title": {
-            "la": "Caput V. De numero animalium."
+            "la": "Caput V. De numero animalium.",
+            "pt-BR": "Capítulo V. Sobre o número dos animais."
           }
         },
         {
           "id": "c174",
           "title": {
-            "la": "Caput VI. De oblatione principum."
+            "la": "Caput VI. De oblatione principum.",
+            "pt-BR": "Capítulo VI. Sobre a oferta dos príncipes."
           }
         },
         {
           "id": "c175",
           "title": {
-            "la": "Caput VII. De fundatione templi."
+            "la": "Caput VII. De fundatione templi.",
+            "pt-BR": "Capítulo VII. Sobre a fundação do templo."
           }
         },
         {
           "id": "c176",
           "title": {
-            "la": "Caput VIII De hostibus Judae et Benjamin."
+            "la": "Caput VIII De hostibus Judae et Benjamin.",
+            "pt-BR": "Capítulo VIII Sobre os inimigos de Judá e de Benjamim."
           }
         },
         {
           "id": "c177",
           "title": {
-            "la": "Caput IX. De dedicatione domus Domini."
+            "la": "Caput IX. De dedicatione domus Domini.",
+            "pt-BR": "Capítulo IX. Sobre a dedicação da casa do Senhor."
           }
         },
         {
           "id": "c178",
           "title": {
-            "la": "Caput X. Quomodo Esdras significat Christum."
+            "la": "Caput X. Quomodo Esdras significat Christum.",
+            "pt-BR": "Capítulo X. Como Esdras significa Cristo."
           }
         },
         {
           "id": "c179",
           "title": {
-            "la": "Caput XI. De circumspectione doctorum."
+            "la": "Caput XI. De circumspectione doctorum.",
+            "pt-BR": "Capítulo XI. Sobre a circunspecção dos doutores."
           }
         },
         {
           "id": "c180",
           "title": {
-            "la": "Caput XII. Generalis sententia de toto aedificio."
+            "la": "Caput XII. Generalis sententia de toto aedificio.",
+            "pt-BR": "Capítulo XII. Sentido geral de todo o edifício."
           }
         },
         {
           "id": "c181",
           "title": {
-            "la": "Caput XIII. De Sanaballat irato, et de Samaritanis."
+            "la": "Caput XIII. De Sanaballat irato, et de Samaritanis.",
+            "pt-BR": "Capítulo XIII. Sobre Sanabalat irado e sobre os samaritanos."
           }
         },
         {
           "id": "c182",
           "title": {
-            "la": "Caput XIV. De cautela aedificantium."
+            "la": "Caput XIV. De cautela aedificantium.",
+            "pt-BR": "Capítulo XIV. Sobre a cautela dos construtores."
           }
         },
         {
           "id": "c183",
           "title": {
-            "la": "Caput XV. Quomodo Sabbatum observabant."
+            "la": "Caput XV. Quomodo Sabbatum observabant.",
+            "pt-BR": "Capítulo XV. Como observavam o sábado."
           }
         },
         {
           "id": "c184",
           "title": {
-            "la": "Caput XVI. De bifaria dedicatione civitatis."
+            "la": "Caput XVI. De bifaria dedicatione civitatis.",
+            "pt-BR": "Capítulo XVI. Sobre a dupla dedicação da cidade."
           }
         }
       ]
@@ -1209,37 +1407,43 @@
     {
       "id": "g09",
       "title": {
-        "la": "Liber nonus. In libros esther, tobiae, judith et machabaeorum"
+        "la": "Liber nonus. In libros esther, tobiae, judith et machabaeorum",
+        "pt-BR": "Livro nono. Sobre os livros de Ester, Tobias, Judite e Macabeus"
       },
       "children": [
         {
           "id": "c185",
           "title": {
-            "la": "Caput I. De mysteriis quae continentur in libro Esther."
+            "la": "Caput I. De mysteriis quae continentur in libro Esther.",
+            "pt-BR": "Capítulo I. Sobre os mistérios contidos no livro de Ester."
           }
         },
         {
           "id": "c186",
           "title": {
-            "la": "Caput II. De mysteriis quae continentur in libro Tobiae."
+            "la": "Caput II. De mysteriis quae continentur in libro Tobiae.",
+            "pt-BR": "Capítulo II. Sobre os mistérios contidos no livro de Tobias."
           }
         },
         {
           "id": "c187",
           "title": {
-            "la": "Caput III. De mysteriis quae continentur in libro Judith."
+            "la": "Caput III. De mysteriis quae continentur in libro Judith.",
+            "pt-BR": "Capítulo III. Sobre os mistérios contidos no livro de Judite."
           }
         },
         {
           "id": "c188",
           "title": {
-            "la": "Caput IV. De mysteriis quae continentur in libro Machabaeorum."
+            "la": "Caput IV. De mysteriis quae continentur in libro Machabaeorum.",
+            "pt-BR": "Capítulo IV. Sobre os mistérios contidos no livro dos Macabeus."
           }
         },
         {
           "id": "c189",
           "title": {
-            "la": "Prologus."
+            "la": "Prologus.",
+            "pt-BR": "Prólogo."
           }
         }
       ]
@@ -1247,73 +1451,85 @@
     {
       "id": "g10",
       "title": {
-        "la": "Liber primus. De mysteriis evangelii sancti joannis"
+        "la": "Liber primus. De mysteriis evangelii sancti joannis",
+        "pt-BR": "Livro primeiro. Sobre os mistérios do Evangelho de São João"
       },
       "children": [
         {
           "id": "c190",
           "title": {
-            "la": "Caput I. De aqua in vinum mutata."
+            "la": "Caput I. De aqua in vinum mutata.",
+            "pt-BR": "Capítulo I. Sobre a água transformada em vinho."
           }
         },
         {
           "id": "c191",
           "title": {
-            "la": "Caput II. De eodem mysterio."
+            "la": "Caput II. De eodem mysterio.",
+            "pt-BR": "Capítulo II. Sobre o mesmo mistério."
           }
         },
         {
           "id": "c192",
           "title": {
-            "la": "Caput III. De ejectione ementium et vendentium e templo Domini."
+            "la": "Caput III. De ejectione ementium et vendentium e templo Domini.",
+            "pt-BR": "Capítulo III. Sobre a expulsão dos compradores e vendedores do templo do Senhor."
           }
         },
         {
           "id": "c193",
           "title": {
-            "la": "Caput IV. De muliere Samaritana"
+            "la": "Caput IV. De muliere Samaritana",
+            "pt-BR": "Capítulo IV. Sobre a mulher samaritana"
           }
         },
         {
           "id": "c194",
           "title": {
-            "la": "Caput V. De filio reguli a Domino sanato."
+            "la": "Caput V. De filio reguli a Domino sanato.",
+            "pt-BR": "Capítulo V. Sobre o filho do oficial régio curado pelo Senhor."
           }
         },
         {
           "id": "c195",
           "title": {
-            "la": "Caput VI. De probatica piscina."
+            "la": "Caput VI. De probatica piscina.",
+            "pt-BR": "Capítulo VI. Sobre a piscina probática."
           }
         },
         {
           "id": "c196",
           "title": {
-            "la": "Caput VII. De quinque panibus, et duobus piscibus."
+            "la": "Caput VII. De quinque panibus, et duobus piscibus.",
+            "pt-BR": "Capítulo VII. Sobre os cinco pães e os dois peixes."
           }
         },
         {
           "id": "c197",
           "title": {
-            "la": "Caput VIII. De muliere in adulterio deprehensa."
+            "la": "Caput VIII. De muliere in adulterio deprehensa.",
+            "pt-BR": "Capítulo VIII. Sobre a mulher surpreendida em adultério."
           }
         },
         {
           "id": "c198",
           "title": {
-            "la": "Caput IX. De caeco illuminato."
+            "la": "Caput IX. De caeco illuminato.",
+            "pt-BR": "Capítulo IX. Sobre o cego que recebeu a visão."
           }
         },
         {
           "id": "c199",
           "title": {
-            "la": "Caput X. De grano frumenti."
+            "la": "Caput X. De grano frumenti.",
+            "pt-BR": "Capítulo X. Sobre o grão de trigo."
           }
         },
         {
           "id": "c200",
           "title": {
-            "la": "Caput XI. De emissione retis in mare."
+            "la": "Caput XI. De emissione retis in mare.",
+            "pt-BR": "Capítulo XI. Sobre o lançamento da rede ao mar."
           }
         }
       ]
@@ -1321,217 +1537,253 @@
     {
       "id": "g11",
       "title": {
-        "la": "Liber secundus. In matthaeum"
+        "la": "Liber secundus. In matthaeum",
+        "pt-BR": "Livro segundo. Sobre Mateus"
       },
       "children": [
         {
           "id": "c201",
           "title": {
-            "la": "Caput I. De sermone Domini in monte, et octo beatitudinibus secundum Matthaeum."
+            "la": "Caput I. De sermone Domini in monte, et octo beatitudinibus secundum Matthaeum.",
+            "pt-BR": "Capítulo I. Sobre o sermão do Senhor na montanha e as oito bem-aventuranças segundo Mateus."
           }
         },
         {
           "id": "c202",
           "title": {
-            "la": "Caput II. De Oratione Dominica secundum Matthaeum et de septem petitionibus in ea contentis."
+            "la": "Caput II. De Oratione Dominica secundum Matthaeum et de septem petitionibus in ea contentis.",
+            "pt-BR": "Capítulo II. Sobre a Oração do Senhor segundo Mateus e os sete pedidos nela contidos."
           }
         },
         {
           "id": "c203",
           "title": {
-            "la": "Caput III. De septem peccatis mortalibus, contra quae valent Orationis Dominicae petitiones."
+            "la": "Caput III. De septem peccatis mortalibus, contra quae valent Orationis Dominicae petitiones.",
+            "pt-BR": "Capítulo III. Sobre os sete pecados mortais, contra os quais são eficazes os pedidos da Oração do Senhor."
           }
         },
         {
           "id": "c204",
           "title": {
-            "la": "Caput IV. Quod haec tria peccata superbia, invidia et ira divinae bonitati potissimum repugnant."
+            "la": "Caput IV. Quod haec tria peccata superbia, invidia et ira divinae bonitati potissimum repugnant.",
+            "pt-BR": "Capítulo IV. Que estes três pecados, soberba, inveja e ira, se opõem sobretudo à bondade divina."
           }
         },
         {
           "id": "c205",
           "title": {
-            "la": "Caput V. Quod reliqua quatuor vitia, acedia, avaritia, gula et luxuria, injuriae Deo a nobis illatae sunt ultricia."
+            "la": "Caput V. Quod reliqua quatuor vitia, acedia, avaritia, gula et luxuria, injuriae Deo a nobis illatae sunt ultricia.",
+            "pt-BR": "Capítulo V. Que os outros quatro vícios, acídia, avareza, gula e luxúria, vingam a injúria que infligimos a Deus."
           }
         },
         {
           "id": "c206",
           "title": {
-            "la": "Caput VI. Quod superbia per luxuriam retunditur; et quod dictis septem peccatis totidem opponuntur petitiones in oratione Dominica."
+            "la": "Caput VI. Quod superbia per luxuriam retunditur; et quod dictis septem peccatis totidem opponuntur petitiones in oratione Dominica.",
+            "pt-BR": "Capítulo VI. Que a soberba é abatida pela luxúria; e que aos referidos sete pecados se opõem outros tantos pedidos na Oração do Senhor."
           }
         },
         {
           "id": "c207",
           "title": {
-            "la": "Caput VII. De captatione benevolentiae in principio orationis Dominicae."
+            "la": "Caput VII. De captatione benevolentiae in principio orationis Dominicae.",
+            "pt-BR": "Capítulo VII. Sobre a captação da benevolência no início da Oração do Senhor."
           }
         },
         {
           "id": "c208",
           "title": {
-            "la": "Caput VIII. De prima petitione orationis Dominicae contra superbiam."
+            "la": "Caput VIII. De prima petitione orationis Dominicae contra superbiam.",
+            "pt-BR": "Capítulo VIII. Sobre o primeiro pedido da Oração do Senhor contra a soberba."
           }
         },
         {
           "id": "c209",
           "title": {
-            "la": "Caput IX. De secunda petitione contra invidiam."
+            "la": "Caput IX. De secunda petitione contra invidiam.",
+            "pt-BR": "Capítulo IX. Sobre o segundo pedido contra a inveja."
           }
         },
         {
           "id": "c210",
           "title": {
-            "la": "Caput X. De tertia petitione contra iram."
+            "la": "Caput X. De tertia petitione contra iram.",
+            "pt-BR": "Capítulo X. Sobre o terceiro pedido contra a ira."
           }
         },
         {
           "id": "c211",
           "title": {
-            "la": "Caput XI. De quarta petitione contra acediam."
+            "la": "Caput XI. De quarta petitione contra acediam.",
+            "pt-BR": "Capítulo XI. Sobre o quarto pedido contra a acídia."
           }
         },
         {
           "id": "c212",
           "title": {
-            "la": "Caput XII. De quinta petitione contra avaritiam."
+            "la": "Caput XII. De quinta petitione contra avaritiam.",
+            "pt-BR": "Capítulo XII. Sobre o quinto pedido contra a avareza."
           }
         },
         {
           "id": "c213",
           "title": {
-            "la": "Caput XIII. De sexta petitione contra gulam."
+            "la": "Caput XIII. De sexta petitione contra gulam.",
+            "pt-BR": "Capítulo XIII. Sobre o sexto pedido contra a gula."
           }
         },
         {
           "id": "c214",
           "title": {
-            "la": "Caput XIV. De septima petitione contra luxuriam."
+            "la": "Caput XIV. De septima petitione contra luxuriam.",
+            "pt-BR": "Capítulo XIV. Sobre o sétimo pedido contra a luxúria."
           }
         },
         {
           "id": "c215",
           "title": {
-            "la": "Caput XV. De viro prudente, et audiente verbum Dei."
+            "la": "Caput XV. De viro prudente, et audiente verbum Dei.",
+            "pt-BR": "Capítulo XV. Sobre o homem prudente que ouve a palavra de Deus."
           }
         },
         {
           "id": "c216",
           "title": {
-            "la": "Caput XVI. De leproso mundato."
+            "la": "Caput XVI. De leproso mundato.",
+            "pt-BR": "Capítulo XVI. Sobre o leproso purificado."
           }
         },
         {
           "id": "c217",
           "title": {
-            "la": "Caput XVII. De transitu discipulorum per sata."
+            "la": "Caput XVII. De transitu discipulorum per sata.",
+            "pt-BR": "Capítulo XVII. Sobre a passagem dos discípulos pelas plantações."
           }
         },
         {
           "id": "c218",
           "title": {
-            "la": "Caput XVIII. De immundo spiritu exeunte ab homine."
+            "la": "Caput XVIII. De immundo spiritu exeunte ab homine.",
+            "pt-BR": "Capítulo XVIII. Sobre o espírito impuro que sai do homem."
           }
         },
         {
           "id": "c219",
           "title": {
-            "la": "Caput XIX. De forti et vasis ejus."
+            "la": "Caput XIX. De forti et vasis ejus.",
+            "pt-BR": "Capítulo XIX. Sobre o homem forte e seus bens."
           }
         },
         {
           "id": "c220",
           "title": {
-            "la": "Caput XX. De seminatore et semine."
+            "la": "Caput XX. De seminatore et semine.",
+            "pt-BR": "Capítulo XX. Sobre o semeador e a semente."
           }
         },
         {
           "id": "c221",
           "title": {
-            "la": "Caput XXI. De inimico, qui superseminavit zizania."
+            "la": "Caput XXI. De inimico, qui superseminavit zizania.",
+            "pt-BR": "Capítulo XXI. Sobre o inimigo que semeou joio por cima."
           }
         },
         {
           "id": "c222",
           "title": {
-            "la": "Caput XXII. De grano sinapis."
+            "la": "Caput XXII. De grano sinapis.",
+            "pt-BR": "Capítulo XXII. Sobre o grão de mostarda."
           }
         },
         {
           "id": "c223",
           "title": {
-            "la": "Caput XXIII. De fermento abscondito in tribus satis farinae."
+            "la": "Caput XXIII. De fermento abscondito in tribus satis farinae.",
+            "pt-BR": "Capítulo XXIII. Sobre o fermento escondido em três medidas de farinha."
           }
         },
         {
           "id": "c224",
           "title": {
-            "la": "Caput XXIV. De thesauro abscondito in agro."
+            "la": "Caput XXIV. De thesauro abscondito in agro.",
+            "pt-BR": "Capítulo XXIV. Sobre o tesouro escondido no campo."
           }
         },
         {
           "id": "c225",
           "title": {
-            "la": "Caput XXV. De homine negotiatore quaerente bonas margaritas."
+            "la": "Caput XXV. De homine negotiatore quaerente bonas margaritas.",
+            "pt-BR": "Capítulo XXV. Sobre o comerciante que procura boas pérolas."
           }
         },
         {
           "id": "c226",
           "title": {
-            "la": "Caput XXVI. De sagena missa in mare."
+            "la": "Caput XXVI. De sagena missa in mare.",
+            "pt-BR": "Capítulo XXVI. Sobre a rede lançada ao mar."
           }
         },
         {
           "id": "c227",
           "title": {
-            "la": "Caput XXVII. De Chananaea, et filia ejus sanata."
+            "la": "Caput XXVII. De Chananaea, et filia ejus sanata.",
+            "pt-BR": "Capítulo XXVII. Sobre a cananeia e sua filha curada."
           }
         },
         {
           "id": "c228",
           "title": {
-            "la": "Caput XXVIII. De lunatico a daemone liberato."
+            "la": "Caput XXVIII. De lunatico a daemone liberato.",
+            "pt-BR": "Capítulo XXVIII. Sobre o lunático libertado do demônio."
           }
         },
         {
           "id": "c229",
           "title": {
-            "la": "Caput XXIX. De rege, qui posuit rationem cum servis suis."
+            "la": "Caput XXIX. De rege, qui posuit rationem cum servis suis.",
+            "pt-BR": "Capítulo XXIX. Sobre o rei que acertou contas com seus servos."
           }
         },
         {
           "id": "c230",
           "title": {
-            "la": "Caput XXX. De operariis in vinea."
+            "la": "Caput XXX. De operariis in vinea.",
+            "pt-BR": "Capítulo XXX. Sobre os trabalhadores na vinha."
           }
         },
         {
           "id": "c231",
           "title": {
-            "la": "Caput XXXI. De filio, qui vineam intrare recusavit."
+            "la": "Caput XXXI. De filio, qui vineam intrare recusavit.",
+            "pt-BR": "Capítulo XXXI. Sobre o filho que se recusou a entrar na vinha."
           }
         },
         {
           "id": "c232",
           "title": {
-            "la": "Caput XXXII. De rege, qui fecit nuptias filio suo."
+            "la": "Caput XXXII. De rege, qui fecit nuptias filio suo.",
+            "pt-BR": "Capítulo XXXII. Sobre o rei que celebrou as núpcias de seu filho."
           }
         },
         {
           "id": "c233",
           "title": {
-            "la": "Caput XXXIII. De die judicii."
+            "la": "Caput XXXIII. De die judicii.",
+            "pt-BR": "Capítulo XXXIII. Sobre o dia do juízo."
           }
         },
         {
           "id": "c234",
           "title": {
-            "la": "Caput XXXIV. De decem virginibus."
+            "la": "Caput XXXIV. De decem virginibus.",
+            "pt-BR": "Capítulo XXXIV. Sobre as dez virgens."
           }
         },
         {
           "id": "c235",
           "title": {
-            "la": "Caput XXXV. De homine, qui tradidit servis suis bona sua."
+            "la": "Caput XXXV. De homine, qui tradidit servis suis bona sua.",
+            "pt-BR": "Capítulo XXXV. Sobre o homem que entregou seus bens a seus servos."
           }
         }
       ]
@@ -1539,61 +1791,71 @@
     {
       "id": "g12",
       "title": {
-        "la": "Liber tertius. In marcum"
+        "la": "Liber tertius. In marcum",
+        "pt-BR": "Livro terceiro. Sobre Marcos"
       },
       "children": [
         {
           "id": "c236",
           "title": {
-            "la": "Caput I. De homine habente manum aridam."
+            "la": "Caput I. De homine habente manum aridam.",
+            "pt-BR": "Capítulo I. Sobre o homem que tinha a mão seca."
           }
         },
         {
           "id": "c237",
           "title": {
-            "la": "Caput II. De daemoniaco possesso a legione."
+            "la": "Caput II. De daemoniaco possesso a legione.",
+            "pt-BR": "Capítulo II. Sobre o endemoninhado possuído pela legião."
           }
         },
         {
           "id": "c238",
           "title": {
-            "la": "Caput III. De discipulis requiescentibus in aeserto."
+            "la": "Caput III. De discipulis requiescentibus in aeserto.",
+            "pt-BR": "Capítulo III. Sobre os discípulos que repousavam no deserto."
           }
         },
         {
           "id": "c239",
           "title": {
-            "la": "Caput IV. De navi in mari."
+            "la": "Caput IV. De navi in mari.",
+            "pt-BR": "Capítulo IV. Sobre a barca no mar."
           }
         },
         {
           "id": "c240",
           "title": {
-            "la": "Caput V. De surdo et muto sanato."
+            "la": "Caput V. De surdo et muto sanato.",
+            "pt-BR": "Capítulo V. Sobre o surdo e mudo curado."
           }
         },
         {
           "id": "c241",
           "title": {
-            "la": "Caput VI. De septem panibus et paucis pisciculis, et quatuor millibus hominum satiatis."
+            "la": "Caput VI. De septem panibus et paucis pisciculis, et quatuor millibus hominum satiatis.",
+            "pt-BR": "Capítulo VI. Sobre os sete pães, os poucos peixinhos e os quatro mil homens saciados."
           }
         },
         {
           "id": "c242",
           "title": {
-            "la": "Caput VII. De fermento Pharisaeorum et Herodis."
+            "la": "Caput VII. De fermento Pharisaeorum et Herodis.",
+            "pt-BR": "Capítulo VII. Sobre o fermento dos fariseus e de Herodes."
           }
         },
         {
           "id": "c243",
           "title": {
-            "la": "Caput VIII. De manu, et pede scandalizante hominem."
+            "la": "Caput VIII. De manu, et pede scandalizante hominem.",
+            "pt-BR": "Capítulo VIII. Sobre a mão e o pé que fazem o homem tropeçar."
           }
         },
         {
           "id": "c244",
           "title": {
-            "la": "Caput IX. De paralytico demisso per tegulas ante Jesum."
+            "la": "Caput IX. De paralytico demisso per tegulas ante Jesum.",
+            "pt-BR": "Capítulo IX. Sobre o paralítico descido pelo telhado diante de Jesus."
           }
         }
       ]
@@ -1601,187 +1863,218 @@
     {
       "id": "g13",
       "title": {
-        "la": "Liber quartus. In lucam"
+        "la": "Liber quartus. In lucam",
+        "pt-BR": "Livro quarto. Sobre Lucas"
       },
       "children": [
         {
           "id": "c245",
           "title": {
-            "la": "Caput i-ii. De viro et muliere curatis."
+            "la": "Caput i-ii. De viro et muliere curatis.",
+            "pt-BR": "Capítulo I-II. Sobre o homem e a mulher curados."
           }
         },
         {
           "id": "c246",
           "title": {
-            "la": "Caput III. De commissura, et vestimento novo, et de utribus et vino."
+            "la": "Caput III. De commissura, et vestimento novo, et de utribus et vino.",
+            "pt-BR": "Capítulo III. Sobre o remendo, a veste nova, os odres e o vinho."
           }
         },
         {
           "id": "c247",
           "title": {
-            "la": "Caput IV. De electione duodecim apostolorum."
+            "la": "Caput IV. De electione duodecim apostolorum.",
+            "pt-BR": "Capítulo IV. Sobre a escolha dos doze apóstolos."
           }
         },
         {
           "id": "c248",
           "title": {
-            "la": "Caput V. De arbore et ejus fructu."
+            "la": "Caput V. De arbore et ejus fructu.",
+            "pt-BR": "Capítulo V. Sobre a árvore e seu fruto."
           }
         },
         {
           "id": "c249",
           "title": {
-            "la": "Caput VI. De servo centurionis."
+            "la": "Caput VI. De servo centurionis.",
+            "pt-BR": "Capítulo VI. Sobre o servo do centurião."
           }
         },
         {
           "id": "c250",
           "title": {
-            "la": "Caput VII. De muliere et Simone leproso."
+            "la": "Caput VII. De muliere et Simone leproso.",
+            "pt-BR": "Capítulo VII. Sobre a mulher e Simão, o leproso."
           }
         },
         {
           "id": "c251",
           "title": {
-            "la": "Caput VIII. De duobus debitoribus."
+            "la": "Caput VIII. De duobus debitoribus.",
+            "pt-BR": "Capítulo VIII. Sobre os dois devedores."
           }
         },
         {
           "id": "c252",
           "title": {
-            "la": "Caput IX. De Jairo archisynagogo, et haemorroissa."
+            "la": "Caput IX. De Jairo archisynagogo, et haemorroissa.",
+            "pt-BR": "Capítulo IX. Sobre Jairo, chefe da sinagoga, e a hemorroíssa."
           }
         },
         {
           "id": "c253",
           "title": {
-            "la": "Caput X. De tribus mortuis quos suscitavit Dominus."
+            "la": "Caput X. De tribus mortuis quos suscitavit Dominus.",
+            "pt-BR": "Capítulo X. Sobre os três mortos que o Senhor ressuscitou."
           }
         },
         {
           "id": "c254",
           "title": {
-            "la": "Caput XI. De septuaginta duobus discipulis."
+            "la": "Caput XI. De septuaginta duobus discipulis.",
+            "pt-BR": "Capítulo XI. Sobre os setenta e dois discípulos."
           }
         },
         {
           "id": "c255",
           "title": {
-            "la": "Caput XII. De homine qui incidit in latrones."
+            "la": "Caput XII. De homine qui incidit in latrones.",
+            "pt-BR": "Capítulo XII. Sobre o homem que caiu nas mãos de ladrões."
           }
         },
         {
           "id": "c256",
           "title": {
-            "la": "Caput XIII. De Martha, et Maria sororibus Lazari."
+            "la": "Caput XIII. De Martha, et Maria sororibus Lazari.",
+            "pt-BR": "Capítulo XIII. Sobre Marta e Maria, irmãs de Lázaro."
           }
         },
         {
           "id": "c257",
           "title": {
-            "la": "Caput XIV. De lumborum praecinctione."
+            "la": "Caput XIV. De lumborum praecinctione.",
+            "pt-BR": "Capítulo XIV. Sobre cingir os lombos."
           }
         },
         {
           "id": "c258",
           "title": {
-            "la": "Caput XV. De eunte in via cum adversario."
+            "la": "Caput XV. De eunte in via cum adversario.",
+            "pt-BR": "Capítulo XV. Sobre aquele que vai pelo caminho com seu adversário."
           }
         },
         {
           "id": "c259",
           "title": {
-            "la": "Caput XVI. De ficu plantata in vinea."
+            "la": "Caput XVI. De ficu plantata in vinea.",
+            "pt-BR": "Capítulo XVI. Sobre a figueira plantada na vinha."
           }
         },
         {
           "id": "c260",
           "title": {
-            "la": "Caput XVII. De muliere spiritum infirmitatis habente decem et octo annis."
+            "la": "Caput XVII. De muliere spiritum infirmitatis habente decem et octo annis.",
+            "pt-BR": "Capítulo XVII. Sobre a mulher que havia dezoito anos tinha um espírito de enfermidade."
           }
         },
         {
           "id": "c261",
           "title": {
-            "la": "Caput XVIII. De hydropico sanato."
+            "la": "Caput XVIII. De hydropico sanato.",
+            "pt-BR": "Capítulo XVIII. Sobre o hidrópico curado."
           }
         },
         {
           "id": "c262",
           "title": {
-            "la": "Caput XIX. Invitatus ad nuptias non recumbat in primo loco."
+            "la": "Caput XIX. Invitatus ad nuptias non recumbat in primo loco.",
+            "pt-BR": "Capítulo XIX. Quem for convidado às núpcias não se recline no primeiro lugar."
           }
         },
         {
           "id": "c263",
           "title": {
-            "la": "Caput XX. De homine, qui fecit coenam magnam et vocavit multos."
+            "la": "Caput XX. De homine, qui fecit coenam magnam et vocavit multos.",
+            "pt-BR": "Capítulo XX. Sobre o homem que preparou uma grande ceia e convidou muitos."
           }
         },
         {
           "id": "c264",
           "title": {
-            "la": "Caput XXI. De ove, et drachma perditis."
+            "la": "Caput XXI. De ove, et drachma perditis.",
+            "pt-BR": "Capítulo XXI. Sobre a ovelha e a dracma perdidas."
           }
         },
         {
           "id": "c265",
           "title": {
-            "la": "Caput XXII. De filio prodigo."
+            "la": "Caput XXII. De filio prodigo.",
+            "pt-BR": "Capítulo XXII. Sobre o filho pródigo."
           }
         },
         {
           "id": "c266",
           "title": {
-            "la": "Caput XXIII. De divite et ejus villico."
+            "la": "Caput XXIII. De divite et ejus villico.",
+            "pt-BR": "Capítulo XXIII. Sobre o rico e seu administrador."
           }
         },
         {
           "id": "c267",
           "title": {
-            "la": "Caput XXIV. De divite epulone, et Lazaro mendico."
+            "la": "Caput XXIV. De divite epulone, et Lazaro mendico.",
+            "pt-BR": "Capítulo XXIV. Sobre o rico que se banqueteava e Lázaro, o mendigo."
           }
         },
         {
           "id": "c268",
           "title": {
-            "la": "Caput XXV. De decem leprosis mundatis."
+            "la": "Caput XXV. De decem leprosis mundatis.",
+            "pt-BR": "Capítulo XXV. Sobre os dez leprosos purificados."
           }
         },
         {
           "id": "c269",
           "title": {
-            "la": "Caput XXVI. De duobus in agro, quorum unus assumetur, et alter relinquetur."
+            "la": "Caput XXVI. De duobus in agro, quorum unus assumetur, et alter relinquetur.",
+            "pt-BR": "Capítulo XXVI. Sobre os dois no campo, dos quais um será levado e o outro deixado."
           }
         },
         {
           "id": "c270",
           "title": {
-            "la": "Caput XXVII. De Pharisae et publicano orantibus."
+            "la": "Caput XXVII. De Pharisae et publicano orantibus.",
+            "pt-BR": "Capítulo XXVII. Sobre o fariseu e o publicano em oração."
           }
         },
         {
           "id": "c271",
           "title": {
-            "la": "Caput XXVIII. De caeco juxta viam illuminato."
+            "la": "Caput XXVIII. De caeco juxta viam illuminato.",
+            "pt-BR": "Capítulo XXVIII. Sobre o cego que recebeu a visão junto ao caminho."
           }
         },
         {
           "id": "c272",
           "title": {
-            "la": "Caput XXIX. De Zachaeo."
+            "la": "Caput XXIX. De Zachaeo.",
+            "pt-BR": "Capítulo XXIX. Sobre Zaqueu."
           }
         },
         {
           "id": "c273",
           "title": {
-            "la": "Caput XXX. De Domino flente super Jerusalem."
+            "la": "Caput XXX. De Domino flente super Jerusalem.",
+            "pt-BR": "Capítulo XXX. Sobre o Senhor que chora por Jerusalém."
           }
         },
         {
           "id": "c274",
           "title": {
-            "la": "Caput XXXI. De vinea et agricolis."
+            "la": "Caput XXXI. De vinea et agricolis.",
+            "pt-BR": "Capítulo XXXI. Sobre a vinha e os agricultores."
           }
         }
       ]
@@ -1789,49 +2082,57 @@
     {
       "id": "g14",
       "title": {
-        "la": "Liber quintus. In joannem. (Non est Hugonis, imo nec excerptionum compilatoris.)"
+        "la": "Liber quintus. In joannem. (Non est Hugonis, imo nec excerptionum compilatoris.)",
+        "pt-BR": "Livro quinto. Sobre João. (Não é de Hugo, nem sequer do compilador dos excertos.)"
       },
       "children": [
         {
           "id": "c275",
           "title": {
-            "la": "Capitulum I seu prologus."
+            "la": "Capitulum I seu prologus.",
+            "pt-BR": "Capítulo I ou prólogo."
           }
         },
         {
           "id": "c276",
           "title": {
-            "la": "Capitulum II. (pars 1)"
+            "la": "Capitulum II. (pars 1)",
+            "pt-BR": "Capítulo II. (parte 1)"
           }
         },
         {
           "id": "c277",
           "title": {
-            "la": "Capitulum II. (pars 2)"
+            "la": "Capitulum II. (pars 2)",
+            "pt-BR": "Capítulo II. (parte 2)"
           }
         },
         {
           "id": "c278",
           "title": {
-            "la": "Capitulum II. (pars 3)"
+            "la": "Capitulum II. (pars 3)",
+            "pt-BR": "Capítulo II. (parte 3)"
           }
         },
         {
           "id": "c279",
           "title": {
-            "la": "Capitulum II. (pars 4)"
+            "la": "Capitulum II. (pars 4)",
+            "pt-BR": "Capítulo II. (parte 4)"
           }
         },
         {
           "id": "c280",
           "title": {
-            "la": "Capitulum II. (pars 5)"
+            "la": "Capitulum II. (pars 5)",
+            "pt-BR": "Capítulo II. (parte 5)"
           }
         },
         {
           "id": "c281",
           "title": {
-            "la": "Capitulum II. (pars 6)"
+            "la": "Capitulum II. (pars 6)",
+            "pt-BR": "Capítulo II. (parte 6)"
           }
         }
       ]
@@ -1839,13 +2140,15 @@
     {
       "id": "g15",
       "title": {
-        "la": "Liber sextus allegoriae in epistolam pauli ad romanos"
+        "la": "Liber sextus allegoriae in epistolam pauli ad romanos",
+        "pt-BR": "Livro sexto da alegoria sobre a Epístola de Paulo aos Romanos"
       },
       "children": [
         {
           "id": "c282",
           "title": {
-            "la": "Liber sextus allegoriae in epistolam pauli ad romanos"
+            "la": "Liber sextus allegoriae in epistolam pauli ad romanos",
+            "pt-BR": "Livro sexto da alegoria sobre a Epístola de Paulo aos Romanos"
           }
         }
       ]
@@ -1853,13 +2156,15 @@
     {
       "id": "g16",
       "title": {
-        "la": "Liber septimus. In epistolam pauli ad corinthios primam"
+        "la": "Liber septimus. In epistolam pauli ad corinthios primam",
+        "pt-BR": "Livro sétimo. Sobre a Primeira Epístola de Paulo aos Coríntios"
       },
       "children": [
         {
           "id": "c283",
           "title": {
-            "la": "Liber septimus. In epistolam pauli ad corinthios primam"
+            "la": "Liber septimus. In epistolam pauli ad corinthios primam",
+            "pt-BR": "Livro sétimo. Sobre a Primeira Epístola de Paulo aos Coríntios"
           }
         }
       ]
@@ -1867,13 +2172,15 @@
     {
       "id": "g17",
       "title": {
-        "la": "Liber octavus. In epistolam pauli ad corinthios secundam"
+        "la": "Liber octavus. In epistolam pauli ad corinthios secundam",
+        "pt-BR": "Livro oitavo. Sobre a Segunda Epístola de Paulo aos Coríntios"
       },
       "children": [
         {
           "id": "c284",
           "title": {
-            "la": "Liber octavus. In epistolam pauli ad corinthios secundam"
+            "la": "Liber octavus. In epistolam pauli ad corinthios secundam",
+            "pt-BR": "Livro oitavo. Sobre a Segunda Epístola de Paulo aos Coríntios"
           }
         }
       ]
