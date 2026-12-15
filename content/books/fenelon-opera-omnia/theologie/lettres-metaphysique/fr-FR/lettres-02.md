@@ -96,8 +96,6 @@ D’où vient donc que les hommes sont si indociles et si incrédules sur l’he
 
 1. Dieu auroit pu créer l’homme, sans lui donner la liberté. — 2. On ne peut démontrer l’existence de la liberté, ni par la nature de notre ame, ni par les règles de l’ordre suprême. — 3. L’existence du libre arbitre est d’une évidence irrésistible. — 4. Ceux qui le rejettent dans la spéculation , le supposent sans cesse dans la pratique. — 5. Nous sommes évidemment libres, dans tous les cas où nous délibérons avant d’agir. — 6. L’homme n’est libre , ni à l’égard du bien pris en général, ni à l’égard du souverain bien clairement connu. — 7. Funestes conséquences du fatalisme. — 8. Dieu a pu, sans blesser l’ordre, créer l’homme libre. — 9. Dieu n’étant pas tenu à produire le plus parfait, a pu créer l’homme peccable. — 10. Dieu, en donnant à l’homme la liberté, lui accorde les secours nécessaires pour en bien user. — 11. La liberté de l’homme lui donne un merveilleux trait de ressemblance avec Dieu. — 12. Par la liberté, l’homme se trouve en état de mériter. — 13. En donnant à l’homme la liberté, Dieu fait tout à la fois éclater sa miséricorde et sa justice. — 14. Conclusion sur les trois questions proposées.
 
-[^ch6]: Ce titre est marqué un peu plus bas (n° 3) dans toutes les éditions précédentes; mais il semble plus naturellement placé en cet endroit. Nous nous sommes d’autant plus facilement permis cette légère correction, que cette Lettre n’a pas été publiée par Fénelon lui-même, mais après sa mort, par le marquis, son petit-neveu. (*Note de l’Editeur.*)
-
 [^1]: *Prov.* xvi. 4.
 
 [^2]: *Exod.* xx. 5. xxxiv. 14.
