@@ -15,13 +15,19 @@
   },
   "composed": 1875,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "manning/internal-mission-holy-ghost",
   "editions": {
     "en-US": {
       "editor": "Henry Edward Manning (London: Burns and Oates, 1875; 1904 reprint)",
       "year": 1904
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,109 +44,127 @@
     {
       "id": "dedication",
       "title": {
-        "en-US": "To the Oblates of St. Charles"
+        "en-US": "To the Oblates of St. Charles",
+        "pt-BR": "Aos Oblatos de São Carlos"
       }
     },
     {
       "id": "chapter-1",
       "title": {
-        "en-US": "Chapter 1. Grace the Work of a Person"
+        "en-US": "Chapter 1. Grace the Work of a Person",
+        "pt-BR": "Capítulo 1. A graça, obra de uma Pessoa"
       }
     },
     {
       "id": "chapter-2",
       "title": {
-        "en-US": "Chapter 2. Salvation by Grace"
+        "en-US": "Chapter 2. Salvation by Grace",
+        "pt-BR": "Capítulo 2. A salvação pela graça"
       }
     },
     {
       "id": "chapter-3",
       "title": {
-        "en-US": "Chapter 3. The Virtue of Faith"
+        "en-US": "Chapter 3. The Virtue of Faith",
+        "pt-BR": "Capítulo 3. A virtude da fé"
       }
     },
     {
       "id": "chapter-4",
       "title": {
-        "en-US": "Chapter 4. The Virtue of Hope"
+        "en-US": "Chapter 4. The Virtue of Hope",
+        "pt-BR": "Capítulo 4. A virtude da esperança"
       }
     },
     {
       "id": "chapter-5",
       "title": {
-        "en-US": "Chapter 5. The Virtue of Charity"
+        "en-US": "Chapter 5. The Virtue of Charity",
+        "pt-BR": "Capítulo 5. A virtude da caridade"
       }
     },
     {
       "id": "chapter-6",
       "title": {
-        "en-US": "Chapter 6. The Glory of Sons"
+        "en-US": "Chapter 6. The Glory of Sons",
+        "pt-BR": "Capítulo 6. A glória dos filhos"
       }
     },
     {
       "id": "chapter-7",
       "title": {
-        "en-US": "Chapter 7. The Seven Gifts of the Holy Ghost"
+        "en-US": "Chapter 7. The Seven Gifts of the Holy Ghost",
+        "pt-BR": "Capítulo 7. Os sete dons do Espírito Santo"
       }
     },
     {
       "id": "chapter-8",
       "title": {
-        "en-US": "Chapter 8. The Gift of Holy Fear"
+        "en-US": "Chapter 8. The Gift of Holy Fear",
+        "pt-BR": "Capítulo 8. O dom do santo temor"
       }
     },
     {
       "id": "chapter-9",
       "title": {
-        "en-US": "Chapter 9. The Gift of Piety"
+        "en-US": "Chapter 9. The Gift of Piety",
+        "pt-BR": "Capítulo 9. O dom da piedade"
       }
     },
     {
       "id": "chapter-10",
       "title": {
-        "en-US": "Chapter 10. The Gift of Fortitude"
+        "en-US": "Chapter 10. The Gift of Fortitude",
+        "pt-BR": "Capítulo 10. O dom da fortaleza"
       }
     },
     {
       "id": "chapter-11",
       "title": {
-        "en-US": "Chapter 11. The Gift of Science"
+        "en-US": "Chapter 11. The Gift of Science",
+        "pt-BR": "Capítulo 11. O dom da ciência"
       }
     },
     {
       "id": "chapter-12",
       "title": {
-        "en-US": "Chapter 12. The Gift of Counsel"
+        "en-US": "Chapter 12. The Gift of Counsel",
+        "pt-BR": "Capítulo 12. O dom do conselho"
       }
     },
     {
       "id": "chapter-13",
       "title": {
-        "en-US": "Chapter 13. The Gift of Understanding"
+        "en-US": "Chapter 13. The Gift of Understanding",
+        "pt-BR": "Capítulo 13. O dom do entendimento"
       }
     },
     {
       "id": "chapter-14",
       "title": {
-        "en-US": "Chapter 14. The Gift of Wisdom"
+        "en-US": "Chapter 14. The Gift of Wisdom",
+        "pt-BR": "Capítulo 14. O dom da sabedoria"
       }
     },
     {
       "id": "chapter-15",
       "title": {
-        "en-US": "Chapter 15. The Fruits of the Spirit"
+        "en-US": "Chapter 15. The Fruits of the Spirit",
+        "pt-BR": "Capítulo 15. Os frutos do Espírito"
       }
     },
     {
       "id": "chapter-16",
       "title": {
-        "en-US": "Chapter 16. The Beatitudes"
+        "en-US": "Chapter 16. The Beatitudes",
+        "pt-BR": "Capítulo 16. As bem-aventuranças"
       }
     },
     {
       "id": "chapter-17",
       "title": {
-        "en-US": "Chapter 17. Devotion to the Holy Ghost"
+        "en-US": "Chapter 17. Devotion to the Holy Ghost",
+        "pt-BR": "Capítulo 17. A devoção ao Espírito Santo"
       }
     }
   ]
