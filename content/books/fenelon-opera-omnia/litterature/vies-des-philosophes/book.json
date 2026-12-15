@@ -18,20 +18,26 @@
   },
   "composed": "1690–1700",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/vies-des-philosophes",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvrescomplte07fn",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 7, p. 5–84; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 7, p. 5–84; archive.org OCR (ABBYY). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary; period spelling kept. Residual OCR errors remain (see PROBLEMS.md). Authorship doubtful.",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -41,139 +47,162 @@
     {
       "id": "01-thales",
       "title": {
-        "fr-FR": "Thalès"
+        "fr-FR": "Thalès",
+        "pt-BR": "Tales"
       }
     },
     {
       "id": "02-solon",
       "title": {
-        "fr-FR": "Solon"
+        "fr-FR": "Solon",
+        "pt-BR": "Sólon"
       }
     },
     {
       "id": "03-pittacus",
       "title": {
-        "fr-FR": "Pittacus"
+        "fr-FR": "Pittacus",
+        "pt-BR": "Pítaco"
       }
     },
     {
       "id": "04-periandre",
       "title": {
-        "fr-FR": "Périandre"
+        "fr-FR": "Périandre",
+        "pt-BR": "Periandro"
       }
     },
     {
       "id": "05-chilon",
       "title": {
-        "fr-FR": "Chilon"
+        "fr-FR": "Chilon",
+        "pt-BR": "Quílon"
       }
     },
     {
       "id": "06-cleobule",
       "title": {
-        "fr-FR": "Cléobule"
+        "fr-FR": "Cléobule",
+        "pt-BR": "Cleóbulo"
       }
     },
     {
       "id": "07-epimenide",
       "title": {
-        "fr-FR": "Épiménide"
+        "fr-FR": "Épiménide",
+        "pt-BR": "Epimênides"
       }
     },
     {
       "id": "08-anacharsis",
       "title": {
-        "fr-FR": "Anacharsis"
+        "fr-FR": "Anacharsis",
+        "pt-BR": "Anacársis"
       }
     },
     {
       "id": "09-pythagore",
       "title": {
-        "fr-FR": "Pythagore"
+        "fr-FR": "Pythagore",
+        "pt-BR": "Pitágoras"
       }
     },
     {
       "id": "10-heraclite",
       "title": {
-        "fr-FR": "Héraclite"
+        "fr-FR": "Héraclite",
+        "pt-BR": "Heráclito"
       }
     },
     {
       "id": "11-anaxagoras",
       "title": {
-        "fr-FR": "Anaxagoras"
+        "fr-FR": "Anaxagoras",
+        "pt-BR": "Anaxágoras"
       }
     },
     {
       "id": "12-democrite",
       "title": {
-        "fr-FR": "Démocrite"
+        "fr-FR": "Démocrite",
+        "pt-BR": "Demócrito"
       }
     },
     {
       "id": "13-empedocle",
       "title": {
-        "fr-FR": "Empédocle"
+        "fr-FR": "Empédocle",
+        "pt-BR": "Empédocles"
       }
     },
     {
       "id": "14-socrate",
       "title": {
-        "fr-FR": "Socrate"
+        "fr-FR": "Socrate",
+        "pt-BR": "Sócrates"
       }
     },
     {
       "id": "15-platon",
       "title": {
-        "fr-FR": "Platon"
+        "fr-FR": "Platon",
+        "pt-BR": "Platão"
       }
     },
     {
       "id": "16-antisthene",
       "title": {
-        "fr-FR": "Antisthène"
+        "fr-FR": "Antisthène",
+        "pt-BR": "Antístenes"
       }
     },
     {
       "id": "17-aristippe",
       "title": {
-        "fr-FR": "Aristippe"
+        "fr-FR": "Aristippe",
+        "pt-BR": "Aristipo"
       }
     },
     {
       "id": "18-aristote",
       "title": {
-        "fr-FR": "Aristote"
+        "fr-FR": "Aristote",
+        "pt-BR": "Aristóteles"
       }
     },
     {
       "id": "19-xenocrate",
       "title": {
-        "fr-FR": "Xénocrate"
+        "fr-FR": "Xénocrate",
+        "pt-BR": "Xenócrates"
       }
     },
     {
       "id": "20-diogene",
       "title": {
-        "fr-FR": "Diogène"
+        "fr-FR": "Diogène",
+        "pt-BR": "Diógenes"
       }
     },
     {
       "id": "21-crates",
       "title": {
-        "fr-FR": "Crates"
+        "fr-FR": "Crates",
+        "pt-BR": "Crates"
       }
     },
     {
       "id": "22-epicure",
       "title": {
-        "fr-FR": "Épicure"
+        "fr-FR": "Épicure",
+        "pt-BR": "Epicuro"
       }
     },
     {
       "id": "23-zenon",
       "title": {
-        "fr-FR": "Zénon"
+        "fr-FR": "Zénon",
+        "pt-BR": "Zenão"
       }
     }
   ]
