@@ -15,7 +15,8 @@
   },
   "composed": 1847,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "deharbe/complete-catechism",
   "editions": {
@@ -23,6 +24,11 @@
       "translator": "John Fander",
       "editor": "James J. Fox and Thomas McMillan",
       "year": 1924
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -36,301 +42,351 @@
     {
       "id": "preface",
       "title": {
-        "en-US": "Preface to the Sixth American Edition"
+        "en-US": "Preface to the Sixth American Edition",
+        "pt-BR": "Prefácio à sexta edição americana"
       }
     },
     {
       "id": "history-introduction",
       "title": {
-        "en-US": "A Short History of Revealed Religion: Introduction"
+        "en-US": "A Short History of Revealed Religion: Introduction",
+        "pt-BR": "Breve história da religião revelada: Introdução"
       }
     },
     {
       "id": "history-before-christ",
       "title": {
-        "en-US": "A Short History of Revealed Religion: Before Christ"
+        "en-US": "A Short History of Revealed Religion: Before Christ",
+        "pt-BR": "Breve história da religião revelada: Antes de Cristo"
       }
     },
     {
       "id": "history-of-christ",
       "title": {
-        "en-US": "A Short History of Revealed Religion: The History of Christ"
+        "en-US": "A Short History of Revealed Religion: The History of Christ",
+        "pt-BR": "Breve história da religião revelada: A história de Cristo"
       }
     },
     {
       "id": "history-of-the-church",
       "title": {
-        "en-US": "A Short History of Revealed Religion: The History of the Church of Christ"
+        "en-US": "A Short History of Revealed Religion: The History of the Church of Christ",
+        "pt-BR": "Breve história da religião revelada: A história da Igreja de Cristo"
       }
     },
     {
       "id": "history-concluding-remarks",
       "title": {
-        "en-US": "A Short History of Revealed Religion: Concluding Remarks and the Historical Evidences of the Truth of Our Religion"
+        "en-US": "A Short History of Revealed Religion: Concluding Remarks and the Historical Evidences of the Truth of Our Religion",
+        "pt-BR": "Breve história da religião revelada: Considerações finais e provas históricas da verdade de nossa religião"
       }
     },
     {
       "id": "introduction",
       "title": {
-        "en-US": "Introduction: On the End of Man"
+        "en-US": "Introduction: On the End of Man",
+        "pt-BR": "Introdução: Do fim do homem"
       }
     },
     {
       "id": "faith-in-general",
       "title": {
-        "en-US": "Part I, Faith: Chapter I, Faith in General"
+        "en-US": "Part I, Faith: Chapter I, Faith in General",
+        "pt-BR": "Parte I, Fé: Capítulo I, Da fé em geral"
       }
     },
     {
       "id": "article-01",
       "title": {
-        "en-US": "Part I, Faith: The First Article of the Creed"
+        "en-US": "Part I, Faith: The First Article of the Creed",
+        "pt-BR": "Parte I, Fé: O primeiro artigo do Credo"
       }
     },
     {
       "id": "article-02",
       "title": {
-        "en-US": "Part I, Faith: The Second Article of the Creed"
+        "en-US": "Part I, Faith: The Second Article of the Creed",
+        "pt-BR": "Parte I, Fé: O segundo artigo do Credo"
       }
     },
     {
       "id": "article-03",
       "title": {
-        "en-US": "Part I, Faith: The Third Article of the Creed"
+        "en-US": "Part I, Faith: The Third Article of the Creed",
+        "pt-BR": "Parte I, Fé: O terceiro artigo do Credo"
       }
     },
     {
       "id": "article-04",
       "title": {
-        "en-US": "Part I, Faith: The Fourth Article of the Creed"
+        "en-US": "Part I, Faith: The Fourth Article of the Creed",
+        "pt-BR": "Parte I, Fé: O quarto artigo do Credo"
       }
     },
     {
       "id": "article-05",
       "title": {
-        "en-US": "Part I, Faith: The Fifth Article of the Creed"
+        "en-US": "Part I, Faith: The Fifth Article of the Creed",
+        "pt-BR": "Parte I, Fé: O quinto artigo do Credo"
       }
     },
     {
       "id": "article-06",
       "title": {
-        "en-US": "Part I, Faith: The Sixth Article of the Creed"
+        "en-US": "Part I, Faith: The Sixth Article of the Creed",
+        "pt-BR": "Parte I, Fé: O sexto artigo do Credo"
       }
     },
     {
       "id": "article-07",
       "title": {
-        "en-US": "Part I, Faith: The Seventh Article of the Creed"
+        "en-US": "Part I, Faith: The Seventh Article of the Creed",
+        "pt-BR": "Parte I, Fé: O sétimo artigo do Credo"
       }
     },
     {
       "id": "article-08",
       "title": {
-        "en-US": "Part I, Faith: The Eighth Article of the Creed"
+        "en-US": "Part I, Faith: The Eighth Article of the Creed",
+        "pt-BR": "Parte I, Fé: O oitavo artigo do Credo"
       }
     },
     {
       "id": "article-09",
       "title": {
-        "en-US": "Part I, Faith: The Ninth Article of the Creed"
+        "en-US": "Part I, Faith: The Ninth Article of the Creed",
+        "pt-BR": "Parte I, Fé: O nono artigo do Credo"
       }
     },
     {
       "id": "article-10",
       "title": {
-        "en-US": "Part I, Faith: The Tenth Article of the Creed"
+        "en-US": "Part I, Faith: The Tenth Article of the Creed",
+        "pt-BR": "Parte I, Fé: O décimo artigo do Credo"
       }
     },
     {
       "id": "article-11",
       "title": {
-        "en-US": "Part I, Faith: The Eleventh Article of the Creed"
+        "en-US": "Part I, Faith: The Eleventh Article of the Creed",
+        "pt-BR": "Parte I, Fé: O décimo primeiro artigo do Credo"
       }
     },
     {
       "id": "article-12",
       "title": {
-        "en-US": "Part I, Faith: The Twelfth Article of the Creed"
+        "en-US": "Part I, Faith: The Twelfth Article of the Creed",
+        "pt-BR": "Parte I, Fé: O décimo segundo artigo do Credo"
       }
     },
     {
       "id": "commandments-and-charity",
       "title": {
-        "en-US": "Part II, The Commandments: Chapter I, The Commandments in General and the Chief Commandment of Charity"
+        "en-US": "Part II, The Commandments: Chapter I, The Commandments in General and the Chief Commandment of Charity",
+        "pt-BR": "Parte II, Os mandamentos: Capítulo I, Dos mandamentos em geral e do principal mandamento da caridade"
       }
     },
     {
       "id": "ten-commandments",
       "title": {
-        "en-US": "Part II, The Commandments: The Ten Commandments of God"
+        "en-US": "Part II, The Commandments: The Ten Commandments of God",
+        "pt-BR": "Parte II, Os mandamentos: Os dez mandamentos de Deus"
       }
     },
     {
       "id": "commandment-01",
       "title": {
-        "en-US": "Part II, The Commandments: The First Commandment of God"
+        "en-US": "Part II, The Commandments: The First Commandment of God",
+        "pt-BR": "Parte II, Os mandamentos: O primeiro mandamento de Deus"
       }
     },
     {
       "id": "commandment-02",
       "title": {
-        "en-US": "Part II, The Commandments: The Second Commandment of God"
+        "en-US": "Part II, The Commandments: The Second Commandment of God",
+        "pt-BR": "Parte II, Os mandamentos: O segundo mandamento de Deus"
       }
     },
     {
       "id": "commandment-03",
       "title": {
-        "en-US": "Part II, The Commandments: The Third Commandment of God"
+        "en-US": "Part II, The Commandments: The Third Commandment of God",
+        "pt-BR": "Parte II, Os mandamentos: O terceiro mandamento de Deus"
       }
     },
     {
       "id": "commandment-04",
       "title": {
-        "en-US": "Part II, The Commandments: The Fourth Commandment of God"
+        "en-US": "Part II, The Commandments: The Fourth Commandment of God",
+        "pt-BR": "Parte II, Os mandamentos: O quarto mandamento de Deus"
       }
     },
     {
       "id": "commandment-05",
       "title": {
-        "en-US": "Part II, The Commandments: The Fifth Commandment of God"
+        "en-US": "Part II, The Commandments: The Fifth Commandment of God",
+        "pt-BR": "Parte II, Os mandamentos: O quinto mandamento de Deus"
       }
     },
     {
       "id": "commandment-06-09",
       "title": {
-        "en-US": "Part II, The Commandments: The Sixth and Ninth Commandments of God"
+        "en-US": "Part II, The Commandments: The Sixth and Ninth Commandments of God",
+        "pt-BR": "Parte II, Os mandamentos: O sexto e o nono mandamentos de Deus"
       }
     },
     {
       "id": "commandment-07",
       "title": {
-        "en-US": "Part II, The Commandments: The Seventh Commandment of God"
+        "en-US": "Part II, The Commandments: The Seventh Commandment of God",
+        "pt-BR": "Parte II, Os mandamentos: O sétimo mandamento de Deus"
       }
     },
     {
       "id": "commandment-08",
       "title": {
-        "en-US": "Part II, The Commandments: The Eighth Commandment of God"
+        "en-US": "Part II, The Commandments: The Eighth Commandment of God",
+        "pt-BR": "Parte II, Os mandamentos: O oitavo mandamento de Deus"
       }
     },
     {
       "id": "commandment-10",
       "title": {
-        "en-US": "Part II, The Commandments: The Tenth Commandment of God"
+        "en-US": "Part II, The Commandments: The Tenth Commandment of God",
+        "pt-BR": "Parte II, Os mandamentos: O décimo mandamento de Deus"
       }
     },
     {
       "id": "church-commandments",
       "title": {
-        "en-US": "Part II, The Commandments: Chapter III, The Six Commandments of the Church"
+        "en-US": "Part II, The Commandments: Chapter III, The Six Commandments of the Church",
+        "pt-BR": "Parte II, Os mandamentos: Capítulo III, Os seis mandamentos da Igreja"
       }
     },
     {
       "id": "church-commandment-01",
       "title": {
-        "en-US": "Part II, The Commandments: The First Commandment of the Church"
+        "en-US": "Part II, The Commandments: The First Commandment of the Church",
+        "pt-BR": "Parte II, Os mandamentos: O primeiro mandamento da Igreja"
       }
     },
     {
       "id": "church-commandment-02",
       "title": {
-        "en-US": "Part II, The Commandments: The Second Commandment of the Church"
+        "en-US": "Part II, The Commandments: The Second Commandment of the Church",
+        "pt-BR": "Parte II, Os mandamentos: O segundo mandamento da Igreja"
       }
     },
     {
       "id": "church-commandment-03-06",
       "title": {
-        "en-US": "Part II, The Commandments: The Third, Fourth, Fifth and Sixth Commandments of the Church"
+        "en-US": "Part II, The Commandments: The Third, Fourth, Fifth and Sixth Commandments of the Church",
+        "pt-BR": "Parte II, Os mandamentos: O terceiro, o quarto, o quinto e o sexto mandamentos da Igreja"
       }
     },
     {
       "id": "sin",
       "title": {
-        "en-US": "Part II, The Commandments: Chapter IV, Sin"
+        "en-US": "Part II, The Commandments: Chapter IV, Sin",
+        "pt-BR": "Parte II, Os mandamentos: Capítulo IV, Do pecado"
       }
     },
     {
       "id": "virtue",
       "title": {
-        "en-US": "Part II, The Commandments: Chapter V, Virtue and Christian Perfection"
+        "en-US": "Part II, The Commandments: Chapter V, Virtue and Christian Perfection",
+        "pt-BR": "Parte II, Os mandamentos: Capítulo V, Da virtude e da perfeição cristã"
       }
     },
     {
       "id": "grace",
       "title": {
-        "en-US": "Part III, The Means of Grace: Chapter I, Grace in General"
+        "en-US": "Part III, The Means of Grace: Chapter I, Grace in General",
+        "pt-BR": "Parte III, Os meios da graça: Capítulo I, Da graça em geral"
       }
     },
     {
       "id": "sacraments",
       "title": {
-        "en-US": "Part III, The Means of Grace: Chapter II, The Sacraments"
+        "en-US": "Part III, The Means of Grace: Chapter II, The Sacraments",
+        "pt-BR": "Parte III, Os meios da graça: Capítulo II, Dos sacramentos"
       }
     },
     {
       "id": "baptism",
       "title": {
-        "en-US": "Part III, The Means of Grace: Baptism"
+        "en-US": "Part III, The Means of Grace: Baptism",
+        "pt-BR": "Parte III, Os meios da graça: Batismo"
       }
     },
     {
       "id": "confirmation",
       "title": {
-        "en-US": "Part III, The Means of Grace: Confirmation"
+        "en-US": "Part III, The Means of Grace: Confirmation",
+        "pt-BR": "Parte III, Os meios da graça: Confirmação"
       }
     },
     {
       "id": "eucharist",
       "title": {
-        "en-US": "Part III, The Means of Grace: The Holy Eucharist"
+        "en-US": "Part III, The Means of Grace: The Holy Eucharist",
+        "pt-BR": "Parte III, Os meios da graça: A Santíssima Eucaristia"
       }
     },
     {
       "id": "penance",
       "title": {
-        "en-US": "Part III, The Means of Grace: Penance"
+        "en-US": "Part III, The Means of Grace: Penance",
+        "pt-BR": "Parte III, Os meios da graça: Penitência"
       }
     },
     {
       "id": "extreme-unction",
       "title": {
-        "en-US": "Part III, The Means of Grace: Extreme Unction"
+        "en-US": "Part III, The Means of Grace: Extreme Unction",
+        "pt-BR": "Parte III, Os meios da graça: Extrema-Unção"
       }
     },
     {
       "id": "holy-orders",
       "title": {
-        "en-US": "Part III, The Means of Grace: Holy Orders"
+        "en-US": "Part III, The Means of Grace: Holy Orders",
+        "pt-BR": "Parte III, Os meios da graça: Ordem"
       }
     },
     {
       "id": "matrimony",
       "title": {
-        "en-US": "Part III, The Means of Grace: Matrimony"
+        "en-US": "Part III, The Means of Grace: Matrimony",
+        "pt-BR": "Parte III, Os meios da graça: Matrimônio"
       }
     },
     {
       "id": "prayer",
       "title": {
-        "en-US": "Part III, The Means of Grace: Chapter III, Prayer"
+        "en-US": "Part III, The Means of Grace: Chapter III, Prayer",
+        "pt-BR": "Parte III, Os meios da graça: Capítulo III, Da oração"
       }
     },
     {
       "id": "sacramentals",
       "title": {
-        "en-US": "Part III, The Means of Grace: Chapter IV, Sacramentals"
+        "en-US": "Part III, The Means of Grace: Chapter IV, Sacramentals",
+        "pt-BR": "Parte III, Os meios da graça: Capítulo IV, Dos sacramentais"
       }
     },
     {
       "id": "religious-practices",
       "title": {
-        "en-US": "Part III, The Means of Grace: Chapter V, Religious Practices and Ceremonies"
+        "en-US": "Part III, The Means of Grace: Chapter V, Religious Practices and Ceremonies",
+        "pt-BR": "Parte III, Os meios da graça: Capítulo V, Das práticas e cerimônias religiosas"
       }
     },
     {
       "id": "recapitulation",
       "title": {
-        "en-US": "Recapitulation"
+        "en-US": "Recapitulation",
+        "pt-BR": "Recapitulação"
       }
     }
   ]
