@@ -12,19 +12,25 @@
     "pt-BR": "São Boaventura"
   },
   "description": {
-    "la": "Quattuor quaestiones disputatae de perfectione evangelica: de humilitate, paupertate, continentia, oboedientia; contra Gulielmum a S. Amore. Textus ex editione Quaracchi (Opera omnia V, 1891), ex scanno OCR, sine notis criticis.",
+    "la": "Quattuor quaestiones disputatae de perfectione evangelica: de humilitate, paupertate, continentia, oboedientia; contra Gulielmum a S. Amore. Textus ex editione Quaracchi (Opera omnia V, 1891), ex scanno OCR, sine notis criticis. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
     "en-US": "Four disputed questions on evangelical perfection (humility, poverty, chastity, obedience), Bonaventure’s Paris defence of the mendicant life against William of Saint-Amour. The text is the Quaracchi edition (Opera omnia V, 1891) from an OCR scan, without the editors’ critical notes.",
     "pt-BR": "Quatro questões disputadas sobre a perfeição evangélica (humildade, pobreza, castidade, obediência)."
   },
   "composed": "c. 1255-1256",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/quaestiones-disputatae-de-perfectione-evangelica",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1891
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,25 +47,29 @@
     {
       "id": "q01",
       "title": {
-        "la": "Quaestio I"
+        "la": "Quaestio I",
+        "pt-BR": "Questão I"
       }
     },
     {
       "id": "q02",
       "title": {
-        "la": "Quaestio II. De paupertate"
+        "la": "Quaestio II. De paupertate",
+        "pt-BR": "Questão II. Da pobreza"
       }
     },
     {
       "id": "q03",
       "title": {
-        "la": "Quaestio III. De continentia"
+        "la": "Quaestio III. De continentia",
+        "pt-BR": "Questão III. Da continência"
       }
     },
     {
       "id": "q04",
       "title": {
-        "la": "Quaestio IV. De obedientia"
+        "la": "Quaestio IV. De obedientia",
+        "pt-BR": "Questão IV. Da obediência"
       }
     }
   ]
