@@ -1,0 +1,5 @@
+# Fábula XVI. O lobo e o cordeiro
+
+Enquanto algumas ovelhas repousavam em segurança no redil, os cães dormiam e o pastor, à sombra de um olmo alto, tocava flauta com outros pastores da vizinhança, um lobo faminto aproximou-se do cercado e começou a examinar pelas frestas a situação do rebanho. Um cordeiro jovem e inexperiente, ao ver o lobo, pôs-se a conversar com ele. “Que vens procurar aqui?”, perguntou ao glutão. “A relva tenra e florida”, respondeu o lobo; “sabes que nada é mais agradável que pastar num prado verdejante, esmaltado de flores, para saciar a fome, e matar a sede num regato cristalino: ora, aqui encontrei ambas as coisas; de que mais preciso? Amo a filosofia que ensina a contentar-se com pouco”. “É mesmo verdade, então”, respondeu o cordeiro, “que não comes carne de animais e que um pouco de relva te basta? Nesse caso, vivamos como irmãos e pastemos juntos.” Dizendo isso, o crédulo cordeiro saltou do redil para o prado, onde o filósofo temperante o despedaçou e engoliu.
+
+Desconfia dos belos discursos de pessoas que se vangloriam de sua virtude. Julga por suas ações, e não por suas palavras.
