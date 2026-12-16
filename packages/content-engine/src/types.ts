@@ -11,6 +11,12 @@ export type BilingualText = {
 }
 
 export type LocalizedText = { 'en-US'?: string; 'pt-BR'?: string }
+
+// Paragraphs `from` through `to` (1-based, inclusive; `to` defaults to `from`)
+// of a book chapter, paragraphs being the blocks between blank lines.
+// `until` ends the passage just after the first occurrence of that text in it,
+// for a passage that stops partway through a paragraph.
+export type ProseExcerpt = { from: number; to?: number; until?: string }
 export type LocalizedContent = { 'en-US'?: string; 'pt-BR'?: string; la?: string }
 
 export type CycleData = {
@@ -162,6 +168,10 @@ export type FlowSection = { lang?: string } & (
       book: string
       chapter: string
       langPolicy?: 'active-language' | 'fallback-content-language' | 'book-default'
+      // A passage of the chapter rather than all of it. One excerpt holds for
+      // every language whose paragraphs run in step; where a translation
+      // breaks the text into paragraphs of its own, give each language its own.
+      excerpt?: ProseExcerpt | Partial<Record<ContentLanguage, ProseExcerpt>>
     }
   | {
       type: 'select'

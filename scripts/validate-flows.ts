@@ -82,7 +82,8 @@ function chapterIdsFor(bookId: string): Set<string> | undefined {
 
 function validateProseChapter(obj: ProseIssue, file: string, path: string): Issue[] {
   const { book, chapter } = obj
-  if (typeof book !== 'string') return []
+  // A templated book ({{book}}) is filled from cycle data at runtime.
+  if (typeof book !== 'string' || book.includes('{{')) return []
   const found: Issue[] = []
   const chapterIds = chapterIdsFor(book)
   if (!chapterIds) {
@@ -198,13 +199,19 @@ function visit(node: unknown, path: string, ctx: WalkCtx): void {
         message: `include missing string \`ref\` field`,
       })
     }
-    if (obj.type === 'chant' && typeof obj.ref === 'string') {
-      const chant = join(REPO_ROOT, 'content', 'chants', `${obj.ref.replace(/^chant\//, '')}.gabc`)
-      if (!obj.ref.startsWith('chant/') || !existsSync(chant)) {
+    // A templated ref ({{chant}}) is filled from cycle data at runtime.
+    if (obj.type === 'chant' && typeof obj.ref === 'string' && !obj.ref.includes('{{')) {
+      // A score is a chant of its own (content/chants) or a chant of the
+      // Hours (content/chant-hours): both are `chant/<id>` in the corpus.
+      const id = obj.ref.replace(/^chant\//, '')
+      const exists = ['chants', 'chant-hours'].some((dir) =>
+        existsSync(join(REPO_ROOT, 'content', dir, `${id}.gabc`)),
+      )
+      if (!obj.ref.startsWith('chant/') || !exists) {
         issues.push({
           file: ctx.file,
           path,
-          message: `chant.ref="${obj.ref}" — no score with that id exists in content/chants/`,
+          message: `chant.ref="${obj.ref}" — no score with that id exists in content/chants/ or content/chant-hours/`,
         })
       }
     }

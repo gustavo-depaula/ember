@@ -4,164 +4,1428 @@
     "default": [
       {
         "dayTitle": {
-          "en-US": "Day 1: The Word was made flesh",
-          "pt-BR": "Dia 1: O Verbo se fez carne"
+          "pt-BR": "16 de dezembro · Eis que virá o Rei",
+          "en-US": "December 16 · Behold, the King will come"
         },
-        "meditation": {
-          "en-US": "The eternal Son, through whom all things were made, chose to become a child for our sake. We marvel that the One whom the heavens cannot contain willed to be held in a mother's arms, that we might be lifted to God. St. John proclaims that the Word was made flesh and dwelt among us, full of grace and truth. In this self-emptying, God does not cease to be God but bends low, that the lowly might be raised up to share His life.",
-          "pt-BR": "O Filho eterno, por quem todas as coisas foram feitas, escolheu tornar-se criança por nós. Admiramo-nos de que Aquele a quem os céus não podem conter quis ser tomado nos braços de uma mãe, para que fôssemos elevados a Deus. São João proclama que o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade. Neste anonadamento, Deus não deixa de ser Deus, mas se abaixa, para que os humildes sejam elevados a partilhar de Sua vida."
+        "hymnChant": "chant/rorate-caeli-desuper",
+        "hymnRubric": {
+          "pt-BR": "Rorate cæli: canta-se o refrão, e depois de cada estrofe repete-se o refrão.",
+          "en-US": "Rorate cæli: the refrain is sung, and repeated after each verse."
         },
-        "prayer": {
-          "en-US": "O Word made flesh, eternal Son of the Father, who for love of us became a little child, fill my heart with wonder before this mystery. As You came down to share my nature, raise me up to share Your life, and let the marvel of Bethlehem set my whole soul aflame with gratitude. Amen.",
-          "pt-BR": "Ó Verbo feito carne, Filho eterno do Pai, que por amor de nós Vos fizestes pequena criança, enchei meu coração de assombro diante deste mistério. Como descestes para partilhar de minha natureza, elevai-me a partilhar de Vossa vida, e que a maravilha de Belém inflame toda a minha alma de gratidão. Amém."
+        "hymn": {
+          "la": "Roráte cæli désuper, et nubes pluant iustum.\n\n1. Ne irascáris, Dómine, ne ultra memíneris iniquitátis: ecce cívitas Sancti facta est desérta: Sion desérta facta est: Ierúsalem desoláta est: domus sanctificatiónis tuæ et glóriæ tuæ, ubi laudavérunt te patres nostri.\n\n2. Peccávimus, et facti sumus tamquam immúndus nos, et cecídimus quasi fólium univérsi: et iniquitátes nostræ quasi ventus abstulérunt nos: abscondísti fáciem tuam a nobis, et allisísti nos in manu iniquitátis nostræ.\n\n3. Vide, Dómine, afflictiónem pópuli tui, et mitte quem missúrus es: emítte Agnum dominatórem terræ, de Petra desérti ad montem fíliæ Sion: ut áuferat ipse iugum captivitátis nostræ.\n\n4. Consolámini, consolámini, pópule meus: cito véniet salus tua: quare mæróre consúmeris, quia innovávit te dolor? Salvábo te, noli timére, ego enim sum Dóminus Deus tuus, Sanctus Israel, Redémptor tuus.",
+          "pt-BR": "Céus, deixai cair o orvalho do alto, e as nuvens chovam o Justo.\n\n1. Não te irrites, Senhor, não te lembres mais da nossa iniquidade: eis que a cidade do Santo ficou deserta, Sião ficou deserta, Jerusalém está desolada, a casa da tua santidade e da tua glória, onde nossos pais te louvaram.\n\n2. Pecamos e nos tornamos como um impuro; caímos todos como folhas, e as nossas iniquidades, como o vento, nos arrastaram: escondeste de nós a tua face e nos deixaste esmagar pelo peso da nossa iniquidade.\n\n3. Vê, Senhor, a aflição do teu povo e envia aquele que hás de enviar: envia o Cordeiro, senhor da terra, da Pedra do deserto ao monte da filha de Sião, para que ele mesmo tire o jugo do nosso cativeiro.\n\n4. Consola-te, consola-te, meu povo: logo virá a tua salvação. Por que te consomes na tristeza, por que a dor se renovou em ti? Eu te salvarei, não temas: eu sou o Senhor teu Deus, o Santo de Israel, o teu Redentor.",
+          "en-US": "Drop down dew, ye heavens, from above, and let the clouds rain down the Just One.\n\n1. Be not angry, O Lord, and remember no longer our iniquity: behold, the city of the Holy One is become a desert, Sion is become a desert, Jerusalem is desolate: the house of thy holiness and of thy glory, where our fathers praised thee.\n\n2. We have sinned, and are become as one that is unclean; we have all fallen as a leaf, and our iniquities like the wind have carried us away: thou hast hidden thy face from us, and hast crushed us in the hand of our iniquity.\n\n3. Behold, O Lord, the affliction of thy people, and send forth him who is to come: send forth the Lamb, the ruler of the earth, from the rock of the desert to the mount of the daughter of Sion, that he himself may take away the yoke of our captivity.\n\n4. Be comforted, be comforted, my people: thy salvation shall come quickly. Why art thou wasted with grief, why hath sorrow renewed itself in thee? I will save thee, fear not: for I am the Lord thy God, the Holy One of Israel, thy Redeemer."
         },
-        "intention": {
-          "en-US": "For wonder at the mystery of God becoming man.",
-          "pt-BR": "Pelo assombro diante do mistério de Deus que se faz homem."
+        "antiphon": {
+          "la": "Ecce véniet Rex, Dóminus terræ, et ipse áuferet iugum captivitátis nostræ.",
+          "en-US": "Behold, the Lord cometh, the King of all the earth, to take off from us the yoke of our captivity.",
+          "pt-BR": "Eis que virá o Rei, Senhor da terra, e ele mesmo tirará o jugo do nosso cativeiro."
+        },
+        "antiphonChant": [],
+        "reading": "isa 9:2-7",
+        "readingEnd": [
+          {
+            "v": {
+              "pt-BR": "Palavra do Senhor.",
+              "en-US": "The word of the Lord.",
+              "la": "Verbum Dómini."
+            },
+            "r": {
+              "pt-BR": "Graças a Deus.",
+              "en-US": "Thanks be to God.",
+              "la": "Deo grátias."
+            }
+          }
+        ],
+        "fatherPtBook": "irenaeus-adversus-haereses",
+        "fatherPtChapter": "ch115",
+        "fatherPtExcerpt": {
+          "from": 6,
+          "to": 7
+        },
+        "fatherEnBook": "irenaeus-adversus-haereses",
+        "fatherEnChapter": "ch115",
+        "fatherEnExcerpt": {
+          "from": 6,
+          "to": 7
+        },
+        "fatherTitle": {
+          "pt-BR": "Santo Irineu de Lião, Contra as heresias IV, 20, 4-5",
+          "en-US": "St. Irenaeus of Lyons, Against Heresies IV, 20, 4-5"
+        },
+        "share1": {
+          "pt-BR": "**O texto.** Que nomes Isaías dá ao Menino que nasce? Qual deles nos toca mais hoje?",
+          "en-US": "**The text.** What names does Isaiah give the Child who is born? Which of them speaks to us most today?"
+        },
+        "share2": {
+          "pt-BR": "**Ação.** O Menino é chamado Príncipe da paz. Há alguma briga ou mágoa entre nós, em casa ou no trabalho, em que podemos dar um primeiro passo de paz antes do Natal?",
+          "en-US": "**Doing.** The Child is called Prince of Peace. Is there a quarrel or a hurt among us, at home or at work, where we could take a first step toward peace before Christmas?"
+        },
+        "share3": {
+          "pt-BR": "**Pessoal.** Santo Irineu diz que Deus, grande demais para ser compreendido, se deixa conhecer pelo seu amor. Onde eu vi o amor de Deus neste ano?",
+          "en-US": "**Personal.** St. Irenaeus says that God, too great to be grasped, lets himself be known by his love. Where have I seen God's love this year?"
+        },
+        "precesIntro": [
+          {
+            "v": {
+              "pt-BR": "Supliquemos humildemente a Deus Pai, que enviou seu Filho para trazer-nos a paz sem fim; e digamos:",
+              "en-US": "Let us humbly pray to God the Father, who sent his Son to bring us peace without end:",
+              "la": "Deum Patrem, qui Fílium suum misit, ut pax sine fine nobis afferrétur, súpplices deprecémur:"
+            },
+            "r": {
+              "pt-BR": "Venha a nós, Senhor, o vosso reino!",
+              "en-US": "Your kingdom come, O Lord.",
+              "la": "Advéniat regnum tuum, Dómine."
+            }
+          }
+        ],
+        "preces": [
+          {
+            "v": {
+              "pt-BR": "Pai Santo, olhai com bondade para a vossa Igreja,\n– e vinde visitar esta vinha que vossa mão plantou.",
+              "en-US": "Holy Father, look upon your Church,\n– come and visit this vine which your right hand has planted.",
+              "la": "Réspice, Pater sancte, Ecclésiam tuam,\n– veni et vísita víneam istam, quam plantávit déxtera tua."
+            },
+            "r": {
+              "pt-BR": "Venha a nós, Senhor, o vosso reino!",
+              "en-US": "Your kingdom come, O Lord.",
+              "la": "Advéniat regnum tuum, Dómine."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Deus fiel, lembrai-vos de todos os filhos de Abraão,\n– e cumpri as promessas feitas a seus pais.",
+              "en-US": "Faithful God, remember all the children of Abraham,\n– and fulfil the promise made to their fathers.",
+              "la": "Recordáre, fidélis Deus, ómnium filiórum Abrahæ,\n– et promissiónem pátribus eórum factam adímple."
+            },
+            "r": {
+              "pt-BR": "Venha a nós, Senhor, o vosso reino!",
+              "en-US": "Your kingdom come, O Lord.",
+              "la": "Advéniat regnum tuum, Dómine."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Deus clementíssimo, compadecei-vos dos povos que ainda não vos conhecem,\n– para que vos glorifiquem por vossa misericórdia.",
+              "en-US": "Most merciful God, look upon all the nations,\n– that they may give you glory for your mercy.",
+              "la": "Réspice, clementíssime Deus, in omnes gentes,\n– ut te honórent super misericórdia tua."
+            },
+            "r": {
+              "pt-BR": "Venha a nós, Senhor, o vosso reino!",
+              "en-US": "Your kingdom come, O Lord.",
+              "la": "Advéniat regnum tuum, Dómine."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Pastor eterno, visitai as ovelhas do vosso rebanho,\n– e reuni-as todas no único aprisco de Cristo.",
+              "en-US": "Eternal Shepherd, visit the sheep of your flock,\n– and gather them all into your one fold.",
+              "la": "Vísita, Pastor ætérne, oves gregis tui,\n– et omnes cóngrega in locum páscuæ tuæ."
+            },
+            "r": {
+              "pt-BR": "Venha a nós, Senhor, o vosso reino!",
+              "en-US": "Your kingdom come, O Lord.",
+              "la": "Advéniat regnum tuum, Dómine."
+            }
+          }
+        ],
+        "precesLast": [
+          {
+            "v": {
+              "pt-BR": "Lembrai-vos também de todos os que partiram deste mundo na vossa paz,\n– e recebei-os na glória com vosso Filho.",
+              "en-US": "Remember also all who have left this world in your peace,\n– and bring them into glory with your Son.",
+              "la": "Memento étiam ómnium qui in tua pace abiérunt ex hoc mundo:\n– in glóriam cum Fílio tuo eos admítte."
+            },
+            "r": {
+              "pt-BR": "Venha a nós, Senhor, o vosso reino!",
+              "en-US": "Your kingdom come, O Lord.",
+              "la": "Advéniat regnum tuum, Dómine."
+            }
+          }
+        ],
+        "precesR": {
+          "pt-BR": "Venha a nós, Senhor, o vosso reino!",
+          "en-US": "Your kingdom come, O Lord.",
+          "la": "Advéniat regnum tuum, Dómine."
+        },
+        "collect": {
+          "pt-BR": "Concedei-nos, ó Deus onipotente,\nque as solenidades do vosso Filho que se aproximam\nsejam para nós remédio nesta vida\ne prêmio na vida eterna.\nPor nosso Senhor Jesus Cristo, vosso Filho, que é Deus,\ne convosco vive e reina, na unidade do Espírito Santo,\npor todos os séculos dos séculos.",
+          "en-US": "Grant, we pray, almighty God,\nthat the coming solemnity of your Son\nmay bestow healing upon us in this present life\nand bring us the rewards of life eternal.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
+          "la": "Præsta, quǽsumus, omnípotens Deus, ut Fílii tui ventúra sollémnitas et præséntis nobis vitæ remédia largiátur, et prǽmia ætérna concédat. Per Dóminum nostrum Iesum Christum, Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum."
         }
       },
       {
         "dayTitle": {
-          "en-US": "Day 2: O Wisdom, come and teach us",
-          "pt-BR": "Dia 2: Ó Sabedoria, vinde e ensinai-nos"
+          "pt-BR": "17 de dezembro · Ó Sabedoria",
+          "en-US": "December 17 · O Wisdom"
         },
-        "meditation": {
-          "en-US": "The first of the O Antiphons hails Christ as the Wisdom of God, who orders all things with strength and gentleness. We ask Him to come and teach us the way of prudence, that we may walk wisely toward His coming. He is the Wisdom who came forth from the mouth of the Most High, reaching from end to end and ordering all things sweetly. To welcome Him is to receive the light by which alone our tangled lives are set in right order.",
-          "pt-BR": "A primeira das Antífonas do Ó saúda Cristo como a Sabedoria de Deus, que tudo ordena com força e suavidade. Pedimos-Lhe que venha e nos ensine o caminho da prudência, para que caminhemos sabiamente rumo à Sua vinda. Ele é a Sabedoria que saiu da boca do Altíssimo, que se estende de uma extremidade à outra e tudo dispõe com doçura. Acolhê-Lo é receber a luz pela qual unicamente nossas vidas emaranhadas se ordenam retamente."
+        "hymnChant": "chant/veni-veni-emmanuel-7",
+        "hymnRubric": {
+          "pt-BR": "Veni, veni Emmanuel: canta-se a estrofe do dia, com o refrão.",
+          "en-US": "Veni, veni Emmanuel: the day's verse is sung, with the refrain."
         },
-        "prayer": {
-          "en-US": "O Wisdom, who came forth from the mouth of the Most High and order all things with strength and gentleness, come and teach me the way of prudence. Untangle my confused desires, set my life in right order, and let me walk wisely in Your light until I behold You face to face. Amen.",
-          "pt-BR": "Ó Sabedoria, que saístes da boca do Altíssimo e tudo dispondes com força e suavidade, vinde e ensinai-me o caminho da prudência. Desatai meus desejos confusos, ordenai retamente a minha vida e fazei-me caminhar sabiamente em Vossa luz até que eu Vos contemple face a face. Amém."
+        "hymn": {
+          "pt-BR": "Vem, ó Sabedoria,\nque aqui tudo ordenas:\nvem ensinar-nos o caminho\nda prudência e da glória.\n\n*Alegra-te, alegra-te! Emanuel*\n*nascerá para ti, ó Israel.*",
+          "en-US": "Come, O Wisdom,\nwho orderest all things here:\ncome and teach us the way\nof prudence and of glory.\n\n*Rejoice, rejoice! Emmanuel*\n*shall be born for thee, O Israel.*",
+          "la": "Veni, O Sapiéntia,\nquæ hic dispónis ómnia,\nveni, viam prudéntiæ\nut dóceas et glóriæ.\n\n*Gaude, gaude, Emmánuel*\n*nascétur pro te, Israel.*"
         },
-        "intention": {
-          "en-US": "For the wisdom to order my life toward Christ.",
-          "pt-BR": "Pela sabedoria de ordenar minha vida rumo a Cristo."
+        "antiphon": {
+          "la": "O Sapiéntia, quae ex ore Altíssimi prodiísti, attíngens a fine usque ad finem, fórtiter suavitérque dispónens ómnia: veni ad docéndum nos viam prudéntiae.",
+          "en-US": "O Wisdom, that comest out of the mouth of the Most High, that reachest from one end to another, and dost mightily and sweetly order all things; come, to teach us the way of prudence!",
+          "pt-BR": "Ó Sabedoria, que saístes da boca do Altíssimo, e atingis até os confins de todo o universo e com força e suavidade governais o mundo inteiro: oh vinde ensinar-nos o caminho da prudência!"
+        },
+        "antiphonChant": [
+          {
+            "ref": "chant/an-o-sapientia-4463"
+          }
+        ],
+        "reading": "sir 24:1-14",
+        "readingEnd": [
+          {
+            "v": {
+              "pt-BR": "Palavra do Senhor.",
+              "en-US": "The word of the Lord.",
+              "la": "Verbum Dómini."
+            },
+            "r": {
+              "pt-BR": "Graças a Deus.",
+              "en-US": "Thanks be to God.",
+              "la": "Deo grátias."
+            }
+          }
+        ],
+        "fatherPtBook": "augustine-christian-doctrine",
+        "fatherPtChapter": "ch002",
+        "fatherPtExcerpt": {
+          "en-US": {
+            "from": 24,
+            "to": 31
+          },
+          "pt-BR": {
+            "from": 25,
+            "to": 32
+          }
+        },
+        "fatherEnBook": "augustine-christian-doctrine",
+        "fatherEnChapter": "ch002",
+        "fatherEnExcerpt": {
+          "en-US": {
+            "from": 24,
+            "to": 31
+          },
+          "pt-BR": {
+            "from": 25,
+            "to": 32
+          }
+        },
+        "fatherTitle": {
+          "pt-BR": "Santo Agostinho, A doutrina cristã I, 11-13",
+          "en-US": "St. Augustine, On Christian Doctrine I, 11-13"
+        },
+        "share1": {
+          "pt-BR": "**O texto.** Santo Agostinho diz que a Sabedoria, que é a nossa casa, se fez também o caminho. Que comparação ele usa para explicar como o Verbo se fez carne sem deixar de ser o que era?",
+          "en-US": "**The text.** St. Augustine says that Wisdom, which is our home, also made itself the way. What comparison does he use to explain how the Word became flesh without ceasing to be what he was?"
+        },
+        "share2": {
+          "pt-BR": "**Ação.** A antífona pede: “vinde ensinar-nos o caminho da prudência”. Há alguma decisão que precisamos tomar juntos nestes dias? Como podemos pedir conselho a Deus, e uns aos outros, antes de decidir?",
+          "en-US": "**Doing.** The antiphon asks: “come, to teach us the way of prudence.” Is there a decision we need to make together these days? How can we ask God, and one another, for counsel before we decide?"
+        },
+        "share3": {
+          "pt-BR": "**Pessoal.** Deus se fez pequeno para vir ao encontro da nossa fraqueza. Em que parte da minha vida preciso que ele me encontre do jeito que eu estou?",
+          "en-US": "**Personal.** God made himself small to come and meet our weakness. In what part of my life do I need him to meet me just as I am?"
+        },
+        "precesIntro": [
+          {
+            "v": {
+              "pt-BR": "Invoquemos a Cristo Jesus, felicidade e alegria de todos os que o esperam; e digamos:",
+              "en-US": "With joy let us call upon Christ, the gladness and delight of all who wait for him:",
+              "la": "Christum, gáudium et exsultatiónem ómnium eum exspectántium, lætántes invocémus:"
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor, e não tardeis!",
+              "en-US": "Come, Lord, and do not delay!",
+              "la": "Veni, Dómine, et noli tardáre."
+            }
+          }
+        ],
+        "preces": [
+          {
+            "v": {
+              "pt-BR": "Esperado das nações, cheios de alegria, aguardamos vossa vinda;\n– vinde, Senhor Jesus.",
+              "en-US": "Joyfully we await your coming:\n– come, Lord Jesus.",
+              "la": "Læti exspectámus advéntum tuum,\n– veni, Dómine Iesu."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor, e não tardeis!",
+              "en-US": "Come, Lord, and do not delay!",
+              "la": "Veni, Dómine, et noli tardáre."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Vós, que existis eternamente, antes da criação do mundo,\n– vinde salvar os que vivem no mundo.",
+              "en-US": "You who are before all ages,\n– come to save us in this age.",
+              "la": "Tu, qui es ante sæcula,\n– veni ad salvándum nos in hoc sæculo."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor, e não tardeis!",
+              "en-US": "Come, Lord, and do not delay!",
+              "la": "Veni, Dómine, et noli tardáre."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Vós, que criastes o universo e tudo o que nele existe,\n– vinde renovar a obra de vossas mãos.",
+              "en-US": "You who made the world and all who dwell in it,\n– come to redeem the work of your hands.",
+              "la": "Tu, qui creásti mundum et omnes qui hábitant in eo,\n– veni ad rediméndum opus mánuum tuárum."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor, e não tardeis!",
+              "en-US": "Come, Lord, and do not delay!",
+              "la": "Veni, Dómine, et noli tardáre."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Vós, que não recusastes assumir nossa natureza mortal,\n– vinde libertar-nos do poder da morte.",
+              "en-US": "You who did not shrink from our mortal nature,\n– come to rescue us from the dominion of death.",
+              "la": "Qui nostram non horruísti mortálem natúram,\n– veni ad eripiéndum nos a mortis império."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor, e não tardeis!",
+              "en-US": "Come, Lord, and do not delay!",
+              "la": "Veni, Dómine, et noli tardáre."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Vós, que viestes à terra para nos dar uma vida nova,\n– vinde e dai-nos a vida eterna.",
+              "en-US": "You who came that we might have life in abundance,\n– come and give us your eternal life.",
+              "la": "Qui venísti, ut vitam haberémus superabundántem,\n– veni nobísque dona tuam vitam ætérnam."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor, e não tardeis!",
+              "en-US": "Come, Lord, and do not delay!",
+              "la": "Veni, Dómine, et noli tardáre."
+            }
+          }
+        ],
+        "precesLast": [
+          {
+            "v": {
+              "pt-BR": "Vós, que quisestes reunir no vosso reino toda a humanidade,\n– vinde congregar na unidade todos os que esperam a visão de vossa face.",
+              "en-US": "You who willed to gather all people into your kingdom,\n– come and gather those who long to see your face.",
+              "la": "Qui omnes hómines in regnum tuum adunáre voluísti,\n– veni ad congregándum eos, qui visiónem vultus tui exspéctant."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor, e não tardeis!",
+              "en-US": "Come, Lord, and do not delay!",
+              "la": "Veni, Dómine, et noli tardáre."
+            }
+          }
+        ],
+        "precesR": {
+          "pt-BR": "Vinde, Senhor, e não tardeis!",
+          "en-US": "Come, Lord, and do not delay!",
+          "la": "Veni, Dómine, et noli tardáre."
+        },
+        "collect": {
+          "pt-BR": "Ó Deus, criador e redentor do gênero humano,\nquisestes que o vosso Verbo se encarnasse\nno seio da sempre Virgem Maria;\nescutai com bondade as nossas preces,\npara que vosso Filho Unigênito,\ntendo assumido a nossa humanidade,\nnos faça participar da sua vida divina.\nEle, que é Deus, e convosco vive e reina,\nna unidade do Espírito Santo,\npor todos os séculos dos séculos.",
+          "en-US": "O God, Creator and Redeemer of human nature, who willed that your Word should take flesh\nin an ever-virgin womb,\nlook with favor on our prayers,\nthat your Only Begotten Son,\nhaving taken to himself our humanity,\nmay be pleased to grant us a share in his divinity.\nWho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
+          "la": "Deus, humánæ cónditor et redémptor natúræ, qui Verbum tuum in útero perpétuæ virginitátis carnem assúmere voluísti, réspice propítius ad preces nostras, ut Unigénitus tuus, nostra humanitáte suscépta, nos divíno suo consórtio sociáre dignétur. Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum."
         }
       },
       {
         "dayTitle": {
-          "en-US": "Day 3: Christian, recognize your dignity",
-          "pt-BR": "Dia 3: Cristão, reconhece a tua dignidade"
+          "pt-BR": "18 de dezembro · Ó Adonai",
+          "en-US": "December 18 · O Adonai"
         },
-        "meditation": {
-          "en-US": "St. Leo the Great cried out, 'Christian, recognize your dignity,' for in the Incarnation God shares our nature and raises it to His own. The Christmas we await is not only God's descent to us but our calling upward into the life of God. The Son became man, the Fathers taught, that man might become a son of God. To despair of ourselves or wallow in sin is now to forget the noble lineage the newborn King has won for us.",
-          "pt-BR": "São Leão Magno exclamou: 'Cristão, reconhece a tua dignidade', pois na Encarnação Deus partilha de nossa natureza e a eleva à Sua. O Natal que aguardamos não é apenas a descida de Deus até nós, mas o nosso chamado a subir para a vida de Deus. O Filho se fez homem, ensinavam os Padres, para que o homem se tornasse filho de Deus. Desesperar de nós mesmos ou jazer no pecado é agora esquecer a nobre linhagem que o Rei recém-nascido conquistou para nós."
+        "hymnChant": "chant/veni-veni-emmanuel-6",
+        "hymnRubric": {
+          "pt-BR": "Veni, veni Emmanuel: canta-se a estrofe do dia, com o refrão.",
+          "en-US": "Veni, veni Emmanuel: the day's verse is sung, with the refrain."
         },
-        "prayer": {
-          "en-US": "O Lord Jesus, who by taking our flesh raised human nature to the dignity of the children of God, help me to recognize the nobility You have won for me. Let me never sink back into the unworthy ways of sin, but live as one redeemed and royal, worthy of the King who is coming to be born. Amen.",
-          "pt-BR": "Ó Senhor Jesus, que, assumindo nossa carne, elevastes a natureza humana à dignidade de filhos de Deus, ajudai-me a reconhecer a nobreza que conquistastes para mim. Que eu jamais recaia nos caminhos indignos do pecado, mas viva como remido e de estirpe real, digno do Rei que vem para nascer. Amém."
+        "hymn": {
+          "pt-BR": "Vem, vem, Adonai,\nque ao povo, no alto do Sinai,\ndeste a Lei\nna majestade da glória.\n\n*Alegra-te, alegra-te! Emanuel*\n*nascerá para ti, ó Israel.*",
+          "en-US": "Come, come, Adonai,\nwho on the height of Sinai\ngavest thy people the Law\nin the majesty of glory.\n\n*Rejoice, rejoice! Emmanuel*\n*shall be born for thee, O Israel.*",
+          "la": "Veni, veni, Adonái,\nqui pópulo in Sínai\nlegem dedísti vértice\nin maiestáte glóriæ.\n\n*Gaude, gaude, Emmánuel*\n*nascétur pro te, Israel.*"
         },
-        "intention": {
-          "en-US": "For the grace to live worthy of my dignity as a child of God.",
-          "pt-BR": "Pela graça de viver à altura da minha dignidade de filho de Deus."
+        "antiphon": {
+          "la": "O Adonái et Dux domus Israël, qui Móysi in igne flammae rubi apparuísti, et ei in Sina legem dedísti: veni ad rediméndum nos in brácchio exténto.",
+          "en-US": "O Adonai, and Ruler of the house of Israel, who didst appear unto Moses in the burning bush, and gavest him the law in Sinai; come, to redeem us with an outstretched arm!",
+          "pt-BR": "Ó Adonai, guia da casa de Israel, que aparecestes a Moisés na sarça ardente e lhe destes vossa lei sobre o Sinai: vinde salvar-nos com o braço poderoso!"
+        },
+        "antiphonChant": [
+          {
+            "ref": "chant/an-o-adonai-4459"
+          }
+        ],
+        "reading": "ex 3:1-6",
+        "readingEnd": [
+          {
+            "v": {
+              "pt-BR": "Palavra do Senhor.",
+              "en-US": "The word of the Lord.",
+              "la": "Verbum Dómini."
+            },
+            "r": {
+              "pt-BR": "Graças a Deus.",
+              "en-US": "Thanks be to God.",
+              "la": "Deo grátias."
+            }
+          }
+        ],
+        "fatherPtBook": "justin-martyr-first-apology",
+        "fatherPtChapter": "ch001",
+        "fatherPtExcerpt": {
+          "from": 129
+        },
+        "fatherEnBook": "justin-martyr-first-apology",
+        "fatherEnChapter": "ch001",
+        "fatherEnExcerpt": {
+          "from": 129
+        },
+        "fatherTitle": {
+          "pt-BR": "São Justino, Primeira Apologia 63",
+          "en-US": "St. Justin Martyr, First Apology 63"
+        },
+        "share1": {
+          "pt-BR": "**O texto.** O que Deus pediu a Moisés antes que ele se aproximasse da sarça? Por quê?",
+          "en-US": "**The text.** What did God tell Moses to do before he came near the bush? Why?"
+        },
+        "share2": {
+          "pt-BR": "**Ação.** Moisés tirou as sandálias porque o lugar era santo. Como podemos preparar um canto da casa para rezar e para o presépio nestes dias?",
+          "en-US": "**Doing.** Moses took off his sandals because the place was holy. How can we make a corner of our home ready for prayer and for the crib these days?"
+        },
+        "share3": {
+          "pt-BR": "**Pessoal.** Moisés se desviou do caminho para ver a sarça. O que me ocupa tanto que eu não paro para ver o que Deus está me mostrando?",
+          "en-US": "**Personal.** Moses turned aside to look at the bush. What keeps me so busy that I don't stop to see what God is showing me?"
+        },
+        "precesIntro": [
+          {
+            "v": {
+              "pt-BR": "Imploremos, irmãos e irmãs caríssimos, a Cristo Redentor, que veio salvar a humanidade; e digamos confiantes:",
+              "en-US": "Dear brothers and sisters, let us pray to Christ the Redeemer, who came to save mankind, and say to him with confidence:",
+              "la": "Christum redemptórem, fratres caríssimi, exorémus, qui venit ad salvándos hómines, eíque fidénter dicámus:"
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "preces": [
+          {
+            "v": {
+              "pt-BR": "Senhor Jesus Cristo, que pelo mistério da encarnação revelastes aos seres humanos a glória da vossa divindade,\n– dai vida ao mundo com a vossa vinda.",
+              "en-US": "Lord Christ, by the mystery of the flesh you took you made known to the world the glory of your divinity;\n– give us life by your coming.",
+              "la": "Christe Dómine, qui per suscéptæ mystérium carnis notam fecísti mundo glóriam tuæ divinitátis,\n– vivífica nos advéntu tuo."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Vós, que assumistes a fragilidade da natureza humana,\n– concedei-nos vossa misericórdia.",
+              "en-US": "You took our weakness upon yourself;\n– grant us your mercy.",
+              "la": "Tu, qui suscepísti infirmitátem nostram,\n– concéde nobis misericórdiam tuam."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Vós, que, na primeira vez, viestes humilde, para remir o mundo de seus pecados,\n– quando vierdes novamente, absolvei-nos de toda culpa.",
+              "en-US": "Coming first in humility, you redeemed the world from its sin;\n– when you come again, free us from all guilt.",
+              "la": "Qui, primo véniens húmilis, redemísti mundum a crímine,\n– secúndo advéniens, iustífica nos ab omni reátu."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Vós, que viveis eternamente e tudo governais com justiça,\n– por vossa bondade, fazei-nos alcançar a herança prometida.",
+              "en-US": "You are blessed, you live and rule all things;\n– in your mercy bring us to the eternal inheritance.",
+              "la": "Tu, qui es benedíctus et vivis et ómnia regis,\n– per misericórdiam tuam fac nos accédere ad ætérnam hereditátem."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "precesLast": [
+          {
+            "v": {
+              "pt-BR": "Vós, que estais sentado à direita do Pai,\n– alegrai as almas dos nossos defuntos com a luz da vossa face.",
+              "en-US": "You are seated at the right hand of the Father;\n– gladden the souls of the departed with the light of your face.",
+              "la": "Qui sedes ad déxteram Patris,\n– lúmine vultus tui ánimas defunctórum lætífica."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "precesR": {
+          "pt-BR": "Vinde, Senhor Jesus!",
+          "en-US": "Come, Lord Jesus!",
+          "la": "Veni, Dómine Iesu."
+        },
+        "collect": {
+          "pt-BR": "Nós vos pedimos, Deus todo-poderoso:\nconcedei, aos que sofremos na antiga escravidão\nsob o jugo do pecado,\nsejamos libertados\npelo novo nascimento do vosso Filho que esperamos.\nEle, que é Deus, e convosco vive e reina,\nna unidade do Espírito Santo,\npor todos os séculos dos séculos.",
+          "en-US": "Grant, we pray, almighty God,\nthat we, who are weighed down from of old\nby slavery beneath the yoke of sin,\nmay be set free by the newness\nof the long-awaited Nativity\nof your Only Begotten Son.\nWho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
+          "la": "Concéde, quǽsumus, omnípotens Deus, ut, qui sub peccáti iugo ex vetústa servitúte deprímimur, exspectáta Unigéniti tui nova nativitáte liberémur. Per Dóminum nostrum Iesum Christum, Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum."
         }
       },
       {
         "dayTitle": {
-          "en-US": "Day 4: O Root of Jesse, sign for the nations",
-          "pt-BR": "Dia 4: Ó Raiz de Jessé, sinal para os povos"
+          "pt-BR": "19 de dezembro · Ó Raiz de Jessé",
+          "en-US": "December 19 · O Root of Jesse"
         },
-        "meditation": {
-          "en-US": "The prophets foretold a shoot springing from the stump of Jesse, raised as a sign for all peoples. In Christ the long ages of waiting find their fulfillment, and the hope of every nation is gathered into one. From the seemingly dead stock of a fallen royal house God brings forth new life, for nothing He has promised is ever lost. Kings shall fall silent before Him, and the nations shall seek Him, the standard lifted high over all the earth.",
-          "pt-BR": "Os profetas anunciaram um rebento que brotaria do tronco de Jessé, erguido como sinal para todos os povos. Em Cristo, as longas eras de espera encontram seu cumprimento, e a esperança de todas as nações se reúne em um só. Do tronco aparentemente morto de uma casa real decaída, Deus faz brotar nova vida, pois nada do que Ele prometeu jamais se perde. Os reis se calarão diante Dele, e as nações O buscarão, estandarte erguido sobre toda a terra."
+        "hymnChant": "chant/veni-veni-emmanuel-5",
+        "hymnRubric": {
+          "pt-BR": "Veni, veni Emmanuel: canta-se a estrofe do dia, com o refrão.",
+          "en-US": "Veni, veni Emmanuel: the day's verse is sung, with the refrain."
         },
-        "prayer": {
-          "en-US": "O Root of Jesse, raised as a sign for all the nations, before whom kings fall silent and to whom the peoples cry, come and gather the hope of every land into Yourself. Make my heart Your faithful soil, and hasten the day when all the earth shall behold You and find in You its long-awaited peace. Amen.",
-          "pt-BR": "Ó Raiz de Jessé, erguida como sinal para todas as nações, diante de quem os reis se calam e a quem os povos clamam, vinde reunir em Vós a esperança de toda terra. Fazei do meu coração Vosso solo fiel e apressai o dia em que toda a terra Vos contemple e encontre em Vós a paz há tanto esperada. Amém."
+        "hymn": {
+          "pt-BR": "Vem, ó Rebento de Jessé,\ndas garras do inimigo,\nda caverna do inferno\ne do abismo, tira os teus.\n\n*Alegra-te, alegra-te! Emanuel*\n*nascerá para ti, ó Israel.*",
+          "en-US": "Come, O Rod of Jesse,\nfrom the claws of the enemy,\nfrom the den of hell\nand the pit of the abyss, lead out thine own.\n\n*Rejoice, rejoice! Emmanuel*\n*shall be born for thee, O Israel.*",
+          "la": "Veni, O Iesse vírgula,\nex hostis tuos úngula,\nde specu tuos tártari\neduc et antro bárathri.\n\n*Gaude, gaude, Emmánuel*\n*nascétur pro te, Israel.*"
         },
-        "intention": {
-          "en-US": "For all peoples to find their hope fulfilled in Christ.",
-          "pt-BR": "Para que todos os povos encontrem em Cristo o cumprimento de sua esperança."
+        "antiphon": {
+          "la": "O radix Iesse qui stas in signum populórum, super quem continébunt reges os suum, quem gentes deprecabúntur: veni ad liberándum nos, iam noli tardáre.",
+          "en-US": "O Root of Jesse, which standest for an ensign of the people, at whom the kings shall shut their mouths, to whom the Gentiles shall seek; come to deliver us, make no tarrying!",
+          "pt-BR": "Ó Raiz de Jessé, ó estandarte, levantado em sinal para as nações! Ante vós se calarão os reis da terra, e as nações implorarão misericórdia: Vinde salvar-nos! Libertai-nos sem demora!"
+        },
+        "antiphonChant": [
+          {
+            "ref": "chant/an-o-radix-iesse-4464"
+          }
+        ],
+        "reading": "isa 11:1-10",
+        "readingEnd": [
+          {
+            "v": {
+              "pt-BR": "Palavra do Senhor.",
+              "en-US": "The word of the Lord.",
+              "la": "Verbum Dómini."
+            },
+            "r": {
+              "pt-BR": "Graças a Deus.",
+              "en-US": "Thanks be to God.",
+              "la": "Deo grátias."
+            }
+          }
+        ],
+        "fatherPtBook": "leo-sermons",
+        "fatherPtChapter": "ch013",
+        "fatherPtExcerpt": {
+          "from": 4
+        },
+        "fatherEnBook": "leo-sermons",
+        "fatherEnChapter": "ch013",
+        "fatherEnExcerpt": {
+          "from": 4
+        },
+        "fatherTitle": {
+          "pt-BR": "São Leão Magno, Sermão 24 (Natal IV), 1",
+          "en-US": "St. Leo the Great, Sermon 24 (On the Nativity IV), 1"
+        },
+        "share1": {
+          "pt-BR": "**O texto.** São Leão diz que em Cristo desceram até nós a própria Misericórdia, a própria Verdade e a própria Vida. Para quem desceu cada uma delas?",
+          "en-US": "**The text.** St. Leo says that in Christ Mercy itself, Truth itself and Life itself came down to us. To whom did each of them come?"
+        },
+        "share2": {
+          "pt-BR": "**Ação.** Isaías vê o lobo morar com o cordeiro. Quem está distante ou sozinho na nossa família ou vizinhança e poderia ser convidado para estar conosco no Natal?",
+          "en-US": "**Doing.** Isaiah sees the wolf dwelling with the lamb. Who in our family or neighbourhood is far off or alone, and could be invited to be with us at Christmas?"
+        },
+        "share3": {
+          "pt-BR": "**Pessoal.** De um tronco cortado brota um rebento. Há algo em mim que parece morto, em que posso pedir a Deus que faça brotar vida nova?",
+          "en-US": "**Personal.** A shoot springs from a cut stump. Is there something in me that seems dead, where I can ask God to bring new life?"
+        },
+        "precesIntro": [
+          {
+            "v": {
+              "pt-BR": "Supliquemos, irmãos e irmãs caríssimos, a Cristo nosso Senhor, Juiz dos vivos e dos mortos; e digamos com toda a confiança:",
+              "en-US": "Dear brothers and sisters, let us pray to Christ the Lord, the judge of the living and the dead, and say with confidence:",
+              "la": "Christo Dómino, fratres caríssimi, supplicémus, qui est iudex vivórum et mortuórum dicamúsque fidénter:"
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus.",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "preces": [
+          {
+            "v": {
+              "pt-BR": "Fazei, Senhor, que o mundo reconheça a vossa justiça que os céus proclamam,\n– para que a vossa glória habite nossa terra.",
+              "en-US": "Lord, let the world acknowledge your justice, which the heavens proclaim,\n– and let your glory dwell in our land.",
+              "la": "Fac, Dómine, ut iustítiam tuam, quam cæli annúntiant, mundus agnóscat,\n– et glória tua hábitet in terra nostra."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus.",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Senhor, que quisestes experimentar a fraqueza de nossa humanidade,\n– revigorai os seres humanos com o poder da vossa divindade.",
+              "en-US": "You were pleased to become weak for us as a man;\n– strengthen us with the power of your divinity.",
+              "la": "Qui infirmári pro nobis dignáris ut homo,\n– divinitátis tuæ hómines præmuníre dignéris præsídio."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus.",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Vinde, Senhor, iluminar com o esplendor da vossa sabedoria,\n– os que vivem oprimidos nas trevas da ignorância.",
+              "en-US": "Come, and shine the splendour of your wisdom\n– on those you see held in the darkness of not knowing you.",
+              "la": "Veni et sciéntiæ tuæ irrádia splendóre,\n– quos in ténebris ignorántiæ tui cónspicis detinéri."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus.",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Senhor, que pela vossa humilhação nos libertastes de toda a iniquidade,\n– pela vossa glorificação, conduzi-nos à felicidade eterna.",
+              "en-US": "Humbled, you took away our iniquity;\n– glorified, give us the reward of everlasting joy.",
+              "la": "Qui, humiliátus, iniquitátem nostram abstulísti,\n– gloriósus, beatitúdinis prǽmia nobis largíre."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus.",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "precesLast": [
+          {
+            "v": {
+              "pt-BR": "Senhor, que haveis de vir com grande poder e glória para julgar o mundo,\n– levai os nossos irmãos e irmãs falecidos para o reino dos céus.",
+              "en-US": "You will come openly to judge the world;\n– lead our departed brothers and sisters into the kingdom of heaven.",
+              "la": "Qui ventúrus es ad iudícium maniféste,\n– defúnctos fratres ad cælórum regnum perdúcas."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus.",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "precesR": {
+          "pt-BR": "Vinde, Senhor Jesus.",
+          "en-US": "Come, Lord Jesus!",
+          "la": "Veni, Dómine Iesu."
+        },
+        "collect": {
+          "pt-BR": "Ó Deus, pelo parto virginal de Maria\nrevelastes ao mundo o esplendor da vossa glória;\nconcedei-nos venerar com fé pura\ne celebrar com devoção e amor\no mistério tão profundo da encarnação.\nPor nosso Senhor Jesus Cristo, vosso Filho, que é Deus,\ne convosco vive e reina, na unidade do Espírito Santo,\npor todos os séculos dos séculos.",
+          "en-US": "O God, who through the child-bearing of the holy Virgin graciously revealed the radiance of your glory to the world, grant, we pray,\nthat we may venerate with integrity of faith\nthe mystery of so wondrous an Incarnation\nand always celebrate it with due reverence.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
+          "la": "Deus, qui splendórem glóriæ tuæ per sacræ Vírginis partum mundo dignátus es reveláre, tríbue, quǽsumus, ut tantæ incarnatiónis mystérium et fídei integritáte colámus, et devóto semper obséquio frequentémus. Per Dóminum nostrum Iesum Christum, Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum."
         }
       },
       {
         "dayTitle": {
-          "en-US": "Day 5: The humility of the manger",
-          "pt-BR": "Dia 5: A humildade da manjedoura"
+          "pt-BR": "20 de dezembro · Ó Chave de Davi",
+          "en-US": "December 20 · O Key of David"
         },
-        "meditation": {
-          "en-US": "There was no room in the inn, and the King of glory was laid in a feeding trough for animals. The poverty of Bethlehem teaches us that God comes not to the proud and crowded heart but to the lowly and the open. He who clothes the lilies of the field was wrapped in swaddling bands; He who feeds the birds was laid where beasts come to feed. The lesson of the manger is plain: only the humble have room to receive a God who comes so small.",
-          "pt-BR": "Não havia lugar na hospedaria, e o Rei da glória foi deitado em uma manjedoura de animais. A pobreza de Belém nos ensina que Deus vem não ao coração soberbo e abarrotado, mas ao humilde e disponível. Aquele que veste os lírios do campo foi envolto em panos; Aquele que alimenta as aves foi deitado onde os animais vêm comer. A lição da manjedoura é clara: só os humildes têm espaço para receber um Deus que vem tão pequeno."
+        "hymnChant": "chant/veni-veni-emmanuel-4",
+        "hymnRubric": {
+          "pt-BR": "Veni, veni Emmanuel: canta-se a estrofe do dia, com o refrão.",
+          "en-US": "Veni, veni Emmanuel: the day's verse is sung, with the refrain."
         },
-        "prayer": {
-          "en-US": "O lowly Infant of Bethlehem, who found no room in the inn and chose a manger for Your throne, empty my heart of pride and self-importance. Make within me a clean and humble space, that there may be room for You, and welcome the King who comes so poor for love of me. Amen.",
-          "pt-BR": "Ó humilde Menino de Belém, que não encontrastes lugar na hospedaria e escolhestes uma manjedoura por trono, esvaziai meu coração de soberba e vaidade. Fazei em mim um espaço limpo e humilde, para que haja lugar para Vós, e acolha eu o Rei que vem tão pobre por amor a mim. Amém."
+        "hymn": {
+          "pt-BR": "Vem, Chave de Davi,\nabre de novo o reino dos céus;\ntorna seguro o caminho do alto\ne fecha as vias do inferno.\n\n*Alegra-te, alegra-te! Emanuel*\n*nascerá para ti, ó Israel.*",
+          "en-US": "Come, Key of David,\nopen wide the heavenly kingdom;\nmake safe the way on high\nand close the paths to hell.\n\n*Rejoice, rejoice! Emmanuel*\n*shall be born for thee, O Israel.*",
+          "la": "Veni, Clavis Davídica,\nregna reclúde cælica,\nfac iter tutum súperum\net claude vias ínferum.\n\n*Gaude, gaude, Emmánuel*\n*nascétur pro te, Israel.*"
         },
-        "intention": {
-          "en-US": "For humility to make room for Christ within me.",
-          "pt-BR": "Pela humildade de abrir espaço para Cristo dentro de mim."
+        "antiphon": {
+          "la": "O clavis David et sceptrum domus Israël; qui áperis, et nemo claudit; claudis, et nemo áperit: veni, et educ vinctum de domo cárceris, sedéntem in ténebris, et umbra mortis.",
+          "en-US": "O Key of David, and Sceptre of the house of Israel that openest, and no man shutteth; and shuttest and no man openeth; come to bring out the prisoners from the prison, and them that sit in darkness, and in the shadow of death!",
+          "pt-BR": "Ó Chave de Davi, Cetro da casa de Israel, que abris e ninguém fecha, que fechais e ninguém abre: vinde logo e libertai o homem prisioneiro, que, nas trevas e na sombra da morte, está sentado."
+        },
+        "antiphonChant": [
+          {
+            "ref": "chant/an-o-clavis-david-4461"
+          }
+        ],
+        "reading": "lk 1:26-38",
+        "readingEnd": [
+          {
+            "v": {
+              "pt-BR": "Palavra da Salvação.",
+              "en-US": "The Gospel of the Lord.",
+              "la": "Verbum Dómini."
+            },
+            "r": {
+              "pt-BR": "Glória a vós, Senhor.",
+              "en-US": "Praise to you, Lord Jesus Christ.",
+              "la": "Laus tibi, Christe."
+            }
+          }
+        ],
+        "fatherPtBook": "bernard-in-laudibus-virginis-matris",
+        "fatherPtChapter": "h004",
+        "fatherPtExcerpt": {
+          "pt-BR": {
+            "from": 9
+          },
+          "la": {
+            "from": 9
+          },
+          "en-US": {
+            "from": 28,
+            "until": "according to thy word.”"
+          }
+        },
+        "fatherEnBook": "bernard-in-laudibus-virginis-matris",
+        "fatherEnChapter": "h004",
+        "fatherEnExcerpt": {
+          "pt-BR": {
+            "from": 9
+          },
+          "la": {
+            "from": 9
+          },
+          "en-US": {
+            "from": 28,
+            "until": "according to thy word.”"
+          }
+        },
+        "fatherTitle": {
+          "pt-BR": "São Bernardo, Homilias em louvor da Virgem Mãe 4, 8-9",
+          "en-US": "St. Bernard, Homilies in Praise of the Virgin Mother 4, 8-9"
+        },
+        "share1": {
+          "pt-BR": "**O texto.** São Bernardo imagina Adão, Abraão e Davi esperando a resposta de Maria. Por que o “sim” dela importa para tanta gente?",
+          "en-US": "**The text.** St. Bernard imagines Adam, Abraham and David waiting for Mary's answer. Why does her “yes” matter to so many people?"
+        },
+        "share2": {
+          "pt-BR": "**Ação.** A antífona pede luz para quem está “nas trevas e na sombra da morte”. Quem nós conhecemos que está passando por um momento escuro? O que podemos fazer por essa pessoa antes do Natal: uma visita, uma ligação, um convite?",
+          "en-US": "**Doing.** The antiphon asks light for those who sit “in darkness, and in the shadow of death.” Who do we know who is going through a dark time? What can we do for them before Christmas: a visit, a call, an invitation?"
+        },
+        "share3": {
+          "pt-BR": "**Pessoal.** Maria disse “sim” sem entender tudo. Em que eu tenho dificuldade de dizer sim a Deus?",
+          "en-US": "**Personal.** Mary said “yes” without understanding everything. Where do I find it hard to say yes to God?"
+        },
+        "precesIntro": [
+          {
+            "v": {
+              "pt-BR": "Invoquemos, irmãos e irmãs diletos, a Cristo nosso Senhor e Redentor, que virá em sua glória nos últimos tempos; e peçamos com alegria:",
+              "en-US": "Dear brothers and sisters, let us pray to Christ our Redeemer and Lord, who will come in glory at the end of time, and implore him with joy:",
+              "la": "Christum redemptórem et Dóminum, fratres dilectíssimi, deprecémur, qui novíssimis diébus maniféste véniet, et cum gáudio implorémus:"
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "preces": [
+          {
+            "v": {
+              "pt-BR": "Senhor e Redentor do gênero humano, que, nascendo segundo a carne, viestes nos libertar do jugo da lei,\n– multiplicai em nós os benefícios da vossa bondade.",
+              "en-US": "Our Redeemer and Lord, born in the flesh, you lifted from us the yoke of the law;\n– fill us with the gifts of your goodness.",
+              "la": "Redémptor noster et Dómine, qui nascéndo in carne, iugum a nobis sustulísti legis,\n– benefícia tuæ pietátis in nobis adímple."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Vós, que tomastes da nossa natureza o que podia unir-se à vossa divindade,\n– fortalecei a fragilidade humana com os dons da natureza divina.",
+              "en-US": "From us you took our nature, to unite it to your divinity;\n– strengthen our frailty with the gifts of your divine nature.",
+              "la": "Qui de nobis suscepísti quod divinitáti tuæ conveníre vidébas,\n– de tuo cónferas quod in nos exspectátus impértias."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Cumulai nossos desejos com a manifestação da vossa presença,\n– e acendei em nossos corações o fogo do vosso amor.",
+              "en-US": "Answer our longing by showing us your presence,\n– and set our hearts on fire with your love.",
+              "la": "Desidéria nostra præséntiæ tuæ exhibitióne gratífica,\n– et accensióne tui amóris cor nostrum inflámma."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Concedei que se alegrem um dia convosco na glória,\n– os que neste mundo vos invocam na sinceridade da fé.",
+              "en-US": "Grant that we may rejoice with you in glory one day,\n– we who worship you here in the sincerity of faith.",
+              "la": "Tecum gaudeámus in glória,\n– quem hic pura fídei cólimus consciéntia."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "precesLast": [
+          {
+            "v": {
+              "pt-BR": "Derramai sobre as almas de todos os fiéis defuntos,\n– as riquezas da vossa infinita misericórdia.",
+              "en-US": "Pour out the riches of your mercy\n– upon the souls of all the faithful departed.",
+              "la": "Animas ómnium defunctórum,\n– pietátis tuæ rore perfúnde."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "precesR": {
+          "pt-BR": "Vinde, Senhor Jesus!",
+          "en-US": "Come, Lord Jesus!",
+          "la": "Veni, Dómine Iesu."
+        },
+        "collect": {
+          "pt-BR": "Deus eterno e todo-poderoso, pela anunciação do anjo,\na Virgem imaculada acolheu vosso Verbo inefável\ne, como habitação da divindade,\nficou repleta da luz do Espírito Santo.\nConcedei que, a seu exemplo,\nabracemos humildemente a vossa vontade.\nPor nosso Senhor Jesus Cristo, vosso Filho, que é Deus,\ne convosco vive e reina, na unidade do Espírito Santo,\npor todos os séculos dos séculos.",
+          "en-US": "O God, eternal majesty, whose ineffable Word\nthe immaculate Virgin received through the message of an Angel and so became the dwelling-place of divinity,\nfilled with the light of the Holy Spirit,\ngrant, we pray, that by her example\nwe may in humility hold fast to your will.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
+          "la": "Deus, æterna maiéstas, cuius ineffábile Verbum, Angelo nuntiánte, Virgo immaculáta suscépit, et, domus divinitátis effécta, Sancti Spíritus luce replétur, quǽsumus, ut nos, eius exémplo, voluntáti tuæ humíliter adhærére valeámus. Per Dóminum nostrum Iesum Christum, Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum."
         }
       },
       {
         "dayTitle": {
-          "en-US": "Day 6: O Dayspring, light to those in darkness",
-          "pt-BR": "Dia 6: Ó Aurora, luz para os que estão nas trevas"
+          "pt-BR": "21 de dezembro · Ó Sol nascente",
+          "en-US": "December 21 · O Dayspring"
         },
-        "meditation": {
-          "en-US": "The Antiphon hails Christ as the Dayspring, the radiant dawn who comes to shine on those who sit in darkness and the shadow of death. We who wait in the long December night long for His light to break over us. Zechariah sang of the dawn from on high that visits us to guide our feet into the way of peace. No night is so deep that this rising Sun cannot scatter it; He comes precisely for those who can no longer see their way.",
-          "pt-BR": "A Antífona saúda Cristo como a Aurora, o resplandecente alvorecer que vem brilhar sobre os que jazem nas trevas e na sombra da morte. Nós, que esperamos na longa noite de dezembro, ansiamos que Sua luz desponte sobre nós. Zacarias cantou a aurora do alto que nos visita para guiar nossos passos no caminho da paz. Nenhuma noite é tão profunda que este Sol nascente não possa dissipá-la; Ele vem precisamente para os que já não veem o seu caminho."
+        "hymnChant": "chant/veni-veni-emmanuel-3",
+        "hymnRubric": {
+          "pt-BR": "Veni, veni Emmanuel: canta-se a estrofe do dia, com o refrão.",
+          "en-US": "Veni, veni Emmanuel: the day's verse is sung, with the refrain."
         },
-        "prayer": {
-          "en-US": "O Dayspring, splendor of eternal light and Sun of justice, come and shine upon all who sit in darkness and the shadow of death. Scatter the night of my sins, guide my feet into the way of peace, and let Your dawn rise within my heart until it is wholly Yours. Amen.",
-          "pt-BR": "Ó Aurora, esplendor da luz eterna e Sol de justiça, vinde e brilhai sobre todos os que jazem nas trevas e na sombra da morte. Dissipai a noite dos meus pecados, guiai meus passos no caminho da paz e fazei despontar a Vossa aurora em meu coração até que ele seja inteiramente Vosso. Amém."
+        "hymn": {
+          "pt-BR": "Vem, vem, ó Sol nascente,\nconsola-nos com a tua vinda,\ndissipa as névoas da noite\ne as cruéis trevas da noite.\n\n*Alegra-te, alegra-te! Emanuel*\n*nascerá para ti, ó Israel.*",
+          "en-US": "Come, come, O Dayspring,\nconsole us by thy coming,\ndrive away the mists of night\nand the dread darkness of night.\n\n*Rejoice, rejoice! Emmanuel*\n*shall be born for thee, O Israel.*",
+          "la": "Veni, veni, O Oriens,\nsoláre nos advéniens,\nnoctis depélle nébulas\ndirásque noctis ténebras.\n\n*Gaude, gaude, Emmánuel*\n*nascétur pro te, Israel.*"
         },
-        "intention": {
-          "en-US": "For Christ's light to shine on all who sit in darkness.",
-          "pt-BR": "Para que a luz de Cristo brilhe sobre todos os que jazem nas trevas."
+        "antiphon": {
+          "la": "O Óriens splendor lucis aetérnae, et sol iustítiae: veni, et illúmina sedéntes in ténebris, et umbra mortis.",
+          "en-US": "O Day-Spring, brightness of the everlasting Light, Sun of Righteousness; come, to give light to them that sit in darkness, and in the shadow of death!",
+          "pt-BR": "Ó Sol nascente justiceiro, resplendor da Luz eterna: Oh, vinde e iluminai os que jazem entre as trevas e, na sombra do pecado e da morte, estão sentados."
+        },
+        "antiphonChant": [
+          {
+            "ref": "chant/an-o-oriens-4465"
+          }
+        ],
+        "reading": "lk 1:67-79",
+        "readingEnd": [
+          {
+            "v": {
+              "pt-BR": "Palavra da Salvação.",
+              "en-US": "The Gospel of the Lord.",
+              "la": "Verbum Dómini."
+            },
+            "r": {
+              "pt-BR": "Glória a vós, Senhor.",
+              "en-US": "Praise to you, Lord Jesus Christ.",
+              "la": "Laus tibi, Christe."
+            }
+          }
+        ],
+        "fatherPtBook": "cyprian-treatises",
+        "fatherPtChapter": "ch004",
+        "fatherPtExcerpt": {
+          "from": 39
+        },
+        "fatherEnBook": "cyprian-treatises",
+        "fatherEnChapter": "ch004",
+        "fatherEnExcerpt": {
+          "from": 39
+        },
+        "fatherTitle": {
+          "pt-BR": "São Cipriano, A oração do Senhor 35",
+          "en-US": "St. Cyprian, On the Lord's Prayer 35"
+        },
+        "share1": {
+          "pt-BR": "**O texto.** São Cipriano lembra duas horas do dia em que o cristão deve rezar. Quais são, e o que cada uma recorda?",
+          "en-US": "**The text.** St. Cyprian names two times of day when a Christian should pray. Which are they, and what does each one recall?"
+        },
+        "share2": {
+          "pt-BR": "**Ação.** Zacarias, depois de meses calado, abre a boca para louvar a Deus. Como podemos rezar juntos de manhã ou à noite, mesmo que por pouco tempo, nestes dias e depois do Natal?",
+          "en-US": "**Doing.** Zechariah, after months of silence, opens his mouth to praise God. How could we pray together in the morning or at night, even briefly, these days and after Christmas?"
+        },
+        "share3": {
+          "pt-BR": "**Pessoal.** Cipriano pergunta: “quando está sem luz aquele que tem luz no coração?” Que escuridão eu carrego hoje e posso entregar a Cristo, o Sol que nasce?",
+          "en-US": "**Personal.** Cyprian asks: “when is he without light who has light in his heart?” What darkness am I carrying today that I can hand over to Christ, the rising Sun?"
+        },
+        "precesIntro": [
+          {
+            "v": {
+              "pt-BR": "Roguemos humildemente, irmãos e irmãs caríssimos, a Jesus Cristo que nos libertou das trevas do pecado; e o invoquemos com toda confiança:",
+              "en-US": "Dear brothers and sisters, let us humbly ask Jesus Christ, who redeemed us from the darkness of sin, and call upon him with confidence:",
+              "la": "Iesum Christum, fratres caríssimi, rogémus humíliter, qui nos a ténebris peccatórum redémit, et fidénter invocémus:"
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "preces": [
+          {
+            "v": {
+              "pt-BR": "Reuni, Senhor, numa só fé todos os povos da terra,\n– e confirmai para com eles vossa aliança eterna.",
+              "en-US": "Gather, Lord, the peoples of all the earth,\n– and confirm with them your everlasting covenant.",
+              "la": "Cóngrega, Dómine, pópulos de univérsis terris,\n– et cum eis pactum sempitérnum confírma."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Cordeiro de Deus, que viestes tirar o pecado do mundo,\n– purificai-nos de toda mancha de pecado.",
+              "en-US": "Lamb of God, who came to take away the sins of the world,\n– cleanse us from every stain of sin.",
+              "la": "Agnus Dei, qui olim venísti peccáta tóllere mundi,\n– aufer a nobis omnem colluviónem delícti."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Vós, que viestes salvar o que estava perdido,\n– vinde novamente para que não se percam os que remistes com o vosso sangue.",
+              "en-US": "You came to save what was lost;\n– come again, so that none whom you redeemed with your blood may be lost.",
+              "la": "Qui venísti redímere quod períerat,\n– íterum sic vénias, ne redémpta púnias."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Concedei a vossa alegria eterna, quando vierdes no último dia,\n– àqueles que vos procuram na fé e na esperança.",
+              "en-US": "When you come on the last day, give your everlasting joy\n– to those who seek you in faith and hope.",
+              "la": "Tecum, quem fides nostra inténdit,\n– gáudium perpétuum, cum véneris, habeámus."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "precesLast": [
+          {
+            "v": {
+              "pt-BR": "Vós, que haveis de vir para julgar os vivos e os mortos,\n– admiti com bondade entre os eleitos os nossos irmãos e irmãs falecidos.",
+              "en-US": "You will come to judge the living and the dead;\n– in your kindness admit our departed brothers and sisters among the blessed.",
+              "la": "Qui iudicatúrus es vivos et mórtuos,\n– fratres defúnctos inter ágmina beatórum admítte propítius."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "precesR": {
+          "pt-BR": "Vinde, Senhor Jesus!",
+          "en-US": "Come, Lord Jesus!",
+          "la": "Veni, Dómine Iesu."
+        },
+        "collect": {
+          "pt-BR": "Ouvi com bondade, ó Senhor,\nas preces do vosso povo,\npara que, alegrando-nos hoje\ncom a vinda do vosso Filho Unigênito em nossa carne,\nalcancemos o prêmio da vida eterna,\nquando ele vier em sua glória.\nEle, que é Deus, e convosco vive e reina,\nna unidade do Espírito Santo,\npor todos os séculos dos séculos.",
+          "en-US": "Hear in kindness, O Lord,\nthe prayers of your people,\nthat those who rejoice\nat the coming of your Only Begotten Son in our flesh may, when at last he comes in glory,\ngain the reward of eternal life.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
+          "la": "Preces pópuli tui, quǽsumus, Dómine, cleménter exáudi, ut, qui de Unigéniti tui in nostra carne advéntu lætántur, cum vénerit in sua maiestáte, ætérnæ vitæ prǽmium consequántur. Per Dóminum nostrum Iesum Christum, Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum."
         }
       },
       {
         "dayTitle": {
-          "en-US": "Day 7: Mary's expectant faith",
-          "pt-BR": "Dia 7: A fé expectante de Maria"
+          "pt-BR": "22 de dezembro · Ó Rei das nações",
+          "en-US": "December 22 · O King of the Nations"
         },
-        "meditation": {
-          "en-US": "Our Lady carried the Christ within her and pondered in her heart the promise drawing near. She is the model of every soul that waits in faith, and she teaches us to receive Jesus as she did, with a quiet and trusting yes. Blessed is she who believed, said Elizabeth, that the Lord's word would be fulfilled. In these last days of Advent Mary shows us how to wait: not anxiously but in adoration, treasuring the nearness of the Lord she bears.",
-          "pt-BR": "Nossa Senhora carregava Cristo dentro de si e guardava no coração a promessa que se aproximava. Ela é o modelo de toda alma que espera na fé, e nos ensina a receber Jesus como ela o recebeu, com um sim sereno e confiante. Bem-aventurada a que creu, disse Isabel, que se cumpririam as palavras do Senhor. Nestes últimos dias do Advento, Maria nos mostra como esperar: não com ansiedade, mas em adoração, guardando como tesouro a proximidade do Senhor que ela traz."
+        "hymnChant": "chant/veni-veni-emmanuel-2",
+        "hymnRubric": {
+          "pt-BR": "Veni, veni Emmanuel: canta-se a estrofe do dia, com o refrão.",
+          "en-US": "Veni, veni Emmanuel: the day's verse is sung, with the refrain."
         },
-        "prayer": {
-          "en-US": "O Mary, who bore the Christ within you and waited for His birth in quiet, trusting faith, obtain for me a share in your expectant heart. Teach me to await the Lord without anxiety, to ponder His promise, and to welcome Jesus into my soul with the same humble yes that you spoke for all the world. Amen.",
-          "pt-BR": "Ó Maria, que carregastes Cristo em vós e aguardastes Seu nascimento numa fé serena e confiante, alcançai-me uma parte do vosso coração expectante. Ensinai-me a esperar o Senhor sem ansiedade, a meditar Sua promessa e a acolher Jesus em minha alma com o mesmo sim humilde que pronunciastes por todo o mundo. Amém."
+        "hymn": {
+          "pt-BR": "Vem, vem, Rei das nações,\nvem, Redentor de todos,\npara salvar os teus servos,\nque conhecem o seu pecado.\n\n*Alegra-te, alegra-te! Emanuel*\n*nascerá para ti, ó Israel.*",
+          "en-US": "Come, come, King of the nations,\ncome, Redeemer of all,\nto save thy servants,\nwho know their own sin.\n\n*Rejoice, rejoice! Emmanuel*\n*shall be born for thee, O Israel.*",
+          "la": "Veni, veni, Rex géntium,\nveni, Redémptor ómnium,\nut salves tuos fámulos\npeccáti sibi cónscios.\n\n*Gaude, gaude, Emmánuel*\n*nascétur pro te, Israel.*"
         },
-        "intention": {
-          "en-US": "For Mary's faith as I await the birth of her Son.",
-          "pt-BR": "Pela fé de Maria, enquanto aguardo o nascimento de seu Filho."
+        "antiphon": {
+          "la": "O Rex géntium, et desiderátus eárum, lapísque anguláris, qui facis útraque unum: veni, et salva hóminem, quem de limo formásti.",
+          "en-US": "O King of the Gentiles, yea, and Desire thereof, O Cornerstone that makest of twain one; come to save man, whom thou hast made of the dust of the earth!",
+          "pt-BR": "Ó Rei das nações. Desejado dos povos; Ó Pedra angular, que os opostos unis: Oh, vinde e salvai este homem tão frágil, que um dia criastes do barro da terra!"
+        },
+        "antiphonChant": [
+          {
+            "ref": "chant/an-o-rex-gentium-4470"
+          }
+        ],
+        "reading": "eph 2:14-22",
+        "readingEnd": [
+          {
+            "v": {
+              "pt-BR": "Palavra do Senhor.",
+              "en-US": "The word of the Lord.",
+              "la": "Verbum Dómini."
+            },
+            "r": {
+              "pt-BR": "Graças a Deus.",
+              "en-US": "Thanks be to God.",
+              "la": "Deo grátias."
+            }
+          }
+        ],
+        "fatherPtBook": "john-chrysostom-homilies-on-ephesians",
+        "fatherPtChapter": "ch006",
+        "fatherPtExcerpt": {
+          "from": 13,
+          "to": 14
+        },
+        "fatherEnBook": "john-chrysostom-homilies-on-ephesians",
+        "fatherEnChapter": "ch006",
+        "fatherEnExcerpt": {
+          "from": 13,
+          "to": 14
+        },
+        "fatherTitle": {
+          "pt-BR": "São João Crisóstomo, Homilia 5 sobre a Carta aos Efésios",
+          "en-US": "St. John Chrysostom, Homily 5 on Ephesians"
+        },
+        "share1": {
+          "pt-BR": "**O texto.** São João Crisóstomo fala de duas estátuas, uma de prata e outra de chumbo. O que acontece com elas, e o que isso explica?",
+          "en-US": "**The text.** St. John Chrysostom speaks of two statues, one of silver and one of lead. What happens to them, and what does it explain?"
+        },
+        "share2": {
+          "pt-BR": "**Ação.** Cristo derrubou o muro que separava os povos. Que muros há entre nós e alguém: outra família, um colega, um vizinho, quem pensa diferente? Que gesto concreto pode começar a derrubá-lo?",
+          "en-US": "**Doing.** Christ broke down the wall that divided the peoples. What walls stand between us and someone else: another family, a colleague, a neighbour, someone who thinks differently? What concrete gesture could begin to bring one down?"
+        },
+        "share3": {
+          "pt-BR": "**Pessoal.** São Paulo diz que já não somos estrangeiros, mas da casa de Deus. Eu me sinto em casa na Igreja? O que me ajudaria?",
+          "en-US": "**Personal.** St. Paul says we are no longer strangers, but members of God's household. Do I feel at home in the Church? What would help me?"
+        },
+        "precesIntro": [
+          {
+            "v": {
+              "pt-BR": ">Oremos, irmãos e irmãs caríssimos, a Cristo nosso Senhor, que por nossa causa se humilhou; e digamos cheios de alegria:",
+              "en-US": "Dear brothers and sisters, let us call upon Christ the Lord, who humbled himself for our sake, and say with joy:",
+              "la": "Christum Dóminum, fratres caríssimi, qui propter nos humiliávit semetípsum, invocémus, cum exsultatióne dicéntes:"
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "preces": [
+          {
+            "v": {
+              "pt-BR": "Senhor Jesus, que viestes ao mundo para socorrer a humanidade,\n– purificai de todo pecado as nossas almas e os nossos corpos.",
+              "en-US": "Lord Jesus, by your coming you were pleased to help the world;\n– cleanse our souls and bodies from all sin.",
+              "la": "Dómine Iesu, qui advéntu tuo subveníre dignátus es mundo,\n– ánimas nostras et córpora a delícto purífica."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Não deixeis que se separem de vós,\n– aqueles que pelo mistério da encarnação vos dignastes chamar de irmãos.",
+              "en-US": "In the mystery of your incarnation you are not ashamed to call us brothers;\n– do not let us become strangers to you.",
+              "la": "Quosque mystério incarnatiónis tuæ non confúnderis fratres vocáre,\n– aliénos a te éffici ne síveris."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Não castigueis eternamente os que remistes,\n– quando vierdes para julgar o mundo.",
+              "en-US": "You have redeemed us:\n– do not condemn us when you come to judge.",
+              "la": "Tales nos rediméndos státuas,\n– quáles iudicándos non púnias."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Vós, que nesta vida nos cumulais com as riquezas infinitas da vossa bondade,\n– fazei que alcancemos no céu a coroa imperecível da glória.",
+              "en-US": "The riches of your goodness never cease;\n– bring us to the unfading crown of glory.",
+              "la": "Christe, a cuius divítiis bonitátis et pietátis nihil témporis vacat,\n– fac nos percípere immarcescíbilem glóriæ corónam."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "precesLast": [
+          {
+            "v": {
+              "pt-BR": "Nós vos recomendamos, Senhor, as almas daqueles que já se separaram do corpo;\n– mortos para este mundo, vivam eternamente para vós.",
+              "en-US": "We commend to you, Lord, the souls of those set free from the body;\n– dead to this world, may they live for you for ever.",
+              "la": "Commendámus tibi, Dómine, ánimas eórum qui córporis néxibus absolúti sunt:\n– defúncti sǽculo, tibi vivant in ætérnum."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "precesR": {
+          "pt-BR": "Vinde, Senhor Jesus!",
+          "en-US": "Come, Lord Jesus!",
+          "la": "Veni, Dómine Iesu."
+        },
+        "collect": {
+          "pt-BR": "Ó Deus, vendo o ser humano entregue à morte,\nquisestes salvá-lo pela vinda do vosso Filho Unigênito;\nfazei que, ao proclamarmos humildemente\no mistério da encarnação,\nmereçamos entrar em comunhão com o Redentor.\nEle, que é Deus, e convosco vive e reina,\nna unidade do Espírito Santo,\npor todos os séculos dos séculos.",
+          "en-US": "O God, who, seeing the human race fallen into death,\nwilled to redeem it by the coming of your Only Begotten Son, grant, we pray,\nthat those who confess his Incarnation with humble fervor may merit his company as their Redeemer.\nWho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
+          "la": "Deus, qui, hóminem delápsum in mortem conspíciens, Unigéniti tui advéntu redímere voluísti, præsta, quǽsumus, ut qui húmili eius incarnatiónem devotióne faténtur, ipsíus étiam Redemptóris consórtia mereántur. Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum."
         }
       },
       {
         "dayTitle": {
-          "en-US": "Day 8: O Emmanuel, God with us",
-          "pt-BR": "Dia 8: Ó Emanuel, Deus conosco"
+          "pt-BR": "23 de dezembro · Ó Emanuel",
+          "en-US": "December 23 · O Emmanuel"
         },
-        "meditation": {
-          "en-US": "The last great Antiphon names Christ Emmanuel, God-with-us, our King and Lawgiver, the longing of all peoples. Tomorrow the promise is kept; tonight we cry from the heart for the One who comes to dwell among us. Isaiah foretold that a virgin would bear a son and call him Emmanuel. This name is the whole Gospel in a word: not a distant God, but God beside us, within us, sharing our every road until He brings us home. Come, Lord, and do not delay.",
-          "pt-BR": "A última grande Antífona chama Cristo de Emanuel, Deus conosco, nosso Rei e Legislador, o desejo de todos os povos. Amanhã a promessa se cumpre; esta noite clamamos do fundo do coração por Aquele que vem habitar entre nós. Isaías anunciou que uma virgem daria à luz um filho e o chamaria Emanuel. Este nome é todo o Evangelho numa só palavra: não um Deus distante, mas Deus ao nosso lado, em nós, partilhando cada estrada nossa até conduzir-nos ao lar. Vinde, Senhor, e não tardeis."
+        "hymnChant": "chant/veni-veni-emmanuel-1",
+        "hymnRubric": {
+          "pt-BR": "Veni, veni Emmanuel: canta-se a estrofe do dia, com o refrão.",
+          "en-US": "Veni, veni Emmanuel: the day's verse is sung, with the refrain."
         },
-        "prayer": {
-          "en-US": "O Emmanuel, our King and Lawgiver, the hope of the nations and their Savior, come and save us, O Lord our God. Do not delay, but be born within my heart this very night, that I may never again walk alone, but know You always at my side as God-with-us. Amen.",
-          "pt-BR": "Ó Emanuel, nosso Rei e Legislador, esperança das nações e seu Salvador, vinde salvar-nos, ó Senhor nosso Deus. Não tardeis, mas nascei em meu coração nesta mesma noite, para que eu jamais caminhe sozinho, mas Vos saiba sempre a meu lado como o Deus conosco. Amém."
+        "hymn": {
+          "pt-BR": "Vem, vem, Emanuel,\nliberta o cativo Israel,\nque geme no exílio,\nprivado do Filho de Deus.\n\n*Alegra-te, alegra-te! Emanuel*\n*nascerá para ti, ó Israel.*",
+          "en-US": "Come, come, Emmanuel,\nset captive Israel free,\nwho mourns in exile,\nbereft of the Son of God.\n\n*Rejoice, rejoice! Emmanuel*\n*shall be born for thee, O Israel.*",
+          "la": "Veni, veni, Emmánuel,\ncaptívum solve Israel,\nqui gemit in exsílio\nprivátus Dei Fílio.\n\n*Gaude, gaude, Emmánuel*\n*nascétur pro te, Israel.*"
         },
-        "intention": {
-          "en-US": "For the grace to welcome God who comes to dwell with us.",
-          "pt-BR": "Pela graça de acolher o Deus que vem habitar conosco."
+        "antiphon": {
+          "la": "O Emmánuel, Rex et légifer noster, exspectátio géntium, et Salvátor eárum: veni ad salvándum nos, Dómine, Deus noster.",
+          "en-US": "O Emmanuel, our King and our Law-giver, Longing of the Gentiles, yea, and Salvation thereof; come to save us, O Lord our God!",
+          "pt-BR": "Ó Emanuel: Deus conosco, nosso Rei Legislador, Esperança das nações e dos povos Salvador; Vinde, enfim, para salvar-nos, ó Senhor e nosso Deus!"
+        },
+        "antiphonChant": [
+          {
+            "ref": "chant/an-o-emmanuel-4462"
+          }
+        ],
+        "reading": "matt 1:18-25",
+        "readingEnd": [
+          {
+            "v": {
+              "pt-BR": "Palavra da Salvação.",
+              "en-US": "The Gospel of the Lord.",
+              "la": "Verbum Dómini."
+            },
+            "r": {
+              "pt-BR": "Glória a vós, Senhor.",
+              "en-US": "Praise to you, Lord Jesus Christ.",
+              "la": "Laus tibi, Christe."
+            }
+          }
+        ],
+        "fatherPtBook": "john-chrysostom-homilies-on-the-gospel-of-st-matthew",
+        "fatherPtChapter": "ch005",
+        "fatherPtExcerpt": {
+          "from": 9,
+          "to": 12
+        },
+        "fatherEnBook": "john-chrysostom-homilies-on-the-gospel-of-st-matthew",
+        "fatherEnChapter": "ch005",
+        "fatherEnExcerpt": {
+          "from": 9,
+          "to": 12
+        },
+        "fatherTitle": {
+          "pt-BR": "São João Crisóstomo, Homilia 5 sobre o Evangelho de São Mateus, 2-3",
+          "en-US": "St. John Chrysostom, Homily 5 on the Gospel of St. Matthew, 2-3"
+        },
+        "share1": {
+          "pt-BR": "**O texto.** Por que, segundo São João Crisóstomo, o anjo lembrou a José a profecia de Isaías?",
+          "en-US": "**The text.** Why, according to St. John Chrysostom, did the angel remind Joseph of Isaiah's prophecy?"
+        },
+        "share2": {
+          "pt-BR": "**Ação.** José fez o que o anjo mandou e recebeu Maria em sua casa. Quem pode precisar de acolhida em nossa casa nestes dias? O que podemos preparar juntos para receber bem quem vier no Natal?",
+          "en-US": "**Doing.** Joseph did as the angel commanded and took Mary into his home. Who might need a welcome in our home these days? What can we prepare together to receive well whoever comes at Christmas?"
+        },
+        "share3": {
+          "pt-BR": "**Pessoal.** Emanuel quer dizer “Deus conosco”. Em que momento do meu dia eu mais preciso lembrar que Deus está comigo?",
+          "en-US": "**Personal.** Emmanuel means “God with us.” At what moment of my day do I most need to remember that God is with me?"
+        },
+        "precesIntro": [
+          {
+            "v": {
+              "pt-BR": "Roguemos, irmãos e irmãs, a Cristo nosso Redentor, que veio à terra para anunciar a Boa-nova aos pobres; e lhe digamos com fervor:",
+              "en-US": "With fervour let us pray to our Redeemer, who came to bring good news to the poor, and say:",
+              "la": "Redemptórem nostrum, qui venit ad páuperes evangelizándos, cum fervóre rogémus dicéntes:"
+            },
+            "r": {
+              "pt-BR": "Manifestai, Senhor, a todos a vossa glória!",
+              "en-US": "Let all people see your glory, Lord!",
+              "la": "Vídeant omnes glóriam tuam."
+            }
+          }
+        ],
+        "preces": [
+          {
+            "v": {
+              "pt-BR": "Manifestai-vos, Senhor, a todos que ainda não vos conhecem,\n– para que também eles vejam vossa salvação.",
+              "en-US": "Show yourself to all who do not know you,\n– that they may see your salvation.",
+              "la": "Manifésta teípsum ómnibus qui te non cognovérunt,\n– ut vídeant salutáre tuum."
+            },
+            "r": {
+              "pt-BR": "Manifestai, Senhor, a todos a vossa glória!",
+              "en-US": "Let all people see your glory, Lord!",
+              "la": "Vídeant omnes glóriam tuam."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Seja o vosso nome anunciado até os confins da terra,\n– para que todos encontrem vosso caminho.",
+              "en-US": "May your name be proclaimed to the ends of the earth,\n– that all may find your paths.",
+              "la": "Nomen tuum usque ad terræ términos nuntiétur,\n– ut omnes hómines sémitas tuas invéniant."
+            },
+            "r": {
+              "pt-BR": "Manifestai, Senhor, a todos a vossa glória!",
+              "en-US": "Let all people see your glory, Lord!",
+              "la": "Vídeant omnes glóriam tuam."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Vós, que viestes, a primeira vez, para remir o mundo de seus pecados,\n– vinde novamente para que não se percam os que creem em vós.",
+              "en-US": "You came the first time to redeem the world;\n– come again, and do not condemn those who believe in you.",
+              "la": "Qui ad hoc primum venísti, ut mundum redímeres,\n– ad hoc íterum vénias, ut credéntes in te pro méritis non condémnes."
+            },
+            "r": {
+              "pt-BR": "Manifestai, Senhor, a todos a vossa glória!",
+              "en-US": "Let all people see your glory, Lord!",
+              "la": "Vídeant omnes glóriam tuam."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Conservai e protegei, com o poder da vossa graça,\n– a liberdade que nos destes com a vossa redenção.",
+              "en-US": "By the power of your grace,\n– keep the freedom you won for us by your redemption.",
+              "la": "Libertátem quam rediméndis rédimens contulísti,\n– redemptiónis conservatióne defénde."
+            },
+            "r": {
+              "pt-BR": "Manifestai, Senhor, a todos a vossa glória!",
+              "en-US": "Let all people see your glory, Lord!",
+              "la": "Vídeant omnes glóriam tuam."
+            }
+          }
+        ],
+        "precesLast": [
+          {
+            "v": {
+              "pt-BR": "Vós, que viestes do céu à terra para nascer segundo a carne, e de novo haveis de vir para julgar os vivos e os mortos,\n– dai aos defuntos a recompensa eterna, quando vierdes no último dia.",
+              "en-US": "You came to be born in the flesh, and you will come again to judge the living and the dead;\n– when you come on the last day, give the departed their eternal reward.",
+              "la": "Qui olim venísti nascitúrus in carne et íterum vénies ad faciéndum iudícium,\n– præsta, ut cum véneris ætérnam defúnctos próvehas ad mercédem."
+            },
+            "r": {
+              "pt-BR": "Manifestai, Senhor, a todos a vossa glória!",
+              "en-US": "Let all people see your glory, Lord!",
+              "la": "Vídeant omnes glóriam tuam."
+            }
+          }
+        ],
+        "precesR": {
+          "pt-BR": "Manifestai, Senhor, a todos a vossa glória!",
+          "en-US": "Let all people see your glory, Lord!",
+          "la": "Vídeant omnes glóriam tuam."
+        },
+        "collect": {
+          "pt-BR": "Deus eterno e todo-poderoso,\nao vermos aproximar-se\no nascimento do vosso Filho segundo a carne,\nnós, vossos indignos servos, pedimos\nque se compadeça de nós o vosso Verbo,\nnosso Senhor Jesus Cristo,\nque se dignou encarnar-se no seio da Virgem Maria\ne habitar entre nós.\nEle, que é Deus, e convosco vive e reina,\nna unidade do Espírito Santo,\npor todos os séculos dos séculos.",
+          "en-US": "Almighty ever-living God,\nas we see how the Nativity of your Son\naccording to the flesh draws near,\nwe pray that to us, your unworthy servants,\nmercy may flow from your Word,\nwho chose to become flesh of the Virgin Mary\nand establish among us his dwelling,\nJesus Christ our Lord.\nWho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
+          "la": "Omnípotens sempitérne Deus, nativitátem Fílii tui secúndum carnem propinquáre cernéntes, quǽsumus, ut nobis indígnis fámulis tuis misericórdiam præstet Verbum, quod ex Vírgine María dignátum est caro fíeri, et in nobis habitáre Iesus Christus, Dóminus noster. Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum."
         }
       },
       {
         "dayTitle": {
-          "en-US": "Day 9: This holy night",
-          "pt-BR": "Dia 9: Esta noite santa"
+          "pt-BR": "24 de dezembro · Quando o sol nascer",
+          "en-US": "December 24 · When the sun has risen"
         },
-        "meditation": {
-          "en-US": "On this last night the waiting is over, and heaven bends low over the stable of Bethlehem. With the shepherds and angels we kneel before the newborn King and offer Him the only gift He desires: our hearts made ready to love. The angels sing glory to God and peace to His people; a Savior is born, Christ the Lord. Let us not stand outside the stable as onlookers, but enter, adore, and give Him room to be born anew in us tonight.",
-          "pt-BR": "Nesta última noite, a espera termina, e o céu se inclina sobre o estábulo de Belém. Com os pastores e os anjos, ajoelhamo-nos diante do Rei recém-nascido e Lhe oferecemos o único dom que Ele deseja: nossos corações prontos para amar. Os anjos cantam glória a Deus e paz ao seu povo; nasce um Salvador, o Cristo Senhor. Não fiquemos fora do estábulo como espectadores, mas entremos, adoremos e Lhe abramos espaço para nascer de novo em nós esta noite."
+        "hymnChant": "chant/veni-veni-emmanuel",
+        "hymnRubric": {
+          "pt-BR": "Veni, veni Emmanuel: hoje canta-se o hino inteiro, as sete estrofes, cada uma com o refrão.",
+          "en-US": "Veni, veni Emmanuel: today the whole hymn is sung, all seven verses, each with the refrain."
         },
-        "prayer": {
-          "en-US": "O newborn Savior, Christ the Lord, laid this holy night in the manger of Bethlehem, I kneel with the shepherds and angels to adore You. Receive the gift of my heart, made ready at last to love, and be born within me this night, that I may rise to sing Your glory with all the company of heaven. Amen.",
-          "pt-BR": "Ó Salvador recém-nascido, Cristo Senhor, deitado nesta noite santa na manjedoura de Belém, ajoelho-me com os pastores e os anjos para Vos adorar. Recebei o dom do meu coração, enfim pronto para amar, e nascei em mim esta noite, para que eu me levante a cantar Vossa glória com toda a corte do céu. Amém."
+        "hymn": {
+          "pt-BR": "Vem, vem, Emanuel,\nliberta o cativo Israel,\nque geme no exílio,\nprivado do Filho de Deus.\n\n*Alegra-te, alegra-te! Emanuel*\n*nascerá para ti, ó Israel.*\n\nVem, vem, Rei das nações,\nvem, Redentor de todos,\npara salvar os teus servos,\nque conhecem o seu pecado.\n\n*Alegra-te, alegra-te! Emanuel*\n*nascerá para ti, ó Israel.*\n\nVem, vem, ó Sol nascente,\nconsola-nos com a tua vinda,\ndissipa as névoas da noite\ne as cruéis trevas da noite.\n\n*Alegra-te, alegra-te! Emanuel*\n*nascerá para ti, ó Israel.*\n\nVem, Chave de Davi,\nabre de novo o reino dos céus;\ntorna seguro o caminho do alto\ne fecha as vias do inferno.\n\n*Alegra-te, alegra-te! Emanuel*\n*nascerá para ti, ó Israel.*\n\nVem, ó Rebento de Jessé,\ndas garras do inimigo,\nda caverna do inferno\ne do abismo, tira os teus.\n\n*Alegra-te, alegra-te! Emanuel*\n*nascerá para ti, ó Israel.*\n\nVem, vem, Adonai,\nque ao povo, no alto do Sinai,\ndeste a Lei\nna majestade da glória.\n\n*Alegra-te, alegra-te! Emanuel*\n*nascerá para ti, ó Israel.*\n\nVem, ó Sabedoria,\nque aqui tudo ordenas:\nvem ensinar-nos o caminho\nda prudência e da glória.\n\n*Alegra-te, alegra-te! Emanuel*\n*nascerá para ti, ó Israel.*",
+          "en-US": "Come, come, Emmanuel,\nset captive Israel free,\nwho mourns in exile,\nbereft of the Son of God.\n\n*Rejoice, rejoice! Emmanuel*\n*shall be born for thee, O Israel.*\n\nCome, come, King of the nations,\ncome, Redeemer of all,\nto save thy servants,\nwho know their own sin.\n\n*Rejoice, rejoice! Emmanuel*\n*shall be born for thee, O Israel.*\n\nCome, come, O Dayspring,\nconsole us by thy coming,\ndrive away the mists of night\nand the dread darkness of night.\n\n*Rejoice, rejoice! Emmanuel*\n*shall be born for thee, O Israel.*\n\nCome, Key of David,\nopen wide the heavenly kingdom;\nmake safe the way on high\nand close the paths to hell.\n\n*Rejoice, rejoice! Emmanuel*\n*shall be born for thee, O Israel.*\n\nCome, O Rod of Jesse,\nfrom the claws of the enemy,\nfrom the den of hell\nand the pit of the abyss, lead out thine own.\n\n*Rejoice, rejoice! Emmanuel*\n*shall be born for thee, O Israel.*\n\nCome, come, Adonai,\nwho on the height of Sinai\ngavest thy people the Law\nin the majesty of glory.\n\n*Rejoice, rejoice! Emmanuel*\n*shall be born for thee, O Israel.*\n\nCome, O Wisdom,\nwho orderest all things here:\ncome and teach us the way\nof prudence and of glory.\n\n*Rejoice, rejoice! Emmanuel*\n*shall be born for thee, O Israel.*",
+          "la": "Veni, veni, Emmánuel,\ncaptívum solve Israel,\nqui gemit in exsílio\nprivátus Dei Fílio.\n\n*Gaude, gaude, Emmánuel*\n*nascétur pro te, Israel.*\n\nVeni, veni, Rex géntium,\nveni, Redémptor ómnium,\nut salves tuos fámulos\npeccáti sibi cónscios.\n\n*Gaude, gaude, Emmánuel*\n*nascétur pro te, Israel.*\n\nVeni, veni, O Oriens,\nsoláre nos advéniens,\nnoctis depélle nébulas\ndirásque noctis ténebras.\n\n*Gaude, gaude, Emmánuel*\n*nascétur pro te, Israel.*\n\nVeni, Clavis Davídica,\nregna reclúde cælica,\nfac iter tutum súperum\net claude vias ínferum.\n\n*Gaude, gaude, Emmánuel*\n*nascétur pro te, Israel.*\n\nVeni, O Iesse vírgula,\nex hostis tuos úngula,\nde specu tuos tártari\neduc et antro bárathri.\n\n*Gaude, gaude, Emmánuel*\n*nascétur pro te, Israel.*\n\nVeni, veni, Adonái,\nqui pópulo in Sínai\nlegem dedísti vértice\nin maiestáte glóriæ.\n\n*Gaude, gaude, Emmánuel*\n*nascétur pro te, Israel.*\n\nVeni, O Sapiéntia,\nquæ hic dispónis ómnia,\nveni, viam prudéntiæ\nut dóceas et glóriæ.\n\n*Gaude, gaude, Emmánuel*\n*nascétur pro te, Israel.*"
         },
-        "intention": {
-          "en-US": "For a heart made ready to welcome the newborn Savior.",
-          "pt-BR": "Por um coração preparado para acolher o Salvador recém-nascido."
+        "antiphon": {
+          "la": "Cum ortus fúerit sol de cælo, vidébitis Regem regum procedéntem a Patre, tamquam sponsum de thálamo suo.",
+          "en-US": "When the sun shall have risen from heaven, ye shall see the King of kings proceeding from the Father, as a bridegroom from his chamber.",
+          "pt-BR": "Quando o sol aparecer no horizonte, contemplareis o Rei dos reis sair do Pai como o esposo de seu quarto nupcial."
+        },
+        "antiphonChant": [],
+        "reading": "lk 2:1-14",
+        "readingEnd": [
+          {
+            "v": {
+              "pt-BR": "Palavra da Salvação.",
+              "en-US": "The Gospel of the Lord.",
+              "la": "Verbum Dómini."
+            },
+            "r": {
+              "pt-BR": "Glória a vós, Senhor.",
+              "en-US": "Praise to you, Lord Jesus Christ.",
+              "la": "Laus tibi, Christe."
+            }
+          }
+        ],
+        "fatherPtBook": "augustine-sermones-latini-05",
+        "fatherPtChapter": "ch017",
+        "fatherPtExcerpt": {
+          "from": 2,
+          "to": 3
+        },
+        "fatherEnBook": "leo-sermons",
+        "fatherEnChapter": "ch010",
+        "fatherEnExcerpt": {
+          "from": 4
+        },
+        "fatherTitle": {
+          "pt-BR": "Santo Agostinho, Sermão 185, 1-2",
+          "en-US": "St. Leo the Great, Sermon 21 (On the Nativity I), 1"
+        },
+        "share1": {
+          "pt-BR": "**O texto.** Santo Agostinho repete: “por ti Deus se fez homem”. O que, segundo ele, teria acontecido conosco se Cristo não tivesse nascido?",
+          "en-US": "**The text.** St. Leo says that no one is shut out from the joy of Christmas. What reason to rejoice does he give the saint, the sinner and the unbeliever?"
+        },
+        "share2": {
+          "pt-BR": "**Ação.** Não havia lugar para eles na hospedaria. Como podemos fazer lugar para Jesus na festa de amanhã: na Missa, à mesa, com quem passa necessidade?",
+          "en-US": "**Doing.** There was no room for them in the inn. How can we make room for Jesus in tomorrow's feast: at Mass, at table, with those in need?"
+        },
+        "share3": {
+          "pt-BR": "**Pessoal.** Os pastores foram os primeiros a ouvir a notícia. O que eu quero levar ao presépio esta noite?",
+          "en-US": "**Personal.** The shepherds were the first to hear the news. What do I want to bring to the crib tonight?"
+        },
+        "precesIntro": [
+          {
+            "v": {
+              "pt-BR": "Oremos, com espírito de fé, irmãos e irmãs caríssimos, a Cristo Redentor, que virá ao mundo com grande poder e glória; e supliquemos:",
+              "en-US": "Dear brothers and sisters, with devout hearts let us pray to Christ the Redeemer, who will come with great power and glory, and humbly call upon him:",
+              "la": "Christum redemptórem, fratres caríssimi, devotióne mentis orémus, qui véniet cum glória et potestáte magna, atque súpplices invocémus:"
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "preces": [
+          {
+            "v": {
+              "pt-BR": "Senhor Jesus Cristo, que haveis de vir cheio de poder e majestade,\n– olhai benigno para a nossa humildade e fazei-nos dignos de vossos dons.",
+              "en-US": "Lord Christ, you will come in power and majesty;\n– look kindly on our lowliness, and make us worthy of your gifts.",
+              "la": "Christe Dómine, qui excélsus in fortitúdine vénies, réspice humília nostra,\n– ut dignos nos fácias munéribus tuis."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Vós, que viestes proclamar a Boa-nova à humanidade,\n– dai-nos anunciar sempre a vossa salvação.",
+              "en-US": "You came to bring the Gospel to all people;\n– grant that we may always proclaim your salvation.",
+              "la": "Qui Evangélium homínibus manifestáre venísti,\n– da tuam nos semper prædicáre salútem."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          },
+          {
+            "v": {
+              "pt-BR": "Vós, que viveis eternamente na glória celeste, e tudo governais com poder e sabedoria,\n– concedei-nos aguardar com alegria a bem-aventurada esperança, enquanto aguardamos a vossa vinda gloriosa.",
+              "en-US": "You live for ever in glory and rule all things;\n– grant that we may wait with joy for our blessed hope and your glorious coming.",
+              "la": "Tu, qui es benedíctus et vivis et ómnia regis,\n– da nos gaudéntes exspectáre beátam spem et advéntum magnificéntiæ tuæ."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "precesLast": [
+          {
+            "v": {
+              "pt-BR": "E a nós, que desejamos a graça da vossa vinda,\n– confortai-nos com a assistência do vosso poder divino.",
+              "en-US": "We long for the grace of your coming;\n– console us with the help of your divine power.",
+              "la": "Et nos, qui advéntus tui grátiæ anhelámus,\n– divinitátis tuæ múnere consoláre."
+            },
+            "r": {
+              "pt-BR": "Vinde, Senhor Jesus!",
+              "en-US": "Come, Lord Jesus!",
+              "la": "Veni, Dómine Iesu."
+            }
+          }
+        ],
+        "precesR": {
+          "pt-BR": "Vinde, Senhor Jesus!",
+          "en-US": "Come, Lord Jesus!",
+          "la": "Veni, Dómine Iesu."
+        },
+        "collect": {
+          "pt-BR": "Apressai-vos e não tardeis, Senhor Jesus,\npara que sejam revigorados, com a alegria de vossa vinda,\nos que confiam em vosso amor.\nVós, que sois Deus, e viveis e reinais com o Pai,\nna unidade do Espírito Santo,\npor todos os séculos dos séculos.",
+          "en-US": "Come quickly, we pray, Lord Jesus,\nand do not delay,\nthat those who trust in your compassion may find solace and relief in your coming. Who live and reign with God the Father in the unity of the Holy Spirit,\none God, for ever and ever.",
+          "la": "Festína, quǽsumus, ne tardáveris, Dómine Iesu, ut advéntus tui consolatiónibus sublevéntur, qui in tua pietáte confídunt. Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum."
         }
       }
     ]

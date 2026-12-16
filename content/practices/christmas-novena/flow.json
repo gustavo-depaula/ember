@@ -5,65 +5,227 @@
       "ref": "sign-of-cross"
     },
     {
-      "type": "heading",
-      "text": {
-        "en-US": "Christmas Novena",
-        "pt-BR": "Novena de Natal"
-      }
-    },
-    {
-      "type": "rubric",
-      "text": {
-        "en-US": "Opening prayer:",
-        "pt-BR": "Oração inicial:"
-      }
-    },
-    {
-      "type": "prayer",
-      "inline": {
-        "en-US": "O Lord Jesus, eternal Word of the Father, who for love of us willed to be born of the Virgin Mary, prepare my heart to receive You. As I keep these nine days of watching, kindle in me a holy longing, and come to be born anew in my soul. Amen.",
-        "pt-BR": "Ó Senhor Jesus, Verbo eterno do Pai, que por amor de nós quisestes nascer da Virgem Maria, preparai meu coração para Vos receber. Enquanto guardo estes nove dias de vigília, acendei em mim um santo anseio e vinde nascer de novo em minha alma. Amém."
-      }
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "type": "rubric",
-      "text": {
-        "en-US": "Read the meditation and offer the intention of the day.",
-        "pt-BR": "Leia a meditação e ofereça a intenção do dia."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "pt-BR": "Céus, deixai cair orvalho das alturas, e que as nuvens façam chover o justo;",
+            "en-US": "Drop down dew, ye heavens, from above, and let the clouds rain the just:",
+            "la": "Roráte, cæli, désuper, et nubes pluant iustum."
+          },
+          "r": {
+            "pt-BR": "Abra-se a terra e germine o Salvador.",
+            "en-US": "Let the earth be opened, and bud forth a saviour.",
+            "la": "Aperiátur terra, et gérminet Salvatórem."
+          }
+        }
+      ]
     },
     {
       "type": "cycle",
       "data": "christmas-novena-days",
       "sections": [
         {
-          "type": "subheading",
+          "type": "heading",
           "text": "{{dayTitle}}"
         },
         {
-          "type": "meditation",
-          "text": "{{meditation}}"
+          "type": "subheading",
+          "text": {
+            "pt-BR": "Canto",
+            "en-US": "Hymn"
+          }
+        },
+        {
+          "type": "rubric",
+          "text": "{{hymnRubric}}"
+        },
+        {
+          "type": "chant",
+          "ref": "{{hymnChant}}"
         },
         {
           "type": "prayer",
-          "inline": "{{prayer}}"
+          "inline": "{{hymn}}"
         },
         {
-          "type": "divider"
+          "type": "subheading",
+          "text": {
+            "pt-BR": "Antífona do dia",
+            "en-US": "The day's antiphon"
+          }
+        },
+        {
+          "type": "antiphon",
+          "text": "{{antiphon}}"
+        },
+        {
+          "type": "repeat",
+          "from": "{{antiphonChant}}",
+          "sections": [
+            {
+              "type": "chant",
+              "ref": "{{ref}}"
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": {
+            "pt-BR": "Leitura",
+            "en-US": "Reading"
+          }
+        },
+        {
+          "type": "lectio",
+          "reference": "{{reading}}"
+        },
+        {
+          "type": "response",
+          "verses": "{{readingEnd}}"
         },
         {
           "type": "rubric",
           "text": {
-            "en-US": "Today's intention:",
-            "pt-BR": "Intenção do dia:"
+            "pt-BR": "Breve silêncio.",
+            "en-US": "A short silence."
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "{{fatherTitle}}"
+        },
+        {
+          "type": "prose",
+          "lang": "pt-BR",
+          "book": "{{fatherPtBook}}",
+          "chapter": "{{fatherPtChapter}}",
+          "excerpt": "{{fatherPtExcerpt}}",
+          "langPolicy": "fallback-content-language"
+        },
+        {
+          "type": "prose",
+          "lang": "en-US",
+          "book": "{{fatherEnBook}}",
+          "chapter": "{{fatherEnChapter}}",
+          "excerpt": "{{fatherEnExcerpt}}",
+          "langPolicy": "fallback-content-language"
+        },
+        {
+          "type": "rubric",
+          "text": {
+            "pt-BR": "Breve silêncio.",
+            "en-US": "A short silence."
+          }
+        },
+        {
+          "type": "subheading",
+          "text": {
+            "pt-BR": "Para partilhar",
+            "en-US": "To talk about"
+          }
+        },
+        {
+          "type": "rubric",
+          "text": {
+            "pt-BR": "Em grupo, conversem sobre uma ou mais perguntas. Sozinho, fique com a que mais tocar.",
+            "en-US": "In a group, talk over one or more of the questions. Alone, stay with the one that touches you most."
+          }
+        },
+        {
+          "type": "meditation",
+          "text": "{{share1}}"
+        },
+        {
+          "type": "meditation",
+          "text": "{{share2}}"
+        },
+        {
+          "type": "meditation",
+          "text": "{{share3}}"
+        },
+        {
+          "type": "subheading",
+          "text": {
+            "pt-BR": "Magnificat",
+            "en-US": "Magnificat"
+          }
+        },
+        {
+          "type": "rubric",
+          "text": {
+            "pt-BR": "Cântico de Maria (Lc 1,46-55). Em grupo, dois lados alternam as estrofes. Antes e depois, a antífona do dia.",
+            "en-US": "The Canticle of Mary (Luke 1:46-55). In a group, two sides alternate the stanzas. Before and after, the day's antiphon."
+          }
+        },
+        {
+          "type": "antiphon",
+          "text": "{{antiphon}}"
+        },
+        {
+          "type": "prayer",
+          "inline": {
+            "pt-BR": "A minh'alma engrandece o Senhor\ne se alegrou o meu espírito em Deus, meu Salvador;\npois, ele viu a pequenez de sua serva,\n\ndesde agora as gerações hão de chamar-me de bendita.\nO Poderoso fez em mim maravilhas\ne Santo é o seu nome!\nSeu amor de geração em geração,\nchega a todos que o respeitam;\n\nDemonstrou o poder de seu braço,\ndispersou os orgulhosos.\nDerrubou os poderosos de seus tronos\ne os humildes exaltou.\nDe bens saciou os famintos,\ne despediu, sem nada, os ricos.\n\nAcolheu Israel, seu servidor,\nfiel ao seu amor,\ncomo havia prometido aos nossos pais,\nem favor de Abraão e de seus filhos para sempre.\n\nGlória ao Pai, e ao Filho, e ao Espírito Santo.\nAssim como era no princípio, agora e sempre, e pelos séculos dos séculos.\nAmém.",
+            "en-US": "My soul doth magnify the Lord.\nAnd my spirit hath rejoiced in God my Saviour.\nBecause he hath regarded the humility of his handmaid;\n\nfor behold from henceforth all generations shall call me blessed.\nBecause he that is mighty, hath done great things to me;\nand holy is his name.\nAnd his mercy is from generation unto generations,\nto them that fear him.\n\nHe hath shewed might in his arm:\nhe hath scattered the proud in the conceit of their heart.\nHe hath put down the mighty from their seat,\nand hath exalted the humble.\nHe hath filled the hungry with good things;\nand the rich he hath sent empty away.\n\nHe hath received Israel his servant,\nbeing mindful of his mercy:\nAs he spoke to our fathers,\nto Abraham and to his seed for ever.\n\nGlory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be,\nworld without end.\nAmen.",
+            "la": "Magníficat ánima mea Dóminum, et exsultávit spíritus meus in Deo salvatóre meo, quia respéxit humilitátem ancíllæ suæ.\n\nEcce enim ex hoc beátam me dicent omnes generatiónes, quia fecit mihi magna, qui potens est, et sanctum nomen eius, et misericórdia eius in progénies et progénies timéntibus eum.\n\nFecit poténtiam in bráchio suo, dispérsit supérbos mente cordis sui; depósuit poténtes de sede et exaltávit húmiles, esuriéntes implévit bonis et dívites dimísit inánes.\n\nSuscépit Ísraël púerum suum, recordátus misericórdiæ, sicut locútus est ad patres nostros, Ábraham et sémini eius in sǽcula.\n\nGlória Patri, et Fílio, et Spirítui Sancto.\nSicut erat in princípio, et nunc, et semper,\net in sǽcula sæculórum.\nAmen."
+          }
+        },
+        {
+          "type": "antiphon",
+          "text": "{{antiphon}}"
+        },
+        {
+          "type": "subheading",
+          "text": {
+            "pt-BR": "Preces",
+            "en-US": "Intercessions"
+          }
+        },
+        {
+          "type": "response",
+          "verses": "{{precesIntro}}"
+        },
+        {
+          "type": "response",
+          "verses": "{{preces}}"
+        },
+        {
+          "type": "rubric",
+          "text": {
+            "pt-BR": "Cada um pode dizer em voz alta uma intenção, e todos respondem: {{precesR}}",
+            "en-US": "Anyone may say an intention aloud, and all answer: {{precesR}}"
+          }
+        },
+        {
+          "type": "response",
+          "verses": "{{precesLast}}"
+        },
+        {
+          "type": "prayer",
+          "ref": "our-father"
+        },
+        {
+          "type": "subheading",
+          "text": {
+            "pt-BR": "Oração",
+            "en-US": "Prayer"
           }
         },
         {
           "type": "prayer",
-          "inline": "{{intention}}"
+          "inline": "{{collect}}"
+        },
+        {
+          "type": "response",
+          "verses": [
+            {
+              "r": {
+                "pt-BR": "Amém.",
+                "en-US": "Amen.",
+                "la": "Amen."
+              }
+            }
+          ]
         }
       ]
     },
@@ -71,44 +233,33 @@
       "type": "divider"
     },
     {
-      "type": "rubric",
-      "text": {
-        "en-US": "Pray one Our Father, one Hail Mary, and one Glory Be.",
-        "pt-BR": "Reze um Pai-Nosso, uma Ave-Maria e um Glória ao Pai."
-      }
-    },
-    {
       "type": "prayer",
-      "ref": "our-father"
-    },
-    {
-      "type": "prayer",
-      "ref": "hail-mary"
-    },
-    {
-      "type": "prayer",
-      "ref": "glory-be"
-    },
-    {
-      "type": "divider"
+      "ref": "alma-redemptoris-mater",
+      "defaultOpen": true
     },
     {
       "type": "rubric",
       "text": {
-        "en-US": "Closing prayer:",
-        "pt-BR": "Oração final:"
+        "pt-BR": "Fazendo o sinal da cruz:",
+        "en-US": "Making the sign of the cross:"
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "en-US": "Come, Lord Jesus, and do not delay; let the night of waiting give way to the dawn of Your coming. Make my heart a poor and lowly manger, swept clean and ready, that when You are born at Bethlehem You may find a home in me. Amen.",
-        "pt-BR": "Vinde, Senhor Jesus, e não tardeis; deixai que a noite da espera dê lugar à aurora da Vossa vinda. Fazei do meu coração uma manjedoura pobre e humilde, varrida e pronta, para que, ao nascerdes em Belém, encontreis morada em mim. Amém."
-      }
-    },
-    {
-      "type": "prayer",
-      "ref": "sign-of-cross"
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "pt-BR": "O Senhor nos abençoe, nos livre de todo o mal e nos conduza à vida eterna.",
+            "en-US": "May the Lord bless us, protect us from all evil, and bring us to everlasting life.",
+            "la": "Dóminus nos benedícat, et ab omni malo deféndat, et ad vitam perdúcat ætérnam."
+          },
+          "r": {
+            "pt-BR": "Amém.",
+            "en-US": "Amen.",
+            "la": "Amen."
+          }
+        }
+      ]
     }
   ]
 }

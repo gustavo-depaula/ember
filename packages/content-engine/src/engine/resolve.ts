@@ -24,6 +24,7 @@ import {
   type RenderedLiturgicalColor,
 } from './labels'
 import { getCycleIndex } from './sections/cycle'
+import { excerptChapter } from './sections/excerpt'
 import { resolveCanticleRef, resolveInlinePrayer, resolvePrayerRef } from './sections/prayer'
 import { resolveRepeat } from './sections/repeat'
 import { computeSelectedId, resolveSelectFromData } from './sections/select'
@@ -327,7 +328,23 @@ export function resolveSection(
         const languageCandidates = resolveLanguageCandidates(ec, section.book, policy)
         for (const language of languageCandidates) {
           const text = ec.loadBookChapterText(section.book, chapter, language)
-          if (text) return [{ type: 'prose', text: ec.localize(text) }]
+          if (!text) continue
+          if (!section.excerpt) return [{ type: 'prose', text: ec.localize(text) }]
+          const passages = excerptChapter(text, section.excerpt)
+          const missing = Object.keys(passages).find((lang) => passages[lang] === undefined)
+          if (missing)
+            return [
+              {
+                type: 'prose',
+                text: bilingualOf(
+                  `[Passage not found: ${section.book}/${chapter} (${missing}) ${JSON.stringify(section.excerpt)}]`,
+                ),
+              },
+            ]
+          const found = Object.fromEntries(
+            Object.entries(passages).filter((entry): entry is [string, string] => !!entry[1]),
+          )
+          if (Object.keys(found).length) return [{ type: 'prose', text: ec.localize(found) }]
         }
         return []
       }

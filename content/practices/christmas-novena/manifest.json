@@ -13,7 +13,7 @@
     "program",
     "devotion"
   ],
-  "estimatedMinutes": 10,
+  "estimatedMinutes": 30,
   "flowMode": "scroll",
   "completion": "flow-end",
   "holyCard": "nativity_christ",
@@ -29,16 +29,16 @@
   },
   "flow": "flow.json",
   "description": {
-    "en-US": "A nine-day Christmas novena leading the soul through the longing of Advent to the night of the Nativity. In the spirit of the O Antiphons it cries 'Come, Lord Jesus,' and prepares a manger in the heart for the Word made flesh.",
-    "pt-BR": "Uma novena de Natal de nove dias que conduz a alma, através do anseio do Advento, até a noite da Natividade. No espírito das Antífonas do Ó, ela clama 'Vinde, Senhor Jesus' e prepara no coração uma manjedoura para o Verbo feito carne."
+    "en-US": "The Christmas novena of the O Antiphons, December 16 to 24. Each day has its own antiphon and hymn verse, a reading from Scripture with a passage from a Father of the Church, three questions to talk over, the Magnificat, the intercessions and the prayer of the day. For a family, a group, or one person alone.",
+    "pt-BR": "A novena de Natal das Antífonas do Ó, de 16 a 24 de dezembro. Cada dia tem a sua antífona e a sua estrofe do hino, uma leitura da Escritura com um trecho de um Padre da Igreja, três perguntas para conversar, o Magnificat, as preces e a oração do dia. Para a família, um grupo ou uma pessoa sozinha."
   },
   "history": {
-    "en-US": "The Christmas novena grows out of the Church's ancient Advent expectation, especially the seven great O Antiphons sung in the final days before Christmas, each hailing Christ under a title drawn from the prophets. The Fathers, above all St. Leo the Great in his nativity sermons, urged believers to recognize the dignity given them in the Incarnation. Prayed in the nine days before December 25, this novena unites the soul to the whole Church's watchful longing for the birth of the Savior.",
-    "pt-BR": "A novena de Natal nasce da antiga expectativa do Advento na Igreja, sobretudo das sete grandes Antífonas do Ó, cantadas nos últimos dias antes do Natal, cada uma saudando Cristo sob um título tirado dos profetas. Os Padres, acima de tudo São Leão Magno em seus sermões da Natividade, exortavam os fiéis a reconhecer a dignidade que lhes foi dada na Encarnação. Rezada nos nove dias antes de 25 de dezembro, esta novena une a alma à vigilante expectativa de toda a Igreja pelo nascimento do Salvador."
+    "en-US": "Since at least the ninth century the Church has sung the great O Antiphons at Vespers from December 17 to 23, calling on Christ by the names the prophets gave him: Wisdom, Adonai, Root of Jesse, Key of David, Dayspring, King of the Nations, Emmanuel. The Christmas novena first sung at Turin in 1720, and from there across the world, is built around them. This novena follows the same road: each day takes the antiphon of the Office, the verse of the hymn Veni, veni Emmanuel that sings it, a reading chosen for it and a passage from a Father of the Church. The intercessions and the prayer are those of the Liturgy of the Hours and of the Missal for the same day.",
+    "pt-BR": "Desde pelo menos o século IX a Igreja canta nas Vésperas, de 17 a 23 de dezembro, as grandes Antífonas do Ó, que chamam Cristo pelos nomes que os profetas lhe deram: Sabedoria, Adonai, Raiz de Jessé, Chave de Davi, Sol nascente, Rei das nações, Emanuel. A novena de Natal cantada pela primeira vez em Turim, em 1720, e dali espalhada pelo mundo, é construída em torno delas. Esta novena segue o mesmo caminho: cada dia toma a antífona do Ofício, a estrofe do hino Veni, veni Emmanuel que a canta, uma leitura escolhida para ela e um trecho de um Padre da Igreja. As preces e a oração são as da Liturgia das Horas e do Missal para o mesmo dia."
   },
   "howToPray": {
-    "en-US": "Pray once each day for nine consecutive days. Begin with the Sign of the Cross and the opening prayer, prayerfully read the meditation and offer the day's intention, then conclude with an Our Father, Hail Mary, and Glory Be, and the closing prayer.",
-    "pt-BR": "Reze uma vez por dia durante nove dias consecutivos. Comece com o Sinal da Cruz e a oração inicial, leia com atenção a meditação e ofereça a intenção do dia, e conclua com um Pai-Nosso, uma Ave-Maria, um Glória ao Pai e a oração final."
+    "en-US": "Pray one day each evening from December 16 to 24. In a group, one person leads, readers take the Scripture and the Father, everyone talks over the questions, and two sides alternate the stanzas of the Magnificat. Alone, read slowly and stay with one question. The hymn and the antiphon can be sung from the scores or simply read.",
+    "pt-BR": "Reze um dia a cada noite, de 16 a 24 de dezembro. Em grupo, uma pessoa conduz, leitores proclamam a Escritura e o Padre da Igreja, todos conversam sobre as perguntas e dois lados alternam as estrofes do Magnificat. Sozinho, leia devagar e fique com uma pergunta. O hino e a antífona podem ser cantados pelas partituras ou simplesmente lidos."
   },
   "tags": [
     "novena",
@@ -55,5 +55,9 @@
         "enabled": false
       }
     ]
+  },
+  "source": {
+    "en-US": "Antiphons from the Roman Breviary; intercessions from the Liturgy of the Hours (English rendered from the Latin); collects from the Roman Missal; hymn Veni, veni Emmanuel and the Rorate, with literal translations; chant from GregoBase.",
+    "pt-BR": "Antífonas do Breviário Romano; preces da Liturgia das Horas; orações do Missal Romano; hino Veni, veni Emmanuel e o Rorate, com traduções literais; partituras do GregoBase."
   }
 }
