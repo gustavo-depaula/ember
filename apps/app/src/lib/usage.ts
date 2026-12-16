@@ -91,10 +91,10 @@ export type Counts = {
   // Once a day, the shape of the plan: practices kept, their slots, how many
   // remind, and whether notifications may be shown at all.
   plan: { practices: string; slots: string; reminders: string; notifications: string }
-  // An announcement from the admin desk: shown as a card, opened (from the card
-  // or its push), or put aside.
-  announcement_shown: { id: string }
-  announcement_opened: { id: string; from?: 'push' }
+  // An announcement from the admin desk: shown as a card or in Today's carousel,
+  // opened (from either or its push), or put aside.
+  announcement_shown: { id: string; from?: 'carousel' }
+  announcement_opened: { id: string; from?: 'push' | 'carousel' }
   announcement_dismissed: { id: string }
 }
 

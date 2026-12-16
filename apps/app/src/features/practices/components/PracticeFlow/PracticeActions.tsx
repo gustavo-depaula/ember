@@ -14,7 +14,7 @@ import {
 } from 'lucide-react-native'
 import { type ComponentType, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Alert, Platform, Pressable, Share, useWindowDimensions } from 'react-native'
+import { Pressable, useWindowDimensions } from 'react-native'
 import { ScrollView, useTheme, XStack, YStack } from 'tamagui'
 
 import { Typography } from '@/components'
@@ -30,8 +30,7 @@ import { ReadingSettingsSheet } from '@/features/practices/components/ReadingSet
 import { LanguageChip, LanguageSheet } from '@/features/practices/language/LanguageSheet'
 import { lightTap } from '@/lib/haptics'
 import { localizeContent } from '@/lib/i18n'
-import { corpusRef, track } from '@/lib/usage'
-import { practiceWebUrl } from '@/lib/webLinks'
+import { sharePractice } from '../../sharePractice'
 import { PracticePlanEditor, usePracticePlan } from '../PracticePlan'
 
 // Two native sheets (or a sheet and a Modal) can't present at once on iOS; the
@@ -89,19 +88,7 @@ export function usePracticeActions(manifest: PracticeManifest) {
       setLanguageOpen(true)
     },
     closeLanguage: () => setLanguageOpen(false),
-    onShare: () => {
-      lightTap()
-      const url = practiceWebUrl(manifest.id, i18n.language)
-      const shared = corpusRef(manifest.id, 'practice')
-      track('shared', shared ? { id: shared } : {})
-      // iOS previews a `url` in the share sheet; Android's intent carries text.
-      const content =
-        Platform.OS === 'ios' ? { url } : { message: url, title: localizeContent(manifest.name) }
-      Share.share(content).catch((error: Error) => {
-        // The web's share dialog rejects when it is dismissed.
-        if (error.name !== 'AbortError') Alert.alert(t('practice.shareFailed'))
-      })
-    },
+    onShare: () => sharePractice(manifest),
     onPlan: () =>
       afterSheet(() => {
         if (!plan.isInPlan) return plan.addToPlan()

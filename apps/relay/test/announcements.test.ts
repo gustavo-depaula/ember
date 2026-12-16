@@ -21,6 +21,7 @@ const now = Date.UTC(2026, 11, 16, 12)
 
 const novena: Announcement = {
   id: 'christmas-novena-2026',
+  placement: 'card',
   priority: 10,
   startsAt: now - day,
   endsAt: now + 8 * day,
@@ -89,11 +90,28 @@ describe('GET /announcements', () => {
     // Absent fields are left out, never null.
     expect(announcements[2]).toEqual({
       id: 'low',
+      placement: 'card',
       priority: 1,
       content: novena.content,
       route: novena.route,
       audience: novena.audience,
     })
+  })
+})
+
+it('keeps a carousel card with its program', async () => {
+  const program = {
+    practice: 'christmas-novena',
+    startsOn: '2026-12-16',
+    days: 9,
+    nights: { 'pt-BR': ['Santo Irineu · Eis que virá o Rei'] },
+  }
+  await live({ ...novena, id: 'carousel', placement: 'carousel', program })
+  const res = await call('/announcements')
+  const { announcements } = (await res.json()) as { announcements: Announcement[] }
+  expect(announcements.find((a) => a.id === 'carousel')).toMatchObject({
+    placement: 'carousel',
+    program,
   })
 })
 

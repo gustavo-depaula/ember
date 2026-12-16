@@ -8,6 +8,7 @@ import { oneEditionPerWork } from '@/content/books'
 import { bareId, getEntriesByKind, getEntry, isMetaId } from '@/content/contentIndex'
 import type { CatalogEntry } from '@/content/manifestTypes'
 import { useCatalogVersion } from '@/content/useCatalogVersion'
+import { useAnnouncementBlocks } from '@/features/announcements/useAnnouncementBlocks'
 import { useCelebrationDisplay } from '@/features/calendar'
 import { collectionHref, warmCollection } from '@/features/collections'
 import { coverFor } from '@/features/covers'
@@ -29,7 +30,7 @@ import { ArtCarousel } from './ArtCarousel'
 import { artFor } from './artMap'
 import { toneForCelebration, toneForKey, toneForSeason } from './bgColor'
 import { evangelistArtFor } from './evangelistArt'
-import type { FeatureBlockData } from './FeatureBlock'
+import { FeatureBlock, type FeatureBlockData } from './FeatureBlock'
 import { FeaturedCarousel } from './FeaturedCarousel'
 import { FeatureTile } from './FeatureTile'
 import { HolyCardEnvelopes } from './HolyCardEnvelopes'
@@ -85,6 +86,7 @@ export function ExploreFeatured({ leading }: { leading?: ReactNode }) {
     router.push(collectionHref(id))
   }
 
+  const announced = useAnnouncementBlocks(today)
   const blocks: FeatureBlockData[] = []
 
   if (gospel) {
@@ -194,10 +196,15 @@ export function ExploreFeatured({ leading }: { leading?: ReactNode }) {
     })
   }
 
+  // Once met, the desk's cards stay, at the end.
+  blocks.push(...announced.last)
+
   return (
     <FeaturedCarousel
       blocks={blocks}
       leading={[
+        // The desk's own cards come first: they run for a season and say what is on now.
+        ...announced.first.map(({ key, ...block }) => <FeatureBlock key={key} {...block} />),
         envelopes && envelopes.length > 0 && <HolyCardEnvelopes pending={envelopes} />,
         leading,
       ]}

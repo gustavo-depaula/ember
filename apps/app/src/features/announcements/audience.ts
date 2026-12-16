@@ -1,4 +1,6 @@
-import type { Announcement, Audience, Copy, ProgramState } from './types'
+import { differenceInCalendarDays, parseISO } from 'date-fns'
+
+import type { Announcement, AnnouncementProgram, Audience, Copy, ProgramState } from './types'
 
 /** The person and device an announcement is weighed against, read once when it would show. */
 export type Snapshot = {
@@ -52,19 +54,75 @@ export function matchesAudience(audience: Audience, snapshot: Snapshot): boolean
   return true
 }
 
-/** The one announcement to show: the first, in the relay's order, that is live, unseen, in this language and meant for this person. */
+const reaches = (a: Announcement, snapshot: Snapshot) =>
+  isInWindow(a, snapshot.now) &&
+  !!copyFor(a, snapshot.language) &&
+  matchesAudience(a.audience, snapshot)
+
+/** The one card to show on opening: the first, in the relay's order, that is live, unseen, in this language and meant for this person. */
 export function pickAnnouncement(
   announcements: Announcement[],
   snapshot: Snapshot,
   seen: Set<string>,
 ): Announcement | undefined {
   return announcements.find(
-    (a) =>
-      !seen.has(a.id) &&
-      isInWindow(a, snapshot.now) &&
-      !!copyFor(a, snapshot.language) &&
-      matchesAudience(a.audience, snapshot),
+    (a) => a.placement !== 'carousel' && !seen.has(a.id) && reaches(a, snapshot),
   )
+}
+
+/** The carousel cards for this person, in the relay's order; a card leads somewhere or is left out. */
+export function carouselAnnouncements(
+  announcements: Announcement[],
+  snapshot: Snapshot,
+): Announcement[] {
+  return announcements.filter(
+    (a) =>
+      a.placement === 'carousel' &&
+      reaches(a, snapshot) &&
+      routeFor(a, new Date(snapshot.now)) !== undefined,
+  )
+}
+
+/** What `seen` keeps for an announcement met here: itself, and the program it walks. */
+export function seenIds(announcement: Announcement): string[] {
+  const program = announcement.program
+  return program
+    ? [announcement.id, `program:${barePractice(program.practice)}`]
+    : [announcement.id]
+}
+
+/** Met already, by a tap on it or on any card of its program: it keeps its place at the carousel's end. */
+export function metAlready(announcement: Announcement, seen: Set<string>): boolean {
+  return seenIds(announcement).some((id) => seen.has(id))
+}
+
+/** Tonight's night of the program, from 0; undefined before its first day or after its last. */
+export function programNight(program: AnnouncementProgram, now: Date): number | undefined {
+  const night = differenceInCalendarDays(now, parseISO(program.startsOn))
+  return night >= 0 && night < program.days ? night : undefined
+}
+
+/** Tonight's line in this language, when the desk wrote one. */
+export function tonightLine(
+  program: AnnouncementProgram,
+  language: string,
+  now: Date,
+): string | undefined {
+  const night = programNight(program, now)
+  if (night === undefined) return undefined
+  return (
+    program.nights?.[language as keyof NonNullable<AnnouncementProgram['nights']>]?.[night] ||
+    undefined
+  )
+}
+
+/** Where the announcement leads: its route, else tonight's day of its program. */
+export function routeFor(announcement: Announcement, now: Date): string | undefined {
+  if (announcement.route) return announcement.route
+  const program = announcement.program
+  const night = program && programNight(program, now)
+  if (!program || night === undefined) return undefined
+  return `/pray/${barePractice(program.practice)}?programDay=${night}`
 }
 
 /** The practices the audiences ask about, so only their state is read. */

@@ -3,13 +3,15 @@ import type {
   AnnouncementRecord,
   AnnouncementStatus,
   CopyLanguage,
+  Placement,
 } from '@ember/relay/src/announcements'
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { useEffect, useState } from 'react'
 import { call } from '../api'
 
-// Announcements: a card the app shows on opening, at most one at a time, to the people its
-// audience picks out. The relay serves every live one to every app (cached five minutes); the app
+// Announcements: a card the app shows on opening, at most one a launch, or a card at the head of
+// Today's carousel for as long as it runs, to the people its audience picks out. One tied to a
+// program (the novena) marks its nights by date and opens tonight's. The relay serves every live one to every app (cached five minutes); the app
 // applies the audience on the device, so program and plan rules hold there. A push is aimed only
 // by what a device's push token says: its language, platform and version.
 //
@@ -21,6 +23,10 @@ const languages: CopyLanguage[] = ['pt-BR', 'en-US']
 const routePresets = [
   { label: 'Christmas novena · program', route: '/practices/christmas-novena/program' },
 ]
+const placementLabel: Record<Placement, string> = {
+  card: 'card on opening',
+  carousel: 'carousel',
+}
 
 const when = (ms: number) =>
   new Date(ms).toLocaleString('en-GB', {
@@ -126,6 +132,7 @@ function List({
           <tr>
             <th>Announcement</th>
             <th>Status</th>
+            <th>Place</th>
             <th>Window</th>
             <th className="num">Priority</th>
             <th className="num">Shown</th>
@@ -152,6 +159,7 @@ function List({
               <td>
                 <span className={statusChip[a.status]}>{a.status}</span>
               </td>
+              <td>{placementLabel[a.placement]}</td>
               <td>{windowOf(a)}</td>
               <td className="num">{a.priority}</td>
               <td className="num">{a.counts.shown}</td>
@@ -165,8 +173,8 @@ function List({
         </tbody>
       </table>
       <p className="lede">
-        The counts are installs that reported each, from the usage counts: shown on opening the app,
-        opened by its button, dismissed with Not now.
+        The counts are installs that reported each, from the usage counts: shown on opening the app
+        (or in the carousel), opened by its button or by tapping it, dismissed with Not now.
       </p>
     </section>
   )
@@ -174,14 +182,19 @@ function List({
 
 // ── The editor ─────────────────────────────────────────────────────────────
 
-type CopyDraft = { title: string; body: string; action: string }
+type CopyDraft = { label: string; title: string; body: string; action: string }
 type Draft = {
   id: string
+  placement: Placement
   priority: string
   startsAt: string
   endsAt: string
   image: string
   route: string
+  walkPractice: string
+  walkStartsOn: string
+  walkDays: string
+  walkNights: Record<CopyLanguage, string>
   copy: Record<CopyLanguage, CopyDraft>
   languages: CopyLanguage[]
   platforms: ('ios' | 'android')[]
@@ -205,15 +218,26 @@ const fromLocalInput = (value: string) => (value ? new Date(value).getTime() : u
 function draftOf(a: Announcement | undefined): Draft {
   const copyOf = (language: CopyLanguage): CopyDraft => {
     const copy = a?.content[language]
-    return { title: copy?.title ?? '', body: copy?.body ?? '', action: copy?.action ?? '' }
+    return {
+      label: copy?.label ?? '',
+      title: copy?.title ?? '',
+      body: copy?.body ?? '',
+      action: copy?.action ?? '',
+    }
   }
+  const nights = (language: CopyLanguage) => (a?.program?.nights?.[language] ?? []).join('\n')
   return {
     id: a?.id ?? '',
+    placement: a?.placement ?? 'card',
     priority: String(a?.priority ?? 0),
     startsAt: toLocalInput(a?.startsAt),
     endsAt: toLocalInput(a?.endsAt),
     image: a?.image ?? '',
     route: a?.route ?? '',
+    walkPractice: a?.program?.practice ?? '',
+    walkStartsOn: a?.program?.startsOn ?? '',
+    walkDays: a?.program ? String(a.program.days) : '',
+    walkNights: { 'pt-BR': nights('pt-BR'), 'en-US': nights('en-US') },
     copy: { 'pt-BR': copyOf('pt-BR'), 'en-US': copyOf('en-US') },
     languages: a?.audience.languages ?? [],
     platforms: a?.audience.platforms ?? [],
@@ -234,18 +258,41 @@ function announcementOf(d: Draft): Announcement {
       const copy = d.copy[language]
       if (!copy.title.trim() && !copy.body.trim()) return []
       return [
-        [language, { title: copy.title.trim(), body: copy.body.trim(), action: text(copy.action) }],
+        [
+          language,
+          {
+            label: text(copy.label),
+            title: copy.title.trim(),
+            body: copy.body.trim(),
+            action: text(copy.action),
+          },
+        ],
       ]
+    }),
+  )
+  const nights = Object.fromEntries(
+    languages.flatMap((language) => {
+      const lines = d.walkNights[language].split('\n').map((line) => line.trim())
+      return lines.some(Boolean) ? [[language, lines]] : []
     }),
   )
   return {
     id: d.id.trim(),
+    placement: d.placement,
     priority: Number(d.priority) || 0,
     startsAt: fromLocalInput(d.startsAt),
     endsAt: fromLocalInput(d.endsAt),
     content,
     image: text(d.image),
     route: text(d.route),
+    program: d.walkPractice.trim()
+      ? {
+          practice: d.walkPractice.trim(),
+          startsOn: d.walkStartsOn,
+          days: Number(d.walkDays) || 0,
+          nights: Object.keys(nights).length ? nights : undefined,
+        }
+      : undefined,
     audience: {
       languages: d.languages.length ? d.languages : undefined,
       platforms: d.platforms.length ? d.platforms : undefined,
@@ -324,6 +371,16 @@ function Editor({
               />
             </label>
             <label>
+              Place
+              <select
+                value={draft.placement}
+                onChange={(e) => set({ placement: e.target.value as Placement })}
+              >
+                <option value="card">Card on opening (once)</option>
+                <option value="carousel">Today's carousel (first; last once tapped)</option>
+              </select>
+            </label>
+            <label>
               Priority
               <input
                 type="number"
@@ -363,6 +420,14 @@ function Editor({
             <h3>{language}</h3>
             <div className="fields">
               <label className="wide">
+                Label (small capitals over the title)
+                <input
+                  value={draft.copy[language].label}
+                  placeholder={language === 'pt-BR' ? 'Novena de Natal · 16 a 24 dez' : ''}
+                  onChange={(e) => setCopy(language, { label: e.target.value })}
+                />
+              </label>
+              <label className="wide">
                 Title
                 <input
                   value={draft.copy[language].title}
@@ -394,7 +459,7 @@ function Editor({
           <h3>Where it leads</h3>
           <div className="fields">
             <label className="wide">
-              Route (app path the button opens)
+              Route (app path the button opens; blank with a program: tonight's day)
               <input
                 value={draft.route}
                 placeholder="/practices/christmas-novena/program"
@@ -421,6 +486,55 @@ function Editor({
               Image (https URL)
               <input value={draft.image} onChange={(e) => set({ image: e.target.value })} />
             </label>
+          </div>
+        </section>
+
+        <section className="card">
+          <h3>Program it walks through</h3>
+          <p className="muted">
+            Optional. The app counts the nights from the first date in its own time zone, marks
+            those gone, tonight and to come as stars, says tonight's line under them, and opens
+            tonight's day.
+          </p>
+          <div className="fields">
+            <label>
+              Practice id
+              <input
+                value={draft.walkPractice}
+                placeholder="christmas-novena"
+                onChange={(e) => set({ walkPractice: e.target.value })}
+              />
+            </label>
+            <label>
+              First day
+              <input
+                type="date"
+                value={draft.walkStartsOn}
+                onChange={(e) => set({ walkStartsOn: e.target.value })}
+              />
+            </label>
+            <label>
+              Days
+              <input
+                type="number"
+                value={draft.walkDays}
+                placeholder="9"
+                onChange={(e) => set({ walkDays: e.target.value })}
+              />
+            </label>
+            {languages.map((language) => (
+              <label className="wide" key={language}>
+                Tonight's line, one a night ({language})
+                <textarea
+                  rows={5}
+                  value={draft.walkNights[language]}
+                  placeholder={language === 'pt-BR' ? 'Santo Irineu · Eis que virá o Rei' : ''}
+                  onChange={(e) =>
+                    set({ walkNights: { ...draft.walkNights, [language]: e.target.value } })
+                  }
+                />
+              </label>
+            ))}
           </div>
         </section>
 
@@ -563,7 +677,15 @@ function Editor({
   )
 }
 
-// Drawn roughly as the app draws it: centered over a dimmed screen.
+// Tonight, counted from the program's first day in the browser's time zone, as the app counts it
+// in the phone's.
+function nightOf(program: NonNullable<Announcement['program']>, now = new Date()) {
+  const [y, m, d] = program.startsOn.split('-').map(Number)
+  const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())
+  return Math.round((today - Date.UTC(y, m - 1, d)) / 86_400_000)
+}
+
+// Drawn roughly as the app draws it: centered over a dimmed screen, or as a carousel card.
 function Preview({
   announcement,
   language,
@@ -572,22 +694,41 @@ function Preview({
   language: CopyLanguage
 }) {
   const copy = announcement.content[language]
+  const program = announcement.program
+  const night = program && nightOf(program)
+  const tonight = program && night !== undefined ? program.nights?.[language]?.[night] : undefined
   return (
     <figure className="announce-preview">
       <figcaption className="muted">{language}</figcaption>
       <div className="announce-screen">
         {copy ? (
-          <div className="announce-card">
+          <div className={`announce-card announce-card--${announcement.placement}`}>
             {announcement.image ? <img src={announcement.image} alt="" /> : null}
             <div className="announce-card-text">
+              {copy.label ? <small>{copy.label}</small> : null}
               <h4>{copy.title}</h4>
-              <p>{copy.body}</p>
-              <span className="announce-action">
-                {copy.action ?? (language === 'pt-BR' ? 'Abrir' : 'Open')}
-              </span>
-              <span className="announce-later">
-                {language === 'pt-BR' ? 'Agora não' : 'Not now'}
-              </span>
+              <p>{announcement.placement === 'carousel' && tonight ? tonight : copy.body}</p>
+              {program && night !== undefined && announcement.placement === 'card' ? (
+                <p className="announce-stars">
+                  {Array.from({ length: program.days }, (_, i) => (
+                    // biome-ignore lint/suspicious/noArrayIndexKey: the nights are their order
+                    <span key={i} className={i === night ? 'on' : undefined}>
+                      {i <= night ? '✦' : '✧'}
+                    </span>
+                  ))}
+                  {tonight ? <em>{tonight}</em> : null}
+                </p>
+              ) : null}
+              {announcement.placement === 'card' ? (
+                <>
+                  <span className="announce-action">
+                    {copy.action ?? (language === 'pt-BR' ? 'Abrir' : 'Open')}
+                  </span>
+                  <span className="announce-later">
+                    {language === 'pt-BR' ? 'Agora não' : 'Not now'}
+                  </span>
+                </>
+              ) : null}
             </div>
           </div>
         ) : (
