@@ -69,6 +69,10 @@ const strings = {
     chapters_one: '{{count}} chapter',
     chapters_other: '{{count}} chapters',
     today: 'Today',
+    pray: 'Pray',
+    allDays: 'All the days',
+    begin: 'Begin',
+    beginsOn: 'Begins {{date}}',
   },
   'pt-BR': {
     siteName: 'Ember',
@@ -136,6 +140,10 @@ const strings = {
     chapters_one: '{{count}} capítulo',
     chapters_other: '{{count}} capítulos',
     today: 'Hoje',
+    pray: 'Rezar',
+    allDays: 'Todos os dias',
+    begin: 'Começar',
+    beginsOn: 'Começa em {{date}}',
   },
 } as const
 

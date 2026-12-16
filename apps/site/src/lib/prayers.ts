@@ -10,6 +10,7 @@ import {
   loadPracticeData,
 } from '@/content/resolver'
 import { artFor } from '@/features/explore/artMap'
+import { splitDayTitle } from '@/features/plan-of-life/dayTitle'
 import { calendarStart } from '@/features/plan-of-life/program'
 import { localizeContent } from '@/lib/i18n'
 import { bootCorpus } from './corpus'
@@ -47,7 +48,8 @@ export async function listPrayers(): Promise<PrayerListing[]> {
   return out
 }
 
-export type DayEntry = { title: string; excerpt?: string }
+/** A day as its novena names it: the whole title, and the name and line under it the day list shows. */
+export type DayEntry = { title: string; name: string; sub?: string; excerpt?: string }
 
 function text(value: unknown): string {
   if (typeof value === 'string') return value
@@ -58,10 +60,14 @@ function text(value: unknown): string {
 function dayEntries(cycleData: Record<string, CycleData> | undefined): DayEntry[] {
   const data = cycleData && Object.values(cycleData).find((d) => d.indexBy === 'program-day')
   const entries = data && (Object.values(data.entries)[0] as Record<string, unknown>[] | undefined)
-  return (entries ?? []).map((entry) => ({
-    title: text(entry.dayTitle ?? entry.monthTitle ?? entry.title ?? entry.mysteryLabel),
-    excerpt: text(entry.meditation ?? entry.intention) || undefined,
-  }))
+  return (entries ?? []).map((entry) => {
+    const title = text(entry.dayTitle ?? entry.monthTitle ?? entry.title ?? entry.mysteryLabel)
+    return {
+      title,
+      ...splitDayTitle(title),
+      excerpt: text(entry.meditation ?? entry.intention) || undefined,
+    }
+  })
 }
 
 export type PrayerPage = {

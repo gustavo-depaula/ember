@@ -1,12 +1,13 @@
 ---
 import Primitives from '~/components/Primitives.astro'
 import Outline from '~/components/Outline.astro'
+import ProgramDays from '~/components/ProgramDays.astro'
 import RailTools from '~/components/RailTools.astro'
 import Reader from '~/components/Reader.astro'
 import ReaderTools from '~/components/ReaderTools.astro'
 import Base from '~/layouts/Base.astro'
 import { plainExcerpt } from '~/lib/html'
-import { type Locale, translator } from '~/lib/locale'
+import type { Locale } from '~/lib/locale'
 import { loadPrayerPage } from '~/lib/prayers'
 import { siteStrings } from '~/lib/strings'
 import { href } from '~/routes'
@@ -22,12 +23,13 @@ interface Props {
 const { locale, alternates, canonical, id, day } = Astro.props
 const s = siteStrings(locale)
 const pt = locale === 'pt-BR'
-const t = translator(locale)
 const page = await loadPrayerPage(id, locale, day === undefined ? undefined : day - 1)
 if (!page) throw new Error(`No practice ${id}`)
 
 const dayEntry = day ? page.days[(day - 1) % Math.max(1, page.days.length)] : undefined
 const dayLabel = day ? s('day', { n: day }) : undefined
+// A novena's own page lists its days, as the app's does; each day's page holds its prayer.
+const program = !day && page.dayCount > 0
 // A novena is searched by its day ("novena de santo antônio 6º dia"), not by its dates; the
 // date range goes in the description, for the reader choosing when to begin.
 const range = (() => {
@@ -89,10 +91,10 @@ const about = [
         <nav class="rail-block" aria-label={s('days')}>
           <p class="rail-title">{s('days')}</p>
           <div class="rail-list">
-            <a href={href.prayer(locale, id)} aria-current={day ? undefined : 'page'}>{s('today')}</a>
+            <a href={href.prayer(locale, id)} aria-current={day ? undefined : 'page'}>{s('allDays')}</a>
             {Array.from({ length: page.dayCount }, (_, i) => (
               <a href={href.prayerDay(locale, id, i + 1)} aria-current={day === i + 1 ? 'page' : undefined}>
-                {page.days[i]?.title || s('day', { n: i + 1 })}
+                {page.days[i]?.name || s('day', { n: i + 1 })}
               </a>
             ))}
           </div>
@@ -110,7 +112,7 @@ const about = [
       )}
     </Fragment>
     <Fragment slot="right">
-      <RailTools locale={locale} latin={page.hasLatin} minutes={page.minutes} />
+      {!program && <RailTools locale={locale} latin={page.hasLatin} minutes={page.minutes} />}
       {page.collections.length > 0 && (
         <nav class="rail-block" aria-label={s('foundIn')}>
           <p class="rail-title">{s('foundIn')}</p>
@@ -127,14 +129,14 @@ const about = [
       {page.formLabel && <p class="variant">{page.formLabel}</p>}
       {dayLabel && <p class="variant">{dayLabel}</p>}
       {page.subtitle && !dayLabel && <p class="date">{page.subtitle}</p>}
-      <div class="narrow-only"><ReaderTools locale={locale} latin={page.hasLatin} minutes={page.minutes} /></div>
+      {!program && <div class="narrow-only"><ReaderTools locale={locale} latin={page.hasLatin} minutes={page.minutes} /></div>}
     </header>
 
     {
-      page.dayCount > 0 && (
+      page.dayCount > 0 && !program && (
         <nav class="days narrow-only" aria-label={s('days')}>
           <a href={href.prayer(locale, id)} aria-current={day ? undefined : 'page'}>
-            {t('common.all', { defaultValue: locale === 'pt-BR' ? 'Hoje' : 'Today' })}
+            {s('allDays')}
           </a>
           {Array.from({ length: page.dayCount }, (_, i) => (
             <a href={href.prayerDay(locale, id, i + 1)} aria-current={day === i + 1 ? 'page' : undefined}>
@@ -157,9 +159,13 @@ const about = [
       )
     }
 
-    <div class="flow" data-outline-source>
-      <Primitives items={page.primitives} locale={locale} />
-    </div>
+    {program ? (
+      <ProgramDays locale={locale} id={id} days={page.days} dayCount={page.dayCount} starts={page.starts} />
+    ) : (
+      <div class="flow" data-outline-source>
+        <Primitives items={page.primitives} locale={locale} />
+      </div>
+    )}
 
     {
       (about.length > 0 || page.collections.length > 0) && (

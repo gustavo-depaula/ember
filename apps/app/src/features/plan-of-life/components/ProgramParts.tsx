@@ -8,31 +8,10 @@ import { formatLocalized } from '@/lib/i18n/dateLocale'
 
 import type { DayState } from '../program'
 
+export { roman } from '../dayTitle'
+
 // The parts a program's page is set from, shared by the page of a program
 // begun and of one that stands.
-
-export function roman(n: number): string {
-  const numerals = [
-    [100, 'C'],
-    [90, 'XC'],
-    [50, 'L'],
-    [40, 'XL'],
-    [10, 'X'],
-    [9, 'IX'],
-    [5, 'V'],
-    [4, 'IV'],
-    [1, 'I'],
-  ] as const
-  let out = ''
-  let rest = n
-  for (const [value, glyph] of numerals) {
-    while (rest >= value) {
-      out += glyph
-      rest -= value
-    }
-  }
-  return out
-}
 
 // The day's date where the Rezar bar will be: what the day waits for, not a
 // control.

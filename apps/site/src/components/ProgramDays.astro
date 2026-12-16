@@ -1,0 +1,218 @@
+---
+// A novena's own page, as the app's: tonight's day with the way into it, then every day by its
+// numeral and name. The page is built once a day, so the reader's own date picks tonight's day
+// again in the browser; a novena with no dates of its own begins at its first day.
+import { shortDate } from '~/lib/dates'
+import type { Locale } from '~/lib/locale'
+import type { DayEntry } from '~/lib/prayers'
+import { siteStrings } from '~/lib/strings'
+import { today } from '~/lib/today'
+import { href } from '~/routes'
+import { roman } from '@/features/plan-of-life/dayTitle'
+
+interface Props {
+  locale: Locale
+  id: string
+  days: DayEntry[]
+  dayCount: number
+  /** This year's first day (yyyy-mm-dd) of a novena kept to the calendar, else next year's. */
+  starts?: string
+}
+
+const { locale, id, days, dayCount, starts } = Astro.props
+const s = siteStrings(locale)
+const first = starts ? (() => {
+  const [y, m, d] = starts.split('-').map(Number)
+  return new Date(y, m - 1, d)
+})() : undefined
+const dateOf = (i: number) =>
+  first ? new Date(first.getFullYear(), first.getMonth(), first.getDate() + i) : undefined
+const list = Array.from({ length: dayCount }, (_, i) => {
+  const entry = days[i % Math.max(1, days.length)]
+  return {
+    numeral: roman(i + 1),
+    name: entry?.name || s('day', { n: i + 1 }),
+    sub: entry?.sub,
+    date: dateOf(i),
+    href: href.prayerDay(locale, id, i + 1),
+  }
+})
+// The build's own guess, which the script below corrects to the reader's day.
+const builtNight = first
+  ? Math.round((today.getTime() - first.getTime()) / 86_400_000)
+  : undefined
+const current = builtNight !== undefined && builtNight >= 0 && builtNight < dayCount ? builtNight : 0
+const notYet = first !== undefined && (builtNight === undefined || builtNight < 0)
+---
+
+<section class="program" data-program-starts={starts} data-program-days={dayCount}>
+  {list.map((day, i) => (
+    <div class="tonight" data-night={i} hidden={i !== current}>
+      <p class="numeral">{day.numeral}</p>
+      <h2>{day.name}</h2>
+      {day.sub && <p class="sub">{day.sub}</p>}
+      {i === 0 && first && (
+        <p class="when" data-begins hidden={!notYet}>{s('beginsOn', { date: shortDate(first, locale) })}</p>
+      )}
+      <a class="pray" href={day.href}>{first || i > 0 ? s('pray') : s('begin')}</a>
+    </div>
+  ))}
+
+  <div class="fleuron" aria-hidden="true">❦</div>
+
+  <ol class="day-list" aria-label={s('days')}>
+    {list.map((day, i) => (
+      <li data-night={i} aria-current={i === current && !notYet ? 'date' : undefined}>
+        <a href={day.href}>
+          <span class="n">{day.numeral}</span>
+          <span class="name">{day.name}</span>
+          <span class="leader" aria-hidden="true"></span>
+          {day.date && <time datetime={`${day.date.getFullYear()}-${String(day.date.getMonth() + 1).padStart(2, '0')}-${String(day.date.getDate()).padStart(2, '0')}`}>{shortDate(day.date, locale)}</time>}
+        </a>
+      </li>
+    ))}
+  </ol>
+</section>
+
+<script>
+  // Tonight by the reader's own calendar, for a page built on another day.
+  for (const program of document.querySelectorAll<HTMLElement>('[data-program-starts]')) {
+    const [y, m, d] = (program.dataset.programStarts ?? '').split('-').map(Number)
+    const count = Number(program.dataset.programDays)
+    if (!y || !count) continue
+    const now = new Date()
+    const night = Math.round(
+      (new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime() -
+        new Date(y, m - 1, d).getTime()) /
+        86_400_000,
+    )
+    const inside = night >= 0 && night < count
+    const shown = inside ? night : 0
+    for (const block of program.querySelectorAll<HTMLElement>('.tonight')) {
+      block.hidden = Number(block.dataset.night) !== shown
+    }
+    for (const row of program.querySelectorAll<HTMLElement>('.day-list li')) {
+      if (inside && Number(row.dataset.night) === night) row.setAttribute('aria-current', 'date')
+      else row.removeAttribute('aria-current')
+    }
+    const begins = program.querySelector<HTMLElement>('[data-begins]')
+    if (begins) begins.hidden = night >= 0
+  }
+</script>
+
+<style>
+  .program {
+    padding-top: var(--space-xl);
+  }
+  .tonight {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .tonight[hidden] {
+    display: none;
+  }
+  .numeral {
+    font-family: var(--font-title);
+    font-size: 28px;
+    line-height: 36px;
+    color: var(--gold-ink);
+  }
+  .tonight h2 {
+    font-family: var(--font-title);
+    font-style: italic;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 44px;
+    margin-top: var(--space-xs);
+  }
+  .sub {
+    font-style: italic;
+    font-size: 20px;
+    line-height: 28px;
+    color: var(--color-secondary);
+  }
+  .when {
+    font-size: 16px;
+    color: var(--color-secondary);
+    padding-top: var(--space-xs);
+  }
+  .when[hidden] {
+    display: none;
+  }
+  .pray {
+    margin-top: var(--space-lg);
+    width: min(100%, 360px);
+    min-height: 52px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--background);
+    font-family: var(--font-heading);
+    font-size: 17px;
+    letter-spacing: 1.5px;
+  }
+  .pray:hover {
+    background: var(--accent-hover);
+    color: var(--background);
+  }
+  .fleuron {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    color: var(--gold-ink);
+    font-size: 22px;
+    padding-block: var(--space-xl) var(--space-md);
+  }
+  .fleuron::before,
+  .fleuron::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--accent);
+    opacity: 0.6;
+  }
+  .day-list {
+    list-style: none;
+    padding: 0;
+  }
+  .day-list a {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-sm);
+    min-height: 44px;
+    padding-block: 6px;
+    color: var(--color);
+  }
+  .day-list .n {
+    min-width: 48px;
+    font-family: var(--font-title);
+    font-size: 18px;
+    color: var(--color-secondary);
+  }
+  .day-list .name {
+    font-family: var(--font-title);
+    font-size: 21px;
+    line-height: 28px;
+  }
+  .day-list .leader {
+    flex: 1;
+    min-width: 16px;
+    border-bottom: 1.5px dotted var(--color-secondary);
+    opacity: 0.5;
+    transform: translateY(-5px);
+  }
+  .day-list time {
+    font-size: 16px;
+    color: var(--color-secondary);
+    white-space: nowrap;
+  }
+  .day-list a:hover .name,
+  .day-list li[aria-current] .name,
+  .day-list li[aria-current] .n {
+    color: var(--gold-ink);
+  }
+</style>

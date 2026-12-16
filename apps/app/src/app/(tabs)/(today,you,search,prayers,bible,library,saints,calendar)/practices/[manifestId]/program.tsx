@@ -30,6 +30,7 @@ import {
   roman,
 } from '@/features/plan-of-life/components/ProgramParts'
 import { RoundsProgram } from '@/features/plan-of-life/components/RoundsProgram'
+import { splitDayTitle } from '@/features/plan-of-life/dayTitle'
 import { useSlotsForPractice, useUpdateSlot } from '@/features/plan-of-life/hooks'
 import {
   calendarStart,
@@ -73,18 +74,6 @@ type DayEntry = { name: string; sub?: string; excerpt?: string; chapterId?: stri
 const text = (v: unknown) =>
   typeof v === 'string' ? v : v && typeof v === 'object' ? localizeContent(v as Localized) : ''
 
-// "Dia 4: Minha luz — uma lâmpada para a mente" → name "Minha luz", sub "uma
-// lâmpada para a mente". The numeral is the page's own, so the title's goes:
-// "Dia 1 — Toda a humanidade", "Dia 1 · Perguntas 1–6", "1. O Credo" name
-// only what follows it.
-function splitTitle(title: string): Pick<DayEntry, 'name' | 'sub'> {
-  const bare = title.replace(/^[^:]*\d[^:]*:\s*/, '').replace(/^\d+\.\s+/, '')
-  const [head, ...rest] = bare.split(/ — | · /)
-  const sub = rest.join(' — ') || undefined
-  if (sub && /^\D*\d+\s*$/.test(head)) return { name: sub }
-  return { name: head, sub }
-}
-
 // A course read through a book names its days by the book's chapters.
 // A list shorter than the program repeats, as the engine's cycle reads it:
 // the 54-day rosary turns through its three sets of mysteries.
@@ -100,7 +89,7 @@ function getDayEntries(
   const entries = data && (Object.values(data.entries)[0] as Record<string, unknown>[] | undefined)
   if (!entries) return []
   return entries.map((entry) => ({
-    ...splitTitle(
+    ...splitDayTitle(
       text(entry.dayTitle ?? entry.monthTitle ?? entry.title ?? entry.mysteryLabel) ||
         chapterTitles.get(String(entry.chapterId)) ||
         '',
