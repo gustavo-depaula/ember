@@ -15,13 +15,19 @@
   },
   "composed": 1877,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "manning/miscellanies",
   "editions": {
     "en-US": {
       "editor": "Henry Edward Manning (London: Burns and Oates, 1877)",
       "year": 1877
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,61 +44,71 @@
     {
       "id": "essay-1",
       "title": {
-        "en-US": "I. Dr. Nicholson's Accusation of the Archbishop of Westminster"
+        "en-US": "I. Dr. Nicholson's Accusation of the Archbishop of Westminster",
+        "pt-BR": "I. A acusação do Dr. Nicholson contra o Arcebispo de Westminster"
       }
     },
     {
       "id": "essay-2",
       "title": {
-        "en-US": "II. The Dignity and Rights of Labour"
+        "en-US": "II. The Dignity and Rights of Labour",
+        "pt-BR": "II. A dignidade e os direitos do trabalho"
       }
     },
     {
       "id": "essay-3",
       "title": {
-        "en-US": "III. The Church of Rome"
+        "en-US": "III. The Church of Rome",
+        "pt-BR": "III. A Igreja de Roma"
       }
     },
     {
       "id": "essay-4",
       "title": {
-        "en-US": "IV. Cesarism and Ultramontanism"
+        "en-US": "IV. Cesarism and Ultramontanism",
+        "pt-BR": "IV. Cesarismo e ultramontanismo"
       }
     },
     {
       "id": "essay-5",
       "title": {
-        "en-US": "V. Ultramontanism and Christianity"
+        "en-US": "V. Ultramontanism and Christianity",
+        "pt-BR": "V. Ultramontanismo e cristianismo"
       }
     },
     {
       "id": "essay-6",
       "title": {
-        "en-US": "VI. Christianity and Antichristianism"
+        "en-US": "VI. Christianity and Antichristianism",
+        "pt-BR": "VI. Cristianismo e anticristianismo"
       }
     },
     {
       "id": "essay-7",
       "title": {
-        "en-US": "VII. The Pope and Magna Charta"
+        "en-US": "VII. The Pope and Magna Charta",
+        "pt-BR": "VII. O Papa e a Magna Carta"
       }
     },
     {
       "id": "essay-8",
       "title": {
-        "en-US": "VIII. Inaugural Address"
+        "en-US": "VIII. Inaugural Address",
+        "pt-BR": "VIII. Discurso inaugural"
       }
     },
     {
       "id": "essay-9",
       "title": {
-        "en-US": "IX. Philosophy without Assumptions"
+        "en-US": "IX. Philosophy without Assumptions",
+        "pt-BR": "IX. Filosofia sem pressupostos"
       }
     },
     {
       "id": "essay-10",
       "title": {
-        "en-US": "X. Frederic Ozanam"
+        "en-US": "X. Frederic Ozanam",
+        "pt-BR": "X. Frederico Ozanam"
       }
     }
   ]
