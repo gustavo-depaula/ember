@@ -19,7 +19,8 @@
   "composed": "1682",
   "languages": [
     "fr-FR",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bossuet/traite-de-la-communion-sous-les-deux-especes",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "Anonymous (Paris: Sébastien Mabre-Cramoisy)",
       "year": 1685
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -54,21 +60,24 @@
     {
       "id": "publisher-to-the-reader",
       "title": {
-        "en-US": "The Publisher to the Reader"
+        "en-US": "The Publisher to the Reader",
+        "pt-BR": "O editor ao leitor"
       }
     },
     {
       "id": "premiere-partie",
       "title": {
         "fr-FR": "Première partie : la pratique et le sentiment de l’Église dès les premiers siècles",
-        "en-US": "The First Part: The Practise and Judgement of the Church from the First Ages"
+        "en-US": "The First Part: The Practise and Judgement of the Church from the First Ages",
+        "pt-BR": "Primeira parte: a prática e o sentimento da Igreja desde os primeiros séculos"
       }
     },
     {
       "id": "seconde-partie",
       "title": {
         "fr-FR": "Seconde partie : les principes sur lesquels sont appuyés les sentiments et la pratique de l’Église",
-        "en-US": "The Second Part: Principles upon which are Established the Judgement and Practise of the Church"
+        "en-US": "The Second Part: Principles upon which are Established the Judgement and Practise of the Church",
+        "pt-BR": "Segunda parte: os princípios em que se apoiam os sentimentos e a prática da Igreja"
       }
     }
   ],
