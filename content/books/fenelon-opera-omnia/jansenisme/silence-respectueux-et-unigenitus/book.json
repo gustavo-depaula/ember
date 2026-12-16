@@ -18,20 +18,26 @@
   },
   "composed": "1708–1714",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/silence-respectueux-et-unigenitus",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvrescomplte05fnuoft",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 5, p. 5–187; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 5, p. 5–187; archive.org OCR (ABBYY). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary; period spelling kept. Residual OCR errors remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -41,67 +47,78 @@
     {
       "id": "01-justification-du-silence-respectueux",
       "title": {
-        "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux"
+        "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux",
+        "pt-BR": "Instrução pastoral sobre o livro intitulado Justificação do Silêncio respeitoso"
       },
       "children": [
         {
           "id": "01-justification-du-silence-respectueux-01",
           "title": {
-            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 1"
+            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 1",
+            "pt-BR": "Instrução pastoral sobre o livro intitulado Justificação do Silêncio respeitoso, parte 1"
           }
         },
         {
           "id": "01-justification-du-silence-respectueux-02",
           "title": {
-            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 2"
+            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 2",
+            "pt-BR": "Instrução pastoral sobre o livro intitulado Justificação do Silêncio respeitoso, parte 2"
           }
         },
         {
           "id": "01-justification-du-silence-respectueux-03",
           "title": {
-            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 3"
+            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 3",
+            "pt-BR": "Instrução pastoral sobre o livro intitulado Justificação do Silêncio respeitoso, parte 3"
           }
         },
         {
           "id": "01-justification-du-silence-respectueux-04",
           "title": {
-            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 4"
+            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 4",
+            "pt-BR": "Instrução pastoral sobre o livro intitulado Justificação do Silêncio respeitoso, parte 4"
           }
         },
         {
           "id": "01-justification-du-silence-respectueux-05",
           "title": {
-            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 5"
+            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 5",
+            "pt-BR": "Instrução pastoral sobre o livro intitulado Justificação do Silêncio respeitoso, parte 5"
           }
         },
         {
           "id": "01-justification-du-silence-respectueux-06",
           "title": {
-            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 6"
+            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 6",
+            "pt-BR": "Instrução pastoral sobre o livro intitulado Justificação do Silêncio respeitoso, parte 6"
           }
         },
         {
           "id": "01-justification-du-silence-respectueux-07",
           "title": {
-            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 7"
+            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 7",
+            "pt-BR": "Instrução pastoral sobre o livro intitulado Justificação do Silêncio respeitoso, parte 7"
           }
         },
         {
           "id": "01-justification-du-silence-respectueux-08",
           "title": {
-            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 8"
+            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 8",
+            "pt-BR": "Instrução pastoral sobre o livro intitulado Justificação do Silêncio respeitoso, parte 8"
           }
         },
         {
           "id": "01-justification-du-silence-respectueux-09",
           "title": {
-            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 9"
+            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 9",
+            "pt-BR": "Instrução pastoral sobre o livro intitulado Justificação do Silêncio respeitoso, parte 9"
           }
         },
         {
           "id": "01-justification-du-silence-respectueux-10",
           "title": {
-            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 10"
+            "fr-FR": "Instruction pastorale sur le livre intitulé Justification du Silence respectueux, partie 10",
+            "pt-BR": "Instrução pastoral sobre o livro intitulado Justificação do Silêncio respeitoso, parte 10"
           }
         }
       ]
@@ -109,19 +126,22 @@
     {
       "id": "02-lettre-sur-l-infaillibilite",
       "title": {
-        "fr-FR": "Lettre sur l’infaillibilité de l’Église touchant les textes dogmatiques"
+        "fr-FR": "Lettre sur l’infaillibilité de l’Église touchant les textes dogmatiques",
+        "pt-BR": "Carta sobre a infalibilidade da Igreja quanto aos textos dogmáticos"
       },
       "children": [
         {
           "id": "02-lettre-sur-l-infaillibilite-01",
           "title": {
-            "fr-FR": "Lettre sur l’infaillibilité de l’Église touchant les textes dogmatiques, partie 1"
+            "fr-FR": "Lettre sur l’infaillibilité de l’Église touchant les textes dogmatiques, partie 1",
+            "pt-BR": "Carta sobre a infalibilidade da Igreja quanto aos textos dogmáticos, parte 1"
           }
         },
         {
           "id": "02-lettre-sur-l-infaillibilite-02",
           "title": {
-            "fr-FR": "Lettre sur l’infaillibilité de l’Église touchant les textes dogmatiques, partie 2"
+            "fr-FR": "Lettre sur l’infaillibilité de l’Église touchant les textes dogmatiques, partie 2",
+            "pt-BR": "Carta sobre a infalibilidade da Igreja quanto aos textos dogmáticos, parte 2"
           }
         }
       ]
@@ -129,25 +149,29 @@
     {
       "id": "03-mandement-unigenitus",
       "title": {
-        "fr-FR": "Mandement et Instruction pastorale pour la réception de la constitution Unigenitus"
+        "fr-FR": "Mandement et Instruction pastorale pour la réception de la constitution Unigenitus",
+        "pt-BR": "Mandamento e Instrução pastoral para a recepção da constituição Unigenitus"
       },
       "children": [
         {
           "id": "03-mandement-unigenitus-01",
           "title": {
-            "fr-FR": "Mandement et Instruction pastorale pour la réception de la constitution Unigenitus, partie 1"
+            "fr-FR": "Mandement et Instruction pastorale pour la réception de la constitution Unigenitus, partie 1",
+            "pt-BR": "Mandamento e Instrução pastoral para a recepção da constituição Unigenitus, parte 1"
           }
         },
         {
           "id": "03-mandement-unigenitus-02",
           "title": {
-            "fr-FR": "Mandement et Instruction pastorale pour la réception de la constitution Unigenitus, partie 2"
+            "fr-FR": "Mandement et Instruction pastorale pour la réception de la constitution Unigenitus, partie 2",
+            "pt-BR": "Mandamento e Instrução pastoral para a recepção da constituição Unigenitus, parte 2"
           }
         },
         {
           "id": "03-mandement-unigenitus-03",
           "title": {
-            "fr-FR": "Mandement et Instruction pastorale pour la réception de la constitution Unigenitus, partie 3"
+            "fr-FR": "Mandement et Instruction pastorale pour la réception de la constitution Unigenitus, partie 3",
+            "pt-BR": "Mandamento e Instrução pastoral para a recepção da constituição Unigenitus, parte 3"
           }
         }
       ]
@@ -155,19 +179,22 @@
     {
       "id": "04-autre-mandement-unigenitus",
       "title": {
-        "fr-FR": "Autre mandement pour le même objet (partie du diocèse soumise à l’Empereur)"
+        "fr-FR": "Autre mandement pour le même objet (partie du diocèse soumise à l’Empereur)",
+        "pt-BR": "Outro mandamento para o mesmo fim (parte da diocese sujeita ao Imperador)"
       },
       "children": [
         {
           "id": "04-autre-mandement-unigenitus-01",
           "title": {
-            "fr-FR": "Autre mandement pour le même objet (partie du diocèse soumise à l’Empereur), partie 1"
+            "fr-FR": "Autre mandement pour le même objet (partie du diocèse soumise à l’Empereur), partie 1",
+            "pt-BR": "Outro mandamento para o mesmo fim (parte da diocese sujeita ao Imperador), parte 1"
           }
         },
         {
           "id": "04-autre-mandement-unigenitus-02",
           "title": {
-            "fr-FR": "Autre mandement pour le même objet (partie du diocèse soumise à l’Empereur), partie 2"
+            "fr-FR": "Autre mandement pour le même objet (partie du diocèse soumise à l’Empereur), partie 2",
+            "pt-BR": "Outro mandamento para o mesmo fim (parte da diocese sujeita ao Imperador), parte 2"
           }
         }
       ]
