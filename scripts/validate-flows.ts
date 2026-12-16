@@ -82,8 +82,7 @@ function chapterIdsFor(bookId: string): Set<string> | undefined {
 
 function validateProseChapter(obj: ProseIssue, file: string, path: string): Issue[] {
   const { book, chapter } = obj
-  // A templated book ({{book}}) is filled from cycle data at runtime.
-  if (typeof book !== 'string' || book.includes('{{')) return []
+  if (typeof book !== 'string') return []
   const found: Issue[] = []
   const chapterIds = chapterIdsFor(book)
   if (!chapterIds) {
