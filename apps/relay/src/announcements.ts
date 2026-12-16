@@ -1,7 +1,7 @@
 import { z } from 'zod'
 import type { Db } from './support'
 
-// Announcements: a card the app shows on opening, written on the admin desk and served from here.
+// Announcements: a card the app shows on opening, or one at the head of Today's carousel, written on the admin desk and served from here.
 // The relay knows nothing of the person reading: it hands every live announcement to every app,
 // and each app keeps those its own state qualifies it for (its language, its plan of life, where
 // it stands in a program). A push can only be aimed by what a push token says of its device:
@@ -14,6 +14,8 @@ export const copyLanguages = ['pt-BR', 'en-US'] as const
 export type CopyLanguage = (typeof copyLanguages)[number]
 
 const copySchema = z.object({
+  // The small capitals over the title.
+  label: z.string().trim().min(1).max(60).optional(),
   title: z.string().trim().min(1).max(120),
   body: z.string().trim().min(1).max(1000),
   action: z.string().trim().min(1).max(40).optional(),
@@ -37,12 +39,32 @@ export const audienceSchema = z.object({
   plan: z.object({ practice: practiceId, has: z.boolean() }).optional(),
 })
 
+// A program the announcement walks through by date, as the novena does: the app marks each night
+// gone, tonight and to come, says tonight's line, and opens tonight's day.
+const programSchema = z.object({
+  practice: practiceId,
+  startsOn: z.iso.date(),
+  days: z.number().int().min(1).max(60),
+  // One short line a night, in each language, e.g. "Santo Irineu · Eis que virá o Rei".
+  nights: z
+    .object({
+      'pt-BR': z.array(z.string().trim().max(80)).max(60).optional(),
+      'en-US': z.array(z.string().trim().max(80)).max(60).optional(),
+    })
+    .optional(),
+})
+
+export const placements = ['card', 'carousel'] as const
+export type Placement = (typeof placements)[number]
+
 export const announcementSchema = z
   .object({
     id: z
       .string()
       .max(64)
       .regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'an id is a slug: a-z, 0-9 and single hyphens'),
+    // The card over Today, once; or a card at the head of Today's carousel for as long as it runs.
+    placement: z.enum(placements),
     priority: z.number().int().min(-1000).max(1000),
     startsAt: z.number().int().positive().optional(),
     endsAt: z.number().int().positive().optional(),
@@ -56,6 +78,7 @@ export const announcementSchema = z
       .max(200)
       .regex(/^\/\S*$/, 'a route is an app path, starting with /')
       .optional(),
+    program: programSchema.optional(),
     audience: audienceSchema,
   })
   .refine((a) => a.content['pt-BR'] || a.content['en-US'], {
@@ -68,6 +91,7 @@ export const announcementSchema = z
   })
 
 export type Copy = z.infer<typeof copySchema>
+export type AnnouncementProgram = z.infer<typeof programSchema>
 export type Audience = z.infer<typeof audienceSchema>
 export type Announcement = z.infer<typeof announcementSchema>
 
@@ -88,12 +112,14 @@ export type AnnouncementRecord = Announcement & {
 type Row = {
   id: string
   status: AnnouncementStatus
+  placement: Placement
   priority: number
   starts_at: number | null
   ends_at: number | null
   content: string
   image: string | null
   route: string | null
+  program: string | null
   audience: string
   created_at: number
   updated_at: number
@@ -105,12 +131,14 @@ type Row = {
 function served(row: Row): Announcement {
   return {
     id: row.id,
+    placement: row.placement,
     priority: row.priority,
     ...(row.starts_at === null ? {} : { startsAt: row.starts_at }),
     ...(row.ends_at === null ? {} : { endsAt: row.ends_at }),
     content: JSON.parse(row.content),
     ...(row.image === null ? {} : { image: row.image }),
     ...(row.route === null ? {} : { route: row.route }),
+    ...(row.program === null ? {} : { program: JSON.parse(row.program) }),
     audience: JSON.parse(row.audience),
   }
 }
@@ -214,12 +242,14 @@ export async function getAnnouncement(db: Db, id: string): Promise<AnnouncementR
 }
 
 const columns = (a: Announcement) => [
+  a.placement,
   a.priority,
   a.startsAt ?? null,
   a.endsAt ?? null,
   JSON.stringify(a.content),
   a.image ?? null,
   a.route ?? null,
+  a.program ? JSON.stringify(a.program) : null,
   JSON.stringify(a.audience),
 ]
 
@@ -231,9 +261,9 @@ export async function createAnnouncement(
 ): Promise<AnnouncementRecord | undefined> {
   const made = await db
     .prepare(
-      `INSERT INTO announcements (id, status, priority, starts_at, ends_at, content, image, route,
-          audience, created_at, updated_at)
-        VALUES (?, 'draft', ?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT (id) DO NOTHING RETURNING id`,
+      `INSERT INTO announcements (id, status, placement, priority, starts_at, ends_at, content, image,
+          route, program, audience, created_at, updated_at)
+        VALUES (?, 'draft', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT (id) DO NOTHING RETURNING id`,
     )
     .bind(a.id, ...columns(a), now, now)
     .all()
@@ -248,8 +278,8 @@ export async function updateAnnouncement(
 ): Promise<AnnouncementRecord | undefined> {
   const done = await db
     .prepare(
-      `UPDATE announcements SET priority = ?, starts_at = ?, ends_at = ?, content = ?, image = ?,
-          route = ?, audience = ?, updated_at = ? WHERE id = ? RETURNING id`,
+      `UPDATE announcements SET placement = ?, priority = ?, starts_at = ?, ends_at = ?, content = ?,
+          image = ?, route = ?, program = ?, audience = ?, updated_at = ? WHERE id = ? RETURNING id`,
     )
     .bind(...columns(a), now, a.id)
     .all()

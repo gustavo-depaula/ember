@@ -2,13 +2,14 @@ import DateTimePicker from '@react-native-community/datetimepicker'
 import { useQuery } from '@tanstack/react-query'
 import { addDays, differenceInCalendarDays, format, formatDistanceStrict, parseISO } from 'date-fns'
 import { useLocalSearchParams, useRouter } from 'expo-router'
+import { Share as ShareIcon } from 'lucide-react-native'
 import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Platform, Pressable } from 'react-native'
 import { useTheme, XStack, YStack } from 'tamagui'
 import { confirm, PrayerSpinner, ScreenLayout, Typography } from '@/components'
 import { loadChapterSource } from '@/content/books'
-import type { TocNode } from '@/content/manifestTypes'
+import type { PracticeManifest, TocNode } from '@/content/manifestTypes'
 import { getManifest, loadFlow, loadPracticeData } from '@/content/resolver'
 import type { CycleData } from '@/content/types'
 import { useBookManifest } from '@/features/books/hooks'
@@ -48,6 +49,7 @@ import {
   useKeptLede,
   useProgramFeast,
 } from '@/features/practices/components/ProgramEnding'
+import { sharePractice } from '@/features/practices/sharePractice'
 import { useSaintsCatalog } from '@/features/saints'
 import { useToday } from '@/hooks/useToday'
 import { localizeContent } from '@/lib/i18n'
@@ -266,6 +268,7 @@ function ProgramDetail() {
         <YStack paddingVertical="$lg">
           <PracticeHeader
             onBack={() => router.back()}
+            trailing={<ShareGlyph manifest={manifest} />}
             name={name}
             caption={t(monthly ? 'program.durationMonths' : 'program.durationDays', { count })}
           />
@@ -375,6 +378,7 @@ function ProgramDetail() {
       <YStack paddingVertical="$lg">
         <PracticeHeader
           onBack={() => router.back()}
+          trailing={<ShareGlyph manifest={manifest} />}
           name={name}
           caption={t('program.prayedOf', { prayed, count: totalDays })}
         />
@@ -664,5 +668,21 @@ function StartChoice({
         />
       )}
     </YStack>
+  )
+}
+
+/** The program's link to send a friend, closing the upper rule as the way back opens it. */
+function ShareGlyph({ manifest }: { manifest: PracticeManifest }) {
+  const { t } = useTranslation()
+  const theme = useTheme()
+  return (
+    <Pressable
+      onPress={() => sharePractice(manifest)}
+      hitSlop={12}
+      accessibilityRole="button"
+      accessibilityLabel={t('a11y.sharePractice')}
+    >
+      <ShareIcon size={20} strokeWidth={1.5} color={theme.color.val} />
+    </Pressable>
   )
 }

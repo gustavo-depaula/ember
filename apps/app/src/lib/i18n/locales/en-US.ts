@@ -1985,6 +1985,7 @@ export default {
   announcement: {
     open: 'Open',
     notNow: 'Not now',
+    tonight: 'Tonight',
   },
 
   common: {

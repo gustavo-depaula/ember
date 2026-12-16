@@ -3,17 +3,17 @@ import * as Notifications from 'expo-notifications'
 import { type Href, usePathname, useRootNavigationState, useRouter, useSegments } from 'expo-router'
 import { useEffect, useState } from 'react'
 
-import { relay } from '@/features/sync/relay'
 import i18n from '@/lib/i18n'
 import { track } from '@/lib/usage'
 import { usePreferencesStore } from '@/stores/preferencesStore'
 
 import { AnnouncementCard } from './AnnouncementCard'
-import { copyFor, pickAnnouncement } from './audience'
+import { copyFor, pickAnnouncement, routeFor, seenIds } from './audience'
 import { syncPushToken } from './push'
 import { loadSeen, markSeen, seenQueryKey } from './seen'
 import { takeSnapshot } from './snapshot'
 import type { Announcement } from './types'
+import { useAnnouncements } from './useAnnouncements'
 
 // At most one announcement a launch: once one is shown, or the app was opened
 // from one's push, nothing else is offered until the next.
@@ -36,14 +36,7 @@ export function AnnouncementHost() {
   const onToday = pathname === '/' && segments[1] === '(today)'
   const navReady = !!useRootNavigationState()?.key
 
-  // A failed fetch is counted by the query cache (keyed 'announcements') and
-  // otherwise shows nothing: the card is optional and nothing is lost.
-  const { data: announcements } = useQuery({
-    queryKey: ['announcements'],
-    queryFn: async () => (await relay.announcements()).announcements,
-    staleTime: 5 * 60_000,
-    enabled: onboarded,
-  })
+  const announcements = useAnnouncements(onboarded)
   const { data: seen } = useQuery({
     queryKey: seenQueryKey,
     queryFn: loadSeen,
@@ -74,7 +67,7 @@ export function AnnouncementHost() {
       const data = response?.notification.request.content.data
       if (typeof data?.announcement !== 'string') return
       announcedThisLaunch = true
-      markAsSeen(data.announcement)
+      markAsSeen([data.announcement])
       track('announcement_opened', { id: data.announcement, from: 'push' })
       // Before onboarding is done the app holds only onboarding: nowhere to go yet.
       if (typeof data.route === 'string' && onboarded) setPendingRoute(data.route)
@@ -106,18 +99,19 @@ export function AnnouncementHost() {
   if (!current || !copy) return undefined
 
   const close = () => {
-    markAsSeen(current.id)
+    markAsSeen(seenIds(current))
     setCurrent(undefined)
   }
 
   return (
     <AnnouncementCard
+      announcement={current}
       copy={copy}
-      image={current.image}
       onOpen={() => {
         track('announcement_opened', { id: current.id })
         close()
-        if (current.route) router.push(current.route as Href)
+        const route = routeFor(current, new Date())
+        if (route) router.push(route as Href)
       }}
       onDismiss={() => {
         track('announcement_dismissed', { id: current.id })

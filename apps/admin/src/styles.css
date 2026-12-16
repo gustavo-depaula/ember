@@ -1848,6 +1848,50 @@ button.reject:not(:disabled) {
   white-space: pre-wrap;
 }
 
+.announce-card small {
+  font: 600 12px / 1.3 var(--display);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.announce-card--card {
+  background: #0e0d0c;
+}
+
+.announce-card--card h4 {
+  color: #f5eee1;
+}
+
+.announce-card--card p {
+  color: #d9cdb8;
+}
+
+.announce-card--carousel {
+  max-width: 260px;
+  text-align: left;
+}
+
+.announce-card--carousel .announce-card-text {
+  text-align: left;
+}
+
+.announce-stars {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  color: var(--accent) !important;
+}
+
+.announce-stars .on {
+  text-shadow: 0 0 8px var(--accent);
+}
+
+.announce-stars em {
+  flex-basis: 100%;
+}
+
 .announce-action {
   padding: 10px;
   border-radius: 10px;

@@ -54,17 +54,20 @@ export const tables = [
   )`,
   'CREATE INDEX IF NOT EXISTS idx_analytics_day ON analytics (day, name)',
   'CREATE INDEX IF NOT EXISTS idx_analytics_install ON analytics (install, day)',
-  // Cards the app shows on opening, written on the admin desk (src/announcements.ts). `content`
-  // and `audience` are JSON; `pushed_*` record the last push sent for one.
+  // Cards the app shows on opening or in its carousel, written on the admin desk
+  // (src/announcements.ts). `content`, `program` and `audience` are JSON; `pushed_*` record the
+  // last push sent for one.
   `CREATE TABLE IF NOT EXISTS announcements (
     id TEXT PRIMARY KEY,
     status TEXT NOT NULL,
+    placement TEXT NOT NULL,
     priority INTEGER NOT NULL DEFAULT 0,
     starts_at INTEGER,
     ends_at INTEGER,
     content TEXT NOT NULL,
     image TEXT,
     route TEXT,
+    program TEXT,
     audience TEXT NOT NULL,
     created_at INTEGER NOT NULL,
     updated_at INTEGER NOT NULL,

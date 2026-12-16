@@ -9,19 +9,22 @@ import { Typography } from '@/components'
 // A devocionário title page: a printer's rule broken by a red ✠, the name, the
 // form, a caption (the day's date on the prayer, the program day on the plan),
 // and a lower rule that runs into the page's actions. Ink and rubric red only.
-// The way back opens the upper rule.
+// The way back opens the upper rule; a page's one action may close it.
 export function PracticeHeader({
   name,
   caption,
   variant,
   actions,
   onBack,
+  trailing,
 }: {
   name: string
   caption?: string
   variant?: ReactNode
   actions?: ReactNode
   onBack?: () => void
+  /** At the end of the upper rule, as the way back opens it: a page's one action. */
+  trailing?: ReactNode
 }) {
   const { t } = useTranslation()
   const theme = useTheme()
@@ -29,7 +32,7 @@ export function PracticeHeader({
     <YStack alignItems="center" paddingTop="$md">
       <XStack alignItems="center" gap="$md" alignSelf="stretch">
         {/* Two equal halves, so the ✠ stays over the title with or without the
-            chevron. */}
+            chevron or the trailing action. */}
         <XStack flex={1} alignItems="center" gap="$md">
           {onBack ? (
             <Pressable
@@ -54,7 +57,10 @@ export function PracticeHeader({
         >
           ✠
         </Typography>
-        <Rule />
+        <XStack flex={1} alignItems="center" gap="$md">
+          <Rule />
+          {trailing}
+        </XStack>
       </XStack>
       <Typography
         variant="sacred-title"

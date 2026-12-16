@@ -1,13 +1,19 @@
 import { describe, expect, it } from 'vitest'
 
 import {
+  carouselAnnouncements,
   compareVersions,
   copyFor,
   isInWindow,
   matchesAudience,
+  metAlready,
   pickAnnouncement,
   practicesAsked,
+  programNight,
+  routeFor,
   type Snapshot,
+  seenIds,
+  tonightLine,
 } from '../audience'
 import type { Announcement } from '../types'
 
@@ -25,6 +31,7 @@ const snapshot = (over: Partial<Snapshot> = {}): Snapshot => ({
 
 const announcement = (over: Partial<Announcement> = {}): Announcement => ({
   id: 'a',
+  placement: 'card',
   priority: 0,
   content: {
     'pt-BR': { title: 'Novena de Natal', body: 'Comece hoje' },
@@ -170,5 +177,70 @@ describe('practicesAsked', () => {
       announcement({ audience: { plan: { practice: 'rosary', has: true } } }),
     ]
     expect(practicesAsked(list)).toEqual(['christmas-novena', 'rosary'])
+  })
+})
+
+describe('a program walked by date', () => {
+  const program = {
+    practice: 'practice/christmas-novena',
+    startsOn: '2026-12-16',
+    days: 9,
+    nights: { 'pt-BR': ['Santo Irineu', 'Santo Agostinho'] },
+  }
+
+  it('counts nights by the calendar day on the phone, late evening included', () => {
+    expect(programNight(program, new Date(2026, 11, 15, 23, 59))).toBeUndefined()
+    expect(programNight(program, new Date(2026, 11, 16, 0, 1))).toBe(0)
+    expect(programNight(program, new Date(2026, 11, 17, 23, 59))).toBe(1)
+    expect(programNight(program, new Date(2026, 11, 24, 22, 0))).toBe(8)
+    expect(programNight(program, new Date(2026, 11, 25, 0, 1))).toBeUndefined()
+  })
+
+  it("says tonight's line in the app's language, and nothing where the desk wrote none", () => {
+    const evening = new Date(2026, 11, 17, 20)
+    expect(tonightLine(program, 'pt-BR', evening)).toBe('Santo Agostinho')
+    expect(tonightLine(program, 'en-US', evening)).toBeUndefined()
+    expect(tonightLine(program, 'pt-BR', new Date(2026, 11, 18, 20))).toBeUndefined()
+  })
+
+  it("opens tonight's day unless the desk named a route", () => {
+    const a = announcement({ program })
+    expect(routeFor(a, new Date(2026, 11, 18, 9))).toBe('/pray/christmas-novena?programDay=2')
+    expect(routeFor(a, new Date(2026, 11, 26))).toBeUndefined()
+    expect(routeFor({ ...a, route: '/calendar' }, new Date(2026, 11, 18))).toBe('/calendar')
+  })
+})
+
+describe('the carousel and the opening card', () => {
+  it('keep their own announcements, and a carousel card leads somewhere', () => {
+    const card = announcement({ id: 'card', route: '/x' })
+    const carousel = announcement({ id: 'carousel', placement: 'carousel', route: '/y' })
+    const nowhere = announcement({ id: 'nowhere', placement: 'carousel' })
+    const list = [carousel, nowhere, card]
+    expect(pickAnnouncement(list, snapshot(), new Set())?.id).toBe('card')
+    expect(carouselAnnouncements(list, snapshot()).map((a) => a.id)).toEqual(['carousel'])
+  })
+
+  it('shows a carousel card even after its opening card was seen', () => {
+    const carousel = announcement({ id: 'a', placement: 'carousel', route: '/y' })
+    expect(pickAnnouncement([carousel], snapshot(), new Set())).toBeUndefined()
+    expect(carouselAnnouncements([carousel], snapshot())).toHaveLength(1)
+  })
+})
+
+describe('met already', () => {
+  const program = { practice: 'practice/christmas-novena', startsOn: '2026-12-16', days: 9 }
+
+  it('counts a card of the same program, even one no longer served', () => {
+    const card = announcement({ id: 'card', program })
+    const carousel = announcement({ id: 'carousel', placement: 'carousel', program })
+    const seen = new Set(seenIds(card))
+    expect(seen.has('program:christmas-novena')).toBe(true)
+    expect(metAlready(carousel, seen)).toBe(true)
+  })
+
+  it('leaves an unrelated card where it was', () => {
+    const other = announcement({ id: 'other', placement: 'carousel' })
+    expect(metAlready(other, new Set(['program:christmas-novena', 'card']))).toBe(false)
   })
 })
