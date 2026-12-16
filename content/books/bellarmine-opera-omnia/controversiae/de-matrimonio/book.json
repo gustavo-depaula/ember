@@ -18,13 +18,19 @@
   },
   "composed": "1586",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/controversiae-de-matrimonio",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,56 +48,64 @@
       "id": "praefatio",
       "title": {
         "la": "Praefatio",
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "b1",
       "title": {
         "la": "Controversia I",
-        "en-US": "Controversy I"
+        "en-US": "Controversy I",
+        "pt-BR": "Controvérsia I"
       },
       "children": [
         {
           "id": "b1intro",
           "title": {
             "la": "Praefatio",
-            "en-US": "Praefatio"
+            "en-US": "Praefatio",
+            "pt-BR": "Prefácio"
           }
         },
         {
           "id": "b1c01",
           "title": {
             "la": "Caput I. De statu qusestionis, et erroribus hxreticorum",
-            "en-US": "Caput I. De statu qusestionis, et erroribus hxreticorum"
+            "en-US": "Caput I. De statu qusestionis, et erroribus hxreticorum",
+            "pt-BR": "Capítulo I. O estado da questão e os erros dos hereges"
           }
         },
         {
           "id": "b1c02",
           "title": {
             "la": "Caput II. Matrimonium sacramentum esse, probatur ex divinis litteris",
-            "en-US": "Caput II. Matrimonium sacramentum esse, probatur ex divinis litteris"
+            "en-US": "Caput II. Matrimonium sacramentum esse, probatur ex divinis litteris",
+            "pt-BR": "Capítulo II. Prova-se pelas divinas Escrituras que o matrimônio é sacramento"
           }
         },
         {
           "id": "b1c03",
           "title": {
             "la": "Caput III. Matrimonium Sacramentum esse, probatur ex Patribus",
-            "en-US": "Caput III. Matrimonium Sacramentum esse, probatur ex Patribus"
+            "en-US": "Caput III. Matrimonium Sacramentum esse, probatur ex Patribus",
+            "pt-BR": "Capítulo III. Prova-se pelos Padres que o matrimônio é sacramento"
           }
         },
         {
           "id": "b1c04",
           "title": {
             "la": "Caput IV. Probatur ratione, Matrimonium esse sacramentum proprie dictum",
-            "en-US": "Caput IV. Probatur ratione, Matrimonium esse sacramentum proprie dictum"
+            "en-US": "Caput IV. Probatur ratione, Matrimonium esse sacramentum proprie dictum",
+            "pt-BR": "Capítulo IV. Prova-se pela razão que o matrimônio é um sacramento propriamente dito"
           }
         },
         {
           "id": "b1c05",
           "title": {
             "la": "Caput V. Solvuntur argumenta adversariorum",
-            "en-US": "Caput V. Solvuntur argumenta adversariorum"
+            "en-US": "Caput V. Solvuntur argumenta adversariorum",
+            "pt-BR": "Capítulo V. Responde-se aos argumentos dos adversários"
           }
         }
       ]
@@ -100,14 +114,16 @@
       "id": "b2",
       "title": {
         "la": "Controversia II",
-        "en-US": "Controversy II"
+        "en-US": "Controversy II",
+        "pt-BR": "Controvérsia II"
       },
       "children": [
         {
           "id": "b2intro",
           "title": {
             "la": "Textus",
-            "en-US": "Textus"
+            "en-US": "Textus",
+            "pt-BR": "Texto"
           }
         }
       ]
@@ -116,14 +132,16 @@
       "id": "b3",
       "title": {
         "la": "Controversia III",
-        "en-US": "Controversy III"
+        "en-US": "Controversy III",
+        "pt-BR": "Controvérsia III"
       },
       "children": [
         {
           "id": "b3intro",
           "title": {
             "la": "Textus",
-            "en-US": "Textus"
+            "en-US": "Textus",
+            "pt-BR": "Texto"
           }
         }
       ]
@@ -132,14 +150,16 @@
       "id": "b4",
       "title": {
         "la": "Controversia IV",
-        "en-US": "Controversy IV"
+        "en-US": "Controversy IV",
+        "pt-BR": "Controvérsia IV"
       },
       "children": [
         {
           "id": "b4intro",
           "title": {
             "la": "Textus",
-            "en-US": "Textus"
+            "en-US": "Textus",
+            "pt-BR": "Texto"
           }
         }
       ]
@@ -148,14 +168,16 @@
       "id": "b5",
       "title": {
         "la": "Controversia V",
-        "en-US": "Controversy V"
+        "en-US": "Controversy V",
+        "pt-BR": "Controvérsia V"
       },
       "children": [
         {
           "id": "b5intro",
           "title": {
             "la": "Textus",
-            "en-US": "Textus"
+            "en-US": "Textus",
+            "pt-BR": "Texto"
           }
         }
       ]
@@ -164,14 +186,16 @@
       "id": "b6",
       "title": {
         "la": "Controversia VI",
-        "en-US": "Controversy VI"
+        "en-US": "Controversy VI",
+        "pt-BR": "Controvérsia VI"
       },
       "children": [
         {
           "id": "b6intro",
           "title": {
             "la": "Textus",
-            "en-US": "Textus"
+            "en-US": "Textus",
+            "pt-BR": "Texto"
           }
         }
       ]
@@ -180,14 +204,16 @@
       "id": "b7",
       "title": {
         "la": "Controversia VII",
-        "en-US": "Controversy VII"
+        "en-US": "Controversy VII",
+        "pt-BR": "Controvérsia VII"
       },
       "children": [
         {
           "id": "b7intro",
           "title": {
             "la": "Textus",
-            "en-US": "Textus"
+            "en-US": "Textus",
+            "pt-BR": "Texto"
           }
         }
       ]

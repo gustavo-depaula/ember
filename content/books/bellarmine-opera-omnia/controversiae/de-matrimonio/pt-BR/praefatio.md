@@ -1,0 +1,5 @@
+# Prefácio
+
+São sete as controvérsias sobre o Sacramento do matrimônio. A primeira, sobre seu gênero: se é sacramento da nova lei. A segunda, sobre a matéria, a forma e o ministro. A terceira, sobre a unidade do matrimônio. A quarta, sobre a indissolubilidade, ou sobre o divórcio. A quinta, sobre os impedimentos. A sexta, sobre o juiz das causas matrimoniais. A sétima, sobre as cerimônias.
+
+Escrevem sobre o Matrimônio contra os hereges: Tomás Waldense, tomo 2, cap. 130 e seguintes; João de Rochester, na Defesa do livro do rei Henrique VIII; Afonso de Castro, livro 2 de Contra as heresias, verbete Núpcias; Ruardo Tapper, na Explicação dos artigos 18, 19 e 20 dos lovanienses; Pedro de Soto, na Instrução dos sacerdotes, nas lições sobre o matrimônio; Domingos de Soto, no comentário ao livro 4, distinção 26; o cardeal Hósio, na Explicação do Símbolo, caps. 55 e 56; Guilherme Lindano, livro 4 da Panóplia, cap. 94; João Eck, no tomo 4 dos Sermões, do sermão 69 até o fim; Tilmano, no livro Sobre os sete Sacramentos, cap. 6; Francisco de Vitória, na Releção sobre o matrimônio; Javelo, no livro Sobre a filosofia cristã, parte 5.
