@@ -4,8 +4,8 @@
     "default": [
       {
         "dayTitle": {
-          "pt-BR": "16 de dezembro · Eis que virá o Rei",
-          "en-US": "December 16 · Behold, the King will come"
+          "pt-BR": "Eis que virá o Rei · Santo Irineu",
+          "en-US": "Behold, the King will come · St. Irenaeus"
         },
         "hymnChant": "chant/rorate-caeli-desuper",
         "hymnRubric": {
@@ -156,8 +156,8 @@
       },
       {
         "dayTitle": {
-          "pt-BR": "17 de dezembro · Ó Sabedoria",
-          "en-US": "December 17 · O Wisdom"
+          "pt-BR": "Ó Sabedoria · Santo Agostinho",
+          "en-US": "O Wisdom · St. Augustine"
         },
         "hymnChant": "chant/veni-veni-emmanuel-7",
         "hymnRubric": {
@@ -324,8 +324,8 @@
       },
       {
         "dayTitle": {
-          "pt-BR": "18 de dezembro · Ó Adonai",
-          "en-US": "December 18 · O Adonai"
+          "pt-BR": "Ó Adonai · São Justino",
+          "en-US": "O Adonai · St. Justin"
         },
         "hymnChant": "chant/veni-veni-emmanuel-6",
         "hymnRubric": {
@@ -480,8 +480,8 @@
       },
       {
         "dayTitle": {
-          "pt-BR": "19 de dezembro · Ó Raiz de Jessé",
-          "en-US": "December 19 · O Root of Jesse"
+          "pt-BR": "Ó Raiz de Jessé · São Leão Magno",
+          "en-US": "O Root of Jesse · St. Leo the Great"
         },
         "hymnChant": "chant/veni-veni-emmanuel-5",
         "hymnRubric": {
@@ -636,8 +636,8 @@
       },
       {
         "dayTitle": {
-          "pt-BR": "20 de dezembro · Ó Chave de Davi",
-          "en-US": "December 20 · O Key of David"
+          "pt-BR": "Ó Chave de Davi · São Bernardo",
+          "en-US": "O Key of David · St. Bernard"
         },
         "hymnChant": "chant/veni-veni-emmanuel-4",
         "hymnRubric": {
@@ -792,8 +792,8 @@
       },
       {
         "dayTitle": {
-          "pt-BR": "21 de dezembro · Ó Sol nascente",
-          "en-US": "December 21 · O Dayspring"
+          "pt-BR": "Ó Sol nascente · São Cipriano",
+          "en-US": "O Dayspring · St. Cyprian"
         },
         "hymnChant": "chant/veni-veni-emmanuel-3",
         "hymnRubric": {
@@ -948,8 +948,8 @@
       },
       {
         "dayTitle": {
-          "pt-BR": "22 de dezembro · Ó Rei das nações",
-          "en-US": "December 22 · O King of the Nations"
+          "pt-BR": "Ó Rei das nações · São João Crisóstomo",
+          "en-US": "O King of the Nations · St. John Chrysostom"
         },
         "hymnChant": "chant/veni-veni-emmanuel-2",
         "hymnRubric": {
@@ -1104,8 +1104,8 @@
       },
       {
         "dayTitle": {
-          "pt-BR": "23 de dezembro · Ó Emanuel",
-          "en-US": "December 23 · O Emmanuel"
+          "pt-BR": "Ó Emanuel · São João Crisóstomo",
+          "en-US": "O Emmanuel · St. John Chrysostom"
         },
         "hymnChant": "chant/veni-veni-emmanuel-1",
         "hymnRubric": {
@@ -1260,8 +1260,8 @@
       },
       {
         "dayTitle": {
-          "pt-BR": "24 de dezembro · Quando o sol nascer",
-          "en-US": "December 24 · When the sun has risen"
+          "pt-BR": "Quando o sol nascer · Santo Agostinho",
+          "en-US": "When the sun has risen · St. Augustine"
         },
         "hymnChant": "chant/veni-veni-emmanuel",
         "hymnRubric": {
