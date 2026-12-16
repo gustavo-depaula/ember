@@ -18,13 +18,19 @@
   },
   "composed": "1697",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/ecrits-sur-les-maximes-des-saints",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,103 +47,120 @@
     {
       "id": "reponse-maisonfort",
       "title": {
-        "fr-FR": "Réponse aux difficultés de Mme de Maisonfort"
+        "fr-FR": "Réponse aux difficultés de Mme de Maisonfort",
+        "pt-BR": "Resposta às dificuldades da senhora de Maisonfort"
       }
     },
     {
       "id": "reponse-lettre-de-cambrai",
       "title": {
-        "fr-FR": "Réponse à une lettre de M. de Cambrai"
+        "fr-FR": "Réponse à une lettre de M. de Cambrai",
+        "pt-BR": "Resposta a uma carta do Sr. de Cambrai"
       }
     },
     {
       "id": "divers-ecrits",
       "title": {
-        "fr-FR": "Divers écrits ou mémoires sur le livre intitulé Explication des maximes des saints"
+        "fr-FR": "Divers écrits ou mémoires sur le livre intitulé Explication des maximes des saints",
+        "pt-BR": "Diversos escritos ou memoriais sobre o livro intitulado Explicação das máximas dos santos"
       }
     },
     {
       "id": "preface-instruction-pastorale",
       "title": {
-        "fr-FR": "Préface sur l’instruction pastorale"
+        "fr-FR": "Préface sur l’instruction pastorale",
+        "pt-BR": "Prefácio sobre a instrução pastoral"
       }
     },
     {
       "id": "sections-1-2",
       "title": {
-        "fr-FR": "Sections I-II"
+        "fr-FR": "Sections I-II",
+        "pt-BR": "Seções I-II"
       }
     },
     {
       "id": "sections-3-4",
       "title": {
-        "fr-FR": "Sections III-IV"
+        "fr-FR": "Sections III-IV",
+        "pt-BR": "Seções III-IV"
       }
     },
     {
       "id": "sections-5-6",
       "title": {
-        "fr-FR": "Sections V-VI"
+        "fr-FR": "Sections V-VI",
+        "pt-BR": "Seções V-VI"
       }
     },
     {
       "id": "sections-7-10",
       "title": {
-        "fr-FR": "Sections VII-X"
+        "fr-FR": "Sections VII-X",
+        "pt-BR": "Seções VII-X"
       }
     },
     {
       "id": "sections-10-13",
       "title": {
-        "fr-FR": "Sections X-XIII et conclusion"
+        "fr-FR": "Sections X-XIII et conclusion",
+        "pt-BR": "Seções X-XIII e conclusão"
       }
     },
     {
       "id": "ecrit-1",
       "title": {
-        "fr-FR": "Premier écrit ou mémoire de M. l’évêque de Meaux à M. l’archevêque de Cambrai"
+        "fr-FR": "Premier écrit ou mémoire de M. l’évêque de Meaux à M. l’archevêque de Cambrai",
+        "pt-BR": "Primeiro escrito ou memorial do Sr. bispo de Meaux ao Sr. arcebispo de Cambrai"
       }
     },
     {
       "id": "ecrit-2",
       "title": {
-        "fr-FR": "Second écrit"
+        "fr-FR": "Second écrit",
+        "pt-BR": "Segundo escrito"
       }
     },
     {
       "id": "ecrit-3",
       "title": {
-        "fr-FR": "Troisième écrit"
+        "fr-FR": "Troisième écrit",
+        "pt-BR": "Terceiro escrito"
       }
     },
     {
       "id": "ecrit-4",
       "title": {
-        "fr-FR": "Quatrième écrit"
+        "fr-FR": "Quatrième écrit",
+        "pt-BR": "Quarto escrito"
       }
     },
     {
       "id": "ecrit-5",
       "title": {
-        "fr-FR": "Cinquième écrit"
+        "fr-FR": "Cinquième écrit",
+        "pt-BR": "Quinto escrito"
       }
     },
     {
       "id": "sommaire",
       "title": {
-        "fr-FR": "Sommaire de la doctrine du livre Explication des maximes des saints, et lettre au cardinal Spada"
+        "fr-FR": "Sommaire de la doctrine du livre Explication des maximes des saints, et lettre au cardinal Spada",
+        "pt-BR": "Sumário da doutrina do livro Explicação das máximas dos santos e carta ao cardeal Spada"
       }
     },
     {
       "id": "declaration",
       "title": {
-        "fr-FR": "Déclaration des sentiments des trois évêques"
+        "fr-FR": "Déclaration des sentiments des trois évêques",
+        "pt-BR": "Declaração dos sentimentos dos três bispos"
       }
     },
     {
       "id": "reponse-quatre-lettres",
       "title": {
-        "fr-FR": "Réponse à quatre lettres de Mgr l’archevêque duc de Cambrai"
+        "fr-FR": "Réponse à quatre lettres de Mgr l’archevêque duc de Cambrai",
+        "pt-BR": "Resposta a quatro cartas de Monsenhor o arcebispo duque de Cambrai"
       }
     }
   ]
