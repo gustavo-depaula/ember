@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { App } from './App'
 import { AccountsPage } from './accounts/AccountsPage'
+import { AnnouncementsPage } from './announcements/AnnouncementsPage'
 import { LirioPage } from './lirio/LirioPage'
 import { PartnersPage } from './partners/PartnersPage'
 import { UsagePage } from './usage/UsagePage'
@@ -20,6 +21,12 @@ const desks = [
   { path: '/partners', label: 'Partners', title: 'Ember admin · Partners', Page: PartnersPage },
   { path: '/usage', label: 'Usage', title: 'Ember admin · Usage', Page: UsagePage },
   { path: '/accounts', label: 'Accounts', title: 'Ember admin · Accounts', Page: AccountsPage },
+  {
+    path: '/announcements',
+    label: 'Announcements',
+    title: 'Ember admin · Announcements',
+    Page: AnnouncementsPage,
+  },
 ]
 
 const deskAt = (pathname: string) =>

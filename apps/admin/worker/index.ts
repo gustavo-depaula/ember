@@ -1,4 +1,16 @@
 import { resolutionSchema } from '@ember/api/src/moderation'
+import {
+  announcementSchema,
+  announcementStatuses,
+  createAnnouncement,
+  deleteAnnouncement,
+  getAnnouncement,
+  listAnnouncements,
+  pushAnnouncement,
+  pushReach,
+  setAnnouncementStatus,
+  updateAnnouncement,
+} from '@ember/relay/src/announcements'
 import { ensureSchema } from '@ember/relay/src/schema'
 import {
   accountDetail,
@@ -232,6 +244,77 @@ app.post('/accounts/:id/purge', async (c) => answer(c, await act(c, purgeAccount
 app.post('/accounts/:id/devices/:device/remove', async (c) =>
   answer(c, await act(c, (db, id) => removeDevice(db, id, c.req.param('device')))),
 )
+
+// Announcements, kept in the relay's tables and served from there to the app
+// (@ember/relay/src/announcements).
+app.use('/announcements', async (c, next) => {
+  await ensureSchema(c.env.RELAY)
+  await next()
+})
+app.use('/announcements/*', async (c, next) => {
+  await ensureSchema(c.env.RELAY)
+  await next()
+})
+
+const parseAnnouncement = (body: unknown) => {
+  const parsed = announcementSchema.safeParse(body)
+  if (!parsed.success) throw new Error(issues(parsed.error))
+  return parsed.data
+}
+const noAnnouncement = (id: string) => ({ error: `No announcement ${id}.` })
+
+app.get('/announcements', async (c) =>
+  c.json({ announcements: await listAnnouncements(relayDb(c)) }),
+)
+app.post('/announcements', async (c) => {
+  const announcement = parseAnnouncement(await c.req.json())
+  const made = await createAnnouncement(relayDb(c), announcement)
+  return made
+    ? c.json(made)
+    : c.json({ error: `There is already an announcement ${announcement.id}.` }, 409)
+})
+app.get('/announcements/:id', async (c) => {
+  const found = await getAnnouncement(relayDb(c), c.req.param('id'))
+  return found ? c.json(found) : c.json(noAnnouncement(c.req.param('id')), 404)
+})
+// The id is the address's: it never changes once made.
+app.post('/announcements/:id', async (c) => {
+  const announcement = parseAnnouncement({ ...(await c.req.json<Body>()), id: c.req.param('id') })
+  const saved = await updateAnnouncement(relayDb(c), announcement)
+  return saved ? c.json(saved) : c.json(noAnnouncement(announcement.id), 404)
+})
+app.post('/announcements/:id/status', async (c) => {
+  const { status } = await c.req.json<Body>()
+  const to = announcementStatuses.find((s) => s === status)
+  if (!to) return c.json({ error: `A status is one of ${announcementStatuses.join(', ')}.` }, 400)
+  const saved = await setAnnouncementStatus(relayDb(c), c.req.param('id'), to)
+  return saved ? c.json(saved) : c.json(noAnnouncement(c.req.param('id')), 404)
+})
+app.post('/announcements/:id/delete', async (c) =>
+  (await deleteAnnouncement(relayDb(c), c.req.param('id')))
+    ? c.json({ deleted: true })
+    : c.json({ error: 'Only a draft can be deleted; end one that has been live.' }, 409),
+)
+app.get('/announcements/:id/push-reach', async (c) => {
+  const found = await getAnnouncement(relayDb(c), c.req.param('id'))
+  if (!found) return c.json(noAnnouncement(c.req.param('id')), 404)
+  return c.json({ reach: await pushReach(relayDb(c), found) })
+})
+// A push reaches people's lock screens and cannot be taken back, so it is sent only when the
+// request says so in as many words.
+app.post('/announcements/:id/push', async (c) => {
+  const { title, body, confirm } = await c.req.json<Body>()
+  if (confirm !== true) return c.json({ error: 'Confirm the push.' }, 400)
+  return c.json(
+    await pushAnnouncement(relayDb(c), c.req.param('id'), {
+      override: {
+        title: typeof title === 'string' ? title : undefined,
+        body: typeof body === 'string' ? body : undefined,
+      },
+      accessToken: c.env.EXPO_ACCESS_TOKEN,
+    }),
+  )
+})
 
 app.all('*', (c) => c.json({ error: `No route for ${c.req.method} ${c.req.path}` }, 404))
 

@@ -52,6 +52,7 @@ import {
 } from '@/content/resolver'
 import { foldMergedPractices } from '@/db/canonicalizePracticeIds'
 import { useDbInit } from '@/db/client'
+import { AnnouncementHost } from '@/features/announcements'
 // Defines the background check of Mass-times outcomes, which a background launch runs without React.
 import '@/features/mass-times/outcomeChecks'
 import { useNeedsOnboarding } from '@/features/onboarding/gate'
@@ -173,6 +174,8 @@ function Usage() {
   useEffect(() => {
     const opened = (response: Notifications.NotificationResponse | null) => {
       if (!response) return
+      // An announcement's push is counted as one (see AnnouncementHost), not as a reminder.
+      if (response.notification.request.content.data?.announcement) return
       const practice = corpusRef(response.notification.request.content.data?.practiceId, 'practice')
       track('reminder_opened', practice ? { id: practice } : {})
     }
@@ -375,6 +378,7 @@ export default function RootLayout() {
             </ThemeProvider>
             <FloatingOfflineChip />
             <ConfirmHost />
+            <AnnouncementHost />
           </TamaguiProvider>
         </QueryClientProvider>
       </KeyboardProvider>

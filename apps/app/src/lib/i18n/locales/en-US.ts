@@ -1982,6 +1982,11 @@ export default {
     inPlan: 'In the plan',
   },
 
+  announcement: {
+    open: 'Open',
+    notNow: 'Not now',
+  },
+
   common: {
     loading: 'Loading...',
     back: 'Back',
@@ -2185,6 +2190,7 @@ export default {
     openFailed: 'Couldn’t open the App Store',
   },
   a11y: {
+    closeAnnouncement: 'Close the announcement',
     openChurch: 'Open {{name}}',
     onboardingChoose: 'Choose: {{name}}',
     onboardingHour: '{{hour}}, {{state}}',

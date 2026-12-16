@@ -10,6 +10,8 @@ import type {
 } from '@ember/relay'
 import { logFormat } from '@ember/relay'
 
+import type { Announcement } from '@/features/announcements/types'
+
 // Overridable so a dev build can point at `wrangler dev` while relay changes are unreleased.
 const baseUrl = process.env.EXPO_PUBLIC_RELAY_URL ?? 'https://ember-relay.dpgu.workers.dev'
 
@@ -32,7 +34,8 @@ async function call<T>(method: string, path: string, token?: string, body?: unkn
   }).catch((err: unknown) => {
     throw Object.assign(new Error(`relay unreachable: ${String(err)}`), { status: 0 })
   })
-  if (res.ok) return (await res.json()) as T
+  // 204 carries no body to parse.
+  if (res.ok) return (res.status === 204 ? undefined : await res.json()) as T
   const told = res.status === 410 ? ((await res.json()) as Gone) : undefined
   throw Object.assign(new Error(`relay ${method} ${path.split('/')[1]} → ${res.status}`), {
     status: res.status,
@@ -67,4 +70,14 @@ export const relay = {
   pairingState: (id: string) => call<PairingState>('GET', `/pairings/${id}`),
 
   sendUsage: (batch: AnalyticsBatch) => call('POST', '/analytics', undefined, batch),
+
+  announcements: () => call<{ announcements: Announcement[] }>('GET', '/announcements'),
+  savePushToken: (registration: {
+    token: string
+    platform: 'ios' | 'android'
+    language: string
+    version: string
+    install?: string
+  }) => call('PUT', '/push-token', undefined, registration),
+  removePushToken: (token: string) => call('DELETE', '/push-token', undefined, { token }),
 }

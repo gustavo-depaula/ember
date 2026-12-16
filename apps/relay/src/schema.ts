@@ -54,6 +54,35 @@ export const tables = [
   )`,
   'CREATE INDEX IF NOT EXISTS idx_analytics_day ON analytics (day, name)',
   'CREATE INDEX IF NOT EXISTS idx_analytics_install ON analytics (install, day)',
+  // Cards the app shows on opening, written on the admin desk (src/announcements.ts). `content`
+  // and `audience` are JSON; `pushed_*` record the last push sent for one.
+  `CREATE TABLE IF NOT EXISTS announcements (
+    id TEXT PRIMARY KEY,
+    status TEXT NOT NULL,
+    priority INTEGER NOT NULL DEFAULT 0,
+    starts_at INTEGER,
+    ends_at INTEGER,
+    content TEXT NOT NULL,
+    image TEXT,
+    route TEXT,
+    audience TEXT NOT NULL,
+    created_at INTEGER NOT NULL,
+    updated_at INTEGER NOT NULL,
+    pushed_at INTEGER,
+    pushed_count INTEGER
+  )`,
+  // Expo push tokens, each with what a push can be aimed by. Kept apart from the usage counts and
+  // from accounts; `install` is the usage id, so the two could be joined, and nothing does.
+  `CREATE TABLE IF NOT EXISTS push_tokens (
+    token TEXT PRIMARY KEY,
+    install TEXT,
+    platform TEXT NOT NULL,
+    language TEXT NOT NULL,
+    version TEXT NOT NULL,
+    created_at INTEGER NOT NULL,
+    seen_at INTEGER NOT NULL,
+    failed_at INTEGER
+  )`,
 ]
 
 // Columns added after a table was first made. SQLite has no ADD COLUMN IF NOT

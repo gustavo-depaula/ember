@@ -3,6 +3,12 @@ import { Hono } from 'hono'
 import { cors } from 'hono/cors'
 import { z } from 'zod'
 import {
+  forgetPushToken,
+  liveAnnouncements,
+  pushTokenSchema,
+  registerPushToken,
+} from './announcements'
+import {
   type AccountView,
   type Gone,
   maxEventsPerPush,
@@ -12,6 +18,7 @@ import {
   pairingMinutes,
 } from './protocol'
 import { ensureSchema } from './schema'
+import type { Db } from './support'
 
 // The relay keeps each account's events and hands them to that account's
 // devices. It cannot read an event: bodies arrive sealed with a key only the
@@ -438,5 +445,43 @@ const app = new Hono<{ Bindings: Env; Variables: Vars }>()
       return c.json({})
     },
   )
+
+  // ── Announcements ───────────────────────────────────────────────────────
+  // The same list for every app; each keeps what its own state qualifies it for.
+
+  .get('/announcements', async (c) => {
+    const announcements = await liveAnnouncements(c.env.DB as unknown as Db)
+    c.header('Cache-Control', 'public, max-age=300')
+    return c.json({ announcements })
+  })
+
+  .put(
+    '/push-token',
+    zValidator(
+      'json',
+      z.object({
+        token: pushTokenSchema,
+        platform: z.enum(['ios', 'android']),
+        language: z.string().min(1).max(16),
+        version: z.string().min(1).max(32),
+        install: id.optional(),
+      }),
+    ),
+    async (c) => {
+      const body = c.req.valid('json')
+      if (!(await c.env.LIMITER.limit({ key: body.install ?? body.token })).success) {
+        return c.json({}, 429)
+      }
+      await registerPushToken(c.env.DB as unknown as Db, body)
+      return c.body(null, 204)
+    },
+  )
+
+  .delete('/push-token', zValidator('json', z.object({ token: pushTokenSchema })), async (c) => {
+    const { token } = c.req.valid('json')
+    if (!(await c.env.LIMITER.limit({ key: token })).success) return c.json({}, 429)
+    await forgetPushToken(c.env.DB as unknown as Db, token)
+    return c.body(null, 204)
+  })
 
 export default app
