@@ -31,7 +31,7 @@ export function SungBlock({
   const [sung, setSung] = useState(false)
   // Kept exact: a page a fraction narrower than the pager lets a hair of the next face show.
   const [width, setWidth] = useState(0)
-  const [heights, setHeights] = useState({ text: 0, score: 0 })
+  const [heights, setHeights] = useState<{ text?: number; score?: number }>({})
   // Engraving a score is work: it waits until the reader first turns towards it.
   const [engraved, setEngraved] = useState(false)
 
@@ -74,8 +74,10 @@ export function SungBlock({
 
   // The pager is as tall as the face it shows; left alone it would take the
   // taller one's height and leave a gap under the other. Until a face has been
-  // measured it is left alone: a gap is better than a block shut to nothing.
-  const height = (sung ? heights.score : heights.text) || undefined
+  // measured it is left alone: a gap is better than a block shut to nothing. The score's face
+  // is empty until engraved, so its 0 is not yet a height; the text's 0 is, when the block's
+  // title is all its words (a rubric over a hymn sung in full).
+  const height = sung ? heights.score || undefined : heights.text
 
   return (
     <YStack onLayout={(e) => setWidth(e.nativeEvent.layout.width)}>
@@ -111,58 +113,63 @@ export function SungBlock({
       {/* Until the block has a width to page by, its text stands alone: the
           words are there from the first frame, and the pager takes them over. */}
       {width === 0 && <YStack gap="$md">{body.map(renderText)}</YStack>}
+      {/* The pager is clipped to the face it shows rather than sized to it. */}
       {width > 0 && (
-        <ScrollView
-          ref={pager}
-          horizontal
-          pagingEnabled
-          showsHorizontalScrollIndicator={false}
-          style={{ height }}
-          contentContainerStyle={{ alignItems: 'flex-start' }}
-          onScrollBeginDrag={() => setEngraved(true)}
-          scrollEventThrottle={16}
-          onScroll={(e) => setSung(e.nativeEvent.contentOffset.x > width / 2)}
-        >
-          <YStack
-            width={width}
-            gap="$md"
-            onLayout={(e) => {
-              const text = e.nativeEvent.layout.height
-              setHeights((was) => ({ ...was, text }))
-            }}
+        <View height={height} overflow="hidden">
+          <ScrollView
+            ref={pager}
+            horizontal
+            pagingEnabled
+            showsHorizontalScrollIndicator={false}
+            // Laid out free of the clip once it has a height: a pager held in a box squeezes its
+            // faces to the box as they are measured, and the score would measure as nothing.
+            style={height === undefined ? undefined : { position: 'absolute', left: 0, right: 0 }}
+            contentContainerStyle={{ alignItems: 'flex-start' }}
+            onScrollBeginDrag={() => setEngraved(true)}
+            scrollEventThrottle={16}
+            onScroll={(e) => setSung(e.nativeEvent.contentOffset.x > width / 2)}
           >
-            {body.map(renderText)}
-          </YStack>
-          <YStack
-            width={width}
-            gap="$lg"
-            paddingBottom={engraved ? '$sm' : 0}
-            onLayout={(e) => {
-              const score = e.nativeEvent.layout.height
-              setHeights((was) => ({ ...was, score }))
-            }}
-          >
-            {engraved &&
-              chants.map((chant) => (
-                <ChantBlock
-                  key={`${chant.part}-${chant.name}`}
-                  chant={chant}
-                  width={Math.floor(width)}
-                  // One piece under its own title needs no second naming of what it is.
-                  named={chants.length > 1 || !title}
-                />
-              ))}
-            {engraved && gloss.length > 0 && (
-              <YStack gap="$xs">
-                {gloss.map((line) => (
-                  <Typography key={line} variant="caption" fontSize="$2">
-                    {line}
-                  </Typography>
+            <YStack
+              width={width}
+              gap="$md"
+              onLayout={(e) => {
+                const text = e.nativeEvent.layout.height
+                setHeights((was) => ({ ...was, text }))
+              }}
+            >
+              {body.map(renderText)}
+            </YStack>
+            <YStack
+              width={width}
+              gap="$lg"
+              paddingBottom={engraved ? '$sm' : 0}
+              onLayout={(e) => {
+                const score = e.nativeEvent.layout.height
+                setHeights((was) => ({ ...was, score }))
+              }}
+            >
+              {engraved &&
+                chants.map((chant) => (
+                  <ChantBlock
+                    key={`${chant.part}-${chant.name}`}
+                    chant={chant}
+                    width={Math.floor(width)}
+                    // One piece under its own title needs no second naming of what it is.
+                    named={chants.length > 1 || !title}
+                  />
                 ))}
-              </YStack>
-            )}
-          </YStack>
-        </ScrollView>
+              {engraved && gloss.length > 0 && (
+                <YStack gap="$xs">
+                  {gloss.map((line) => (
+                    <Typography key={line} variant="caption" fontSize="$2">
+                      {line}
+                    </Typography>
+                  ))}
+                </YStack>
+              )}
+            </YStack>
+          </ScrollView>
+        </View>
       )}
     </YStack>
   )
