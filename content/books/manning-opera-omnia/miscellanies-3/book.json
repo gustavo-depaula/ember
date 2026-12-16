@@ -15,13 +15,19 @@
   },
   "composed": 1888,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "manning/miscellanies",
   "editions": {
     "en-US": {
       "editor": "Henry Edward Manning (London: Burns and Oates, 1888)",
       "year": 1888
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,139 +44,162 @@
     {
       "id": "essay-1",
       "title": {
-        "en-US": "I. Is the Education Act of 1870 a Just Law?"
+        "en-US": "I. Is the Education Act of 1870 a Just Law?",
+        "pt-BR": "I. A Lei da Educação de 1870 é uma lei justa?"
       }
     },
     {
       "id": "essay-2",
       "title": {
-        "en-US": "II. The Working of the Education Act of 1870 Unequal: therefore Unjust"
+        "en-US": "II. The Working of the Education Act of 1870 Unequal: therefore Unjust",
+        "pt-BR": "II. A aplicação da Lei da Educação de 1870 é desigual: portanto, injusta"
       }
     },
     {
       "id": "essay-3",
       "title": {
-        "en-US": "III. Is the Christianity of England Worth Preserving?"
+        "en-US": "III. Is the Christianity of England Worth Preserving?",
+        "pt-BR": "III. Vale a pena preservar o cristianismo da Inglaterra?"
       }
     },
     {
       "id": "appendix",
       "title": {
-        "en-US": "Appendix to III: Suggestions on the Education Act"
+        "en-US": "Appendix to III: Suggestions on the Education Act",
+        "pt-BR": "Apêndice ao III: Sugestões sobre a Lei da Educação"
       }
     },
     {
       "id": "essay-4",
       "title": {
-        "en-US": "IV. An Englishman's Protest"
+        "en-US": "IV. An Englishman's Protest",
+        "pt-BR": "IV. O protesto de um inglês"
       }
     },
     {
       "id": "essay-5",
       "title": {
-        "en-US": "V. An Englishman's Second Protest"
+        "en-US": "V. An Englishman's Second Protest",
+        "pt-BR": "V. O segundo protesto de um inglês"
       }
     },
     {
       "id": "essay-6",
       "title": {
-        "en-US": "VI. Parliamentary Oaths"
+        "en-US": "VI. Parliamentary Oaths",
+        "pt-BR": "VI. Juramentos parlamentares"
       }
     },
     {
       "id": "essay-7",
       "title": {
-        "en-US": "VII. Without God, No Commonwealth"
+        "en-US": "VII. Without God, No Commonwealth",
+        "pt-BR": "VII. Sem Deus, não há comunidade política"
       }
     },
     {
       "id": "essay-8",
       "title": {
-        "en-US": "VIII. S. Francis of Sales"
+        "en-US": "VIII. S. Francis of Sales",
+        "pt-BR": "VIII. São Francisco de Sales"
       }
     },
     {
       "id": "essay-9",
       "title": {
-        "en-US": "IX. William George Ward"
+        "en-US": "IX. William George Ward",
+        "pt-BR": "IX. William George Ward"
       }
     },
     {
       "id": "essay-10",
       "title": {
-        "en-US": "X. The Salvation Army"
+        "en-US": "X. The Salvation Army",
+        "pt-BR": "X. O Exército da Salvação"
       }
     },
     {
       "id": "essay-11",
       "title": {
-        "en-US": "XI. Why are our People Unwilling to Emigrate"
+        "en-US": "XI. Why are our People Unwilling to Emigrate",
+        "pt-BR": "XI. Por que nosso povo não quer emigrar"
       }
     },
     {
       "id": "essay-12",
       "title": {
-        "en-US": "XII. Our National Vice"
+        "en-US": "XII. Our National Vice",
+        "pt-BR": "XII. Nosso vício nacional"
       }
     },
     {
       "id": "essay-13",
       "title": {
-        "en-US": "XIII. History of the Papacy during the Reformation"
+        "en-US": "XIII. History of the Papacy during the Reformation",
+        "pt-BR": "XIII. História do papado durante a Reforma"
       }
     },
     {
       "id": "essay-14",
       "title": {
-        "en-US": "XIV. A Pleading for the Worthless"
+        "en-US": "XIV. A Pleading for the Worthless",
+        "pt-BR": "XIV. Uma defesa dos que nada valem"
       }
     },
     {
       "id": "essay-15",
       "title": {
-        "en-US": "XV. Henry VIII and the English Monasteries"
+        "en-US": "XV. Henry VIII and the English Monasteries",
+        "pt-BR": "XV. Henrique VIII e os mosteiros ingleses"
       }
     },
     {
       "id": "essay-16",
       "title": {
-        "en-US": "XVI. The Catholic Church and Modern Society"
+        "en-US": "XVI. The Catholic Church and Modern Society",
+        "pt-BR": "XVI. A Igreja Católica e a sociedade moderna"
       }
     },
     {
       "id": "essay-17",
       "title": {
-        "en-US": "XVII. The Work and Wants of the Church in England"
+        "en-US": "XVII. The Work and Wants of the Church in England",
+        "pt-BR": "XVII. A obra e as necessidades da Igreja na Inglaterra"
       }
     },
     {
       "id": "essay-18",
       "title": {
-        "en-US": "XVIII. Outdoor Relief"
+        "en-US": "XVIII. Outdoor Relief",
+        "pt-BR": "XVIII. Assistência fora dos asilos"
       }
     },
     {
       "id": "essay-19",
       "title": {
-        "en-US": "XIX. The Law of Nature Divine and Supreme"
+        "en-US": "XIX. The Law of Nature Divine and Supreme",
+        "pt-BR": "XIX. A lei natural, divina e suprema"
       }
     },
     {
       "id": "essay-20",
       "title": {
-        "en-US": "XX. Compensation to the Drink Trade"
+        "en-US": "XX. Compensation to the Drink Trade",
+        "pt-BR": "XX. Indenização ao comércio de bebidas alcoólicas"
       }
     },
     {
       "id": "essay-21",
       "title": {
-        "en-US": "XXI. The Soul before and after Death"
+        "en-US": "XXI. The Soul before and after Death",
+        "pt-BR": "XXI. A alma antes e depois da morte"
       }
     },
     {
       "id": "essay-22",
       "title": {
-        "en-US": "XXII. The Church its own Witness"
+        "en-US": "XXII. The Church its own Witness",
+        "pt-BR": "XXII. A Igreja testemunha de si mesma"
       }
     }
   ]
