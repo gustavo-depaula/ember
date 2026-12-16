@@ -3,7 +3,7 @@
   "cover": "classic",
   "name": {
     "en-US": "The Debellation of Salem and Bizance",
-    "pt-BR": "A Debelação de Salem e Bizancia"
+    "pt-BR": "A Debelação de Salem e Bizância"
   },
   "author": {
     "en-US": "St. Thomas More",
@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "More's reply of 1533 to the anonymous Treatise on the Division between the Spirituality and the Temporality (Christopher St German).",
-    "pt-BR": "A resposta de More (1533) ao tratado anônimo sobre a divisão entre o espiritual e o temporal (Christopher St German)."
+    "pt-BR": "A resposta de More (1533) ao tratado anônimo sobre a divisão entre o estado eclesiástico e o estado leigo (Christopher St German)."
   },
   "composed": 1533,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "more/debellation-of-salem-and-bizance",
   "editions": {
     "en-US": {
       "editor": "Thomas More (London: William Rastell, 1533)",
       "year": 1533
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,109 +44,127 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Chapter 1"
+        "en-US": "Chapter 1",
+        "pt-BR": "Capítulo 1"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "Chapter 2"
+        "en-US": "Chapter 2",
+        "pt-BR": "Capítulo 2"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "The preface. Syr Thomas More to the chrysten readers"
+        "en-US": "The preface. Syr Thomas More to the chrysten readers",
+        "pt-BR": "Prefácio. Sir Tomás More aos leitores cristãos"
       }
     },
     {
       "id": "part-4",
       "title": {
-        "en-US": "Part 4"
+        "en-US": "Part 4",
+        "pt-BR": "Parte 4"
       },
       "children": [
         {
           "id": "chapter-04",
           "title": {
-            "en-US": "The fyrste chapyter"
+            "en-US": "The fyrste chapyter",
+            "pt-BR": "Primeiro capítulo"
           }
         },
         {
           "id": "chapter-05",
           "title": {
-            "en-US": "The.ii. chapyter"
+            "en-US": "The.ii. chapyter",
+            "pt-BR": "Segundo capítulo"
           }
         },
         {
           "id": "chapter-06",
           "title": {
-            "en-US": "The.iii. chapyter"
+            "en-US": "The.iii. chapyter",
+            "pt-BR": "Terceiro capítulo"
           }
         },
         {
           "id": "chapter-07",
           "title": {
-            "en-US": "The.iiii. chapyter"
+            "en-US": "The.iiii. chapyter",
+            "pt-BR": "Quarto capítulo"
           }
         },
         {
           "id": "chapter-08",
           "title": {
-            "en-US": "The fyfth chapytre"
+            "en-US": "The fyfth chapytre",
+            "pt-BR": "Quinto capítulo"
           }
         },
         {
           "id": "chapter-09",
           "title": {
-            "en-US": "The, vi. chapyter"
+            "en-US": "The, vi. chapyter",
+            "pt-BR": "Sexto capítulo"
           }
         },
         {
           "id": "chapter-10",
           "title": {
-            "en-US": "The.vii. chapeter"
+            "en-US": "The.vii. chapeter",
+            "pt-BR": "Sétimo capítulo"
           }
         },
         {
           "id": "chapter-11",
           "title": {
-            "en-US": "The.viii. chapyter"
+            "en-US": "The.viii. chapyter",
+            "pt-BR": "Oitavo capítulo"
           }
         },
         {
           "id": "chapter-12",
           "title": {
-            "en-US": "The.ix. chapyter"
+            "en-US": "The.ix. chapyter",
+            "pt-BR": "Nono capítulo"
           }
         },
         {
           "id": "chapter-13",
           "title": {
-            "en-US": "The.x. chapyter"
+            "en-US": "The.x. chapyter",
+            "pt-BR": "Décimo capítulo"
           }
         },
         {
           "id": "chapter-14",
           "title": {
-            "en-US": "The.xi. chapyter"
+            "en-US": "The.xi. chapyter",
+            "pt-BR": "Décimo primeiro capítulo"
           }
         },
         {
           "id": "chapter-15",
           "title": {
-            "en-US": "The.xii. chapyter"
+            "en-US": "The.xii. chapyter",
+            "pt-BR": "Décimo segundo capítulo"
           }
         },
         {
           "id": "chapter-16",
           "title": {
-            "en-US": "The.xiii. chapyter"
+            "en-US": "The.xiii. chapyter",
+            "pt-BR": "Décimo terceiro capítulo"
           }
         },
         {
           "id": "chapter-17",
           "title": {
-            "en-US": "The.xiiii. chapyter"
+            "en-US": "The.xiiii. chapyter",
+            "pt-BR": "Décimo quarto capítulo"
           }
         }
       ]
@@ -148,49 +172,57 @@
     {
       "id": "part-5",
       "title": {
-        "en-US": "The secūd part"
+        "en-US": "The secūd part",
+        "pt-BR": "Segunda parte"
       },
       "children": [
         {
           "id": "chapter-18",
           "title": {
-            "en-US": "The.xv. chapyter"
+            "en-US": "The.xv. chapyter",
+            "pt-BR": "Décimo quinto capítulo"
           }
         },
         {
           "id": "chapter-19",
           "title": {
-            "en-US": "The.xvi. chapy • er"
+            "en-US": "The.xvi. chapy • er",
+            "pt-BR": "Décimo sexto capítulo"
           }
         },
         {
           "id": "chapter-20",
           "title": {
-            "en-US": "The.xvii. chapyter"
+            "en-US": "The.xvii. chapyter",
+            "pt-BR": "Décimo sétimo capítulo"
           }
         },
         {
           "id": "chapter-21",
           "title": {
-            "en-US": "The.xviii. chapyter"
+            "en-US": "The.xviii. chapyter",
+            "pt-BR": "Décimo oitavo capítulo"
           }
         },
         {
           "id": "chapter-22",
           "title": {
-            "en-US": "The.xix. chapyter"
+            "en-US": "The.xix. chapyter",
+            "pt-BR": "Décimo nono capítulo"
           }
         },
         {
           "id": "chapter-23",
           "title": {
-            "en-US": "The.xx. chapyter"
+            "en-US": "The.xx. chapyter",
+            "pt-BR": "Vigésimo capítulo"
           }
         },
         {
           "id": "chapter-24",
           "title": {
-            "en-US": "The.xxi. chapyter"
+            "en-US": "The.xxi. chapyter",
+            "pt-BR": "Vigésimo primeiro capítulo"
           }
         }
       ]
