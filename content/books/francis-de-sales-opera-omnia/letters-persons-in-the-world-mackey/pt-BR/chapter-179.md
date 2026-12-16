@@ -1,0 +1,15 @@
+# Carta XXI. À Senhora de Chantal, em Paris
+
+O Santo exprime sua aversão à corte e à condição de cortesão.
+
+29 de dezembro de 1619.
+
+Asseguro-te, minha melhor e queridíssima mãe, que a visão das grandezas do mundo faz as grandezas das virtudes cristãs me parecerem maiores, e me faz estimar mais altamente o desprezo do mundo. Que diferença, minha queridíssima mãe, entre a reunião de diversos pretendentes (*prétendants*) — pois a corte é isso e nada além disso — e a reunião de almas religiosas, que não têm pretensões senão ao céu. Oh! se soubéssemos em que consiste o verdadeiro bem!
+
+Não creias, minha queridíssima mãe, que algum favor da corte possa me prender. Ó Deus! quanto mais desejável é ser pobre na casa de Deus do que habitar nos palácios dos reis. Faço aqui meu noviciado para a corte, mas nunca farei nela minha profissão, com a ajuda de Deus. Na véspera do Natal preguei diante da rainha, nos capuchinhos, onde ela comungou; mas asseguro-te que não preguei melhor nem com mais gosto diante de todos os príncipes e princesas do que em nossa pobre pequena Visitação de Annecy.
+
+Ó Deus! minha queridíssima mãe, devemos pôr nosso coração inteiramente em Deus e nunca o tirar dele. Só ele é nossa paz, nossa consolação e nossa glória: que nos resta senão nos unirmos cada vez mais a este Salvador, para produzirmos bons frutos? Não somos felizes, minha queridíssima mãe, por podermos enxertar nosso tronco no do Salvador, que está enxertado na Divindade? Pois esta essência soberana é a raiz daquela árvore de que somos os ramos, e cujo fruto é nosso amor: esse foi meu assunto nesta manhã.
+
+Coragem, minha mãe singularmente querida, não cessemos de lançar nossos corações em Deus: eles são as bolas de per-
+
+Cartas do Santo sobre si mesmo. 457 fume que ele gosta de compor; deixemos que as faça como lhe aprouver. Sim, Senhor Jesus, fazei tudo segundo a vossa vontade com nossos corações; pois não queremos ter neles parte nem quinhão, mas os damos, consagramos e sacrificamos a vós para sempre. Permanece, pois, sempre em perfeita paz nos braços de nosso Salvador, que nos ama ternamente e cujo santo amor deve, por si só, servir de ponto de encontro comum para todas as nossas conversações: este santo amor, minha mãe, em que o nosso está fundado e enraizado e no qual cresce e se alimenta, será eternamente perfeito e duradouro. Saúdo afetuosamente nossas irmãs. Entristece-me que nossa irmã N. tenha a fantasia de mudar de casa. Quando é que nada desejaremos, deixando inteiramente a solicitude àqueles cujo dever é querer por nós o que é necessário? Mas não há remédio: nossa própria vontade é refreada pela obediência e, ainda assim, não conseguimos impedi-la de se empinar e corcovear. Devemos suportar essa fraqueza. Muito tempo passa antes que nos despojemos inteiramente de nós mesmos e do pretenso direito de julgar o que é melhor para nós e de desejá-lo. Admiro o pequeno Menino de Belém, que sabia tanto, que tinha tanto poder e que, sem dizer uma palavra, deixava que o manuseassem, atassem, prendessem e envolvessem como fosse preciso. Que Deus esteja sempre no meio de teu coração e do meu, minha queridíssima mãe.

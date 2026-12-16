@@ -6,8 +6,6 @@ Mademoiselle, I answer your letter of the second of this month, later than I wis
 
 The advice your good cousin so constantly gave you
 
-* S. Vincent de Paul.
-
 to remain your own mistress, in the care of your father, and able afterwards to consecrate heart and body to our Lord, was founded on a great number of considerations drawn from many circumstances of your condition. For which reason, if your spirit had been in a full and entire indifference, I should doubtless have told you that you should follow that advice as the noblest and most proper that could be offered, for it would have been such beyond all question.
 
 But since your spirit is not at all in indifference, and quite bent to the election of marriage, and since in spite of your recourse to God you feel yourself still attached to it, it is not expedient to do violence to so confirmed a feeling for any reason whatever. All the circumstances which otherwise would be more than enough to make me agree with the dear cousin, have no weight against this strong inclination and propensity; which, indeed, if it were weak and slight, would be of little account, but being powerful and firm, must be the foundation of your resolution.

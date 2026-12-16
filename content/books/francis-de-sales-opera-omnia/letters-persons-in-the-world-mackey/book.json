@@ -15,13 +15,19 @@
   },
   "composed": 1620,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "francis-de-sales/lettres-spirituelles-monde",
   "editions": {
     "en-US": {
       "editor": "H. B. Mackey, O.S.B., preface by Bishop Hedley (London: Burns & Oates, 1890)",
       "year": 1890
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,133 +44,155 @@
     {
       "id": "preface",
       "title": {
-        "en-US": "Preface by Bishop Hedley"
+        "en-US": "Preface by Bishop Hedley",
+        "pt-BR": "Prefácio do bispo Hedley"
       }
     },
     {
       "id": "translators-notice",
       "title": {
-        "en-US": "Translator's Notice"
+        "en-US": "Translator's Notice",
+        "pt-BR": "Notícia do tradutor"
       }
     },
     {
       "id": "part-1",
       "title": {
-        "en-US": "Book I: Letters to Young Ladies"
+        "en-US": "Book I: Letters to Young Ladies",
+        "pt-BR": "Livro I: Cartas a senhoritas"
       },
       "children": [
         {
           "id": "chapter-01",
           "title": {
-            "en-US": "Letter I. To a Young Lady"
+            "en-US": "Letter I. To a Young Lady",
+            "pt-BR": "Carta I. A uma senhorita"
           }
         },
         {
           "id": "chapter-02",
           "title": {
-            "en-US": "Letter II. To a Young Lady going to Live in Society"
+            "en-US": "Letter II. To a Young Lady going to Live in Society",
+            "pt-BR": "Carta II. A uma senhorita que vai viver em sociedade"
           }
         },
         {
           "id": "chapter-03",
           "title": {
-            "en-US": "Letter III. To a Young Lady"
+            "en-US": "Letter III. To a Young Lady",
+            "pt-BR": "Carta III. A uma senhorita"
           }
         },
         {
           "id": "chapter-04",
           "title": {
-            "en-US": "Letter IV. To a Cousin"
+            "en-US": "Letter IV. To a Cousin",
+            "pt-BR": "Carta IV. A uma prima"
           }
         },
         {
           "id": "chapter-05",
           "title": {
-            "en-US": "Letter V. To a Young Lady"
+            "en-US": "Letter V. To a Young Lady",
+            "pt-BR": "Carta V. A uma senhorita"
           }
         },
         {
           "id": "chapter-06",
           "title": {
-            "en-US": "Letter VI. To a Young Lady"
+            "en-US": "Letter VI. To a Young Lady",
+            "pt-BR": "Carta VI. A uma senhorita"
           }
         },
         {
           "id": "chapter-07",
           "title": {
-            "en-US": "Letter VII. To a Young Lady"
+            "en-US": "Letter VII. To a Young Lady",
+            "pt-BR": "Carta VII. A uma senhorita"
           }
         },
         {
           "id": "chapter-08",
           "title": {
-            "en-US": "Letter VIII. To a Young Lady who was thinking of Marriage"
+            "en-US": "Letter VIII. To a Young Lady who was thinking of Marriage",
+            "pt-BR": "Carta VIII. A uma senhorita que pensava em se casar"
           }
         },
         {
           "id": "chapter-09",
           "title": {
-            "en-US": "Letter IX. To Mademoiselle de Traves"
+            "en-US": "Letter IX. To Mademoiselle de Traves",
+            "pt-BR": "Carta IX. À Senhora de Traves"
           }
         },
         {
           "id": "chapter-10",
           "title": {
-            "en-US": "Letter X. To a Young Lady"
+            "en-US": "Letter X. To a Young Lady",
+            "pt-BR": "Carta X. A uma senhorita"
           }
         },
         {
           "id": "chapter-11",
           "title": {
-            "en-US": "Letter XI. To a Young Lady"
+            "en-US": "Letter XI. To a Young Lady",
+            "pt-BR": "Carta XI. A uma senhorita"
           }
         },
         {
           "id": "chapter-12",
           "title": {
-            "en-US": "Letter XII. To the Same"
+            "en-US": "Letter XII. To the Same",
+            "pt-BR": "Carta XII. À mesma"
           }
         },
         {
           "id": "chapter-13",
           "title": {
-            "en-US": "Letter XIII. To a Young Lady"
+            "en-US": "Letter XIII. To a Young Lady",
+            "pt-BR": "Carta XIII. A uma senhorita"
           }
         },
         {
           "id": "chapter-14",
           "title": {
-            "en-US": "Letter XIV. To a Young Lady"
+            "en-US": "Letter XIV. To a Young Lady",
+            "pt-BR": "Carta XIV. A uma senhorita"
           }
         },
         {
           "id": "chapter-15",
           "title": {
-            "en-US": "Letter XV. To a Young Lady"
+            "en-US": "Letter XV. To a Young Lady",
+            "pt-BR": "Carta XV. A uma senhorita"
           }
         },
         {
           "id": "chapter-16",
           "title": {
-            "en-US": "Letter XVI. To a Young Lady"
+            "en-US": "Letter XVI. To a Young Lady",
+            "pt-BR": "Carta XVI. A uma senhorita"
           }
         },
         {
           "id": "chapter-17",
           "title": {
-            "en-US": "Letter XVII. To a Young Lady"
+            "en-US": "Letter XVII. To a Young Lady",
+            "pt-BR": "Carta XVII. A uma senhorita"
           }
         },
         {
           "id": "chapter-18",
           "title": {
-            "en-US": "Letter XVIII. To a Young Lady who found obstacles to her"
+            "en-US": "Letter XVIII. To a Young Lady who found obstacles to her",
+            "pt-BR": "Carta XVIII. A uma senhorita que encontrava obstáculos à sua"
           }
         },
         {
           "id": "chapter-19",
           "title": {
-            "en-US": "Letter XIX. To a Postulant. He praises her for wishing to enter the Order of the Visitation"
+            "en-US": "Letter XIX. To a Postulant. He praises her for wishing to enter the Order of the Visitation",
+            "pt-BR": "Carta XIX. A uma postulante. Ele a louva por desejar entrar na Ordem da Visitação"
           }
         }
       ]
@@ -172,235 +200,274 @@
     {
       "id": "part-2",
       "title": {
-        "en-US": "Book II: Letters to Married Women"
+        "en-US": "Book II: Letters to Married Women",
+        "pt-BR": "Livro II: Cartas a mulheres casadas"
       },
       "children": [
         {
           "id": "chapter-20",
           "title": {
-            "en-US": "Letter I. To a Young Married Lady"
+            "en-US": "Letter I. To a Young Married Lady",
+            "pt-BR": "Carta I. A uma jovem senhora casada"
           }
         },
         {
           "id": "chapter-21",
           "title": {
-            "en-US": "Letter II. To a Married Lady"
+            "en-US": "Letter II. To a Married Lady",
+            "pt-BR": "Carta II. A uma senhora casada"
           }
         },
         {
           "id": "chapter-22",
           "title": {
-            "en-US": "Letter III. To a Married Lady"
+            "en-US": "Letter III. To a Married Lady",
+            "pt-BR": "Carta III. A uma senhora casada"
           }
         },
         {
           "id": "chapter-23",
           "title": {
-            "en-US": "Letter IV. To Madam, wife of President Brulart"
+            "en-US": "Letter IV. To Madam, wife of President Brulart",
+            "pt-BR": "Carta IV. À Senhora, esposa do presidente Brulart"
           }
         },
         {
           "id": "chapter-24",
           "title": {
-            "en-US": "Letter V. To the Same"
+            "en-US": "Letter V. To the Same",
+            "pt-BR": "Carta V. À mesma"
           }
         },
         {
           "id": "chapter-25",
           "title": {
-            "en-US": "Letter VI. To the Same"
+            "en-US": "Letter VI. To the Same",
+            "pt-BR": "Carta VI. À mesma"
           }
         },
         {
           "id": "chapter-26",
           "title": {
-            "en-US": "Letter VII. To a Lady"
+            "en-US": "Letter VII. To a Lady",
+            "pt-BR": "Carta VII. A uma senhora"
           }
         },
         {
           "id": "chapter-27",
           "title": {
-            "en-US": "Letter VIII. To a Lady"
+            "en-US": "Letter VIII. To a Lady",
+            "pt-BR": "Carta VIII. A uma senhora"
           }
         },
         {
           "id": "chapter-28",
           "title": {
-            "en-US": "Letter IX. To one or his Nieces"
+            "en-US": "Letter IX. To one or his Nieces",
+            "pt-BR": "Carta IX. A uma de suas sobrinhas"
           }
         },
         {
           "id": "chapter-29",
           "title": {
-            "en-US": "Letter X. To one of his Cousins"
+            "en-US": "Letter X. To one of his Cousins",
+            "pt-BR": "Carta X. A uma de suas primas"
           }
         },
         {
           "id": "chapter-30",
           "title": {
-            "en-US": "Letter XI. To a Lady"
+            "en-US": "Letter XI. To a Lady",
+            "pt-BR": "Carta XI. A uma senhora"
           }
         },
         {
           "id": "chapter-31",
           "title": {
-            "en-US": "Letter XII. To a Lady, the Wife of a Senator"
+            "en-US": "Letter XII. To a Lady, the Wife of a Senator",
+            "pt-BR": "Carta XII. A uma senhora, esposa de um senador"
           }
         },
         {
           "id": "chapter-32",
           "title": {
-            "en-US": "Letter XIII. To a Lady"
+            "en-US": "Letter XIII. To a Lady",
+            "pt-BR": "Carta XIII. A uma senhora"
           }
         },
         {
           "id": "chapter-33",
           "title": {
-            "en-US": "Letter XIV. To two Sisters"
+            "en-US": "Letter XIV. To two Sisters",
+            "pt-BR": "Carta XIV. A duas irmãs"
           }
         },
         {
           "id": "chapter-34",
           "title": {
-            "en-US": "Letter XV. To M. and Madame de Forax"
+            "en-US": "Letter XV. To M. and Madame de Forax",
+            "pt-BR": "Carta XV. Ao Senhor e à Senhora de Forax"
           }
         },
         {
           "id": "chapter-35",
           "title": {
-            "en-US": "Letter XVI. To a Lady"
+            "en-US": "Letter XVI. To a Lady",
+            "pt-BR": "Carta XVI. A uma senhora"
           }
         },
         {
           "id": "chapter-36",
           "title": {
-            "en-US": "Letter XVII. To a Lady"
+            "en-US": "Letter XVII. To a Lady",
+            "pt-BR": "Carta XVII. A uma senhora"
           }
         },
         {
           "id": "chapter-37",
           "title": {
-            "en-US": "Letter XVIII. To a Lady in Pregnancy"
+            "en-US": "Letter XVIII. To a Lady in Pregnancy",
+            "pt-BR": "Carta XVIII. A uma senhora grávida"
           }
         },
         {
           "id": "chapter-38",
           "title": {
-            "en-US": "Letter XIX. To a Lady"
+            "en-US": "Letter XIX. To a Lady",
+            "pt-BR": "Carta XIX. A uma senhora"
           }
         },
         {
           "id": "chapter-39",
           "title": {
-            "en-US": "Letter XX. To the Same"
+            "en-US": "Letter XX. To the Same",
+            "pt-BR": "Carta XX. À mesma"
           }
         },
         {
           "id": "chapter-40",
           "title": {
-            "en-US": "Letter XXI. To a Lady"
+            "en-US": "Letter XXI. To a Lady",
+            "pt-BR": "Carta XXI. A uma senhora"
           }
         },
         {
           "id": "chapter-41",
           "title": {
-            "en-US": "Letter XXII. To a Lady"
+            "en-US": "Letter XXII. To a Lady",
+            "pt-BR": "Carta XXII. A uma senhora"
           }
         },
         {
           "id": "chapter-42",
           "title": {
-            "en-US": "Letter XXIII. To a Lady"
+            "en-US": "Letter XXIII. To a Lady",
+            "pt-BR": "Carta XXIII. A uma senhora"
           }
         },
         {
           "id": "chapter-43",
           "title": {
-            "en-US": "Letter XXIV. To a Lady"
+            "en-US": "Letter XXIV. To a Lady",
+            "pt-BR": "Carta XXIV. A uma senhora"
           }
         },
         {
           "id": "chapter-44",
           "title": {
-            "en-US": "Letter XXV. To A Lady"
+            "en-US": "Letter XXV. To A Lady",
+            "pt-BR": "Carta XXV. A uma senhora"
           }
         },
         {
           "id": "chapter-45",
           "title": {
-            "en-US": "Letter XXVI. To a Religious of the Visitation"
+            "en-US": "Letter XXVI. To a Religious of the Visitation",
+            "pt-BR": "Carta XXVI. A uma religiosa da Visitação"
           }
         },
         {
           "id": "chapter-46",
           "title": {
-            "en-US": "Letter XXVII. To a Lady"
+            "en-US": "Letter XXVII. To a Lady",
+            "pt-BR": "Carta XXVII. A uma senhora"
           }
         },
         {
           "id": "chapter-47",
           "title": {
-            "en-US": "Letter XXVIII. To a Lady"
+            "en-US": "Letter XXVIII. To a Lady",
+            "pt-BR": "Carta XXVIII. A uma senhora"
           }
         },
         {
           "id": "chapter-48",
           "title": {
-            "en-US": "Letter XXIX. To a Lady"
+            "en-US": "Letter XXIX. To a Lady",
+            "pt-BR": "Carta XXIX. A uma senhora"
           }
         },
         {
           "id": "chapter-49",
           "title": {
-            "en-US": "Letter XXX. To a Lady"
+            "en-US": "Letter XXX. To a Lady",
+            "pt-BR": "Carta XXX. A uma senhora"
           }
         },
         {
           "id": "chapter-50",
           "title": {
-            "en-US": "Letter XXXI. To a Lady"
+            "en-US": "Letter XXXI. To a Lady",
+            "pt-BR": "Carta XXXI. A uma senhora"
           }
         },
         {
           "id": "chapter-51",
           "title": {
-            "en-US": "Letter XXXII. To a Religious who had been Married"
+            "en-US": "Letter XXXII. To a Religious who had been Married",
+            "pt-BR": "Carta XXXII. A uma religiosa que havia sido casada"
           }
         },
         {
           "id": "chapter-52",
           "title": {
-            "en-US": "Letter XXXIII. To a Lady"
+            "en-US": "Letter XXXIII. To a Lady",
+            "pt-BR": "Carta XXXIII. A uma senhora"
           }
         },
         {
           "id": "chapter-53",
           "title": {
-            "en-US": "Letter XXXIV. To a Lady"
+            "en-US": "Letter XXXIV. To a Lady",
+            "pt-BR": "Carta XXXIV. A uma senhora"
           }
         },
         {
           "id": "chapter-54",
           "title": {
-            "en-US": "Letter XXXV. To a Lady"
+            "en-US": "Letter XXXV. To a Lady",
+            "pt-BR": "Carta XXXV. A uma senhora"
           }
         },
         {
           "id": "chapter-55",
           "title": {
-            "en-US": "Letter XXXVI. To Madam, wife of President Brulart"
+            "en-US": "Letter XXXVI. To Madam, wife of President Brulart",
+            "pt-BR": "Carta XXXVI. À Senhora, esposa do presidente Brulart"
           }
         },
         {
           "id": "chapter-56",
           "title": {
-            "en-US": "Letter XXXVII. To a Lady"
+            "en-US": "Letter XXXVII. To a Lady",
+            "pt-BR": "Carta XXXVII. A uma senhora"
           }
         },
         {
           "id": "chapter-57",
           "title": {
-            "en-US": "Letter XXXVIII. To a Lady"
+            "en-US": "Letter XXXVIII. To a Lady",
+            "pt-BR": "Carta XXXVIII. A uma senhora"
           }
         }
       ]
@@ -408,73 +475,85 @@
     {
       "id": "part-3",
       "title": {
-        "en-US": "Book Iii: Letters to Widows"
+        "en-US": "Book Iii: Letters to Widows",
+        "pt-BR": "Livro III: Cartas a viúvas"
       },
       "children": [
         {
           "id": "chapter-58",
           "title": {
-            "en-US": "Letter I. To a Cousin"
+            "en-US": "Letter I. To a Cousin",
+            "pt-BR": "Carta I. A uma prima"
           }
         },
         {
           "id": "chapter-59",
           "title": {
-            "en-US": "Letter II. To an Aunt"
+            "en-US": "Letter II. To an Aunt",
+            "pt-BR": "Carta II. A uma tia"
           }
         },
         {
           "id": "chapter-60",
           "title": {
-            "en-US": "Letter III. To Madame Rivolat, Widow"
+            "en-US": "Letter III. To Madame Rivolat, Widow",
+            "pt-BR": "Carta III. À Senhora Rivolat, viúva"
           }
         },
         {
           "id": "chapter-61",
           "title": {
-            "en-US": "Letter IV. To a Lady"
+            "en-US": "Letter IV. To a Lady",
+            "pt-BR": "Carta IV. A uma senhora"
           }
         },
         {
           "id": "chapter-62",
           "title": {
-            "en-US": "Letter V. To Madame de Chantal"
+            "en-US": "Letter V. To Madame de Chantal",
+            "pt-BR": "Carta V. À Senhora de Chantal"
           }
         },
         {
           "id": "chapter-63",
           "title": {
-            "en-US": "Letter VI. To the Same"
+            "en-US": "Letter VI. To the Same",
+            "pt-BR": "Carta VI. À mesma"
           }
         },
         {
           "id": "chapter-64",
           "title": {
-            "en-US": "Letter VII. To the Same"
+            "en-US": "Letter VII. To the Same",
+            "pt-BR": "Carta VII. À mesma"
           }
         },
         {
           "id": "chapter-65",
           "title": {
-            "en-US": "Letter VIII. To Madame the Countess de Dalet"
+            "en-US": "Letter VIII. To Madame the Countess de Dalet",
+            "pt-BR": "Carta VIII. À Senhora condessa de Dalet"
           }
         },
         {
           "id": "chapter-66",
           "title": {
-            "en-US": "Letter IX. To the Same"
+            "en-US": "Letter IX. To the Same",
+            "pt-BR": "Carta IX. À mesma"
           }
         },
         {
           "id": "chapter-67",
           "title": {
-            "en-US": "Letter X. To a Lady"
+            "en-US": "Letter X. To a Lady",
+            "pt-BR": "Carta X. A uma senhora"
           }
         },
         {
           "id": "chapter-68",
           "title": {
-            "en-US": "Letter XI. To Madame de Chantal"
+            "en-US": "Letter XI. To Madame de Chantal",
+            "pt-BR": "Carta XI. À Senhora de Chantal"
           }
         }
       ]
@@ -482,91 +561,106 @@
     {
       "id": "part-4",
       "title": {
-        "en-US": "Book IV: Letters to Men of the World"
+        "en-US": "Book IV: Letters to Men of the World",
+        "pt-BR": "Livro IV: Cartas a homens do mundo"
       },
       "children": [
         {
           "id": "chapter-69",
           "title": {
-            "en-US": "Letter I. To a Friend"
+            "en-US": "Letter I. To a Friend",
+            "pt-BR": "Carta I. A um amigo"
           }
         },
         {
           "id": "chapter-70",
           "title": {
-            "en-US": "Letter II. To a Gentleman who was going to live at Court"
+            "en-US": "Letter II. To a Gentleman who was going to live at Court",
+            "pt-BR": "Carta II. A um fidalgo que ia viver na corte"
           }
         },
         {
           "id": "chapter-71",
           "title": {
-            "en-US": "Letter III. To a Man of the World"
+            "en-US": "Letter III. To a Man of the World",
+            "pt-BR": "Carta III. A um homem do mundo"
           }
         },
         {
           "id": "chapter-72",
           "title": {
-            "en-US": "Letter IV. To an Author"
+            "en-US": "Letter IV. To an Author",
+            "pt-BR": "Carta IV. A um autor"
           }
         },
         {
           "id": "chapter-73",
           "title": {
-            "en-US": "Letter V. To a Lord of the Court.*"
+            "en-US": "Letter V. To a Lord of the Court.*",
+            "pt-BR": "Carta V. A um senhor da corte.*"
           }
         },
         {
           "id": "chapter-74",
           "title": {
-            "en-US": "Letter VI. To a Man of the World"
+            "en-US": "Letter VI. To a Man of the World",
+            "pt-BR": "Carta VI. A um homem do mundo"
           }
         },
         {
           "id": "chapter-75",
           "title": {
-            "en-US": "Letter VII. To a Gentleman who wished to leave the World"
+            "en-US": "Letter VII. To a Gentleman who wished to leave the World",
+            "pt-BR": "Carta VII. A um fidalgo que desejava deixar o mundo"
           }
         },
         {
           "id": "chapter-76",
           "title": {
-            "en-US": "Letter VIII. To a Doctor"
+            "en-US": "Letter VIII. To a Doctor",
+            "pt-BR": "Carta VIII. A um doutor"
           }
         },
         {
           "id": "chapter-77",
           "title": {
-            "en-US": "Letter IX. To Monsieur de Rochefort"
+            "en-US": "Letter IX. To Monsieur de Rochefort",
+            "pt-BR": "Carta IX. Ao Senhor de Rochefort"
           }
         },
         {
           "id": "chapter-78",
           "title": {
-            "en-US": "Letter X. To a Man op the World"
+            "en-US": "Letter X. To a Man op the World",
+            "pt-BR": "Carta X. A um homem do mundo"
           }
         },
         {
           "id": "chapter-79",
           "title": {
-            "en-US": "Letter XI. To a Friend"
+            "en-US": "Letter XI. To a Friend",
+            "pt-BR": "Carta XI. A um amigo"
           }
         },
         {
           "id": "chapter-80",
           "title": {
-            "en-US": "Letter XII. To a Man of the World"
+            "en-US": "Letter XII. To a Man of the World",
+            "pt-BR": "Carta XII. A um homem do mundo"
           }
         },
         {
           "id": "chapter-81",
           "title": {
-            "en-US": "Letter XIII. To a Man of the World"
+            "en-US": "Letter XIII. To a Man of the World",
+            "pt-BR": "Carta XIII. A um homem do mundo"
           }
         },
         {
           "id": "chapter-82",
           "title": {
-            "en-US": "Letter XIV. To the President Fre'miot"
+            "en-US": "Letter XIV. To the President Fre'miot",
+            "pt-BR": "Carta XIV. Ao presidente Frémyot"
           }
         }
       ]
@@ -574,109 +668,127 @@
     {
       "id": "part-5",
       "title": {
-        "en-US": "Book V: Various Letters"
+        "en-US": "Book V: Various Letters",
+        "pt-BR": "Livro V: Cartas diversas"
       },
       "children": [
         {
           "id": "chapter-83",
           "title": {
-            "en-US": "Letter I. To a Lady"
+            "en-US": "Letter I. To a Lady",
+            "pt-BR": "Carta I. A uma senhora"
           }
         },
         {
           "id": "chapter-84",
           "title": {
-            "en-US": "Letter II. To a Lady"
+            "en-US": "Letter II. To a Lady",
+            "pt-BR": "Carta II. A uma senhora"
           }
         },
         {
           "id": "chapter-85",
           "title": {
-            "en-US": "Letter III. To a Lady"
+            "en-US": "Letter III. To a Lady",
+            "pt-BR": "Carta III. A uma senhora"
           }
         },
         {
           "id": "chapter-86",
           "title": {
-            "en-US": "Letter IV. To a Young Lady who was Sick"
+            "en-US": "Letter IV. To a Young Lady who was Sick",
+            "pt-BR": "Carta IV. A uma senhorita que estava doente"
           }
         },
         {
           "id": "chapter-87",
           "title": {
-            "en-US": "Letter V. To a Lady"
+            "en-US": "Letter V. To a Lady",
+            "pt-BR": "Carta V. A uma senhora"
           }
         },
         {
           "id": "chapter-88",
           "title": {
-            "en-US": "Letter VI. To a Lady"
+            "en-US": "Letter VI. To a Lady",
+            "pt-BR": "Carta VI. A uma senhora"
           }
         },
         {
           "id": "chapter-89",
           "title": {
-            "en-US": "Letter VII. To the Same"
+            "en-US": "Letter VII. To the Same",
+            "pt-BR": "Carta VII. À mesma"
           }
         },
         {
           "id": "chapter-90",
           "title": {
-            "en-US": "Letter VIII. To the Same"
+            "en-US": "Letter VIII. To the Same",
+            "pt-BR": "Carta VIII. À mesma"
           }
         },
         {
           "id": "chapter-91",
           "title": {
-            "en-US": "Letter IX. To a Lady"
+            "en-US": "Letter IX. To a Lady",
+            "pt-BR": "Carta IX. A uma senhora"
           }
         },
         {
           "id": "chapter-92",
           "title": {
-            "en-US": "Letter X. To a Religious of the Visitation"
+            "en-US": "Letter X. To a Religious of the Visitation",
+            "pt-BR": "Carta X. A uma religiosa da Visitação"
           }
         },
         {
           "id": "chapter-93",
           "title": {
-            "en-US": "Letter XI. To a Lady"
+            "en-US": "Letter XI. To a Lady",
+            "pt-BR": "Carta XI. A uma senhora"
           }
         },
         {
           "id": "chapter-94",
           "title": {
-            "en-US": "Letter XII. To the Same"
+            "en-US": "Letter XII. To the Same",
+            "pt-BR": "Carta XII. À mesma"
           }
         },
         {
           "id": "chapter-95",
           "title": {
-            "en-US": "Letter XIII. To a Lady"
+            "en-US": "Letter XIII. To a Lady",
+            "pt-BR": "Carta XIII. A uma senhora"
           }
         },
         {
           "id": "chapter-96",
           "title": {
-            "en-US": "Letter XIV. To Madame de Chantal"
+            "en-US": "Letter XIV. To Madame de Chantal",
+            "pt-BR": "Carta XIV. À Senhora de Chantal"
           }
         },
         {
           "id": "chapter-97",
           "title": {
-            "en-US": "Letter XV. To the Same"
+            "en-US": "Letter XV. To the Same",
+            "pt-BR": "Carta XV. À mesma"
           }
         },
         {
           "id": "chapter-98",
           "title": {
-            "en-US": "Letter XVI. To a Superior of the Visitation"
+            "en-US": "Letter XVI. To a Superior of the Visitation",
+            "pt-BR": "Carta XVI. A uma superiora da Visitação"
           }
         },
         {
           "id": "chapter-99",
           "title": {
-            "en-US": "Letter XVII. To Madame de Chantal"
+            "en-US": "Letter XVII. To Madame de Chantal",
+            "pt-BR": "Carta XVII. À Senhora de Chantal"
           }
         }
       ]
@@ -684,361 +796,421 @@
     {
       "id": "part-6",
       "title": {
-        "en-US": "Book VI: Various Letters"
+        "en-US": "Book VI: Various Letters",
+        "pt-BR": "Livro VI: Cartas diversas"
       },
       "children": [
         {
           "id": "chapter-100",
           "title": {
-            "en-US": "Letter I. To Madame de Chantal"
+            "en-US": "Letter I. To Madame de Chantal",
+            "pt-BR": "Carta I. À Senhora de Chantal"
           }
         },
         {
           "id": "chapter-101",
           "title": {
-            "en-US": "Letter II. To the Same"
+            "en-US": "Letter II. To the Same",
+            "pt-BR": "Carta II. À mesma"
           }
         },
         {
           "id": "chapter-102",
           "title": {
-            "en-US": "Letter III. To the Same. (Madame de Chantal.)"
+            "en-US": "Letter III. To the Same. (Madame de Chantal.)",
+            "pt-BR": "Carta III. À mesma. (Senhora de Chantal.)"
           }
         },
         {
           "id": "chapter-103",
           "title": {
-            "en-US": "Letter IV. To the Same"
+            "en-US": "Letter IV. To the Same",
+            "pt-BR": "Carta IV. À mesma"
           }
         },
         {
           "id": "chapter-104",
           "title": {
-            "en-US": "Letter V. To the Same"
+            "en-US": "Letter V. To the Same",
+            "pt-BR": "Carta V. À mesma"
           }
         },
         {
           "id": "chapter-105",
           "title": {
-            "en-US": "Letter VI. To the Same"
+            "en-US": "Letter VI. To the Same",
+            "pt-BR": "Carta VI. À mesma"
           }
         },
         {
           "id": "chapter-106",
           "title": {
-            "en-US": "Letter VII. To Madame de Chantal"
+            "en-US": "Letter VII. To Madame de Chantal",
+            "pt-BR": "Carta VII. À Senhora de Chantal"
           }
         },
         {
           "id": "chapter-107",
           "title": {
-            "en-US": "Letter VIII. To Madame de Chantal"
+            "en-US": "Letter VIII. To Madame de Chantal",
+            "pt-BR": "Carta VIII. À Senhora de Chantal"
           }
         },
         {
           "id": "chapter-108",
           "title": {
-            "en-US": "Letter IX. To a Young Lady"
+            "en-US": "Letter IX. To a Young Lady",
+            "pt-BR": "Carta IX. A uma senhorita"
           }
         },
         {
           "id": "chapter-109",
           "title": {
-            "en-US": "Letter X. To Madame de Chantal"
+            "en-US": "Letter X. To Madame de Chantal",
+            "pt-BR": "Carta X. À Senhora de Chantal"
           }
         },
         {
           "id": "chapter-110",
           "title": {
-            "en-US": "Letter XI. To Madame de Chantal"
+            "en-US": "Letter XI. To Madame de Chantal",
+            "pt-BR": "Carta XI. À Senhora de Chantal"
           }
         },
         {
           "id": "chapter-111",
           "title": {
-            "en-US": "Letter XII. To Madame de Chantal"
+            "en-US": "Letter XII. To Madame de Chantal",
+            "pt-BR": "Carta XII. À Senhora de Chantal"
           }
         },
         {
           "id": "chapter-112",
           "title": {
-            "en-US": "Letter XIII. To the Same"
+            "en-US": "Letter XIII. To the Same",
+            "pt-BR": "Carta XIII. À mesma"
           }
         },
         {
           "id": "chapter-113",
           "title": {
-            "en-US": "Letter XIV. To the Same"
+            "en-US": "Letter XIV. To the Same",
+            "pt-BR": "Carta XIV. À mesma"
           }
         },
         {
           "id": "chapter-114",
           "title": {
-            "en-US": "Letter XV. To a Lady"
+            "en-US": "Letter XV. To a Lady",
+            "pt-BR": "Carta XV. A uma senhora"
           }
         },
         {
           "id": "chapter-115",
           "title": {
-            "en-US": "Letter XVI. To a Lady"
+            "en-US": "Letter XVI. To a Lady",
+            "pt-BR": "Carta XVI. A uma senhora"
           }
         },
         {
           "id": "chapter-116",
           "title": {
-            "en-US": "Letter XVII. To a Lady"
+            "en-US": "Letter XVII. To a Lady",
+            "pt-BR": "Carta XVII. A uma senhora"
           }
         },
         {
           "id": "chapter-117",
           "title": {
-            "en-US": "Letter XVIII. To a Lady"
+            "en-US": "Letter XVIII. To a Lady",
+            "pt-BR": "Carta XVIII. A uma senhora"
           }
         },
         {
           "id": "chapter-118",
           "title": {
-            "en-US": "Letter XIX. To a Lady"
+            "en-US": "Letter XIX. To a Lady",
+            "pt-BR": "Carta XIX. A uma senhora"
           }
         },
         {
           "id": "chapter-119",
           "title": {
-            "en-US": "Letter XX. To one of his Relatives"
+            "en-US": "Letter XX. To one of his Relatives",
+            "pt-BR": "Carta XX. A uma de suas parentes"
           }
         },
         {
           "id": "chapter-120",
           "title": {
-            "en-US": "Letter XXI. To the Same"
+            "en-US": "Letter XXI. To the Same",
+            "pt-BR": "Carta XXI. À mesma"
           }
         },
         {
           "id": "chapter-121",
           "title": {
-            "en-US": "Letter XXII. To one of his Sisters"
+            "en-US": "Letter XXII. To one of his Sisters",
+            "pt-BR": "Carta XXII. A uma de suas irmãs"
           }
         },
         {
           "id": "chapter-122",
           "title": {
-            "en-US": "Letter XXIII. To Madame de Chantal"
+            "en-US": "Letter XXIII. To Madame de Chantal",
+            "pt-BR": "Carta XXIII. À Senhora de Chantal"
           }
         },
         {
           "id": "chapter-123",
           "title": {
-            "en-US": "Letter XXIV. To the Same"
+            "en-US": "Letter XXIV. To the Same",
+            "pt-BR": "Carta XXIV. À mesma"
           }
         },
         {
           "id": "chapter-124",
           "title": {
-            "en-US": "Letter XXV. To a Lady"
+            "en-US": "Letter XXV. To a Lady",
+            "pt-BR": "Carta XXV. A uma senhora"
           }
         },
         {
           "id": "chapter-125",
           "title": {
-            "en-US": "Letter XXVI. To Madame de Chantal"
+            "en-US": "Letter XXVI. To Madame de Chantal",
+            "pt-BR": "Carta XXVI. À Senhora de Chantal"
           }
         },
         {
           "id": "chapter-126",
           "title": {
-            "en-US": "Letter XXVII. To the Wife of President de Herce"
+            "en-US": "Letter XXVII. To the Wife of President de Herce",
+            "pt-BR": "Carta XXVII. À esposa do presidente de Herce"
           }
         },
         {
           "id": "chapter-127",
           "title": {
-            "en-US": "Letter XXVIII. To a Lady"
+            "en-US": "Letter XXVIII. To a Lady",
+            "pt-BR": "Carta XXVIII. A uma senhora"
           }
         },
         {
           "id": "chapter-128",
           "title": {
-            "en-US": "Letter XXIX. To one of his Sisters"
+            "en-US": "Letter XXIX. To one of his Sisters",
+            "pt-BR": "Carta XXIX. A uma de suas irmãs"
           }
         },
         {
           "id": "chapter-129",
           "title": {
-            "en-US": "Letter XXX. To a Lady"
+            "en-US": "Letter XXX. To a Lady",
+            "pt-BR": "Carta XXX. A uma senhora"
           }
         },
         {
           "id": "chapter-130",
           "title": {
-            "en-US": "Letter XXXI. To Madame de Chantal"
+            "en-US": "Letter XXXI. To Madame de Chantal",
+            "pt-BR": "Carta XXXI. À Senhora de Chantal"
           }
         },
         {
           "id": "chapter-131",
           "title": {
-            "en-US": "Letter XXXII. To a Religious"
+            "en-US": "Letter XXXII. To a Religious",
+            "pt-BR": "Carta XXXII. A uma religiosa"
           }
         },
         {
           "id": "chapter-132",
           "title": {
-            "en-US": "Letter XXXIII. To one of his Spiritual Daughters"
+            "en-US": "Letter XXXIII. To one of his Spiritual Daughters",
+            "pt-BR": "Carta XXXIII. A uma de suas filhas espirituais"
           }
         },
         {
           "id": "chapter-133",
           "title": {
-            "en-US": "Letter XXXIV. To a Superior of the Visitation, his Niece"
+            "en-US": "Letter XXXIV. To a Superior of the Visitation, his Niece",
+            "pt-BR": "Carta XXXIV. A uma superiora da Visitação, sua sobrinha"
           }
         },
         {
           "id": "chapter-134",
           "title": {
-            "en-US": "Letter XXXV. To a Lady"
+            "en-US": "Letter XXXV. To a Lady",
+            "pt-BR": "Carta XXXV. A uma senhora"
           }
         },
         {
           "id": "chapter-135",
           "title": {
-            "en-US": "Letter XXXVI. To a Lady"
+            "en-US": "Letter XXXVI. To a Lady",
+            "pt-BR": "Carta XXXVI. A uma senhora"
           }
         },
         {
           "id": "chapter-136",
           "title": {
-            "en-US": "Letter XXXVII. To a Lady"
+            "en-US": "Letter XXXVII. To a Lady",
+            "pt-BR": "Carta XXXVII. A uma senhora"
           }
         },
         {
           "id": "chapter-137",
           "title": {
-            "en-US": "Letter XXXVIII. To a Lady"
+            "en-US": "Letter XXXVIII. To a Lady",
+            "pt-BR": "Carta XXXVIII. A uma senhora"
           }
         },
         {
           "id": "chapter-138",
           "title": {
-            "en-US": "Letter XXXIX. To a Lady"
+            "en-US": "Letter XXXIX. To a Lady",
+            "pt-BR": "Carta XXXIX. A uma senhora"
           }
         },
         {
           "id": "chapter-139",
           "title": {
-            "en-US": "Letter XL. To Mademoiselle de Traves"
+            "en-US": "Letter XL. To Mademoiselle de Traves",
+            "pt-BR": "Carta XL. À Senhora de Traves"
           }
         },
         {
           "id": "chapter-140",
           "title": {
-            "en-US": "Letter XLI. To a Lady"
+            "en-US": "Letter XLI. To a Lady",
+            "pt-BR": "Carta XLI. A uma senhora"
           }
         },
         {
           "id": "chapter-141",
           "title": {
-            "en-US": "Letter XLII. To a Religious of the Visitation"
+            "en-US": "Letter XLII. To a Religious of the Visitation",
+            "pt-BR": "Carta XLII. A uma religiosa da Visitação"
           }
         },
         {
           "id": "chapter-142",
           "title": {
-            "en-US": "Letter XLIII. To a Lady"
+            "en-US": "Letter XLIII. To a Lady",
+            "pt-BR": "Carta XLIII. A uma senhora"
           }
         },
         {
           "id": "chapter-143",
           "title": {
-            "en-US": "Letter XLIV. To a Lady"
+            "en-US": "Letter XLIV. To a Lady",
+            "pt-BR": "Carta XLIV. A uma senhora"
           }
         },
         {
           "id": "chapter-144",
           "title": {
-            "en-US": "Letter XLV. To one of his Sisters"
+            "en-US": "Letter XLV. To one of his Sisters",
+            "pt-BR": "Carta XLV. A uma de suas irmãs"
           }
         },
         {
           "id": "chapter-145",
           "title": {
-            "en-US": "Letter XLVI. To the Same"
+            "en-US": "Letter XLVI. To the Same",
+            "pt-BR": "Carta XLVI. À mesma"
           }
         },
         {
           "id": "chapter-146",
           "title": {
-            "en-US": "Letter XLVII. To a Superior of the Visitation"
+            "en-US": "Letter XLVII. To a Superior of the Visitation",
+            "pt-BR": "Carta XLVII. A uma superiora da Visitação"
           }
         },
         {
           "id": "chapter-147",
           "title": {
-            "en-US": "Letter XLVIII. To a Lady"
+            "en-US": "Letter XLVIII. To a Lady",
+            "pt-BR": "Carta XLVIII. A uma senhora"
           }
         },
         {
           "id": "chapter-148",
           "title": {
-            "en-US": "Letter XLIX. To a Lady"
+            "en-US": "Letter XLIX. To a Lady",
+            "pt-BR": "Carta XLIX. A uma senhora"
           }
         },
         {
           "id": "chapter-149",
           "title": {
-            "en-US": "Letter L. To a Superior or the Visitation"
+            "en-US": "Letter L. To a Superior or the Visitation",
+            "pt-BR": "Carta L. A uma superiora da Visitação"
           }
         },
         {
           "id": "chapter-150",
           "title": {
-            "en-US": "Letter LI. To A Lady"
+            "en-US": "Letter LI. To A Lady",
+            "pt-BR": "Carta LI. A uma senhora"
           }
         },
         {
           "id": "chapter-151",
           "title": {
-            "en-US": "Letter LII. To a Lady"
+            "en-US": "Letter LII. To a Lady",
+            "pt-BR": "Carta LII. A uma senhora"
           }
         },
         {
           "id": "chapter-152",
           "title": {
-            "en-US": "Letter LIII. To a Lady"
+            "en-US": "Letter LIII. To a Lady",
+            "pt-BR": "Carta LIII. A uma senhora"
           }
         },
         {
           "id": "chapter-153",
           "title": {
-            "en-US": "Letter LIV. To a Lady"
+            "en-US": "Letter LIV. To a Lady",
+            "pt-BR": "Carta LIV. A uma senhora"
           }
         },
         {
           "id": "chapter-154",
           "title": {
-            "en-US": "Letter LV. To an Ecclesiastic"
+            "en-US": "Letter LV. To an Ecclesiastic",
+            "pt-BR": "Carta LV. A um eclesiástico"
           }
         },
         {
           "id": "chapter-155",
           "title": {
-            "en-US": "Letter Lvi"
+            "en-US": "Letter Lvi",
+            "pt-BR": "Carta LVI"
           }
         },
         {
           "id": "chapter-156",
           "title": {
-            "en-US": "Letter LVII. To a Protestant who had asked to have a Conference with Him"
+            "en-US": "Letter LVII. To a Protestant who had asked to have a Conference with Him",
+            "pt-BR": "Carta LVII. A um protestante que havia pedido uma conferência com ele"
           }
         },
         {
           "id": "chapter-157",
           "title": {
-            "en-US": "Letter LVIII. To Madame de Chantal"
+            "en-US": "Letter LVIII. To Madame de Chantal",
+            "pt-BR": "Carta LVIII. À Senhora de Chantal"
           }
         },
         {
           "id": "chapter-158",
           "title": {
-            "en-US": "Letter LIX. To his Brother, Coadjutor of Geneva"
+            "en-US": "Letter LIX. To his Brother, Coadjutor of Geneva",
+            "pt-BR": "Carta LIX. A seu irmão, coadjutor de Genebra"
           }
         }
       ]
@@ -1046,157 +1218,183 @@
     {
       "id": "part-7",
       "title": {
-        "en-US": "Book Vii: Letters of the Saint About Himself"
+        "en-US": "Book Vii: Letters of the Saint About Himself",
+        "pt-BR": "Livro VII: Cartas do Santo sobre si mesmo"
       },
       "children": [
         {
           "id": "chapter-159",
           "title": {
-            "en-US": "Letter I"
+            "en-US": "Letter I",
+            "pt-BR": "Carta I"
           }
         },
         {
           "id": "chapter-160",
           "title": {
-            "en-US": "Letter II"
+            "en-US": "Letter II",
+            "pt-BR": "Carta II"
           }
         },
         {
           "id": "chapter-161",
           "title": {
-            "en-US": "Letter III. To Madame the Countess of Sales, his Mother"
+            "en-US": "Letter III. To Madame the Countess of Sales, his Mother",
+            "pt-BR": "Carta III. À Senhora condessa de Sales, sua mãe"
           }
         },
         {
           "id": "chapter-162",
           "title": {
-            "en-US": "Letter IV. To Madame de Chantal"
+            "en-US": "Letter IV. To Madame de Chantal",
+            "pt-BR": "Carta IV. À Senhora de Chantal"
           }
         },
         {
           "id": "chapter-163",
           "title": {
-            "en-US": "Letter V. To the Same"
+            "en-US": "Letter V. To the Same",
+            "pt-BR": "Carta V. À mesma"
           }
         },
         {
           "id": "chapter-164",
           "title": {
-            "en-US": "Letter VI. To the Same"
+            "en-US": "Letter VI. To the Same",
+            "pt-BR": "Carta VI. À mesma"
           }
         },
         {
           "id": "chapter-165",
           "title": {
-            "en-US": "Letter VII. To the Same"
+            "en-US": "Letter VII. To the Same",
+            "pt-BR": "Carta VII. À mesma"
           }
         },
         {
           "id": "chapter-166",
           "title": {
-            "en-US": "Letter VIII. To the Same. (Madame de Chantal.)"
+            "en-US": "Letter VIII. To the Same. (Madame de Chantal.)",
+            "pt-BR": "Carta VIII. À mesma. (Senhora de Chantal.)"
           }
         },
         {
           "id": "chapter-167",
           "title": {
-            "en-US": "Letter IX. To the Same"
+            "en-US": "Letter IX. To the Same",
+            "pt-BR": "Carta IX. À mesma"
           }
         },
         {
           "id": "chapter-168",
           "title": {
-            "en-US": "Letter X. To the Same"
+            "en-US": "Letter X. To the Same",
+            "pt-BR": "Carta X. À mesma"
           }
         },
         {
           "id": "chapter-169",
           "title": {
-            "en-US": "Letter XI. To Madame de Cornillon, his Sister"
+            "en-US": "Letter XI. To Madame de Cornillon, his Sister",
+            "pt-BR": "Carta XI. À Senhora de Cornillon, sua irmã"
           }
         },
         {
           "id": "chapter-170",
           "title": {
-            "en-US": "Letter XII. To Madame de Chantal"
+            "en-US": "Letter XII. To Madame de Chantal",
+            "pt-BR": "Carta XII. À Senhora de Chantal"
           }
         },
         {
           "id": "chapter-171",
           "title": {
-            "en-US": "Letter XIII. To Madame de Cornillon, his Sister"
+            "en-US": "Letter XIII. To Madame de Cornillon, his Sister",
+            "pt-BR": "Carta XIII. À Senhora de Cornillon, sua irmã"
           }
         },
         {
           "id": "chapter-172",
           "title": {
-            "en-US": "Letter XIV. To Madame de Chantal"
+            "en-US": "Letter XIV. To Madame de Chantal",
+            "pt-BR": "Carta XIV. À Senhora de Chantal"
           }
         },
         {
           "id": "chapter-173",
           "title": {
-            "en-US": "Letter XV. To the Same"
+            "en-US": "Letter XV. To the Same",
+            "pt-BR": "Carta XV. À mesma"
           }
         },
         {
           "id": "chapter-174",
           "title": {
-            "en-US": "Letter XVI. To the Same"
+            "en-US": "Letter XVI. To the Same",
+            "pt-BR": "Carta XVI. À mesma"
           }
         },
         {
           "id": "chapter-175",
           "title": {
-            "en-US": "Letter XVII. To a Lady"
+            "en-US": "Letter XVII. To a Lady",
+            "pt-BR": "Carta XVII. A uma senhora"
           }
         },
         {
           "id": "chapter-176",
           "title": {
-            "en-US": "Letter XVIII. To a Cure of the Diocese op Geneva"
+            "en-US": "Letter XVIII. To a Cure of the Diocese op Geneva",
+            "pt-BR": "Carta XVIII. A um pároco da diocese de Genebra"
           }
         },
         {
           "id": "chapter-177",
           "title": {
-            "en-US": "Letter XIX. To a Friend"
+            "en-US": "Letter XIX. To a Friend",
+            "pt-BR": "Carta XIX. A um amigo"
           }
         },
         {
           "id": "chapter-178",
           "title": {
-            "en-US": "Letter XX. To an Ecclesiastic. On friendship"
+            "en-US": "Letter XX. To an Ecclesiastic. On friendship",
+            "pt-BR": "Carta XX. A um eclesiástico. Sobre a amizade"
           }
         },
         {
           "id": "chapter-179",
           "title": {
-            "en-US": "Letter XXI. To Madame de Chantal, at Paris"
+            "en-US": "Letter XXI. To Madame de Chantal, at Paris",
+            "pt-BR": "Carta XXI. À Senhora de Chantal, em Paris"
           }
         },
         {
           "id": "chapter-180",
           "title": {
-            "en-US": "Letter XXII. To the Same"
+            "en-US": "Letter XXII. To the Same",
+            "pt-BR": "Carta XXII. À mesma"
           }
         },
         {
           "id": "chapter-181",
           "title": {
-            "en-US": "Letter XXIII. To the Same"
+            "en-US": "Letter XXIII. To the Same",
+            "pt-BR": "Carta XXIII. À mesma"
           }
         },
         {
           "id": "chapter-182",
           "title": {
-            "en-US": "Letter XXIV. To M. Favre"
+            "en-US": "Letter XXIV. To M. Favre",
+            "pt-BR": "Carta XXIV. Ao Senhor Favre"
           }
         },
         {
           "id": "chapter-183",
           "title": {
-            "en-US": "Letter XXV. To a Lady"
+            "en-US": "Letter XXV. To a Lady",
+            "pt-BR": "Carta XXV. A uma senhora"
           }
         }
       ]

@@ -1,0 +1,13 @@
+# Carta IX. Ao Senhor de Rochefort
+
+Consolações pela morte de seu filho.
+
+20 de janeiro de 1614.
+
+Senhor, — Conhecendo o que sentiste por teu filho pelo que eu mesmo senti, compreendo que tua dor foi extrema; pois, na verdade, lembrando-me da satisfação com que me falavas outro dia dessa criança, senti grande compaixão ao refletir sobre quão dolorosa seria tua tristeza à notícia de seu falecimento; contudo, não ousei expressar-te minha solidariedade, sem saber se a perda era certa nem se já te fora anunciada. E agora, senhor, chego tarde demais para contribuir para a consolação de teu coração, que certamente já terá recebido muito alívio, de modo a não permanecer na tristeza que tão sensível aflição lhe causara.
+
+Pois bem terás sabido considerar que esse querido filho era mais de Deus do que teu, pois só o tinhas por empréstimo daquela soberana liberalidade. E, se sua Providência julgou que era tempo de recolhê-lo a si, devemos crer que isso foi para o bem da criança, ao qual um pai amoroso como tu deve aquiescer serenamente. Nosso tempo não é tão deleitoso que se deva lamentar muito aqueles que o deixam. Esse filho, penso eu, ganhou muito deixando-o quase antes de nele entrar propriamente.
+
+A palavra “morto” é aterradora, tal como nos é dita; pois alguém vem a ti e diz: teu querido pai morreu, e teu filho morreu. Mas essa não é uma maneira adequada de falar entre nós, cristãos, pois deveríamos dizer: teu filho ou teu pai foi para a pátria dele e tua; e, porque era necessário, atravessou a morte, sem nela se deter. Na verdade, não sei como podemos, com reto juízo, considerar nossa pátria este mundo, no qual permanecemos por tão pouco tempo, em comparação com o céu, no qual devemos estar eternamente. Estamos a caminho e temos mais certeza da presença de nossos queridos amigos lá no alto do que da destes aqui embaixo; pois aqueles nos esperam e vamos ao encontro deles; estes nos deixam partir e demorarão depois de nós tanto quanto puderem; e, se partirem conosco, será contra a vontade.
+
+Mas, se alguns restos de tristeza ainda oprimem teu espírito pela partida dessa doce alma, lança teu coração diante de Nosso Senhor crucificado e pede-lhe auxílio; ele o dará e te inspirará o pensamento e a firme resolução de te preparares bem para fazer, por tua vez, na hora por ele fixada, essa aterradora passagem, de modo que possas chegar felizmente ao lugar em que esperamos já esteja alojado nosso pobre — ou, antes, nosso feliz falecido. Senhor, se meu contínuo desejo for atendido, serás cumulado de toda santa prosperidade; pois é de todo o coração que estimo e honro o teu, e nesta ocasião, como em todas as outras, declaro-me e faço-me, senhor, teu, etc.

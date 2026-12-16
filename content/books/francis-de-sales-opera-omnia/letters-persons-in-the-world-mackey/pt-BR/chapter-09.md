@@ -1,0 +1,7 @@
+# Carta IX. À Senhora de Traves
+
+O Santo a exorta a não se casar e a suportar corajosamente as dificuldades familiares.
+
+8 de abril de 1609. Senhora, — Desejando honrar-te, estimar-te e servir-te por toda a minha vida, perguntei à Senhora tua querida prima, minha irmã, pelo estado de teu coração, e ela me disse coisas que me consolam. Como serás feliz, minha querida filha, se perseverares em desprezar as promessas que o mundo quiser te fazer, pois, na pura verdade, ele é um verdadeiro enganador. Nunca olhemos para o que ele oferece sem considerar o que esconde. É verdade, sem dúvida, que um bom marido é uma grande ajuda, mas há muito poucos, e, por melhor que seja, torna-se mais um vínculo do que uma ajuda. Tens grande preocupação com a família que está a teu cargo, mas ela não diminuiria se assumisses o encargo de outra, talvez igualmente numerosa. Permanece como estás e, acredita em mim, toma nesse sentido uma resolução tão firme e tão manifesta que ninguém possa duvidar dela. As circunstâncias em que agora te encontras te servirão de pequeno martírio, se continuares a unir teus trabalhos nelas aos de nosso Salvador, de Nossa Senhora e dos Santos; que, em meio à variedade e à multiplicidade dos incômodos que seus encargos lhes traziam, conservaram inviolavelmente o amor e a devoção à santa unidade de Deus, em quem, por quem e para quem conduziram suas vidas a um fim muito feliz.
+
+Oh! Que possas, como eles, guardar e consagrar a Deus teu coração, teu corpo, teu amor e toda a tua vida! Sou, com toda a sinceridade, teu, etc.

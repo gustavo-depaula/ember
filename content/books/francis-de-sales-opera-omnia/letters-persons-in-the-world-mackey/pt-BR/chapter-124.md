@@ -1,0 +1,15 @@
+# Carta XXV. A uma senhora
+
+Devemos odiar nossas faltas com tranquilidade e não desejar inutilmente o que não podemos ter.
+
+20 de janeiro de 1609. Senhora, — Sem dúvida te explicarias muito melhor e mais livremente de viva voz do que por
+
+330 São Francisco de Sales.
+
+escrito; mas, enquanto esperamos que Deus o queira, devemos usar os meios que se oferecem. Vês, as letargias, os langores e o entorpecimento dos sentidos não podem existir sem alguma espécie de tristeza sensível; mas, enquanto tua vontade e o fundo de teu espírito estiverem firmemente resolvidos a ser inteiramente de Deus, nada há que temer: pois são imperfeições naturais, e antes doenças do que pecados ou faltas espirituais. Ainda assim, deves despertar-te e estimular-te à coragem e à atividade espiritual tanto quanto possível.
+
+Oh! Essa morte é terrível, minha querida filha, é bem verdade, mas a vida que está além, e que a misericórdia de Deus nos dará, também é muito desejável; por isso, de modo algum devemos cair na desconfiança. Embora sejamos miseráveis, estamos longe de sê-lo tanto quanto Deus é misericordioso para com aqueles que querem amá-lo e nele puseram suas esperanças. Quando o bem-aventurado cardeal Borromeu estava à beira da morte, mandou trazer a imagem de nosso Salvador morto, para suavizar sua morte pela de seu Salvador. É o melhor de todos os remédios contra o medo de nossa morte: esse pensamento naquele que é nossa vida, e nunca pensar numa sem acrescentar o pensamento da outra.
+
+Meu Deus! Querida filha, não examines se o que fazes é pouco ou muito, bom ou ruim, contanto que não seja pecado e que de boa-fé queiras fazê-lo por Deus. Tanto quanto puderes, faze perfeitamente o que fazes; mas, depois de feito, não penses mais nisso; pensa antes no que deve ser feito, com toda a simplicidade, no caminho de Deus, e não atormentes teu espírito. Devemos odiar nossas faltas, mas com um ódio tranquilo e sereno, não com um ódio irado e inquieto; por isso, devemos ter paciência ao vê-las e tirar delas o proveito de um santo rebaixamento de nós mesmos. Sem isso, minha filha, tuas imperfeições, que percebes com sutileza, perturbam-te tornando-se ainda mais sutis e, por esse meio, mantêm-se, pois nada conserva mais nossas ervas daninhas do que a inquietação e a afobação em arrancá-las.
+
+Descontentar-nos e afligir-nos com o mundo, quando necessariamente temos de estar nele, é uma grande tentação. A Providência de Deus é mais sábia do que nós. Imaginamos que, mudando de navio, nos sairemos melhor; sim, se mudarmos a nós mesmos. Meu Deus, sou inimigo declarado desses desejos inúteis, perigosos e maus; pois, embora o que desejamos seja bom, o desejo é mau, porque Deus não quer para nós essa espécie de bem, mas outra, na qual quer que nos exercitemos. Deus quer falar-nos nos espinhos e na sarça, como falou a Moisés; e nós queremos que nos fale na brisa leve, suave e fresca, como falou a Elias. Que sua bondade te conserve, minha filha; mas sê constante e corajosa, e alegra-te porque ele te dá a vontade de seres toda dele. Sou, nessa bondade, inteiramente teu, etc.

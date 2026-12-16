@@ -1,0 +1,11 @@
+# Carta XXIV. Ao Senhor Favre
+
+O pensamento da eternidade.
+
+Meu irmão, — Termino este ano com a satisfação de poder te apresentar os votos que faço por ti para o seguinte.
+
+Passam, pois, estes anos temporais, meu irmão; seus meses se desfazem em semanas, as semanas em dias, os dias em horas e as horas em momentos, e estes últimos são tudo o que possuímos: e só os possuímos enquanto perecem e compõem nossa vida perecível. Esta vida, porém, deve por isso mesmo nos ser mais querida, pois, sendo cheia de miséria, não podemos ter nela consolação mais sólida do que a certeza de que desaparece pouco a pouco para dar lugar àquela santa eternidade que nos está preparada na abundância da misericórdia de Deus. A essa eternidade nossa alma aspira sem cessar pelos contínuos pensamentos que sua própria natureza lhe sugere, embora não possa ter esperança na eternidade senão por outros pensamentos mais elevados que o autor da natureza lhe concede.
+
+Na verdade, meu irmão, nunca penso na eternidade sem muita doçura; pois, digo eu, como poderia minha alma estender seu pensamento a essa infinidade se não tivesse alguma espécie de proporção com ela? Certamente, uma faculdade que alcança um objeto deve ter com ele alguma espécie de correspondência. Mas, quando vejo que meu desejo segue meu pensamento nessa mesma eternidade, minha alegria aumenta de maneira incomparável, pois sei que nunca desejamos, com verdadeiro desejo, coisa alguma que não seja possível. Meu desejo, pois, me assegura que posso ter a eternidade: que me resta senão esperar que a terei? E essa esperança me é dada pelo conhecimento da infinita bondade daquele que não teria criado uma alma capaz de pensar na eternidade e de tender para ela, se não tivesse pretendido dar-lhe os meios de alcançá-la. Assim, meu irmão, nós nos encontraremos ao pé do crucifixo, que é a escada pela qual passamos destes anos temporais aos anos eternos.
+
+Desejo, pois, para tua querida alma, que este próximo ano seja seguido de muitos outros, e que todos sejam utilmente empregados na conquista da eternidade. Vive por muito tempo, santa e felizmente, entre os teus aqui embaixo, durante estes momentos perecíveis, para tornares a viver eternamente naquela felicidade imutável pela qual suspiramos. Vê como meu coração se derrama diante do teu e se exprime segundo a confiança que lhe dá o afeto que me faz teu, etc.

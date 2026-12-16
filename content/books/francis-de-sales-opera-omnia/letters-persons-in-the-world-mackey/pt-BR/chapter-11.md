@@ -1,0 +1,13 @@
+# Carta XI. A uma senhorita
+
+O Santo procura dissuadi-la de mover um processo contra alguém que lhe prometera casamento e faltara à palavra.
+
+Quanto à primeira parte da carta que escreveste à Senhora N. e que desejavas que me fosse comunicada, minha caríssima filha, direi que, se o Senhor N. não te fez outras declarações além das que relatas, e se a questão estivesse diante de nós, nós o condenaríamos a casar-se contigo, sob penas severas; pois não tem o direito de faltar à palavra por considerações que podia e devia ter feito antes da promessa. Mas não sei como vão as coisas aí, onde muitas vezes não se conhecem as regras que temos em nossos assuntos eclesiásticos.
+
+Entretanto, minha caríssima filha, meu desejo de dissuadir-te de levar adiante esse triste processo não nasceu de desconfiança de teu justo direito, mas da aversão e da má opinião que tenho de todos os processos e contendas. Na verdade, o resultado de um processo precisa ser extraordinariamente feliz para compensar as despesas, a amargura, as agitações febris, a dissipação do coração, o ambiente de recriminações e a multidão de inconvenientes que as demandas costumam trazer. Sobretudo, considero aflitivos e inúteis, e mesmo prejudiciais, os processos que nascem de palavras injuriosas e de promessas quebradas quando nenhum interesse real está em jogo; porque os processos, em vez de acabar com as afrontas, as divulgam, aumentam e prolongam; e, em vez de levar ao cumprimento das promessas, conduzem ao extremo oposto.
+
+Olha, minha querida filha, considero que, na verdade, o desprezo do desprezo é o testemunho de generosidade que damos ao desdenhar a fraqueza e a inconstância daqueles que faltam à palavra empenhada conosco: é o melhor de todos os remédios. A maioria das injúrias se enfrenta com mais êxito pelo desprezo que se demonstra por elas do que por qualquer outro meio; a culpa recai antes sobre quem ofende do que sobre quem é ofendido. Contudo, esses são meus sentimentos gerais, que talvez não sejam adequados ao estado particular de teus assuntos; e, seguindo bons conselhos, tomados à vista das circunstâncias particulares que se apresentam, não poderás errar.
+
+Rogarei, pois, a Nosso Senhor que dê a esse assunto um desfecho bom e santo para ti, a fim de que chegues ao porto de uma sólida e constante tranquilidade de coração, que só se pode obter em Deus, em cujo santo amor desejo que progridas cada vez mais. Deus te abençoe com suas grandes bênçãos, isto é, minha querida filha, Deus te faça perfeitamente sua. Sou nele teu muito afetuoso, etc.
+
+Saúdo de todo o coração teu pai, a quem estimo com amor e honra muito especiais, e a senhora tua querida irmã.

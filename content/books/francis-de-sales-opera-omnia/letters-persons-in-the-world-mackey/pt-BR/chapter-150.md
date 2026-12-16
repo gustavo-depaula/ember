@@ -1,0 +1,25 @@
+# Carta LI. A uma senhora
+
+Devemos suportar com paciência nossas próprias imperfeições. — Conselhos sobre a meditação. — Os juízos do mundo.
+
+Senhora, minha caríssima irmã, — Vejo-te sempre a suspirar pelo desejo de uma perfeição maior. Louvo esse anseio, pois bem sei que ele não te detém; ao contrário, estimula-te e impele-te a adquirir o que te falta.
+
+Vives, dizes-me, com mil imperfeições. É verdade, minha boa irmã, mas não procuras, de hora em hora, fazê-las morrer em ti? É uma verdade certa que, enquanto estivermos aqui revestidos deste corpo pesado e corruptível, haverá sempre em nós não sei o quê que nos falta.
+
+Não sei se te disse que é necessário ter paciência com todo o mundo e, em primeiro lugar, conosco mesmos. Somos mais incômodos para nós mesmos do que qualquer outra pessoa o é para nós, assim que conseguimos distinguir entre o velho e o novo Adão, o homem interior e o exterior.
+
+Pois bem, dizes que, para meditar, estás sempre com o livro na mão; de outro modo, nada fazes. Que importa isso? Com o livro na mão, lendo um pouco de cada vez, ou sem livro, que diferença faz? Quando disse que devias tomar apenas meia hora, foi no começo, quando receava prejudicar tua imaginação; mas agora não há perigo em empregar uma hora.
+
+No dia da comunhão, não há perigo em fazer toda espécie de coisas boas ou em trabalhar; haveria mais em nada fazer. Na Igreja primitiva, em que todos comungavam diariamente, pensas que por isso ficavam de braços cruzados? E São Paulo, que celebrava habitualmente a santa Missa, nem por isso deixava de ganhar seu sustento com o trabalho de suas mãos.
+
+De duas coisas somente devemos nos guardar no dia da comunhão: do pecado e das delícias e prazeres avidamente procurados (*recherchés*). Quanto àqueles que são de obrigação, exigidos, necessários ou tomados num honesto espírito de condescendência para com os outros, esses de modo algum são proibidos nesse dia; ao contrário, são aconselhados, sob a condição de observar uma doce e santa modéstia. Não, eu não deixaria de ir a uma festa ou reunião inocente (*assemblée*) nesse dia, se fosse convidado, embora não a procurasse.
+
+Perguntas-me se aqueles que desejam viver com alguma perfeição podem conviver tanto com o mundo. A perfeição, minha querida senhora, não está em não ver o mundo, mas em não o saborear nem tomar gosto por ele. Tudo o que sua vista nos traz é perigo, pois quem o vê corre algum risco de amá-lo; mas quem está plenamente resolvido e determinado não é prejudicado por vê-lo. Numa palavra, minha irmã, a perfeição da caridade é a perfeição da vida, pois a vida de nossa alma é a caridade. Nossos primeiros cristãos pertenciam ao mundo pelo corpo, e não pelo coração, e nem por isso deixavam de ser muito perfeitos. Minha querida irmã, eu desejaria que não houvesse fingimento em nós, nenhum fingimento no sentido próprio da palavra. A sinceridade (*rondeur*) e a simplicidade são nossas grandes virtudes.
+
+Mas fico aborrecida, dizes, com os juízos incorretos que fazem de mim; não faço bem algum, e pensam que faço algum; e me pedes um remédio. É este, minha querida filha, como os santos me ensinaram: se o mundo nos despreza, alegremo-nos, pois tem razão — sabemos que merecemos ser desprezados; se nos estima, desprezemos sua estima e seu juízo, pois ele é cego. Preocupa-te pouco com o que o mundo pensa, não te inquietes com isso, despreza sua estima e seu desprezo (*son prix et son mépris*) e deixa-o dizer o que quiser, bem ou mal.
+
+Assim, não aprovo que cometamos uma falta para dar uma má opinião de nós mesmos; isso seria errar e fazer nosso próximo errar. Ao contrário, quero que, mantendo os olhos em Nosso Senhor, façamos nossas obras sem considerar o que o mundo pensa delas nem como as vê. Podemos evitar dar uma boa opinião de nós mesmos, mas não procurar dar uma má, sobretudo por faltas cometidas de propósito. Numa palavra, despreza quase igualmente qualquer opinião que o mundo tenha de ti e não te perturbes com isso. Dizer que não somos o que o mundo pensa, quando pensa bem de ti, é bom; pois o mundo é um impostor, sempre diz demais, quer no bem, quer no mal.
+
+Mas que dizes ainda? Que tens inveja de outras que prefiro a ti? E o pior é que dizes saber bem que as prefiro. Como o sabes bem, minha querida irmã? Em que prefiro outras? Não, crê em mim, és querida e muito querida para mim; e bem sei que não preferes outros a mim, embora devesses fazê-lo; mas falo contigo em confiança.
+
+Nossas duas irmãs, que estão no campo, têm mais necessidade de assistência do que tu, que estás na cidade, onde abundas em exercícios, em conselhos e em tudo o que é necessário, enquanto elas não têm ninguém que as ajude. E, quanto à nossa irmã Du N., não vês que está sozinha, sem inclinação para aceitar aqueles que nosso pai lhe propõe? E nosso pai não gosta daqueles que nós propomos; pois, segundo o que ela me escreve, nosso pai não pode aprovar a escolha do Senhor Vardot. Não devo mais compaixão a essa pobre crucificada do que a ti, que, graças a Deus, tens tantas vantagens?

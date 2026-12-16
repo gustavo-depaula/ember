@@ -4,8 +4,6 @@ On the cooliny of piety. {Danger of lawsuits.)
 
 13th June, 1620. Will that amiable spirit which I saw in you during some months, while you were in this town, my dearest
 
-* Matt, v.3,6.
-
 14 S*/. Francis de Sales.
 
 daughter, never come back into your heart? Truly, when I see how it has gone out, I am in great perplexity, not about your salvation, for I hope that you will still effect that; but about your perfection, to which God calls you, and has never ceased to call you since your youth.
@@ -27,3 +25,5 @@ My child, those who live on the sea die on the sea; I have scarcely ever seen pe
 Do not wish to be rich, my dearest daughter; or at least if you can only be so by these miserable ways of lawsuits, be rather poor, my dearest child, than rich at the cost of your peace.
 
 You should make a general confession since you cannot otherwise soothe your conscience, and since a learned and virtuous ecclesiastic advised it. But I have no time to write more to you, carried off by businesses, and hurried by the departure of this bearer. God be in the midst of your heart. Amen.
+
+* S. Vincent de Paul.

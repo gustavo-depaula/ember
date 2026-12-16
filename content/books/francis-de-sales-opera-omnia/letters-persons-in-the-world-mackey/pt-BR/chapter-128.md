@@ -1,0 +1,7 @@
+# Carta XXIX. A uma de suas irmãs
+
+O Santo lhe recomenda a doçura e a paz nas tribulações desta vida.
+
+20 de junho de 1612. Minha caríssima irmã, — Minha filha, entristeço-me por não ter recebido mais cedo a saudação que mestre Constantine me trouxera de tua parte, pois teria tido mais tempo para escrever-te segundo meu coração, que está cheio de afeto por ti e te estima tão calorosamente que não se contenta em conversar contigo por pouco tempo. É uma das satisfações de minha vida saber que tua alma está inteiramente dedicada ao amor de Deus, ao qual tendes, avançando pouco a pouco em toda espécie de exercícios piedosos. Mas sempre te recomendo, acima de todos, o exercício da santa doçura e suavidade nas tribulações que esta vida sem dúvida muitas vezes te causa. Permanece tranquila e toda amorosa, com Jesus Cristo sobre teu coração. Como serás feliz, querida irmã, minha filha, se continuares a segurar a mão de sua divina Majestade, em meio ao cuidado e ao andamento de teus assuntos, que terão muito mais êxito segundo teu desejo se Deus te ajudar neles! E a menor consolação que receberes dele será melhor do que a maior que possas receber da terra.
+
+Sim, minha querida filha, minha irmã, eu te amo, e mais do que poderias crer; mas principalmente desde que vi em tua alma o excelente e honroso desejo de querer amar Nosso Senhor com toda a fidelidade e sinceridade. Peço-te que perseveres nisso constantemente, e também em amar-me muito inteiramente, já que tenho um coração que é completa e fielmente, minha caríssima filha, teu, etc.

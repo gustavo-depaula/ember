@@ -1,0 +1,19 @@
+# Carta XXXII. A uma religiosa
+
+Diferentes efeitos e sinais do amor-próprio e da verdadeira caridade.
+
+1615. Oh! Quisera Deus, minha caríssima filha, que fosse o tratado do amor celeste o que me ocupasse a manhã inteira! Logo estaria terminado, e eu ficaria muito feliz em aplicar minha alma a tão doce consideração; mas é a infinidade de pequenas tolices que o mundo me traz à força todos os dias que me causa trabalho e aborrecimento e torna inúteis minhas horas; ainda assim, tanto quanto posso fugir delas, vou sempre escrevendo algumas linhas em favor desse santo amor, que é o vínculo de nosso amor mútuo.
+
+Pois bem, vamos à nossa carta. O amor-próprio pode ser mortificado em nós, mas nunca morre; com efeito, de tempos em tempos e em diferentes ocasiões, produz brotos em nós, que mostram que, embora cortado, não foi arrancado pela raiz. Por isso não temos a consolação que deveríamos ter quando vemos os outros fazerem o bem; pois aquilo que não vemos em nós mesmos não nos é tão agradável; e aquilo que vemos em nós nos é muito doce, porque nos amamos terna e amorosamente. Mas, se tivéssemos a verdadeira caridade, que nos faz ter um só coração e uma só alma com o próximo, ficaríamos inteiramente cheios de consolação quando ele fizesse o bem.
+
+Esse mesmo amor-próprio nos faz ter bastante disposição para fazer as coisas de nossa própria escolha, mas não por escolha de outro ou por obediência; gostaríamos de fazê-las como algo que vem de nós, mas não como algo que vem de outro. Somos sempre nós mesmos que procuramos nossa própria vontade e nosso próprio amor-próprio; ao contrário, se tivéssemos a perfeição do amor de Deus, preferiríamos fazer o que nos é mandado, porque vem mais de Deus e menos de nós.
+
+Quanto a sentir mais prazer em fazer nós mesmos coisas difíceis do que em vê-las feitas por outros, isso pode vir da caridade, ou de que, secretamente, o amor-próprio teme que os outros nos igualem ou superem. Às vezes nos afligimos mais ao ver os outros maltratados do que nós mesmos, por bondade de índole; às vezes, porque nos julgamos mais corajosos do que eles e pensamos que suportaríamos melhor a provação, segundo a boa opinião que temos de nós mesmos.
+
+A prova disso é que, ordinariamente, preferimos sofrer pequenas provações a deixar que outro as sofra; mas as grandes, desejamo-las mais para os outros do que para nós. Sem dúvida, minha querida filha, a repugnância que temos à suposta elevação dos outros vem de termos um amor-próprio que nos diz que faríamos ainda melhor do que eles, e de que a ideia de nossos bons propósitos nos promete maravilhas de nós mesmos, e não tanto dos outros.
+
+Além de tudo isso, fica sabendo, minha querida filha, que aquilo que sentes são apenas as disposições da parte inferior de tua alma; pois estou certo de que a parte superior desaprova tudo isso. O único remédio que temos é desaprovar essas disposições, invocando a obediência e declarando que, apesar de toda repugnância, a amamos mais do que nossa própria escolha; louvando a Deus pelo bem que vemos nos outros e suplicando-lhe que o faça continuar, e assim por diante com os demais sentimentos maus.
+
+Não devemos de modo algum admirar-nos de encontrar o amor-próprio em nós, pois ele nunca nos deixa. Às vezes dorme, como uma raposa; depois, de repente, salta sobre as galinhas; por isso devemos vigiá-lo constantemente e defender-nos dele com paciência e muita tranquilidade. Mas, se às vezes ele nos fere, somos curados ao desdizer o que nos fez dizer e desaprovar o que nos fez fazer.
+
+Pois bem, só vejo ocasionalmente a senhora que devia vir fazer sua confissão geral, e seus olhos estão todos úmidos depois de deixar a filha; pois os grandes do mundo deixam uns aos outros quando se separam. Os de Deus, não; estão sempre unidos entre si com seu Salvador. Deus te abençoe, minha querida filha.

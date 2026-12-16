@@ -1,0 +1,27 @@
+# Carta XXVII. À esposa do presidente de Herce
+
+Consola-a diante dos movimentos das paixões que sentia e que a alarmavam. — A natureza não é indiferente aos sofrimentos desta vida: Nosso Senhor em sua Paixão é exemplo disso. — Remédio para as explosões do amor-próprio.
+
+Annecy, 7 de julho de 1610. Senhora, — Deus, nosso Salvador, sabe bem que, entre os afetos que colocou em minha alma, o de te estimar profundamente e te honrar com toda a perfeição é um dos mais fortes e inteiramente invariável, isento de mudança e de esquecimento. Pois bem, feita essa declaração com todo o espírito de religião, direi esta pequena palavra de liberdade e franqueza e voltarei a chamar-te pelo cordial nome de minha caríssima filha, já que, na verdade, sinto que sou cordialmente teu pai pelo afeto.
+
+Minha caríssima filha, pois, não te escrevi; mas dize-me, peço-te: escreveste-me desde meu regresso a esta terra? Apesar disso, não te esqueceste de mim; oh! Certamente, tampouco eu me esqueci de ti; pois te digo, com toda a fidelidade e certeza, que sou para ti aquilo que Deus quer que eu seja, e sinto bem que assim serei para sempre, com toda a constância e plenitude, e nisso tenho uma satisfação muito especial, acompanhada de muita consolação e proveito para minha alma.
+
+Esperava que escrevesses, não por pensar que devias fazê-lo, mas por não duvidar de que o farias; e então eu poderia escrever mais demoradamente. Mas, se tivesses esperado mais, acredita-me, minha muito querida filha, eu já não poderia esperar; assim como nunca posso deixar de incluir tua querida pessoa e toda a tua querida família na oferta que faço diariamente a Deus Pai sobre o altar, onde ocupais um lugar muito especial na comemoração que faço dos vivos; e, de fato, sois-me especialmente queridos.
+
+Oh! Vejo, minha caríssima filha, em tua carta, um grande motivo para bendizer a Deus por uma alma que conserva a santa indiferença de fato, embora não nos sentimentos. Minha caríssima filha, tudo o que me contas de tuas pequenas faltas não é nada. Essas pequenas surpresas das paixões são inevitáveis nesta vida mortal. Por isso o santo apóstolo clama ao céu: Ai de mim, homem miserável que sou! Percebo em mim dois homens, o velho e o novo; duas leis, a lei da carne e a lei do espírito; duas operações, a natureza e a graça. Ah! Quem me livrará do corpo desta morte?[^47]
+
+Minha filha, o amor-próprio só morre com nosso corpo; devemos sempre sentir seus ataques abertos ou suas investidas secretas enquanto estivermos neste exílio. Basta que não consintamos com um consentimento voluntário, deliberado, firme e alimentado; e essa virtude da indiferença é tão excelente que nosso homem velho, na parte sensível, e a natureza humana, segundo suas faculdades naturais, não eram capazes dela. Até Nosso Senhor, que, como filho de Adão — embora isento de todo pecado e de todas as aparên- [^47]: Romanos 7.
+
+cias dele —, em sua parte sensível e em suas faculdades humanas, não era de modo algum indiferente, mas desejava não morrer na cruz; a indiferença estava inteiramente reservada, com seu exercício, ao espírito, à parte superior, às faculdades inflamadas pela graça e, em geral, a ele mesmo enquanto homem novo.
+
+Permanece, portanto, em paz. Quando nos acontece transgredir as leis da indiferença nas coisas indiferentes, ou pelos súbitos ímpetos do amor-próprio e de nossas paixões, prostremos logo nosso coração diante de Deus, assim que pudermos, e digamos, num espírito de confiança e humildade: Tende piedade de mim, Senhor, pois sou fraco.[^48] Levantemo-nos com paz e tranquilidade, reatemos o fio de nossa indiferença e continuemos nosso trabalho. Não devemos arrebentar as cordas nem jogar fora o alaúde quando encontramos uma dissonância; devemos apurar o ouvido para descobrir de onde vem o desajuste e apertar ou afrouxar suavemente a corda, conforme o mal exigir.
+
+Fica em paz, minha caríssima filha, e escreve-me com confiança quando julgares que isso te trará consolação. Responderei fielmente e com um prazer especial, pois tua alma me é tão querida quanto a minha.
+
+Tivemos conosco nestes últimos oito dias nosso bom monsenhor de Belley, que nos favoreceu com sua visita e nos fez alguns sermões excelentes. Imagina se falamos muitas vezes de ti e dos teus! Mas que alegria quando o Senhor Jantet me disse que meu caríssimo afilhadinho era tão encantador, tão dócil, tão bonito e até já, de certo modo, tão devoto! Asseguro-te, em [^48]: Salmo 6:3.
+
+verdade, minha caríssima filha, que sinto isso com um amor incomparável, e recordo a graça e o doce olharzinho com que recebeu de minhas mãos, como que com respeito infantil, a filiação de Nosso Senhor. Se eu for atendido, será um santo esse querido pequeno Francisco; será a consolação de seu pai e de sua mãe e receberá de Deus tantos favores sagrados que me obterá o perdão de meus pecados, se eu viver até que ele possa amar-me efetivamente. Enfim, minha caríssima filha, sou muito perfeitamente, e sem nenhuma condição ou exceção, teu, etc.
+
+P.S. — Se receias que tuas cartas se percam no caminho, embora cartas quase nunca se percam, podes deixar de assinar teu nome, pois sempre reconhecerei tua letra.
+
+Ousarei pedir-te que apresentes meus humildes afetos e meus serviços à Senhora marquesa de Menelay? Ela é bastante humilde para contentar-se com isso, e o pequeno Francisco é bastante bom para persuadi-la a tanto, assim como a Senhora de Chenoyse. Também devo saudar a Senhora de la Haye.

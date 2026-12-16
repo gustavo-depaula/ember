@@ -1,0 +1,21 @@
+# Carta XII. A um homem do mundo
+
+O Santo lhe diz o que é a vida eterna e que devemos praticar o amor de Deus para aspirar a ela.
+
+Annecy, 24 de agosto de 1613.
+
+Senhor, — Em meio às fadigas e aos outros incômodos que a doença deixou, preparei o documento que te aprouve pedir-me e acrescentei-lhe um resumo, para que fosse mais fácil levá-lo contigo e consultá-lo em tuas confissões. O maior fica como que de reserva para ti, para que recorras a ele em tuas dificuldades e nele encontres o esclarecimento do que possa estar obscuro no resumo. Tudo é de boa-fé, sem artifício nem ornamento; pois essas matérias não precisam deles, sendo a simplicidade sua beleza, como em Deus, que é seu autor. Encontrarás, senhor, marcas de minha doença; pois, se tivesse escrito essa pequena obra em plena saúde, teria, sem dúvida, tomado maior cuidado para torná-la menos indigna de tua aceitação. Tampouco pude escrevê-la de próprio punho; mas aqueles que a escreveram não têm ideia do uso a que a destinei.
+
+Bendito seja Deus eternamente pela bondade que mostra para com tua alma, senhor, inspirando-lhe tão poderosamente a resolução de consagrar o restante de tua vida mortal ao serviço da vida eterna. Vida eterna que não é outra coisa senão a própria Divindade, na medida em que vivificará nossas almas com sua glória e felicidade; vida que é a única vida verdadeira e para a qual somente devemos viver neste mundo, pois toda vida que não tem seu termo numa eternidade viva é antes morte do que vida.
+
+Mas, senhor, se Deus te inspirou tão amorosamente a aspirar à eternidade da glória, por isso mesmo te obrigou a receber humildemente e executar cuidadosamente sua inspiração, sob pena de seres privado dessa graça e dessa glória. E a simples menção dessa perda enche de terror um coração que tenha o menor grau de sensibilidade.
+
+Por isso, na simplicidade de minha alma, suplico-te, senhor, que sejas muito atento em conservar bem o que tens, para não perderes tua coroa. És, sem dúvida, chamado a uma devoção viril, corajosa, valente, invariável — para servires de espelho a muitos em favor da verdade do amor celeste, em reparação das faltas passadas, se alguma vez foste um espelho da vaidade do amor terreno.
+
+Vê, peço-te, senhor, com que liberdade deixo meu espírito agir para com o teu e como me arrebata esse nome de pai com que te aprouve honrar-me. Pois ele entrou em meu coração, e meus afetos se submeteram às leis do amor que o nome de pai significa, o maior, o mais vivo e o mais forte de todos os amores. Em harmonia com isso, devo pedir-te novamente, senhor, que pratiques diligentemente os exercícios que indico nos capítulos X, XI, XII e XIII da segunda parte da Introdução, para a manhã e a noite, para o retiro espiritual e para as aspirações a Deus. A bondade de tua alma e a nobre coragem que Deus te deu te servirão muito para essa prática, que te será tanto mais fácil quanto basta empregar nela momentos tomados ou legitimamente separados, conforme a ocasião, aqui e ali, dos outros negócios. A décima parte de uma hora, ou até menos, bastará para a manhã, e o mesmo para a noite.
+
+Oh! Se pudesses enganar docemente tua querida alma, senhor, e, em vez de te comprometeres a comungar todos os meses durante um ano, um ano de doze meses, quando terminasses o décimo segundo, acrescentasses o décimo terceiro, depois o décimo quarto, depois o décimo quinto, e assim continuasses de mês em mês! Que felicidade para teu coração, que, à medida que recebesse mais frequentemente seu Salvador, também se transformaria mais perfeitamente nele! E isso, senhor, poderia muito bem ser feito sem alarde, sem prejuízo de teus negócios e sem dar ao mundo o que dizer. A experiência me fez reconhecer, em meus vinte e cinco anos a serviço das almas, a virtude onipotente desse divino
+
+Sacramento para fortalecer os corações no bem, preservá-los do mal, consolá-los e, numa palavra, deificá-los neste mundo, se for recebido com frequência, com fé, pureza e devoção.
+
+Mas já disse o bastante, senhor; as influências celestes, teu bom anjo e tua generosidade suprirão o que minha insuficiência não me permite propor-te. Além disso, peço a Nosso Senhor que te faça abundar cada vez mais em seus favores, e sou, sem fim, etc.

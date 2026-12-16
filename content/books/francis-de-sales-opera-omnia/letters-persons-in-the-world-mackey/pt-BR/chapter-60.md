@@ -1,0 +1,5 @@
+# Carta III. À Senhora Rivolat, viúva
+
+O Santo a consola pela morte do marido.
+
+Ao saber que estás viúva, minha querida filha, sofro com a dor que sofreste; mas ainda assim te exorto a não te deixares arrastar pela tristeza, pois a graça que Deus te concedeu de querer servi-lo te obriga a consolar-te nele; e os filhos do amor de Deus têm tanta confiança em sua bondade que nunca ficam desolados, tendo um refúgio no qual encontram todo contentamento. Quem aprendeu a beber dessa fonte não pode permanecer por muito tempo sedento por causa das paixões desta vida miserável. Sei que estás doente, mas, minha querida filha, à medida que tuas dores aumentam, deves aumentar tua coragem, pensando que aquele que, para mostrar seu amor por ti, escolheu a morte de cruz te atrairá cada vez mais ao seu amor e à sua glória pela cruz da tribulação que te envia. Entretanto, peço a Nosso Senhor por ti e por teu falecido e rogo-te que me recomendes à sua divina misericórdia. Sou nele teu humilde, afetuoso, etc.
