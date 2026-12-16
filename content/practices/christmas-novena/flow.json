@@ -77,8 +77,12 @@
           }
         },
         {
-          "type": "lectio",
-          "reference": "{{reading}}"
+          "type": "rubric",
+          "text": "{{readingRef}}"
+        },
+        {
+          "type": "prose",
+          "text": "{{reading}}"
         },
         {
           "type": "response",
@@ -97,19 +101,7 @@
         },
         {
           "type": "prose",
-          "lang": "pt-BR",
-          "book": "{{fatherPtBook}}",
-          "chapter": "{{fatherPtChapter}}",
-          "excerpt": "{{fatherPtExcerpt}}",
-          "langPolicy": "fallback-content-language"
-        },
-        {
-          "type": "prose",
-          "lang": "en-US",
-          "book": "{{fatherEnBook}}",
-          "chapter": "{{fatherEnChapter}}",
-          "excerpt": "{{fatherEnExcerpt}}",
-          "langPolicy": "fallback-content-language"
+          "text": "{{father}}"
         },
         {
           "type": "rubric",

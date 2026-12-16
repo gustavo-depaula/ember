@@ -1,36 +1,18 @@
-import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { makeContext, makeEngineContext } from '../__fixtures__/engine'
 import { type EngineContext, resolveFlowAsync } from '../engine'
 import type { ContentLanguage, CycleData, FlowDefinition, RenderedSection } from '../types'
 
-// The Christmas novena reads each day's Father as a passage of a book chapter,
-// counted in paragraphs. A retranslated or re-proofread chapter can shift
-// them, so the novena is resolved here against the books as they stand, in
-// every language each book holds: the preload reads them all, and a language
-// without the passage blanks the reading in every one.
+// Every part of a Christmas novena day comes from that day's entry in
+// days.json, scores included (a day may carry one, several or none), so a
+// missing or misspelled field only shows on the day that has it. Each day is
+// resolved here in each language.
 const content = join(__dirname, '../../../../content')
 const practice = join(content, 'practices/christmas-novena')
 const flow = JSON.parse(readFileSync(join(practice, 'flow.json'), 'utf8')) as FlowDefinition
 const days = JSON.parse(readFileSync(join(practice, 'data/days.json'), 'utf8')) as CycleData
-
-// book id → its folder, read from every book.json under content/books
-function bookFolders(): Map<string, string> {
-  const folders = new Map<string, string>()
-  const walk = (dir: string) => {
-    for (const name of readdirSync(dir)) {
-      const path = join(dir, name)
-      if (!statSync(path).isDirectory()) continue
-      const manifest = join(path, 'book.json')
-      if (existsSync(manifest)) folders.set(JSON.parse(readFileSync(manifest, 'utf8')).id, path)
-      else walk(path)
-    }
-  }
-  walk(join(content, 'books'))
-  return folders
-}
-const folders = bookFolders()
 
 function engineFor(lang: ContentLanguage): EngineContext {
   return {
@@ -40,16 +22,6 @@ function engineFor(lang: ContentLanguage): EngineContext {
     localize: (text) => {
       if (typeof text === 'string') return { primary: text }
       return { primary: text[lang] ?? '' }
-    },
-    getBookLanguages: (book) => {
-      const folder = folders.get(book)
-      return folder
-        ? readdirSync(folder).filter((l) => statSync(join(folder, l)).isDirectory())
-        : []
-    },
-    loadBookChapterTextAsync: async (book, chapter, language) => {
-      const file = join(folders.get(book) ?? '', language, `${chapter}.md`)
-      return existsSync(file) ? { [language]: readFileSync(file, 'utf8') } : undefined
     },
   }
 }
@@ -71,15 +43,12 @@ describe('the Christmas novena, day by day', () => {
         makeContext({ cycleData: { 'christmas-novena-days': days }, programDay: day }),
         engineFor(lang),
       )
-      const serialized = JSON.stringify(sections)
-      expect(serialized).not.toContain('{{')
-      expect(serialized).not.toContain('[Passage not found')
+      expect(JSON.stringify(sections)).not.toContain('{{')
 
-      // One passage of a Father, in this language, of some length.
-      const prose = sections.filter((s) => s.type === 'prose')
-      expect(prose).toHaveLength(1)
-      const passage = prose[0]?.type === 'prose' ? prose[0].text.primary : ''
-      expect(passage.length).toBeGreaterThan(400)
+      // The Scripture, then the Father, each in this language and whole.
+      const prose = sections.flatMap((s) => (s.type === 'prose' ? [s.text.primary] : []))
+      expect(prose).toHaveLength(2)
+      for (const passage of prose) expect(passage.length).toBeGreaterThan(400)
 
       const chants = sections.flatMap((s) => (s.type === 'chant' ? [s.ref] : []))
       expect(chants.length).toBeGreaterThanOrEqual(1)
@@ -89,6 +58,7 @@ describe('the Christmas novena, day by day', () => {
         if (s.type === 'response')
           for (const v of s.verses) expect(v.v?.primary ?? v.r?.primary).toBeTruthy()
         if (s.type === 'meditation' || s.type === 'antiphon') expect(s.text.primary).toBeTruthy()
+        if (s.type === 'rubric') expect(s.label.primary).toBeTruthy()
       }
     })
   }
