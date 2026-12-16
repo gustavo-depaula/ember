@@ -440,7 +440,16 @@ function ProgramDetail() {
             <Typography variant="sacred-title" fontSize={26} lineHeight={34} color="$accent">
               {numeral(programDay)}
             </Typography>
-            <Typography variant="sacred-title" fontSize={30} lineHeight={38} fontStyle="italic">
+            {/* Stretched and centered within, not sized to the text: Android measures an italic
+                line in the upright face and wraps its last word out of sight. */}
+            <Typography
+              variant="sacred-title"
+              fontSize={30}
+              lineHeight={38}
+              fontStyle="italic"
+              alignSelf="stretch"
+              textAlign="center"
+            >
               {dayName(programDay)}
             </Typography>
             {current?.sub && (
@@ -450,6 +459,8 @@ function ProgramDetail() {
                 tone="muted"
                 fontSize={18}
                 lineHeight={24}
+                alignSelf="stretch"
+                textAlign="center"
               >
                 {current.sub}
               </Typography>

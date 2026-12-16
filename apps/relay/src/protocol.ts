@@ -45,3 +45,6 @@ export type AnalyticsBatch = {
 
 export const maxEventsPerPush = 200
 export const pairingMinutes = 10
+
+/** `GET /announcements` answers `{ announcements: Announcement[] }`; `PUT /push-token` takes a PushRegistration. */
+export type { Announcement, Audience, Copy, PushRegistration } from './announcements'

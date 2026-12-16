@@ -39,3 +39,14 @@ function shift(day: string, by: number): string {
   date.setUTCDate(date.getUTCDate() + by)
   return date.toISOString().slice(0, 10)
 }
+
+// A token Expo called unregistered (announcements.ts, pushing) is skipped from then on, and kept a
+// month for the desk to see before it goes. A device that registers it again clears the mark.
+const failedTokenMs = 30 * 86_400_000
+
+export async function prunePushTokens(db: D1Database, now = Date.now()): Promise<void> {
+  await db
+    .prepare('DELETE FROM push_tokens WHERE failed_at IS NOT NULL AND failed_at < ?')
+    .bind(now - failedTokenMs)
+    .run()
+}

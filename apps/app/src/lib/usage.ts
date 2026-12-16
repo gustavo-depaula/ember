@@ -91,6 +91,11 @@ export type Counts = {
   // Once a day, the shape of the plan: practices kept, their slots, how many
   // remind, and whether notifications may be shown at all.
   plan: { practices: string; slots: string; reminders: string; notifications: string }
+  // An announcement from the admin desk: shown as a card, opened (from the card
+  // or its push), or put aside.
+  announcement_shown: { id: string }
+  announcement_opened: { id: string; from?: 'push' }
+  announcement_dismissed: { id: string }
 }
 
 let waiting: Counted[] = []
@@ -202,7 +207,7 @@ export async function setUsageShared(shared: boolean): Promise<void> {
   await setPreference(offKey, '1')
 }
 
-async function installId(): Promise<string> {
+export async function installId(): Promise<string> {
   const existing = await getPreference(installKey)
   if (existing) return existing
   const id = randomId()

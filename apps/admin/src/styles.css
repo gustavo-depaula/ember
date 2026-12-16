@@ -1727,3 +1727,146 @@ button.reject:not(:disabled) {
   word-break: break-all;
   user-select: all;
 }
+
+/* Announcements: the editor beside a preview of the card as the app draws it. */
+.announcements .top h1 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.announcements tr.clickable {
+  cursor: pointer;
+}
+
+.announcements tr.clickable:hover td {
+  background: var(--hover);
+}
+
+.announce-editor {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 24px;
+  align-items: start;
+}
+
+.announce-form {
+  display: grid;
+  gap: 14px;
+}
+
+.announce-form h3 {
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+
+.announce-status,
+.announce-hint {
+  align-self: end;
+  padding-bottom: 6px;
+}
+
+.announce-checks {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin: 0;
+  padding: 4px 8px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 12px;
+  color: var(--text-2);
+}
+
+.announce-checks label {
+  display: flex;
+  white-space: nowrap;
+  gap: 5px;
+  align-items: center;
+  color: var(--text);
+}
+
+.announce-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.announce-actions .error {
+  flex-basis: 100%;
+}
+
+.announce-previews {
+  position: sticky;
+  top: 16px;
+  display: grid;
+  gap: 16px;
+}
+
+.announce-preview {
+  margin: 0;
+}
+
+.announce-screen {
+  display: grid;
+  place-items: center;
+  min-height: 320px;
+  padding: 28px 22px;
+  border-radius: 22px;
+  background: rgba(44, 36, 24, 0.45);
+}
+
+.announce-card {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.announce-card img {
+  display: block;
+  width: 100%;
+  max-height: 160px;
+  object-fit: cover;
+}
+
+.announce-card-text {
+  display: grid;
+  gap: 10px;
+  padding: 18px 18px 14px;
+  text-align: center;
+}
+
+.announce-card h4 {
+  font: 600 19px / 1.25 var(--display);
+}
+
+.announce-card p {
+  font: 16px / 1.45 var(--body);
+  color: var(--text-2);
+  white-space: pre-wrap;
+}
+
+.announce-action {
+  padding: 10px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #2c2418;
+  font-weight: 600;
+}
+
+.announce-later {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+@media (max-width: 860px) {
+  .announce-editor {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .announce-previews {
+    position: static;
+  }
+}

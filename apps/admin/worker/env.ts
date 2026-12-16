@@ -18,4 +18,7 @@ export type Env = {
   EMAIL?: SendEmail
   DIGEST_TO?: string
   DIGEST_FROM?: string
+  // Expo's push service, for pushing an announcement. Needed only once the project turns on
+  // enhanced push security; without it the pushes go unauthenticated.
+  EXPO_ACCESS_TOKEN?: string
 }
