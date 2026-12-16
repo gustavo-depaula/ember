@@ -19,7 +19,8 @@
   "composed": "1615",
   "languages": [
     "la",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bellarmine/de-ascensione-mentis",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "A Religious of the Church of England (\"Monialis\")",
       "year": 1925
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -55,112 +61,128 @@
       "id": "praefatio",
       "title": {
         "la": "Praefatio",
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "g01",
       "title": {
         "la": "Gradus I: Ex consideratione hominis",
-        "en-US": "Step I: Consideration of Man"
+        "en-US": "Step I: Consideration of Man",
+        "pt-BR": "Degrau I: Da consideração do homem"
       }
     },
     {
       "id": "g02",
       "title": {
         "la": "Gradus II: Ex consideratione majoris mundi",
-        "en-US": "Step II: Consideration of the Greater World"
+        "en-US": "Step II: Consideration of the Greater World",
+        "pt-BR": "Degrau II: Da consideração do mundo maior"
       }
     },
     {
       "id": "g03",
       "title": {
         "la": "Gradus III: Ex consideratione orbis terrae",
-        "en-US": "Step III: Consideration of the World"
+        "en-US": "Step III: Consideration of the World",
+        "pt-BR": "Degrau III: Da consideração do orbe terrestre"
       }
     },
     {
       "id": "g04",
       "title": {
         "la": "Gradus IV: Ex consideratione aquarum, ac praecipue fontium",
-        "en-US": "Step IV: Consideration of Waters and Chiefly of Fountains"
+        "en-US": "Step IV: Consideration of Waters and Chiefly of Fountains",
+        "pt-BR": "Degrau IV: Da consideração das águas, sobretudo das fontes"
       }
     },
     {
       "id": "g05",
       "title": {
         "la": "Gradus V: Ex consideratione aeris",
-        "en-US": "Step V: Consideration of the Air"
+        "en-US": "Step V: Consideration of the Air",
+        "pt-BR": "Degrau V: Da consideração do ar"
       }
     },
     {
       "id": "g06",
       "title": {
         "la": "Gradus VI: Ex consideratione ignis",
-        "en-US": "Step VI: Consideration of Fire"
+        "en-US": "Step VI: Consideration of Fire",
+        "pt-BR": "Degrau VI: Da consideração do fogo"
       }
     },
     {
       "id": "g07",
       "title": {
         "la": "Gradus VII: Ex consideratione coeli, id est, solis, Iunx et stella7'um",
-        "en-US": "Step VII: "
+        "en-US": "Step VII: ",
+        "pt-BR": "Degrau VII: Da consideração do céu, isto é, do sol, da lua e das estrelas"
       }
     },
     {
       "id": "g08",
       "title": {
         "la": "Gradus VIII: Ex consideratione animae rationalis",
-        "en-US": "Step VIII: Consideration of the Rational Soul"
+        "en-US": "Step VIII: Consideration of the Rational Soul",
+        "pt-BR": "Degrau VIII: Da consideração da alma racional"
       }
     },
     {
       "id": "g09",
       "title": {
         "la": "Gradus IX: Ex consideratione Angelorum",
-        "en-US": "Step IX: Consideration of the Angels"
+        "en-US": "Step IX: Consideration of the Angels",
+        "pt-BR": "Degrau IX: Da consideração dos Anjos"
       }
     },
     {
       "id": "g10",
       "title": {
         "la": "Gradus X: GRADUS DECIMUS",
-        "en-US": "Step X: "
+        "en-US": "Step X: ",
+        "pt-BR": "Degrau X: Degrau décimo"
       }
     },
     {
       "id": "g11",
       "title": {
         "la": "Gradus XI: Ex consideratione magnitudinis potentiae Dei per similitudinem magnitudinis corporalis",
-        "en-US": "Step XI: "
+        "en-US": "Step XI: ",
+        "pt-BR": "Degrau XI: Da consideração da grandeza do poder de Deus pela semelhança com a grandeza corporal"
       }
     },
     {
       "id": "g12",
       "title": {
         "la": "Gradus XII: Ex consideratione magnitudinis sapientiae Dei per similitudinem magnitudinis corporalis",
-        "en-US": "Step XII: "
+        "en-US": "Step XII: ",
+        "pt-BR": "Degrau XII: Da consideração da grandeza da sabedoria de Deus pela semelhança com a grandeza corporal"
       }
     },
     {
       "id": "g13",
       "title": {
         "la": "Gradus XIII: Ex consideratione sapientiae practicx",
-        "en-US": "Step XIII: Consideration of God's Practical Wisdom"
+        "en-US": "Step XIII: Consideration of God's Practical Wisdom",
+        "pt-BR": "Degrau XIII: Da consideração da sabedoria prática"
       }
     },
     {
       "id": "g14",
       "title": {
         "la": "Gradus XIV: Ex consideratione misericordise Dei",
-        "en-US": "Step XIV: Consideration of the Mercy of God"
+        "en-US": "Step XIV: Consideration of the Mercy of God",
+        "pt-BR": "Degrau XIV: Da consideração da misericórdia de Deus"
       }
     },
     {
       "id": "g15",
       "title": {
         "la": "Gradus XV: Ex consideratione magnitudinis Justitiae Dei, per similitudinem magnitudinis corporalis",
-        "en-US": "Step XV: "
+        "en-US": "Step XV: ",
+        "pt-BR": "Degrau XV: Da consideração da grandeza da justiça de Deus pela semelhança com a grandeza corporal"
       }
     }
   ]
