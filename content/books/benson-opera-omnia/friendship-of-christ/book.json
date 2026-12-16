@@ -15,20 +15,26 @@
   },
   "composed": 1912,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "benson/friendship-of-christ",
   "editions": {
     "en-US": {
       "editor": "Robert Hugh Benson (London: Hutchinson, 1912)",
       "year": 1912
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "en-US",
       "url": "https://archive.org/details/friendshipofchri00bens",
-      "edition": "The Friendship of Christ (London: Hutchinson, 1912), Internet Archive full-text OCR (friendshipofchri00bens).",
+      "edition": "The Friendship of Christ (London: Hutchinson, 1912), Internet Archive full-text OCR (friendshipofchri00bens). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": " Running heads and page numbers are dropped; the OCR was cleaned of line-break hyphens and the commonest recognition slips, and isolated slips remain. Raw text in sources/en-US-originals/.",
       "tier": "A",
       "tierEvidence": "Mgr. Robert Hugh Benson died in 1914 and the edition is of 1912, so the text is public domain."
@@ -38,37 +44,43 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Prologue: This Is My Friend"
+        "en-US": "Prologue: This Is My Friend",
+        "pt-BR": "Prólogo: Este é o meu Amigo"
       }
     },
     {
       "id": "part-1",
       "title": {
-        "en-US": "Part I: Christ in the Interior Soul"
+        "en-US": "Part I: Christ in the Interior Soul",
+        "pt-BR": "Parte I: Cristo na Alma Interior"
       },
       "children": [
         {
           "id": "chapter-02",
           "title": {
-            "en-US": "I. The Friendship of Christ: General"
+            "en-US": "I. The Friendship of Christ: General",
+            "pt-BR": "I. A Amizade com Cristo: Geral"
           }
         },
         {
           "id": "chapter-03",
           "title": {
-            "en-US": "II. The Friendship of Christ: Interior"
+            "en-US": "II. The Friendship of Christ: Interior",
+            "pt-BR": "II. A Amizade com Cristo: Interior"
           }
         },
         {
           "id": "chapter-04",
           "title": {
-            "en-US": "III. The Purgative Way"
+            "en-US": "III. The Purgative Way",
+            "pt-BR": "III. A Via Purgativa"
           }
         },
         {
           "id": "chapter-05",
           "title": {
-            "en-US": "IV. The Illuminative Way"
+            "en-US": "IV. The Illuminative Way",
+            "pt-BR": "IV. A Via Iluminativa"
           }
         }
       ]
@@ -76,49 +88,57 @@
     {
       "id": "part-2",
       "title": {
-        "en-US": "Part II: Christ in the Exterior"
+        "en-US": "Part II: Christ in the Exterior",
+        "pt-BR": "Parte II: Cristo no Exterior"
       },
       "children": [
         {
           "id": "chapter-06",
           "title": {
-            "en-US": "V. Christ in the Eucharist"
+            "en-US": "V. Christ in the Eucharist",
+            "pt-BR": "V. Cristo na Eucaristia"
           }
         },
         {
           "id": "chapter-07",
           "title": {
-            "en-US": "VI. Christ in the Church"
+            "en-US": "VI. Christ in the Church",
+            "pt-BR": "VI. Cristo na Igreja"
           }
         },
         {
           "id": "chapter-08",
           "title": {
-            "en-US": "VII. Christ in the Priest"
+            "en-US": "VII. Christ in the Priest",
+            "pt-BR": "VII. Cristo no Sacerdote"
           }
         },
         {
           "id": "chapter-09",
           "title": {
-            "en-US": "VIII. Christ in the Saint"
+            "en-US": "VIII. Christ in the Saint",
+            "pt-BR": "VIII. Cristo no Santo"
           }
         },
         {
           "id": "chapter-10",
           "title": {
-            "en-US": "IX. Christ in the Sinner"
+            "en-US": "IX. Christ in the Sinner",
+            "pt-BR": "IX. Cristo no Pecador"
           }
         },
         {
           "id": "chapter-11",
           "title": {
-            "en-US": "X. Christ in the Average Man"
+            "en-US": "X. Christ in the Average Man",
+            "pt-BR": "X. Cristo no Homem Comum"
           }
         },
         {
           "id": "chapter-12",
           "title": {
-            "en-US": "XI. Christ in the Sufferer"
+            "en-US": "XI. Christ in the Sufferer",
+            "pt-BR": "XI. Cristo no Sofredor"
           }
         }
       ]
@@ -126,19 +146,22 @@
     {
       "id": "part-3",
       "title": {
-        "en-US": "Part III: Christ in His Historical Life"
+        "en-US": "Part III: Christ in His Historical Life",
+        "pt-BR": "Parte III: Cristo em Sua Vida Histórica"
       },
       "children": [
         {
           "id": "chapter-13",
           "title": {
-            "en-US": "XII. Christ Our Friend Crucified: The Seven Words"
+            "en-US": "XII. Christ Our Friend Crucified: The Seven Words",
+            "pt-BR": "XII. Cristo, Nosso Amigo Crucificado: As Sete Palavras"
           }
         },
         {
           "id": "chapter-14",
           "title": {
-            "en-US": "XIII. Christ Our Friend Vindicated: Easter Day"
+            "en-US": "XIII. Christ Our Friend Vindicated: Easter Day",
+            "pt-BR": "XIII. Cristo, Nosso Amigo Vindicado: O Dia de Páscoa"
           }
         }
       ]
