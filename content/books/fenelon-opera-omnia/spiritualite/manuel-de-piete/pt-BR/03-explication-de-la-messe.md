@@ -1,0 +1,57 @@
+# Explicação das orações e das cerimônias da missa
+
+Primeiro, o sacerdote e os presentes dizem um *Salmo* para se prepararem para o sacrifício. É bom compreender esse *Salmo*, ou tê-lo traduzido em português, para se ater ao sentido e despertar no coração os sentimentos que essas palavras podem inspirar.
+
+Em seguida, o sacerdote diz o *Confiteor*, para se acusar diante de Deus e se purificar antes de subir ao altar. Devemos nos acusar com ele e pedir a Deus a pureza de coração necessária para participar com fruto de uma ação tão santa.
+
+Estando ao altar, o sacerdote diz ainda uma oração de preparação, na qual devemos nos unir a ele; depois diz o que se chama *Introito*, isto é, o começo de um *Salmo*. Antigamente se dizia um inteiro, mas agora se dizem apenas algumas palavras: essas palavras são cheias de fervor e de unção; assim, nada se pode fazer de mais santo do que prestar atenção a elas.
+
+Imediatamente depois, o sacerdote vem do lado da Epístola para o meio do altar: beija-o, depois de ter implorado a misericórdia do Senhor, repetindo várias vezes o *Kyrie eleison*; em seguida se volta para saudar o povo, dizendo-lhe: *O Senhor esteja convosco*. Essa cerimônia de beijar o meio do altar vem do fato de sempre haver relíquias nesse lugar; antigamente se erguiam os altares sobre os túmulos dos mártires.
+
+Depois do *Kyrie eleison*, e antes de beijar o altar, o sacerdote, nos dias de festa, diz o *Gloria in excelsis*. O *Gloria in excelsis* é um conjunto de louvores a Deus e a Jesus Cristo, durante o qual devemos nos unir à Igreja, que os glorifica e se alegra ao contemplar sua glória. Não se diz nos tempos de penitência, e fica reservado para as solenidades.
+
+Tendo voltado ao canto da Epístola, o sacerdote diz uma ou várias orações; devemos pedir com ele o que pede a Deus. Depois da Sagrada Escritura, nada temos de mais venerável e de mais comovente do que essas orações da Igreja.
+
+A Epístola é lida imediatamente depois. A Igreja quer nos preparar para o sacrifício pela instrução e nos encher do espírito de Jesus Cristo pelas palavras dos apóstolos ou dos profetas, antes de nos dar como alimento sua carne e seu sangue. A palavra de Deus e o corpo de Jesus Cristo são dois alimentos, um dos quais prepara para receber o outro dignamente e com fruto.
+
+Depois da Epístola, leem-se ainda algumas palavras dos Salmos, como no *Introito*. Esses dois momentos foram destinados ao canto do povo fiel e à piedosa alegria que devemos sentir ao louvar a Deus. É preciso nos conformarmos a essa intenção da Igreja; devemos então elevar o coração ao céu, unir-nos ao coro dos anjos e procurar imitar sua alegria diante dos benefícios de Deus.
+
+O sacerdote vem em seguida ao meio do altar; ali faz uma admirável oração para purificar seu coração e seus lábios antes de proclamar o santo Evangelho.
+
+Depois vai começá-lo fazendo sobre si o sinal da cruz, porque Jesus Cristo crucificado é o objeto principal que o Evangelho nos apresenta, e porque devemos carregar a cruz com ele para sermos dignos de segui-lo e de escutá-lo. Devemos adorar a própria sabedoria e a própria verdade em todas as palavras do Evangelho; Jesus Cristo fala nele para nós: e a quem escutaríamos, senão *àquele que tem palavras de vida eterna*[^1]?
+
+O Evangelho é seguido pelo *Credo* nas festas mais importantes, porque é nessas solenidades que o povo fiel, cheio de um mesmo espírito, deve renovar, diante dos santos altares, a profissão de uma mesma fé e a adoração de todos os nossos mistérios. Devemos despertar em nós uma fé viva ao pronunciar esse resumo da religião, que é tão antigo quanto a Igreja.
+
+O Ofertório era antigamente um *Salmo*, cantado enquanto os fiéis ofereciam seus dons para o sacrifício. Esses dons eram abundantes e exigiam um tempo considerável. Agora, o esfriamento da caridade abreviou essa cerimônia; dizem-se apenas algumas palavras de um *Salmo*, que devemos procurar gravar no coração. Então o sacerdote oferece a Deus o pão e o vinho que vai consagrar, e essa oferenda deve ser acompanhada pela de nossos corações.
+
+Depois da bênção e da oblação dos dons, o sacerdote lava mais uma vez as mãos, por respeito aos divinos mistérios que vai tocar e para indicar a pureza interior com que devemos nos aproximar do Santo dos santos. Diz um *Salmo* muito apropriado a essa ação, e nada podemos fazer de melhor do que acompanhá-lo nas palavras e nos sentimentos.
+
+Depois volta ao meio do altar e ali faz uma oração em que pede à Santíssima Trindade, por todos os mistérios da vida de Jesus Cristo, a graça de tirar proveito de um sacrifício tão precioso.
+
+Feito isso, volta-se para o povo e o exorta a rezar.
+
+Depois diz a oração chamada *Secreta*, na qual o sacerdote pede a Deus que receba favoravelmente as oferendas que lhe foram feitas pelos fiéis, para que os dons oferecidos por cada um deles, para a glória de seu nome, sejam úteis a todos para sua salvação.
+
+Imediatamente depois vem o *Prefácio*, que é uma espécie de conclusão de todas as orações precedentes. Em cada festa solene, acrescentam-se a ele algumas palavras que explicam o mistério: tudo nele se destina a elevar os corações a Deus e a manifestar a alegria da Igreja.
+
+Segue-se o *Cânon*, que em grego significa regra. Recebeu esse nome porque é a regra e a forma das orações da Igreja para o sacrifício. Essa forma que temos é muito antiga e cheia dos mais elevados sentimentos de religião: nela se veem todos os pedidos que a Igreja faz unicamente pelos méritos de Jesus Cristo; a intercessão dos santos apóstolos e mártires, contudo, é ali muito expressa. Essa parte da missa é dita em voz muito baixa, não porque se queira escondê-la do povo, que os pastores devem, pelo contrário, instruir a respeito dela, mas porque, sendo a primeira parte da missa composta quase inteiramente pelo canto dos Salmos e pelas instruções tiradas do Evangelho e das Epístolas dos apóstolos, essa segunda parte se destina a uma oração mais recolhida e mais interior. Entretanto, embora cada um reze em segredo, não devemos deixar de nos unir em espírito uns aos outros e de nos conformar ao sacerdote, que sempre fala a Deus em nome de todos. O sacerdote faz com frequência sinais da cruz sobre si e sobre as coisas oferecidas: os hereges zombam dessa cerimônia como de uma superstição, mas deveriam lembrar-se de quanto esse sinal era comum e frequente na mais santa antiguidade. Que há de mais natural do que representar sem cessar Jesus Cristo crucificado numa ação que é o memorial de sua morte dolorosa, e na qual ele mesmo se dá a nós para renovar sem cessar seu sacrifício?
+
+Quando o sacerdote vai consagrar, isto é, mudar o pão e o vinho no corpo e no sangue do Salvador, deixa de falar como homem: revestido do poder de Jesus Cristo, toma suas palavras; é o próprio Jesus Cristo quem fala por sua boca; não duvidamos disso, apoiados no preceito expresso do próprio Jesus Cristo, que nos disse: *Fazei isto*, isto é, as mesmas coisas que ele fez. Desde então, já não é pão nem vinho, é Jesus Cristo inteiro sob cada espécie: pois, embora a espécie do pão contenha e signifique sua carne, e a do vinho, seu sangue, e embora essas duas espécies separadas representem a separação violenta que se deu entre seu sangue e sua carne no Calvário, sabemos, contudo, que Jesus Cristo ressuscitado já não pode morrer e que, no estado glorioso e impassível em que se encontra, seu corpo e seu sangue já não podem estar realmente separados. Assim, quem recebe uma das espécies recebe Jesus Cristo inteiro.
+
+Tendo Jesus Cristo se tornado presente, segundo sua promessa, o sacerdote o adora dobrando o joelho e o eleva para mostrá-lo ao povo, a fim de que seja adorado por todos. Daí em diante, todas as vezes que descobre ou cobre o cálice, faz, por respeito, uma nova genuflexão. Tendo assim Jesus Cristo entre as mãos, o sacerdote suplica por ele a Deus, seu Pai, pelos vivos e pelos mortos. Vemos que todos os séculos da Igreja fizeram o mesmo, e cremos que a presença de Jesus Cristo intercede por nós e torna nossas orações muito eficazes.
+
+Em seguida, o sacerdote, cheio de alegria à vista desse mistério, eleva a voz e faz solenemente, com todo o povo, essa divina oração que recebemos do próprio Jesus Cristo: *Pai nosso que estais*, etc., oração à qual nenhuma outra merece ser igualada e à qual não podemos recusar nossa principal confiança sem ofender Jesus Cristo.
+
+Quando ela termina, o sacerdote toma a espécie do pão e a parte, para significar que o corpo de Jesus Cristo foi partido e imolado por nós; depois põe uma partícula no cálice, para indicar a reunião de seu corpo com seu sangue em sua ressurreição triunfante.
+
+Em seguida, fixando os olhos na espécie do pão, diz, à vista de Jesus Cristo e batendo no peito, as palavras que São João Batista disse quando viu o Filho de Deus: *Cordeiro de Deus*, etc.
+
+Seguem-se três orações fervorosas para pedir a Deus o fruto do sacrifício da comunhão. Antes de comungar, o sacerdote se reconhece indigno disso e bate novamente no peito, dizendo estas palavras comoventes do centurião: *Senhor, não sou digno*, etc. Depois de comer o pão celeste, bebe o sangue precioso. Devemos nos admirar de que Jesus Cristo tenha querido ser nosso alimento para se incorporar a nós? Ele só tomou nossa carne para santificá-la e para se tornar, ele mesmo, em nós, um princípio de vida eterna. Ao se abaixar sob a aparência de um alimento tão comum, nada pode perder de sua eterna majestade; e, tocando assim nossos sentidos por essa humilhação exterior, exercita nossa fé e desperta nossa ternura. Assim, embora se humilhe, nada o avilta; tudo é digno dele nesse sacramento; é uma continuação de sua bondade.
+
+Depois da comunhão do sacerdote, vem a do povo; pois todos devem ser feitos um com Jesus Cristo nesse mistério de união. Assistir a ele sem dele participar é deixar de seguir a instituição desse sacramento. Ai, é verdade, daquele que, aproximando-se dele com uma consciência impura, bebesse e comesse seu julgamento! Mas, quando se está puro, como os cristãos sempre devem estar, não se pode deixar de comungar na celebração desse mistério, nem comungar em outra hora por conveniência própria, sem se afastar da intenção de Jesus Cristo.
+
+A comunhão é seguida das duas abluções, uma para facilitar a passagem das espécies sagradas, a outra para recolher com respeito as partículas e as gotas preciosas que poderiam restar no cálice.
+
+Depois o sacerdote vai dizer, do lado direito, a antífona da *Comunhão*, à qual antigamente se acrescentava o canto de um salmo, como no *Introito*. Depois disso, o sacerdote volta ao meio do altar, que beija, e se volta para saudar o povo; dali vai novamente ao lado direito dizer uma ou várias orações para dar graças a Deus, depois do que retorna ao meio do altar, onde beija outra vez o lugar das relíquias. Feito isso, saúda novamente o povo e o avisa de que a missa terminou; acrescenta sua bênção, que dá em nome de Deus e depois de o ter invocado. É um costume da antiga e da nova aliança que os sacerdotes abençoem os povos, isto é, que lhes desejem os bens do céu. A piedade dos últimos tempos introduziu o costume de o sacerdote, antes de ir retirar suas vestes de cerimônia, ler o começo do Evangelho de São João, em que são expressas em termos tão sublimes a divindade de Jesus Cristo e a grandeza dos desígnios eternos que fizeram o Filho de Deus descer à terra. Toda a religião está compreendida nessas palavras.
+
+[^1]: João 6:69.
