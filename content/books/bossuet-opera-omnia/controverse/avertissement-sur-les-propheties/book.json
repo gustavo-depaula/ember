@@ -14,17 +14,23 @@
   "description": {
     "fr-FR": "Réfutation du commentaire de Jurieu sur l’Apocalypse (L’Accomplissement des prophéties) : l’identification de Rome et du pape avec la Babylone et l’Antéchrist, le nombre 666, les sept têtes, les 1260 jours et l’idolâtrie reprochée à l’Église, suivie d’une récapitulation. Publié en 1686. Édition Lachat (1862).",
     "en-US": "A refutation of Jurieu’s commentary on the Apocalypse (The Accomplishment of the Prophecies): the identification of Rome and the pope with Babylon and Antichrist, the number 666, the seven heads, the 1260 days and the charge of idolatry against the Church, followed by a recapitulation. Published in 1686. Lachat edition (1862).",
-    "pt-BR": "Refutação do comentário de Jurieu sobre o Apocalipse (O cumprimento das profecias): a identificação de Roma e do papa com a Babilônia e o Anticristo, o número 666, as sete cabeças, os 1260 dias e a acusação de idolatria contra a Igreja, seguida de uma recapitulação. Publicado em 1686. Edição Lachat (1862)."
+    "pt-BR": "Refutação do comentário de Jurieu sobre o Apocalipse (O cumprimento das profecias): a identificação de Roma e do papa com a Babilônia e o Anticristo, o número 666, as sete cabeças, os 1260 dias e a acusação de idolatria contra a Igreja, seguida de uma recapitulação. Publicado em 1689. Edição Lachat (1862)."
   },
-  "composed": "1686",
+  "composed": "1689",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/avertissement-sur-les-propheties",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1862
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,499 +47,582 @@
     {
       "id": "section-001",
       "title": {
-        "fr-FR": "I. — Que les interprétations des prophéties, et surtout de l’Apocalypse, proposées par les ministres, sont une manifeste profanation du texte sacré. Trois vérités démontrées sur ce sujet dans ce discours"
+        "fr-FR": "I. — Que les interprétations des prophéties, et surtout de l’Apocalypse, proposées par les ministres, sont une manifeste profanation du texte sacré. Trois vérités démontrées sur ce sujet dans ce discours",
+        "pt-BR": "I. — Que as interpretações das profecias, e sobretudo do Apocalipse, propostas pelos ministros, são uma manifesta profanação do texto sagrado. Três verdades demonstradas sobre este assunto neste discurso"
       }
     },
     {
       "id": "section-002",
       "title": {
-        "fr-FR": "II. — Premier défaut. Que le système des protestants n'a aucun principe. Preuve par eux-mêmes, et par le ministre Jurieu"
+        "fr-FR": "II. — Premier défaut. Que le système des protestants n'a aucun principe. Preuve par eux-mêmes, et par le ministre Jurieu",
+        "pt-BR": "II. — Primeiro defeito. Que o sistema dos protestantes não tem princípio algum. Prova por eles mesmos e pelo ministro Jurieu"
       }
     },
     {
       "id": "section-003",
       "title": {
-        "fr-FR": "III. — Que les ministres n'ont aucun principe pour prouver que la Babylone de l’Apocalypse fût une Église chrétienne, et que cela est impossible"
+        "fr-FR": "III. — Que les ministres n'ont aucun principe pour prouver que la Babylone de l’Apocalypse fût une Église chrétienne, et que cela est impossible",
+        "pt-BR": "III. — Que os ministros não têm princípio algum para provar que a Babilônia do Apocalipse fosse uma Igreja cristã, e que isso é impossível"
       }
     },
     {
       "id": "section-004",
       "title": {
-        "fr-FR": "IV. — Démonstration que saint Jean ne parle ni du Pape ni d'aucun pasteur de l'Eglise chrétienne. Vaines objections des ministres"
+        "fr-FR": "IV. — Démonstration que saint Jean ne parle ni du Pape ni d'aucun pasteur de l'Eglise chrétienne. Vaines objections des ministres",
+        "pt-BR": "IV. — Demonstração de que São João não fala nem do Papa nem de nenhum pastor da Igreja cristã. Vãs objeções dos ministros"
       }
     },
     {
       "id": "section-005",
       "title": {
-        "fr-FR": "V. — Que le mystère écrit sur le front de la prostituée, ne prouve point que ce soit une Église chrétienne"
+        "fr-FR": "V. — Que le mystère écrit sur le front de la prostituée, ne prouve point que ce soit une Église chrétienne",
+        "pt-BR": "V. — Que o mistério escrito na fronte da prostituta não prova de modo algum que seja uma Igreja cristã"
       }
     },
     {
       "id": "section-006",
       "title": {
-        "fr-FR": "VI. — Conte ridicule de Scaliger, méprisé par Drusius, protestant, et relevé par le ministre Jurieu"
+        "fr-FR": "VI. — Conte ridicule de Scaliger, méprisé par Drusius, protestant, et relevé par le ministre Jurieu",
+        "pt-BR": "VI. — Conto ridículo de Escalígero, desprezado por Drúsio, protestante, e retomado pelo ministro Jurieu"
       }
     },
     {
       "id": "section-007",
       "title": {
-        "fr-FR": "VII.— Sur le mot Lateinos; qu'il n'a rien de commun avec le Pape. Démonstration par saint Irénée, duquel il est pris"
+        "fr-FR": "VII.— Sur le mot Lateinos; qu'il n'a rien de commun avec le Pape. Démonstration par saint Irénée, duquel il est pris",
+        "pt-BR": "VII. — Sobre a palavra Lateinos; que nada tem em comum com o Papa. Demonstração por Santo Ireneu, de quem é tirada"
       }
     },
     {
       "id": "section-008",
       "title": {
-        "fr-FR": "VIII. — Evidence de la démonstration précédente"
+        "fr-FR": "VIII. — Evidence de la démonstration précédente",
+        "pt-BR": "VIII. — Evidência da demonstração precedente"
       }
     },
     {
       "id": "section-009",
       "title": {
-        "fr-FR": "IX. — Confirmation de cette preuve, parce que saint Jean a évité d'appeler du nom d'adultère la prostituée de son Apocalypse"
+        "fr-FR": "IX. — Confirmation de cette preuve, parce que saint Jean a évité d'appeler du nom d'adultère la prostituée de son Apocalypse",
+        "pt-BR": "IX. — Confirmação desta prova, porque São João evitou chamar pelo nome de adúltera a prostituta do seu Apocalipse"
       }
     },
     {
       "id": "section-010",
       "title": {
-        "fr-FR": "X. — Deux endroits de l’Apocalypse produits par les protestants, et leur inutilité"
+        "fr-FR": "X. — Deux endroits de l’Apocalypse produits par les protestants, et leur inutilité",
+        "pt-BR": "X. — Dois passos do Apocalipse apresentados pelos protestantes, e a sua inutilidade"
       }
     },
     {
       "id": "section-011",
       "title": {
-        "fr-FR": "XI. — Autre objection ridicule sur un jeu de mots. Ce que c'est dans l’Apocalypse que vendre les âmes. Témoignage des savants protestants"
+        "fr-FR": "XI. — Autre objection ridicule sur un jeu de mots. Ce que c'est dans l’Apocalypse que vendre les âmes. Témoignage des savants protestants",
+        "pt-BR": "XI. — Outra objeção ridícula sobre um jogo de palavras. O que é, no Apocalipse, vender as almas. Testemunho dos sábios protestantes"
       }
     },
     {
       "id": "section-012",
       "title": {
-        "fr-FR": "XII. — Réflexion sur ce qui vient d'être dit. On passe au second défaut du système des protestants, qui est de détruire tous les caractères marqués dans l’Apocalypse"
+        "fr-FR": "XII. — Réflexion sur ce qui vient d'être dit. On passe au second défaut du système des protestants, qui est de détruire tous les caractères marqués dans l’Apocalypse",
+        "pt-BR": "XII. — Reflexão sobre o que acaba de ser dito. Passa-se ao segundo defeito do sistema dos protestantes, que é destruir todos os caracteres marcados no Apocalipse"
       }
     },
     {
       "id": "section-013",
       "title": {
-        "fr-FR": "XIII. — Les chapitres XIII et XVII de l’Apocalypse: deux choses à considérer"
+        "fr-FR": "XIII. — Les chapitres XIII et XVII de l’Apocalypse: deux choses à considérer",
+        "pt-BR": "XIII. — Os capítulos XIII e XVII do Apocalipse: duas coisas a considerar"
       }
     },
     {
       "id": "section-014",
       "title": {
-        "fr-FR": "XIV. — Les sept têtes pour les sept formes de gouvernements. Première illusion des protestants"
+        "fr-FR": "XIV. — Les sept têtes pour les sept formes de gouvernements. Première illusion des protestants",
+        "pt-BR": "XIV. — As sete cabeças tomadas pelas sete formas de governo. Primeira ilusão dos protestantes"
       }
     },
     {
       "id": "section-015",
       "title": {
-        "fr-FR": "XV. — Incertitude des protestants et renversement prodigieux de l'histoire dans leur système"
+        "fr-FR": "XV. — Incertitude des protestants et renversement prodigieux de l'histoire dans leur système",
+        "pt-BR": "XV. — Incerteza dos protestantes e prodigiosa subversão da história no seu sistema"
       }
     },
     {
       "id": "section-016",
       "title": {
-        "fr-FR": "XVI. — Renversement de tout le système, démontré par un seul mot de l’Apocalypse"
+        "fr-FR": "XVI. — Renversement de tout le système, démontré par un seul mot de l’Apocalypse",
+        "pt-BR": "XVI. — Subversão de todo o sistema, demonstrada por uma só palavra do Apocalipse"
       }
     },
     {
       "id": "section-017",
       "title": {
-        "fr-FR": "XVII. — Illusion des ministres sur la courte durée de la septième tête"
+        "fr-FR": "XVII. — Illusion des ministres sur la courte durée de la septième tête",
+        "pt-BR": "XVII. — Ilusão dos ministros sobre a curta duração da sétima cabeça"
       }
     },
     {
       "id": "section-018",
       "title": {
-        "fr-FR": "XVIII. — Réponses des ministres Dumoulin et Jurieu; et manifeste corruption du texte sacré"
+        "fr-FR": "XVIII. — Réponses des ministres Dumoulin et Jurieu; et manifeste corruption du texte sacré",
+        "pt-BR": "XVIII. — Respostas dos ministros Dumoulin e Jurieu; e manifesta corrupção do texto sagrado"
       }
     },
     {
       "id": "section-019",
       "title": {
-        "fr-FR": "XIX. — Blasphème du ministre Jurieu"
+        "fr-FR": "XIX. — Blasphème du ministre Jurieu",
+        "pt-BR": "XIX. — Blasfêmia do ministro Jurieu"
       }
     },
     {
       "id": "section-020",
       "title": {
-        "fr-FR": "XX. — Que les protestants font dire à saint Jean sur les sept gouvernements de Rome des choses, non-seulement peu convenables, mais encore visiblement fausses"
+        "fr-FR": "XX. — Que les protestants font dire à saint Jean sur les sept gouvernements de Rome des choses, non-seulement peu convenables, mais encore visiblement fausses",
+        "pt-BR": "XX. — Que os protestantes fazem São João dizer, sobre os sete governos de Roma, coisas não somente pouco convenientes, mas ainda visivelmente falsas"
       }
     },
     {
       "id": "section-021",
       "title": {
-        "fr-FR": "XXI. — Illusion des protestants sur les dix rois qui doivent d'abord favoriser Rome, et ensuite la détruire"
+        "fr-FR": "XXI. — Illusion des protestants sur les dix rois qui doivent d'abord favoriser Rome, et ensuite la détruire",
+        "pt-BR": "XXI. — Ilusão dos protestantes sobre os dez reis que devem primeiro favorecer Roma e depois destruí-la"
       }
     },
     {
       "id": "section-022",
       "title": {
-        "fr-FR": "XXII. — Illusion sur l'explication du chapitre un, et sur la seconde bête qui y est représentée"
+        "fr-FR": "XXII. — Illusion sur l'explication du chapitre un, et sur la seconde bête qui y est représentée",
+        "pt-BR": "XXII. — Ilusão sobre a explicação do capítulo XIII e sobre a segunda besta que nele é representada"
       }
     },
     {
       "id": "section-023",
       "title": {
-        "fr-FR": "XXIII. — Réflexion sur le nom Lateinos et sur le nombre 666"
+        "fr-FR": "XXIII. — Réflexion sur le nom Lateinos et sur le nombre 666",
+        "pt-BR": "XXIII. — Reflexão sobre o nome Lateinos e sobre o número 666"
       }
     },
     {
       "id": "section-024",
       "title": {
-        "fr-FR": "XXIV. — Système des protestants sur les douze cent soixante jours de la persécution. Démonstration que ces jours ne peuvent pas être des années comme les ministres le veulent"
+        "fr-FR": "XXIV. — Système des protestants sur les douze cent soixante jours de la persécution. Démonstration que ces jours ne peuvent pas être des années comme les ministres le veulent",
+        "pt-BR": "XXIV. — Sistema dos protestantes sobre os mil duzentos e sessenta dias da perseguição. Demonstração de que esses dias não podem ser anos, como os ministros pretendem"
       }
     },
     {
       "id": "section-025",
       "title": {
-        "fr-FR": "XXV. — Contradiction du ministre Dumoulin sur le sujet des douze cent soixante jours"
+        "fr-FR": "XXV. — Contradiction du ministre Dumoulin sur le sujet des douze cent soixante jours",
+        "pt-BR": "XXV. — Contradição do ministro Dumoulin a respeito dos mil duzentos e sessenta dias"
       }
     },
     {
       "id": "section-026",
       "title": {
-        "fr-FR": "XXVI.— Plus grossière contradiction du ministre Jurieu sur le même sujet"
+        "fr-FR": "XXVI.— Plus grossière contradiction du ministre Jurieu sur le même sujet",
+        "pt-BR": "XXVI. — Contradição mais grosseira do ministro Jurieu sobre o mesmo assunto"
       }
     },
     {
       "id": "section-027",
       "title": {
-        "fr-FR": "XXVII. — En accordant aux ministres que les jours sont des années, l'embarras ne fait qu'augmenter, et ils ne savent où placer leurs douze cent soixante ans"
+        "fr-FR": "XXVII. — En accordant aux ministres que les jours sont des années, l'embarras ne fait qu'augmenter, et ils ne savent où placer leurs douze cent soixante ans",
+        "pt-BR": "XXVII. — Concedendo aos ministros que os dias são anos, o embaraço só aumenta, e eles não sabem onde situar os seus mil duzentos e sessenta anos"
       }
     },
     {
       "id": "section-028",
       "title": {
-        "fr-FR": "XXVIII. — Les ministres forcés d'imputer l'idolâtrie à l'Eglise du quatrième siècle"
+        "fr-FR": "XXVIII. — Les ministres forcés d'imputer l'idolâtrie à l'Eglise du quatrième siècle",
+        "pt-BR": "XXVIII. — Os ministros forçados a imputar a idolatria à Igreja do quarto século"
       }
     },
     {
       "id": "section-029",
       "title": {
-        "fr-FR": "XXIX. — Prodigieuse proposition du ministre Jurieu"
+        "fr-FR": "XXIX. — Prodigieuse proposition du ministre Jurieu",
+        "pt-BR": "XXIX. — Prodigiosa proposição do ministro Jurieu"
       }
     },
     {
       "id": "section-030",
       "title": {
-        "fr-FR": "XXX. — Réponse du ministre Jurieu"
+        "fr-FR": "XXX. — Réponse du ministre Jurieu",
+        "pt-BR": "XXX. — Resposta do ministro Jurieu"
       }
     },
     {
       "id": "section-031",
       "title": {
-        "fr-FR": "XXXI. — Le ministre établit le commencement de l'idolâtrie dans les miracles que Dieu fait pour confondre Julien l'Apostat"
+        "fr-FR": "XXXI. — Le ministre établit le commencement de l'idolâtrie dans les miracles que Dieu fait pour confondre Julien l'Apostat",
+        "pt-BR": "XXXI. — O ministro situa o começo da idolatria nos milagres que Deus faz para confundir Juliano, o Apóstata"
       }
     },
     {
       "id": "section-032",
       "title": {
-        "fr-FR": "XXXII. — Autre parole prodigieuse du même ministre"
+        "fr-FR": "XXXII. — Autre parole prodigieuse du même ministre",
+        "pt-BR": "XXXII. — Outra palavra prodigiosa do mesmo ministro"
       }
     },
     {
       "id": "section-033",
       "title": {
-        "fr-FR": "XXXIII. — Que les Pères que ce ministre accuse d'idolâtrie, sont de son aveu les plus grands théologiens de l'Eglise"
+        "fr-FR": "XXXIII. — Que les Pères que ce ministre accuse d'idolâtrie, sont de son aveu les plus grands théologiens de l'Eglise",
+        "pt-BR": "XXXIII. — Que os Padres que esse ministro acusa de idolatria são, por confissão dele, os maiores teólogos da Igreja"
       }
     },
     {
       "id": "section-034",
       "title": {
-        "fr-FR": "XXXIV. — Etrange idée du christianisme dans le parti protestant"
+        "fr-FR": "XXXIV. — Etrange idée du christianisme dans le parti protestant",
+        "pt-BR": "XXXIV. — Estranha ideia do cristianismo no partido protestante"
       }
     },
     {
       "id": "section-035",
       "title": {
-        "fr-FR": "XXXV. — Démonstration que, de l'aveu du ministre, il n'y a rien dans l’Apocalypse qui marque sa prétendue idolâtrie ecclésiastique, quoique rien ne s'y dût trouver davantage selon ses principes"
+        "fr-FR": "XXXV. — Démonstration que, de l'aveu du ministre, il n'y a rien dans l’Apocalypse qui marque sa prétendue idolâtrie ecclésiastique, quoique rien ne s'y dût trouver davantage selon ses principes",
+        "pt-BR": "XXXV. — Demonstração de que, por confissão do ministro, não há nada no Apocalipse que marque a sua pretensa idolatria eclesiástica, embora, segundo os seus princípios, nada devesse encontrar-se nele mais do que isso"
       }
     },
     {
       "id": "section-036",
       "title": {
-        "fr-FR": "XXXVI. — Examen d'un passage de saint Paul, où le ministre prétend trouver, après Joseph Mède, son idolâtrie régnante dans l'Eglise"
+        "fr-FR": "XXXVI. — Examen d'un passage de saint Paul, où le ministre prétend trouver, après Joseph Mède, son idolâtrie régnante dans l'Eglise",
+        "pt-BR": "XXXVI. — Exame de um passo de São Paulo em que o ministro pretende encontrar, depois de Joseph Mede, a sua idolatria reinante na Igreja"
       }
     },
     {
       "id": "section-037",
       "title": {
-        "fr-FR": "XXXVII. — Le ministre entraîne dans ses excès par le désespoir de sa cause"
+        "fr-FR": "XXXVII. — Le ministre entraîne dans ses excès par le désespoir de sa cause",
+        "pt-BR": "XXXVII. — O ministro arrastado aos seus excessos pelo desespero da sua causa"
       }
     },
     {
       "id": "section-038",
       "title": {
-        "fr-FR": "XXXVIII. — La conformité que les protestants ont imaginée entre la théologie et le culte des Pères du premier siècle et les païens, détruite par les principes"
+        "fr-FR": "XXXVIII. — La conformité que les protestants ont imaginée entre la théologie et le culte des Pères du premier siècle et les païens, détruite par les principes",
+        "pt-BR": "XXXVIII. — A conformidade que os protestantes imaginaram entre a teologia e o culto dos Padres do primeiro século e os pagãos, destruída pelos princípios"
       }
     },
     {
       "id": "section-039",
       "title": {
-        "fr-FR": "XXXIX. — Que l'interprétation des protestants brouille toutes les idées de l’Apocalypse et ne discerne ni les idolâtres, ni les saints dont parle saint Jean"
+        "fr-FR": "XXXIX. — Que l'interprétation des protestants brouille toutes les idées de l’Apocalypse et ne discerne ni les idolâtres, ni les saints dont parle saint Jean",
+        "pt-BR": "XXXIX. — Que a interpretação dos protestantes confunde todas as ideias do Apocalipse e não distingue nem os idólatras nem os santos de que fala São João"
       }
     },
     {
       "id": "section-040",
       "title": {
-        "fr-FR": "XL.— Vaines interprétations du chapitre XVI"
+        "fr-FR": "XL.— Vaines interprétations du chapitre XVI",
+        "pt-BR": "XL. — Vãs interpretações do capítulo XVI"
       }
     },
     {
       "id": "section-041",
       "title": {
-        "fr-FR": "XLI. — Sur le commandement de sortir de Babylone: qu'on ne sait ce que veut dire ce commandement, selon l'idée des protestants"
+        "fr-FR": "XLI. — Sur le commandement de sortir de Babylone: qu'on ne sait ce que veut dire ce commandement, selon l'idée des protestants",
+        "pt-BR": "XLI. — Sobre o mandamento de sair de Babilônia: que não se sabe o que quer dizer esse mandamento, segundo a ideia dos protestantes"
       }
     },
     {
       "id": "section-042",
       "title": {
-        "fr-FR": "XLII. — Question, si les protestants rebutés de l'absurdité du système de Joseph Mède et de M. Jurieu, en peuvent forger un autre plus soutenable"
+        "fr-FR": "XLII. — Question, si les protestants rebutés de l'absurdité du système de Joseph Mède et de M. Jurieu, en peuvent forger un autre plus soutenable",
+        "pt-BR": "XLII. — Questão: se os protestantes, desanimados com o absurdo do sistema de Joseph Mede e do Sr. Jurieu, podem forjar outro mais sustentável"
       }
     },
     {
       "id": "section-043",
       "title": {
-        "fr-FR": "XLIII. — Conclusion de ce qui regarde le chapitre XVIII de l’Apocalypse"
+        "fr-FR": "XLIII. — Conclusion de ce qui regarde le chapitre XVIII de l’Apocalypse",
+        "pt-BR": "XLIII. — Conclusão do que diz respeito ao capítulo XVIII do Apocalipse"
       }
     },
     {
       "id": "section-044",
       "title": {
-        "fr-FR": "XLIV. — Si les protestants peuvent admettre une double chute de Rome"
+        "fr-FR": "XLIV. — Si les protestants peuvent admettre une double chute de Rome",
+        "pt-BR": "XLIV. — Se os protestantes podem admitir uma dupla queda de Roma"
       }
     },
     {
       "id": "section-045",
       "title": {
-        "fr-FR": "XLV. — Prédiction de saint Paul, II Thess., II"
+        "fr-FR": "XLV. — Prédiction de saint Paul, II Thess., II",
+        "pt-BR": "XLV. — Predição de São Paulo, 2 Tessalonicenses 2"
       }
     },
     {
       "id": "section-046",
       "title": {
-        "fr-FR": "XLVI. — La première circonstance de la venue de l'Antéchrist mal expliquée par les protestants"
+        "fr-FR": "XLVI. — La première circonstance de la venue de l'Antéchrist mal expliquée par les protestants",
+        "pt-BR": "XLVI. — A primeira circunstância da vinda do Anticristo mal explicada pelos protestantes"
       }
     },
     {
       "id": "section-047",
       "title": {
-        "fr-FR": "XLVII. — La seconde, également mal entendue"
+        "fr-FR": "XLVII. — La seconde, également mal entendue",
+        "pt-BR": "XLVII. — A segunda, igualmente mal entendida"
       }
     },
     {
       "id": "section-048",
       "title": {
-        "fr-FR": "XLVIII. — En accordant aux protestants tout ce qu'ils demandent, ils ne concluent rien de cette parole de saint Paul: Celui qui tient"
+        "fr-FR": "XLVIII. — En accordant aux protestants tout ce qu'ils demandent, ils ne concluent rien de cette parole de saint Paul: Celui qui tient",
+        "pt-BR": "XLVIII. — Concedendo aos protestantes tudo o que pedem, nada concluem desta palavra de São Paulo: Aquele que detém"
       }
     },
     {
       "id": "section-049",
       "title": {
-        "fr-FR": "XLIX.— S'il y a quelque avantage à tirer des Pères qui font venir l'Antéchrist et le jugement à la chute de l'Empire romain"
+        "fr-FR": "XLIX.— S'il y a quelque avantage à tirer des Pères qui font venir l'Antéchrist et le jugement à la chute de l'Empire romain",
+        "pt-BR": "XLIX. — Se há alguma vantagem a tirar dos Padres que fazem vir o Anticristo e o juízo com a queda do Império romano"
       }
     },
     {
       "id": "section-050",
       "title": {
-        "fr-FR": "L. — Que le sentiment des Pères est directement contraire au système protestant, en ce qu'ils reconnaissent l'Antéchrist pour un seul homme"
+        "fr-FR": "L. — Que le sentiment des Pères est directement contraire au système protestant, en ce qu'ils reconnaissent l'Antéchrist pour un seul homme",
+        "pt-BR": "L. — Que a opinião dos Padres é diretamente contrária ao sistema protestante, por reconhecerem o Anticristo como um só homem"
       }
     },
     {
       "id": "section-051",
       "title": {
-        "fr-FR": "LI. — Que les protestants ne s'accordent ni avec les Pères, ni avec saint Paul, ni avec eux-mêmes"
+        "fr-FR": "LI. — Que les protestants ne s'accordent ni avec les Pères, ni avec saint Paul, ni avec eux-mêmes",
+        "pt-BR": "LI. — Que os protestantes não concordam nem com os Padres, nem com São Paulo, nem consigo mesmos"
       }
     },
     {
       "id": "section-052",
       "title": {
-        "fr-FR": "LII. — Froideur des allégories des protestants"
+        "fr-FR": "LII. — Froideur des allégories des protestants",
+        "pt-BR": "LII. — Frieza das alegorias dos protestantes"
       }
     },
     {
       "id": "section-053",
       "title": {
-        "fr-FR": "LIII. — Ce que l'on peut dire de certain de l'Antéchrist"
+        "fr-FR": "LIII. — Ce que l'on peut dire de certain de l'Antéchrist",
+        "pt-BR": "LIII. — O que se pode dizer de certo sobre o Anticristo"
       }
     },
     {
       "id": "section-054",
       "title": {
-        "fr-FR": "LIV. — Que le méchant de saint Paul ne peut être aucune des bêtes de saint Jean, et qu'il n'y a de rapport entre saint Paul et l’Apocalypse, que dans le chapitre XX de cette dernière prophétie"
+        "fr-FR": "LIV. — Que le méchant de saint Paul ne peut être aucune des bêtes de saint Jean, et qu'il n'y a de rapport entre saint Paul et l’Apocalypse, que dans le chapitre XX de cette dernière prophétie",
+        "pt-BR": "LIV. — Que o ímpio de São Paulo não pode ser nenhuma das bestas de São João, e que não há relação entre São Paulo e o Apocalipse senão no capítulo XX desta última profecia"
       }
     },
     {
       "id": "section-055",
       "title": {
-        "fr-FR": "LV. — Qu'il y a, selon le ministre, un autre Antéchrist à qui, malgré qu'il en ait, les paroles de saint Paul conviennent mieux"
+        "fr-FR": "LV. — Qu'il y a, selon le ministre, un autre Antéchrist à qui, malgré qu'il en ait, les paroles de saint Paul conviennent mieux",
+        "pt-BR": "LV. — Que há, segundo o ministro, outro Anticristo ao qual, mau grado seu, as palavras de São Paulo convêm melhor"
       }
     },
     {
       "id": "section-056",
       "title": {
-        "fr-FR": "LVI. — Promesse de l'auteur sur Daniel. L'explication de saint Paul, I Tim., IV, 1, déjà donnée. Conclusion de la seconde partie de cet Avertissement"
+        "fr-FR": "LVI. — Promesse de l'auteur sur Daniel. L'explication de saint Paul, I Tim., IV, 1, déjà donnée. Conclusion de la seconde partie de cet Avertissement",
+        "pt-BR": "LVI. — Promessa do autor sobre Daniel. A explicação de São Paulo, 1 Timóteo 4:1, já dada. Conclusão da segunda parte desta Advertência"
       }
     },
     {
       "id": "section-057",
       "title": {
-        "fr-FR": "LVII. — Les protestants toujours trompés par leurs prophètes"
+        "fr-FR": "LVII. — Les protestants toujours trompés par leurs prophètes",
+        "pt-BR": "LVII. — Os protestantes sempre enganados pelos seus profetas"
       }
     },
     {
       "id": "section-058",
       "title": {
-        "fr-FR": "LVIII. — Ridicules interprétations de Dumoulin. Pourquoi il s'arrête à l'année 1689"
+        "fr-FR": "LVIII. — Ridicules interprétations de Dumoulin. Pourquoi il s'arrête à l'année 1689",
+        "pt-BR": "LVIII. — Ridículas interpretações de Dumoulin. Por que ele se detém no ano de 1689"
       }
     },
     {
       "id": "section-059",
       "title": {
-        "fr-FR": "LIX. — Raisonnement de Dumoulin improuvé par M. Jurieu"
+        "fr-FR": "LIX. — Raisonnement de Dumoulin improuvé par M. Jurieu",
+        "pt-BR": "LIX. — Raciocínio de Dumoulin reprovado pelo Sr. Jurieu"
       }
     },
     {
       "id": "section-060",
       "title": {
-        "fr-FR": "LX.— Comment M. Jurieu a tâché de revenir à l'interprétation de son aïeul après l'avoir méprisée"
+        "fr-FR": "LX.— Comment M. Jurieu a tâché de revenir à l'interprétation de son aïeul après l'avoir méprisée",
+        "pt-BR": "LX. — Como o Sr. Jurieu procurou voltar à interpretação de seu avô depois de a ter desprezado"
       }
     },
     {
       "id": "section-061",
       "title": {
-        "fr-FR": "LXI. — Pourquoi cette Récapitulation, ce qu'il y faudra observer"
+        "fr-FR": "LXI. — Pourquoi cette Récapitulation, ce qu'il y faudra observer",
+        "pt-BR": "LXI. — Por que esta Recapitulação, e o que nela será preciso observar"
       }
     },
     {
       "id": "section-062",
       "title": {
-        "fr-FR": "LXII. — Première démonstration, que la destruction de la prostituée aux chap. XVII, XVIII et XIX de l’Apocalypse, par les principes des protestants, est une chose accomplie; et ainsi qu'on y cherche en vain la chute future de la Papauté"
+        "fr-FR": "LXII. — Première démonstration, que la destruction de la prostituée aux chap. XVII, XVIII et XIX de l’Apocalypse, par les principes des protestants, est une chose accomplie; et ainsi qu'on y cherche en vain la chute future de la Papauté",
+        "pt-BR": "LXII. — Primeira demonstração de que a destruição da prostituta, nos cap. XVII, XVIII e XIX do Apocalipse, é, pelos princípios dos protestantes, uma coisa cumprida; e assim que nela se procura em vão a queda futura do Papado"
       }
     },
     {
       "id": "section-063",
       "title": {
-        "fr-FR": "LXIII. — Seconde démonstration du chap. Xviii. Preuve par les protestants que l'Eglise romaine est la vraie Eglise"
+        "fr-FR": "LXIII. — Seconde démonstration du chap. Xviii. Preuve par les protestants que l'Eglise romaine est la vraie Eglise",
+        "pt-BR": "LXIII. — Segunda demonstração, do cap. XVIII. Prova pelos protestantes de que a Igreja romana é a verdadeira Igreja"
       }
     },
     {
       "id": "section-064",
       "title": {
-        "fr-FR": "LXIV. — Troisième démonstration, en ce que la Babylone, la bête et la prostituée de saint Jean ne peut pas être une Église corrompue"
+        "fr-FR": "LXIV. — Troisième démonstration, en ce que la Babylone, la bête et la prostituée de saint Jean ne peut pas être une Église corrompue",
+        "pt-BR": "LXIV. — Terceira demonstração: que a Babilônia, a besta e a prostituta de São João não podem ser uma Igreja corrompida"
       }
     },
     {
       "id": "section-065",
       "title": {
-        "fr-FR": "LXV. — Que le ministre Jurieu a senti la force de cette démonstration, et par là le faible de sa cause"
+        "fr-FR": "LXV. — Que le ministre Jurieu a senti la force de cette démonstration, et par là le faible de sa cause",
+        "pt-BR": "LXV. — Que o ministro Jurieu sentiu a força desta demonstração e, por ela, o fraco da sua causa"
       }
     },
     {
       "id": "section-066",
       "title": {
-        "fr-FR": "LXVI. — Nouvelle réflexion sur la preuve précédente, et confirmation de cette preuve"
+        "fr-FR": "LXVI. — Nouvelle réflexion sur la preuve précédente, et confirmation de cette preuve",
+        "pt-BR": "LXVI. — Nova reflexão sobre a prova precedente, e confirmação desta prova"
       }
     },
     {
       "id": "section-067",
       "title": {
-        "fr-FR": "LXVII. — Quatrième démonstration par les principes généraux. Les persécutions de l’Apocalypse très-courtes, selon saint Jean. Ce que c'est que le peu de temps des ministres, qui dure douze cent soixante ans. Illusion des jours prophétiques. Confusion, absurdité et impiété manifeste"
+        "fr-FR": "LXVII. — Quatrième démonstration par les principes généraux. Les persécutions de l’Apocalypse très-courtes, selon saint Jean. Ce que c'est que le peu de temps des ministres, qui dure douze cent soixante ans. Illusion des jours prophétiques. Confusion, absurdité et impiété manifeste",
+        "pt-BR": "LXVII. — Quarta demonstração pelos princípios gerais. As perseguições do Apocalipse brevíssimas, segundo São João. O que é o pouco tempo dos ministros, que dura mil duzentos e sessenta anos. Ilusão dos dias proféticos. Confusão, absurdo e impiedade manifesta"
       }
     },
     {
       "id": "section-068",
       "title": {
-        "fr-FR": "LXVIII. — Que les protestants ne se sauvent pas en prenant un autre système que M. Jurieu"
+        "fr-FR": "LXVIII. — Que les protestants ne se sauvent pas en prenant un autre système que M. Jurieu",
+        "pt-BR": "LXVIII. — Que os protestantes não se salvam adotando outro sistema que não o do Sr. Jurieu"
       }
     },
     {
       "id": "section-069",
       "title": {
-        "fr-FR": "LXIX.— Cinquième et dernière démonstration par les principes généraux"
+        "fr-FR": "LXIX.— Cinquième et dernière démonstration par les principes généraux",
+        "pt-BR": "LXIX. — Quinta e última demonstração pelos princípios gerais"
       }
     },
     {
       "id": "section-070",
       "title": {
-        "fr-FR": "LXX. — Quels saints et quels martyrs les protestants ont trouvé dans l’Apocalypse, et qu'à la fin ils sont obligés de les dégrader. Passage exprès du ministre Jurieu"
+        "fr-FR": "LXX. — Quels saints et quels martyrs les protestants ont trouvé dans l’Apocalypse, et qu'à la fin ils sont obligés de les dégrader. Passage exprès du ministre Jurieu",
+        "pt-BR": "LXX. — Que santos e que mártires os protestantes encontraram no Apocalipse, e que no fim são obrigados a degradá-los. Passo expresso do ministro Jurieu"
       }
     },
     {
       "id": "section-071",
       "title": {
-        "fr-FR": "LXXI. — Preuves tirées des chapitres particuliers. Abrégé de celles du chap. XI, où l'on commence à comparer notre système avec celui des protestais. Illusions pitoyables du ministre Jurieu sur les deux témoins"
+        "fr-FR": "LXXI. — Preuves tirées des chapitres particuliers. Abrégé de celles du chap. XI, où l'on commence à comparer notre système avec celui des protestais. Illusions pitoyables du ministre Jurieu sur les deux témoins",
+        "pt-BR": "LXXI. — Provas tiradas dos capítulos particulares. Resumo das do cap. XI, onde se começa a comparar o nosso sistema com o dos protestantes. Ilusões lamentáveis do ministro Jurieu sobre as duas testemunhas"
       }
     },
     {
       "id": "section-072",
       "title": {
-        "fr-FR": "LXXII. — Abrégé des preuves du chap. XII. Confirmation convaincante de celle qui détruit les douze cent soixante ans. Le système protestant se dénient de tous côtés"
+        "fr-FR": "LXXII. — Abrégé des preuves du chap. XII. Confirmation convaincante de celle qui détruit les douze cent soixante ans. Le système protestant se dénient de tous côtés",
+        "pt-BR": "LXXII. — Resumo das provas do cap. XII. Confirmação convincente da que destrói os mil duzentos e sessenta anos. O sistema protestante desmente-se por todos os lados"
       }
     },
     {
       "id": "section-073",
       "title": {
-        "fr-FR": "LXXIII. — La bête aux sept têtes et aux dix cornes, et les sept formes de gouvernement ruinées par de nouvelles remarques"
+        "fr-FR": "LXXIII. — La bête aux sept têtes et aux dix cornes, et les sept formes de gouvernement ruinées par de nouvelles remarques",
+        "pt-BR": "LXXIII. — A besta de sete cabeças e dez chifres, e as sete formas de governo arruinadas por novas observações"
       }
     },
     {
       "id": "section-074",
       "title": {
-        "fr-FR": "LXXIV. — Suite du chapitre XIII. La bête qui meurt et qui revit, n'a point de sens chez les protestants"
+        "fr-FR": "LXXIV. — Suite du chapitre XIII. La bête qui meurt et qui revit, n'a point de sens chez les protestants",
+        "pt-BR": "LXXIV. — Continuação do capítulo XIII. A besta que morre e revive não tem sentido entre os protestantes"
       }
     },
     {
       "id": "section-075",
       "title": {
-        "fr-FR": "LXXV. — Autre inconvénient du système. Il faut trouver au chapitre XIII pour une troisième fois les douze cent soixante ans"
+        "fr-FR": "LXXV. — Autre inconvénient du système. Il faut trouver au chapitre XIII pour une troisième fois les douze cent soixante ans",
+        "pt-BR": "LXXV. — Outro inconveniente do sistema. É preciso encontrar no capítulo XIII, pela terceira vez, os mil duzentos e sessenta anos"
       }
     },
     {
       "id": "section-076",
       "title": {
-        "fr-FR": "LXXVI. — Suite du même chapitre. La seconde bête. Dix caractères exclusifs du Pape. Deux défauts sur le nombre de six cent soixante-six"
+        "fr-FR": "LXXVI. — Suite du même chapitre. La seconde bête. Dix caractères exclusifs du Pape. Deux défauts sur le nombre de six cent soixante-six",
+        "pt-BR": "LXXVI. — Continuação do mesmo capítulo. A segunda besta. Dez caracteres que excluem o Papa. Dois defeitos acerca do número seiscentos e sessenta e seis"
       }
     },
     {
       "id": "section-077",
       "title": {
-        "fr-FR": "LXXVII. — Les chapitres XIV, XV et XVI"
+        "fr-FR": "LXXVII. — Les chapitres XIV, XV et XVI",
+        "pt-BR": "LXXVII. — Os capítulos XIV, XV e XVI"
       }
     },
     {
       "id": "section-078",
       "title": {
-        "fr-FR": "LXXVIII. — La fin du chapitre XVII avec les suites, où le système protestant se dément le plus"
+        "fr-FR": "LXXVIII. — La fin du chapitre XVII avec les suites, où le système protestant se dément le plus",
+        "pt-BR": "LXXVIII. — O fim do capítulo XVII com o que se segue, onde o sistema protestante mais se desmente"
       }
     },
     {
       "id": "section-079",
       "title": {
-        "fr-FR": "LXXIX. L'explication protestante n'entre qu'avec violence dans les esprits, et c'est l'ouvrage de la haine"
+        "fr-FR": "LXXIX. L'explication protestante n'entre qu'avec violence dans les esprits, et c'est l'ouvrage de la haine",
+        "pt-BR": "LXXIX. — A explicação protestante só entra à força nos espíritos, e é obra do ódio"
       }
     },
     {
       "id": "section-080",
       "title": {
-        "fr-FR": "LXXX. — Abrégé des preuves contre l'interprétation des protestants sur la II aux Thess., II"
+        "fr-FR": "LXXX. — Abrégé des preuves contre l'interprétation des protestants sur la II aux Thess., II",
+        "pt-BR": "LXXX. — Resumo das provas contra a interpretação dos protestantes sobre 2 Tessalonicenses 2"
       }
     },
     {
       "id": "section-081",
       "title": {
-        "fr-FR": "LXXXI. — Caractères de l'Antéchrist dans les ministres. Leurs allégories tournées contre eux"
+        "fr-FR": "LXXXI. — Caractères de l'Antéchrist dans les ministres. Leurs allégories tournées contre eux",
+        "pt-BR": "LXXXI. — Caracteres do Anticristo nos ministros. As suas alegorias voltadas contra eles"
       }
     },
     {
       "id": "section-082",
       "title": {
-        "fr-FR": "LXXXII. — Contradiction manifeste du ministre Jurieu sur le sujet de l'Antéchrist de saint Paul"
+        "fr-FR": "LXXXII. — Contradiction manifeste du ministre Jurieu sur le sujet de l'Antéchrist de saint Paul",
+        "pt-BR": "LXXXII. — Contradição manifesta do ministro Jurieu a respeito do Anticristo de São Paulo"
       }
     },
     {
       "id": "section-083",
       "title": {
-        "fr-FR": "LXXXIII. — Pitoyables extrémités où s'engagent les protestants. Conclusion de ce discours"
+        "fr-FR": "LXXXIII. — Pitoyables extrémités où s'engagent les protestants. Conclusion de ce discours",
+        "pt-BR": "LXXXIII. — Lamentáveis extremos a que se arrastam os protestantes. Conclusão deste discurso"
       }
     }
   ]

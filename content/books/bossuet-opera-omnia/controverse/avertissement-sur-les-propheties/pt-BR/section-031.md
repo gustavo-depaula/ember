@@ -1,0 +1,9 @@
+# XXXI. — O ministro situa o começo da idolatria nos milagres que Deus faz para confundir Juliano, o Apóstata
+
+Em verdade, meus Irmãos, não é possível que encareis distintamente o que os vossos doutores são obrigados a dizer-vos para encontrar no quarto século a sua pretensa idolatria na Igreja de Jesus Cristo. Poderíeis ouvir sem horror estas palavras do vosso ministro? “Durante quase trezentos e cinquenta anos, diz ele, não se tinha ouvido falar de nenhum milagre feito pelas relíquias;
+
+mas, sob o reinado de Juliano, o Apóstata, o mártir Bábilas, enterrado num subúrbio de Antioquia chamado Dafne, cem anos depois da sua morte, lembrou-se de fazer milagres[^1].” Palavras tão desdenhosas, com que se tratam os santos mártires, nunca vos abrirão os olhos? Mas não se ousou dizer-vos tudo, com medo de vos fazer ver demasiada impiedade no discurso que acabais de ouvir: calaram-vos que esses milagres do santo mártir Bábilas, de que se zomba, tinham sido feitos para confundir o falso oráculo de Apolo, que Juliano, o Apóstata, ia consultar. Esse ímpio ficou aterrado; toda a Igreja foi edificada e aprendeu a desprezar as ameaças de um príncipe infiel: todos os santos, de comum acordo, louvaram a Deus pela glória que dera aos seus mártires, que esse apóstata tratava de miseráveis escravos e de celerados. Não sei quando os milagres são necessários, se não for nessas ocasiões; e estes tiveram tanto brilho que os próprios pagãos não os calaram[^2]. Mas tudo isso é joguete do vosso ministro; e, para cúmulo de impiedade, acrescenta: “Assim a corrupção do cristianismo começou no mesmo lugar onde os fiéis tinham começado a ser chamados cristãos, isto é, em Antioquia.” Em verdade, é-se cristão quando se faz começar a corrupção e a idolatria nos milagres que Deus faz para confundir um príncipe que reerguia os ídolos abatidos?
+
+[^1]: Jur., *Cumpr.*, 1ª parte, cap. XI, p. 203.
+
+[^2]: *Am. Marc.*

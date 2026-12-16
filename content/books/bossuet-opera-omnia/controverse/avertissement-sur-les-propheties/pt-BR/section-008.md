@@ -1,0 +1,3 @@
+# VIII. — Evidência da demonstração precedente
+
+Daí resulta este raciocínio. São João quis dar à besta que nos mostrou caracteres pelos quais se pudesse reconhecê-la: provo-o. Quis que se conhecesse Roma; caracterizou-a tão bem que não há ninguém que não creia vê-la na sua situação, pelos seus sete montes, e na sua dignidade, pelo seu império sobre todos os reis da terra. Se tivesse querido marcar a Igreja, não a teria designado menos claramente: ora, em todo o seu *Apocalipse* não se encontra uma só palavra que marque a besta nem a prostituta como uma igreja corrompida. Logo, demonstrativamente, não é isso o que ele quis marcar.
