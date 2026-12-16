@@ -1,13 +1,9 @@
 import { AsyncLocalStorage } from 'node:async_hooks'
 import i18n from '@/lib/i18n'
 
-import { type Locale, localePrefix, locales } from './locales'
+import { htmlLang, jurisdiction, type Locale, localePrefix, locales } from './locales'
 
-export { type Locale, localePrefix, locales }
-// The site has no reader's settings: each edition follows the calendar of the
-// country it is written for.
-export const jurisdiction: Record<Locale, string> = { 'en-US': 'US', 'pt-BR': 'BR' }
-export const htmlLang: Record<Locale, string> = { 'en-US': 'en', 'pt-BR': 'pt-BR' }
+export { htmlLang, jurisdiction, type Locale, localePrefix, locales }
 
 // The app's content code reads one global `i18n.language`. Pages of both
 // languages render in the same process, so the "current language" is scoped

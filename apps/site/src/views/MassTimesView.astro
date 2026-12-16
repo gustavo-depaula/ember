@@ -1,6 +1,6 @@
 ---
-import enUS from '@/lib/i18n/locales/en-US'
-import ptBR from '@/lib/i18n/locales/pt-BR'
+import enUS from '@/lib/i18n/locales/massTimes/en-US'
+import ptBR from '@/lib/i18n/locales/massTimes/pt-BR'
 import ChurchChanges from '~/components/ChurchChanges.astro'
 import Base from '~/layouts/Base.astro'
 import type { Locale } from '~/lib/locale'
@@ -17,7 +17,7 @@ interface Props {
 }
 
 const { locale, alternates, church } = Astro.props
-const strings = (locale === 'pt-BR' ? ptBR : enUS).massTimes
+const strings = locale === 'pt-BR' ? ptBR : enUS
 const t = makeT('massTimes', strings)
 const pt = locale === 'pt-BR'
 // This language's countries; with one, its states straight away.

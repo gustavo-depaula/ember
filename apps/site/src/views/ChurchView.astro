@@ -1,7 +1,7 @@
 ---
 import { formatDistanceKm } from '@/features/mass-times/format'
-import enUS from '@/lib/i18n/locales/en-US'
-import ptBR from '@/lib/i18n/locales/pt-BR'
+import enUS from '@/lib/i18n/locales/massTimes/en-US'
+import ptBR from '@/lib/i18n/locales/massTimes/pt-BR'
 import ChurchChanges from '~/components/ChurchChanges.astro'
 import Base from '~/layouts/Base.astro'
 import type { Locale } from '~/lib/locale'
@@ -21,7 +21,7 @@ interface Props {
 }
 
 const { locale, alternates, id, noindex } = Astro.props
-const t = makeT('massTimes', (locale === 'pt-BR' ? ptBR : enUS).massTimes)
+const t = makeT('massTimes', locale === 'pt-BR' ? ptBR : enUS)
 const pt = locale === 'pt-BR'
 const found = await churchById(id)
 if (!found) throw new Error(`Church ${id} is not in the directory`)

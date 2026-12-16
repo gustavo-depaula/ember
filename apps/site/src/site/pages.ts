@@ -32,6 +32,7 @@ import {
   officeHours,
   publishedDevDocs,
 } from '~/routes'
+import { stableChunks } from '../../scripts/stable-chunks.mjs'
 
 export type Page =
   | { view: 'home' }
@@ -312,7 +313,16 @@ export function listPages(): Promise<PageEntry[]> {
 
 const router = 'apps/site/src/pages/[...path].astro'
 // Read by every page besides its view: the router, the build's settings and the dependencies.
-const shared = [router, 'apps/site/astro.config.mjs', 'apps/site/seam.mjs', 'pnpm-lock.yaml']
+const shared = [
+  router,
+  'apps/site/astro.config.mjs',
+  'apps/site/seam.mjs',
+  'apps/site/scripts/stable-chunks.mjs',
+  'pnpm-lock.yaml',
+]
+// A page names these by a fixed name (scripts/stable-chunks.mjs), so what they reach never
+// changes it: the walk stops at them.
+const fixedNames = new Set(Object.keys(stableChunks))
 
 const sha = (...parts: string[]) => {
   const hash = createHash('sha256')
@@ -373,7 +383,7 @@ function codeDigests(graph: Record<string, string[]>): Map<string, string> {
     const queue = [file]
     while (queue.length) {
       const next = queue.pop() as string
-      if (reached.has(next)) continue
+      if (reached.has(next) || fixedNames.has(next)) continue
       reached.add(next)
       queue.push(...(graph[next] ?? []))
     }

@@ -4,6 +4,7 @@ process.env.TZ ??= 'America/Sao_Paulo'
 import { readFileSync } from 'node:fs'
 import { defineConfig } from 'astro/config'
 import { moduleGraph } from './scripts/module-graph.mjs'
+import { stableChunkNames } from './scripts/stable-chunks.mjs'
 import { devCorpus, platformSeam, rruleEsm } from './seam.mjs'
 
 // A planned build (scripts/plan-build.mjs) records the source files' imports for src/site/pages.ts.
@@ -17,7 +18,12 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { format: 'directory' },
   vite: {
-    plugins: [platformSeam(), devCorpus(), ...(plan ? [moduleGraph(plan.graphFile)] : [])],
+    plugins: [
+      platformSeam(),
+      devCorpus(),
+      stableChunkNames(),
+      ...(plan ? [moduleGraph(plan.graphFile)] : []),
+    ],
     define: {
       __DEV__: 'false',
       // Read by the account code the browser runs (features/sync); unset means production.
