@@ -23,8 +23,16 @@ export function resolveRepeat(
   resolveSection: SectionResolver,
 ): RenderedSection[] {
   if ('from' in section) {
-    const fromPath = substituteTemplateVars(section.from, composeVars(context), ec.contentLanguage)
-    const value = resolvePath(context, fromPath)
+    // Inside a cycle, `from: "{{list}}"` has already been swapped for the
+    // day's own list (a whole-string var keeps its value), so it arrives here
+    // as the array itself: a day can carry one score, or none.
+    const from: unknown = section.from
+    const value = Array.isArray(from)
+      ? from
+      : resolvePath(
+          context,
+          substituteTemplateVars(section.from, composeVars(context), ec.contentLanguage),
+        )
     const entries = (Array.isArray(value) ? value : []) as RepeatEntry[]
     if (!entries.length) return []
 

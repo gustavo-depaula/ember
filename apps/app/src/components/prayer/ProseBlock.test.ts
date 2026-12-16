@@ -43,6 +43,11 @@ describe('parseMarkdown', () => {
     ])
   })
 
+  it('keeps the number a passage of a numbered text opens on', () => {
+    const [list] = parseMarkdown('11. For some of them, beholding Him in glory')
+    expect(list).toMatchObject({ type: 'list', ordered: true, start: 11 })
+  })
+
   it('parses ordered list with N.° prefix', () => {
     const result = parseMarkdown('1.° Primeiro\n2.° Segundo')
     expect(result).toEqual([

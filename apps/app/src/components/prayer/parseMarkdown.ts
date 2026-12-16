@@ -2,7 +2,9 @@ export type ProseNode =
   | { type: 'paragraph'; children: InlineNode[] }
   | { type: 'heading'; level: number; text: string }
   | { type: 'blockquote'; children: InlineNode[] }
-  | { type: 'list'; ordered: boolean; items: InlineNode[][] }
+  // `start` is the number an ordered list opens on: a passage of a numbered
+  // text begins at its own section ("11."), not at 1.
+  | { type: 'list'; ordered: boolean; start?: number; items: InlineNode[][] }
   | { type: 'image'; src: string; alt: string }
 
 export type InlineNode =
@@ -61,6 +63,7 @@ export function parseMarkdown(markdown: string): ProseNode[] {
   let blockquoteLines: string[] = []
   let listItems: InlineNode[][] = []
   let listOrdered = false
+  let listStart: number | undefined
 
   function flushParagraph() {
     if (paragraph.length > 0) {
@@ -80,9 +83,15 @@ export function parseMarkdown(markdown: string): ProseNode[] {
 
   function flushList() {
     if (listItems.length > 0) {
-      nodes.push({ type: 'list', ordered: listOrdered, items: listItems })
+      nodes.push({
+        type: 'list',
+        ordered: listOrdered,
+        ...(listOrdered && listStart !== undefined && listStart !== 1 ? { start: listStart } : {}),
+        items: listItems,
+      })
       listItems = []
       listOrdered = false
+      listStart = undefined
     }
   }
 
@@ -143,12 +152,13 @@ export function parseMarkdown(markdown: string): ProseNode[] {
       continue
     }
 
-    const orderedMatch = trimmed.match(/^\d+\.[°ª]?\s+(?![-—–])(.+)$/)
+    const orderedMatch = trimmed.match(/^(\d+)\.[°ª]?\s+(?![-—–])(.+)$/)
     if (orderedMatch) {
       flushParagraph()
       if (listItems.length > 0 && !listOrdered) flushList()
+      if (listItems.length === 0) listStart = Number(orderedMatch[1])
       listOrdered = true
-      listItems.push(parseInline(stripFootnoteRefs(orderedMatch[1])))
+      listItems.push(parseInline(stripFootnoteRefs(orderedMatch[2])))
       continue
     }
 

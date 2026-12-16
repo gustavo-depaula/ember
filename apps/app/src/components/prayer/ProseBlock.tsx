@@ -108,7 +108,7 @@ export function ProseBlock({ text }: { text: BilingualText }) {
                   <ProseParagraph
                     key={j}
                     nodes={item}
-                    marker={node.ordered ? `${j + 1}. ` : '• '}
+                    marker={node.ordered ? `${(node.start ?? 1) + j}. ` : '• '}
                   />
                 ))}
               </YStack>
