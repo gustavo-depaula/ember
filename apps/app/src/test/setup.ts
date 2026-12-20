@@ -5,6 +5,7 @@
  */
 
 import '@testing-library/jest-dom/vitest'
+import { createRequire } from 'node:module'
 import { cleanup, configure as configureTestingLibrary } from '@testing-library/react'
 
 // `findBy*` defaults to a 1s timeout, independent of a test's own budget.
@@ -16,6 +17,14 @@ import 'fake-indexeddb/auto'
 import { afterEach, beforeAll, vi } from 'vitest'
 
 import { installHearthFetch } from './hearth-local'
+
+// A screen's `require('….jpg')` is Metro's, an asset id; Node would run the file.
+const { extensions } = createRequire(import.meta.url)
+for (const image of ['.jpg', '.png', '.webp']) {
+  extensions[image] = (module) => {
+    module.exports = 1
+  }
+}
 
 // expo-modules-core's EventEmitter reads from `globalThis.expo.EventEmitter`,
 // which is installed by Expo's native bootstrapping — absent in jsdom. Provide

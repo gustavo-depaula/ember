@@ -83,6 +83,9 @@ export function PracticeFlowView({
   const router = useRouter()
   const { manifest, flow, flowQuery, programDay } = usePractice(practiceId, programDayProp)
 
+  // A program's day opened from its contents to be read, not prayed today.
+  const readDay = readOnly ? programDayProp : undefined
+
   const status = derivePracticeFlowStatus({
     manifest,
     flow,
@@ -94,7 +97,7 @@ export function PracticeFlowView({
     case 'loading':
       // derivePracticeFlowStatus guarantees manifest is defined here.
       if (!manifest) return null
-      return <PracticeLoading manifest={manifest} />
+      return <PracticeLoading manifest={manifest} readDay={readDay} />
     case 'missing':
       return <PracticeMissing onBack={() => router.back()} />
     case 'content-error':
@@ -107,6 +110,7 @@ export function PracticeFlowView({
           manifest={manifest}
           practiceId={practiceId}
           programDay={programDay}
+          readDay={readDay}
           readOnly={readOnly}
           sections={contentQuery.data?.primitives ?? noSections}
           completion={completion}
@@ -120,6 +124,7 @@ function PracticeReady({
   manifest,
   practiceId,
   programDay,
+  readDay,
   readOnly,
   sections,
   completion,
@@ -128,6 +133,7 @@ function PracticeReady({
   manifest: PracticeManifest
   practiceId: string
   programDay: number | undefined
+  readDay: number | undefined
   readOnly: boolean
   sections: PracticeContent['primitives']
   completion: CompletionApi
@@ -140,6 +146,7 @@ function PracticeReady({
   const isFutureDate = now.getTime() > realToday.getTime()
   const readingMargin = useReadingMargin()
   const practiceName = localizeContent(manifest.name)
+  const caption = usePageCaption(manifest, readDay)
   const actions = usePracticeActions(manifest)
   const canComplete = manifest.completion !== 'manual' && !isFutureDate && !readOnly
   // Following the Mass in the pew: when you're at a church, the Amém can say where too.
@@ -207,7 +214,7 @@ function PracticeReady({
                 <YStack gap="$lg" paddingVertical="$lg">
                   <PracticeHeader
                     name={practiceName}
-                    caption={formatLocalized(now, t('practice.headerDate')).toLocaleLowerCase()}
+                    caption={caption}
                     variant={<PracticeVariant actions={actions} />}
                     // The tools rail carries these where it is shown.
                     actions={rails ? undefined : <PracticeActionIcons actions={actions} />}
@@ -299,13 +306,31 @@ function PracticeReady({
   )
 }
 
+// The day the page is for. A program's day opened to be read is that day of the
+// program, whatever today is: today's date over it would say it is today's.
+function usePageCaption(manifest: PracticeManifest, readDay: number | undefined) {
+  const { t } = useTranslation()
+  const now = useViewedDay()
+  const caption =
+    manifest.program && readDay !== undefined
+      ? t('program.dayOf', { day: readDay + 1, total: manifest.program.totalDays })
+      : formatLocalized(now, t('practice.headerDate'))
+  return caption.toLocaleLowerCase()
+}
+
 // The real header over a skeleton of the page, so nothing above the fold moves
 // when the prayers arrive. External fetches (Compendium → vatican.va, Bible
 // chapters → a publisher's site) can hold this for several seconds.
-function PracticeLoading({ manifest }: { manifest: PracticeManifest }) {
+function PracticeLoading({
+  manifest,
+  readDay,
+}: {
+  manifest: PracticeManifest
+  readDay: number | undefined
+}) {
   const { t } = useTranslation()
   const router = useRouter()
-  const now = useViewedDay()
+  const caption = usePageCaption(manifest, readDay)
   const readingMargin = useReadingMargin()
   const actions = usePracticeActions(manifest)
   return (
@@ -314,7 +339,7 @@ function PracticeLoading({ manifest }: { manifest: PracticeManifest }) {
         <YStack gap="$lg" paddingVertical="$lg">
           <PracticeHeader
             name={localizeContent(manifest.name)}
-            caption={formatLocalized(now, t('practice.headerDate')).toLocaleLowerCase()}
+            caption={caption}
             variant={<PracticeVariant actions={actions} />}
             actions={<PracticeActionIcons actions={actions} />}
             onBack={() => router.back()}

@@ -251,6 +251,8 @@ function ProgramDetail() {
         ? traditional
         : (pickedStart ?? (near && traditional ? traditional : todayStr))
     // Only the feast's own days come round again; begun on another, it's prayed once.
+    const dayDate = (i: number) =>
+      dated ? format(addDays(parseISO(start), i), 'yyyy-MM-dd') : undefined
     const canStand = !!traditional && start === traditional
     return (
       <ScreenLayout>
@@ -292,8 +294,9 @@ function ProgramDetail() {
                 numeral={numeral(i)}
                 name={dayName(i)}
                 state={unbegunDay}
-                date={dated ? format(addDays(parseISO(start), i), 'yyyy-MM-dd') : undefined}
-                a11yState={t('program.upcoming')}
+                date={dayDate(i)}
+                isToday={dayDate(i) === todayStr}
+                a11yState={t(dayDate(i) === todayStr ? 'program.today' : 'program.upcoming')}
                 onPress={() =>
                   router.push({
                     pathname: '/pray/[practiceId]',
@@ -488,23 +491,31 @@ function ProgramDetail() {
         <Fleuron />
 
         <YStack>
-          {(totalDays <= windowSize ? states.map((_, i) => i) : shown)
-            .filter((i) => isComplete || ended || needsRestart || i !== programDay)
-            .map((i) => (
-              <DayLine
-                key={i}
-                numeral={numeral(i)}
-                name={dayName(i)}
-                state={states[i]}
-                date={dates[i]}
-                a11yState={(() => {
-                  if (states[i].isCompleted) return t('program.completed')
-                  if (states[i].isMissed) return t('program.missed')
-                  return t('program.upcoming')
-                })()}
-                onPress={canOpen ? () => openDay(i) : undefined}
-              />
-            ))}
+          {shown.map((i) => (
+            <DayLine
+              key={i}
+              numeral={numeral(i)}
+              name={dayName(i)}
+              state={states[i]}
+              date={dates[i]}
+              isToday={dates[i] === todayStr}
+              a11yState={(() => {
+                if (states[i].isCompleted) return t('program.completed')
+                if (states[i].isMissed) return t('program.missed')
+                return t(dates[i] === todayStr ? 'program.today' : 'program.upcoming')
+              })()}
+              onPress={
+                canOpen
+                  ? () =>
+                      openDay(
+                        i,
+                        // Today's, once prayed, is only read again.
+                        dates[i] === todayStr && states[i].isCompleted ? 'read' : undefined,
+                      )
+                  : undefined
+              }
+            />
+          ))}
         </YStack>
 
         {slot && slotSchedule?.type === 'fixed-program' && manifest.program.ends ? (

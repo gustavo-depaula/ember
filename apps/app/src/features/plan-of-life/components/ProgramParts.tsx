@@ -54,12 +54,14 @@ export function Fleuron() {
 }
 
 // A line of the contents: numeral, the day's name, a dotted leader, and the
-// date it falls on — or the star once it's prayed.
+// date it falls on — or the star once it's prayed. Today's is set in gold and
+// says so.
 export function DayLine({
   numeral,
   name,
   state,
   date,
+  isToday = false,
   trailing,
   a11yState,
   onPress,
@@ -68,6 +70,7 @@ export function DayLine({
   name: string
   state: DayState
   date?: string
+  isToday?: boolean
   /** Stands in for the date: a round's several days on one line. */
   trailing?: string
   a11yState: string
@@ -91,7 +94,7 @@ export function DayLine({
           textAlign="left"
           fontSize="$2"
           minWidth={40}
-          tone="muted"
+          {...(isToday ? { color: '$accent' } : { tone: 'muted' as const })}
         >
           {numeral}
         </Typography>
@@ -99,7 +102,7 @@ export function DayLine({
           fontSize="$3"
           numberOfLines={1}
           flexShrink={1}
-          tone={faded ? 'muted' : 'default'}
+          {...(isToday ? { color: '$accent' } : { tone: faded ? 'muted' : 'default' })}
         >
           {name}
         </Typography>
@@ -121,6 +124,10 @@ export function DayLine({
         ) : state.isMissed ? (
           <Typography fontSize="$1" tone="muted" fontStyle="italic">
             {missedLabel}
+          </Typography>
+        ) : isToday ? (
+          <Typography fontSize="$1" color="$accent" fontStyle="italic">
+            {t('program.today')}
           </Typography>
         ) : (
           <Typography fontSize="$1" tone="muted">

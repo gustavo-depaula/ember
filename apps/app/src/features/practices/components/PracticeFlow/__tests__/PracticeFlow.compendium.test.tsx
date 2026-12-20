@@ -43,9 +43,9 @@ vi.mock('@/sources/ccc-compendium', async (importOriginal) => {
 import { renderApp } from '@/test/renderApp'
 
 describe('PracticeFlow — compendium (program practice)', () => {
-  it('renders day 1 (Qs 1..6) via cycle → include on a fresh program', async () => {
+  it('renders day 1 (Qs 1..6) via cycle → include on its first day', async () => {
     const { screen } = await renderApp({
-      route: '/pray/compendium',
+      route: '/pray/compendium?programDay=0',
       fixtures: { now: '2026-05-17' },
       routes: [
         {

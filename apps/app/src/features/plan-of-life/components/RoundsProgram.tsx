@@ -146,7 +146,7 @@ export function RoundsProgram({ manifest }: { manifest: PracticeManifest }) {
       ? t('program.completed')
       : s.isMissed
         ? t('program.missed')
-        : t('program.upcoming')
+        : t(s.isCurrent ? 'program.today' : 'program.upcoming')
 
   const caption = (() => {
     if (!joined) return manifest.subtitle ? localizeContent(manifest.subtitle) : undefined
@@ -288,19 +288,18 @@ export function RoundsProgram({ manifest }: { manifest: PracticeManifest }) {
 
         <YStack>
           {joined
-            ? days.map((d, i) =>
-                !over && begun && i === focus ? null : (
-                  <DayLine
-                    key={d}
-                    numeral={roman(i + 1)}
-                    name={dayName(i)}
-                    state={states[i]}
-                    date={d}
-                    a11yState={a11yState(states[i])}
-                    onPress={() => openDay(i, d !== todayStr || states[i].isCompleted)}
-                  />
-                ),
-              )
+            ? days.map((d, i) => (
+                <DayLine
+                  key={d}
+                  numeral={roman(i + 1)}
+                  name={dayName(i)}
+                  state={states[i]}
+                  date={d}
+                  isToday={d === todayStr}
+                  a11yState={a11yState(states[i])}
+                  onPress={() => openDay(i, d !== todayStr || states[i].isCompleted)}
+                />
+              ))
             : // Before it's joined, the year: each round and its days.
               year.map((r, i) => (
                 <DayLine

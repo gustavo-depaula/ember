@@ -103,13 +103,25 @@ function matchRoute(
 }
 
 type Router = {
-  push: (href: string) => void
-  replace: (href: string) => void
-  navigate: (href: string) => void
+  push: (href: Href) => void
+  replace: (href: Href) => void
+  navigate: (href: Href) => void
   back: () => void
 }
 
-function parseHref(href: string): { path: string; query: Record<string, string> } {
+type Href = string | { pathname: string; params?: Record<string, string> }
+
+function parseHref(target: Href): { path: string; query: Record<string, string> } {
+  if (typeof target !== 'string') {
+    const query = { ...target.params }
+    const path = target.pathname.replace(/\[([^\]]+)\]/g, (_, key: string) => {
+      const value = query[key] ?? ''
+      delete query[key]
+      return encodeURIComponent(value)
+    })
+    return { path, query }
+  }
+  const href = target
   const [path, queryStr] = href.split('?')
   const query: Record<string, string> = {}
   if (queryStr) {
@@ -161,7 +173,7 @@ export function usePathname(): string {
   return useRouterStore((s) => s.path)
 }
 
-export function Redirect({ href }: { href: string }) {
+export function Redirect({ href }: { href: Href }) {
   const router = useRouter()
   router.replace(href)
   return undefined
