@@ -30,7 +30,7 @@ import * as SplashScreen from 'expo-splash-screen'
 import { StatusBar } from 'expo-status-bar'
 import * as SystemUI from 'expo-system-ui'
 import { useEffect, useState } from 'react'
-import { Appearance, InteractionManager, LogBox, useColorScheme } from 'react-native'
+import { Appearance, LogBox, useColorScheme } from 'react-native'
 import { GestureHandlerRootView } from 'react-native-gesture-handler'
 import { KeyboardProvider } from 'react-native-keyboard-controller'
 import { TamaguiProvider } from 'tamagui'
@@ -277,7 +277,7 @@ export default function RootLayout() {
           .then(() => cancelRetiredMassReminders())
           .catch((err) => console.error('[startup] notification setup failed', err))
 
-        InteractionManager.runAfterInteractions(() => {
+        requestIdleCallback(() => {
           loadCatalogFromHearth()
             // A fresher catalog may bring a merge the plan hasn't followed yet.
             .then(() => foldMergedPractices())

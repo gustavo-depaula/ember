@@ -35,7 +35,7 @@ export async function saveBackup(log: string): Promise<void> {
   const name = fileName()
   const fs = require('expo-file-system') as typeof import('expo-file-system')
   new fs.Directory(fs.Paths.document, 'backups/').create({ intermediates: true, idempotent: true })
-  new fs.File(fs.Paths.document, `backups/${name}`).write(pack(log))
+  await new fs.File(fs.Paths.document, `backups/${name}`).write(pack(log))
 }
 
 /**
@@ -55,11 +55,11 @@ export async function exportBackup(): Promise<boolean> {
       throw err
     })
     if (!folder) return false
-    folder.createFile(name, fileType).write(file)
+    await folder.createFile(name, fileType).write(file)
     return true
   }
   const shared = new fs.File(fs.Paths.cache, name)
-  shared.write(file)
+  await shared.write(file)
   const result = await Share.share({ url: shared.uri })
   return result.action !== Share.dismissedAction
 }

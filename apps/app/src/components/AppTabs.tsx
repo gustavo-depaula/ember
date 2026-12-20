@@ -1,4 +1,4 @@
-import { NativeTabs } from 'expo-router/unstable-native-tabs'
+import { NativeTabs } from 'expo-router/native-tabs'
 import { useTranslation } from 'react-i18next'
 import { DynamicColorIOS, Platform } from 'react-native'
 
@@ -82,8 +82,16 @@ export function AppTabs() {
       ))}
 
       {/* role="search" keeps the circular expand-into-search-field affordance;
-          on a phone the custom icon overrides the system glyph. */}
-      <NativeTabs.Trigger name="(search)" role="search" disableAutomaticContentInsets>
+          on a phone the custom icon overrides the system glyph. Search opens on
+          its page, not on the keyboard; iOS 27 then draws the tab among the
+          others unless it is also the prominent one. */}
+      <NativeTabs.Trigger
+        name="(search)"
+        role="search"
+        prominent
+        disableAutomaticSearchActivation
+        disableAutomaticContentInsets
+      >
         {!pad && <NativeTabs.Trigger.Icon src={searchIcon} renderingMode="original" />}
         <NativeTabs.Trigger.Label>{t('nav.searchPlaceholder')}</NativeTabs.Trigger.Label>
       </NativeTabs.Trigger>

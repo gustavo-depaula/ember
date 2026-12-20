@@ -58,7 +58,7 @@ function melodyFile(key: string, score: string, tones: Tone[]): File {
   folder.create({ intermediates: true, idempotent: true })
   // Keyed by the score too, so a corrected transcription is heard as corrected.
   const file = new File(folder, `${key.replace(/\W/g, '-')}-${scoreHash(score)}.wav`)
-  if (!file.exists) file.write(melodyWav(tones))
+  if (!file.exists) file.writeSync(melodyWav(tones))
   return file
 }
 

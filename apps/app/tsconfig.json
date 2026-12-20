@@ -1,6 +1,9 @@
 {
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
+    // React Native 0.88's strict types name every ref differently, and the libraries we pass refs to
+    // do not agree on them yet. The old ones last until 0.89.
+    "customConditions": ["react-native", "react-native-legacy-deep-imports"],
     "strict": true,
     "baseUrl": ".",
     "paths": {

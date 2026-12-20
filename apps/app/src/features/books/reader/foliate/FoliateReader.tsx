@@ -130,7 +130,7 @@ export const FoliateReader = forwardRef<FoliateReaderHandle, Props>(function Fol
   },
   ref,
 ) {
-  const webViewRef = useRef<WebView>(null)
+  const webViewRef = useRef<WebView<object>>(null)
 
   // iOS leaves the WebView's UIScrollView attached to the window hit-test
   // chain for a few frames after unmount in fullScreenModal dismissals — the
@@ -237,7 +237,7 @@ export const FoliateReader = forwardRef<FoliateReaderHandle, Props>(function Fol
   )
 
   return (
-    <WebView
+    <WebView<object>
       ref={webViewRef}
       source={{ html, baseUrl: 'about:blank' }}
       style={{ flex: 1, backgroundColor: config.background }}
@@ -300,7 +300,7 @@ export const FoliateReader = forwardRef<FoliateReaderHandle, Props>(function Fol
   )
 })
 
-function inject(ref: { current: WebView | null }, js: string) {
+function inject(ref: { current: WebView<object> | null }, js: string) {
   ref.current?.injectJavaScript(js)
 }
 

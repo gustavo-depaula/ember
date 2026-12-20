@@ -48,7 +48,7 @@ function shardDir(hash: string) {
 
 async function writeToCache(hash: string, data: Uint8Array): Promise<void> {
   shardDir(hash).create({ intermediates: true, idempotent: true })
-  blobFile(hash).write(data)
+  await blobFile(hash).write(data)
 }
 
 // Staging area for downloads. Lives OUTSIDE blobs/ so the eviction walk
