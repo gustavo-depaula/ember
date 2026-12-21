@@ -408,7 +408,7 @@ Je ne veux point ici exagérer ce que la figure humaine a de singulier, de noble
 
 ### XIII. Ce que c'est que l'instinct qu'on attribue ordinairement aux animaux; deux opinions sur ce point.
 
-Mais après avoir prouvé que les bêtes n'agissent point par raisonnement, examinons par quel principe on doit croire qu'elles agissent. Car il faut bien que Dieu ait mis quelque chose en elles pour les faire agir convenablement comme elles font, et pour les pousser aux fins auxquelles fi les a destinées. Cela s'appelle ordinairement instinct. Mais comme il n'est pas bon de s'accoutumer à dire des mots qu'on n'entende pas, il faut voir ce qu'on peut entendre par celui-ci.
+Mais après avoir prouvé que les bêtes n'agissent point par raisonnement, examinons par quel principe on doit croire qu'elles agissent. Car il faut bien que Dieu ait mis quelque chose en elles pour les faire agir convenablement comme elles font, et pour les pousser aux fins auxquelles il les a destinées. Cela s'appelle ordinairement instinct. Mais comme il n'est pas bon de s'accoutumer à dire des mots qu'on n'entende pas, il faut voir ce qu'on peut entendre par celui-ci.
 
 Le mot d’ *instinct* en général signifie impulsion. Il est opposé à choix, et on a raison de dire que les animaux agissent par impulsion plutôt que par choix.
 

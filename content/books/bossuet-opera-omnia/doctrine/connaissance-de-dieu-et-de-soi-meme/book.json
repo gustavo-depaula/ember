@@ -18,13 +18,19 @@
   },
   "composed": "1677",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/connaissance-de-dieu-et-de-soi-meme",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,43 +47,50 @@
     {
       "id": "remarques-historiques",
       "title": {
-        "fr-FR": "Remarques historiques"
+        "fr-FR": "Remarques historiques",
+        "pt-BR": "Observações históricas"
       }
     },
     {
       "id": "instruction-au-pape",
       "title": {
-        "fr-FR": "De l’instruction de Monseigneur le Dauphin, au pape Innocent XI"
+        "fr-FR": "De l’instruction de Monseigneur le Dauphin, au pape Innocent XI",
+        "pt-BR": "Da instrução do Senhor Delfim, ao papa Inocêncio XI"
       }
     },
     {
       "id": "chapitre-1",
       "title": {
-        "fr-FR": "Chapitre premier : de l’âme"
+        "fr-FR": "Chapitre premier : de l’âme",
+        "pt-BR": "Capítulo primeiro: da alma"
       }
     },
     {
       "id": "chapitre-2",
       "title": {
-        "fr-FR": "Chapitre II : du corps"
+        "fr-FR": "Chapitre II : du corps",
+        "pt-BR": "Capítulo II: do corpo"
       }
     },
     {
       "id": "chapitre-3",
       "title": {
-        "fr-FR": "Chapitre III : de l’union de l’âme et du corps"
+        "fr-FR": "Chapitre III : de l’union de l’âme et du corps",
+        "pt-BR": "Capítulo III: da união da alma e do corpo"
       }
     },
     {
       "id": "chapitre-4",
       "title": {
-        "fr-FR": "Chapitre IV : de Dieu, créateur de l’âme et du corps, et auteur de leur union"
+        "fr-FR": "Chapitre IV : de Dieu, créateur de l’âme et du corps, et auteur de leur union",
+        "pt-BR": "Capítulo IV: de Deus, criador da alma e do corpo, e autor de sua união"
       }
     },
     {
       "id": "chapitre-5",
       "title": {
-        "fr-FR": "Chapitre V : de la différence entre l’homme et la bête"
+        "fr-FR": "Chapitre V : de la différence entre l’homme et la bête",
+        "pt-BR": "Capítulo V: da diferença entre o homem e o animal"
       }
     }
   ]
