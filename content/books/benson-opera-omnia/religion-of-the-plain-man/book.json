@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "Benson's short apologetic of 1906 for the ordinary English reader: through the questions of an imagined plain man, John, it considers English religion, the characteristics of the Roman Church, the Petrine claims, development, infallibility, intellect, emotion and faith, and what a convert exchanges, with appendices on St Peter in Scripture and the primitive papalists.",
-    "pt-BR": "A breve apologética de Benson (1906) para o leitor inglês comum: a partir das perguntas de um homem simples imaginado, John, trata da religião inglesa, das características da Igreja Romana, das pretensões de Pedro, do desenvolvimento, da infalibilidade, de intelecto, emoção e fé, e do que um convertido troca, com apêndices sobre São Pedro na Escritura e os primitivos papalistas."
+    "pt-BR": "A breve apologética de Benson (1906) para o leitor inglês comum: a partir das perguntas de um homem simples imaginado, John, trata da religião inglesa, das características da Igreja Romana, das reivindicações petrinas, do desenvolvimento, da infalibilidade, de intelecto, emoção e fé, e do que um convertido troca, com apêndices sobre São Pedro na Escritura e os primitivos papalistas."
   },
   "composed": 1906,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "benson/religion-of-the-plain-man",
   "editions": {
     "en-US": {
       "editor": "Robert Hugh Benson (London: Burns & Oates, 1906)",
       "year": 1906
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,67 +44,78 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "Chapter I: General View of English Religion"
+        "en-US": "Chapter I: General View of English Religion",
+        "pt-BR": "Capítulo I: Visão geral da religião inglesa"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "Chapter II: Roman Catholic Characteristics"
+        "en-US": "Chapter II: Roman Catholic Characteristics",
+        "pt-BR": "Capítulo II: Características católicas romanas"
       }
     },
     {
       "id": "chapter-04",
       "title": {
-        "en-US": "Chapter III: The Petrine Claims"
+        "en-US": "Chapter III: The Petrine Claims",
+        "pt-BR": "Capítulo III: As reivindicações petrinas"
       }
     },
     {
       "id": "chapter-05",
       "title": {
-        "en-US": "Chapter IV: Development"
+        "en-US": "Chapter IV: Development",
+        "pt-BR": "Capítulo IV: Desenvolvimento"
       }
     },
     {
       "id": "chapter-06",
       "title": {
-        "en-US": "Chapter V: Infallibility"
+        "en-US": "Chapter V: Infallibility",
+        "pt-BR": "Capítulo V: Infalibilidade"
       }
     },
     {
       "id": "chapter-07",
       "title": {
-        "en-US": "Chapter VI: Intellect, Emotion and Faith"
+        "en-US": "Chapter VI: Intellect, Emotion and Faith",
+        "pt-BR": "Capítulo VI: Intelecto, emoção e fé"
       }
     },
     {
       "id": "chapter-08",
       "title": {
-        "en-US": "Chapter VII: The Exchange"
+        "en-US": "Chapter VII: The Exchange",
+        "pt-BR": "Capítulo VII: A troca"
       }
     },
     {
       "id": "chapter-09",
       "title": {
-        "en-US": "Conclusion"
+        "en-US": "Conclusion",
+        "pt-BR": "Conclusão"
       }
     },
     {
       "id": "chapter-10",
       "title": {
-        "en-US": "Appendix I: St Peter in Scripture"
+        "en-US": "Appendix I: St Peter in Scripture",
+        "pt-BR": "Apêndice I: São Pedro na Escritura"
       }
     },
     {
       "id": "chapter-11",
       "title": {
-        "en-US": "Appendix II: Primitive Papalists"
+        "en-US": "Appendix II: Primitive Papalists",
+        "pt-BR": "Apêndice II: Os primitivos papalistas"
       }
     }
   ]
