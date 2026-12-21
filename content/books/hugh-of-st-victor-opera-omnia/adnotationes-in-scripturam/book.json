@@ -18,13 +18,19 @@
   },
   "composed": "c. 1125-1141",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "hugh/adnotationes-in-scripturam",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 175)",
       "year": 1854
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -97,115 +103,134 @@
     {
       "id": "g01",
       "title": {
-        "la": "De scripturis et scriptoribus sacris"
+        "la": "De scripturis et scriptoribus sacris",
+        "pt-BR": "As Escrituras e os escritores sagrados"
       },
       "children": [
         {
           "id": "c001",
           "title": {
-            "la": "Caput i.— Quae Scripturae, etc. Ut jam praemissum est."
+            "la": "Caput i.— Quae Scripturae, etc. Ut jam praemissum est.",
+            "pt-BR": "Capítulo I.— Quais Escrituras, etc. Como já foi exposto."
           }
         },
         {
           "id": "c002",
           "title": {
-            "la": "Caput ii.— Quod divina Scriptura ab aliis distinguitur in materia et modo tractandi."
+            "la": "Caput ii.— Quod divina Scriptura ab aliis distinguitur in materia et modo tractandi.",
+            "pt-BR": "Capítulo II.— A Escritura divina se distingue dos outros escritos pela matéria e pelo modo de tratá-la."
           }
         },
         {
           "id": "c003",
           "title": {
-            "la": "Caput iii.— De triplici intelligentia sacrae Scripturae."
+            "la": "Caput iii.— De triplici intelligentia sacrae Scripturae.",
+            "pt-BR": "Capítulo III.— A tríplice compreensão da Sagrada Escritura."
           }
         },
         {
           "id": "c004",
           "title": {
-            "la": "Caput iv.— Non omnia in divino eloquio comperta, sed quaedam duntaxat ad dictam triplicem interpretationem esse adigenda."
+            "la": "Caput iv.— Non omnia in divino eloquio comperta, sed quaedam duntaxat ad dictam triplicem interpretationem esse adigenda.",
+            "pt-BR": "Capítulo IV.— Nem tudo o que se encontra na palavra divina, mas apenas certas coisas, deve ser submetido à mencionada tríplice interpretação."
           }
         },
         {
           "id": "c005",
           "title": {
-            "la": "Caput v.— Quod sit necessaria interpretatio litteralis et historica."
+            "la": "Caput v.— Quod sit necessaria interpretatio litteralis et historica.",
+            "pt-BR": "Capítulo V.— A interpretação literal e histórica é necessária."
           }
         },
         {
           "id": "c006",
           "title": {
-            "la": "Caput vi.— De ordine, numero et auctoritate librorum sacrae Scripturae."
+            "la": "Caput vi.— De ordine, numero et auctoritate librorum sacrae Scripturae.",
+            "pt-BR": "Capítulo VI.— A ordem, o número e a autoridade dos livros da Sagrada Escritura."
           }
         },
         {
           "id": "c007",
           "title": {
-            "la": "Caput vii.— De sacrorum librorum scriptoribus."
+            "la": "Caput vii.— De sacrorum librorum scriptoribus.",
+            "pt-BR": "Capítulo VII.— Os escritores dos livros sagrados."
           }
         },
         {
           "id": "c008",
           "title": {
-            "la": "Caput viii.— De bibliothecae Veteris Testamenti reparatione."
+            "la": "Caput viii.— De bibliothecae Veteris Testamenti reparatione.",
+            "pt-BR": "Capítulo VIII.— A restauração da biblioteca do Antigo Testamento."
           }
         },
         {
           "id": "c009",
           "title": {
-            "la": "Caput ix.— De diversis Scripturae sacrae translationibus."
+            "la": "Caput ix.— De diversis Scripturae sacrae translationibus.",
+            "pt-BR": "Capítulo IX.— As diversas traduções da Sagrada Escritura."
           }
         },
         {
           "id": "c010",
           "title": {
-            "la": "Caput x.— De scriptoribus Novi Testamenti."
+            "la": "Caput x.— De scriptoribus Novi Testamenti.",
+            "pt-BR": "Capítulo X.— Os escritores do Novo Testamento."
           }
         },
         {
           "id": "c011",
           "title": {
-            "la": "Caput xi.— De scriptis apocryphis."
+            "la": "Caput xi.— De scriptis apocryphis.",
+            "pt-BR": "Capítulo XI.— Os escritos apócrifos."
           }
         },
         {
           "id": "c012",
           "title": {
-            "la": "Caput xii.— De bibliothecae interpretatione, et variis librorum nominibus."
+            "la": "Caput xii.— De bibliothecae interpretatione, et variis librorum nominibus.",
+            "pt-BR": "Capítulo XII.— O significado de biblioteca e os diversos nomes dos livros."
           }
         },
         {
           "id": "c013",
           "title": {
-            "la": "Caput xiii.— De fructu divinae lectionis."
+            "la": "Caput xiii.— De fructu divinae lectionis.",
+            "pt-BR": "Capítulo XIII.— O fruto da leitura divina."
           }
         },
         {
           "id": "c014",
           "title": {
-            "la": "Caput xiv.— Quem fructum sacra Scriptura ex aliis capiat, et quid aliis praestet; et de septem circumstantiis quibus res significatae discernuntur."
+            "la": "Caput xiv.— Quem fructum sacra Scriptura ex aliis capiat, et quid aliis praestet; et de septem circumstantiis quibus res significatae discernuntur.",
+            "pt-BR": "Capítulo XIV.— Que fruto a Sagrada Escritura recebe dos outros escritos e o que lhes oferece; e as sete circunstâncias pelas quais se distinguem as coisas significadas."
           }
         },
         {
           "id": "c015",
           "title": {
-            "la": "Caput xv.— De numeris mysticis sacrae Scripturae."
+            "la": "Caput xv.— De numeris mysticis sacrae Scripturae.",
+            "pt-BR": "Capítulo XV.— Os números místicos da Sagrada Escritura."
           }
         },
         {
           "id": "c016",
           "title": {
-            "la": "Caput xvi.— De locis, temporibus, ac gestis mysticis sacrae Scripturae."
+            "la": "Caput xvi.— De locis, temporibus, ac gestis mysticis sacrae Scripturae.",
+            "pt-BR": "Capítulo XVI.— Os lugares, tempos e ações místicos da Sagrada Escritura."
           }
         },
         {
           "id": "c017",
           "title": {
-            "la": "Caput xvii.— De materia sacrae Scripturae."
+            "la": "Caput xvii.— De materia sacrae Scripturae.",
+            "pt-BR": "Capítulo XVII.— A matéria da Sagrada Escritura."
           }
         },
         {
           "id": "c018",
           "title": {
-            "la": "Caput xviii.— De difficultatibus sacrae Scripturae."
+            "la": "Caput xviii.— De difficultatibus sacrae Scripturae.",
+            "pt-BR": "Capítulo XVIII.— As dificuldades da Sagrada Escritura."
           }
         }
       ]
@@ -213,109 +238,127 @@
     {
       "id": "g02",
       "title": {
-        "la": "Adnotationes in Pentateuchon"
+        "la": "Adnotationes in Pentateuchon",
+        "pt-BR": "Anotações ao Pentateuco"
       },
       "children": [
         {
           "id": "c019",
           "title": {
-            "la": "Caput i.— In prologum divi Hieronymi in Pentateuchon adnotationes elucidatoriae."
+            "la": "Caput i.— In prologum divi Hieronymi in Pentateuchon adnotationes elucidatoriae.",
+            "pt-BR": "Capítulo I.— Anotações elucidativas ao prólogo de São Jerônimo ao Pentateuco."
           }
         },
         {
           "id": "c020",
           "title": {
-            "la": "Caput ii.— De nomine primi libri Pentateuchi."
+            "la": "Caput ii.— De nomine primi libri Pentateuchi.",
+            "pt-BR": "Capítulo II.— O nome do primeiro livro do Pentateuco."
           }
         },
         {
           "id": "c021",
           "title": {
-            "la": "Caput iii.— Quod scribendo Genesim Moyses fuit historiographus et propheta; et quod duo sint in ea attendenda, utpote veritas rerum gestarum, et forma verborum."
+            "la": "Caput iii.— Quod scribendo Genesim Moyses fuit historiographus et propheta; et quod duo sint in ea attendenda, utpote veritas rerum gestarum, et forma verborum.",
+            "pt-BR": "Capítulo III.— Ao escrever o Gênesis, Moisés foi historiador e profeta; e nele se devem considerar duas coisas: a verdade dos acontecimentos e a forma das palavras."
           }
         },
         {
           "id": "c022",
           "title": {
-            "la": "Caput iv.— Quae sit intentio Moysi in Genesi, et an simul omnia creata sint."
+            "la": "Caput iv.— Quae sit intentio Moysi in Genesi, et an simul omnia creata sint.",
+            "pt-BR": "Capítulo IV.— Qual é a intenção de Moisés no Gênesis e se todas as coisas foram criadas ao mesmo tempo."
           }
         },
         {
           "id": "c023",
           "title": {
-            "la": "Caput v.— De materia prima, quando, et ubi, et qualis creata sit."
+            "la": "Caput v.— De materia prima, quando, et ubi, et qualis creata sit.",
+            "pt-BR": "Capítulo V.— A matéria primeira: quando, onde e como foi criada."
           }
         },
         {
           "id": "c024",
           "title": {
-            "la": "Caput vi.— De operibus sex dierum distinctis."
+            "la": "Caput vi.— De operibus sex dierum distinctis.",
+            "pt-BR": "Capítulo VI.— As obras distintas dos seis dias."
           }
         },
         {
           "id": "c025",
           "title": {
-            "la": "Caput vii.— Adnotationes elucidatoriae tam verborum quam sententiarum Geneseos, per singula fere, uti ea adnotabimus, capita. (pars 1)"
+            "la": "Caput vii.— Adnotationes elucidatoriae tam verborum quam sententiarum Geneseos, per singula fere, uti ea adnotabimus, capita. (pars 1)",
+            "pt-BR": "Capítulo VII.— Anotações elucidativas tanto das palavras como das sentenças do Gênesis, ao longo de quase todos os capítulos, conforme os anotaremos. (parte 1)"
           }
         },
         {
           "id": "c026",
           "title": {
-            "la": "Caput vii.— Adnotationes elucidatoriae tam verborum quam sententiarum Geneseos, per singula fere, uti ea adnotabimus, capita. (pars 2)"
+            "la": "Caput vii.— Adnotationes elucidatoriae tam verborum quam sententiarum Geneseos, per singula fere, uti ea adnotabimus, capita. (pars 2)",
+            "pt-BR": "Capítulo VII.— Anotações elucidativas tanto das palavras como das sentenças do Gênesis, ao longo de quase todos os capítulos, conforme os anotaremos. (parte 2)"
           }
         },
         {
           "id": "c027",
           "title": {
-            "la": "Caput vii.— Adnotationes elucidatoriae tam verborum quam sententiarum Geneseos, per singula fere, uti ea adnotabimus, capita. (pars 3)"
+            "la": "Caput vii.— Adnotationes elucidatoriae tam verborum quam sententiarum Geneseos, per singula fere, uti ea adnotabimus, capita. (pars 3)",
+            "pt-BR": "Capítulo VII.— Anotações elucidativas tanto das palavras como das sentenças do Gênesis, ao longo de quase todos os capítulos, conforme os anotaremos. (parte 3)"
           }
         },
         {
           "id": "c028",
           "title": {
-            "la": "Caput VIII. Sequuntur ejusdem Adnotatiunculae elucidatoriae in Exodum."
+            "la": "Caput VIII. Sequuntur ejusdem Adnotatiunculae elucidatoriae in Exodum.",
+            "pt-BR": "Capítulo VIII. Seguem-se breves anotações elucidativas do mesmo autor ao Êxodo."
           }
         },
         {
           "id": "c029",
           "title": {
-            "la": "Caput I et ix.— De nomine Levitici, et caeteris jam dictis."
+            "la": "Caput I et ix.— De nomine Levitici, et caeteris jam dictis.",
+            "pt-BR": "Capítulo I e IX.— O nome de Levítico e as demais coisas já mencionadas."
           }
         },
         {
           "id": "c030",
           "title": {
-            "la": "Caput II et x.— De sacrificiis, oblatione et libatione."
+            "la": "Caput II et x.— De sacrificiis, oblatione et libatione.",
+            "pt-BR": "Capítulo II e X.— Os sacrifícios, a oblação e a libação."
           }
         },
         {
           "id": "c031",
           "title": {
-            "la": "Caput III et xi.— De personis a quibus fiunt praedicta."
+            "la": "Caput III et xi.— De personis a quibus fiunt praedicta.",
+            "pt-BR": "Capítulo III e XI.— As pessoas pelas quais se realizam as coisas mencionadas."
           }
         },
         {
           "id": "c032",
           "title": {
-            "la": "Caput IV et xii.— De temporibus et causis in eis offerendi."
+            "la": "Caput IV et xii.— De temporibus et causis in eis offerendi.",
+            "pt-BR": "Capítulo IV e XII.— Os tempos e as razões para neles oferecer."
           }
         },
         {
           "id": "c033",
           "title": {
-            "la": "Caput V et xiii.— De locis, causis et expositione litterali Levitici."
+            "la": "Caput V et xiii.— De locis, causis et expositione litterali Levitici.",
+            "pt-BR": "Capítulo V e XIII.— Os lugares, as razões e a exposição literal do Levítico."
           }
         },
         {
           "id": "c034",
           "title": {
-            "la": "Caput xiv.— Adnotatiunculae elucidatoriae in Numeros."
+            "la": "Caput xiv.— Adnotatiunculae elucidatoriae in Numeros.",
+            "pt-BR": "Capítulo XIV.— Breves anotações elucidativas a Números."
           }
         },
         {
           "id": "c035",
           "title": {
-            "la": "Caput XV. Adnotatiunculae in Deuteronomion itidems mancae, et nescio quo pacto, interceptae."
+            "la": "Caput XV. Adnotatiunculae in Deuteronomion itidems mancae, et nescio quo pacto, interceptae.",
+            "pt-BR": "Capítulo XV. Breves anotações ao Deuteronômio, igualmente incompletas e, não sei de que modo, interrompidas."
           }
         }
       ]
@@ -323,55 +366,64 @@
     {
       "id": "c036",
       "title": {
-        "la": "Adnotatiunculae in librum Judicum"
+        "la": "Adnotatiunculae in librum Judicum",
+        "pt-BR": "Breves anotações ao livro dos Juízes"
       }
     },
     {
       "id": "c037",
       "title": {
-        "la": "Adnotatiuncula in librum Ruth"
+        "la": "Adnotatiuncula in librum Ruth",
+        "pt-BR": "Breve anotação ao livro de Rute"
       }
     },
     {
       "id": "g03",
       "title": {
-        "la": "Adnotationes in libros Regum"
+        "la": "Adnotationes in libros Regum",
+        "pt-BR": "Anotações aos livros dos Reis"
       },
       "children": [
         {
           "id": "c038",
           "title": {
-            "la": "Adnotationes in libros Regum"
+            "la": "Adnotationes in libros Regum",
+            "pt-BR": "Anotações aos livros dos Reis"
           }
         },
         {
           "id": "c039",
           "title": {
-            "la": "Adnotatiunculae in regum primum."
+            "la": "Adnotatiunculae in regum primum.",
+            "pt-BR": "Breves anotações ao primeiro dos Reis."
           }
         },
         {
           "id": "c040",
           "title": {
-            "la": "Adnotatiunculae in regum secundum."
+            "la": "Adnotatiunculae in regum secundum.",
+            "pt-BR": "Breves anotações ao segundo dos Reis."
           }
         },
         {
           "id": "c041",
           "title": {
-            "la": "Incipiunt nomina fortium in Israel."
+            "la": "Incipiunt nomina fortium in Israel.",
+            "pt-BR": "Começam os nomes dos valentes de Israel."
           }
         },
         {
           "id": "c042",
           "title": {
-            "la": "Adnotatiunculae in regum tertium."
+            "la": "Adnotatiunculae in regum tertium.",
+            "pt-BR": "Breves anotações ao terceiro dos Reis."
           }
         },
         {
           "id": "c043",
           "title": {
-            "la": "Adnotatiunculae in regum quartum."
+            "la": "Adnotatiunculae in regum quartum.",
+            "pt-BR": "Breves anotações ao quarto dos Reis."
           }
         }
       ]
@@ -379,55 +431,64 @@
     {
       "id": "g04",
       "title": {
-        "la": "Adnotatiunculae in Threnos"
+        "la": "Adnotatiunculae in Threnos",
+        "pt-BR": "Breves anotações às Lamentações"
       },
       "children": [
         {
           "id": "c044",
           "title": {
-            "la": "Adnotatiunculae in Threnos (pars 1)"
+            "la": "Adnotatiunculae in Threnos (pars 1)",
+            "pt-BR": "Breves anotações às Lamentações (parte 1)"
           }
         },
         {
           "id": "c045",
           "title": {
-            "la": "Adnotatiunculae in Threnos (pars 2)"
+            "la": "Adnotatiunculae in Threnos (pars 2)",
+            "pt-BR": "Breves anotações às Lamentações (parte 2)"
           }
         },
         {
           "id": "c046",
           "title": {
-            "la": "Adnotatiunculae in Threnos (pars 3)"
+            "la": "Adnotatiunculae in Threnos (pars 3)",
+            "pt-BR": "Breves anotações às Lamentações (parte 3)"
           }
         },
         {
           "id": "c047",
           "title": {
-            "la": "Adnotatiunculae in Threnos (pars 4)"
+            "la": "Adnotatiunculae in Threnos (pars 4)",
+            "pt-BR": "Breves anotações às Lamentações (parte 4)"
           }
         },
         {
           "id": "c048",
           "title": {
-            "la": "Adnotatiunculae in Threnos (pars 5)"
+            "la": "Adnotatiunculae in Threnos (pars 5)",
+            "pt-BR": "Breves anotações às Lamentações (parte 5)"
           }
         },
         {
           "id": "c049",
           "title": {
-            "la": "Adnotatiunculae in Threnos (pars 6)"
+            "la": "Adnotatiunculae in Threnos (pars 6)",
+            "pt-BR": "Breves anotações às Lamentações (parte 6)"
           }
         },
         {
           "id": "c050",
           "title": {
-            "la": "Adnotatiunculae in Threnos (pars 7)"
+            "la": "Adnotatiunculae in Threnos (pars 7)",
+            "pt-BR": "Breves anotações às Lamentações (parte 7)"
           }
         },
         {
           "id": "c051",
           "title": {
-            "la": "Adnotatiunculae in Threnos (pars 8)"
+            "la": "Adnotatiunculae in Threnos (pars 8)",
+            "pt-BR": "Breves anotações às Lamentações (parte 8)"
           }
         }
       ]
@@ -435,37 +496,43 @@
     {
       "id": "g05",
       "title": {
-        "la": "Expositio in Abdiam"
+        "la": "Expositio in Abdiam",
+        "pt-BR": "Exposição de Abdias"
       },
       "children": [
         {
           "id": "c052",
           "title": {
-            "la": "Praefatio."
+            "la": "Praefatio.",
+            "pt-BR": "Prefácio."
           }
         },
         {
           "id": "c053",
           "title": {
-            "la": "Incipit expositio. (pars 1)"
+            "la": "Incipit expositio. (pars 1)",
+            "pt-BR": "Começa a exposição. (parte 1)"
           }
         },
         {
           "id": "c054",
           "title": {
-            "la": "Incipit expositio. (pars 2)"
+            "la": "Incipit expositio. (pars 2)",
+            "pt-BR": "Começa a exposição. (parte 2)"
           }
         },
         {
           "id": "c055",
           "title": {
-            "la": "Incipit expositio. (pars 3)"
+            "la": "Incipit expositio. (pars 3)",
+            "pt-BR": "Começa a exposição. (parte 3)"
           }
         },
         {
           "id": "c056",
           "title": {
-            "la": "Incipit expositio. (pars 4)"
+            "la": "Incipit expositio. (pars 4)",
+            "pt-BR": "Começa a exposição. (parte 4)"
           }
         }
       ]
@@ -473,43 +540,50 @@
     {
       "id": "g06",
       "title": {
-        "la": "Adnotatiunculae in Joelem"
+        "la": "Adnotatiunculae in Joelem",
+        "pt-BR": "Breves anotações a Joel"
       },
       "children": [
         {
           "id": "c057",
           "title": {
-            "la": "Adnotatiunculae in Joelem (pars 1)"
+            "la": "Adnotatiunculae in Joelem (pars 1)",
+            "pt-BR": "Breves anotações a Joel (parte 1)"
           }
         },
         {
           "id": "c058",
           "title": {
-            "la": "Adnotatiunculae in Joelem (pars 2)"
+            "la": "Adnotatiunculae in Joelem (pars 2)",
+            "pt-BR": "Breves anotações a Joel (parte 2)"
           }
         },
         {
           "id": "c059",
           "title": {
-            "la": "Adnotatiunculae in Joelem (pars 3)"
+            "la": "Adnotatiunculae in Joelem (pars 3)",
+            "pt-BR": "Breves anotações a Joel (parte 3)"
           }
         },
         {
           "id": "c060",
           "title": {
-            "la": "Adnotatiunculae in Joelem (pars 4)"
+            "la": "Adnotatiunculae in Joelem (pars 4)",
+            "pt-BR": "Breves anotações a Joel (parte 4)"
           }
         },
         {
           "id": "c061",
           "title": {
-            "la": "Adnotatiunculae in Joelem (pars 5)"
+            "la": "Adnotatiunculae in Joelem (pars 5)",
+            "pt-BR": "Breves anotações a Joel (parte 5)"
           }
         },
         {
           "id": "c062",
           "title": {
-            "la": "Adnotatiunculae in Joelem (pars 6)"
+            "la": "Adnotatiunculae in Joelem (pars 6)",
+            "pt-BR": "Breves anotações a Joel (parte 6)"
           }
         }
       ]
