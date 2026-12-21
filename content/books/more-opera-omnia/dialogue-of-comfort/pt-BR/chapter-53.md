@@ -1,0 +1,3 @@
+# Capítulo vii. Esses bens exteriores, ou dons da fortuna, devem ser considerados de duas maneiras
+
+Consideraremos ainda, sobrinho, nesses bens exteriores da fortuna, como as riquezas, o bom nome, a boa reputação, a fama honrosa e a autoridade, o seguinte: em todas essas coisas, digo, consideraremos que ou as amamos e estimamos como coisas cômodas para nós no estado e na condição desta vida presente, ou como coisas que nos propomos, mediante seu bom uso, fazer matéria de nosso mérito, com o auxílio de Deus, na vida futura. Consideremo-las, pois, primeiro como coisas estimadas e amadas pelo prazer e pela comodidade que proporcionam nesta vida presente.

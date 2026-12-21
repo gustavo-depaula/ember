@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "More's last great book, written in the Tower of London in 1534: a dialogue between the Hungarian Vincent and his uncle Anthony on how to bear tribulation under the threat of the Turk, in three books on the comfort in tribulation, the ills of prosperity and the sure refuge in Christ's Passion.",
-    "pt-BR": "O último grande livro de More, escrito na Torre de Londres em 1534: um diálogo entre o húngaro Vicente e seu tio Antônio sobre como suportar a tribulação diante da ameaça turca, em três livros."
+    "pt-BR": "O último grande livro de More, escrito na Torre de Londres em 1534: um diálogo entre o húngaro Vicente e seu tio Antônio sobre como suportar a tribulação diante da ameaça turca, em três livros sobre o consolo na tribulação, os males da prosperidade e o refúgio seguro na Paixão de Cristo."
   },
   "composed": 1534,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "more/dialogue-of-comfort",
   "editions": {
     "en-US": {
       "editor": "Thomas More (London: Richard Tottel, 1553)",
       "year": 1553
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,31 +44,36 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Chapter 1"
+        "en-US": "Chapter 1",
+        "pt-BR": "Capítulo 1"
       }
     },
     {
       "id": "part-2",
       "title": {
-        "en-US": "A Table, wherin is expressed the summe and effecte of euery Chapter conteined in this boke"
+        "en-US": "A Table, wherin is expressed the summe and effecte of euery Chapter conteined in this boke",
+        "pt-BR": "Índice em que se apresenta o resumo e o conteúdo de cada capítulo deste livro"
       },
       "children": [
         {
           "id": "chapter-02",
           "title": {
-            "en-US": "A Declaracion of the first boke"
+            "en-US": "A Declaracion of the first boke",
+            "pt-BR": "Exposição do primeiro livro"
           }
         },
         {
           "id": "chapter-03",
           "title": {
-            "en-US": "A declaracion of the seconde Boke"
+            "en-US": "A declaracion of the seconde Boke",
+            "pt-BR": "Exposição do segundo livro"
           }
         },
         {
           "id": "chapter-04",
           "title": {
-            "en-US": "A declaracion of the thyrde Boke"
+            "en-US": "A declaracion of the thyrde Boke",
+            "pt-BR": "Exposição do terceiro livro"
           }
         }
       ]
@@ -70,133 +81,155 @@
     {
       "id": "part-3",
       "title": {
-        "en-US": "Part 3"
+        "en-US": "Part 3",
+        "pt-BR": "Parte 3"
       },
       "children": [
         {
           "id": "chapter-05",
           "title": {
-            "en-US": "Part 3"
+            "en-US": "Part 3",
+            "pt-BR": "Parte 3"
           }
         },
         {
           "id": "chapter-06",
           "title": {
-            "en-US": "The first Chapter, That the comfortes deuised by the olde paynem Philosophers vvere vnsufficient, and the caus"
+            "en-US": "The first Chapter, That the comfortes deuised by the olde paynem Philosophers vvere vnsufficient, and the caus",
+            "pt-BR": "Primeiro capítulo. Que os consolos concebidos pelos antigos filósofos pagãos eram insuficientes, e a razão disso"
           }
         },
         {
           "id": "chapter-07",
           "title": {
-            "en-US": "The seconde Chapter. That for a foundacion men must nedes begin vvith • hyth"
+            "en-US": "The seconde Chapter. That for a foundacion men must nedes begin vvith • hyth",
+            "pt-BR": "Segundo capítulo. Que, como fundamento, é necessário começar pela fé"
           }
         },
         {
           "id": "chapter-08",
           "title": {
-            "en-US": "The thyrd Chapter, The fyrst comfort in tribulacion, may a man take in thys: VVhan he feleth in himselfe a des"
+            "en-US": "The thyrd Chapter, The fyrst comfort in tribulacion, may a man take in thys: VVhan he feleth in himselfe a des",
+            "pt-BR": "Terceiro capítulo. O primeiro consolo na tribulação pode o homem encontrar nisto: em sentir em si o desejo"
           }
         },
         {
           "id": "chapter-09",
           "title": {
-            "en-US": "The fourth Chapter. That tribulacion is a meane to dravve men to that good mynd to desyre and long for the com"
+            "en-US": "The fourth Chapter. That tribulacion is a meane to dravve men to that good mynd to desyre and long for the com",
+            "pt-BR": "Quarto capítulo. Que a tribulação é um meio de levar os homens à boa disposição de desejar e ansiar pelo consolo"
           }
         },
         {
           "id": "chapter-10",
           "title": {
-            "en-US": "The fifthe Chapter. The speciall meanes to geat this firste comforte in Tribulacion"
+            "en-US": "The fifthe Chapter. The speciall meanes to geat this firste comforte in Tribulacion",
+            "pt-BR": "Quinto capítulo. Os meios especiais de alcançar este primeiro consolo na tribulação"
           }
         },
         {
           "id": "chapter-11",
           "title": {
-            "en-US": "The.vi. Chapter. It suffiseth not that a man haue a desier to be comforted by god onely by the taking a • aye "
+            "en-US": "The.vi. Chapter. It suffiseth not that a man haue a desier to be comforted by god onely by the taking a • aye ",
+            "pt-BR": "Capítulo vi. Não basta que o homem deseje ser consolado por Deus apenas pela supressão"
           }
         },
         {
           "id": "chapter-12",
           "title": {
-            "en-US": "The.vii. Chapter. A great comfort maye be in tribulacion, that euery tribul • cion is, if vve our selfe vvyl, "
+            "en-US": "The.vii. Chapter. A great comfort maye be in tribulacion, that euery tribul • cion is, if vve our selfe vvyl, ",
+            "pt-BR": "Capítulo vii. Pode ser um grande consolo na tribulação saber que toda tribulação é, se nós mesmos quisermos,"
           }
         },
         {
           "id": "chapter-13",
           "title": {
-            "en-US": "The.viii. Chapter. The declaracion larger concerning them that fal in tribulacion by their ovvne knovven fault"
+            "en-US": "The.viii. Chapter. The declaracion larger concerning them that fal in tribulacion by their ovvne knovven fault",
+            "pt-BR": "Capítulo viii. Exposição mais ampla a respeito daqueles que caem em tribulação por uma falta própria e conhecida"
           }
         },
         {
           "id": "chapter-14",
           "title": {
-            "en-US": "The.ix. Chapter. The second point, that is to vvitte, that tribulacion that is sente vs by God vvithout any op"
+            "en-US": "The.ix. Chapter. The second point, that is to vvitte, that tribulacion that is sente vs by God vvithout any op",
+            "pt-BR": "Capítulo ix. O segundo ponto, a saber: a tribulação que Deus nos envia sem nenhuma causa manifesta […]"
           }
         },
         {
           "id": "chapter-15",
           "title": {
-            "en-US": "The.x. Chapter. Of the thirde kynde of tribulacion vvhiche is not sent a man for his synne, but for exercyse o"
+            "en-US": "The.x. Chapter. Of the thirde kynde of tribulacion vvhiche is not sent a man for his synne, but for exercyse o",
+            "pt-BR": "Capítulo x. Da terceira espécie de tribulação, que não é enviada ao homem por seu pecado, mas para exercitar […]"
           }
         },
         {
           "id": "chapter-16",
           "title": {
-            "en-US": "The.xi. Chapter. An other kynde of comforte yet in the base kynde of tribul • cion sent for our synne"
+            "en-US": "The.xi. Chapter. An other kynde of comforte yet in the base kynde of tribul • cion sent for our synne",
+            "pt-BR": "Capítulo xi. Ainda outra espécie de consolo na forma inferior de tribulação enviada por nosso pecado"
           }
         },
         {
           "id": "chapter-17",
           "title": {
-            "en-US": "The.xii. Chapter. A certaine obieccyon agaynst the thynges aforesayde"
+            "en-US": "The.xii. Chapter. A certaine obieccyon agaynst the thynges aforesayde",
+            "pt-BR": "Capítulo xii. Certa objeção às coisas acima ditas"
           }
         },
         {
           "id": "chapter-18",
           "title": {
-            "en-US": "The xiii. Chapter. That a man ought to be comfo • table to hymselfe and haue good hope and be ioyful also in t"
+            "en-US": "The xiii. Chapter. That a man ought to be comfo • table to hymselfe and haue good hope and be ioyful also in t",
+            "pt-BR": "Capítulo xiii. Que o homem deve consolar a si mesmo, ter boa esperança e também alegrar-se na […]"
           }
         },
         {
           "id": "chapter-19",
           "title": {
-            "en-US": "The.xiiii. Chapter. A certaine obieccion, and the ansvver therto"
+            "en-US": "The.xiiii. Chapter. A certaine obieccion, and the ansvver therto",
+            "pt-BR": "Capítulo xiv. Certa objeção e a resposta a ela"
           }
         },
         {
           "id": "chapter-20",
           "title": {
-            "en-US": "The.xv. Chapter. Other obieccions"
+            "en-US": "The.xv. Chapter. Other obieccions",
+            "pt-BR": "Capítulo xv. Outras objeções"
           }
         },
         {
           "id": "chapter-21",
           "title": {
-            "en-US": "The.xvi. Chapter. The aunsvvere to the obieccion"
+            "en-US": "The.xvi. Chapter. The aunsvvere to the obieccion",
+            "pt-BR": "Capítulo xvi. A resposta à objeção"
           }
         },
         {
           "id": "chapter-22",
           "title": {
-            "en-US": "The.xvii. Chapter. An ansvvere to the second obieccion"
+            "en-US": "The.xvii. Chapter. An ansvvere to the second obieccion",
+            "pt-BR": "Capítulo xvii. Uma resposta à segunda objeção"
           }
         },
         {
           "id": "chapter-23",
           "title": {
-            "en-US": "The.xviii. Chapter. Of them that in tribulacion • eke not vnto god, but some to the fleshe, and some to the vv"
+            "en-US": "The.xviii. Chapter. Of them that in tribulacion • eke not vnto god, but some to the fleshe, and some to the vv",
+            "pt-BR": "Capítulo xviii. Daqueles que, na tribulação, não recorrem a Deus, mas uns à carne e outros ao […]"
           }
         },
         {
           "id": "chapter-24",
           "title": {
-            "en-US": "The.xix. Chapter. An other obieccion vvith the ansvvere therunto"
+            "en-US": "The.xix. Chapter. An other obieccion vvith the ansvver therunto",
+            "pt-BR": "Capítulo xix. Outra objeção, com a resposta a ela"
           }
         },
         {
           "id": "chapter-25",
           "title": {
-            "en-US": "The.xx. Chapter. A Summary commendacion of tribulacion •"
+            "en-US": "The.xx. Chapter. A Summary commendacion of tribulacion •",
+            "pt-BR": "Capítulo xx. Um breve elogio da tribulação"
           }
         }
       ]
@@ -204,127 +237,148 @@
     {
       "id": "part-4",
       "title": {
-        "en-US": "The seconde booke"
+        "en-US": "The seconde booke",
+        "pt-BR": "Segundo livro"
       },
       "children": [
         {
           "id": "chapter-26",
           "title": {
-            "en-US": "The seconde booke"
+            "en-US": "The seconde booke",
+            "pt-BR": "Segundo livro"
           }
         },
         {
           "id": "chapter-27",
           "title": {
-            "en-US": "The first Chapter. VVhither a man may not in tribulacion vse some vvorldly recreacion for hys co • forte"
+            "en-US": "The first Chapter. VVhither a man may not in tribulacion vse some vvorldly recreacion for hys co • forte",
+            "pt-BR": "Primeiro capítulo. Se o homem pode, na tribulação, recorrer a alguma recreação mundana para seu consolo"
           }
         },
         {
           "id": "chapter-28",
           "title": {
-            "en-US": "The.ii. Chapter. Of the shorte vncertayne lyfe in extreme age or sickenes"
+            "en-US": "The.ii. Chapter. Of the shorte vncertayne lyfe in extreme age or sickenes",
+            "pt-BR": "Capítulo ii. Da vida breve e incerta na velhice extrema ou na doença"
           }
         },
         {
           "id": "chapter-29",
           "title": {
-            "en-US": "The.iii. Chapter. He deuideth tribulacion into three kindes, of vvhiche three the laste he passeth shor • ly o"
+            "en-US": "The.iii. Chapter. He deuideth tribulacion into three kindes, of vvhiche three the laste he passeth shor • ly o",
+            "pt-BR": "Capítulo iii. Divide a tribulação em três espécies, das quais trata brevemente a última"
           }
         },
         {
           "id": "chapter-30",
           "title": {
-            "en-US": "The.iiii • Chapter"
+            "en-US": "The.iiii • Chapter",
+            "pt-BR": "Capítulo iv"
           }
         },
         {
           "id": "chapter-31",
           "title": {
-            "en-US": "The.v. Chapter. An obieccion concerning them that turne • ot to GOD tyll they come at the last cast"
+            "en-US": "The.v. Chapter. An obieccion concerning them that turne • ot to GOD tyll they come at the last cast",
+            "pt-BR": "Capítulo v. Uma objeção a respeito daqueles que só se voltam para Deus no último extremo"
           }
         },
         {
           "id": "chapter-32",
           "title": {
-            "en-US": "The.vi. Chapter. An • bieccion of them that saye that tribulacion of penaunc • nedeth not, but is a superstici"
+            "en-US": "The.vi. Chapter. An • bieccion of them that saye that tribulacion of penaunc • nedeth not, but is a superstici",
+            "pt-BR": "Capítulo vi. Uma objeção daqueles que dizem que a tribulação da penitência não é necessária, mas é uma […] supersticiosa"
           }
         },
         {
           "id": "chapter-33",
           "title": {
-            "en-US": "The.vii. Chapter.  VVhat if a man can not vvepe, nor in hys heart be sorye for his sinnes?"
+            "en-US": "The.vii. Chapter.  VVhat if a man can not vvepe, nor in hys heart be sorye for his sinnes?",
+            "pt-BR": "Capítulo vii. E se o homem não consegue chorar nem sentir no coração tristeza por seus pecados?"
           }
         },
         {
           "id": "chapter-34",
           "title": {
-            "en-US": "The.viii. Chapter. Of that kynde of tribulacion vvhich though they not vvillingly take, yet they vvillingly su"
+            "en-US": "The.viii. Chapter. Of that kynde of tribulacion vvhich though they not vvillingly take, yet they vvillingly su",
+            "pt-BR": "Capítulo viii. Da espécie de tribulação que, embora não assumam voluntariamente, os homens suportam de boa vontade"
           }
         },
         {
           "id": "chapter-35",
           "title": {
-            "en-US": "The.ix. Chapter. Fyrst of temptacion in generall as it is common to bothe"
+            "en-US": "The.ix. Chapter. Fyrst of temptacion in generall as it is common to bothe",
+            "pt-BR": "Capítulo ix. Primeiro, da tentação em geral, enquanto comum a ambas"
           }
         },
         {
           "id": "chapter-36",
           "title": {
-            "en-US": "The.x. Chapter. A special comfort in all temptacion"
+            "en-US": "The.x. Chapter. A special comfort in all temptacion",
+            "pt-BR": "Capítulo x. Um consolo especial em toda tentação"
           }
         },
         {
           "id": "chapter-37",
           "title": {
-            "en-US": "The.xi. chapter. Of.iiii. kyndes of temptacions, and therein both the partes of that kinde of tribulacion that"
+            "en-US": "The.xi. chapter. Of.iiii. kyndes of temptacions, and therein both the partes of that kinde of tribulacion that",
+            "pt-BR": "Capítulo xi. De quatro espécies de tentações, e, nelas, das duas partes daquela espécie de tribulação que"
           }
         },
         {
           "id": "chapter-38",
           "title": {
-            "en-US": "The.xii. Chapter. The firste kynde of the foure temptacions"
+            "en-US": "The.xii. Chapter. The firste kynde of the foure temptacions",
+            "pt-BR": "Capítulo xii. A primeira das quatro espécies de tentações"
           }
         },
         {
           "id": "chapter-39",
           "title": {
-            "en-US": "The.xiii. Chapter. Of pusillanimitie"
+            "en-US": "The.xiii. Chapter. Of pusillanimitie",
+            "pt-BR": "Capítulo xiii. Da pusilanimidade"
           }
         },
         {
           "id": "chapter-40",
           "title": {
-            "en-US": "The.xiiii. Chapter. Of the doughter of pusillanimitie a scrupulous conscience"
+            "en-US": "The.xiiii. Chapter. Of the doughter of pusillanimitie a scrupulous conscience",
+            "pt-BR": "Capítulo xiv. Da filha da pusilanimidade: a consciência escrupulosa"
           }
         },
         {
           "id": "chapter-41",
           "title": {
-            "en-US": "The.xv. Chpter. An other kynd of the nightes feare, an other doughter of pusillanimitie, that is to vvete, tha"
+            "en-US": "The.xv. Chpter. An other kynd of the nightes feare, an other doughter of pusillanimitie, that is to vvete, tha",
+            "pt-BR": "Capítulo xv. Outra espécie do temor noturno, outra filha da pusilanimidade, a saber, aquela […]"
           }
         },
         {
           "id": "chapter-42",
           "title": {
-            "en-US": "The.xvi. Chapter. Of him that vvere moued to kyll him selfe by illusion of the Deuill, vvhich he reckoned for "
+            "en-US": "The.xvi. Chapter. Of him that vvere moued to kyll him selfe by illusion of the Deuill, vvhich he reckoned for ",
+            "pt-BR": "Capítulo xvi. Daquele que foi levado a matar-se por uma ilusão do diabo, que tomou por"
           }
         },
         {
           "id": "chapter-43",
           "title": {
-            "en-US": "The.xvii. Chapter"
+            "en-US": "The.xvii. Chapter",
+            "pt-BR": "Capítulo xvii"
           }
         },
         {
           "id": "chapter-44",
           "title": {
-            "en-US": "The.xviii. Chapter. Of the deuil named Negotiū that is toyvit, busines vvalking about in the darkne •"
+            "en-US": "The.xviii. Chapter. Of the deuil named Negotiū that is toyvit, busines vvalking about in the darkne •",
+            "pt-BR": "Capítulo xviii. Do diabo chamado Negotiū, isto é, a ocupação que anda pelas trevas"
           }
         },
         {
           "id": "chapter-45",
           "title": {
-            "en-US": "The.xix. Chapter"
+            "en-US": "The.xix. Chapter",
+            "pt-BR": "Capítulo xix"
           }
         }
       ]
@@ -332,175 +386,204 @@
     {
       "id": "part-5",
       "title": {
-        "en-US": "The third Booke and the last • of consolacion and comfort in tribulacion"
+        "en-US": "The third Booke and the last • of consolacion and comfort in tribulacion",
+        "pt-BR": "Terceiro e último livro da consolação e do consolo na tribulação"
       },
       "children": [
         {
           "id": "chapter-46",
           "title": {
-            "en-US": "The third Booke and the last • of consolacion and comfort in tribulacion"
+            "en-US": "The third Booke and the last • of consolacion and comfort in tribulacion",
+            "pt-BR": "Terceiro e último livro da consolação e do consolo na tribulação"
           }
         },
         {
           "id": "chapter-47",
           "title": {
-            "en-US": "The first Chapter. VVhither a man should cast in hys mynde and appoynt in his heart before, that if he vvere t"
+            "en-US": "The first Chapter. VVhither a man should cast in hys mynde and appoynt in his heart before, that if he vvere t",
+            "pt-BR": "Primeiro capítulo. Se o homem deve considerar em seu espírito e resolver de antemão em seu coração que, se fosse […]"
           }
         },
         {
           "id": "chapter-48",
           "title": {
-            "en-US": "The second Chapter. Of the fourth temptacion, vvhich is persecucion for the fayth touched in these vvoordes of"
+            "en-US": "The second Chapter. Of the fourth temptacion, vvhich is persecucion for the fayth touched in these vvoordes of",
+            "pt-BR": "Segundo capítulo. Da quarta tentação, que é a perseguição por causa da fé, mencionada nestas palavras de"
           }
         },
         {
           "id": "chapter-49",
           "title": {
-            "en-US": "The.iii. Chapter"
+            "en-US": "The.iii. Chapter",
+            "pt-BR": "Capítulo iii"
           }
         },
         {
           "id": "chapter-50",
           "title": {
-            "en-US": "The.iiii. Chapter"
+            "en-US": "The.iiii. Chapter",
+            "pt-BR": "Capítulo iv"
           }
         },
         {
           "id": "chapter-51",
           "title": {
-            "en-US": "The.v. Chapter. Of the losse of the goodes of fortune"
+            "en-US": "The.v. Chapter. Of the losse of the goodes of fortune",
+            "pt-BR": "Capítulo v. Da perda dos bens da fortuna"
           }
         },
         {
           "id": "chapter-52",
           "title": {
-            "en-US": "The.vi. Chapiter. Of the vnsuertie of landes and possessions"
+            "en-US": "The.vi. Chapiter. Of the vnsuertie of landes and possessions",
+            "pt-BR": "Capítulo vi. Da insegurança das terras e propriedades"
           }
         },
         {
           "id": "chapter-53",
           "title": {
-            "en-US": "The.vii. Chapter These outvvarde goodes or giftes of fortune are tvvo maner vvise to be co • sidered"
+            "en-US": "The.vii. Chapter These outvvarde goodes or giftes of fortune are tvvo maner vvise to be co • sidered",
+            "pt-BR": "Capítulo vii. Esses bens exteriores, ou dons da fortuna, devem ser considerados de duas maneiras"
           }
         },
         {
           "id": "chapter-54",
           "title": {
-            "en-US": "The.viii. Chapter. The 〈…〉 of riches being •• t by, • ut for this ••••• nt lyfe"
+            "en-US": "The.viii. Chapter. The 〈…〉 of riches being •• t by, • ut for this ••••• nt lyfe",
+            "pt-BR": "Capítulo viii. A […] das riquezas, quando estimadas apenas por esta vida presente"
           }
         },
         {
           "id": "chapter-55",
           "title": {
-            "en-US": "The.ix. Chapter. The litle comoditie of fame being desired but for vvorldly pleasure"
+            "en-US": "The.ix. Chapter. The litle comoditie of fame being desired but for vvorldly pleasure",
+            "pt-BR": "Capítulo ix. Da pouca utilidade da fama, quando desejada apenas pelo prazer mundano"
           }
         },
         {
           "id": "chapter-56",
           "title": {
-            "en-US": "The.x. Chapter. Of • latterye"
+            "en-US": "The.x. Chapter. Of • latterye",
+            "pt-BR": "Capítulo x. Da adulação"
           }
         },
         {
           "id": "chapter-57",
           "title": {
-            "en-US": "The.xi. Chapter. The litle commoditie that men haue o • • ovvme •, offices and autor • tie, if they desyre the"
+            "en-US": "The.xi. Chapter. The litle commoditie that men haue o • • ovvme •, offices and autor • tie, if they desyre the",
+            "pt-BR": "Capítulo xi. Da pouca utilidade que os homens tiram das posições, dos cargos e da autoridade, se os desejam"
           }
         },
         {
           "id": "chapter-58",
           "title": {
-            "en-US": "The.xii. Chapter. That these outvvard goode, desired but for vvordly vvelth be not onely litle good for the bo"
+            "en-US": "The.xii. Chapter. That these outvvard goode, desired but for vvordly vvelth be not onely litle good for the bo",
+            "pt-BR": "Capítulo xii. Que esses bens exteriores, desejados apenas pela prosperidade mundana, não só fazem pouco bem ao corpo"
           }
         },
         {
           "id": "chapter-59",
           "title": {
-            "en-US": "The.xiii. Chapter.  VVhither men desier these outvvard goodes for theyr onely vvorldly vvelthe, or for any goo"
+            "en-US": "The.xiii. Chapter.  VVhither men desier these outvvard goodes for theyr onely vvorldly vvelthe, or for any goo",
+            "pt-BR": "Capítulo xiii. Se os homens desejam esses bens exteriores apenas por sua prosperidade mundana ou por algum bom […]"
           }
         },
         {
           "id": "chapter-60",
           "title": {
-            "en-US": "The.xiiii. Chapter. An other cause for vvhich any man should be content to forgoe his goodes in the Turkes sai"
+            "en-US": "The.xiiii. Chapter. An other cause for vvhich any man should be content to forgoe his goodes in the Turkes sai",
+            "pt-BR": "Capítulo xiv. Outra razão pela qual qualquer homem deve aceitar renunciar a seus bens na referida […] do Turco"
           }
         },
         {
           "id": "chapter-61",
           "title": {
-            "en-US": "The.xv. Chapter. This kind of tribulacion trieth vvhat mind men haue to theyr goodes, vvhich they that are vvy"
+            "en-US": "The.xv. Chapter. This kind of tribulacion trieth vvhat mind men haue to theyr goodes, vvhich they that are vvy",
+            "pt-BR": "Capítulo xv. Esta espécie de tribulação põe à prova a disposição dos homens para com seus bens, os quais aqueles que são sábios […]"
           }
         },
         {
           "id": "chapter-62",
           "title": {
-            "en-US": "The.xvi. Chapter. Another comfort and courage agaynst the losse of vvorldly substaunce"
+            "en-US": "The.xvi. Chapter. Another comfort and courage agaynst the losse of vvorldly substaunce",
+            "pt-BR": "Capítulo xvi. Outro consolo e motivo de coragem contra a perda dos bens mundanos"
           }
         },
         {
           "id": "chapter-63",
           "title": {
-            "en-US": "The.xvii. Chapter. Of bodely payn, and that a man hath not cause to take discōfort in persecucion, though he "
+            "en-US": "The.xvii. Chapter. Of bodely payn, and that a man hath not cause to take discōfort in persecucion, though he ",
+            "pt-BR": "Capítulo xvii. Da dor corporal, e de como o homem não tem motivo para desanimar na perseguição, ainda que"
           }
         },
         {
           "id": "chapter-64",
           "title": {
-            "en-US": "The.xviii. Chapter. Of comforte agaynst bodely payn, and fyrst agaynst captiuytie"
+            "en-US": "The.xviii. Chapter. Of comforte agaynst bodely payn, and fyrst agaynst captiuytie",
+            "pt-BR": "Capítulo xviii. Do consolo contra a dor corporal, e primeiro contra o cativeiro"
           }
         },
         {
           "id": "chapter-65",
           "title": {
-            "en-US": "The.xix. Chap. Of impryesonmen • e and comforte there agaynste"
+            "en-US": "The.xix. Chap. Of impryesonmen • e and comforte there agaynste",
+            "pt-BR": "Capítulo xix. Da prisão e do consolo contra ela"
           }
         },
         {
           "id": "chapter-66",
           "title": {
-            "en-US": "The.xx. Chapter"
+            "en-US": "The.xx. Chapter",
+            "pt-BR": "Capítulo xx"
           }
         },
         {
           "id": "chapter-67",
           "title": {
-            "en-US": "The.xxi. Chapter. The feare of shameful and paynefull death"
+            "en-US": "The.xxi. Chapter. The feare of shameful and paynefull death",
+            "pt-BR": "Capítulo xxi. O temor da morte vergonhosa e dolorosa"
           }
         },
         {
           "id": "chapter-68",
           "title": {
-            "en-US": "The.xxii. Chapter. Of death considered by himselfe alone as a bare leauing of this lyfe onely"
+            "en-US": "The.xxii. Chapter. Of death considered by himselfe alone as a bare leauing of this lyfe onely",
+            "pt-BR": "Capítulo xxii. Da morte considerada em si mesma, apenas como o simples abandono desta vida"
           }
         },
         {
           "id": "chapter-69",
           "title": {
-            "en-US": "The.xxiii. Chapter. Of the shame that i • ioyned vvith the death in the persecucion for the fayth"
+            "en-US": "The.xxiii. Chapter. Of the shame that i • ioyned vvith the death in the persecucion for the fayth",
+            "pt-BR": "Capítulo xxiii. Da vergonha que acompanha a morte na perseguição por causa da fé"
           }
         },
         {
           "id": "chapter-70",
           "title": {
-            "en-US": "The.xxiiii. Chapter. Of paynful death to be suffred in the Turkes persecucion • or the fayth"
+            "en-US": "The.xxiiii. Chapter. Of paynful death to be suffred in the Turkes persecucion • or the fayth",
+            "pt-BR": "Capítulo xxiv. Da morte dolorosa a ser sofrida na perseguição do Turco por causa da fé"
           }
         },
         {
           "id": "chapter-71",
           "title": {
-            "en-US": "The.xxv. Chapter. The cōsideracion of the pain • of hell, in vvhich vve fall if vve forsake our sauiour • may"
+            "en-US": "The.xxv. Chapter. The cōsideracion of the pain • of hell, in vvhich vve fall if vve forsake our sauiour • may",
+            "pt-BR": "Capítulo xxv. A consideração das penas do inferno, no qual caímos se abandonarmos nosso Salvador, pode"
           }
         },
         {
           "id": "chapter-72",
           "title": {
-            "en-US": "☞The.xxvi. Chapter. The consideracion of the Ioyes of heauen shoulde mak • vs for Christes sake abide and endu"
+            "en-US": "☞The.xxvi. Chapter. The consideracion of the Ioyes of heauen shoulde mak • vs for Christes sake abide and endu",
+            "pt-BR": "☞Capítulo xxvi. A consideração das alegrias do céu deve fazer-nos suportar e sofrer por amor de Cristo"
           }
         },
         {
           "id": "chapter-73",
           "title": {
-            "en-US": "The last Chapter. The consideracion of the painefull death of Christe, is sufficient to make vs content to suf"
+            "en-US": "The last Chapter. The consideracion of the painefull death of Christe, is sufficient to make vs content to suf",
+            "pt-BR": "Último capítulo. A consideração da morte dolorosa de Cristo basta para nos fazer aceitar sofrer"
           }
         }
       ]
