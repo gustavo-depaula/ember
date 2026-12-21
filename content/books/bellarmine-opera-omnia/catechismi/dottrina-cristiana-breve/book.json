@@ -12,19 +12,25 @@
     "pt-BR": "São Roberto Belarmino"
   },
   "description": {
-    "it": "Il catechismo breve, composto per ordine di Clemente VIII (1597), in quattro classi di domande e risposte da imparare a memoria, con gli atti delle virtù. Testo dell'edizione Vivès (1870-74), da scansione OCR.",
+    "it": "Il catechismo breve, composto per ordine di Clemente VIII (1597), in quattro classi di domande e risposte da imparare a memoria, con gli atti delle virtù. Testo dell'edizione Vivès (1870-74), da scansione OCR. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
     "en-US": "The short catechism composed by order of Clement VIII (1597), in four classes of questions and answers to be learned by heart, with the acts of the virtues. Italian only: the Vivès edition (1870-74) from an OCR scan.",
     "pt-BR": "O catecismo breve composto por ordem de Clemente VIII (1597), em quatro classes de perguntas e respostas para decorar."
   },
   "composed": "1597",
   "languages": [
-    "it"
+    "it",
+    "pt-BR"
   ],
   "work": "bellarmine/dottrina-cristiana-breve",
   "editions": {
     "it": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "it",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,49 +48,56 @@
       "id": "introduzione",
       "title": {
         "it": "Introduzione",
-        "en-US": "Introduction"
+        "en-US": "Introduction",
+        "pt-BR": "Introdução"
       }
     },
     {
       "id": "classe1",
       "title": {
         "it": "Prima classe",
-        "en-US": "First class"
+        "en-US": "First class",
+        "pt-BR": "Primeira classe"
       }
     },
     {
       "id": "classe2",
       "title": {
         "it": "Seconda classe",
-        "en-US": "Second class"
+        "en-US": "Second class",
+        "pt-BR": "Segunda classe"
       }
     },
     {
       "id": "classe3",
       "title": {
         "it": "Terza classe",
-        "en-US": "Third class"
+        "en-US": "Third class",
+        "pt-BR": "Terceira classe"
       }
     },
     {
       "id": "classe4",
       "title": {
         "it": "Quarta classe",
-        "en-US": "Fourth class"
+        "en-US": "Fourth class",
+        "pt-BR": "Quarta classe"
       }
     },
     {
       "id": "atti-delle-virtu",
       "title": {
         "it": "Atti delle virtù",
-        "en-US": "Acts of the virtues"
+        "en-US": "Acts of the virtues",
+        "pt-BR": "Atos das virtudes"
       }
     },
     {
       "id": "istruzione",
       "title": {
         "it": "Istruzione",
-        "en-US": "Instruction"
+        "en-US": "Instruction",
+        "pt-BR": "Instrução"
       }
     }
   ]

@@ -1,95 +1,141 @@
 # Prima classe
 
-D. Quelloche fa professione della fede e Iegge di Cristo.
+M. Siete voi cristiano?
+
+D. Sono per grazia di Dio.
+
+M. Che vuol dire cristiano?
+
+D. Quello che fa professione della fede e legge di Cristo.
 
 M. In che consiste principalmente la fede di Christo?
 
-D. In due misteri principali, che sono rinchiusi nel segno della santa f Croce, cioe nell'unita e trinita di Dio, e nell'incarnazione e morte dei nostro Salvatore.
+D. In due misteri principali, che sono rinchiusi nel segno della santa † Croce, cioè nell'unità e trinità di Dio, e nell'incarnazione e morte del nostro Salvatore.
 
-M. Che vuol dire, unita e trinita di Dio?
+M. Che vuol dire, unità e trinità di Dio?
 
-D. Vuol dire, che in Dio ci e una sola divinitci, ovogliamo dire essenza e natura divina, la quale pero e in tre persone divine, che si domandano Padre, Figliuolo e Spirito santo.
+D. Vuol dire, che in Dio ci è una sola divinità, o vogliamo dire essenza e natura divina, la quale però è in tre persone divine, che si domandano Padre, Figliuolo e Spirito santo.
 
-M. Perche sono tre persone divine?
+M. Perchè sono tre persone divine?
 
-D. Perche il Padre non ha principio, ne procede da altra persona: il Figliuolo procede dal Padre, e Jo Spirito santo procede dal Padre e dal Figliuolo.
+D. Perchè il Padre non ha principio, nè procede da altra persona: il Figliuolo procede dal Padre, e lo Spirito santo procede dal Padre e dal Figliuolo.
 
-M. Perche sono un solo Dio queste tre persone divine?
+M. Perchè sono un solo Dio queste tre persone divine?
 
-M. Che vuol dire incarnazione e morte dei nostro Salvatore?
+D. Perchè hanno un’istessa essenza, un’ istessa potenza, un’istessa sapienza, ed un’ istessa bontà.
 
-D. Vuol dire che il figliuolo di Dio cioe la seconda persona della santissima Trinita, si b fatto uomo, ed e morto in croce per salvarci.
+M. Che vuol dire incarnazione e morte del nostro Salvatore?
 
-M. Come sono rinchinsi questi due misteri nel segno della santa -j- ^roce?
+D. Vuol dire che il figliuolo di Dio cioè la seconda persona della santissima Trinità, si è fatto uomo, ed è morto in croce per salvarci.
 
-D. Perche il segno della santa -f- Croce si fa mettendo prima la mano destrat al capo, dicendo, Del nome dei Padre: poi sotto al
+M. Come sono rinchiusi questi due misteri nel segno della santa † Croce?
 
-petto, dicendo, E dei Figliuolo: finalmente dalla spalla sinistra alle destra, dicendo, E dello Spirito santo. Amen.
+D. Perchè il segno della santa † Croce si fa mettendo prima la mano destrat al capo, dicendo, Del nome del Padre: poi sotto al petto, dicendo, E del Figliuolo: finalmente dalla spalla sinistra alla destra, dicendo, E dello Spirito santo. Amen.
 
-M. Come dunque si mostra qui il primo mistero della santissima Trinita?
+M. Come dunque si mostra quì il primo mistero della santissima Trinità?
 
-D. Perche quella parola (in nome) significa l’unita, e le altre parole significano la Trinita.
+D. Perchè quella parola (in nome) significa l’unità, e le altre parole significano la Trinità.
 
-D. La figura della -f- Croce rappresenta la morte dei Salvatore, il quale dopo essersi fatto uomo, ed avere insegnato la via della salute, con dottrine, con esempi, e con miracoli, mori nel santo legno della Croce.
+M. Mostrate ora il secondo?
 
-D. E il simbolo degli Apostoli, che si chiama volgarmente il Credo.
+D. La figura della † Croce rappresenta la morte del Salvatore, il quale dopo essersi fatto uomo, ed avere insegnato la via della salute, con dottrine, con esempi, e con miracoli, morì nel santo legno della Croce.
 
-D. I. Io Credo in Dio Padre onnipotente, Creatore dei cielo e della terra.
+## Dichiarazione del Credo
 
-2. Ed in Gesii Cristo suo figliuolo Unico Signor nostro.
+M. Qual’ è la regola del credere?
+
+D. È il simbolo degli Apostoli, che si chiama volgarmente il Credo.
+
+M. Dite il Credo.
+
+D. 1. Io Credo in Dio Padre onnipotente, Creatore del cielo e della terra.
+
+2. Ed in Gesù Cristo suo figliuolo Unico Signor nostro.
 
 3. Il quale fu concepito di Spirito santo, nacque da Maria Vergine.
 
-4. Pati sotto Ponzio Pilato, fu crocifisso, morto e sepellito.
+4. Patì sotto Ponzio Pilato, fu crocifisso, morto e sepellito.
 
-5. Discese aU’inferno, il terzo di risuscito da morte.
+5. Discese all’inferno, il terzo di risuscitò da morte.
 
-6. Sali al cielo, siede alle destra di Dio Padre onnipotente.
+6. Salì al cielo, siede alla destra di Dio Padre onnipotente.
 
-7. Di la ha da venire a giudicare i vivi,ed i morti.
+7. Di là ha da venire a giudicare i vivi,ed i morti.
+
+8. Credo nello Spirito Santo.
 
 9. La santa Chiesa Cattolica, la comunione dei santi.
 
-M. Chi ha composto il <"redo?
+10. La remissione de’peccati.
 
-D. I dodici Apostoli, e percio sono dodici arti coi i.
+11. La risurrezione della carne.
 
-M. Che contengono in somnia questi articoli?
+12. La vita eterna. Amen.
 
-D. Tutto quello, che principalmente ed espressamente si ha da credere di Dio e della Chiesa sposa sua, perche i primi otto articoli appaitcngono a Dio, ed i quattro ultimi alle Chiesa.
+M. Chi ha composto il Credo?
 
-D. Io credo fermamente in un solo Dio, il quale e Padre nalurale dei suo Unico Figiiuolo, ed insieme e Padre per grazia di tutti i buoni cristiani, che pei o si chiamano figliuoli di Dio adottivi; tinalmcnte e Padre percreazione di tutte le altre cose. E questo Dio e onnipotente, perche puo fare tutto quello che vuole; ed ha creato dal nicnte il cielo e la terra, con tutto quello che si trova in essi cioe tutto 1’universo mondo.
+D. I dodici Apostoli, e perciò sono dodici articoli.
 
-D. Io credo ancora in Gesii Cristo, il quale 6 Figliuolo Unico di Dio Padre perche e stato generato da esso Padre, eternamente ed e Dio eterno, infinito, onnipotente, Creatore, e Signore nostro e di tutte le cose, come il Padre.
+M. Che contengono in somma questi articoli?
 
-D. Io credo che Gesii Cristo, non solamente sia vero Dio, ma ancora vero uomo, perche ha preso carne umana dall’immacolata Vergine Maria, per virtii dello Spirito santo, e cosi e nato in terra di madre senza padre, siccome in cielo era nato di padre senza madre.
+D. Tutto quello, che principalmente ed espressamente si ha da credere di Dio e della Chiesa sposa sua, perchè i primi otto articoli appartengono a Dio, ed i quattro ultimi alla Chiesa.
 
-D. Io credo, che Gesii Cristo, per ricomprare il mondo coi suo prezioso sangu^, ha patito sotto Ponzio Pilato, governatore della Giudea essendo stato flagellato, coronato di spine, e messo in Croce, nella quale mori, e da quella deposto, fu sepellito inun sepolcro nuovo.
+M. Dichiarate il primo articolo?
 
-D. Io credo, che Gesii Cristo subito che fu morto, andb colFanima al Limpo de’santi Padri, ed il terzo giorno, che fu la Domenica, risuscith glorioso e trionfante.
+D. Io credo fermamente in un solo Dio, il quale è Padre naturale del suo Unico Figliuolo, ed insieme è Padre per grazia di tutti i buoni cristiani, che però si chiamano figliuoli di Dio adottivi; finalmente è Padre per creazione di tutte le altre cose. E questo Dio è onnipotente, perchè può fare tutto quello che vuole; ed ha creato dal niente il cielo e la terra, con tutto quello che si trova in essi cioè tutto l’universo mondo.
 
-D. Io credo che Gesii Cristo, dopo di essere stato quaranta giorni con i santi Apostoli, per provare con molte apparizioni la sua vera resurrezione, sali al sommo cielo,
+M. Dichiarate il secondo?
 
-ed ivi sicde sopra a tutti i cori degli Angeli alle destra dei Padre, cioe in gloria uguale al Padre, come padrone e governatore di tutte le creature.
+D. Io credo ancora in Gesù Cristo, il quale è Figliuolo Unico di Dio Padre perchè è stato generato da esso Padre, eternamente ed è Dio eterno, infinito, onnipotente, Creatore, e Signore nostro e di tutte le cose, come il Padre.
 
-D. Io credo, che il medesimo Signor nostro alle fine dcl mondo verra dal cielo con grandissima potesta e gloria, e giudicherii tutti gli uomini, dando a ciascuno il premio, o la pena, che uvra meritato.
+M. Dichiarate il terzo?
 
-D. Io credo m lio Spirito santo, il quale b la terza persona della snntissima Ti inita, e procede dal Padre e dal Figliuolo, ed in tutto e uguale al Padre ed al Figliuolo, cioe Dio eterno, infinito, onnipotente, creatore, e Signore di tutte le cose come il Padre ed il Figliuolo.
+D. Io credo che Gesù Cristo, non solamente sia vero Dio, ma ancora vero uomo, perchè ha preso carne umana dall’immacolata Vergine Maria, per virtù dello Spirito santo, e così è nato in terra di madre senza padre, siccome in cielo era nato di padre senza madre.
 
-D. Io credo similmente che ci b una Chiesa, la qual’e la congregazione di tutti i fedeli cristiani, che sono battezzati, credono e confessano la fede di Cristo nostro Signore e riconoscono per vicario di esso Cristo in terra il sommo Pontefice Romano.
+M. Dichiarate il quarto?
 
-M. Questa Chiesa perche si dice santa, cattolica?
+D. Io credo, che Gesù Cristo, per ricomprare il mondo col suo prezioso sangue, ha patito sotto Ponzio Pilato, governatore della Giudea essendo stato flagellato, coronato di spine, e messo in Croce, nella quale morì, e da quella deposto, fu sepellito in un sepolcro nuovo.
 
-D. Santa, perche ha il capo, che e Cristo santo, e perche ha molte membra sante, e la fede, legge, e Sacramenti santi, e si dice cattolica, cioe universale.
+M. Dichiarate il quinto?
+
+D. Io credo, che Gesù Cristo subito che fu morto, andò coll’anima al Limpo de’santi Padri, ed il terzo giorno, che fu la Domenica, risuscitò glorioso e trionfante.
+
+M. Dichiarate il sesto?
+
+D. Io credo che Gesù Cristo, dopo di essere stato quaranta giorni con i santi Apostoli, per provare con molte apparizioni la sua vera resurrezione, salì al sommo cielo, ed ivi siede sopra a tutti i cori degli Angeli alla destra del Padre, cioè in gloria uguale al Padre, come padrone e governatore di tutte le creature.
+
+M. Dichiarate il settimo?
+
+D. Io credo, che il medesimo Signor nostro alla fine del mondo verrà dal cielo con grandissima potestà e gloria, e giudicherà tutti gli uomini, dando a ciascuno il premio, o la pena, che avrà meritato.
+
+M. Dichiarate l’ottavo?
+
+D. Io credo nello Spirito santo, il quale è la terza persona della santissima Trinità, e procede dal Padre e dal Figliuolo, ed in tutto è uguale al Padre ed al Figliuolo, cioè Dio eterno, infinito, onnipotente, creatore, e Signore di tutte le cose come il Padre ed il Figliuolo.
+
+M. Dichiarate il nono?
+
+D. Io credo similmente che ci è una Chiesa, la qual’è la congregazione di tutti i fedeli cristiani, che sono battezzati, credono e confessano la fede di Cristo nostro Signore e riconoscono per vicario di esso Cristo in terra il sommo Pontefice Romano.
+
+M. Questa Chiesa perchè si dice santa, cattolica?
+
+D. Santa, perchè ha il capo, che è Cristo santo, e perchè ha molte membra sante, e la fede, legge, e Sacramenti santi, e si dice cattolica, cioè universale.
 
 M. Che vuol dire la comunione de’santi?
 
-D. Vuol dire la partecipazione delle orazioni e buone opere, che in essa Chiesa si fanno, siccome nel corpo umano dei bene di un membro ne sono partecipi tutte le altre membra.
+D. Vuol dire la partecipazione delle orazioni e buone opere, che in essa Chiesa si fanno, siccome nel corpo umano del bene di un membro ne sono partecipi tutte le altre membra.
 
-D. Io credo, che nella santa Chiesa ci sia la vera remissione de’peccati per mezzo de’ santi Sacramenti, e che in essa gli uomini, da figliuoli dei Demonio, e condannati ali’ inferno, diventano, figliuoli di Dio, ed eredi dei Paradiso.
+M. Dichiarate il decimo?
 
-D. Io credo, che alle fine dei mondo tutti gli uomini hanno da risuscitare, ripigliando i medesimi corpi che prima avevano, e questo per virtii di Dio, al quale non e cosa alcuna impossibile.
+D. Io credo, che nella santa Chiesa ci sia la vera remissione de’peccati per mezzo de’ santi Sacramenti, e che in essa gli uomini, da figliuoli del Demonio, e condannati all’ inferno, diventano, figliuoli di Dio, ed eredi del Paradiso.
 
-D. Io credo, che per i buoni cristiani vi e la vita eterna piena di ogni felicita, e libera da ogni sorte di male: come al contrario per gPinfedeli, e per i mali cristiani vi e la
+M. Dichiarate l’undecimo?
 
-morte eterna colma di ogni miseria, e priva di ogni bene.
+D. Io credo, che alla fine del mondo tutti gli uomini hanno da risuscitare, ripigliando i medesimi corpi che prima avevano, e questo per virtù di Dio, al quale non è cosa alcuna impossibile.
+
+M. Dichiarate l’ultimo?
+
+D. Io credo, che per i buoni cristiani vi è la vita eterna piena di ogni felicità, e libera da ogni sorte di male: come al contrario per gl’infedeli, e per i mali cristiani vi è la morte eterna colma di ogni miseria, e priva di ogni bene.
+
+M. Che vuol dire Amen?
+
+D. Vuol dire: così è in verità.

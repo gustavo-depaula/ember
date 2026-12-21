@@ -1,121 +1,215 @@
 # Quarta classe
 
-M. Abbiamo gia finite le quattro parti principali della dottrina, che sono il Credo, l’orazione domenicale, i comandamenti, ed i Sacramenti; oravoglio, che parliamo delle virtu, e dei vizi, e di alcune altre cose che molto giovano a vivere conforme alle volonta di Dio. Dite dunque, quante sono le virtu principali?
+## Delle virtù teologali e cardinali
+
+M. Abbiamo già finite le quattro parti principali della dottrina, che sono il Credo, l’orazione domenicale, i comandamenti, ed i Sacramenti; oravoglio, che parliamo delle virtù, e dei vizi, e di alcune altre cose che molto giovano a vivere conforme alla volontà di Dio. Dite dunque, quante sono le virtù principali?
 
 D. Sono sette tre teologali, e quattro cardinali.
 
-D. Perche quella parolateologale, vuol dir cosa che riguarda, o appartiene a Dio.
+M. Quali sono le teologali?
+
+D. Fede, Speranza, e Carità.
+
+M. Perchè si chiamano teologali?
+
+D. Perchè quella parola teologale, vuol dir cosa che riguarda, o appartiene a Dio.
 
 M. La fede dunque come appartiene a Dio?
 
-D. Perche fa chenoi crediamo tutto quello che Dio ha rivelato alle santa chiesa.
+D. Perchè fa che noi crediamo tutto quello che Dio ha rivelato alla santa chiesa.
 
-M. La speranza perche appartiene a Dio?
+M. La speranza perchè appartiene a Dio?
 
-D. Perche fa, che noi mettiamo la nostra fiducia in Dio, e da lui speriamo la vita eterna mediante la grazia dei medesimo Dio, e di nostri meriti, i quali pur nascono dalla grazia sua.
+D. Perchè fa, che noi mettiamo la nostra fiducia in Dio, e da lui speriamo la vita eterna mediante la grazia del medesimo Dio, e di nostri meriti, i quali pur nascono dalla grazia sua.
 
-M. La carita perche appartiene a Dio?
+M. La carità perchè appartiene a Dio?
 
-D. Perche fa, che noi amiamo Dio sopra ogni co> a, ed il prossimo come noi medesimi per amor di Dio.
+D. Perchè fa, che noi amiamo Dio sopra ogni cosa, ed il prossimo come noi medesimi per amor di Dio.
 
-M. Quali sono le virtu cardinali?
+M. Quali sono le virtù cardinali?
 
 D. Prudenza, Giustizia, Temperanza e Fortezza.
 
-D. Perche sono principali, e come fontane delle buone operazioni.
+M. Perchè si chiamano cardinali?
 
-M. Dichiarate 1’officio di queste virtu?
+D. Perchè sono principali, e come fontane delle buone operazioni.
 
-D. La prudenza ci fa considerati e cauti in ogni cosa, acciocche non siamo ingannati, ne inganniamo gli altri.
+M. Dichiarate l’officio di queste virtù?
 
-La giustizia fa che noi rendiamo ad altri quello che e suo.
+D. La prudenza ci fa considerati e cauti in ogni cosa, acciocchè non siamo ingannati, nè inganniamo gli altri.
+
+La giustizia fa che noi rendiamo ad altri quello che è suo.
 
 La temperanza fa, che noi mettiamo freno a’disordini.
 
-La fortezza fa, che noi non temiamo alcun pericolo, neppure lastessa morte, per servizio, di Dio.
+La fortezza fa, che noi non temiamo alcun pericolo, neppure la stessa morte, per servizio di Dio.
 
-Dei doni dello Spirito Santo.
+## Dei doni dello Spirito Santo
 
 M. Quanti sono i doni dello Spirito Santo?
 
+D. Sono sette:
+
+1. Sapienza 2. Intelletto. 3. Consiglio. 4. Fortezza. 5. Scienza. 6. Pietà. 7. Timor di Dio.
+
 M. A che servono questi doni?
 
-D. Servono per ajuto delle virtu, e per farci perfetti nella via di Dio: perche pel timore ci asteniamo da’peccati. Per la pieta siamo divoti ed ubbidienti a Dio. Per da scienza siamo ammaestrati a sapere la volonta di Dio. Per la fortezza siamo ajutati a metterla in esecuzione. Pel consiglio siamo avvertiti degfinganni dei Demonio. Per 1’intelletto siamo inalzati a penetrare i misteri della fede. Per la sapienza diventiamo perfetti, ordinando tutta la nostra vita e le nostre operazioni a gloria di Dio, perche ilsavio conosce sempre 1’ultimo fine, ed a quello indrizza ogni cosa.
+D. Servono per ajuto delle virtù, e per farci perfetti nella via di Dio: perchè pel timore ci asteniamo da’peccati. Per la pietà siamo divoti ed ubbidienti a Dio. Per la scienza siamo ammaestrati a sapere la volontà di Dio. Per la fortezza siamo ajutati a metterla in esecuzione. Pel consiglio siamo avvertiti degl’inganni del Demonio. Per l’intelletto siamo inalzati a penetrare i misteri della fede. Per la sapienza diventiamo perfetti, ordinando tutta la nostra vita e le nostre operazioni a gloria di Dio, perchè il savio conosce sempre l’ultimo fine, ed a quello indrizza ogni cosa.
 
-Delle opere della misericordia.
+## Delle opere della misericordia
 
-M. Quante sono le opere della misericordia delle quali ci sara domandato in particolare nel giorno dei giudizio.
+M. Quante sono le opere della misericordia delle quali ci sarà domandato in particolare nel giorno del giudizio.
 
 D. Sono quattordici, sette corporali e sette spirituali.
+
+M. Dite le corporali?
 
 D. 1. Dar da mangiar agli affamati.
 
 2. Dar da bere agli assetati.
 
+3. Vestir gl’ignudi.
+
+4. Alloggiar i pellegrini.
+
+5. Visitare gl’infermi.
+
+6. Visitare i carcerati.
+
+7. Sepellire i morti.
+
+M. Dite ora le spirituali.
+
+D. 1. Consigliar i dubbiosi.
+
+2. Insegnar agl’ignoranti.
+
+3. Ammonire i peccatori.
+
+4. Consolare gli afflitti.
+
+5. Perdonare le offese.
+
 6. Sopportare pazientemente le persone moleste.
 
-Dei peccati.
+7. Pregare Dio pe’vivi e pe’morti.
 
-M. Oravenendo a’peccati, quante sorte si trovano di peccati?
+## Dei peccati
 
-D. nue, originale, ed attuale, il quale poi si divide in m<utale, e veniale.
+M. Ora venendo a’peccati, quante sorte si trovano di peccati?
 
-M. Qual e il peccato originale?
+D. Due, originale, ed attuale, il quale poi si divide in mortale, e veniale.
 
-I». E quello coi quale tutti nasciamo, e 1’abbiamo come per eredita dal primo nostro padre Adamo.
+M. Qual è il peccato originale?
 
-D. Coi santo battesimo, e pero chi muore senza Battesimo va al limbo, ed e privo in perpetuo della gloria dei Paradiso.
+D. È quello col quale tutti nasciamo, e l’abbiamo come per eredità dal primo nostro padre Adamo.
 
-M. Qual e il pe.ccato mortale?
+M. Questo come ci viene scancellato?
 
-D. E quello, che si commette contro la carita di Dio e dei prossimo; e si dice mortale, perche priva 1’anima della sua vita spirituale, che e la grazia di Dio.
+D. Col santo Battesimo, e però chi muore senza Battesimo va al limbo, ed è privo in perpetuo della gloria del Paradiso.
+
+M. Qual è il peccato mortale?
+
+D. È quello, che si commette contro la carità di Dio e del prossimo; e si dice mortale, perchè priva l’anima della sua vita spirituale, che è la grazia di Dio.
 
 M. Questo come ci viene ad essere perdonato?
 
-D. Coi santo Battesimo, quando l’uomo si battezza in eta di aver peccato attualmente, o coi Sacramento della Penitenza, come si e detto di sopra. E chi muore in peccato mortale va alle pene dell’inferno.
+D. Col santo Battesimo, quando l’uomo si battezza in età di aver peccato attualmente, o col Sacramento della Penitenza, come si è detto di sopra. E chi muore in peccato mortale va alle pene dell’inferno.
 
-M. Qual e il peccato veniale?
+M. Qual è il peccato veniale?
 
-D. E quello che non e contro la carita, e non priva l’anima della grazia, ne manda alle pene delCinferno, ma nondimeno dispiace a Dio, perche non e conlorme alle sua volonta, e diminuisce il fervore della carita; e pero bisogna purgarlo in questo mondo, o nel purgatorio, che e nell’ altra vita.
+D. E quello che non è contro la carità, e non priva l’anima della grazia, nè manda alle pene dell’inferno, ma nondimeno dispiace a Dio, perchè non è conforme alla sua volontà, e diminuisce il fervore della carità; e però bisogna purgarlo in questo mondo, o nel purgatorio, che è nell’ altra vita.
 
 M. Quanti sono i vizi capitali, e come fonti di tutti i peccati.
 
-D. Sono sette, e a tutti e opposto la virtii contraria.
+D. Sono sette, e a tutti è opposto la virtù contraria.
 
-2. Avariziaalla quale e opposta laliberalita.
+1. Superbia alla quale è contraria l’umiltà.
 
-3. Lussuria alle quale e opposta lacastita.
+2. Avarizia alla quale è opposta la liberalità.
 
-4. Ira alle quale e opposta la pazienza.
+3. Lussuria alla quale è opposta la castità.
 
-6. Invidia, alle qnale e opposta 1’ amore fraterno.
+4. Ira alla quale è opposta la pazienza.
 
-7. Accidia, alle quale e opposta la diligenza.
+5. Gola alla quale è opposta l’astinenza.
 
-M. Quanti sono i peccati contro lo Spirito
+6. Invidia, alla qnale è opposta l’ amore fraterno.
 
-santo?
+7. Accidia, alla quale è opposta la diligenza.
 
-2. Presunzione di salvarsi -senza merito.
+M. Quanti sono i peccati contro lo Spirito santo?
+
+D. Sono sei:
+
+1. Disperazione della salute.
+
+2. Presunzione di salvarsi senza merito.
+
+3. Impugnare la verità conosciuta.
+
+4. Invidia della grazia altrui.
+
+5. Ostinazione ne’peccati.
+
+6. Impenitenza finale.
 
 M. Quanti sono i peccati, che gridano vendetta nel cospetto di Dio.
 
+D. Sono quattro.
+
+1. Omicidio volontario.
+
+2. Peccato carnale contro natura.
+
+3. Oppressione de’poveri.
+
 4. Fraudar la mercede agli operari.
 
-Dei quattro novissimi, e dei Rosario.
+## Dei quattro novissimi, e del Rosario
 
-M. Quante sono le ense ultime delPuomo, le quali la Scriltura (hiema novissimi, che consi derandoli bene, ci fanno astenere da’ peccati?
+M. Quante sono le cose ultime dell’uomo, le quali la Scrittura chiama novissimi, che considerandoli bene, ci fanno astenere da’ peccati?
+
+D. Quattro. 1. La morte. 2. Il giudizio. 3. L’inferno. 4. Il Paradiso.
 
 M. Che esercizio avete per mantenere la devozione?
 
-D. Dico il Rosario allaMadonna, e vo’meditando i quindici misteri di esso Rosario, ne’quali si contiene la vita di nostro Signor Gesu < risto.
+D. Dico il Rosario alla Madonna, e vo’meditando i quindici misteri di esso Rosario, ne’quali si contiene la vita di nostro Signor Gesù Cristo.
 
-M. Quali sono i quindici misteri dei Rosario?
+M. Quali sono i quindici misteri del Rosario?
 
-5. La disputa dei fanciullo Gesii condottori.
+D. Sono cinque gaudiosi.
 
-5. La crocifissione e morte dei Salvatore. I cinque ultimi sono i gloriosi.
+1. L’annunziazione dell’Angelo.
+
+2. La visitazione a S. Elisabetta.
+
+3. La natività del Signore.
+
+4. La presentazione al tempio.
+
+5. La disputa del fanciullo Gesù con dottori.
+
+Cinque altri sono i dolorosi.
+
+1. L’orazione nell’orto.
+
+2. La flagellazione alla colonna.
+
+3. La coronazione di spine.
+
+4. Il portar della Croce.
+
+5. La crocifissione e morte del Salvatore.
+
+I cinque ultimi sono i gloriosi.
+
+1. La risurrezione del Signore.
+
+2. L’ascensione del medesimo.
 
 3. La venuta dello Spirito Santo.
+
+4. L’assunzione della Madonna.
 
 5. La coronazione ed esaltazione della stessa sopra tutti i cori degli Angeli.
