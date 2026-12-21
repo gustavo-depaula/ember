@@ -12,19 +12,25 @@
     "pt-BR": "São Boaventura"
   },
   "description": {
-    "la": "Epistola ad magistrum innominatum de tribus quaestionibus: de usu pauperum, de Regula et de praeceptis. Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis.",
+    "la": "Epistola ad magistrum innominatum de tribus quaestionibus: de usu pauperum, de Regula et de praeceptis. Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
     "en-US": "Bonaventure’s letter to an unnamed master answering three questions on the Rule: the poor use of goods, the obligation of the Rule and dispensations. The Latin is the Quaracchi edition (Opera omnia VIII, 1898) from an OCR scan, without the editors’ critical notes.",
-    "pt-BR": "Carta sobre três questões."
+    "pt-BR": "Carta a um mestre não identificado sobre três questões: o uso pobre dos bens, a Regra e os preceitos. Texto da edição de Quaracchi (Opera omnia VIII, 1898), obtido por OCR de um escaneamento, sem notas críticas."
   },
   "composed": "c. 1255-1257",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/epistola-de-tribus-quaestionibus",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1898
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "text",
       "title": {
-        "la": "Epistola de tribus quaestionibus"
+        "la": "Epistola de tribus quaestionibus",
+        "pt-BR": "Carta sobre três questões"
       }
     }
   ]
