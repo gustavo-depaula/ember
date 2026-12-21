@@ -12,19 +12,25 @@
     "pt-BR": "São Boaventura"
   },
   "description": {
-    "la": "Apologia pauperum contra calumniatorem (Gerardum de Abbatisvilla), in duodecim capitulis, de perfectione evangelica et paupertate Ordinis. Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis.",
+    "la": "Apologia pauperum contra calumniatorem (Gerardum de Abbatisvilla), in duodecim capitulis, de perfectione evangelica et paupertate Ordinis. Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
     "en-US": "The Apologia pauperum, in twelve chapters, Bonaventure’s reply to Gerard of Abbeville on evangelical perfection and the poverty of the Friars Minor. The Latin is the Quaracchi edition (Opera omnia VIII, 1898) from an OCR scan, without the editors’ critical notes.",
-    "pt-BR": "Apologia dos pobres."
+    "pt-BR": "A Apologia dos pobres, em doze capítulos, é a resposta de Boaventura a Geraldo de Abbeville sobre a perfeição evangélica e a pobreza dos Frades Menores. O texto latino provém da edição de Quaracchi (Opera omnia VIII, 1898), por meio de uma digitalização com OCR, sem as notas críticas dos editores."
   },
   "composed": "c. 1269",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/apologia-pauperum",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1898
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,79 +47,92 @@
     {
       "id": "prologus",
       "title": {
-        "la": "Prologus"
+        "la": "Prologus",
+        "pt-BR": "Prólogo"
       }
     },
     {
       "id": "c01",
       "title": {
-        "la": "Capitulum I"
+        "la": "Capitulum I",
+        "pt-BR": "Capítulo I"
       }
     },
     {
       "id": "c02",
       "title": {
-        "la": "Capitulum II"
+        "la": "Capitulum II",
+        "pt-BR": "Capítulo II"
       }
     },
     {
       "id": "c03",
       "title": {
-        "la": "Capitulum III"
+        "la": "Capitulum III",
+        "pt-BR": "Capítulo III"
       }
     },
     {
       "id": "c04",
       "title": {
-        "la": "Capitulum IV"
+        "la": "Capitulum IV",
+        "pt-BR": "Capítulo IV"
       }
     },
     {
       "id": "c05",
       "title": {
-        "la": "Capitulum V"
+        "la": "Capitulum V",
+        "pt-BR": "Capítulo V"
       }
     },
     {
       "id": "c06",
       "title": {
-        "la": "Capitulum VI"
+        "la": "Capitulum VI",
+        "pt-BR": "Capítulo VI"
       }
     },
     {
       "id": "c07",
       "title": {
-        "la": "Capitulum VII"
+        "la": "Capitulum VII",
+        "pt-BR": "Capítulo VII"
       }
     },
     {
       "id": "c08",
       "title": {
-        "la": "Capitulum VIII"
+        "la": "Capitulum VIII",
+        "pt-BR": "Capítulo VIII"
       }
     },
     {
       "id": "c09",
       "title": {
-        "la": "Capitulum IX"
+        "la": "Capitulum IX",
+        "pt-BR": "Capítulo IX"
       }
     },
     {
       "id": "c10",
       "title": {
-        "la": "Capitulum X"
+        "la": "Capitulum X",
+        "pt-BR": "Capítulo X"
       }
     },
     {
       "id": "c11",
       "title": {
-        "la": "Capitulum XI"
+        "la": "Capitulum XI",
+        "pt-BR": "Capítulo XI"
       }
     },
     {
       "id": "c12",
       "title": {
-        "la": "Capitulum XII"
+        "la": "Capitulum XII",
+        "pt-BR": "Capítulo XII"
       }
     }
   ]
