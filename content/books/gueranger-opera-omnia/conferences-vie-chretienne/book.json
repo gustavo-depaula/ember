@@ -18,13 +18,19 @@
   },
   "composed": "1874",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "gueranger/conferences-vie-chretienne",
   "editions": {
     "fr-FR": {
       "editor": "Moines de Solesmes (from notes)",
       "year": 1874
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,187 +47,218 @@
     {
       "id": "avant-propos",
       "title": {
-        "fr-FR": "Avant-propos"
+        "fr-FR": "Avant-propos",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "conference-01",
       "title": {
-        "fr-FR": "Première conférence"
+        "fr-FR": "Première conférence",
+        "pt-BR": "Primeira conferência"
       }
     },
     {
       "id": "conference-02",
       "title": {
-        "fr-FR": "Deuxième conférence"
+        "fr-FR": "Deuxième conférence",
+        "pt-BR": "Segunda conferência"
       }
     },
     {
       "id": "conference-03",
       "title": {
-        "fr-FR": "Troisième conférence"
+        "fr-FR": "Troisième conférence",
+        "pt-BR": "Terceira conferência"
       }
     },
     {
       "id": "conference-04",
       "title": {
-        "fr-FR": "Quatrième conférence"
+        "fr-FR": "Quatrième conférence",
+        "pt-BR": "Quarta conferência"
       }
     },
     {
       "id": "conference-05",
       "title": {
-        "fr-FR": "Cinquième conférence"
+        "fr-FR": "Cinquième conférence",
+        "pt-BR": "Quinta conferência"
       }
     },
     {
       "id": "conference-06",
       "title": {
-        "fr-FR": "Sixième conférence"
+        "fr-FR": "Sixième conférence",
+        "pt-BR": "Sexta conferência"
       }
     },
     {
       "id": "conference-07",
       "title": {
-        "fr-FR": "Septième conférence"
+        "fr-FR": "Septième conférence",
+        "pt-BR": "Sétima conferência"
       }
     },
     {
       "id": "conference-08",
       "title": {
-        "fr-FR": "Huitième conférence"
+        "fr-FR": "Huitième conférence",
+        "pt-BR": "Oitava conferência"
       }
     },
     {
       "id": "conference-09",
       "title": {
-        "fr-FR": "Neuvième conférence"
+        "fr-FR": "Neuvième conférence",
+        "pt-BR": "Nona conferência"
       }
     },
     {
       "id": "conference-10",
       "title": {
-        "fr-FR": "Dixième conférence"
+        "fr-FR": "Dixième conférence",
+        "pt-BR": "Décima conferência"
       }
     },
     {
       "id": "conference-11",
       "title": {
-        "fr-FR": "Onzième conférence"
+        "fr-FR": "Onzième conférence",
+        "pt-BR": "Décima primeira conferência"
       }
     },
     {
       "id": "conference-12",
       "title": {
-        "fr-FR": "Douzième conférence"
+        "fr-FR": "Douzième conférence",
+        "pt-BR": "Décima segunda conferência"
       }
     },
     {
       "id": "conference-13",
       "title": {
-        "fr-FR": "Treizième conférence"
+        "fr-FR": "Treizième conférence",
+        "pt-BR": "Décima terceira conferência"
       }
     },
     {
       "id": "conference-14",
       "title": {
-        "fr-FR": "Quatorzième conférence"
+        "fr-FR": "Quatorzième conférence",
+        "pt-BR": "Décima quarta conferência"
       }
     },
     {
       "id": "conference-15",
       "title": {
-        "fr-FR": "Quinzième conférence"
+        "fr-FR": "Quinzième conférence",
+        "pt-BR": "Décima quinta conferência"
       }
     },
     {
       "id": "conference-16",
       "title": {
-        "fr-FR": "Seizième conférence"
+        "fr-FR": "Seizième conférence",
+        "pt-BR": "Décima sexta conferência"
       }
     },
     {
       "id": "conference-17",
       "title": {
-        "fr-FR": "Dix-septième conférence"
+        "fr-FR": "Dix-septième conférence",
+        "pt-BR": "Décima sétima conferência"
       }
     },
     {
       "id": "conference-18",
       "title": {
-        "fr-FR": "Dix-huitième conférence"
+        "fr-FR": "Dix-huitième conférence",
+        "pt-BR": "Décima oitava conferência"
       }
     },
     {
       "id": "conference-20",
       "title": {
-        "fr-FR": "Vingtième conférence"
+        "fr-FR": "Vingtième conférence",
+        "pt-BR": "Vigésima conferência"
       }
     },
     {
       "id": "conference-21",
       "title": {
-        "fr-FR": "Vingt et unième conférence"
+        "fr-FR": "Vingt et unième conférence",
+        "pt-BR": "Vigésima primeira conferência"
       }
     },
     {
       "id": "conference-22",
       "title": {
-        "fr-FR": "Vingt-deuxième conférence"
+        "fr-FR": "Vingt-deuxième conférence",
+        "pt-BR": "Vigésima segunda conferência"
       }
     },
     {
       "id": "conference-23",
       "title": {
-        "fr-FR": "Vingt-troisième conférence"
+        "fr-FR": "Vingt-troisième conférence",
+        "pt-BR": "Vigésima terceira conferência"
       }
     },
     {
       "id": "conference-24",
       "title": {
-        "fr-FR": "Vingt-quatrième conférence"
+        "fr-FR": "Vingt-quatrième conférence",
+        "pt-BR": "Vigésima quarta conferência"
       }
     },
     {
       "id": "conference-25",
       "title": {
-        "fr-FR": "Vingt-cinquième conférence"
+        "fr-FR": "Vingt-cinquième conférence",
+        "pt-BR": "Vigésima quinta conferência"
       }
     },
     {
       "id": "conference-26",
       "title": {
-        "fr-FR": "Vingt-sixième conférence"
+        "fr-FR": "Vingt-sixième conférence",
+        "pt-BR": "Vigésima sexta conferência"
       }
     },
     {
       "id": "conference-27",
       "title": {
-        "fr-FR": "Vingt-septième conférence"
+        "fr-FR": "Vingt-septième conférence",
+        "pt-BR": "Vigésima sétima conferência"
       }
     },
     {
       "id": "conference-28",
       "title": {
-        "fr-FR": "Vingt-huitième conférence"
+        "fr-FR": "Vingt-huitième conférence",
+        "pt-BR": "Vigésima oitava conferência"
       }
     },
     {
       "id": "conference-29",
       "title": {
-        "fr-FR": "Vingt-neuvième conférence"
+        "fr-FR": "Vingt-neuvième conférence",
+        "pt-BR": "Vigésima nona conferência"
       }
     },
     {
       "id": "conference-30",
       "title": {
-        "fr-FR": "Trentième conférence"
+        "fr-FR": "Trentième conférence",
+        "pt-BR": "Trigésima conferência"
       }
     },
     {
       "id": "conference-32",
       "title": {
-        "fr-FR": "Trente-deuxième conférence"
+        "fr-FR": "Trente-deuxième conférence",
+        "pt-BR": "Trigésima segunda conferência"
       }
     }
   ]
