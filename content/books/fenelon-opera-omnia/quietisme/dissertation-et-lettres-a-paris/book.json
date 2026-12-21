@@ -18,13 +18,19 @@
   },
   "composed": "1698",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/dissertation-et-lettres-a-paris",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1848
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,19 +47,22 @@
     {
       "id": "01-dissertation-oppositions",
       "title": {
-        "fr-FR": "Dissertation sur les oppositions véritables entre la doctrine de M. de Meaux et celle de M. de Cambrai"
+        "fr-FR": "Dissertation sur les oppositions véritables entre la doctrine de M. de Meaux et celle de M. de Cambrai",
+        "pt-BR": "Dissertação sobre as oposições verdadeiras entre a doutrina do Sr. de Meaux e a do Sr. de Cambrai"
       },
       "children": [
         {
           "id": "01-dissertation-oppositions-01",
           "title": {
-            "fr-FR": "Dissertation sur les oppositions véritables entre la doctrine de M. de Meaux et celle de M. de Cambrai, partie 1"
+            "fr-FR": "Dissertation sur les oppositions véritables entre la doctrine de M. de Meaux et celle de M. de Cambrai, partie 1",
+            "pt-BR": "Dissertação sobre as oposições verdadeiras entre a doutrina do Sr. de Meaux e a do Sr. de Cambrai, parte 1"
           }
         },
         {
           "id": "01-dissertation-oppositions-02",
           "title": {
-            "fr-FR": "Dissertation sur les oppositions véritables entre la doctrine de M. de Meaux et celle de M. de Cambrai, partie 2"
+            "fr-FR": "Dissertation sur les oppositions véritables entre la doctrine de M. de Meaux et celle de M. de Cambrai, partie 2",
+            "pt-BR": "Dissertação sobre as oposições verdadeiras entre a doutrina do Sr. de Meaux e a do Sr. de Cambrai, parte 2"
           }
         }
       ]
@@ -61,37 +70,43 @@
     {
       "id": "02-instruction-de-paris",
       "title": {
-        "fr-FR": "Instruction pastorale de M. l’archevêque de Paris sur la perfection chrétienne et sur la vie intérieure"
+        "fr-FR": "Instruction pastorale de M. l’archevêque de Paris sur la perfection chrétienne et sur la vie intérieure",
+        "pt-BR": "Instrução pastoral do senhor arcebispo de Paris sobre a perfeição cristã e sobre a vida interior"
       },
       "children": [
         {
           "id": "02-instruction-de-paris-01",
           "title": {
-            "fr-FR": "Instruction pastorale de M. l’archevêque de Paris sur la perfection chrétienne et sur la vie intérieure, partie 1"
+            "fr-FR": "Instruction pastorale de M. l’archevêque de Paris sur la perfection chrétienne et sur la vie intérieure, partie 1",
+            "pt-BR": "Instrução pastoral do senhor arcebispo de Paris sobre a perfeição cristã e sobre a vida interior, parte 1"
           }
         },
         {
           "id": "02-instruction-de-paris-02",
           "title": {
-            "fr-FR": "Instruction pastorale de M. l’archevêque de Paris sur la perfection chrétienne et sur la vie intérieure, partie 2"
+            "fr-FR": "Instruction pastorale de M. l’archevêque de Paris sur la perfection chrétienne et sur la vie intérieure, partie 2",
+            "pt-BR": "Instrução pastoral do senhor arcebispo de Paris sobre a perfeição cristã e sobre a vida interior, parte 2"
           }
         },
         {
           "id": "02-instruction-de-paris-03",
           "title": {
-            "fr-FR": "Instruction pastorale de M. l’archevêque de Paris sur la perfection chrétienne et sur la vie intérieure, partie 3"
+            "fr-FR": "Instruction pastorale de M. l’archevêque de Paris sur la perfection chrétienne et sur la vie intérieure, partie 3",
+            "pt-BR": "Instrução pastoral do senhor arcebispo de Paris sobre a perfeição cristã e sobre a vida interior, parte 3"
           }
         },
         {
           "id": "02-instruction-de-paris-04",
           "title": {
-            "fr-FR": "Instruction pastorale de M. l’archevêque de Paris sur la perfection chrétienne et sur la vie intérieure, partie 4"
+            "fr-FR": "Instruction pastorale de M. l’archevêque de Paris sur la perfection chrétienne et sur la vie intérieure, partie 4",
+            "pt-BR": "Instrução pastoral do senhor arcebispo de Paris sobre a perfeição cristã e sobre a vida interior, parte 4"
           }
         },
         {
           "id": "02-instruction-de-paris-05",
           "title": {
-            "fr-FR": "Instruction pastorale de M. l’archevêque de Paris sur la perfection chrétienne et sur la vie intérieure, partie 5"
+            "fr-FR": "Instruction pastorale de M. l’archevêque de Paris sur la perfection chrétienne et sur la vie intérieure, partie 5",
+            "pt-BR": "Instrução pastoral do senhor arcebispo de Paris sobre a perfeição cristã e sobre a vida interior, parte 5"
           }
         }
       ]
@@ -99,37 +114,43 @@
     {
       "id": "03-lettres-a-paris",
       "title": {
-        "fr-FR": "Quatre lettres à M. l’archevêque de Paris sur son Instruction pastorale"
+        "fr-FR": "Quatre lettres à M. l’archevêque de Paris sur son Instruction pastorale",
+        "pt-BR": "Quatro cartas ao senhor arcebispo de Paris sobre sua Instrução pastoral"
       },
       "children": [
         {
           "id": "03-lettres-a-paris-01",
           "title": {
-            "fr-FR": "Quatre lettres à M. l’archevêque de Paris sur son Instruction pastorale, partie 1"
+            "fr-FR": "Quatre lettres à M. l’archevêque de Paris sur son Instruction pastorale, partie 1",
+            "pt-BR": "Quatro cartas ao senhor arcebispo de Paris sobre sua Instrução pastoral, parte 1"
           }
         },
         {
           "id": "03-lettres-a-paris-02",
           "title": {
-            "fr-FR": "Quatre lettres à M. l’archevêque de Paris sur son Instruction pastorale, partie 2"
+            "fr-FR": "Quatre lettres à M. l’archevêque de Paris sur son Instruction pastorale, partie 2",
+            "pt-BR": "Quatro cartas ao senhor arcebispo de Paris sobre sua Instrução pastoral, parte 2"
           }
         },
         {
           "id": "03-lettres-a-paris-03",
           "title": {
-            "fr-FR": "Quatre lettres à M. l’archevêque de Paris sur son Instruction pastorale, partie 3"
+            "fr-FR": "Quatre lettres à M. l’archevêque de Paris sur son Instruction pastorale, partie 3",
+            "pt-BR": "Quatro cartas ao senhor arcebispo de Paris sobre sua Instrução pastoral, parte 3"
           }
         },
         {
           "id": "03-lettres-a-paris-04",
           "title": {
-            "fr-FR": "Quatre lettres à M. l’archevêque de Paris sur son Instruction pastorale, partie 4"
+            "fr-FR": "Quatre lettres à M. l’archevêque de Paris sur son Instruction pastorale, partie 4",
+            "pt-BR": "Quatro cartas ao senhor arcebispo de Paris sobre sua Instrução pastoral, parte 4"
           }
         },
         {
           "id": "03-lettres-a-paris-05",
           "title": {
-            "fr-FR": "Quatre lettres à M. l’archevêque de Paris sur son Instruction pastorale, partie 5"
+            "fr-FR": "Quatre lettres à M. l’archevêque de Paris sur son Instruction pastorale, partie 5",
+            "pt-BR": "Quatro cartas ao senhor arcebispo de Paris sobre sua Instrução pastoral, parte 5"
           }
         }
       ]
@@ -137,19 +158,22 @@
     {
       "id": "04-reponse-de-paris",
       "title": {
-        "fr-FR": "Réponse de M. de Paris aux quatre lettres de M. de Cambrai"
+        "fr-FR": "Réponse de M. de Paris aux quatre lettres de M. de Cambrai",
+        "pt-BR": "Resposta do Sr. de Paris às quatro cartas do Sr. de Cambrai"
       },
       "children": [
         {
           "id": "04-reponse-de-paris-01",
           "title": {
-            "fr-FR": "Réponse de M. de Paris aux quatre lettres de M. de Cambrai, partie 1"
+            "fr-FR": "Réponse de M. de Paris aux quatre lettres de M. de Cambrai, partie 1",
+            "pt-BR": "Resposta do Sr. de Paris às quatro cartas do Sr. de Cambrai, parte 1"
           }
         },
         {
           "id": "04-reponse-de-paris-02",
           "title": {
-            "fr-FR": "Réponse de M. de Paris aux quatre lettres de M. de Cambrai, partie 2"
+            "fr-FR": "Réponse de M. de Paris aux quatre lettres de M. de Cambrai, partie 2",
+            "pt-BR": "Resposta do Sr. de Paris às quatro cartas do Sr. de Cambrai, parte 2"
           }
         }
       ]
