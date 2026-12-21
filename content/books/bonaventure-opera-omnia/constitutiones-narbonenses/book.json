@@ -12,19 +12,25 @@
     "pt-BR": "São Boaventura"
   },
   "description": {
-    "la": "Constitutiones generales Narbonenses, in capitulo generali Narbonensi anno 1260 conditae, cum additamento. Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis.",
+    "la": "Constitutiones generales Narbonenses, in capitulo generali Narbonensi anno 1260 conditae, cum additamento. Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
     "en-US": "The General Constitutions of Narbonne, drawn up at the general chapter of 1260 under Bonaventure as Minister General, with an addition. The Latin is the Quaracchi edition (Opera omnia VIII, 1898) from an OCR scan, without the editors’ critical notes.",
-    "pt-BR": "As Constituições gerais de Narbona."
+    "pt-BR": "As Constituições gerais de Narbona, elaboradas no capítulo geral de Narbona de 1260, com um aditamento. Texto da edição de Quaracchi (Opera omnia VIII, 1898), obtido por OCR de uma digitalização, sem notas críticas."
   },
   "composed": "1260",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/constitutiones-narbonenses",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1898
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,13 +47,15 @@
     {
       "id": "prologus",
       "title": {
-        "la": "Constitutiones generales Narbonenses"
+        "la": "Constitutiones generales Narbonenses",
+        "pt-BR": "As Constituições gerais de Narbona"
       }
     },
     {
       "id": "c01",
       "title": {
-        "la": "Additamentum I"
+        "la": "Additamentum I",
+        "pt-BR": "Aditamento I"
       }
     }
   ]
