@@ -18,13 +18,19 @@
   },
   "composed": "1586",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/controversiae-de-clericis",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,182 +48,208 @@
       "id": "b1",
       "title": {
         "la": "Liber I",
-        "en-US": "Book I"
+        "en-US": "Book I",
+        "pt-BR": "Livro I"
       },
       "children": [
         {
           "id": "b1c01",
           "title": {
             "la": "Caput I. De nomine Clerici et Laici",
-            "en-US": "Caput I. De nomine Clerici et Laici"
+            "en-US": "Caput I. De nomine Clerici et Laici",
+            "pt-BR": "Capítulo I. Sobre os nomes de clérigo e leigo"
           }
         },
         {
           "id": "b1c02",
           "title": {
             "la": "Caput II. Proponitur quoestio de institutione ministrorum Ecclesiae",
-            "en-US": "Caput II. Proponitur quoestio de institutione ministrorum Ecclesiae"
+            "en-US": "Caput II. Proponitur quoestio de institutione ministrorum Ecclesiae",
+            "pt-BR": "Capítulo II. Propõe-se a questão da instituição dos ministros da Igreja"
           }
         },
         {
           "id": "b1c03",
           "title": {
             "la": "Caput III. Non pertinere ad populum jus ordinandi Pastores, sive Ministros",
-            "en-US": "Caput III. Non pertinere ad populum jus ordinandi Pastores, sive Ministros"
+            "en-US": "Caput III. Non pertinere ad populum jus ordinandi Pastores, sive Ministros",
+            "pt-BR": "Capítulo III. O direito de ordenar pastores ou ministros não pertence ao povo"
           }
         },
         {
           "id": "b1c04",
           "title": {
             "la": "Caput IV. Non esse populi, sed Episcoporum, vocare Ministros",
-            "en-US": "Caput IV. Non esse populi, sed Episcoporum, vocare Ministros"
+            "en-US": "Caput IV. Non esse populi, sed Episcoporum, vocare Ministros",
+            "pt-BR": "Capítulo IV. Chamar os ministros compete aos bispos, não ao povo"
           }
         },
         {
           "id": "b1c07",
           "title": {
             "la": "Caput VII. Quinta Propositio",
-            "en-US": "Caput VII. Quinta Propositio"
+            "en-US": "Caput VII. Quinta Propositio",
+            "pt-BR": "Capítulo VII. Quinta proposição"
           }
         },
         {
           "id": "b1c08",
           "title": {
             "la": "Caput VIII",
-            "en-US": "Caput VIII"
+            "en-US": "Caput VIII",
+            "pt-BR": "Capítulo VIII"
           }
         },
         {
           "id": "b1c09",
           "title": {
             "la": "Caput IX. Septima Propositio",
-            "en-US": "Caput IX. Septima Propositio"
+            "en-US": "Caput IX. Septima Propositio",
+            "pt-BR": "Capítulo IX. Sétima proposição"
           }
         },
         {
           "id": "b1c10",
           "title": {
             "la": "Caput X. Octava Propositio",
-            "en-US": "Caput X. Octava Propositio"
+            "en-US": "Caput X. Octava Propositio",
+            "pt-BR": "Capítulo X. Oitava proposição"
           }
         },
         {
           "id": "b1c11",
           "title": {
             "la": "Caput XI. De numero Ordinum Ecclesiasticorum",
-            "en-US": "Caput XI. De numero Ordinum Ecclesiasticorum"
+            "en-US": "Caput XI. De numero Ordinum Ecclesiasticorum",
+            "pt-BR": "Capítulo XI. Sobre o número das ordens eclesiásticas"
           }
         },
         {
           "id": "b1c12",
           "title": {
             "la": "Caput XII. De antiquitate Ordinum",
-            "en-US": "Caput XII. De antiquitate Ordinum"
+            "en-US": "Caput XII. De antiquitate Ordinum",
+            "pt-BR": "Capítulo XII. Sobre a antiguidade das ordens"
           }
         },
         {
           "id": "b1c13",
           "title": {
             "la": "Caput XIII. De officiis Ministrorum",
-            "en-US": "Caput XIII. De officiis Ministrorum"
+            "en-US": "Caput XIII. De officiis Ministrorum",
+            "pt-BR": "Capítulo XIII. Sobre os ofícios dos ministros"
           }
         },
         {
           "id": "b1c14",
           "title": {
             "la": "Caput XIV. De distinctione Episcopi et Presbyteri",
-            "en-US": "Caput XIV. De distinctione Episcopi et Presbyteri"
+            "en-US": "Caput XIV. De distinctione Episcopi et Presbyteri",
+            "pt-BR": "Capítulo XIV. Sobre a distinção entre bispo e presbítero"
           }
         },
         {
           "id": "b1c15",
           "title": {
             "la": "Caput XV. CAPUT XV",
-            "en-US": "Caput XV. CAPUT XV"
+            "en-US": "Caput XV. CAPUT XV",
+            "pt-BR": "Capítulo XV. CAPÍTULO XV"
           }
         },
         {
           "id": "b1c16",
           "title": {
             "la": "Caput XVI. De Cardinalibus",
-            "en-US": "Caput XVI. De Cardinalibus"
+            "en-US": "Caput XVI. De Cardinalibus",
+            "pt-BR": "Capítulo XVI. Sobre os cardeais"
           }
         },
         {
           "id": "b1c17",
           "title": {
             "la": "Caput XVII. De Chorepiscopis",
-            "en-US": "Caput XVII. De Chorepiscopis"
+            "en-US": "Caput XVII. De Chorepiscopis",
+            "pt-BR": "Capítulo XVII. Sobre os corepíscopos"
           }
         },
         {
           "id": "b1c18",
           "title": {
             "la": "Caput XVIII",
-            "en-US": "Caput XVIII"
+            "en-US": "Caput XVIII",
+            "pt-BR": "Capítulo XVIII"
           }
         },
         {
           "id": "b1c19",
           "title": {
             "la": "Caput XIX. Coelibatum jure Apostolico rectissime annexum ordinibus sacris",
-            "en-US": "Caput XIX. Coelibatum jure Apostolico rectissime annexum ordinibus sacris"
+            "en-US": "Caput XIX. Coelibatum jure Apostolico rectissime annexum ordinibus sacris",
+            "pt-BR": "Capítulo XIX. O celibato foi muito corretamente vinculado às ordens sagradas por direito apostólico"
           }
         },
         {
           "id": "b1c20",
           "title": {
             "la": "Caput XX. Solvuntur argumenta Calvini",
-            "en-US": "Caput XX. Solvuntur argumenta Calvini"
+            "en-US": "Caput XX. Solvuntur argumenta Calvini",
+            "pt-BR": "Capítulo XX. Refutam-se os argumentos de Calvino"
           }
         },
         {
           "id": "b1c21",
           "title": {
             "la": "Caput XXI. Solvuntur argumenta Philippi",
-            "en-US": "Caput XXI. Solvuntur argumenta Philippi"
+            "en-US": "Caput XXI. Solvuntur argumenta Philippi",
+            "pt-BR": "Capítulo XXI. Refutam-se os argumentos de Filipe"
           }
         },
         {
           "id": "b1c23",
           "title": {
             "la": "Caput XXIII. De Digamia",
-            "en-US": "Caput XXIII. De Digamia"
+            "en-US": "Caput XXIII. De Digamia",
+            "pt-BR": "Capítulo XXIII. Sobre a digamia"
           }
         },
         {
           "id": "b1c24",
           "title": {
             "la": "Caput XXIV. Solvuntur objectiones Lutheri",
-            "en-US": "Caput XXIV. Solvuntur objectiones Lutheri"
+            "en-US": "Caput XXIV. Solvuntur objectiones Lutheri",
+            "pt-BR": "Capítulo XXIV. Refutam-se as objeções de Lutero"
           }
         },
         {
           "id": "b1c25",
           "title": {
             "la": "Caput XXV",
-            "en-US": "Caput XXV"
+            "en-US": "Caput XXV",
+            "pt-BR": "Capítulo XXV"
           }
         },
         {
           "id": "b1c26",
           "title": {
             "la": "Caput XXVI. De possessionibus, quce dono Laicorum possidentur a Clericis",
-            "en-US": "Caput XXVI. De possessionibus, quce dono Laicorum possidentur a Clericis"
+            "en-US": "Caput XXVI. De possessionibus, quce dono Laicorum possidentur a Clericis",
+            "pt-BR": "Capítulo XXVI. Sobre as propriedades que os clérigos possuem por doação dos leigos"
           }
         },
         {
           "id": "b1c27",
           "title": {
             "la": "Caput XXVII. De bonis saecularibus",
-            "en-US": "Caput XXVII. De bonis saecularibus"
+            "en-US": "Caput XXVII. De bonis saecularibus",
+            "pt-BR": "Capítulo XXVII. Sobre os bens seculares"
           }
         },
         {
           "id": "b1c29",
           "title": {
             "la": "Caput XXIX. An exemptio Clericorum sit juris divini naturalis",
-            "en-US": "Caput XXIX. An exemptio Clericorum sit juris divini naturalis"
+            "en-US": "Caput XXIX. An exemptio Clericorum sit juris divini naturalis",
+            "pt-BR": "Capítulo XXIX. Se a isenção dos clérigos é de direito divino natural"
           }
         }
       ]
