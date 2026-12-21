@@ -18,13 +18,19 @@
   },
   "composed": "1694–1697",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/issy-et-conferences-de-paris",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1848
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,25 +47,29 @@
     {
       "id": "01-pieces-d-issy",
       "title": {
-        "fr-FR": "Pièces relatives aux conférences d’Issy (1694-1695)"
+        "fr-FR": "Pièces relatives aux conférences d’Issy (1694-1695)",
+        "pt-BR": "Peças relativas às conferências de Issy (1694-1695)"
       }
     },
     {
       "id": "02-propositions-de-molinos",
       "title": {
-        "fr-FR": "Explication et réfutation des LXVIII propositions de Molinos"
+        "fr-FR": "Explication et réfutation des LXVIII propositions de Molinos",
+        "pt-BR": "Explicação e refutação das LXVIII proposições de Molinos"
       },
       "children": [
         {
           "id": "02-propositions-de-molinos-01",
           "title": {
-            "fr-FR": "Explication et réfutation des LXVIII propositions de Molinos, partie 1"
+            "fr-FR": "Explication et réfutation des LXVIII propositions de Molinos, partie 1",
+            "pt-BR": "Explicação e refutação das LXVIII proposições de Molinos, parte 1"
           }
         },
         {
           "id": "02-propositions-de-molinos-02",
           "title": {
-            "fr-FR": "Explication et réfutation des LXVIII propositions de Molinos, partie 2"
+            "fr-FR": "Explication et réfutation des LXVIII propositions de Molinos, partie 2",
+            "pt-BR": "Explicação e refutação das LXVIII proposições de Molinos, parte 2"
           }
         }
       ]
@@ -67,37 +77,43 @@
     {
       "id": "03-refus-d-approbation",
       "title": {
-        "fr-FR": "Mémoire sur le refus d’approuver l’Instruction de M. de Meaux sur les états d’oraison"
+        "fr-FR": "Mémoire sur le refus d’approuver l’Instruction de M. de Meaux sur les états d’oraison",
+        "pt-BR": "Memorial sobre a recusa de aprovar a Instrução do Sr. de Meaux sobre os estados de oração"
       }
     },
     {
       "id": "04-vingt-questions-paris",
       "title": {
-        "fr-FR": "Vingt questions proposées à l’archevêque de Paris"
+        "fr-FR": "Vingt questions proposées à l’archevêque de Paris",
+        "pt-BR": "Vinte questões propostas ao arcebispo de Paris"
       }
     },
     {
       "id": "05-memoire-nouvel-examen",
       "title": {
-        "fr-FR": "Mémoire sur le projet d’examiner de nouveau le livre des Maximes"
+        "fr-FR": "Mémoire sur le projet d’examiner de nouveau le livre des Maximes",
+        "pt-BR": "Memorial sobre o projeto de examinar de novo o livro das Máximas"
       }
     },
     {
       "id": "06-eclaircissements-chartres",
       "title": {
-        "fr-FR": "Éclaircissemens adressés à l’évêque de Chartres sur le livre des Maximes"
+        "fr-FR": "Éclaircissemens adressés à l’évêque de Chartres sur le livre des Maximes",
+        "pt-BR": "Esclarecimentos dirigidos ao bispo de Chartres sobre o livro das Máximas"
       },
       "children": [
         {
           "id": "06-eclaircissements-chartres-01",
           "title": {
-            "fr-FR": "Éclaircissemens adressés à l’évêque de Chartres sur le livre des Maximes, partie 1"
+            "fr-FR": "Éclaircissemens adressés à l’évêque de Chartres sur le livre des Maximes, partie 1",
+            "pt-BR": "Esclarecimentos dirigidos ao bispo de Chartres sobre o livro das Máximas, parte 1"
           }
         },
         {
           "id": "06-eclaircissements-chartres-02",
           "title": {
-            "fr-FR": "Éclaircissemens adressés à l’évêque de Chartres sur le livre des Maximes, partie 2"
+            "fr-FR": "Éclaircissemens adressés à l’évêque de Chartres sur le livre des Maximes, partie 2",
+            "pt-BR": "Esclarecimentos dirigidos ao bispo de Chartres sobre o livro das Máximas, parte 2"
           }
         }
       ]
@@ -105,19 +121,22 @@
     {
       "id": "07-eclaircissements-questions",
       "title": {
-        "fr-FR": "Éclaircissemens en forme de questions sur la doctrine du livre des Maximes"
+        "fr-FR": "Éclaircissemens en forme de questions sur la doctrine du livre des Maximes",
+        "pt-BR": "Esclarecimentos em forma de questões sobre a doutrina do livro das Máximas"
       }
     },
     {
       "id": "08-reponse-difficultes-paris",
       "title": {
-        "fr-FR": "Réponse aux difficultés de l’archevêque de Paris (conférence du 18 juillet 1697)"
+        "fr-FR": "Réponse aux difficultés de l’archevêque de Paris (conférence du 18 juillet 1697)",
+        "pt-BR": "Resposta às dificuldades do arcebispo de Paris (conferência de 18 de julho de 1697)"
       }
     },
     {
       "id": "09-lettres-a-un-ami",
       "title": {
-        "fr-FR": "Lettres à un ami (1697)"
+        "fr-FR": "Lettres à un ami (1697)",
+        "pt-BR": "Cartas a um amigo (1697)"
       }
     }
   ]
