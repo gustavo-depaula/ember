@@ -19,7 +19,8 @@
   "composed": "1895–1897",
   "languages": [
     "fr-FR",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "therese-of-lisieux/histoire-d-une-ame",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "T. N. Taylor",
       "year": 1912
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -52,7 +58,7 @@
       "language": "en-US",
       "url": "https://www.gutenberg.org/ebooks/16772",
       "edition": "Soeur Thérèse of Lisieux, the Little Flower of Jesus: A New and Complete Translation of L’Histoire d’une Âme, ed. T. N. Taylor, London: Burns, Oates & Washbourne, 1912. Project Gutenberg text.",
-      "description": "Chapters I–XI (the autobiography), the Epilogue (the French chapter XII) and Counsels and Reminiscences, with Taylor's notes. Taylor abridges and reorders a few passages, so paragraphs do not always match the French. His preface, the letters, prayers, poems and Shower of Roses are not included.",
+      "description": "Chapters I–XI (the autobiography), the Epilogue (the French chapter XII) and Counsels and Reminiscences, with Taylor's notes. Taylor abridges and reorders a few passages, so paragraphs do not always match the French. His preface, the letters, prayers and Shower of Roses are not included.",
       "tier": "A",
       "tierEvidence": "Published in 1912: public domain in the US (before 1931). Taylor's death date is unverified."
     }
@@ -62,91 +68,104 @@
       "id": "c01",
       "title": {
         "fr-FR": "Chapitre I",
-        "en-US": "Chapter I"
+        "en-US": "Chapter I",
+        "pt-BR": "Capítulo I"
       }
     },
     {
       "id": "c02",
       "title": {
         "fr-FR": "Chapitre II",
-        "en-US": "Chapter II"
+        "en-US": "Chapter II",
+        "pt-BR": "Capítulo II"
       }
     },
     {
       "id": "c03",
       "title": {
         "fr-FR": "Chapitre III",
-        "en-US": "Chapter III"
+        "en-US": "Chapter III",
+        "pt-BR": "Capítulo III"
       }
     },
     {
       "id": "c04",
       "title": {
         "fr-FR": "Chapitre IV",
-        "en-US": "Chapter IV"
+        "en-US": "Chapter IV",
+        "pt-BR": "Capítulo IV"
       }
     },
     {
       "id": "c05",
       "title": {
         "fr-FR": "Chapitre V",
-        "en-US": "Chapter V"
+        "en-US": "Chapter V",
+        "pt-BR": "Capítulo V"
       }
     },
     {
       "id": "c06",
       "title": {
         "fr-FR": "Chapitre VI",
-        "en-US": "Chapter VI"
+        "en-US": "Chapter VI",
+        "pt-BR": "Capítulo VI"
       }
     },
     {
       "id": "c07",
       "title": {
         "fr-FR": "Chapitre VII",
-        "en-US": "Chapter VII"
+        "en-US": "Chapter VII",
+        "pt-BR": "Capítulo VII"
       }
     },
     {
       "id": "c08",
       "title": {
         "fr-FR": "Chapitre VIII",
-        "en-US": "Chapter VIII"
+        "en-US": "Chapter VIII",
+        "pt-BR": "Capítulo VIII"
       }
     },
     {
       "id": "c09",
       "title": {
         "fr-FR": "Chapitre IX",
-        "en-US": "Chapter IX"
+        "en-US": "Chapter IX",
+        "pt-BR": "Capítulo IX"
       }
     },
     {
       "id": "c10",
       "title": {
         "fr-FR": "Chapitre X",
-        "en-US": "Chapter X"
+        "en-US": "Chapter X",
+        "pt-BR": "Capítulo X"
       }
     },
     {
       "id": "c11",
       "title": {
         "fr-FR": "Chapitre XI",
-        "en-US": "Chapter XI"
+        "en-US": "Chapter XI",
+        "pt-BR": "Capítulo XI"
       }
     },
     {
       "id": "c12",
       "title": {
         "fr-FR": "Chapitre XII",
-        "en-US": "Epilogue"
+        "en-US": "Epilogue",
+        "pt-BR": "Capítulo XII"
       }
     },
     {
       "id": "conseils",
       "title": {
         "fr-FR": "Conseils et souvenirs",
-        "en-US": "Counsels and Reminiscences"
+        "en-US": "Counsels and Reminiscences",
+        "pt-BR": "Conselhos e recordações"
       }
     }
   ]
