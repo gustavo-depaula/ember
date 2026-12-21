@@ -15,13 +15,19 @@
   },
   "composed": 1529,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "more/dialogue-concerning-heresies",
   "editions": {
     "en-US": {
       "editor": "Thomas More (London: John Rastell, 1529)",
       "year": 1529
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,199 +44,232 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Chapter 1"
+        "en-US": "Chapter 1",
+        "pt-BR": "Capítulo 1"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "The preface"
+        "en-US": "The preface",
+        "pt-BR": "O prefácio"
       }
     },
     {
       "id": "part-3",
       "title": {
-        "en-US": "Part 3"
+        "en-US": "Part 3",
+        "pt-BR": "Parte 3"
       },
       "children": [
         {
           "id": "chapter-03",
           "title": {
-            "en-US": "The furst chapyter"
+            "en-US": "The furst chapyter",
+            "pt-BR": "O primeiro capítulo"
           }
         },
         {
           "id": "chapter-04",
           "title": {
-            "en-US": "The second chapyter"
+            "en-US": "The second chapyter",
+            "pt-BR": "O segundo capítulo"
           }
         },
         {
           "id": "chapter-05",
           "title": {
-            "en-US": "The thyrd chapiter"
+            "en-US": "The thyrd chapiter",
+            "pt-BR": "O terceiro capítulo"
           }
         },
         {
           "id": "chapter-06",
           "title": {
-            "en-US": "The.iiii. chapiter"
+            "en-US": "The.iiii. chapiter",
+            "pt-BR": "O capítulo IV"
           }
         },
         {
           "id": "chapter-07",
           "title": {
-            "en-US": "The.v. chapiter"
+            "en-US": "The.v. chapiter",
+            "pt-BR": "O capítulo V"
           }
         },
         {
           "id": "chapter-08",
           "title": {
-            "en-US": "The.vi chapiter"
+            "en-US": "The.vi chapiter",
+            "pt-BR": "O capítulo VI"
           }
         },
         {
           "id": "chapter-09",
           "title": {
-            "en-US": "The.vii. chapiter"
+            "en-US": "The.vii. chapiter",
+            "pt-BR": "O capítulo VII"
           }
         },
         {
           "id": "chapter-10",
           "title": {
-            "en-US": "The.ix. chapyter"
+            "en-US": "The.ix. chapyter",
+            "pt-BR": "O capítulo IX"
           }
         },
         {
           "id": "chapter-11",
           "title": {
-            "en-US": "The.x. chapiter"
+            "en-US": "The.x. chapiter",
+            "pt-BR": "O capítulo X"
           }
         },
         {
           "id": "chapter-12",
           "title": {
-            "en-US": "The.xi. chapiter"
+            "en-US": "The.xi. chapiter",
+            "pt-BR": "O capítulo XI"
           }
         },
         {
           "id": "chapter-13",
           "title": {
-            "en-US": "The.xii. chapiter"
+            "en-US": "The.xii. chapiter",
+            "pt-BR": "O capítulo XII"
           }
         },
         {
           "id": "chapter-14",
           "title": {
-            "en-US": "The.xiii. chapiter"
+            "en-US": "The.xiii. chapiter",
+            "pt-BR": "O capítulo XIII"
           }
         },
         {
           "id": "chapter-15",
           "title": {
-            "en-US": "The.xiiii. chapiter"
+            "en-US": "The.xiiii. chapiter",
+            "pt-BR": "O capítulo XIV"
           }
         },
         {
           "id": "chapter-16",
           "title": {
-            "en-US": "The.xv. chapiter"
+            "en-US": "The.xv. chapiter",
+            "pt-BR": "O capítulo XV"
           }
         },
         {
           "id": "chapter-17",
           "title": {
-            "en-US": "The.xvi. chapiter"
+            "en-US": "The.xvi. chapiter",
+            "pt-BR": "O capítulo XVI"
           }
         },
         {
           "id": "chapter-18",
           "title": {
-            "en-US": "The.xvii. chapiter"
+            "en-US": "The.xvii. chapiter",
+            "pt-BR": "O capítulo XVII"
           }
         },
         {
           "id": "chapter-19",
           "title": {
-            "en-US": "The.xviii. chapiter"
+            "en-US": "The.xviii. chapiter",
+            "pt-BR": "O capítulo XVIII"
           }
         },
         {
           "id": "chapter-20",
           "title": {
-            "en-US": "The.xix. chapiter"
+            "en-US": "The.xix. chapiter",
+            "pt-BR": "O capítulo XIX"
           }
         },
         {
           "id": "chapter-21",
           "title": {
-            "en-US": "The.xx. chapiter"
+            "en-US": "The.xx. chapiter",
+            "pt-BR": "O capítulo XX"
           }
         },
         {
           "id": "chapter-22",
           "title": {
-            "en-US": "The.xxi. chapyter"
+            "en-US": "The.xxi. chapyter",
+            "pt-BR": "O capítulo XXI"
           }
         },
         {
           "id": "chapter-23",
           "title": {
-            "en-US": "The.xxii. chapyter"
+            "en-US": "The.xxii. chapyter",
+            "pt-BR": "O capítulo XXII"
           }
         },
         {
           "id": "chapter-24",
           "title": {
-            "en-US": "The.xxiii. chapyter"
+            "en-US": "The.xxiii. chapyter",
+            "pt-BR": "O capítulo XXIII"
           }
         },
         {
           "id": "chapter-25",
           "title": {
-            "en-US": "The.xxiiii. chapyter"
+            "en-US": "The.xxiiii. chapyter",
+            "pt-BR": "O capítulo XXIV"
           }
         },
         {
           "id": "chapter-26",
           "title": {
-            "en-US": "The.xxv. chapyter"
+            "en-US": "The.xxv. chapyter",
+            "pt-BR": "O capítulo XXV"
           }
         },
         {
           "id": "chapter-27",
           "title": {
-            "en-US": "The.xxvi. chapyter"
+            "en-US": "The.xxvi. chapyter",
+            "pt-BR": "O capítulo XXVI"
           }
         },
         {
           "id": "chapter-28",
           "title": {
-            "en-US": "The.xxvii. chapyter"
+            "en-US": "The.xxvii. chapyter",
+            "pt-BR": "O capítulo XXVII"
           }
         },
         {
           "id": "chapter-29",
           "title": {
-            "en-US": "The.xxviii. chapyter"
+            "en-US": "The.xxviii. chapyter",
+            "pt-BR": "O capítulo XXVIII"
           }
         },
         {
           "id": "chapter-30",
           "title": {
-            "en-US": "The.xxix. chapyter"
+            "en-US": "The.xxix. chapyter",
+            "pt-BR": "O capítulo XXIX"
           }
         },
         {
           "id": "chapter-31",
           "title": {
-            "en-US": "The.xxx. chapyter"
+            "en-US": "The.xxx. chapyter",
+            "pt-BR": "O capítulo XXX"
           }
         },
         {
           "id": "chapter-32",
           "title": {
-            "en-US": "The.xxxi. chapyter"
+            "en-US": "The.xxxi. chapyter",
+            "pt-BR": "O capítulo XXXI"
           }
         }
       ]
@@ -238,73 +277,85 @@
     {
       "id": "part-4",
       "title": {
-        "en-US": "The seconde boke"
+        "en-US": "The seconde boke",
+        "pt-BR": "O segundo livro"
       },
       "children": [
         {
           "id": "chapter-33",
           "title": {
-            "en-US": "The fyrst ch • pyter"
+            "en-US": "The fyrst ch • pyter",
+            "pt-BR": "O primeiro capítulo"
           }
         },
         {
           "id": "chapter-34",
           "title": {
-            "en-US": "The.iii chapyter"
+            "en-US": "The.iii chapyter",
+            "pt-BR": "O capítulo III"
           }
         },
         {
           "id": "chapter-35",
           "title": {
-            "en-US": "The.iiii. chapytre"
+            "en-US": "The.iiii. chapytre",
+            "pt-BR": "O capítulo IV"
           }
         },
         {
           "id": "chapter-36",
           "title": {
-            "en-US": "The.v. chapyter"
+            "en-US": "The.v. chapyter",
+            "pt-BR": "O capítulo V"
           }
         },
         {
           "id": "chapter-37",
           "title": {
-            "en-US": "The.vi. chapyter"
+            "en-US": "The.vi. chapyter",
+            "pt-BR": "O capítulo VI"
           }
         },
         {
           "id": "chapter-38",
           "title": {
-            "en-US": "The.vii. chapyter"
+            "en-US": "The.vii. chapyter",
+            "pt-BR": "O capítulo VII"
           }
         },
         {
           "id": "chapter-39",
           "title": {
-            "en-US": "The.viii. chapyter"
+            "en-US": "The.viii. chapyter",
+            "pt-BR": "O capítulo VIII"
           }
         },
         {
           "id": "chapter-40",
           "title": {
-            "en-US": "The.ix. chapyter"
+            "en-US": "The.ix. chapyter",
+            "pt-BR": "O capítulo IX"
           }
         },
         {
           "id": "chapter-41",
           "title": {
-            "en-US": "The.x. chapyter"
+            "en-US": "The.x. chapyter",
+            "pt-BR": "O capítulo X"
           }
         },
         {
           "id": "chapter-42",
           "title": {
-            "en-US": "The.xi. chapyter"
+            "en-US": "The.xi. chapyter",
+            "pt-BR": "O capítulo XI"
           }
         },
         {
           "id": "chapter-43",
           "title": {
-            "en-US": "The.xii. chapyter"
+            "en-US": "The.xii. chapyter",
+            "pt-BR": "O capítulo XII"
           }
         }
       ]
@@ -312,85 +363,99 @@
     {
       "id": "part-5",
       "title": {
-        "en-US": "The thyrde boke"
+        "en-US": "The thyrde boke",
+        "pt-BR": "O terceiro livro"
       },
       "children": [
         {
           "id": "chapter-44",
           "title": {
-            "en-US": "The fyrst chapyter"
+            "en-US": "The fyrst chapyter",
+            "pt-BR": "O primeiro capítulo"
           }
         },
         {
           "id": "chapter-45",
           "title": {
-            "en-US": "The.v. chapyter"
+            "en-US": "The.v. chapyter",
+            "pt-BR": "O capítulo V"
           }
         },
         {
           "id": "chapter-46",
           "title": {
-            "en-US": "The.vi. chapyter"
+            "en-US": "The.vi. chapyter",
+            "pt-BR": "O capítulo VI"
           }
         },
         {
           "id": "chapter-47",
           "title": {
-            "en-US": "The.vii. chapyter"
+            "en-US": "The.vii. chapyter",
+            "pt-BR": "O capítulo VII"
           }
         },
         {
           "id": "chapter-48",
           "title": {
-            "en-US": "The.viii. chapyter"
+            "en-US": "The.viii. chapyter",
+            "pt-BR": "O capítulo VIII"
           }
         },
         {
           "id": "chapter-49",
           "title": {
-            "en-US": "The.ix. chapyter"
+            "en-US": "The.ix. chapyter",
+            "pt-BR": "O capítulo IX"
           }
         },
         {
           "id": "chapter-50",
           "title": {
-            "en-US": "The.x. chapyter"
+            "en-US": "The.x. chapyter",
+            "pt-BR": "O capítulo X"
           }
         },
         {
           "id": "chapter-51",
           "title": {
-            "en-US": "The.xi. chapyter"
+            "en-US": "The.xi. chapyter",
+            "pt-BR": "O capítulo XI"
           }
         },
         {
           "id": "chapter-52",
           "title": {
-            "en-US": "The.xii. chapyter"
+            "en-US": "The.xii. chapyter",
+            "pt-BR": "O capítulo XII"
           }
         },
         {
           "id": "chapter-53",
           "title": {
-            "en-US": "The.xiii. chapyter"
+            "en-US": "The.xiii. chapyter",
+            "pt-BR": "O capítulo XIII"
           }
         },
         {
           "id": "chapter-54",
           "title": {
-            "en-US": "The.xiiii. chapyter"
+            "en-US": "The.xiiii. chapyter",
+            "pt-BR": "O capítulo XIV"
           }
         },
         {
           "id": "chapter-55",
           "title": {
-            "en-US": "The.xv. chapyter"
+            "en-US": "The.xv. chapyter",
+            "pt-BR": "O capítulo XV"
           }
         },
         {
           "id": "chapter-56",
           "title": {
-            "en-US": "The.xvi. chapyter"
+            "en-US": "The.xvi. chapyter",
+            "pt-BR": "O capítulo XVI"
           }
         }
       ]
@@ -398,109 +463,127 @@
     {
       "id": "part-6",
       "title": {
-        "en-US": "The fourthe boke"
+        "en-US": "The fourthe boke",
+        "pt-BR": "O quarto livro"
       },
       "children": [
         {
           "id": "chapter-57",
           "title": {
-            "en-US": "The fyrst chapyter"
+            "en-US": "The fyrst chapyter",
+            "pt-BR": "O primeiro capítulo"
           }
         },
         {
           "id": "chapter-58",
           "title": {
-            "en-US": "The.ii. chapyter"
+            "en-US": "The.ii. chapyter",
+            "pt-BR": "O capítulo II"
           }
         },
         {
           "id": "chapter-59",
           "title": {
-            "en-US": "The.iii. chapyter"
+            "en-US": "The.iii. chapyter",
+            "pt-BR": "O capítulo III"
           }
         },
         {
           "id": "chapter-60",
           "title": {
-            "en-US": "The.iiii. chapyter"
+            "en-US": "The.iiii. chapyter",
+            "pt-BR": "O capítulo IV"
           }
         },
         {
           "id": "chapter-61",
           "title": {
-            "en-US": "The.v. chapyter"
+            "en-US": "The.v. chapyter",
+            "pt-BR": "O capítulo V"
           }
         },
         {
           "id": "chapter-62",
           "title": {
-            "en-US": "The.vi. chapyter"
+            "en-US": "The.vi. chapyter",
+            "pt-BR": "O capítulo VI"
           }
         },
         {
           "id": "chapter-63",
           "title": {
-            "en-US": "The.vii. chapyter"
+            "en-US": "The.vii. chapyter",
+            "pt-BR": "O capítulo VII"
           }
         },
         {
           "id": "chapter-64",
           "title": {
-            "en-US": "The.viii. chapter"
+            "en-US": "The.viii. chapter",
+            "pt-BR": "O capítulo VIII"
           }
         },
         {
           "id": "chapter-65",
           "title": {
-            "en-US": "The.ix. chapyter"
+            "en-US": "The.ix. chapyter",
+            "pt-BR": "O capítulo IX"
           }
         },
         {
           "id": "chapter-66",
           "title": {
-            "en-US": "The.x. chapyter"
+            "en-US": "The.x. chapyter",
+            "pt-BR": "O capítulo X"
           }
         },
         {
           "id": "chapter-67",
           "title": {
-            "en-US": "The.xi. chapyter"
+            "en-US": "The.xi. chapyter",
+            "pt-BR": "O capítulo XI"
           }
         },
         {
           "id": "chapter-68",
           "title": {
-            "en-US": "The.xii. chapyter"
+            "en-US": "The.xii. chapyter",
+            "pt-BR": "O capítulo XII"
           }
         },
         {
           "id": "chapter-69",
           "title": {
-            "en-US": "The.xiiii. chapyter"
+            "en-US": "The.xiiii. chapyter",
+            "pt-BR": "O capítulo XIV"
           }
         },
         {
           "id": "chapter-70",
           "title": {
-            "en-US": "The.xv. chapyter"
+            "en-US": "The.xv. chapyter",
+            "pt-BR": "O capítulo XV"
           }
         },
         {
           "id": "chapter-71",
           "title": {
-            "en-US": "The.xvi. chapyter"
+            "en-US": "The.xvi. chapyter",
+            "pt-BR": "O capítulo XVI"
           }
         },
         {
           "id": "chapter-72",
           "title": {
-            "en-US": "The.xvii. chapyter"
+            "en-US": "The.xvii. chapyter",
+            "pt-BR": "O capítulo XVII"
           }
         },
         {
           "id": "chapter-73",
           "title": {
-            "en-US": "The.xviii. chapyter"
+            "en-US": "The.xviii. chapyter",
+            "pt-BR": "O capítulo XVIII"
           }
         }
       ]
