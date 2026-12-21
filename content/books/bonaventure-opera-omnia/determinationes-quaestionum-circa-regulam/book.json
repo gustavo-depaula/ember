@@ -12,19 +12,25 @@
     "pt-BR": "São Boaventura"
   },
   "description": {
-    "la": "Determinationes quaestionum circa Regulam Fratrum Minorum, in duabus partibus (opus dubium). Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis.",
+    "la": "Determinationes quaestionum circa Regulam Fratrum Minorum, in duabus partibus (opus dubium). Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
     "en-US": "Determinations of questions on the Rule of the Friars Minor, in two parts (a work of doubtful authorship attributed to Bonaventure). The Latin is the Quaracchi edition (Opera omnia VIII, 1898) from an OCR scan, without the editors’ critical notes.",
-    "pt-BR": "Determinações de questões sobre a Regra dos Frades Menores."
+    "pt-BR": "Determinações de questões sobre a Regra dos Frades Menores, em duas partes (obra de autoria duvidosa atribuída a São Boaventura). O texto latino provém da edição de Quaracchi (Opera omnia VIII, 1898), por transcrição OCR de uma digitalização, sem as notas críticas dos editores."
   },
   "composed": "13th century",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/determinationes-quaestionum-circa-regulam",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1898
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,13 +47,15 @@
     {
       "id": "c01",
       "title": {
-        "la": "Pars I"
+        "la": "Pars I",
+        "pt-BR": "Parte I"
       }
     },
     {
       "id": "c02",
       "title": {
-        "la": "Pars II"
+        "la": "Pars II",
+        "pt-BR": "Parte II"
       }
     }
   ]
