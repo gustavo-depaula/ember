@@ -19,12 +19,18 @@
   },
   "composed": "1304-1307",
   "languages": [
-    "it"
+    "it",
+    "pt-BR"
   ],
   "work": "dante/convivio",
   "editions": {
     "it": {
       "editor": "transcription on it.wikisource (edition not stated)"
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "it",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,85 +47,99 @@
     {
       "id": "trattato-1",
       "title": {
-        "it": "Trattato I"
+        "it": "Trattato I",
+        "pt-BR": "Tratado I"
       },
       "children": [
         {
           "id": "trattato-1-cap-01",
           "title": {
-            "it": "Trattato I, capitolo I"
+            "it": "Trattato I, capitolo I",
+            "pt-BR": "Tratado I, capítulo I"
           }
         },
         {
           "id": "trattato-1-cap-02",
           "title": {
-            "it": "Trattato I, capitolo II"
+            "it": "Trattato I, capitolo II",
+            "pt-BR": "Tratado I, capítulo II"
           }
         },
         {
           "id": "trattato-1-cap-03",
           "title": {
-            "it": "Trattato I, capitolo III"
+            "it": "Trattato I, capitolo III",
+            "pt-BR": "Tratado I, capítulo III"
           }
         },
         {
           "id": "trattato-1-cap-04",
           "title": {
-            "it": "Trattato I, capitolo IV"
+            "it": "Trattato I, capitolo IV",
+            "pt-BR": "Tratado I, capítulo IV"
           }
         },
         {
           "id": "trattato-1-cap-05",
           "title": {
-            "it": "Trattato I, capitolo V"
+            "it": "Trattato I, capitolo V",
+            "pt-BR": "Tratado I, capítulo V"
           }
         },
         {
           "id": "trattato-1-cap-06",
           "title": {
-            "it": "Trattato I, capitolo VI"
+            "it": "Trattato I, capitolo VI",
+            "pt-BR": "Tratado I, capítulo VI"
           }
         },
         {
           "id": "trattato-1-cap-07",
           "title": {
-            "it": "Trattato I, capitolo VII"
+            "it": "Trattato I, capitolo VII",
+            "pt-BR": "Tratado I, capítulo VII"
           }
         },
         {
           "id": "trattato-1-cap-08",
           "title": {
-            "it": "Trattato I, capitolo VIII"
+            "it": "Trattato I, capitolo VIII",
+            "pt-BR": "Tratado I, capítulo VIII"
           }
         },
         {
           "id": "trattato-1-cap-09",
           "title": {
-            "it": "Trattato I, capitolo IX"
+            "it": "Trattato I, capitolo IX",
+            "pt-BR": "Tratado I, capítulo IX"
           }
         },
         {
           "id": "trattato-1-cap-10",
           "title": {
-            "it": "Trattato I, capitolo X"
+            "it": "Trattato I, capitolo X",
+            "pt-BR": "Tratado I, capítulo X"
           }
         },
         {
           "id": "trattato-1-cap-11",
           "title": {
-            "it": "Trattato I, capitolo XI"
+            "it": "Trattato I, capitolo XI",
+            "pt-BR": "Tratado I, capítulo XI"
           }
         },
         {
           "id": "trattato-1-cap-12",
           "title": {
-            "it": "Trattato I, capitolo XII"
+            "it": "Trattato I, capitolo XII",
+            "pt-BR": "Tratado I, capítulo XII"
           }
         },
         {
           "id": "trattato-1-cap-13",
           "title": {
-            "it": "Trattato I, capitolo XIII"
+            "it": "Trattato I, capitolo XIII",
+            "pt-BR": "Tratado I, capítulo XIII"
           }
         }
       ]
@@ -127,103 +147,120 @@
     {
       "id": "trattato-2",
       "title": {
-        "it": "Trattato II"
+        "it": "Trattato II",
+        "pt-BR": "Tratado II"
       },
       "children": [
         {
           "id": "trattato-2-canzone",
           "title": {
-            "it": "Trattato II, Canzone prima"
+            "it": "Trattato II, Canzone prima",
+            "pt-BR": "Tratado II, Canção primeira"
           }
         },
         {
           "id": "trattato-2-cap-01",
           "title": {
-            "it": "Trattato II, capitolo I"
+            "it": "Trattato II, capitolo I",
+            "pt-BR": "Tratado II, capítulo I"
           }
         },
         {
           "id": "trattato-2-cap-02",
           "title": {
-            "it": "Trattato II, capitolo II"
+            "it": "Trattato II, capitolo II",
+            "pt-BR": "Tratado II, capítulo II"
           }
         },
         {
           "id": "trattato-2-cap-03",
           "title": {
-            "it": "Trattato II, capitolo III"
+            "it": "Trattato II, capitolo III",
+            "pt-BR": "Tratado II, capítulo III"
           }
         },
         {
           "id": "trattato-2-cap-04",
           "title": {
-            "it": "Trattato II, capitolo IV"
+            "it": "Trattato II, capitolo IV",
+            "pt-BR": "Tratado II, capítulo IV"
           }
         },
         {
           "id": "trattato-2-cap-05",
           "title": {
-            "it": "Trattato II, capitolo V"
+            "it": "Trattato II, capitolo V",
+            "pt-BR": "Tratado II, capítulo V"
           }
         },
         {
           "id": "trattato-2-cap-06",
           "title": {
-            "it": "Trattato II, capitolo VI"
+            "it": "Trattato II, capitolo VI",
+            "pt-BR": "Tratado II, capítulo VI"
           }
         },
         {
           "id": "trattato-2-cap-07",
           "title": {
-            "it": "Trattato II, capitolo VII"
+            "it": "Trattato II, capitolo VII",
+            "pt-BR": "Tratado II, capítulo VII"
           }
         },
         {
           "id": "trattato-2-cap-08",
           "title": {
-            "it": "Trattato II, capitolo VIII"
+            "it": "Trattato II, capitolo VIII",
+            "pt-BR": "Tratado II, capítulo VIII"
           }
         },
         {
           "id": "trattato-2-cap-09",
           "title": {
-            "it": "Trattato II, capitolo IX"
+            "it": "Trattato II, capitolo IX",
+            "pt-BR": "Tratado II, capítulo IX"
           }
         },
         {
           "id": "trattato-2-cap-10",
           "title": {
-            "it": "Trattato II, capitolo X"
+            "it": "Trattato II, capitolo X",
+            "pt-BR": "Tratado II, capítulo X"
           }
         },
         {
           "id": "trattato-2-cap-11",
           "title": {
-            "it": "Trattato II, capitolo XI"
+            "it": "Trattato II, capitolo XI",
+            "pt-BR": "Tratado II, capítulo XI"
           }
         },
         {
           "id": "trattato-2-cap-12",
           "title": {
-            "it": "Trattato II, capitolo XII"
+            "it": "Trattato II, capitolo XII",
+            "pt-BR": "Tratado II, capítulo XII"
           }
         },
         {
           "id": "trattato-2-cap-13",
           "title": {
-            "it": "Trattato II, capitolo XIII"
+            "it": "Trattato II, capitolo XIII",
+            "pt-BR": "Tratado II, capítulo XIII"
           }
         },
         {
           "id": "trattato-2-cap-14",
           "title": {
-            "it": "Trattato II, capitolo XIV"
+            "it": "Trattato II, capitolo XIV",
+            "pt-BR": "Tratado II, capítulo XIV"
           }
         },
         {
           "id": "trattato-2-cap-15",
           "title": {
-            "it": "Trattato II, capitolo XV"
+            "it": "Trattato II, capitolo XV",
+            "pt-BR": "Tratado II, capítulo XV"
           }
         }
       ]
@@ -231,103 +268,120 @@
     {
       "id": "trattato-3",
       "title": {
-        "it": "Trattato III"
+        "it": "Trattato III",
+        "pt-BR": "Tratado III"
       },
       "children": [
         {
           "id": "trattato-3-canzone",
           "title": {
-            "it": "Trattato III, Canzone seconda"
+            "it": "Trattato III, Canzone seconda",
+            "pt-BR": "Tratado III, Canção segunda"
           }
         },
         {
           "id": "trattato-3-cap-01",
           "title": {
-            "it": "Trattato III, capitolo I"
+            "it": "Trattato III, capitolo I",
+            "pt-BR": "Tratado III, capítulo I"
           }
         },
         {
           "id": "trattato-3-cap-02",
           "title": {
-            "it": "Trattato III, capitolo II"
+            "it": "Trattato III, capitolo II",
+            "pt-BR": "Tratado III, capítulo II"
           }
         },
         {
           "id": "trattato-3-cap-03",
           "title": {
-            "it": "Trattato III, capitolo III"
+            "it": "Trattato III, capitolo III",
+            "pt-BR": "Tratado III, capítulo III"
           }
         },
         {
           "id": "trattato-3-cap-04",
           "title": {
-            "it": "Trattato III, capitolo IV"
+            "it": "Trattato III, capitolo IV",
+            "pt-BR": "Tratado III, capítulo IV"
           }
         },
         {
           "id": "trattato-3-cap-05",
           "title": {
-            "it": "Trattato III, capitolo V"
+            "it": "Trattato III, capitolo V",
+            "pt-BR": "Tratado III, capítulo V"
           }
         },
         {
           "id": "trattato-3-cap-06",
           "title": {
-            "it": "Trattato III, capitolo VI"
+            "it": "Trattato III, capitolo VI",
+            "pt-BR": "Tratado III, capítulo VI"
           }
         },
         {
           "id": "trattato-3-cap-07",
           "title": {
-            "it": "Trattato III, capitolo VII"
+            "it": "Trattato III, capitolo VII",
+            "pt-BR": "Tratado III, capítulo VII"
           }
         },
         {
           "id": "trattato-3-cap-08",
           "title": {
-            "it": "Trattato III, capitolo VIII"
+            "it": "Trattato III, capitolo VIII",
+            "pt-BR": "Tratado III, capítulo VIII"
           }
         },
         {
           "id": "trattato-3-cap-09",
           "title": {
-            "it": "Trattato III, capitolo IX"
+            "it": "Trattato III, capitolo IX",
+            "pt-BR": "Tratado III, capítulo IX"
           }
         },
         {
           "id": "trattato-3-cap-10",
           "title": {
-            "it": "Trattato III, capitolo X"
+            "it": "Trattato III, capitolo X",
+            "pt-BR": "Tratado III, capítulo X"
           }
         },
         {
           "id": "trattato-3-cap-11",
           "title": {
-            "it": "Trattato III, capitolo XI"
+            "it": "Trattato III, capitolo XI",
+            "pt-BR": "Tratado III, capítulo XI"
           }
         },
         {
           "id": "trattato-3-cap-12",
           "title": {
-            "it": "Trattato III, capitolo XII"
+            "it": "Trattato III, capitolo XII",
+            "pt-BR": "Tratado III, capítulo XII"
           }
         },
         {
           "id": "trattato-3-cap-13",
           "title": {
-            "it": "Trattato III, capitolo XIII"
+            "it": "Trattato III, capitolo XIII",
+            "pt-BR": "Tratado III, capítulo XIII"
           }
         },
         {
           "id": "trattato-3-cap-14",
           "title": {
-            "it": "Trattato III, capitolo XIV"
+            "it": "Trattato III, capitolo XIV",
+            "pt-BR": "Tratado III, capítulo XIV"
           }
         },
         {
           "id": "trattato-3-cap-15",
           "title": {
-            "it": "Trattato III, capitolo XV"
+            "it": "Trattato III, capitolo XV",
+            "pt-BR": "Tratado III, capítulo XV"
           }
         }
       ]
@@ -335,193 +389,225 @@
     {
       "id": "trattato-4",
       "title": {
-        "it": "Trattato IV"
+        "it": "Trattato IV",
+        "pt-BR": "Tratado IV"
       },
       "children": [
         {
           "id": "trattato-4-canzone",
           "title": {
-            "it": "Trattato IV, Canzone terza"
+            "it": "Trattato IV, Canzone terza",
+            "pt-BR": "Tratado IV, Canção terceira"
           }
         },
         {
           "id": "trattato-4-cap-01",
           "title": {
-            "it": "Trattato IV, capitolo I"
+            "it": "Trattato IV, capitolo I",
+            "pt-BR": "Tratado IV, capítulo I"
           }
         },
         {
           "id": "trattato-4-cap-02",
           "title": {
-            "it": "Trattato IV, capitolo II"
+            "it": "Trattato IV, capitolo II",
+            "pt-BR": "Tratado IV, capítulo II"
           }
         },
         {
           "id": "trattato-4-cap-03",
           "title": {
-            "it": "Trattato IV, capitolo III"
+            "it": "Trattato IV, capitolo III",
+            "pt-BR": "Tratado IV, capítulo III"
           }
         },
         {
           "id": "trattato-4-cap-04",
           "title": {
-            "it": "Trattato IV, capitolo IV"
+            "it": "Trattato IV, capitolo IV",
+            "pt-BR": "Tratado IV, capítulo IV"
           }
         },
         {
           "id": "trattato-4-cap-05",
           "title": {
-            "it": "Trattato IV, capitolo V"
+            "it": "Trattato IV, capitolo V",
+            "pt-BR": "Tratado IV, capítulo V"
           }
         },
         {
           "id": "trattato-4-cap-06",
           "title": {
-            "it": "Trattato IV, capitolo VI"
+            "it": "Trattato IV, capitolo VI",
+            "pt-BR": "Tratado IV, capítulo VI"
           }
         },
         {
           "id": "trattato-4-cap-07",
           "title": {
-            "it": "Trattato IV, capitolo VII"
+            "it": "Trattato IV, capitolo VII",
+            "pt-BR": "Tratado IV, capítulo VII"
           }
         },
         {
           "id": "trattato-4-cap-08",
           "title": {
-            "it": "Trattato IV, capitolo VIII"
+            "it": "Trattato IV, capitolo VIII",
+            "pt-BR": "Tratado IV, capítulo VIII"
           }
         },
         {
           "id": "trattato-4-cap-09",
           "title": {
-            "it": "Trattato IV, capitolo IX"
+            "it": "Trattato IV, capitolo IX",
+            "pt-BR": "Tratado IV, capítulo IX"
           }
         },
         {
           "id": "trattato-4-cap-10",
           "title": {
-            "it": "Trattato IV, capitolo X"
+            "it": "Trattato IV, capitolo X",
+            "pt-BR": "Tratado IV, capítulo X"
           }
         },
         {
           "id": "trattato-4-cap-11",
           "title": {
-            "it": "Trattato IV, capitolo XI"
+            "it": "Trattato IV, capitolo XI",
+            "pt-BR": "Tratado IV, capítulo XI"
           }
         },
         {
           "id": "trattato-4-cap-12",
           "title": {
-            "it": "Trattato IV, capitolo XII"
+            "it": "Trattato IV, capitolo XII",
+            "pt-BR": "Tratado IV, capítulo XII"
           }
         },
         {
           "id": "trattato-4-cap-13",
           "title": {
-            "it": "Trattato IV, capitolo XIII"
+            "it": "Trattato IV, capitolo XIII",
+            "pt-BR": "Tratado IV, capítulo XIII"
           }
         },
         {
           "id": "trattato-4-cap-14",
           "title": {
-            "it": "Trattato IV, capitolo XIV"
+            "it": "Trattato IV, capitolo XIV",
+            "pt-BR": "Tratado IV, capítulo XIV"
           }
         },
         {
           "id": "trattato-4-cap-15",
           "title": {
-            "it": "Trattato IV, capitolo XV"
+            "it": "Trattato IV, capitolo XV",
+            "pt-BR": "Tratado IV, capítulo XV"
           }
         },
         {
           "id": "trattato-4-cap-16",
           "title": {
-            "it": "Trattato IV, capitolo XVI"
+            "it": "Trattato IV, capitolo XVI",
+            "pt-BR": "Tratado IV, capítulo XVI"
           }
         },
         {
           "id": "trattato-4-cap-17",
           "title": {
-            "it": "Trattato IV, capitolo XVII"
+            "it": "Trattato IV, capitolo XVII",
+            "pt-BR": "Tratado IV, capítulo XVII"
           }
         },
         {
           "id": "trattato-4-cap-18",
           "title": {
-            "it": "Trattato IV, capitolo XVIII"
+            "it": "Trattato IV, capitolo XVIII",
+            "pt-BR": "Tratado IV, capítulo XVIII"
           }
         },
         {
           "id": "trattato-4-cap-19",
           "title": {
-            "it": "Trattato IV, capitolo XIX"
+            "it": "Trattato IV, capitolo XIX",
+            "pt-BR": "Tratado IV, capítulo XIX"
           }
         },
         {
           "id": "trattato-4-cap-20",
           "title": {
-            "it": "Trattato IV, capitolo XX"
+            "it": "Trattato IV, capitolo XX",
+            "pt-BR": "Tratado IV, capítulo XX"
           }
         },
         {
           "id": "trattato-4-cap-21",
           "title": {
-            "it": "Trattato IV, capitolo XXI"
+            "it": "Trattato IV, capitolo XXI",
+            "pt-BR": "Tratado IV, capítulo XXI"
           }
         },
         {
           "id": "trattato-4-cap-22",
           "title": {
-            "it": "Trattato IV, capitolo XXII"
+            "it": "Trattato IV, capitolo XXII",
+            "pt-BR": "Tratado IV, capítulo XXII"
           }
         },
         {
           "id": "trattato-4-cap-23",
           "title": {
-            "it": "Trattato IV, capitolo XXIII"
+            "it": "Trattato IV, capitolo XXIII",
+            "pt-BR": "Tratado IV, capítulo XXIII"
           }
         },
         {
           "id": "trattato-4-cap-24",
           "title": {
-            "it": "Trattato IV, capitolo XXIV"
+            "it": "Trattato IV, capitolo XXIV",
+            "pt-BR": "Tratado IV, capítulo XXIV"
           }
         },
         {
           "id": "trattato-4-cap-25",
           "title": {
-            "it": "Trattato IV, capitolo XXV"
+            "it": "Trattato IV, capitolo XXV",
+            "pt-BR": "Tratado IV, capítulo XXV"
           }
         },
         {
           "id": "trattato-4-cap-26",
           "title": {
-            "it": "Trattato IV, capitolo XXVI"
+            "it": "Trattato IV, capitolo XXVI",
+            "pt-BR": "Tratado IV, capítulo XXVI"
           }
         },
         {
           "id": "trattato-4-cap-27",
           "title": {
-            "it": "Trattato IV, capitolo XXVII"
+            "it": "Trattato IV, capitolo XXVII",
+            "pt-BR": "Tratado IV, capítulo XXVII"
           }
         },
         {
           "id": "trattato-4-cap-28",
           "title": {
-            "it": "Trattato IV, capitolo XXVIII"
+            "it": "Trattato IV, capitolo XXVIII",
+            "pt-BR": "Tratado IV, capítulo XXVIII"
           }
         },
         {
           "id": "trattato-4-cap-29",
           "title": {
-            "it": "Trattato IV, capitolo XXIX"
+            "it": "Trattato IV, capitolo XXIX",
+            "pt-BR": "Tratado IV, capítulo XXIX"
           }
         },
         {
           "id": "trattato-4-cap-30",
           "title": {
-            "it": "Trattato IV, capitolo XXX"
+            "it": "Trattato IV, capitolo XXX",
+            "pt-BR": "Tratado IV, capítulo XXX"
           }
         }
       ]

@@ -1,0 +1,21 @@
+# Tratado II, capítulo VI
+
+1\. Segundo o que se disse acima, no terceiro capítulo deste tratado, que para bem entender a primeira parte da canção proposta convinha discorrer acerca daqueles céus e dos seus motores, nos três capítulos precedentes se discorreu. Digo, pois, àqueles que mostrei serem os motores do céu de Vênus: *Ó vós que, entendendo* — isto é, só com o intelecto, como foi dito acima — *o terceiro céu moveis, Ouvi o discorrer*; e não digo “ouvi” porque eles ouçam algum som, pois não têm sentido, mas digo “ouvi”, isto é, com aquele ouvir que eles têm, que é entender pelo intelecto.
+
+2\. Digo: *Ouvi o discorrer* que está *no meu coração*: isto é, dentro de mim, pois ainda não apareceu fora. E convém saber que em toda esta canção, segundo um sentido e o outro, o “coração” se toma pelo segredo interior, e não por outra parte especial da alma ou do corpo.
+
+3\. Depois de os ter chamado a ouvir o que quero, apresento duas razões pelas quais convenientemente lhes devo falar. Uma é a novidade da minha condição, a qual, por não ser experimentada pelos outros homens, não seria tão entendida por eles como por aqueles que entendem os seus efeitos na sua operação; e esta razão toco quando digo: *Que eu não o sei dizer a outrem, tão novo me parece*.
+
+4\. A outra razão é esta: quando alguém recebe benefício, ou injúria, deve contá-lo primeiro a quem lho faz, se puder, do que a outros; para que, se é benefício, aquele que o recebe se mostre reconhecido para com o benfeitor; e, se é injúria, induza o autor a boa misericórdia com as doces palavras.
+
+5\. E esta razão toco quando digo: *O céu que segue o vosso valor, Gentis criaturas que vós sois, Me arrasta ao estado em que me encontro*. Isto é: a vossa operação, isto é, a vossa circulação, é a que me arrastou à presente condição. Por isso concluo e digo que o meu falar deve ser dirigido a eles, como foi dito; e isto digo aqui: *Donde o falar da vida que eu provo Parece dirigir-se dignamente a vós*. E, depois de apresentadas estas razões, peço-lhes que entendam, quando digo: *Por isso vos peço que me entendais*.
+
+6\. Mas, porque em toda espécie de linguagem o dizedor deve principalmente atender à persuasão, isto é, à conquista do favor da audiência, como àquela que é princípio de todas as outras persuasões, como os retóricos [s]abem; e é persuasão potentíssima, para tornar o ouvinte atento, prometer dizer coisas novas e grandíssimas; sigo eu, depois do pedido de audiência, esta persuasão, isto é, digo, conquista do favor, anunciando-lhes a minha intenção, a qual é dizer coisas novas, isto é, a divisão que há na minha alma, e coisas grandes, isto é, o valor da sua estrela. E isto digo naquelas últimas palavras desta primeira parte: *Eu vos direi a novidade do coração, Como a alma triste chora nele, E como um espírito contra ela fala, Que vem pelos raios da vossa estrela*.
+
+7\. E, para pleno entendimento destas palavras, digo que este [espírito] não é outra coisa senão um pensamento frequente de louvar e embelezar esta nova senhora; e esta alma não é outra coisa senão outro pensamento acompanhado de consentimento, que, opondo-se a este, louva e embeleza a memória daquela gloriosa Beatriz.
+
+8\. Mas, porque a última decisão da mente, isto é, o consentimento, ainda estava em poder deste pensamento que a memória ajudava, chamo-o alma e ao outro espírito; assim como costumamos chamar cidade aqueles que a ocupam, e não aqueles que a combatem, embora um e outro sejam cidadãos.
+
+9\. Digo também que este espírito vem pelos raios da estrela: pelo que convém saber que os raios de cada céu são o caminho pelo qual a sua virtude desce a estas coisas cá de baixo. E, porque os raios não são outra coisa senão uma luz que vem do princípio da luz, pelo ar, até a coisa iluminada, e luz não há senão na parte da estrela, porque o resto do céu é diáfano, isto é, transparente, não digo que este espírito, isto é, este pensamento, venha do seu céu inteiro, mas da sua estrela.
+
+10\. A qual, pela nobreza dos seus motores, é de tanta virtude que nas nossas almas e nas outras coisas nossas tem grandíssimo poder, não obstante estar distante de nós, quando mais perto está, cento e sessenta e sete vezes, e mais, a distância que há até o centro da terra, que dista de nós três mil duzentas e cinquenta milhas. E esta é a exposição literal da primeira parte da canção.
