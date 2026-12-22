@@ -12,19 +12,25 @@
     "pt-BR": "São Boaventura"
   },
   "description": {
-    "la": "Expositio super Regulam Fratrum Minorum (opus dubium; Ioanni Peckham aliisque quoque adscriptum). Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis.",
+    "la": "Expositio super Regulam Fratrum Minorum (opus dubium; Ioanni Peckham aliisque quoque adscriptum). Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
     "en-US": "An exposition of the Rule of the Friars Minor, chapter by chapter (a work attributed to Bonaventure, now generally denied him). The Latin is the Quaracchi edition (Opera omnia VIII, 1898) from an OCR scan, without the editors’ critical notes.",
-    "pt-BR": "Exposição da Regra dos Frades Menores."
+    "pt-BR": "Exposição da Regra dos Frades Menores, capítulo por capítulo (obra atribuída a Boaventura, cuja autoria hoje geralmente lhe é negada; também atribuída a João Peckham e a outros). O texto latino provém da edição de Quaracchi (Opera omnia VIII, 1898), por reconhecimento óptico de caracteres de uma digitalização, sem as notas críticas dos editores."
   },
   "composed": "13th century",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/expositio-super-regulam-fratrum-minorum",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1898
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "text",
       "title": {
-        "la": "Expositio super Regulam Fratrum Minorum"
+        "la": "Expositio super Regulam Fratrum Minorum",
+        "pt-BR": "Exposição da Regra dos Frades Menores"
       }
     }
   ]
