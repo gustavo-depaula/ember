@@ -14,17 +14,23 @@
   "description": {
     "es-ES": "Primera redacción impresa del «Audi, filia» (Alcalá de Henares, Juan de Brocar, 1556): «Avisos y reglas cristianas para los que desean servir a Dios, aprovechando en el camino espiritual, compuestas sobre aquel verso de David: Audi, filia, et vide, et inclina aurem tuam», con la dedicatoria al conde de Palma, la Breve regla de vida cristiana y los seis capítulos mayores sobre las seis palabras del verso. Edición de Luis Sala Balust (1963) con ortografía del siglo XVI; los epígrafes entre corchetes son del editor. Distinta de la redacción de 1574, que tiene su propio libro.",
     "en-US": "The first printed redaction of the «Audi, filia» (Alcalá de Henares, Juan de Brocar, 1556): «Christian counsels and rules for those who wish to serve God, advancing on the spiritual way, composed on David's verse: Audi, filia, et vide, et inclina aurem tuam», with the dedication to the Count of Palma, the Brief Rule of Christian Life and six major parts on the six words of the verse. Luis Sala Balust's edition (1963) in sixteenth-century spelling; the headings in brackets are the editor's. Distinct from the 1574 redaction, which has its own book.",
-    "pt-BR": "Primeira redação impressa do «Audi, filia» (Alcalá de Henares, 1556): avisos e regras cristãs sobre o verso de Davi, com a dedicatória ao conde de Palma e a Breve regra de vida cristã."
+    "pt-BR": "Primeira redação impressa do «Audi, filia» (Alcalá de Henares, Juan de Brocar, 1556): «Avisos e regras cristãs para os que desejam servir a Deus, aproveitando no caminho espiritual, compostos sobre aquele verso de Davi: Audi, filia, et vide, et inclina aurem tuam», com a dedicatória ao conde de Palma, a Breve regra de vida cristã e os seis capítulos maiores sobre as seis palavras do verso. Edição de Luis Sala Balust (1963) com ortografia do século XVI; as epígrafes entre colchetes são do editor. Distinta da redação de 1574, que tem seu próprio livro."
   },
   "composed": "1535–1556",
   "languages": [
-    "es-ES"
+    "es-ES",
+    "pt-BR"
   ],
   "work": "john-of-avila/audi-filia-1556",
   "editions": {
     "es-ES": {
       "editor": "Luis Sala Balust (Barcelona: Juan Flors)",
       "year": 1963
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "es-ES",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,109 +47,127 @@
     {
       "id": "dedicatoria",
       "title": {
-        "es-ES": "Al muy ilustre señor don Luis Puerto Carrero, conde de Palma"
+        "es-ES": "Al muy ilustre señor don Luis Puerto Carrero, conde de Palma",
+        "pt-BR": "Ao ilustríssimo senhor Dom Luís Puerto Carrero, conde de Palma"
       }
     },
     {
       "id": "al-lector",
       "title": {
-        "es-ES": "Luis Gutiérrez, librero, al devoto lector"
+        "es-ES": "Luis Gutiérrez, librero, al devoto lector",
+        "pt-BR": "Luís Gutiérrez, livreiro, ao devoto leitor"
       }
     },
     {
       "id": "breve-regla",
       "title": {
-        "es-ES": "Breve regla de vida cristiana"
+        "es-ES": "Breve regla de vida cristiana",
+        "pt-BR": "Breve regra de vida cristã"
       }
     },
     {
       "id": "p1-mundo",
       "title": {
-        "es-ES": "I. Audi, filia: el lenguaje del mundo y la honra vana"
+        "es-ES": "I. Audi, filia: el lenguaje del mundo y la honra vana",
+        "pt-BR": "I. Audi, filia: a linguagem do mundo e a honra vã"
       }
     },
     {
       "id": "p1-carne",
       "title": {
-        "es-ES": "I. Audi, filia: el lenguaje de la carne"
+        "es-ES": "I. Audi, filia: el lenguaje de la carne",
+        "pt-BR": "I. Audi, filia: a linguagem da carne"
       }
     },
     {
       "id": "p1-demonio",
       "title": {
-        "es-ES": "I. Audi, filia: el lenguaje del demonio"
+        "es-ES": "I. Audi, filia: el lenguaje del demonio",
+        "pt-BR": "I. Audi, filia: a linguagem do demônio"
       }
     },
     {
       "id": "p1-oir-a-dios",
       "title": {
-        "es-ES": "I. Audi, filia: a quién debemos oír"
+        "es-ES": "I. Audi, filia: a quién debemos oír",
+        "pt-BR": "I. Audi, filia: a quem devemos ouvir"
       }
     },
     {
       "id": "p2-conocimiento",
       "title": {
-        "es-ES": "II. Et vide: del propio conocimiento"
+        "es-ES": "II. Et vide: del propio conocimiento",
+        "pt-BR": "II. Et vide: do conhecimento de si mesmo"
       }
     },
     {
       "id": "p2-poco-conocimiento",
       "title": {
-        "es-ES": "II. Et vide: del poco conocimiento de sí mismo y del verdadero de Jesucristo"
+        "es-ES": "II. Et vide: del poco conocimiento de sí mismo y del verdadero de Jesucristo",
+        "pt-BR": "II. Et vide: do pouco conhecimento de si mesmo e do verdadeiro conhecimento de Jesus Cristo"
       }
     },
     {
       "id": "p2-projimos",
       "title": {
-        "es-ES": "II. Et vide: con qué ojos hemos de mirar los prójimos"
+        "es-ES": "II. Et vide: con qué ojos hemos de mirar los prójimos",
+        "pt-BR": "II. Et vide: com que olhos devemos olhar os próximos"
       }
     },
     {
       "id": "p3-revelaciones",
       "title": {
-        "es-ES": "III. Et inclina aurem tuam: de las malas revelaciones del demonio"
+        "es-ES": "III. Et inclina aurem tuam: de las malas revelaciones del demonio",
+        "pt-BR": "III. Et inclina aurem tuam: das más revelações do demônio"
       }
     },
     {
       "id": "p3-discrecion",
       "title": {
-        "es-ES": "III. Et inclina aurem tuam: avisos de discreción de espíritus"
+        "es-ES": "III. Et inclina aurem tuam: avisos de discreción de espíritus",
+        "pt-BR": "III. Et inclina aurem tuam: avisos de discernimento dos espíritos"
       }
     },
     {
       "id": "p3-director",
       "title": {
-        "es-ES": "III. Et inclina aurem tuam: la soberbia, causa de engaños; el director espiritual"
+        "es-ES": "III. Et inclina aurem tuam: la soberbia, causa de engaños; el director espiritual",
+        "pt-BR": "III. Et inclina aurem tuam: a soberba, causa de enganos; o diretor espiritual"
       }
     },
     {
       "id": "p3-orejas-de-dios",
       "title": {
-        "es-ES": "III. Et inclina aurem tuam: cómo ninguna criatura inclina su oreja a Dios con la diligencia con que Él la inclina a sus criaturas"
+        "es-ES": "III. Et inclina aurem tuam: cómo ninguna criatura inclina su oreja a Dios con la diligencia con que Él la inclina a sus criaturas",
+        "pt-BR": "III. Et inclina aurem tuam: como nenhuma criatura inclina seu ouvido a Deus com a diligência com que ele o inclina a suas criaturas"
       }
     },
     {
       "id": "p3-mirada-de-dios",
       "title": {
-        "es-ES": "III. Et inclina aurem tuam: la mirada de Dios sobre nosotros"
+        "es-ES": "III. Et inclina aurem tuam: la mirada de Dios sobre nosotros",
+        "pt-BR": "III. Et inclina aurem tuam: o olhar de Deus sobre nós"
       }
     },
     {
       "id": "p4-pueblo",
       "title": {
-        "es-ES": "IV. Et obliviscere populum tuum"
+        "es-ES": "IV. Et obliviscere populum tuum",
+        "pt-BR": "IV. Et obliviscere populum tuum"
       }
     },
     {
       "id": "p5-casa",
       "title": {
-        "es-ES": "V. Et domum patris tui"
+        "es-ES": "V. Et domum patris tui",
+        "pt-BR": "V. Et domum patris tui"
       }
     },
     {
       "id": "p6-hermosura",
       "title": {
-        "es-ES": "VI. Et concupiscet Rex decorem tuum"
+        "es-ES": "VI. Et concupiscet Rex decorem tuum",
+        "pt-BR": "VI. Et concupiscet Rex decorem tuum"
       }
     }
   ]
