@@ -18,13 +18,19 @@
   },
   "composed": "c. 1125-1137",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "hugh/hierarchia-caelestis",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 175)",
       "year": 1854
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,37 +47,43 @@
     {
       "id": "g01",
       "title": {
-        "la": "Liber primus"
+        "la": "Liber primus",
+        "pt-BR": "Livro primeiro"
       },
       "children": [
         {
           "id": "c001",
           "title": {
-            "la": "Capitulum primum De differentia mundanae theologiae atque divinae et de demonstrationibus earumdem."
+            "la": "Capitulum primum De differentia mundanae theologiae atque divinae et de demonstrationibus earumdem.",
+            "pt-BR": "Capítulo primeiro. Da diferença entre a teologia mundana e a divina e de suas demonstrações."
           }
         },
         {
           "id": "c002",
           "title": {
-            "la": "Capitulum II. Quae sit materia hierarchiarum, et dispositio earum."
+            "la": "Capitulum II. Quae sit materia hierarchiarum, et dispositio earum.",
+            "pt-BR": "Capítulo II. Qual é a matéria das hierarquias e sua disposição."
           }
         },
         {
           "id": "c003",
           "title": {
-            "la": "Capitulum III. De tribus hierarchiis"
+            "la": "Capitulum III. De tribus hierarchiis",
+            "pt-BR": "Capítulo III. Das três hierarquias"
           }
         },
         {
           "id": "c004",
           "title": {
-            "la": "Capitulum IV. Quare theologiam assumpsit tractandam Dionysius Areopagites postquam susceperat fidem catholicam."
+            "la": "Capitulum IV. Quare theologiam assumpsit tractandam Dionysius Areopagites postquam susceperat fidem catholicam.",
+            "pt-BR": "Capítulo IV. Por que Dionísio Areopagita se pôs a tratar da teologia depois de ter recebido a fé católica."
           }
         },
         {
           "id": "c005",
           "title": {
-            "la": "Capitulum V. Quid sit hierarchia et dispositio illius et exordium."
+            "la": "Capitulum V. Quid sit hierarchia et dispositio illius et exordium.",
+            "pt-BR": "Capítulo V. O que é a hierarquia, sua disposição e seu exórdio."
           }
         }
       ]
@@ -79,25 +91,29 @@
     {
       "id": "g02",
       "title": {
-        "la": "Liber secundus"
+        "la": "Liber secundus",
+        "pt-BR": "Livro segundo"
       },
       "children": [
         {
           "id": "c006",
           "title": {
-            "la": "Littera."
+            "la": "Littera.",
+            "pt-BR": "Texto."
           }
         },
         {
           "id": "c007",
           "title": {
-            "la": "Expositio. (pars 1)"
+            "la": "Expositio. (pars 1)",
+            "pt-BR": "Exposição. (parte 1)"
           }
         },
         {
           "id": "c008",
           "title": {
-            "la": "Expositio. (pars 2)"
+            "la": "Expositio. (pars 2)",
+            "pt-BR": "Exposição. (parte 2)"
           }
         }
       ]
@@ -105,37 +121,43 @@
     {
       "id": "g03",
       "title": {
-        "la": "Liber tertius"
+        "la": "Liber tertius",
+        "pt-BR": "Livro terceiro"
       },
       "children": [
         {
           "id": "c009",
           "title": {
-            "la": "Littera."
+            "la": "Littera.",
+            "pt-BR": "Texto."
           }
         },
         {
           "id": "c010",
           "title": {
-            "la": "Expositio. (pars 1)"
+            "la": "Expositio. (pars 1)",
+            "pt-BR": "Exposição. (parte 1)"
           }
         },
         {
           "id": "c011",
           "title": {
-            "la": "Expositio. (pars 2)"
+            "la": "Expositio. (pars 2)",
+            "pt-BR": "Exposição. (parte 2)"
           }
         },
         {
           "id": "c012",
           "title": {
-            "la": "Expositio. (pars 3)"
+            "la": "Expositio. (pars 3)",
+            "pt-BR": "Exposição. (parte 3)"
           }
         },
         {
           "id": "c013",
           "title": {
-            "la": "Expositio. (pars 4)"
+            "la": "Expositio. (pars 4)",
+            "pt-BR": "Exposição. (parte 4)"
           }
         }
       ]
@@ -143,19 +165,22 @@
     {
       "id": "g04",
       "title": {
-        "la": "Liber quartus"
+        "la": "Liber quartus",
+        "pt-BR": "Livro quarto"
       },
       "children": [
         {
           "id": "c014",
           "title": {
-            "la": "Littera."
+            "la": "Littera.",
+            "pt-BR": "Texto."
           }
         },
         {
           "id": "c015",
           "title": {
-            "la": "Expositio."
+            "la": "Expositio.",
+            "pt-BR": "Exposição."
           }
         }
       ]
@@ -163,43 +188,50 @@
     {
       "id": "g05",
       "title": {
-        "la": "Liber quintus"
+        "la": "Liber quintus",
+        "pt-BR": "Livro quinto"
       },
       "children": [
         {
           "id": "c016",
           "title": {
-            "la": "Littera."
+            "la": "Littera.",
+            "pt-BR": "Texto."
           }
         },
         {
           "id": "c017",
           "title": {
-            "la": "Expositio."
+            "la": "Expositio.",
+            "pt-BR": "Exposição."
           }
         },
         {
           "id": "c018",
           "title": {
-            "la": "Littera."
+            "la": "Littera.",
+            "pt-BR": "Texto."
           }
         },
         {
           "id": "c019",
           "title": {
-            "la": "Expositio."
+            "la": "Expositio.",
+            "pt-BR": "Exposição."
           }
         },
         {
           "id": "c020",
           "title": {
-            "la": "Littera."
+            "la": "Littera.",
+            "pt-BR": "Texto."
           }
         },
         {
           "id": "c021",
           "title": {
-            "la": "Expositio"
+            "la": "Expositio",
+            "pt-BR": "Exposição"
           }
         }
       ]
@@ -207,19 +239,22 @@
     {
       "id": "g06",
       "title": {
-        "la": "Liber sextus"
+        "la": "Liber sextus",
+        "pt-BR": "Livro sexto"
       },
       "children": [
         {
           "id": "c022",
           "title": {
-            "la": "Littera."
+            "la": "Littera.",
+            "pt-BR": "Texto."
           }
         },
         {
           "id": "c023",
           "title": {
-            "la": "Expositio."
+            "la": "Expositio.",
+            "pt-BR": "Exposição."
           }
         }
       ]
@@ -227,13 +262,15 @@
     {
       "id": "g07",
       "title": {
-        "la": "Liber septimus"
+        "la": "Liber septimus",
+        "pt-BR": "Livro sétimo"
       },
       "children": [
         {
           "id": "c024",
           "title": {
-            "la": "Liber septimus"
+            "la": "Liber septimus",
+            "pt-BR": "Livro sétimo"
           }
         }
       ]
@@ -241,19 +278,22 @@
     {
       "id": "g08",
       "title": {
-        "la": "Liber octavus"
+        "la": "Liber octavus",
+        "pt-BR": "Livro oitavo"
       },
       "children": [
         {
           "id": "c025",
           "title": {
-            "la": "Littera."
+            "la": "Littera.",
+            "pt-BR": "Texto."
           }
         },
         {
           "id": "c026",
           "title": {
-            "la": "Expositio."
+            "la": "Expositio.",
+            "pt-BR": "Exposição."
           }
         }
       ]
@@ -261,85 +301,99 @@
     {
       "id": "g09",
       "title": {
-        "la": "Liber nonus"
+        "la": "Liber nonus",
+        "pt-BR": "Livro nono"
       },
       "children": [
         {
           "id": "c027",
           "title": {
-            "la": "Littera."
+            "la": "Littera.",
+            "pt-BR": "Texto."
           }
         },
         {
           "id": "c028",
           "title": {
-            "la": "Expositio."
+            "la": "Expositio.",
+            "pt-BR": "Exposição."
           }
         },
         {
           "id": "c029",
           "title": {
-            "la": "Littera."
+            "la": "Littera.",
+            "pt-BR": "Texto."
           }
         },
         {
           "id": "c030",
           "title": {
-            "la": "Expositio."
+            "la": "Expositio.",
+            "pt-BR": "Exposição."
           }
         },
         {
           "id": "c031",
           "title": {
-            "la": "Littera."
+            "la": "Littera.",
+            "pt-BR": "Texto."
           }
         },
         {
           "id": "c032",
           "title": {
-            "la": "Expositio."
+            "la": "Expositio.",
+            "pt-BR": "Exposição."
           }
         },
         {
           "id": "c033",
           "title": {
-            "la": "Littera."
+            "la": "Littera.",
+            "pt-BR": "Texto."
           }
         },
         {
           "id": "c034",
           "title": {
-            "la": "Expositio."
+            "la": "Expositio.",
+            "pt-BR": "Exposição."
           }
         },
         {
           "id": "c035",
           "title": {
-            "la": "Littera."
+            "la": "Littera.",
+            "pt-BR": "Texto."
           }
         },
         {
           "id": "c036",
           "title": {
-            "la": "Expositio. (pars 1)"
+            "la": "Expositio. (pars 1)",
+            "pt-BR": "Exposição. (parte 1)"
           }
         },
         {
           "id": "c037",
           "title": {
-            "la": "Expositio. (pars 2)"
+            "la": "Expositio. (pars 2)",
+            "pt-BR": "Exposição. (parte 2)"
           }
         },
         {
           "id": "c038",
           "title": {
-            "la": "Littera."
+            "la": "Littera.",
+            "pt-BR": "Texto."
           }
         },
         {
           "id": "c039",
           "title": {
-            "la": "Expositio."
+            "la": "Expositio.",
+            "pt-BR": "Exposição."
           }
         }
       ]
@@ -347,25 +401,29 @@
     {
       "id": "g10",
       "title": {
-        "la": "Liber decimus"
+        "la": "Liber decimus",
+        "pt-BR": "Livro décimo"
       },
       "children": [
         {
           "id": "c040",
           "title": {
-            "la": "Littera."
+            "la": "Littera.",
+            "pt-BR": "Texto."
           }
         },
         {
           "id": "c041",
           "title": {
-            "la": "Expositio. (pars 1)"
+            "la": "Expositio. (pars 1)",
+            "pt-BR": "Exposição. (parte 1)"
           }
         },
         {
           "id": "c042",
           "title": {
-            "la": "Expositio. (pars 2)"
+            "la": "Expositio. (pars 2)",
+            "pt-BR": "Exposição. (parte 2)"
           }
         }
       ]
