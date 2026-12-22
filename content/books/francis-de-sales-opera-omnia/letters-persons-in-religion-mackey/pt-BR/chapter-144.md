@@ -1,0 +1,11 @@
+# Carta XIV. À mesma. Sobre a Ascensão de Nosso Senhor
+
+Dou-te os parabéns porque Nosso Salvador subiu ao céu, onde vive e reina, e onde quer que um dia vivamos e reinemos com ele. Que triunfo no céu e que doçura na terra! Estejam nossos corações onde está seu tesouro,* e vivamos no céu, pois nossa vida está no céu. Ó minha filha, como é belo esse céu, agora que Nosso Salvador resplandece como seu sol, e seu peito é uma fonte de amor, da qual os Bem-aventurados bebem à vontade! Cada um vai olhar para dentro dele, e ali vê seu nome escrito em caracteres de amor que só o amor pode ler, e só o amor gravou.
+
+Ó meu Deus, não estarão ali nossos nomes, minha querida filha? Estarão sem dúvida; pois, embora nosso coração não tenha amor, tem o desejo do amor e o começo do amor; e não está o sagrado nome de Jesus escrito em nossos corações? — parece-me que nada
+
+pode apagá-lo. Por isso devemos esperar que os nossos estejam, por sua vez, escritos na mente de Deus. Que alegria, quando virmos esses caracteres divinos que significam nossa felicidade eterna! De minha parte, não consegui pensar nesta manhã em outra coisa senão nessa eternidade de bens que nos espera, mas na qual tudo me pareceria pouco ou nada, se não fosse esse amor imutável e sempre atual daquele grande Deus que ali reina eternamente.
+
+Oh! minha querida madre, como me admiro da contradição que há em mim, por ter sentimentos tão puros e ações tão impuras! Pois, na verdade, parece-me que haveria Paraíso em meio a todas as penas do inferno, se o amor de Deus pudesse estar ali, e, se o fogo do inferno fosse um fogo de amor, parece que seus tormentos seriam desejáveis. Vi nesta manhã que todas as alegrias do céu são verdadeiramente nada em comparação com esse amor régio. Mas de onde vem que não amo devidamente, já que desde este momento posso amar devidamente? Ó minha filha, rezemos, esforcemo-nos, humilhemo-nos, invoquemos sobre nós esse amor.
+
+Nunca a terra viu a eternidade sobre seu orbe até esta santa festa, quando Nosso Senhor, glorificando seu corpo, deu, penso eu, aos Anjos o desejo de ter um corpo semelhante, com cuja beleza não se podem comparar os céus e o sol. Ah! como são felizes nossos corações por esperarem um dia participar de tanta glória, contanto que sirvam bem ao Espírito durante esta vida mortal.

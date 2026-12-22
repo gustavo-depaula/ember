@@ -1,0 +1,9 @@
+# Carta XXIX. A uma irmã religiosa
+
+Paciência e silêncio durante a tribulação, com o pensamento em Cristo crucificado e na eternidade.
+
+Deus, então, é bom para contigo, minha querida filha, não é? Mas para quem não é bom esse soberano amor dos corações? Os que o saboreiam não se podem saciar dele, e os que se aproximam de seu coração não podem impedir o próprio coração de bendizê-lo e louvá-lo para sempre. Conserva esse santo silêncio de que me falas, pois verdadeiramente é bom poupar nossas palavras, por Deus e por sua glória. Deus te sustentou com sua mão bondosa durante tua aflição. Pois bem, minha querida filha, deves proceder sempre assim. “Ah!”, disse São Gregório a um bispo aflito, “como podem nossos corações, que de agora em diante estão no céu, ser perturbados pelos acontecimentos da terra?” Bem dito: a simples visão de nosso querido Jesus crucificado pode, num instante, suavizar todas as nossas dores, que são apenas flores comparadas aos seus espinhos. E, depois, nossa grande meta está naquela eternidade; e, comparado a ela, que poder pode ter sobre nós aquilo que termina com o tempo?
+
+Continua, minha filha, a te unir cada vez mais a esse Salvador; mergulha teu coração nas profundezas da caridade do coração dele, e digamos sempre de todo o coração: Que eu morra e Jesus viva! Nossa morte será feliz se acontecer em sua vida. Eu vivo, diz o Apóstolo; * mas ele se corrige: não, já não eu, mas meu Jesus vive em mim.
+
+Sejas abençoada, minha querida filha, com a bênção que a divina bondade preparou para os corações que se abandonam como presa a seu santo e sagrado amor. E coragem, querida filha; Deus é bom para conosco; se tudo nos fosse adverso, que importaria? Vive alegremente a seu lado; é nele que minha alma se dedica inteiramente à tua. Os anos passam, e a eternidade vem ao nosso encontro. Empreguemos de tal modo estes anos no amor divino que tenhamos a eternidade em sua glória. Amém.

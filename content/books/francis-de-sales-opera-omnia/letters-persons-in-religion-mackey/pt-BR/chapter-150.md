@@ -1,0 +1,13 @@
+# Carta XX. À mesma (?). Sobre a festa de São João Batista
+
+Minha muito querida filha — Por que não tenho algum digno sentimento de alegria por este homem angélico, ou Anjo humano, cujo nascimento celebramos! Que doçura eu teria em ocupar-me dele! Mas asseguro-te que a grandeza da ideia que tenho dele me impede de dar-me essa satisfação.
+
+Eu o considero mais que virgem, porque é virgem até nos olhos, que fixou nos objetos insensíveis do deserto, e nem sequer sabe pelos sentidos que há dois sexos; mais que confessor, porque confessou o Salvador antes que o Salvador confessasse a si mesmo; mais que pregador, porque prega não só com a língua, mas com a mão e o dedo, o que é a mais alta excelência da pregação; mais que doutor, porque pregou sem ter ouvido a fonte da doutrina; mais que mártir, porque os outros mártires morrem por aquele que morreu por eles, mas ele morre por aquele que ainda vive e retribui, segundo sua pequena medida, a morte de seu Salvador antes que esta lhe fosse dada; mais que evangelista, pois prega o Evangelho antes que este fosse dado; mais que apóstolo, pois precede aquele a quem os Apóstolos seguem; mais que profeta, pois aponta aquele que os profetas predizem; mais que patriarca, pois vê aquele em quem eles creram; e mais que anjo, e mais que homem, pois os anjos são puros espíritos sem corpos, e os homens têm corpo demais e espírito de menos: este homem tem um corpo e é só espírito.
+
+Sinto um prazer extremo ao contemplá-lo naquele deserto sombrio, mas bendito, que ele perfuma inteiramente com sua devoção e no qual, noite e dia, derrama solilóquios e discursos extáticos diante do grande objeto de seu coração — esse coração que, vendo-se a sós com seu único amor, se alegra em sua presença, encontra na solidão a multidão das doçuras eternas e ali suga o mel celeste, que pouco depois irá distribuir às almas dos israelitas, junto ao rio Jordão.
+
+Vê, minha filha, que Santo admirável ele
+
+é! Nasce de uma estéril, vive no deserto, prega ao coração duro e pedregoso, morre entre os mártires e, em meio a toda essa aspereza, tem um coração inteiramente cheio de graças e bênçãos! Mas há ainda isto de admirável: Nosso Senhor, depois de dizer * que entre os nascidos de mulher não há profeta maior que João Batista, acrescenta: Mas aquele que é menor no reino de Deus é maior que ele. Ó minha querida filha, é verdade; pois o menor cristão, ao comungar, é maior que São João: e como é que somos tão pequenos em santidade?
+
+Boa-noite a ti, minha querida filha, e a todo o querido rebanho de nossas filhas. Digne-se o bom São João abençoá-las, com sua querida mãe.

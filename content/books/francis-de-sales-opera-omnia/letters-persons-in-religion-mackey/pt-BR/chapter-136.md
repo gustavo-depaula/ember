@@ -1,0 +1,11 @@
+# Carta VI. A uma irmã religiosa. Sobre o nascimento do Menino J
+
+Podes imaginar, minha querida filha, como minha alma, que ama imensamente a tua, sempre pensa poder escrever-te, pois, na verdade, sinto um prazer muito grande quando minha alma pode entreter-se com a tua. Mas estas grandes festas nos impõem silêncio, pois elas
+
+mesmas ressoam com palavras divinas, que nos falam do mistério que representam. Na verdade, não sei o que dizer na presença deste divino Menino, pois ele não profere palavra de seu coração, cheio de ternura pelo nosso; só se revela por gemidos, lágrimas e doces olhares: sua sagrada Mãe está quase sempre em silêncio, admirando-se do que dizem ao Menino. Oh! que grandes coisas esse silêncio me diz! Ensina-me a fazer oração mental; ensina-me o fervor amoroso de um coração cheio de afeto, que acalenta esses doces pensamentos, temendo perder-lhes a doçura se os exprimir.
+
+Enquanto isso, permanece junto desta Mãe e não a deixes por um só momento, enquanto ela parte de Nazaré e vai a Belém; enquanto, sem afobação, mas não sem ardentes movimentos da alma, aguarda a saída da bela ave do Paraíso. Minha querida filha, verás esta formosa Senhora, esta bendita filha de Sião, embora Mãe do Rei da glória, ir de um lado para outro pedir hospedagem em Belém, sem vergonha alguma, antes gloriando-se nessa graça e bendita necessidade.
+
+Prometo-te que, nesta Missa da meia-noite, na qual me parecerá ver uma manjedoura sobre o altar, e o doce Menino com seus dois olhos cheios de lágrimas mais preciosas que pérolas, eu o oferecerei a Deus seu Pai com o consentimento de sua Mãe, e o pedirei para ti, a fim de que seja sempre o coração de teu coração e o único Amado de tua alma. Ó minha filha, aperta bem este divino Menino em teus braços e dá-lhe aquele leite de humildade e de doçura cordial que é seu alimento. Ah! como é doce este mistério! O primeiro arroubo de teu São Bernardo veio da visão dele, e
+
+por esse meio seu coração e sua boca ficaram cheios do leite da santa Virgem e das lágrimas deste doce Menino. Saúda tua priminha de minha parte, e saudai-vos igualmente uma à outra. Assim que vires o augusto Menino nascido em tua alma, dize-lhe com fervor que lhe sacrifico minha alma com a tua eternamente. Amém.

@@ -1,0 +1,7 @@
+# Carta XXXII. À Irmã M. A. Humbert
+
+Remédios contra os maus pensamentos.
+
+20 de janeiro [1622?]. À MINHA MUITO QUERIDA FILHA, MINHA IRMÃ MARIA
+
+AGOSTINHA HUMBERT — Não te inquietes de modo algum com essas imaginações e pensamentos extraordinários ou terríveis que te vêm; pois, segundo o verdadeiro conhecimento que tenho de teu coração, asseguro-te diante de Nosso Senhor que não podes incorrer em pecado algum por causa deles. E, para te fortaleceres nessa convicção, ao fim de teu exercício da manhã renuncia, por uma breve e simples declaração, a toda espécie de pensamentos contrários ao amor celeste, dizendo, por exemplo: Renuncio a todos os pensamentos que não são para vós, ó meu Deus; eu os renego e rejeito para sempre. Depois, quando te atacarem, nada terás a fazer senão dizer de vez em quando: Ó Senhor, renunciei a eles, vós o sabeis. Às vezes podes beijar tua cruz ou dar algum outro sinal de que confirmas tua renúncia; e não te aflijas, não te atormentes, pois tudo isso não apenas não te separa de Nosso Senhor, mas te dá ocasião de te unires cada vez mais à sua misericórdia. Prossegue, pois, com mansidão e doçura, servindo a Deus e a Nossa Senhora onde és chamada pela vontade deles. E que a graça e a consolação de seu Espírito Santo estejam sempre contigo. Amém. Minha querida filha, vive em Deus doce e simplesmente, com um amor contínuo por tua própria abjeção e uma grande coragem para servir aquele que, para te salvar, morreu na cruz.

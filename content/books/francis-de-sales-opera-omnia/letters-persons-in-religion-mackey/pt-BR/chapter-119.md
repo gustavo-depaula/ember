@@ -1,0 +1,11 @@
+# Carta XXII. À abadessa de Sainte-Catherine
+
+[Era uma abadia cisterciense perto de Annecy.]
+
+Sobre certas medidas de reforma tomadas um tanto precipitadamente por algumas de suas filhas.
+
+Respondo francamente à tua carta, minha muito querida prima, minha filha. É verdade que há muito percebi os
+
+desejos que várias de tuas filhas tinham de uma reforma e, tanto quanto minha consciência permitia, te falei disso de tempos em tempos. Mas também é verdade que eu teria desejado que tivessem um pouco mais de paciência, pois estamos às vésperas de ver uma ordem geral para a reforma de todos os mosteiros desta província deste lado dos Alpes, em particular dos mosteiros de mulheres, entre as quais pequenas faltas são mais censuradas do que grandes faltas entre os homens. Mas, minha querida prima, a coisa agora veio a público. Que tenha havido alguns atos de impaciência, imortificação, desdém, desobediência e amor-próprio, certamente não se pode negar; contudo, nem por isso o essencial do assunto deixa de ser bom e conforme a vontade de Deus. Os defeitos que ocorrem numa boa obra não destroem sua bondade essencial; de onde quer que venha o bem, devemos amá-lo. Minha inclinação era esperar para fazer isso até que viesse a ordem de Roma, a fim de que houvesse menos resistência. O fervor da caridade de algumas ou, se quiseres, o ardor da vontade própria de outras escolheu outro meio que lhes parecia mais curto. Não se deve rejeitá-lo por isso, mas devemos contribuir para ele com tudo o que a santa, sincera e verdadeira caridade nos sugerir; e devemos cuidar para não deixar que nosso próprio interesse ou amor-próprio se sirva de nossa prudência contra a vontade do Esposo celeste. Mas de tudo isso devemos falar mais longamente, com a ajuda de Deus.
+
+Senhora minha querida prima, minha filha, que esse assunto fora assim planejado, eu o sabia antes de minha partida desta cidade; que havia sido posto em execução, soube-o em Argentine; mas foste a primeira a me informar sobre os pormenores, embora depois eu tenha sabido ainda mais. Pouco importa que o bem se faça de uma maneira ou de outra, contanto que se faça de tal modo que dele resulte maior glória para Nosso Senhor. Sou, Senhora minha querida prima, teu, etc.
