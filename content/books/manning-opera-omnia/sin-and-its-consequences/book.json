@@ -15,13 +15,19 @@
   },
   "composed": 1874,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "manning/sin-and-its-consequences",
   "editions": {
     "en-US": {
       "editor": "Henry Edward Manning (London: Burns and Oates, 1874)",
       "year": 1874
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,49 +44,57 @@
     {
       "id": "sermon-1",
       "title": {
-        "en-US": "Sermon I. The Nature of Sin"
+        "en-US": "Sermon I. The Nature of Sin",
+        "pt-BR": "Sermão I. A Natureza do Pecado"
       }
     },
     {
       "id": "sermon-2",
       "title": {
-        "en-US": "Sermon II. Mortal Sin"
+        "en-US": "Sermon II. Mortal Sin",
+        "pt-BR": "Sermão II. O Pecado Mortal"
       }
     },
     {
       "id": "sermon-3",
       "title": {
-        "en-US": "Sermon III. Venial Sin"
+        "en-US": "Sermon III. Venial Sin",
+        "pt-BR": "Sermão III. O Pecado Venial"
       }
     },
     {
       "id": "sermon-4",
       "title": {
-        "en-US": "Sermon IV. Sins of Omission"
+        "en-US": "Sermon IV. Sins of Omission",
+        "pt-BR": "Sermão IV. Os Pecados de Omissão"
       }
     },
     {
       "id": "sermon-5",
       "title": {
-        "en-US": "Sermon V. The Grace and Works of Penance"
+        "en-US": "Sermon V. The Grace and Works of Penance",
+        "pt-BR": "Sermão V. A Graça e as Obras da Penitência"
       }
     },
     {
       "id": "sermon-6",
       "title": {
-        "en-US": "Sermon VI. Temptation"
+        "en-US": "Sermon VI. Temptation",
+        "pt-BR": "Sermão VI. A Tentação"
       }
     },
     {
       "id": "sermon-7",
       "title": {
-        "en-US": "Sermon VII. The Dereliction on the Cross"
+        "en-US": "Sermon VII. The Dereliction on the Cross",
+        "pt-BR": "Sermão VII. O Abandono na Cruz"
       }
     },
     {
       "id": "sermon-8",
       "title": {
-        "en-US": "Sermon VIII. The Joys of the Resurrection"
+        "en-US": "Sermon VIII. The Joys of the Resurrection",
+        "pt-BR": "Sermão VIII. As Alegrias da Ressurreição"
       }
     }
   ]
