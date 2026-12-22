@@ -15,13 +15,19 @@
   },
   "composed": 1891,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "third-plenary-council-of-baltimore/catechism-no-3",
   "editions": {
     "en-US": {
       "editor": "Thomas L. Kinkead",
       "year": 1891
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -35,253 +41,295 @@
     {
       "id": "note",
       "title": {
-        "en-US": "Note on the Baltimore Series"
+        "en-US": "Note on the Baltimore Series",
+        "pt-BR": "Nota sobre a série de Baltimore"
       }
     },
     {
       "id": "preface",
       "title": {
-        "en-US": "Preface to No. 3"
+        "en-US": "Preface to No. 3",
+        "pt-BR": "Prefácio ao nº 3"
       }
     },
     {
       "id": "prayers",
       "title": {
-        "en-US": "Prayers"
+        "en-US": "Prayers",
+        "pt-BR": "Orações"
       }
     },
     {
       "id": "questions-on-the-prayers",
       "title": {
-        "en-US": "Questions on the Prayers"
+        "en-US": "Questions on the Prayers",
+        "pt-BR": "Perguntas sobre as orações"
       }
     },
     {
       "id": "catechism",
       "title": {
-        "en-US": "What Is a Catechism?"
+        "en-US": "What Is a Catechism?",
+        "pt-BR": "O que é um Catecismo?"
       }
     },
     {
       "id": "lesson-01",
       "title": {
-        "en-US": "Lesson 1 — On the End of Man"
+        "en-US": "Lesson 1 — On the End of Man",
+        "pt-BR": "Lição 1 — Do fim do homem"
       }
     },
     {
       "id": "lesson-02",
       "title": {
-        "en-US": "Lesson 2 — On God and His Perfections"
+        "en-US": "Lesson 2 — On God and His Perfections",
+        "pt-BR": "Lição 2 — De Deus e das suas perfeições"
       }
     },
     {
       "id": "lesson-03",
       "title": {
-        "en-US": "Lesson 3 — On the Unity and Trinity of God"
+        "en-US": "Lesson 3 — On the Unity and Trinity of God",
+        "pt-BR": "Lição 3 — Da unidade e trindade de Deus"
       }
     },
     {
       "id": "lesson-04",
       "title": {
-        "en-US": "Lesson 4 — On Creation"
+        "en-US": "Lesson 4 — On Creation",
+        "pt-BR": "Lição 4 — Da criação"
       }
     },
     {
       "id": "lesson-05",
       "title": {
-        "en-US": "Lesson 5 — On Our First Parents and the Fall"
+        "en-US": "Lesson 5 — On Our First Parents and the Fall",
+        "pt-BR": "Lição 5 — Dos nossos primeiros pais e da queda"
       }
     },
     {
       "id": "lesson-06",
       "title": {
-        "en-US": "Lesson 6 — On Sin and Its Kinds"
+        "en-US": "Lesson 6 — On Sin and Its Kinds",
+        "pt-BR": "Lição 6 — Do pecado e das suas espécies"
       }
     },
     {
       "id": "lesson-07",
       "title": {
-        "en-US": "Lesson 7 — On the Incarnation and Redemption"
+        "en-US": "Lesson 7 — On the Incarnation and Redemption",
+        "pt-BR": "Lição 7 — Da Encarnação e da Redenção"
       }
     },
     {
       "id": "lesson-08",
       "title": {
-        "en-US": "Lesson 8 — On Our Lord's Passion, Death, Resurrection and Ascension"
+        "en-US": "Lesson 8 — On Our Lord's Passion, Death, Resurrection and Ascension",
+        "pt-BR": "Lição 8 — Da Paixão, Morte, Ressurreição e Ascensão de Nosso Senhor"
       }
     },
     {
       "id": "lesson-09",
       "title": {
-        "en-US": "Lesson 9 — On the Holy Ghost and His Descent Upon the Apostles"
+        "en-US": "Lesson 9 — On the Holy Ghost and His Descent Upon the Apostles",
+        "pt-BR": "Lição 9 — Do Espírito Santo e da sua descida sobre os Apóstolos"
       }
     },
     {
       "id": "lesson-10",
       "title": {
-        "en-US": "Lesson 10 — On the Effects of the Redemption"
+        "en-US": "Lesson 10 — On the Effects of the Redemption",
+        "pt-BR": "Lição 10 — Dos efeitos da Redenção"
       }
     },
     {
       "id": "lesson-11",
       "title": {
-        "en-US": "Lesson 11 — On the Church"
+        "en-US": "Lesson 11 — On the Church",
+        "pt-BR": "Lição 11 — Da Igreja"
       }
     },
     {
       "id": "lesson-12",
       "title": {
-        "en-US": "Lesson 12 — On the Attributes and Marks of the Church"
+        "en-US": "Lesson 12 — On the Attributes and Marks of the Church",
+        "pt-BR": "Lição 12 — Dos atributos e notas da Igreja"
       }
     },
     {
       "id": "lesson-13",
       "title": {
-        "en-US": "Lesson 13 — On the Sacraments in General"
+        "en-US": "Lesson 13 — On the Sacraments in General",
+        "pt-BR": "Lição 13 — Dos sacramentos em geral"
       }
     },
     {
       "id": "lesson-14",
       "title": {
-        "en-US": "Lesson 14 — On Baptism"
+        "en-US": "Lesson 14 — On Baptism",
+        "pt-BR": "Lição 14 — Do Batismo"
       }
     },
     {
       "id": "lesson-15",
       "title": {
-        "en-US": "Lesson 15 — On Confirmation"
+        "en-US": "Lesson 15 — On Confirmation",
+        "pt-BR": "Lição 15 — Da Confirmação"
       }
     },
     {
       "id": "lesson-16",
       "title": {
-        "en-US": "Lesson 16 — On the Gifts and Fruits of the Holy Ghost"
+        "en-US": "Lesson 16 — On the Gifts and Fruits of the Holy Ghost",
+        "pt-BR": "Lição 16 — Dos dons e frutos do Espírito Santo"
       }
     },
     {
       "id": "lesson-17",
       "title": {
-        "en-US": "Lesson 17 — On the Sacrament of Penance"
+        "en-US": "Lesson 17 — On the Sacrament of Penance",
+        "pt-BR": "Lição 17 — Do sacramento da Penitência"
       }
     },
     {
       "id": "lesson-18",
       "title": {
-        "en-US": "Lesson 18 — On Contrition"
+        "en-US": "Lesson 18 — On Contrition",
+        "pt-BR": "Lição 18 — Da contrição"
       }
     },
     {
       "id": "lesson-19",
       "title": {
-        "en-US": "Lesson 19 — On Confession"
+        "en-US": "Lesson 19 — On Confession",
+        "pt-BR": "Lição 19 — Da confissão"
       }
     },
     {
       "id": "lesson-20",
       "title": {
-        "en-US": "Lesson 20 — On the Manner of Making a Good Confession"
+        "en-US": "Lesson 20 — On the Manner of Making a Good Confession",
+        "pt-BR": "Lição 20 — Do modo de fazer uma boa confissão"
       }
     },
     {
       "id": "lesson-21",
       "title": {
-        "en-US": "Lesson 21 — On Indulgences"
+        "en-US": "Lesson 21 — On Indulgences",
+        "pt-BR": "Lição 21 — Das indulgências"
       }
     },
     {
       "id": "lesson-22",
       "title": {
-        "en-US": "Lesson 22 — On the Holy Eucharist"
+        "en-US": "Lesson 22 — On the Holy Eucharist",
+        "pt-BR": "Lição 22 — Da Santíssima Eucaristia"
       }
     },
     {
       "id": "lesson-23",
       "title": {
-        "en-US": "Lesson 23 — On the Ends for which the Holy Eucharist was Instituted"
+        "en-US": "Lesson 23 — On the Ends for which the Holy Eucharist was Instituted",
+        "pt-BR": "Lição 23 — Dos fins para os quais foi instituída a Santíssima Eucaristia"
       }
     },
     {
       "id": "lesson-24",
       "title": {
-        "en-US": "Lesson 24 — On the Sacrifice of the Mass"
+        "en-US": "Lesson 24 — On the Sacrifice of the Mass",
+        "pt-BR": "Lição 24 — Do Sacrifício da Missa"
       }
     },
     {
       "id": "lesson-25",
       "title": {
-        "en-US": "Lesson 25 — On Extreme Unction and Holy Orders"
+        "en-US": "Lesson 25 — On Extreme Unction and Holy Orders",
+        "pt-BR": "Lição 25 — Da Extrema-Unção e da Ordem"
       }
     },
     {
       "id": "lesson-26",
       "title": {
-        "en-US": "Lesson 26 — On Matrimony"
+        "en-US": "Lesson 26 — On Matrimony",
+        "pt-BR": "Lição 26 — Do Matrimônio"
       }
     },
     {
       "id": "lesson-27",
       "title": {
-        "en-US": "Lesson 27 — On the Sacramentals"
+        "en-US": "Lesson 27 — On the Sacramentals",
+        "pt-BR": "Lição 27 — Dos sacramentais"
       }
     },
     {
       "id": "lesson-28",
       "title": {
-        "en-US": "Lesson 28 — On Prayer"
+        "en-US": "Lesson 28 — On Prayer",
+        "pt-BR": "Lição 28 — Da oração"
       }
     },
     {
       "id": "lesson-29",
       "title": {
-        "en-US": "Lesson 29 — On the Commandments of God"
+        "en-US": "Lesson 29 — On the Commandments of God",
+        "pt-BR": "Lição 29 — Dos mandamentos de Deus"
       }
     },
     {
       "id": "lesson-30",
       "title": {
-        "en-US": "Lesson 30 — On the First Commandment"
+        "en-US": "Lesson 30 — On the First Commandment",
+        "pt-BR": "Lição 30 — Do primeiro mandamento"
       }
     },
     {
       "id": "lesson-31",
       "title": {
-        "en-US": "Lesson 31 — The First Commandment--On the Honor and Invocation of the Saints"
+        "en-US": "Lesson 31 — The First Commandment--On the Honor and Invocation of the Saints",
+        "pt-BR": "Lição 31 — O primeiro mandamento: da honra e invocação dos santos"
       }
     },
     {
       "id": "lesson-32",
       "title": {
-        "en-US": "Lesson 32 — From the Second to the Fourth Commandment"
+        "en-US": "Lesson 32 — From the Second to the Fourth Commandment",
+        "pt-BR": "Lição 32 — Do segundo ao quarto mandamento"
       }
     },
     {
       "id": "lesson-33",
       "title": {
-        "en-US": "Lesson 33 — From the Fourth to the Seventh Commandment"
+        "en-US": "Lesson 33 — From the Fourth to the Seventh Commandment",
+        "pt-BR": "Lição 33 — Do quarto ao sétimo mandamento"
       }
     },
     {
       "id": "lesson-34",
       "title": {
-        "en-US": "Lesson 34 — From the Seventh to the Tenth Commandment"
+        "en-US": "Lesson 34 — From the Seventh to the Tenth Commandment",
+        "pt-BR": "Lição 34 — Do sétimo ao décimo mandamento"
       }
     },
     {
       "id": "lesson-35",
       "title": {
-        "en-US": "Lesson 35 — On the First and Second Commandments of the Church"
+        "en-US": "Lesson 35 — On the First and Second Commandments of the Church",
+        "pt-BR": "Lição 35 — Do primeiro e do segundo mandamentos da Igreja"
       }
     },
     {
       "id": "lesson-36",
       "title": {
-        "en-US": "Lesson 36 — On the Third, Fourth, Fifth and Sixth Commandments of the Church"
+        "en-US": "Lesson 36 — On the Third, Fourth, Fifth and Sixth Commandments of the Church",
+        "pt-BR": "Lição 36 — Do terceiro, quarto, quinto e sexto mandamentos da Igreja"
       }
     },
     {
       "id": "lesson-37",
       "title": {
-        "en-US": "Lesson 37 — On the Last Judgment and Resurrection, Hell, Purgatory and Heaven"
+        "en-US": "Lesson 37 — On the Last Judgment and Resurrection, Hell, Purgatory and Heaven",
+        "pt-BR": "Lição 37 — Do juízo final e da ressurreição, do inferno, do purgatório e do céu"
       }
     }
   ]
