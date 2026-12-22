@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "Benson's novel of 1910 of a young English earl, Frank Guiseley, who becomes a Catholic and is led by it to a life of sacrifice, set against the idols of modern society.",
-    "pt-BR": "O romance de Benson (1910) sobre um jovem conde inglês, Frank Guiseley, que se torna católico e é levado por isso a uma vida de sacrifício, diante dos ídolos da sociedade moderna."
+    "pt-BR": "O romance de Benson (1910) sobre o jovem inglês Frank Guiseley, filho de um conde, que se torna católico e é levado por isso a uma vida de sacrifício, diante dos ídolos da sociedade moderna."
   },
   "composed": 1910,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "benson/none-other-gods",
   "editions": {
     "en-US": {
       "editor": "Robert Hugh Benson (London: Hutchinson, 1910)",
       "year": 1910
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,49 +44,57 @@
     {
       "id": "part-1",
       "title": {
-        "en-US": "Part I"
+        "en-US": "Part I",
+        "pt-BR": "Parte I"
       },
       "children": [
         {
           "id": "chapter-01",
           "title": {
-            "en-US": "Chapter I"
+            "en-US": "Chapter I",
+            "pt-BR": "Capítulo I"
           }
         },
         {
           "id": "chapter-02",
           "title": {
-            "en-US": "Chapter II"
+            "en-US": "Chapter II",
+            "pt-BR": "Capítulo II"
           }
         },
         {
           "id": "chapter-03",
           "title": {
-            "en-US": "Chapter III"
+            "en-US": "Chapter III",
+            "pt-BR": "Capítulo III"
           }
         },
         {
           "id": "chapter-04",
           "title": {
-            "en-US": "Chapter IV"
+            "en-US": "Chapter IV",
+            "pt-BR": "Capítulo IV"
           }
         },
         {
           "id": "chapter-05",
           "title": {
-            "en-US": "Chapter V"
+            "en-US": "Chapter V",
+            "pt-BR": "Capítulo V"
           }
         },
         {
           "id": "chapter-06",
           "title": {
-            "en-US": "Chapter VI"
+            "en-US": "Chapter VI",
+            "pt-BR": "Capítulo VI"
           }
         },
         {
           "id": "chapter-07",
           "title": {
-            "en-US": "Chapter VII"
+            "en-US": "Chapter VII",
+            "pt-BR": "Capítulo VII"
           }
         }
       ]
@@ -88,43 +102,50 @@
     {
       "id": "part-2",
       "title": {
-        "en-US": "Part II"
+        "en-US": "Part II",
+        "pt-BR": "Parte II"
       },
       "children": [
         {
           "id": "chapter-08",
           "title": {
-            "en-US": "Chapter I"
+            "en-US": "Chapter I",
+            "pt-BR": "Capítulo I"
           }
         },
         {
           "id": "chapter-09",
           "title": {
-            "en-US": "Chapter II"
+            "en-US": "Chapter II",
+            "pt-BR": "Capítulo II"
           }
         },
         {
           "id": "chapter-10",
           "title": {
-            "en-US": "Chapter III"
+            "en-US": "Chapter III",
+            "pt-BR": "Capítulo III"
           }
         },
         {
           "id": "chapter-11",
           "title": {
-            "en-US": "Chapter IV"
+            "en-US": "Chapter IV",
+            "pt-BR": "Capítulo IV"
           }
         },
         {
           "id": "chapter-12",
           "title": {
-            "en-US": "Chapter V"
+            "en-US": "Chapter V",
+            "pt-BR": "Capítulo V"
           }
         },
         {
           "id": "chapter-13",
           "title": {
-            "en-US": "Chapter VI"
+            "en-US": "Chapter VI",
+            "pt-BR": "Capítulo VI"
           }
         }
       ]
@@ -132,55 +153,64 @@
     {
       "id": "part-3",
       "title": {
-        "en-US": "Part III"
+        "en-US": "Part III",
+        "pt-BR": "Parte III"
       },
       "children": [
         {
           "id": "chapter-14",
           "title": {
-            "en-US": "Chapter I"
+            "en-US": "Chapter I",
+            "pt-BR": "Capítulo I"
           }
         },
         {
           "id": "chapter-15",
           "title": {
-            "en-US": "Chapter II"
+            "en-US": "Chapter II",
+            "pt-BR": "Capítulo II"
           }
         },
         {
           "id": "chapter-16",
           "title": {
-            "en-US": "Chapter III"
+            "en-US": "Chapter III",
+            "pt-BR": "Capítulo III"
           }
         },
         {
           "id": "chapter-17",
           "title": {
-            "en-US": "Chapter IV"
+            "en-US": "Chapter IV",
+            "pt-BR": "Capítulo IV"
           }
         },
         {
           "id": "chapter-18",
           "title": {
-            "en-US": "Chapter V"
+            "en-US": "Chapter V",
+            "pt-BR": "Capítulo V"
           }
         },
         {
           "id": "chapter-19",
           "title": {
-            "en-US": "Chapter VI"
+            "en-US": "Chapter VI",
+            "pt-BR": "Capítulo VI"
           }
         },
         {
           "id": "chapter-20",
           "title": {
-            "en-US": "Chapter VII"
+            "en-US": "Chapter VII",
+            "pt-BR": "Capítulo VII"
           }
         },
         {
           "id": "chapter-21",
           "title": {
-            "en-US": "Chapter VIII"
+            "en-US": "Chapter VIII",
+            "pt-BR": "Capítulo VIII"
           }
         }
       ]
