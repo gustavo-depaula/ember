@@ -24,7 +24,8 @@
     }
   ],
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "toc": [
     {
@@ -748,7 +749,7 @@
           "title": {
             "la": "Conclusio libri de ecclesiastica hierarchia",
             "en-US": "Conclusio libri de ecclesiastica hierarchia",
-            "pt-BR": "Conclusio libri de ecclesiastica hierarchia"
+            "pt-BR": "Conclusão do livro Da hierarquia eclesiástica"
           }
         },
         {
@@ -1024,5 +1025,12 @@
   ],
   "arrived": {
     "la": "2026-10-21"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
+    }
   }
 }
