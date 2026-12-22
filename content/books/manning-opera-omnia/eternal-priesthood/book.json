@@ -15,13 +15,19 @@
   },
   "composed": 1883,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "manning/eternal-priesthood",
   "editions": {
     "en-US": {
       "editor": "Henry Edward Manning (London: Burns and Oates, fourth edition, 1884)",
       "year": 1884
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,127 +44,148 @@
     {
       "id": "dedication",
       "title": {
-        "en-US": "Dedication"
+        "en-US": "Dedication",
+        "pt-BR": "Dedicatória"
       }
     },
     {
       "id": "chapter-1",
       "title": {
-        "en-US": "Chapter I. The Nature of Priesthood"
+        "en-US": "Chapter I. The Nature of Priesthood",
+        "pt-BR": "Capítulo I. A Natureza do Sacerdócio"
       }
     },
     {
       "id": "chapter-2",
       "title": {
-        "en-US": "Chapter II. The Powers of the Priesthood"
+        "en-US": "Chapter II. The Powers of the Priesthood",
+        "pt-BR": "Capítulo II. Os Poderes do Sacerdócio"
       }
     },
     {
       "id": "chapter-3",
       "title": {
-        "en-US": "Chapter III. The Three Relations of the Priesthood"
+        "en-US": "Chapter III. The Three Relations of the Priesthood",
+        "pt-BR": "Capítulo III. As Três Relações do Sacerdócio"
       }
     },
     {
       "id": "chapter-4",
       "title": {
-        "en-US": "Chapter IV. The Obligations to Sanctity in the Priesthood"
+        "en-US": "Chapter IV. The Obligations to Sanctity in the Priesthood",
+        "pt-BR": "Capítulo IV. As Obrigações de Santidade no Sacerdócio"
       }
     },
     {
       "id": "chapter-5",
       "title": {
-        "en-US": "Chapter V. The Instrumental Means of Perfection"
+        "en-US": "Chapter V. The Instrumental Means of Perfection",
+        "pt-BR": "Capítulo V. Os Meios Instrumentais da Perfeição"
       }
     },
     {
       "id": "chapter-6",
       "title": {
-        "en-US": "Chapter VI. The End of the Priest"
+        "en-US": "Chapter VI. The End of the Priest",
+        "pt-BR": "Capítulo VI. O Fim do Sacerdote"
       }
     },
     {
       "id": "chapter-7",
       "title": {
-        "en-US": "Chapter VII. The Priest's Dangers"
+        "en-US": "Chapter VII. The Priest's Dangers",
+        "pt-BR": "Capítulo VII. Os Perigos do Sacerdote"
       }
     },
     {
       "id": "chapter-8",
       "title": {
-        "en-US": "Chapter VIII. The Priest's Helps"
+        "en-US": "Chapter VIII. The Priest's Helps",
+        "pt-BR": "Capítulo VIII. Os Auxílios do Sacerdote"
       }
     },
     {
       "id": "chapter-9",
       "title": {
-        "en-US": "Chapter IX. The Pastoral Office a Source of Confidence"
+        "en-US": "Chapter IX. The Pastoral Office a Source of Confidence",
+        "pt-BR": "Capítulo IX. O Ofício Pastoral, Fonte de Confiança"
       }
     },
     {
       "id": "chapter-10",
       "title": {
-        "en-US": "Chapter X. The Value of a Priest's Time"
+        "en-US": "Chapter X. The Value of a Priest's Time",
+        "pt-BR": "Capítulo X. O Valor do Tempo do Sacerdote"
       }
     },
     {
       "id": "chapter-11",
       "title": {
-        "en-US": "Chapter XI. The Priest's Sorrows"
+        "en-US": "Chapter XI. The Priest's Sorrows",
+        "pt-BR": "Capítulo XI. As Tristezas do Sacerdote"
       }
     },
     {
       "id": "chapter-12",
       "title": {
-        "en-US": "Chapter XII. The Priest Under False Accusations"
+        "en-US": "Chapter XII. The Priest Under False Accusations",
+        "pt-BR": "Capítulo XII. O Sacerdote sob Falsas Acusações"
       }
     },
     {
       "id": "chapter-13",
       "title": {
-        "en-US": "Chapter XIII. The Priest's Friend"
+        "en-US": "Chapter XIII. The Priest's Friend",
+        "pt-BR": "Capítulo XIII. O Amigo do Sacerdote"
       }
     },
     {
       "id": "chapter-14",
       "title": {
-        "en-US": "Chapter XIV. The Priest as Preacher"
+        "en-US": "Chapter XIV. The Priest as Preacher",
+        "pt-BR": "Capítulo XIV. O Sacerdote como Pregador"
       }
     },
     {
       "id": "chapter-15",
       "title": {
-        "en-US": "Chapter XV. The Priest's Liberty"
+        "en-US": "Chapter XV. The Priest's Liberty",
+        "pt-BR": "Capítulo XV. A Liberdade do Sacerdote"
       }
     },
     {
       "id": "chapter-16",
       "title": {
-        "en-US": "Chapter XVI. The Priest's Obedience"
+        "en-US": "Chapter XVI. The Priest's Obedience",
+        "pt-BR": "Capítulo XVI. A Obediência do Sacerdote"
       }
     },
     {
       "id": "chapter-17",
       "title": {
-        "en-US": "Chapter XVII. The Priest's Rewards"
+        "en-US": "Chapter XVII. The Priest's Rewards",
+        "pt-BR": "Capítulo XVII. As Recompensas do Sacerdote"
       }
     },
     {
       "id": "chapter-18",
       "title": {
-        "en-US": "Chapter XVIII. The Priest's House"
+        "en-US": "Chapter XVIII. The Priest's House",
+        "pt-BR": "Capítulo XVIII. A Casa do Sacerdote"
       }
     },
     {
       "id": "chapter-19",
       "title": {
-        "en-US": "Chapter XIX. The Priest's Life"
+        "en-US": "Chapter XIX. The Priest's Life",
+        "pt-BR": "Capítulo XIX. A Vida do Sacerdote"
       }
     },
     {
       "id": "chapter-20",
       "title": {
-        "en-US": "Chapter XX. The Priest's Death"
+        "en-US": "Chapter XX. The Priest's Death",
+        "pt-BR": "Capítulo XX. A Morte do Sacerdote"
       }
     }
   ]
