@@ -18,13 +18,19 @@
   },
   "composed": "c. 1150-1173",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "richard/opuscula-theologica",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 196)",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -81,31 +87,36 @@
     {
       "id": "g01",
       "title": {
-        "la": "De gradibus charitatis"
+        "la": "De gradibus charitatis",
+        "pt-BR": "Sobre os graus da caridade"
       },
       "children": [
         {
           "id": "c001",
           "title": {
-            "la": "Caput primum. De insuperabilitate charitatis."
+            "la": "Caput primum. De insuperabilitate charitatis.",
+            "pt-BR": "Capítulo primeiro. Da insuperabilidade da caridade."
           }
         },
         {
           "id": "c002",
           "title": {
-            "la": "Caput II. De amoris insatiabilitate."
+            "la": "Caput II. De amoris insatiabilitate.",
+            "pt-BR": "Capítulo II. Da insaciabilidade do amor."
           }
         },
         {
           "id": "c003",
           "title": {
-            "la": "Caput III. Quod amor incessabiliter videt amatum."
+            "la": "Caput III. Quod amor incessabiliter videt amatum.",
+            "pt-BR": "Capítulo III. Que o amor vê incessantemente o amado."
           }
         },
         {
           "id": "c004",
           "title": {
-            "la": "Caput IV. De amoris inseparabilitate."
+            "la": "Caput IV. De amoris inseparabilitate.",
+            "pt-BR": "Capítulo IV. Da inseparabilidade do amor."
           }
         }
       ]
@@ -113,157 +124,183 @@
     {
       "id": "g02",
       "title": {
-        "la": "De Emmanuele"
+        "la": "De Emmanuele",
+        "pt-BR": "Sobre o Emanuel"
       },
       "children": [
         {
           "id": "c005",
           "title": {
-            "la": "Prologus."
+            "la": "Prologus.",
+            "pt-BR": "Prólogo."
           }
         },
         {
           "id": "c006",
           "title": {
-            "la": "Objectiones magistri andreae Secundum quod Judaei solent nobis opponere de nostro Emmanuele."
+            "la": "Objectiones magistri andreae Secundum quod Judaei solent nobis opponere de nostro Emmanuele.",
+            "pt-BR": "Objeções do mestre André, segundo o que os judeus costumam objetar-nos acerca do nosso Emanuel."
           }
         },
         {
           "id": "c007",
           "title": {
-            "la": "Verba hieronymi."
+            "la": "Verba hieronymi.",
+            "pt-BR": "Palavras de Jerônimo."
           }
         },
         {
           "id": "g03",
           "title": {
-            "la": "Liber primus"
+            "la": "Liber primus",
+            "pt-BR": "Livro primeiro"
           },
           "children": [
             {
               "id": "c008",
               "title": {
-                "la": "Caput primum. Refellitur Judaeorum sententia et Christianorum confirmatur."
+                "la": "Caput primum. Refellitur Judaeorum sententia et Christianorum confirmatur.",
+                "pt-BR": "Capítulo primeiro. Refuta-se a opinião dos judeus e confirma-se a dos cristãos."
               }
             },
             {
               "id": "c009",
               "title": {
-                "la": "Caput II. Quae sunt illa quae nobis solent Judaei, vel judaizantes opponere ad ea quae sentimus de nostro Emmanuele."
+                "la": "Caput II. Quae sunt illa quae nobis solent Judaei, vel judaizantes opponere ad ea quae sentimus de nostro Emmanuele.",
+                "pt-BR": "Capítulo II. Quais são as coisas que os judeus, ou os judaizantes, costumam objetar-nos contra o que pensamos do nosso Emanuel."
               }
             },
             {
               "id": "c010",
               "title": {
-                "la": "Caput III. Quomodo Judaei putant totum quod dicitur de Emmanuele intelligi debere de filio prophetissae."
+                "la": "Caput III. Quomodo Judaei putant totum quod dicitur de Emmanuele intelligi debere de filio prophetissae.",
+                "pt-BR": "Capítulo III. Como os judeus pensam que tudo o que se diz do Emanuel deve entender-se do filho da profetisa."
               }
             },
             {
               "id": "c011",
               "title": {
-                "la": "Caput IV. Quam impudens omnino hoc loco videatur Judaeorum assertio."
+                "la": "Caput IV. Quam impudens omnino hoc loco videatur Judaeorum assertio.",
+                "pt-BR": "Capítulo IV. Quão inteiramente impudente parece, neste lugar, a afirmação dos judeus."
               }
             },
             {
               "id": "c012",
               "title": {
-                "la": "Caput V. Quomodo propriae objectionis argumentis refellitur sententia Judaicae assertionis."
+                "la": "Caput V. Quomodo propriae objectionis argumentis refellitur sententia Judaicae assertionis.",
+                "pt-BR": "Capítulo V. Como a opinião afirmada pelos judeus se refuta com os argumentos da sua própria objeção."
               }
             },
             {
               "id": "c013",
               "title": {
-                "la": "Caput VI. Quomodo ex beati Hieronymi responsione sufficienter refellitur quod nobis opponunt de virgine."
+                "la": "Caput VI. Quomodo ex beati Hieronymi responsione sufficienter refellitur quod nobis opponunt de virgine.",
+                "pt-BR": "Capítulo VI. Como, pela resposta de São Jerônimo, se refuta suficientemente o que nos objetam acerca da virgem."
               }
             },
             {
               "id": "c014",
               "title": {
-                "la": "Caput VII. Quomodo Christiani confutandi sunt qui in Isaiae verbis de sententiae nostrae veritate diffidunt."
+                "la": "Caput VII. Quomodo Christiani confutandi sunt qui in Isaiae verbis de sententiae nostrae veritate diffidunt.",
+                "pt-BR": "Capítulo VII. Como devem ser refutados os cristãos que, nas palavras de Isaías, desconfiam da verdade da nossa opinião."
               }
             },
             {
               "id": "c015",
               "title": {
-                "la": "Caput VIII. Quomodo ad ea quae dicuntur de nostro Emmanuele circumstantia litterae videtur non reclamare sed acclamare."
+                "la": "Caput VIII. Quomodo ad ea quae dicuntur de nostro Emmanuele circumstantia litterae videtur non reclamare sed acclamare.",
+                "pt-BR": "Capítulo VIII. Como o contexto da letra parece não protestar, mas aclamar o que se diz do nosso Emanuel."
               }
             },
             {
               "id": "c016",
               "title": {
-                "la": "Caput IX. De his quae ad signi commendationem pertinere videntur, a quo, quare, vel qualibus detur."
+                "la": "Caput IX. De his quae ad signi commendationem pertinere videntur, a quo, quare, vel qualibus detur.",
+                "pt-BR": "Capítulo IX. Do que parece pertencer à recomendação do sinal: por quem, por que e a quais é dado."
               }
             },
             {
               "id": "c017",
               "title": {
-                "la": "Caput X. Quomodo ex signi qualitate perpenditur quod tollendae primae praevaricationis causa datum videatur."
+                "la": "Caput X. Quomodo ex signi qualitate perpenditur quod tollendae primae praevaricationis causa datum videatur.",
+                "pt-BR": "Capítulo X. Como pela qualidade do sinal se pondera que parece ter sido dado para remover a primeira prevaricação."
               }
             },
             {
               "id": "c018",
               "title": {
-                "la": "Caput XI. Quomodo ex prima proevaricatione triplex damnum, et secundum damnum triplex, triplex promissum, et item secundum triplicem promissionem triplex signum."
+                "la": "Caput XI. Quomodo ex prima proevaricatione triplex damnum, et secundum damnum triplex, triplex promissum, et item secundum triplicem promissionem triplex signum.",
+                "pt-BR": "Capítulo XI. Como da primeira prevaricação vem um tríplice dano e, segundo o tríplice dano, uma tríplice promessa e, igualmente, segundo a tríplice promessa, um tríplice sinal."
               }
             },
             {
               "id": "c019",
               "title": {
-                "la": "Caput XII. De signo recuperandae incorruptibilitatis."
+                "la": "Caput XII. De signo recuperandae incorruptibilitatis.",
+                "pt-BR": "Capítulo XII. Do sinal da incorruptibilidade a recuperar."
               }
             },
             {
               "id": "c020",
               "title": {
-                "la": "Caput XIII. De signo recuperandae dignitatis."
+                "la": "Caput XIII. De signo recuperandae dignitatis.",
+                "pt-BR": "Capítulo XIII. Do sinal da dignidade a recuperar."
               }
             },
             {
               "id": "c021",
               "title": {
-                "la": "Caput XIV. De signo recuperandae felicitatis."
+                "la": "Caput XIV. De signo recuperandae felicitatis.",
+                "pt-BR": "Capítulo XIV. Do sinal da felicidade a recuperar."
               }
             },
             {
               "id": "c022",
               "title": {
-                "la": "Caput XV. Ad quam humilem scientiam Deus propter hominem descendit, qui et bonorum et malorum nostrorum experientiam suscepit."
+                "la": "Caput XV. Ad quam humilem scientiam Deus propter hominem descendit, qui et bonorum et malorum nostrorum experientiam suscepit.",
+                "pt-BR": "Capítulo XV. A que humilde ciência Deus desceu por causa do homem, ele que assumiu a experiência tanto dos nossos bens como dos nossos males."
               }
             },
             {
               "id": "c023",
               "title": {
-                "la": "Caput XVI. Quod per humilem illam quam suscepit supereminentis scientiae plenitudinem naturae nostrae acquisivit."
+                "la": "Caput XVI. Quod per humilem illam quam suscepit supereminentis scientiae plenitudinem naturae nostrae acquisivit.",
+                "pt-BR": "Capítulo XVI. Que, por aquela humilde ciência que assumiu, adquiriu para a nossa natureza a plenitude de uma ciência supereminente."
               }
             },
             {
               "id": "c024",
               "title": {
-                "la": "Caput XVII. Quod in passione nostri Emmanuelis multi captivati sunt ex spiritibus malignis."
+                "la": "Caput XVII. Quod in passione nostri Emmanuelis multi captivati sunt ex spiritibus malignis.",
+                "pt-BR": "Capítulo XVII. Que na paixão do nosso Emanuel muitos dos espíritos malignos foram feitos cativos."
               }
             },
             {
               "id": "c025",
               "title": {
-                "la": "Caput XVIII. Quid in signum generalis damnationis in Christi passione inchoata est quaedam captivitas daemonum, sicut in Christi ascensione glorificatio resurgentium."
+                "la": "Caput XVIII. Quid in signum generalis damnationis in Christi passione inchoata est quaedam captivitas daemonum, sicut in Christi ascensione glorificatio resurgentium.",
+                "pt-BR": "Capítulo XVIII. Que, em sinal da condenação geral, na paixão de Cristo começou um certo cativeiro dos demônios, assim como na ascensão de Cristo a glorificação dos que ressuscitam."
               }
             },
             {
               "id": "c026",
               "title": {
-                "la": "Caput XIX. Quod ex incarnatione nostri Emmanuelis factus est Deus quasi unus ex nobis."
+                "la": "Caput XIX. Quod ex incarnatione nostri Emmanuelis factus est Deus quasi unus ex nobis.",
+                "pt-BR": "Capítulo XIX. Que pela encarnação do nosso Emanuel Deus se fez como um de nós."
               }
             },
             {
               "id": "c027",
               "title": {
-                "la": "Caput XX. Quod homo factus est velut Deus, et quod homo verus factus est verus Deus."
+                "la": "Caput XX. Quod homo factus est velut Deus, et quod homo verus factus est verus Deus.",
+                "pt-BR": "Capítulo XX. Que o homem se tornou como Deus, e que o homem verdadeiro se tornou verdadeiro Deus."
               }
             },
             {
               "id": "c028",
               "title": {
-                "la": "Caput XXI Quod sit versum in materiam laudis, illud opprobrium exprobantis; ecce Adam factus est quasi unus ex nobis."
+                "la": "Caput XXI Quod sit versum in materiam laudis, illud opprobrium exprobantis; ecce Adam factus est quasi unus ex nobis.",
+                "pt-BR": "Capítulo XXI. Que se converteu em matéria de louvor aquele opróbrio de quem escarnecia: eis que Adão se tornou como um de nós."
               }
             }
           ]
@@ -271,199 +308,232 @@
         {
           "id": "g04",
           "title": {
-            "la": "Liber secundus In quo introducuntur Hugo et Richardus altercantes"
+            "la": "Liber secundus In quo introducuntur Hugo et Richardus altercantes",
+            "pt-BR": "Livro segundo, no qual se introduzem Hugo e Ricardo em disputa"
           },
           "children": [
             {
               "id": "c029",
               "title": {
-                "la": "Prologus."
+                "la": "Prologus.",
+                "pt-BR": "Prólogo."
               }
             },
             {
               "id": "c030",
               "title": {
-                "la": "Caput primum. Praelibatio materiae de qua agitur in hoc opere."
+                "la": "Caput primum. Praelibatio materiae de qua agitur in hoc opere.",
+                "pt-BR": "Capítulo primeiro. Antecipação da matéria de que se trata nesta obra."
               }
             },
             {
               "id": "c031",
               "title": {
-                "la": "Caput II. Quod dicta prophetia non possit veraciter intelligi, nisi de sola beata Virgine Maria."
+                "la": "Caput II. Quod dicta prophetia non possit veraciter intelligi, nisi de sola beata Virgine Maria.",
+                "pt-BR": "Capítulo II. Que a dita profecia não pode entender-se com verdade senão somente da bem-aventurada Virgem Maria."
               }
             },
             {
               "id": "c032",
               "title": {
-                "la": "Caput III. Post datam rationem quae satisfaciat Christiano, datur et alia quae satisfacere debeat Judaeo."
+                "la": "Caput III. Post datam rationem quae satisfaciat Christiano, datur et alia quae satisfacere debeat Judaeo.",
+                "pt-BR": "Capítulo III. Depois de dada a razão que satisfaz o cristão, dá-se também outra que deve satisfazer o judeu."
               }
             },
             {
               "id": "c033",
               "title": {
-                "la": "Caput IV. Quomodo auctoritas libri Regum convincit quod partus virginis tollendi timoris gratia datus non sit."
+                "la": "Caput IV. Quomodo auctoritas libri Regum convincit quod partus virginis tollendi timoris gratia datus non sit.",
+                "pt-BR": "Capítulo IV. Como a autoridade do livro dos Reis prova que o parto da virgem não foi dado para remover o temor."
               }
             },
             {
               "id": "c034",
               "title": {
-                "la": "Caput V. Quomodo cavillatorum controversia sit sibi ipsi contraria."
+                "la": "Caput V. Quomodo cavillatorum controversia sit sibi ipsi contraria.",
+                "pt-BR": "Capítulo V. Como a controvérsia dos cavilosos é contrária a si mesma."
               }
             },
             {
               "id": "c035",
               "title": {
-                "la": "Caput VI. Quomodo rationes sub Judaeorum nomine positae videntur sibi contrariae."
+                "la": "Caput VI. Quomodo rationes sub Judaeorum nomine positae videntur sibi contrariae.",
+                "pt-BR": "Capítulo VI. Como as razões apresentadas sob o nome dos judeus parecem contrárias entre si."
               }
             },
             {
               "id": "c036",
               "title": {
-                "la": "Caput VII. Cujus rei signum convenienter dici possit partus quem Dominus proponit."
+                "la": "Caput VII. Cujus rei signum convenienter dici possit partus quem Dominus proponit.",
+                "pt-BR": "Capítulo VII. De que coisa se pode dizer convenientemente sinal o parto que o Senhor propõe."
               }
             },
             {
               "id": "c037",
               "title": {
-                "la": "Caput VIII. Unde perpendi possit in cujus rei signum datum non sit, vel quomodo sit illis datum a quibus nunquam est visum."
+                "la": "Caput VIII. Unde perpendi possit in cujus rei signum datum non sit, vel quomodo sit illis datum a quibus nunquam est visum.",
+                "pt-BR": "Capítulo VIII. Donde se pode ponderar de que coisa não foi dado como sinal, ou como foi dado àqueles por quem nunca foi visto."
               }
             },
             {
               "id": "c038",
               "title": {
-                "la": "Caput IX. Quod electio boni soleat diversis modis accipi."
+                "la": "Caput IX. Quod electio boni soleat diversis modis accipi.",
+                "pt-BR": "Capítulo IX. Que a escolha do bem costuma entender-se de diversos modos."
               }
             },
             {
               "id": "c039",
               "title": {
-                "la": "Caput X. Unde perpendi possit quod de regibus Rasim, et Phacee, dictum non sit: Derelinquetur terra a facie duorum regum suorum."
+                "la": "Caput X. Unde perpendi possit quod de regibus Rasim, et Phacee, dictum non sit: Derelinquetur terra a facie duorum regum suorum.",
+                "pt-BR": "Capítulo X. Donde se pode ponderar que não foi dito dos reis Rasin e Faceia: A terra será abandonada diante dos seus dois reis."
               }
             },
             {
               "id": "c040",
               "title": {
-                "la": "Caput XI. Quod in his duobus regibus non illos duos qui in regno Israel adhuc supererant intelligere debemus."
+                "la": "Caput XI. Quod in his duobus regibus non illos duos qui in regno Israel adhuc supererant intelligere debemus.",
+                "pt-BR": "Capítulo XI. Que nestes dois reis não devemos entender aqueles dois que ainda restavam no reino de Israel."
               }
             },
             {
               "id": "c041",
               "title": {
-                "la": "Caput XII. Quod in duobus regibus non intelliguntur duae personae tantum, sed gemina series regum secundum geminum regnandi modum."
+                "la": "Caput XII. Quod in duobus regibus non intelliguntur duae personae tantum, sed gemina series regum secundum geminum regnandi modum.",
+                "pt-BR": "Capítulo XII. Que nos dois reis não se entendem apenas duas pessoas, mas uma dupla série de reis, segundo o duplo modo de reinar."
               }
             },
             {
               "id": "c042",
               "title": {
-                "la": "Caput XIII. Quomodo defectus Israelitici regni praedicitur, vel qua ex causa ad alienigenam transfertur."
+                "la": "Caput XIII. Quomodo defectus Israelitici regni praedicitur, vel qua ex causa ad alienigenam transfertur.",
+                "pt-BR": "Capítulo XIII. Como se prediz o fim do reino de Israel, e por que causa é transferido a um estrangeiro."
               }
             },
             {
               "id": "c043",
               "title": {
-                "la": "Caput XIV. Defectus Israelitici regni, et adventus Emmanuelis nostri, quomodo possunt alteruter ex altero perpendi."
+                "la": "Caput XIV. Defectus Israelitici regni, et adventus Emmanuelis nostri, quomodo possunt alteruter ex altero perpendi.",
+                "pt-BR": "Capítulo XIV. Como o fim do reino de Israel e a vinda do nosso Emanuel podem ponderar-se um pelo outro."
               }
             },
             {
               "id": "c044",
               "title": {
-                "la": "Caput XV. Quomodo concordet electio temporis cum qualitate personae adventantis."
+                "la": "Caput XV. Quomodo concordet electio temporis cum qualitate personae adventantis.",
+                "pt-BR": "Capítulo XV. Como a escolha do tempo concorda com a qualidade da pessoa que vem."
               }
             },
             {
               "id": "c045",
               "title": {
-                "la": "Caput XVI. Quod ab hora conceptionis suae coepit bonorum et malorum nostrorum experientiam capere et habere."
+                "la": "Caput XVI. Quod ab hora conceptionis suae coepit bonorum et malorum nostrorum experientiam capere et habere.",
+                "pt-BR": "Capítulo XVI. Que desde a hora da sua concepção começou a adquirir e a ter a experiência dos nossos bens e males."
               }
             },
             {
               "id": "c046",
               "title": {
-                "la": "Caput XVII. Quod illum dicendi modum propheta elegit, qui ad occultandum sacramentum convenientior fuit."
+                "la": "Caput XVII. Quod illum dicendi modum propheta elegit, qui ad occultandum sacramentum convenientior fuit.",
+                "pt-BR": "Capítulo XVII. Que o profeta escolheu o modo de dizer que era mais conveniente para ocultar o mistério."
               }
             },
             {
               "id": "c047",
               "title": {
-                "la": "Caput XVIII. Quomodo Jesus intelligitur non solum aetate, verum etiam sapientia profecisse."
+                "la": "Caput XVIII. Quomodo Jesus intelligitur non solum aetate, verum etiam sapientia profecisse.",
+                "pt-BR": "Capítulo XVIII. Como se entende que Jesus progrediu não só em idade, mas também em sabedoria."
               }
             },
             {
               "id": "c048",
               "title": {
-                "la": "Caput XIX. Quid in dictis duobus juxta allegoriam intelligere debeamus."
+                "la": "Caput XIX. Quid in dictis duobus juxta allegoriam intelligere debeamus.",
+                "pt-BR": "Capítulo XIX. O que devemos entender, segundo a alegoria, nas duas coisas ditas."
               }
             },
             {
               "id": "c049",
               "title": {
-                "la": "Caput XX. Quod oportet, si fieri posset, hanc materiam semper prae oculis habere, et in ejus admirationem jugi occupatione animos suspendere."
+                "la": "Caput XX. Quod oportet, si fieri posset, hanc materiam semper prae oculis habere, et in ejus admirationem jugi occupatione animos suspendere.",
+                "pt-BR": "Capítulo XX. Que convém, se fosse possível, ter sempre esta matéria diante dos olhos e suspender os espíritos na sua admiração com ocupação contínua."
               }
             },
             {
               "id": "c050",
               "title": {
-                "la": "Caput XXI. Quid mystice intelligendum sit de butyro, vel quae sit ejusmodi cibi comestio."
+                "la": "Caput XXI. Quid mystice intelligendum sit de butyro, vel quae sit ejusmodi cibi comestio.",
+                "pt-BR": "Capítulo XXI. O que se deve entender misticamente da manteiga, ou qual é o comer de tal alimento."
               }
             },
             {
               "id": "c051",
               "title": {
-                "la": "Caput XXII. Quomodo in butyro summa et intima suavitas intelligi possit, vel unde hic cibus Emmanueli nostro abundavit."
+                "la": "Caput XXII. Quomodo in butyro summa et intima suavitas intelligi possit, vel unde hic cibus Emmanueli nostro abundavit.",
+                "pt-BR": "Capítulo XXII. Como na manteiga se pode entender a suma e íntima suavidade, e donde este alimento abundou ao nosso Emanuel."
               }
             },
             {
               "id": "c052",
               "title": {
-                "la": "Caput XXIII. De spirituali, et summae dulcedinis melle, et quod ejusmodi cibo Emmanuel satiatus sit ab hora conceptionis suae."
+                "la": "Caput XXIII. De spirituali, et summae dulcedinis melle, et quod ejusmodi cibo Emmanuel satiatus sit ab hora conceptionis suae.",
+                "pt-BR": "Capítulo XXIII. Do mel espiritual e de suma doçura, e que o Emanuel foi saciado com tal alimento desde a hora da sua concepção."
               }
             },
             {
               "id": "c053",
               "title": {
-                "la": "Caput XXIV. Quomodo Emmanuel ex accepta beatitudine confirmatus sit in omni bonitate."
+                "la": "Caput XXIV. Quomodo Emmanuel ex accepta beatitudine confirmatus sit in omni bonitate.",
+                "pt-BR": "Capítulo XXIV. Como o Emanuel, pela bem-aventurança recebida, foi confirmado em toda a bondade."
               }
             },
             {
               "id": "c054",
               "title": {
-                "la": "Caput XXV. Quomodo Deus beatam Virginem mirificaverit, quae talem fructum facere meruit."
+                "la": "Caput XXV. Quomodo Deus beatam Virginem mirificaverit, quae talem fructum facere meruit.",
+                "pt-BR": "Capítulo XXV. Como Deus engrandeceu maravilhosamente a bem-aventurada Virgem, que mereceu dar tal fruto."
               }
             },
             {
               "id": "c055",
               "title": {
-                "la": "Caput XXVI. Quod nisi ad plenum purgata fuisset, talem fructum facere non posset."
+                "la": "Caput XXVI. Quod nisi ad plenum purgata fuisset, talem fructum facere non posset.",
+                "pt-BR": "Capítulo XXVI. Que, se não tivesse sido plenamente purificada, não poderia dar tal fruto."
               }
             },
             {
               "id": "c056",
               "title": {
-                "la": "Caput XXVII. Quod ante Emmanuelis conceptum liberata sit a gemina radice vitiorum omnium."
+                "la": "Caput XXVII. Quod ante Emmanuelis conceptum liberata sit a gemina radice vitiorum omnium.",
+                "pt-BR": "Capítulo XXVII. Que antes da concepção do Emanuel foi libertada da dupla raiz de todos os vícios."
               }
             },
             {
               "id": "c057",
               "title": {
-                "la": "Caput XXVIII. Quod solum illud remansit in Virgine quod erat ad poenam; illud recessit, quod erat ad culpam."
+                "la": "Caput XXVIII. Quod solum illud remansit in Virgine quod erat ad poenam; illud recessit, quod erat ad culpam.",
+                "pt-BR": "Capítulo XXVIII. Que na Virgem permaneceu somente o que era para a pena; retirou-se o que era para a culpa."
               }
             },
             {
               "id": "c058",
               "title": {
-                "la": "Caput XXIX. Quod Emmanuelis nostri puerpera in omni fuerit virtutum consummatione perfecta."
+                "la": "Caput XXIX. Quod Emmanuelis nostri puerpera in omni fuerit virtutum consummatione perfecta.",
+                "pt-BR": "Capítulo XXIX. Que a mãe do nosso Emanuel foi perfeita em toda a consumação das virtudes."
               }
             },
             {
               "id": "c059",
               "title": {
-                "la": "Caput XXX. Quod dicta puerpera in omni dono quod acceperat videtur consummata, pariter et confirmata."
+                "la": "Caput XXX. Quod dicta puerpera in omni dono quod acceperat videtur consummata, pariter et confirmata.",
+                "pt-BR": "Capítulo XXX. Que a dita mãe parece consumada e, ao mesmo tempo, confirmada em todo dom que recebera."
               }
             },
             {
               "id": "c060",
               "title": {
-                "la": "Caput XXXI. Quod prae caeteris sanctis hoc singulariter habuit, quod a vitiis quidem nec impugnari potuit."
+                "la": "Caput XXXI. Quod prae caeteris sanctis hoc singulariter habuit, quod a vitiis quidem nec impugnari potuit.",
+                "pt-BR": "Capítulo XXXI. Que, acima dos demais santos, teve singularmente isto: não pôde sequer ser atacada pelos vícios."
               }
             }
           ]
@@ -473,97 +543,113 @@
     {
       "id": "g05",
       "title": {
-        "la": "De Verbo incarnato"
+        "la": "De Verbo incarnato",
+        "pt-BR": "Sobre o Verbo encarnado"
       },
       "children": [
         {
           "id": "c061",
           "title": {
-            "la": "Caput primum."
+            "la": "Caput primum.",
+            "pt-BR": "Capítulo primeiro."
           }
         },
         {
           "id": "c062",
           "title": {
-            "la": "Caput II."
+            "la": "Caput II.",
+            "pt-BR": "Capítulo II."
           }
         },
         {
           "id": "c063",
           "title": {
-            "la": "Caput III."
+            "la": "Caput III.",
+            "pt-BR": "Capítulo III."
           }
         },
         {
           "id": "c064",
           "title": {
-            "la": "Caput IV."
+            "la": "Caput IV.",
+            "pt-BR": "Capítulo IV."
           }
         },
         {
           "id": "c065",
           "title": {
-            "la": "Caput V."
+            "la": "Caput V.",
+            "pt-BR": "Capítulo V."
           }
         },
         {
           "id": "c066",
           "title": {
-            "la": "Caput VI."
+            "la": "Caput VI.",
+            "pt-BR": "Capítulo VI."
           }
         },
         {
           "id": "c067",
           "title": {
-            "la": "Caput VII."
+            "la": "Caput VII.",
+            "pt-BR": "Capítulo VII."
           }
         },
         {
           "id": "c068",
           "title": {
-            "la": "Caput VIII."
+            "la": "Caput VIII.",
+            "pt-BR": "Capítulo VIII."
           }
         },
         {
           "id": "c069",
           "title": {
-            "la": "Caput IX."
+            "la": "Caput IX.",
+            "pt-BR": "Capítulo IX."
           }
         },
         {
           "id": "c070",
           "title": {
-            "la": "Caput X."
+            "la": "Caput X.",
+            "pt-BR": "Capítulo X."
           }
         },
         {
           "id": "c071",
           "title": {
-            "la": "Caput XI."
+            "la": "Caput XI.",
+            "pt-BR": "Capítulo XI."
           }
         },
         {
           "id": "c072",
           "title": {
-            "la": "Caput XII."
+            "la": "Caput XII.",
+            "pt-BR": "Capítulo XII."
           }
         },
         {
           "id": "c073",
           "title": {
-            "la": "Caput XIII."
+            "la": "Caput XIII.",
+            "pt-BR": "Capítulo XIII."
           }
         },
         {
           "id": "c074",
           "title": {
-            "la": "Caput XIV."
+            "la": "Caput XIV.",
+            "pt-BR": "Capítulo XIV."
           }
         },
         {
           "id": "c075",
           "title": {
-            "la": "Caput XV."
+            "la": "Caput XV.",
+            "pt-BR": "Capítulo XV."
           }
         }
       ]
@@ -571,19 +657,22 @@
     {
       "id": "c076",
       "title": {
-        "la": "De tribus appropriatis personis in Trinitate"
+        "la": "De tribus appropriatis personis in Trinitate",
+        "pt-BR": "Sobre os três atributos apropriados às pessoas na Trindade"
       }
     },
     {
       "id": "c077",
       "title": {
-        "la": "Quomodo Spiritus Sanctus est amor Patris et Filii"
+        "la": "Quomodo Spiritus Sanctus est amor Patris et Filii",
+        "pt-BR": "Como o Espírito Santo é o amor do Pai e do Filho"
       }
     },
     {
       "id": "c078",
       "title": {
-        "la": "Sermo de missione Spiritus Sancti"
+        "la": "Sermo de missione Spiritus Sancti",
+        "pt-BR": "Sermão sobre a missão do Espírito Santo"
       }
     }
   ]
