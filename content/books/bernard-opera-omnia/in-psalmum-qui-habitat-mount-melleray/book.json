@@ -12,17 +12,23 @@
   },
   "description": {
     "en-US": "Twelve of Bernard's sermons on Psalm 90 (Qui habitat), preached in Lent, in the English of a priest of Mount Melleray (Dublin, 1921). The translator's twelve sermons are not the seventeen of the Latin book, so this is a separate book of the same work.",
-    "pt-BR": "Sermões de São Bernardo na tradução inglesa de um sacerdote de Mount Melleray (Dublin)."
+    "pt-BR": "Dezessete sermões de São Bernardo sobre o Salmo 90 (Qui habitat), pregados na Quaresma, na tradução inglesa de um sacerdote de Mount Melleray (Dublin, 1921)."
   },
   "composed": "c. 1135-1153",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bernard/in-psalmum-qui-habitat",
   "editions": {
     "en-US": {
       "translator": "A priest of Mount Melleray (Ailbe Luddy)",
       "year": 1921
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,73 +45,85 @@
     {
       "id": "s01",
       "title": {
-        "en-US": "First Sermon on Psalm XC: On the Three Classes of Men Who Dwell Outside the Aid of the Most High"
+        "en-US": "First Sermon on Psalm XC: On the Three Classes of Men Who Dwell Outside the Aid of the Most High",
+        "pt-BR": "Primeiro sermão sobre o Salmo 90: Sobre as três classes de homens que habitam fora do auxílio do Altíssimo"
       }
     },
     {
       "id": "s02",
       "title": {
-        "en-US": "Second Sermon on Psalm XC"
+        "en-US": "Second Sermon on Psalm XC",
+        "pt-BR": "Segundo sermão sobre o Salmo 90"
       }
     },
     {
       "id": "s03",
       "title": {
-        "en-US": "Third Sermon on Psalm XC: On the Spiritual Snares and Hunters, and on the Necessity of Penance and Fear"
+        "en-US": "Third Sermon on Psalm XC: On the Spiritual Snares and Hunters, and on the Necessity of Penance and Fear",
+        "pt-BR": "Terceiro sermão sobre o Salmo 90: Sobre os laços e os caçadores espirituais, e sobre a necessidade da penitência e do temor"
       }
     },
     {
       "id": "s04",
       "title": {
-        "en-US": "Fourth Sermon on Psalm XC: On What is Meant by the Shoulders of God, and on the Four Benefits We Receive Under Them"
+        "en-US": "Fourth Sermon on Psalm XC: On What is Meant by the Shoulders of God, and on the Four Benefits We Receive Under Them",
+        "pt-BR": "Quarto sermão sobre o Salmo 90: Sobre o que se entende pelos ombros de Deus, e sobre os quatro benefícios que recebemos debaixo deles"
       }
     },
     {
       "id": "s05",
       "title": {
-        "en-US": "Fifth Sermon on Psalm XC: On the Inevitableness of Temptation"
+        "en-US": "Fifth Sermon on Psalm XC: On the Inevitableness of Temptation",
+        "pt-BR": "Quinto sermão sobre o Salmo 90: Sobre a inevitabilidade da tentação"
       }
     },
     {
       "id": "s06",
       "title": {
-        "en-US": "Sixth Sermon on Psalm XC: On the Four Temptations Which Have to be Encountered by Every Soul Aiming at Perfection"
+        "en-US": "Sixth Sermon on Psalm XC: On the Four Temptations Which Have to be Encountered by Every Soul Aiming at Perfection",
+        "pt-BR": "Sexto sermão sobre o Salmo 90: Sobre as quatro tentações que toda alma que aspira à perfeição tem de enfrentar"
       }
     },
     {
       "id": "s07",
       "title": {
-        "en-US": "Seventh Sermon on Psalm XC: On the Protection Given to the Just at the Hour of Death, on the Meaning of the Right and Left Hand, and on the Preference We Ought to Give to the Interests of the Soul"
+        "en-US": "Seventh Sermon on Psalm XC: On the Protection Given to the Just at the Hour of Death, on the Meaning of the Right and Left Hand, and on the Preference We Ought to Give to the Interests of the Soul",
+        "pt-BR": "Sétimo sermão sobre o Salmo 90: Sobre a proteção dada aos justos na hora da morte, sobre o significado da mão direita e da esquerda, e sobre a preferência que devemos dar aos interesses da alma"
       }
     },
     {
       "id": "s08",
       "title": {
-        "en-US": "Eighth Sermon on Psalm XC: On the Resurrection of the Body, and on the Reasons Why the Just Shall Rejoice at the Sufferings of the Wicked"
+        "en-US": "Eighth Sermon on Psalm XC: On the Resurrection of the Body, and on the Reasons Why the Just Shall Rejoice at the Sufferings of the Wicked",
+        "pt-BR": "Oitavo sermão sobre o Salmo 90: Sobre a ressurreição do corpo, e sobre as razões por que os justos se alegrarão com os sofrimentos dos ímpios"
       }
     },
     {
       "id": "s09",
       "title": {
-        "en-US": "Ninth Sermon on Psalm XC: On the Advantage of Living for God Alone, and Putting All Our Hope in Him"
+        "en-US": "Ninth Sermon on Psalm XC: On the Advantage of Living for God Alone, and Putting All Our Hope in Him",
+        "pt-BR": "Nono sermão sobre o Salmo 90: Sobre a vantagem de viver só para Deus e de pôr nele toda a nossa esperança"
       }
     },
     {
       "id": "s10",
       "title": {
-        "en-US": "Tenth Sermon on Psalm XC: On Sin and its Punishment, and on the Deliverance from Both Which the Resurrection Shall Bring Us"
+        "en-US": "Tenth Sermon on Psalm XC: On Sin and its Punishment, and on the Deliverance from Both Which the Resurrection Shall Bring Us",
+        "pt-BR": "Décimo sermão sobre o Salmo 90: Sobre o pecado e o seu castigo, e sobre a libertação de ambos que a ressurreição nos trará"
       }
     },
     {
       "id": "s11",
       "title": {
-        "en-US": "Eleventh Sermon on Psalm XC: On the Ways of Men, the Ways of the Demons, The Ways of the Holy Angels, and the Ways of the Lord"
+        "en-US": "Eleventh Sermon on Psalm XC: On the Ways of Men, the Ways of the Demons, The Ways of the Holy Angels, and the Ways of the Lord",
+        "pt-BR": "Undécimo sermão sobre o Salmo 90: Sobre os caminhos dos homens, os caminhos dos demônios, os caminhos dos santos anjos e os caminhos do Senhor"
       }
     },
     {
       "id": "s12",
       "title": {
-        "en-US": "Twelfth Sermon on the Psalm XC: On God’s Goodness to Us, and on the Respect, Love, Gratitude and Confidence Due to Our Guardian Angels"
+        "en-US": "Twelfth Sermon on the Psalm XC: On God’s Goodness to Us, and on the Respect, Love, Gratitude and Confidence Due to Our Guardian Angels",
+        "pt-BR": "Duodécimo sermão sobre o Salmo 90: Sobre a bondade de Deus para conosco, e sobre o respeito, o amor, a gratidão e a confiança devidos aos nossos anjos da guarda"
       }
     }
   ]
