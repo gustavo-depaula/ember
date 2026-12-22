@@ -15,13 +15,19 @@
   },
   "composed": 1665,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bossuet/sermons",
   "editions": {
     "en-US": {
       "editor": "D. O'Mahony, ed. (London: Sands, 1919)",
       "year": 1919
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,61 +44,71 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "The Exaltation of the Cross"
+        "en-US": "The Exaltation of the Cross",
+        "pt-BR": "A Exaltação da Cruz"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "The Resurrection of Jesus Christ"
+        "en-US": "The Resurrection of Jesus Christ",
+        "pt-BR": "A Ressurreição de Jesus Cristo"
       }
     },
     {
       "id": "chapter-03",
       "title": {
-        "en-US": "The Letter and the Spirit"
+        "en-US": "The Letter and the Spirit",
+        "pt-BR": "A letra e o espírito"
       }
     },
     {
       "id": "chapter-04",
       "title": {
-        "en-US": "The True Spirit of Christianity"
+        "en-US": "The True Spirit of Christianity",
+        "pt-BR": "O verdadeiro espírito do cristianismo"
       }
     },
     {
       "id": "chapter-05",
       "title": {
-        "en-US": "The Divinity of the Christian Religion"
+        "en-US": "The Divinity of the Christian Religion",
+        "pt-BR": "A divindade da religião cristã"
       }
     },
     {
       "id": "chapter-06",
       "title": {
-        "en-US": "The Blessed Trinity"
+        "en-US": "The Blessed Trinity",
+        "pt-BR": "A Santíssima Trindade"
       }
     },
     {
       "id": "chapter-07",
       "title": {
-        "en-US": "The Dignity of the Poor"
+        "en-US": "The Dignity of the Poor",
+        "pt-BR": "A dignidade dos pobres"
       }
     },
     {
       "id": "chapter-08",
       "title": {
-        "en-US": "Ambition"
+        "en-US": "Ambition",
+        "pt-BR": "A ambição"
       }
     },
     {
       "id": "chapter-09",
       "title": {
-        "en-US": "The Law of God"
+        "en-US": "The Law of God",
+        "pt-BR": "A lei de Deus"
       }
     },
     {
       "id": "chapter-10",
       "title": {
-        "en-US": "Uplifting of the Soul"
+        "en-US": "Uplifting of the Soul",
+        "pt-BR": "A elevação da alma"
       }
     }
   ]
