@@ -18,13 +18,19 @@
   },
   "composed": 1657,
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "olier/introduction-vie-et-vertus",
   "editions": {
     "fr-FR": {
       "editor": "Jacques-Paul Migne",
       "year": 1856
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,91 +47,106 @@
     {
       "id": "chapitre-01",
       "title": {
-        "fr-FR": "Chapitre 1"
+        "fr-FR": "Chapitre 1",
+        "pt-BR": "Capítulo 1"
       }
     },
     {
       "id": "chapitre-02",
       "title": {
-        "fr-FR": "Chapitre 2"
+        "fr-FR": "Chapitre 2",
+        "pt-BR": "Capítulo 2"
       }
     },
     {
       "id": "chapitre-03",
       "title": {
-        "fr-FR": "Chapitre 3"
+        "fr-FR": "Chapitre 3",
+        "pt-BR": "Capítulo 3"
       }
     },
     {
       "id": "chapitre-04",
       "title": {
-        "fr-FR": "Chapitre 4"
+        "fr-FR": "Chapitre 4",
+        "pt-BR": "Capítulo 4"
       }
     },
     {
       "id": "chapitre-05",
       "title": {
-        "fr-FR": "Chapitre 5"
+        "fr-FR": "Chapitre 5",
+        "pt-BR": "Capítulo 5"
       }
     },
     {
       "id": "chapitre-06",
       "title": {
-        "fr-FR": "Chapitre 6. De la superbe"
+        "fr-FR": "Chapitre 6. De la superbe",
+        "pt-BR": "Capítulo 6. Da soberba"
       }
     },
     {
       "id": "chapitre-07",
       "title": {
-        "fr-FR": "Chapitre 7. De la vertu de pénitence"
+        "fr-FR": "Chapitre 7. De la vertu de pénitence",
+        "pt-BR": "Capítulo 7. Da virtude da penitência"
       }
     },
     {
       "id": "chapitre-08",
       "title": {
-        "fr-FR": "Chapitre 8. De la mortification"
+        "fr-FR": "Chapitre 8. De la mortification",
+        "pt-BR": "Capítulo 8. Da mortificação"
       }
     },
     {
       "id": "chapitre-09",
       "title": {
-        "fr-FR": "Chapitre 9. De la patience"
+        "fr-FR": "Chapitre 9. De la patience",
+        "pt-BR": "Capítulo 9. Da paciência"
       }
     },
     {
       "id": "chapitre-10",
       "title": {
-        "fr-FR": "Chapitre 10. De la douceur"
+        "fr-FR": "Chapitre 10. De la douceur",
+        "pt-BR": "Capítulo 10. Da mansidão"
       }
     },
     {
       "id": "chapitre-11",
       "title": {
-        "fr-FR": "Chapitre 11. De la pauvreté"
+        "fr-FR": "Chapitre 11. De la pauvreté",
+        "pt-BR": "Capítulo 11. Da pobreza"
       }
     },
     {
       "id": "chapitre-12",
       "title": {
-        "fr-FR": "Chapitre 12"
+        "fr-FR": "Chapitre 12",
+        "pt-BR": "Capítulo 12"
       }
     },
     {
       "id": "chapitre-13",
       "title": {
-        "fr-FR": "Chapitre 13"
+        "fr-FR": "Chapitre 13",
+        "pt-BR": "Capítulo 13"
       }
     },
     {
       "id": "chapitre-14",
       "title": {
-        "fr-FR": "Chapitre 14"
+        "fr-FR": "Chapitre 14",
+        "pt-BR": "Capítulo 14"
       }
     },
     {
       "id": "chapitre-15",
       "title": {
-        "fr-FR": "Chapitre 15. Principe de la vie chrétienne"
+        "fr-FR": "Chapitre 15. Principe de la vie chrétienne",
+        "pt-BR": "Capítulo 15. Princípio da vida cristã"
       }
     }
   ]
