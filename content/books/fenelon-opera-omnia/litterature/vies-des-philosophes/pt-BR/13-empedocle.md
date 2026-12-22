@@ -1,0 +1,45 @@
+# Empédocles
+
+mente como ele dizia. Hipócrates ficou admirado de que ele tivesse conseguido saber aquilo. Conversou algum tempo com ele. Ficou muito surpreso com a grande sabedoria e a ciência extraordinária de Demócrito. Disse que eram os abderitas que precisavam de heléboro, e não o filósofo a quem queriam fazê-lo tomar. Hipócrates voltou muito admirado.
+
+Demócrito, seguindo seu mestre Leucipo, acreditava que os primeiros princípios de todas as coisas eram os átomos e o vazio.
+
+Que nada se fazia do nada e que coisa alguma jamais podia ser reduzida a nada.
+
+Que os átomos não estavam sujeitos à corrupção nem a qualquer outra mudança, porque sua dureza invencível os resguardava de toda espécie de alteração.
+
+Sustentava que desses átomos se formara uma infinidade de mundos, cada um dos quais perecia ao cabo de certo tempo; mas de seus destroços se compunha outro.
+
+Que a alma do homem, que ele julgava ser a mesma coisa que o espírito, também era composta da reunião desses átomos, assim como o sol, a lua e todos os outros astros; que esses átomos tinham um movimento giratório que era a causa da geração de todos os seres; e, como esse movimento giratório era sempre uniforme, era por isso que Demócrito admitia o destino e acreditava que todas as coisas se faziam por necessidade.
+
+Epicuro, que construiu sobre os mesmos fundamentos de Demócrito e não queria admitir essa necessidade, foi obrigado a inventar o movimento de declinação de que se fala em sua vida.
+
+Demócrito sustentava que a alma estava espalhada por todas as partes do corpo e que a razão de termos sensibilidade em todas essas partes era que cada átomo da alma correspondia a cada átomo do corpo.
+
+Quanto aos astros, Demócrito acreditou que se moviam em espaços inteiramente livres e que, por conseguinte, não havia esferas sólidas às quais estivessem presos; que tinham um único e simples movimento para o ocidente; que todos eram arrastados pela rapidez de um turbilhão de matéria fluida cujo centro era a terra, e que cada astro se movia tanto mais devagar quanto mais próximo estava da terra, porque a violência do movimento da circunferência enfraquecia pouco a pouco à medida que se aproximava do centro; que, assim, pareciam mover-se para o oriente aqueles que se moviam mais lentamente para o ocidente; e que, como as estrelas fixas, movendo-se mais depressa que todos os outros astros, completam seu circuito em vinte e quatro horas, o sol, que se move mais lentamente, só o completa em vinte e quatro horas e alguns minutos; e a lua, que se move mais lentamente que todos os astros, só o completa em quase vinte e cinco horas, de modo que ela não se move, dizia ele, por seu próprio movimento em direção às estrelas mais orientais, mas é deixada para trás pelas estrelas mais ocidentais, que voltam a alcançá-la trinta dias depois.
+
+Dizem que a grande paixão de Demócrito pelo estudo acabou fazendo com que ele mesmo se cegasse, para se tornar incapaz de se aplicar a outras coisas. Expôs ao sol uma placa de bronze que refletia para seus olhos os raios solares, cujo calor acabou por fazê-lo perder a vista.
+
+Como Demócrito se sentia oprimido pela velhice e prestes a morrer, percebeu que sua irmã estava muito aflita, pois temia que ele morresse antes das festas de Ceres e que o luto a impedisse de assistir às cerimônias da deusa. Demócrito mandou que lhe trouxessem pães quentes, cujo cheiro lhe fazia bem e conservava seu calor natural. Assim que passaram os três dias da festa, Demócrito mandou retirar os pães e expirou imediatamente. Tinha então cento e nove anos, segundo a opinião mais comum.
+
+Floresceu por volta da 84ª olimpíada.
+
+Empédocles, segundo a opinião mais comum, fora discípulo de Pitágoras; nasceu em Agrigento, na Sicília, onde sua família era uma das mais importantes de toda a região. Tinha conhecimentos muito singulares de medicina. Além de ser bom orador, aplicava-se muito à poesia e a todas as coisas relativas à religião e ao culto dos deuses. Os agrigentinos tinham por ele um respeito extraordinário e o consideravam um homem muito acima de todo o restante do gênero humano. Lucrécio, depois de relatar as maravilhas que se viam na Sicília, diz que os habitantes proclamavam que nada era tão glorioso para sua ilha quanto ter produzido um homem tão grande e que consideravam suas poesias como oráculos.
+
+Não era sem razão. Vários acontecimentos de sua vida haviam contribuído muito para que todos o admirassem. Alguns suspeitaram que praticasse magia. Sátiro relata que Górgias de Leontinos, um dos principais discípulos desse filósofo, costumava dizer que o ajudara várias vezes a exercer essa arte; e parece que o próprio Empédocles quis indicar em sua poesia que tinha alguns conhecimentos secretos dessa natureza, quando diz a Górgias que só a ele quer ensinar os segredos de que é preciso servir-se para curar toda espécie de doenças, rejuvenescer os velhos, suscitar os ventos, acalmar as tempestades, fazer vir a chuva e o calor e, por fim, devolver a vida aos mortos e fazê-los voltar do outro mundo.
+
+Certo dia, os ventos etésios sopravam com tanta violência que todos os frutos da terra estavam prestes a se perder irremediavelmente. Empédocles mandou esfolar asnos, fez odres com suas peles e colocou os odres no cume das montanhas e das colinas mais altas. Dizem que os ventos cessaram imediatamente e que tudo ficou tranquilo.
+
+Empédocles era muito apegado à doutrina de Pitágoras, seu mestre; e, como os pitagóricos tinham horror às vítimas sangrentas, Empédocles, querendo um dia oferecer um sacrifício, fez um boi de mel e farinha e o imolou aos deuses.
+
+Agrigento, no tempo de Empédocles, era uma cidade muito importante; contava oitocentos mil habitantes; era chamada simplesmente de a grande cidade por excelência; o luxo e os prazeres haviam chegado ali a um grau muito elevado. Empédocles, falando dos agrigentinos, dizia que se divertiam como se fossem morrer no dia seguinte e construíam magníficos palácios como se fossem viver eternamente. Estava muito longe de disputar os cargos públicos. Ofereceram-lhe várias vezes o reino de Agrigento, mas nunca quis aceitá-lo; sempre preferiu a vida privada à grandeza do mundo e às complicações dos negócios públicos. Era muito zeloso da liberdade e do governo popular.
+
+Certo dia, estava num banquete para o qual fora convidado; quando chegou a hora de se sentarem à mesa, Empédocles viu que não traziam a ceia e que ninguém se queixava disso; aquilo o aborreceu, e quis que servissem sem demora. Aquele que o convidara lhe disse: Tem paciência por um instante, estou esperando o principal ministro do senado, que deve participar de nosso banquete. Assim que esse magistrado chegou, o dono da casa e todos os convidados se afastaram para lhe dar o lugar de maior honra. Foi logo escolhido como rei do banquete. Esse homem não conseguiu deixar de dar mostras de seu temperamento imperioso e de seu espírito tirânico; mandou que todos os convidados bebessem seu vinho puro e ordenou que se lançasse o conteúdo de um copo cheio de vinho no rosto de todos os que se recusassem a beber assim. Empédocles nada disse naquele momento; no dia seguinte, mandou reunir o povo; acusou abertamente tanto aquele que fizera o convite como aquele que fora tão imperioso no banquete; mostrou a todos que aquilo era um começo de tirania e que semelhante violência era contrária às leis e à liberdade pública. Depois de fazer condenar um e outro, matou os dois imediatamente. Teve influência suficiente para fazer dissolver o conselho dos mil e, como favorecia o povo, fez ordenar que os magistrados fossem substituídos a cada três anos, para que cada um pudesse, por sua vez, chegar aos cargos públicos.
+
+O médico Ácron pediu ao senado um lugar para erguer um monumento em honra de seu pai, que se distinguira em sua profissão e fora o médico mais hábil de seu tempo. Empédocles se levantou no meio da assembleia e dissuadiu o povo de conceder o que lhe pediam, pois acreditava que aquilo era contrário à igualdade, que desejava ver rigorosamente observada, a fim de impedir que alguém se elevasse acima dos outros; isso era, em sua opinião, o fundamento da liberdade pública.
+
+Durante certo tempo, a peste devastou Selinunte. Todos ali definhavam. Até as mulheres davam à luz antes do tempo. Empédocles percebeu que essa doença vinha apenas das águas corrompidas do rio que banha a cidade. Desviou, à própria custa, o curso de dois pequenos riachos, que fez desaguar no rio de Selinunte. Isso impediu a corrupção das águas; a peste cessou imediatamente. Os habitantes de Selinunte celebraram o acontecimento com grandes banquetes de regozijo. Empédocles apareceu naquele tempo em Selinunte; todos se reuniram, ofereceram-lhe sacrifícios e lhe prestaram honras divinas, às quais era muito sensível.
+
+Empédocles admitia como primeiro princípio os quatro elementos: a terra, a água, o ar e o fogo.
+
+Sustenta que há entre esses elementos uma ligação que os une e uma discórdia que os divide. Acrescenta que estão numa perpétua vi-
