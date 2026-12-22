@@ -15,13 +15,19 @@
   },
   "composed": 1863,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "manning/sermons-ecclesiastical-subjects",
   "editions": {
     "en-US": {
       "editor": "Henry Edward Manning (London: Burns and Lambert, 1863)",
       "year": 1863
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -29,7 +35,7 @@
       "language": "en-US",
       "url": "https://archive.org/details/ecclesiastical00mannuoft",
       "edition": "Sermons on Ecclesiastical Subjects (vol. 1) (London: Burns and Lambert, 1863), Internet Archive full-text OCR.",
-      "description": "The sermons and the introduction; the contents, the errata and the index are dropped. Running heads and page numbers are dropped; the OCR was cleaned of line-break hyphens and the commonest recognition slips, and isolated slips remain. Raw OCR in sources/en-US-originals/.",
+      "description": "The sermons and the introduction; the contents and the errata are dropped, while part of the index is retained at the end of sermon-13.md. Running heads and page numbers are dropped; the OCR was cleaned of line-break hyphens and the commonest recognition slips, and isolated slips remain. Raw OCR in sources/en-US-originals/.",
       "tier": "A",
       "tierEvidence": "Cardinal Henry Edward Manning died in 1892 and the edition is of 1863, so the text is public domain."
     }
@@ -38,85 +44,99 @@
     {
       "id": "introduction",
       "title": {
-        "en-US": "The Relations of England to Christianity"
+        "en-US": "The Relations of England to Christianity",
+        "pt-BR": "As Relações da Inglaterra com o Cristianismo"
       }
     },
     {
       "id": "sermon-1",
       "title": {
-        "en-US": "Sermon I. Help Nearest when Need Greatest"
+        "en-US": "Sermon I. Help Nearest when Need Greatest",
+        "pt-BR": "Sermão I. O Socorro Mais Próximo quando Maior é a Necessidade"
       }
     },
     {
       "id": "sermon-2",
       "title": {
-        "en-US": "Sermon II. Dogmatic Authority Supernatural and Infallible"
+        "en-US": "Sermon II. Dogmatic Authority Supernatural and Infallible",
+        "pt-BR": "Sermão II. A Autoridade Dogmática Sobrenatural e Infalível"
       }
     },
     {
       "id": "sermon-3",
       "title": {
-        "en-US": "Sermon III. The Perpetual Office of the Council of Trent"
+        "en-US": "Sermon III. The Perpetual Office of the Council of Trent",
+        "pt-BR": "Sermão III. O Ofício Perpétuo do Concílio de Trento"
       }
     },
     {
       "id": "sermon-4",
       "title": {
-        "en-US": "Sermon IV. The Name and Patience of Jesus"
+        "en-US": "Sermon IV. The Name and Patience of Jesus",
+        "pt-BR": "Sermão IV. O Nome e a Paciência de Jesus"
       }
     },
     {
       "id": "sermon-5",
       "title": {
-        "en-US": "Sermon V. The Certainty of Divine Faith"
+        "en-US": "Sermon V. The Certainty of Divine Faith",
+        "pt-BR": "Sermão V. A Certeza da Fé Divina"
       }
     },
     {
       "id": "sermon-6",
       "title": {
-        "en-US": "Sermon VI. Strength in Weakness"
+        "en-US": "Sermon VI. Strength in Weakness",
+        "pt-BR": "Sermão VI. A Força na Fraqueza"
       }
     },
     {
       "id": "sermon-7",
       "title": {
-        "en-US": "Sermon VII. Occisi et Coronati"
+        "en-US": "Sermon VII. Occisi et Coronati",
+        "pt-BR": "Sermão VII. Occisi et Coronati"
       }
     },
     {
       "id": "sermon-8",
       "title": {
-        "en-US": "Sermon VIII. Unity in Diversity the Perfection of the Church"
+        "en-US": "Sermon VIII. Unity in Diversity the Perfection of the Church",
+        "pt-BR": "Sermão VIII. A Unidade na Diversidade, Perfeição da Igreja"
       }
     },
     {
       "id": "sermon-9",
       "title": {
-        "en-US": "Sermon IX. The Good Shepherd"
+        "en-US": "Sermon IX. The Good Shepherd",
+        "pt-BR": "Sermão IX. O Bom Pastor"
       }
     },
     {
       "id": "sermon-10",
       "title": {
-        "en-US": "Sermon X. The Mantle of the Good Shepherd"
+        "en-US": "Sermon X. The Mantle of the Good Shepherd",
+        "pt-BR": "Sermão X. O Manto do Bom Pastor"
       }
     },
     {
       "id": "sermon-11",
       "title": {
-        "en-US": "Sermon XI. The Powers of the World to Come"
+        "en-US": "Sermon XI. The Powers of the World to Come",
+        "pt-BR": "Sermão XI. Os Poderes do Mundo Vindouro"
       }
     },
     {
       "id": "sermon-12",
       "title": {
-        "en-US": "Sermon XII. The Weapons of Our Warfare"
+        "en-US": "Sermon XII. The Weapons of Our Warfare",
+        "pt-BR": "Sermão XII. As Armas de Nossa Guerra"
       }
     },
     {
       "id": "sermon-13",
       "title": {
-        "en-US": "Sermon XIII. The Resurrection of the Dry Bones"
+        "en-US": "Sermon XIII. The Resurrection of the Dry Bones",
+        "pt-BR": "Sermão XIII. A Ressurreição dos Ossos Secos"
       }
     }
   ]
