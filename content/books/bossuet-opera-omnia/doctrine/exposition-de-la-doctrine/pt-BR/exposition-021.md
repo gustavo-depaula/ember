@@ -1,0 +1,7 @@
+# XXI. — A autoridade da Santa Sé e o episcopado
+
+Tendo o Filho de Deus querido que sua Igreja fosse una e solidamente edificada sobre a unidade, estabeleceu e instituiu o primado de São Pedro para manter e consolidar essa unidade. Por isso, reconhecemos esse mesmo primado nos sucessores do Príncipe dos Apóstolos, aos quais se devem, por essa razão, a submissão e a obediência que os santos concílios e os santos Padres sempre ensinaram a todos os fiéis.
+
+Quanto às questões que, como se sabe, se discutem nas escolas, embora os ministros não cessem de alegá-las para tornar odioso esse poder, não é necessário falar delas aqui, pois não pertencem à fé católica. Basta reconhecer um Chefe estabelecido por Deus para conduzir todo o rebanho em seus caminhos; o que sempre farão de boa vontade aqueles que amam a concórdia entre os irmãos e a unanimidade eclesiástica.
+
+E certamente, se os autores da pretensa Reforma tivessem amado a unidade, não teriam abolido o governo episcopal, que foi estabelecido pelo próprio Jesus Cristo e que se vê em vigor desde o tempo dos apóstolos; nem desprezado a autoridade da cátedra de São Pedro, que tem fundamento tão certo no Evangelho e continuidade tão evidente na tradição: antes, teriam conservado cuidadosamente tanto a autoridade do episcopado, que estabelece a unidade nas igrejas particulares, quanto o primado da sé de São Pedro, que é o centro comum de toda a unidade católica.

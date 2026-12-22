@@ -14,12 +14,13 @@
   "description": {
     "fr-FR": "Exposé dépouillé de toute polémique de la foi catholique sur les points disputés avec les protestants : le culte, l’invocation des saints, la justification, les sacrements, l’Eucharistie, la messe, l’autorité de l’Église. Rédigé en 1671 pour Turenne et approuvé par Rome, il fut l’un des écrits de controverse les plus répandus du XVIIe siècle. Avec les lettres relatives à l’Exposition et les cinq fragments de controverse. Édition Lachat (1864).",
     "en-US": "A plain statement, stripped of polemic, of the Catholic faith on the points disputed with Protestants: worship, the invocation of saints, justification, the sacraments, the Eucharist, the Mass and the authority of the Church. Written in 1671 and approved by Rome, it was among the most widely read works of controversy of the seventeenth century. With the letters concerning the Exposition and five fragments on controversy. Lachat edition (1864).",
-    "pt-BR": "Exposição, despojada de toda polêmica, da fé católica sobre os pontos disputados com os protestantes: o culto, a invocação dos santos, a justificação, os sacramentos, a Eucaristia, a missa e a autoridade da Igreja. Redigida em 1671 e aprovada por Roma, foi um dos escritos de controvérsia mais difundidos do século XVII. Com as cartas relativas à Exposição e cinco fragmentos de controvérsia. Edição Lachat (1864)."
+    "pt-BR": "Exposição, despojada de toda polêmica, da fé católica sobre os pontos disputados com os protestantes: o culto, a invocação dos santos, a justificação, os sacramentos, a Eucaristia, a missa e a autoridade da Igreja. Redigida em 1671 para Turenne e aprovada por Roma, foi um dos escritos de controvérsia mais difundidos do século XVII. Com as cartas relativas à Exposição e cinco fragmentos de controvérsia. Edição Lachat (1864)."
   },
   "composed": "1671",
   "languages": [
     "fr-FR",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bossuet/exposition-de-la-doctrine",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "Anonymous (Tracts on Catholic Unity, by members of the Church of England), after the Avignon edition of 1830",
       "year": 1845
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -54,165 +60,189 @@
     {
       "id": "remarques-historiques",
       "title": {
-        "fr-FR": "Remarques historiques, avertissements et approbations"
+        "fr-FR": "Remarques historiques, avertissements et approbations",
+        "pt-BR": "Observações históricas, advertências e aprovações"
       }
     },
     {
       "id": "exposition",
       "title": {
-        "fr-FR": "Exposition de la doctrine de l’Église catholique sur les matières de controverse"
+        "fr-FR": "Exposition de la doctrine de l’Église catholique sur les matières de controverse",
+        "pt-BR": "Exposição da doutrina da Igreja Católica sobre as matérias de controvérsia"
       },
       "children": [
         {
           "id": "exposition-001",
           "title": {
             "fr-FR": "I. — Dessein de ce Traité",
-            "en-US": "I. The Object of this Treatise"
+            "en-US": "I. The Object of this Treatise",
+            "pt-BR": "I. — Objetivo deste Tratado"
           }
         },
         {
           "id": "exposition-002",
           "title": {
             "fr-FR": "II — Ceux de la religion prétendue réformée avouent que l'Eglise catholique reçoit tous les articles fondamentaux de la religion chrétienne",
-            "en-US": "II. Protestants allow that the Catholic Church receives all the funda-"
+            "en-US": "II. Protestants allow that the Catholic Church receives all the funda-",
+            "pt-BR": "II — Os da religião pretensamente reformada reconhecem que a Igreja Católica aceita todos os artigos fundamentais da religião cristã"
           }
         },
         {
           "id": "exposition-003",
           "title": {
             "fr-FR": "III. — Le culte religieux se termine à Dieu seul",
-            "en-US": "III. God is the object of all Religious Worship"
+            "en-US": "III. God is the object of all Religious Worship",
+            "pt-BR": "III. — O culto religioso tem somente Deus por fim"
           }
         },
         {
           "id": "exposition-004",
           "title": {
             "fr-FR": "IV. — L'invocation des Saints",
-            "en-US": "IV. Invocation of Saints"
+            "en-US": "IV. Invocation of Saints",
+            "pt-BR": "IV. — A invocação dos santos"
           }
         },
         {
           "id": "exposition-005",
           "title": {
             "fr-FR": "V. — Les images et les reliques",
-            "en-US": "V. Images and Relics"
+            "en-US": "V. Images and Relics",
+            "pt-BR": "V. — As imagens e as relíquias"
           }
         },
         {
           "id": "exposition-006",
           "title": {
             "fr-FR": "VI. — La justification",
-            "en-US": "VI. Of Justification"
+            "en-US": "VI. Of Justification",
+            "pt-BR": "VI. — A justificação"
           }
         },
         {
           "id": "exposition-007",
           "title": {
             "fr-FR": "VII. — Le mérite des œuvres",
-            "en-US": "VII. Of the Merit of Works"
+            "en-US": "VII. Of the Merit of Works",
+            "pt-BR": "VII. — O mérito das obras"
           }
         },
         {
           "id": "exposition-008",
           "title": {
             "fr-FR": "VIII. — Les Satisfactions, le Purgatoire, et les Indulgences",
-            "en-US": "VIII. Satisfaction) Purgatory) and Indulgences"
+            "en-US": "VIII. Satisfaction) Purgatory) and Indulgences",
+            "pt-BR": "VIII. — As satisfações, o purgatório e as indulgências"
           }
         },
         {
           "id": "exposition-009",
           "title": {
             "fr-FR": "IX. — Les Sacrements",
-            "en-US": "IX. Of the Sacraments"
+            "en-US": "IX. Of the Sacraments",
+            "pt-BR": "IX. — Os sacramentos"
           }
         },
         {
           "id": "exposition-010",
           "title": {
             "fr-FR": "X. — Doctrine de l'Eglise touchant la présence réelle du corps et du sang de Jésus-Christ dans l'Eucharistie, et la manière dont l'Eglise entend ces paroles: Ceci est mon corps",
-            "en-US": "X. Of the Doctrine of the Real Presence of the Body and Blood of"
+            "en-US": "X. Of the Doctrine of the Real Presence of the Body and Blood of",
+            "pt-BR": "X. — Doutrina da Igreja sobre a presença real do corpo e do sangue de Jesus Cristo na Eucaristia e a maneira como a Igreja entende estas palavras: Isto é o meu corpo"
           }
         },
         {
           "id": "exposition-011",
           "title": {
             "fr-FR": "XI. — Explication des paroles: Faites ceci en mémoire de moi",
-            "en-US": "XI. Explanation of the words, \"Do this in remembrance of Me.\""
+            "en-US": "XI. Explanation of the words, \"Do this in remembrance of Me.\"",
+            "pt-BR": "XI. — Explicação das palavras: Fazei isto em memória de mim"
           }
         },
         {
           "id": "exposition-012",
           "title": {
             "fr-FR": "XII. — Exposition de la doctrine des Calvinistes sur la réalité",
-            "en-US": "XII. A Statement of the Calvinisms Belief in the Doctrine of the Real"
+            "en-US": "XII. A Statement of the Calvinisms Belief in the Doctrine of the Real",
+            "pt-BR": "XII. — Exposição da doutrina dos calvinistas sobre a presença real"
           }
         },
         {
           "id": "exposition-013",
           "title": {
             "fr-FR": "XIII. — De la transsubstantiation, de l'adoration et en quel sens l'Eucharistie est un signe",
-            "en-US": "XIII. Transubstantiation, Adoration, and in what sense the Eucharist"
+            "en-US": "XIII. Transubstantiation, Adoration, and in what sense the Eucharist",
+            "pt-BR": "XIII. — Da transubstanciação, da adoração e em que sentido a Eucaristia é um sinal"
           }
         },
         {
           "id": "exposition-014",
           "title": {
             "fr-FR": "XIV. — Le sacrifice de la Messe",
-            "en-US": "XIV. Of the Sacrifice of the Mass"
+            "en-US": "XIV. Of the Sacrifice of the Mass",
+            "pt-BR": "XIV. — O sacrifício da missa"
           }
         },
         {
           "id": "exposition-015",
           "title": {
             "fr-FR": "XV. — L'Epître aux Hébreux",
-            "en-US": "XV. The Epistle to the Hebrews"
+            "en-US": "XV. The Epistle to the Hebrews",
+            "pt-BR": "XV. — A Epístola aos Hebreus"
           }
         },
         {
           "id": "exposition-016",
           "title": {
             "fr-FR": "XVI. — Réflexion sur la doctrine précédente",
-            "en-US": "XVI. Reflections on this Doctrine"
+            "en-US": "XVI. Reflections on this Doctrine",
+            "pt-BR": "XVI. — Reflexão sobre a doutrina anterior"
           }
         },
         {
           "id": "exposition-017",
           "title": {
             "fr-FR": "XVII. — La Communion sous les deux espèces",
-            "en-US": "XVII. The Communion of Two kinds"
+            "en-US": "XVII. The Communion of Two kinds",
+            "pt-BR": "XVII. — A comunhão sob as duas espécies"
           }
         },
         {
           "id": "exposition-018",
           "title": {
             "fr-FR": "XVIII. — La parole écrite et la parole non écrite",
-            "en-US": "XVIII. Of Tradition,"
+            "en-US": "XVIII. Of Tradition,",
+            "pt-BR": "XVIII. — A palavra escrita e a palavra não escrita"
           }
         },
         {
           "id": "exposition-019",
           "title": {
             "fr-FR": "XIX. — L'autorité de l'Eglise",
-            "en-US": "XIX. The Authority of the Church"
+            "en-US": "XIX. The Authority of the Church",
+            "pt-BR": "XIX. — A autoridade da Igreja"
           }
         },
         {
           "id": "exposition-020",
           "title": {
             "fr-FR": "XX. — Sentiments de MM. de la religion prétendue réformée sur l'autorité de l'Eglise",
-            "en-US": "XX. Opinions of the Reformers upon the Church's Authority"
+            "en-US": "XX. Opinions of the Reformers upon the Church's Authority",
+            "pt-BR": "XX. — Opiniões dos senhores da religião pretensamente reformada sobre a autoridade da Igreja"
           }
         },
         {
           "id": "exposition-021",
           "title": {
-            "fr-FR": "XXI. — L'autorité du Saint-Siège et l'Episcopat"
+            "fr-FR": "XXI. — L'autorité du Saint-Siège et l'Episcopat",
+            "pt-BR": "XXI. — A autoridade da Santa Sé e o episcopado"
           }
         },
         {
           "id": "exposition-022",
           "title": {
-            "fr-FR": "XXII. — Conclusion de ce Traité"
+            "fr-FR": "XXII. — Conclusion de ce Traité",
+            "pt-BR": "XXII. — Conclusão deste Tratado"
           }
         }
       ]
@@ -220,43 +250,50 @@
     {
       "id": "lettres-relatives",
       "title": {
-        "fr-FR": "Lettres relatives à l’Exposition"
+        "fr-FR": "Lettres relatives à l’Exposition",
+        "pt-BR": "Cartas relativas à Exposição"
       }
     },
     {
       "id": "fragments",
       "title": {
-        "fr-FR": "Fragments sur des matières de controverse"
+        "fr-FR": "Fragments sur des matières de controverse",
+        "pt-BR": "Fragmentos sobre matérias de controvérsia"
       },
       "children": [
         {
           "id": "fragment-1",
           "title": {
-            "fr-FR": "Premier fragment : du culte qui est dû à Dieu"
+            "fr-FR": "Premier fragment : du culte qui est dû à Dieu",
+            "pt-BR": "Primeiro fragmento: do culto devido a Deus"
           }
         },
         {
           "id": "fragment-2",
           "title": {
-            "fr-FR": "Second fragment : du culte des images"
+            "fr-FR": "Second fragment : du culte des images",
+            "pt-BR": "Segundo fragmento: do culto das imagens"
           }
         },
         {
           "id": "fragment-3",
           "title": {
-            "fr-FR": "Troisième fragment : de la satisfaction de Jésus-Christ"
+            "fr-FR": "Troisième fragment : de la satisfaction de Jésus-Christ",
+            "pt-BR": "Terceiro fragmento: da satisfação de Jesus Cristo"
           }
         },
         {
           "id": "fragment-4",
           "title": {
-            "fr-FR": "Quatrième fragment : sur l’Eucharistie"
+            "fr-FR": "Quatrième fragment : sur l’Eucharistie",
+            "pt-BR": "Quarto fragmento: sobre a Eucaristia"
           }
         },
         {
           "id": "fragment-5",
           "title": {
-            "fr-FR": "Cinquième fragment : de la tradition ou de la parole non écrite"
+            "fr-FR": "Cinquième fragment : de la tradition ou de la parole non écrite",
+            "pt-BR": "Quinto fragmento: da tradição ou da palavra não escrita"
           }
         }
       ]
