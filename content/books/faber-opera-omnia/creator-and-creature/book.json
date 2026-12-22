@@ -15,13 +15,19 @@
   },
   "composed": 1857,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "faber/creator-and-creature",
   "editions": {
     "en-US": {
       "editor": "Fr. Frederick William Faber (American edition, Baltimore: Murphy, 1857)",
       "year": 1857
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,31 +44,36 @@
     {
       "id": "preface",
       "title": {
-        "en-US": "Author's Preface"
+        "en-US": "Author's Preface",
+        "pt-BR": "Prefácio do Autor"
       }
     },
     {
       "id": "book-1",
       "title": {
-        "en-US": "Book I. The Case Stated between the Creator and the Creature"
+        "en-US": "Book I. The Case Stated between the Creator and the Creature",
+        "pt-BR": "Livro I. A Questão Posta entre o Criador e a Criatura"
       },
       "children": [
         {
           "id": "book-1-chapter-1",
           "title": {
-            "en-US": "Chapter I. A New Fashion of an Old Sin"
+            "en-US": "Chapter I. A New Fashion of an Old Sin",
+            "pt-BR": "Capítulo I. Uma Nova Forma de um Antigo Pecado"
           }
         },
         {
           "id": "book-1-chapter-2",
           "title": {
-            "en-US": "Chapter II. What It Is to Be a Creature"
+            "en-US": "Chapter II. What It Is to Be a Creature",
+            "pt-BR": "Capítulo II. O Que É Ser Criatura"
           }
         },
         {
           "id": "book-1-chapter-3",
           "title": {
-            "en-US": "Chapter III. What It Is to Have a Creator"
+            "en-US": "Chapter III. What It Is to Have a Creator",
+            "pt-BR": "Capítulo III. O Que É Ter um Criador"
           }
         }
       ]
@@ -70,37 +81,43 @@
     {
       "id": "book-2",
       "title": {
-        "en-US": "Book II. The Difficulties of Creative Love"
+        "en-US": "Book II. The Difficulties of Creative Love",
+        "pt-BR": "Livro II. As Dificuldades do Amor Criador"
       },
       "children": [
         {
           "id": "book-2-chapter-1",
           "title": {
-            "en-US": "Chapter I. Why God Wishes Us to Love Him"
+            "en-US": "Chapter I. Why God Wishes Us to Love Him",
+            "pt-BR": "Capítulo I. Por Que Deus Deseja Que o Amemos"
           }
         },
         {
           "id": "book-2-chapter-2",
           "title": {
-            "en-US": "Chapter II. Why God Loves Us"
+            "en-US": "Chapter II. Why God Loves Us",
+            "pt-BR": "Capítulo II. Por Que Deus Nos Ama"
           }
         },
         {
           "id": "book-2-chapter-3",
           "title": {
-            "en-US": "Chapter III. Our Means of Loving God"
+            "en-US": "Chapter III. Our Means of Loving God",
+            "pt-BR": "Capítulo III. Nossos Meios de Amar a Deus"
           }
         },
         {
           "id": "book-2-chapter-4",
           "title": {
-            "en-US": "Chapter IV. Our Actual Love of God"
+            "en-US": "Chapter IV. Our Actual Love of God",
+            "pt-BR": "Capítulo IV. Nosso Amor Efetivo por Deus"
           }
         },
         {
           "id": "book-2-chapter-5",
           "title": {
-            "en-US": "Chapter V. In What Way God Repays Our Love"
+            "en-US": "Chapter V. In What Way God Repays Our Love",
+            "pt-BR": "Capítulo V. De Que Modo Deus Retribui Nosso Amor"
           }
         }
       ]
@@ -108,31 +125,36 @@
     {
       "id": "book-3",
       "title": {
-        "en-US": "Book III. Objections Considered"
+        "en-US": "Book III. Objections Considered",
+        "pt-BR": "Livro III. Objeções Examinadas"
       },
       "children": [
         {
           "id": "book-3-chapter-1",
           "title": {
-            "en-US": "Chapter I. The Easiness of Salvation"
+            "en-US": "Chapter I. The Easiness of Salvation",
+            "pt-BR": "Capítulo I. A Facilidade da Salvação"
           }
         },
         {
           "id": "book-3-chapter-2",
           "title": {
-            "en-US": "Chapter II. The Great Mass of Believers"
+            "en-US": "Chapter II. The Great Mass of Believers",
+            "pt-BR": "Capítulo II. A Grande Multidão dos Fiéis"
           }
         },
         {
           "id": "book-3-chapter-3",
           "title": {
-            "en-US": "Chapter III. The World"
+            "en-US": "Chapter III. The World",
+            "pt-BR": "Capítulo III. O Mundo"
           }
         },
         {
           "id": "book-3-chapter-4",
           "title": {
-            "en-US": "Chapter IV. Our Own God"
+            "en-US": "Chapter IV. Our Own God",
+            "pt-BR": "Capítulo IV. Nosso Próprio Deus"
           }
         }
       ]
