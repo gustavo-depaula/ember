@@ -18,7 +18,8 @@
   "composed": "1909",
   "languages": [
     "fr-FR",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "elisabeth-of-the-trinity/souvenirs",
   "editions": {
@@ -29,6 +30,11 @@
     "en-US": {
       "translator": "Benedictines of Stanbrook",
       "year": 1913
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -51,133 +57,152 @@
     {
       "id": "introduction",
       "title": {
-        "fr-FR": "Introduction"
+        "fr-FR": "Introduction",
+        "pt-BR": "Introdução"
       }
     },
     {
       "id": "ch-01",
       "title": {
         "fr-FR": "Premières années",
-        "en-US": "Childhood"
+        "en-US": "Childhood",
+        "pt-BR": "Primeiros anos"
       }
     },
     {
       "id": "ch-02",
       "title": {
         "fr-FR": "L’appel divin",
-        "en-US": "The Divine Call"
+        "en-US": "The Divine Call",
+        "pt-BR": "O chamado divino"
       }
     },
     {
       "id": "ch-03",
       "title": {
         "fr-FR": "La mission de 1899",
-        "en-US": "The Mission of 1899"
+        "en-US": "The Mission of 1899",
+        "pt-BR": "A missão de 1899"
       }
     },
     {
       "id": "ch-04",
       "title": {
         "fr-FR": "Vertus surnaturelles",
-        "en-US": "Supernatural Virtues"
+        "en-US": "Supernatural Virtues",
+        "pt-BR": "Virtudes sobrenaturais"
       }
     },
     {
       "id": "ch-05",
       "title": {
         "fr-FR": "Adieux au monde",
-        "en-US": "Farewell to the World"
+        "en-US": "Farewell to the World",
+        "pt-BR": "Adeus ao mundo"
       }
     },
     {
       "id": "ch-06",
       "title": {
         "fr-FR": "Le postulat",
-        "en-US": "The Postulant"
+        "en-US": "The Postulant",
+        "pt-BR": "O postulantado"
       }
     },
     {
       "id": "ch-07",
       "title": {
         "fr-FR": "Le noviciat",
-        "en-US": "The Novitiate"
+        "en-US": "The Novitiate",
+        "pt-BR": "O noviciado"
       }
     },
     {
       "id": "ch-08",
       "title": {
         "fr-FR": "Louange de gloire",
-        "en-US": "“Laudem Gloriæ”"
+        "en-US": "“Laudem Gloriæ”",
+        "pt-BR": "Louvor de glória"
       }
     },
     {
       "id": "ch-09",
       "title": {
         "fr-FR": "Vie intime",
-        "en-US": "The Inner Life"
+        "en-US": "The Inner Life",
+        "pt-BR": "Vida íntima"
       }
     },
     {
       "id": "ch-10",
       "title": {
         "fr-FR": "Relations de famille",
-        "en-US": "Sister Elizabeth and Her Family Circle"
+        "en-US": "Sister Elizabeth and Her Family Circle",
+        "pt-BR": "Relações de família"
       }
     },
     {
       "id": "ch-11",
       "title": {
         "fr-FR": "« Seule avec le Seul »",
-        "en-US": "“Sola Soli”"
+        "en-US": "“Sola Soli”",
+        "pt-BR": "“Só com o Só”"
       }
     },
     {
       "id": "ch-12",
       "title": {
         "fr-FR": "Dieu rappelle à Lui sa Louange de gloire",
-        "en-US": "God Calls “Laudem Gloriæ” to Himself"
+        "en-US": "God Calls “Laudem Gloriæ” to Himself",
+        "pt-BR": "Deus chama a si o seu Louvor de glória"
       }
     },
     {
       "id": "ch-13",
       "title": {
         "fr-FR": "La transformation en Jésus crucifié",
-        "en-US": "Transformation into Jesus Crucified"
+        "en-US": "Transformation into Jesus Crucified",
+        "pt-BR": "A transformação em Jesus crucificado"
       }
     },
     {
       "id": "ch-14",
       "title": {
         "fr-FR": "Tout près du sanctuaire",
-        "en-US": "Close to the Sanctuary"
+        "en-US": "Close to the Sanctuary",
+        "pt-BR": "Bem perto do santuário"
       }
     },
     {
       "id": "ch-15",
       "title": {
         "fr-FR": "Joie dans l’immolation",
-        "en-US": "Joy in Sacrifice"
+        "en-US": "Joy in Sacrifice",
+        "pt-BR": "Alegria na imolação"
       }
     },
     {
       "id": "ch-16",
       "title": {
         "fr-FR": "Dernières consolations",
-        "en-US": "Last Consolations"
+        "en-US": "Last Consolations",
+        "pt-BR": "Últimas consolações"
       }
     },
     {
       "id": "ch-17",
       "title": {
         "fr-FR": "Du calvaire au ciel",
-        "en-US": "From Calvary to Heaven"
+        "en-US": "From Calvary to Heaven",
+        "pt-BR": "Do calvário ao céu"
       }
     },
     {
       "id": "lettre-abbe-d",
       "title": {
         "fr-FR": "Lettre de M. l’abbé D… à Madame Catez",
-        "en-US": "Letter from the Abbé D… to Madame Catez"
+        "en-US": "Letter from the Abbé D… to Madame Catez",
+        "pt-BR": "Carta do padre D… à Senhora Catez"
       }
     }
   ]
