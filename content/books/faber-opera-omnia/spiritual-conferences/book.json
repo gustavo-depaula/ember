@@ -15,13 +15,19 @@
   },
   "composed": 1859,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "faber/spiritual-conferences",
   "editions": {
     "en-US": {
       "editor": "Fr. Frederick William Faber (London: Richardson and Son, 1859)",
       "year": 1859
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,37 +44,43 @@
     {
       "id": "preface",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "kindness",
       "title": {
-        "en-US": "Kindness"
+        "en-US": "Kindness",
+        "pt-BR": "A Bondade"
       },
       "children": [
         {
           "id": "kindness-1",
           "title": {
-            "en-US": "On Kindness in General"
+            "en-US": "On Kindness in General",
+            "pt-BR": "Sobre a Bondade em Geral"
           }
         },
         {
           "id": "kindness-2",
           "title": {
-            "en-US": "Kind Thoughts"
+            "en-US": "Kind Thoughts",
+            "pt-BR": "Pensamentos Bondosos"
           }
         },
         {
           "id": "kindness-3",
           "title": {
-            "en-US": "Kind Words"
+            "en-US": "Kind Words",
+            "pt-BR": "Palavras Bondosas"
           }
         },
         {
           "id": "kindness-4",
           "title": {
-            "en-US": "Kind Actions"
+            "en-US": "Kind Actions",
+            "pt-BR": "Ações Bondosas"
           }
         }
       ]
@@ -76,31 +88,36 @@
     {
       "id": "death",
       "title": {
-        "en-US": "Death"
+        "en-US": "Death",
+        "pt-BR": "A Morte"
       },
       "children": [
         {
           "id": "death-1",
           "title": {
-            "en-US": "The Aspects of Death"
+            "en-US": "The Aspects of Death",
+            "pt-BR": "Os Aspectos da Morte"
           }
         },
         {
           "id": "death-2",
           "title": {
-            "en-US": "The Characteristics of Death"
+            "en-US": "The Characteristics of Death",
+            "pt-BR": "As Características da Morte"
           }
         },
         {
           "id": "death-3",
           "title": {
-            "en-US": "Preparation for Death"
+            "en-US": "Preparation for Death",
+            "pt-BR": "Preparação para a Morte"
           }
         },
         {
           "id": "death-4",
           "title": {
-            "en-US": "A Death Precious in the Sight of God"
+            "en-US": "A Death Precious in the Sight of God",
+            "pt-BR": "Uma Morte Preciosa aos Olhos de Deus"
           }
         }
       ]
@@ -108,43 +125,50 @@
     {
       "id": "self-deceit",
       "title": {
-        "en-US": "Self-Deceit"
+        "en-US": "Self-Deceit",
+        "pt-BR": "O Engano de Si Mesmo"
       },
       "children": [
         {
           "id": "self-deceit-1",
           "title": {
-            "en-US": "Simplicity"
+            "en-US": "Simplicity",
+            "pt-BR": "A Simplicidade"
           }
         },
         {
           "id": "self-deceit-2",
           "title": {
-            "en-US": "The Fountains of Self-Deceit"
+            "en-US": "The Fountains of Self-Deceit",
+            "pt-BR": "As Fontes do Engano de Si Mesmo"
           }
         },
         {
           "id": "self-deceit-3",
           "title": {
-            "en-US": "The Varieties of Self-Deceit"
+            "en-US": "The Varieties of Self-Deceit",
+            "pt-BR": "As Variedades do Engano de Si Mesmo"
           }
         },
         {
           "id": "self-deceit-4",
           "title": {
-            "en-US": "The Characteristics of Self-Deceit"
+            "en-US": "The Characteristics of Self-Deceit",
+            "pt-BR": "As Características do Engano de Si Mesmo"
           }
         },
         {
           "id": "self-deceit-5",
           "title": {
-            "en-US": "The Remedies of Self-Deceit"
+            "en-US": "The Remedies of Self-Deceit",
+            "pt-BR": "Os Remédios para o Engano de Si Mesmo"
           }
         },
         {
           "id": "self-deceit-6",
           "title": {
-            "en-US": "The Place and Hour When We Become True"
+            "en-US": "The Place and Hour When We Become True",
+            "pt-BR": "O Lugar e a Hora em que Nos Tornamos Verdadeiros"
           }
         }
       ]
@@ -152,55 +176,64 @@
     {
       "id": "frequent-confession",
       "title": {
-        "en-US": "Why So Little Comes of Frequent Confession"
+        "en-US": "Why So Little Comes of Frequent Confession",
+        "pt-BR": "Por que Tão Pouco Resulta da Confissão Frequente"
       }
     },
     {
       "id": "weariness-in-welldoing",
       "title": {
-        "en-US": "Weariness in Welldoing"
+        "en-US": "Weariness in Welldoing",
+        "pt-BR": "O Cansaço no Bem-Fazer"
       }
     },
     {
       "id": "wounded-feelings",
       "title": {
-        "en-US": "Wounded Feelings"
+        "en-US": "Wounded Feelings",
+        "pt-BR": "Os Sentimentos Feridos"
       }
     },
     {
       "id": "confidence",
       "title": {
-        "en-US": "Confidence the Only Worship"
+        "en-US": "Confidence the Only Worship",
+        "pt-BR": "A Confiança como Único Culto"
       }
     },
     {
       "id": "taking-scandal",
       "title": {
-        "en-US": "Taking Scandal"
+        "en-US": "Taking Scandal",
+        "pt-BR": "O Escândalo Recebido"
       }
     },
     {
       "id": "taste-for-reading",
       "title": {
-        "en-US": "A Taste for Reading Considered as a Help in the Spiritual Life"
+        "en-US": "A Taste for Reading Considered as a Help in the Spiritual Life",
+        "pt-BR": "O Gosto pela Leitura Considerado como Auxílio na Vida Espiritual"
       }
     },
     {
       "id": "monotony-of-piety",
       "title": {
-        "en-US": "The Monotony of Piety"
+        "en-US": "The Monotony of Piety",
+        "pt-BR": "A Monotonia da Piedade"
       }
     },
     {
       "id": "heaven-and-hell",
       "title": {
-        "en-US": "Heaven and Hell"
+        "en-US": "Heaven and Hell",
+        "pt-BR": "Céu e Inferno"
       }
     },
     {
       "id": "special-vocation",
       "title": {
-        "en-US": "All Men Have a Special Vocation"
+        "en-US": "All Men Have a Special Vocation",
+        "pt-BR": "Todos os Homens Têm uma Vocação Especial"
       }
     }
   ]
