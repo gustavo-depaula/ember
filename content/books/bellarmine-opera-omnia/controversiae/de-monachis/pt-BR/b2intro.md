@@ -1,0 +1,3 @@
+# Prefácio
+
+de fato, por estarem vinculados a uma regra determinada de vida, nome que os concílios empregam frequentemente. São chamados religiosos, porém, porque se consagraram inteiramente ao serviço de Deus, como explica corretamente Santo Tomás, II-II, questão 136, artigo 1. Pois a religião é a virtude pela qual prestamos a Deus o culto devido. Por isso, assim como todos os bons cristãos podem ser chamados religiosos, se servem a Deus como sua vocação requer, também são chamados religiosos por antonomásia aqueles que a nada servem senão a Deus. E, embora esse nome pareça novo, na verdade é o mais antigo de todos; pois corresponde propriamente àquele termo grego, *θεραπευτής*, que mostramos ter sido usado por Dionísio e Fílon. Isso basta quanto ao nome.

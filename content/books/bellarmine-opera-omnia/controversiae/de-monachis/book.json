@@ -18,13 +18,19 @@
   },
   "composed": "1586",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/controversiae-de-monachis",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,21 +48,24 @@
       "id": "praefatio",
       "title": {
         "la": "Praefatio",
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "b1",
       "title": {
         "la": "Liber I",
-        "en-US": "Book I"
+        "en-US": "Book I",
+        "pt-BR": "Livro I"
       },
       "children": [
         {
           "id": "b1c01",
           "title": {
             "la": "Caput I. De nomine Monastices,",
-            "en-US": "Caput I. De nomine Monastices,"
+            "en-US": "Caput I. De nomine Monastices,",
+            "pt-BR": "Capítulo I. Sobre o nome da vida monástica,"
           }
         }
       ]
@@ -65,217 +74,248 @@
       "id": "b2",
       "title": {
         "la": "Liber II",
-        "en-US": "Book II"
+        "en-US": "Book II",
+        "pt-BR": "Livro II"
       },
       "children": [
         {
           "id": "b2intro",
           "title": {
             "la": "Praefatio",
-            "en-US": "Praefatio"
+            "en-US": "Praefatio",
+            "pt-BR": "Prefácio"
           }
         },
         {
           "id": "b2c02",
           "title": {
             "la": "Caput II. De natura, sive definitione Religionis",
-            "en-US": "Caput II. De natura, sive definitione Religionis"
+            "en-US": "Caput II. De natura, sive definitione Religionis",
+            "pt-BR": "Capítulo II. Sobre a natureza ou definição do estado religioso"
           }
         },
         {
           "id": "b2c03",
           "title": {
             "la": "Caput III. De variis Ordinibus Religiosorum",
-            "en-US": "Caput III. De variis Ordinibus Religiosorum"
+            "en-US": "Caput III. De variis Ordinibus Religiosorum",
+            "pt-BR": "Capítulo III. Sobre as diversas ordens religiosas"
           }
         },
         {
           "id": "b2c05",
           "title": {
             "la": "Caput V. Sil",
-            "en-US": "Caput V. Sil"
+            "en-US": "Caput V. Sil",
+            "pt-BR": "Capítulo V. Sil"
           }
         },
         {
           "id": "b2c06",
           "title": {
             "la": "Caput VI. Mendacia deteguntur, et calumniae refutantur",
-            "en-US": "Caput VI. Mendacia deteguntur, et calumniae refutantur"
+            "en-US": "Caput VI. Mendacia deteguntur, et calumniae refutantur",
+            "pt-BR": "Capítulo VI. Desmascaram-se as mentiras e refutam-se as calúnias"
           }
         },
         {
           "id": "b2c07",
           "title": {
             "la": "Caput VII",
-            "en-US": "Caput VII"
+            "en-US": "Caput VII",
+            "pt-BR": "Capítulo VII"
           }
         },
         {
           "id": "b2c08",
           "title": {
             "la": "Caput VIII. Ponuntur varice sententice de Consiliis",
-            "en-US": "Caput VIII. Ponuntur varice sententice de Consiliis"
+            "en-US": "Caput VIII. Ponuntur varice sententice de Consiliis",
+            "pt-BR": "Capítulo VIII. Apresentam-se diversas opiniões sobre os conselhos"
           }
         },
         {
           "id": "b2c10",
           "title": {
             "la": "Caput X. Idem asseritur exemplis",
-            "en-US": "Caput X. Idem asseritur exemplis"
+            "en-US": "Caput X. Idem asseritur exemplis",
+            "pt-BR": "Capítulo X. O mesmo se demonstra por exemplos"
           }
         },
         {
           "id": "b2c11",
           "title": {
             "la": "Caput XI. Idem asseritur testimoniis Patrum",
-            "en-US": "Caput XI. Idem asseritur testimoniis Patrum"
+            "en-US": "Caput XI. Idem asseritur testimoniis Patrum",
+            "pt-BR": "Capítulo XI. O mesmo se demonstra pelos testemunhos dos Padres"
           }
         },
         {
           "id": "b2c14",
           "title": {
             "la": "Caput XIV. Explicatur nomen, et definitio voti",
-            "en-US": "Caput XIV. Explicatur nomen, et definitio voti"
+            "en-US": "Caput XIV. Explicatur nomen, et definitio voti",
+            "pt-BR": "Capítulo XIV. Explicam-se o nome e a definição de voto"
           }
         },
         {
           "id": "b2c15",
           "title": {
             "la": "Caput XV. Explicatur status quaestionis",
-            "en-US": "Caput XV. Explicatur status quaestionis"
+            "en-US": "Caput XV. Explicatur status quaestionis",
+            "pt-BR": "Capítulo XV. Explica-se o estado da questão"
           }
         },
         {
           "id": "b2c16",
           "title": {
             "la": "Caput XVI. Omne quod fit ex voto, esse cultum Dei",
-            "en-US": "Caput XVI. Omne quod fit ex voto, esse cultum Dei"
+            "en-US": "Caput XVI. Omne quod fit ex voto, esse cultum Dei",
+            "pt-BR": "Capítulo XVI. Tudo o que se faz por voto é culto a Deus"
           }
         },
         {
           "id": "b2c17",
           "title": {
             "la": "Caput XVII. Non fuisse Judaeorum proprium vota facere, sed cum Christianis etiam id esse commune",
-            "en-US": "Caput XVII. Non fuisse Judaeorum proprium vota facere, sed cum Christianis etiam id esse commune"
+            "en-US": "Caput XVII. Non fuisse Judaeorum proprium vota facere, sed cum Christianis etiam id esse commune",
+            "pt-BR": "Capítulo XVII. Fazer votos não foi próprio dos judeus, mas é comum também aos cristãos"
           }
         },
         {
           "id": "b2c19",
           "title": {
             "la": "Caput XIX. Non esse proprie votum promissionem, quce sit in Baptismo",
-            "en-US": "Caput XIX. Non esse proprie votum promissionem, quce sit in Baptismo"
+            "en-US": "Caput XIX. Non esse proprie votum promissionem, quce sit in Baptismo",
+            "pt-BR": "Capítulo XIX. A promessa feita no Batismo não é propriamente um voto"
           }
         },
         {
           "id": "b2c20",
           "title": {
             "la": "Caput XX. Paupertatem voluntariam recte Deo voveri",
-            "en-US": "Caput XX. Paupertatem voluntariam recte Deo voveri"
+            "en-US": "Caput XX. Paupertatem voluntariam recte Deo voveri",
+            "pt-BR": "Capítulo XX. É correto fazer a Deus voto de pobreza voluntária"
           }
         },
         {
           "id": "b2c21",
           "title": {
             "la": "Caput XXI. De voto obedientice",
-            "en-US": "Caput XXI. De voto obedientice"
+            "en-US": "Caput XXI. De voto obedientice",
+            "pt-BR": "Capítulo XXI. Sobre o voto de obediência"
           }
         },
         {
           "id": "b2c23",
           "title": {
             "la": "Caput XXIII. Idem asseritur ex illis verbis Matth. XIX",
-            "en-US": "Caput XXIII. Idem asseritur ex illis verbis Matth. XIX"
+            "en-US": "Caput XXIII. Idem asseritur ex illis verbis Matth. XIX",
+            "pt-BR": "Capítulo XXIII. O mesmo se demonstra por aquelas palavras de Mateus 19"
           }
         },
         {
           "id": "b2c24",
           "title": {
             "la": "Caput XXIV. Idem asseritur ex verbis Apostoli I. ad Tim. V. Damnationem habent, quia primam fidem irritam fecerunt",
-            "en-US": "Caput XXIV. Idem asseritur ex verbis Apostoli I. ad Tim. V. Damnationem habent, quia primam fidem irritam fecerunt"
+            "en-US": "Caput XXIV. Idem asseritur ex verbis Apostoli I. ad Tim. V. Damnationem habent, quia primam fidem irritam fecerunt",
+            "pt-BR": "Capítulo XXIV. O mesmo se demonstra pelas palavras do Apóstolo em 1 Timóteo 5: Incorrem em condenação, porque invalidaram a primeira fidelidade"
           }
         },
         {
           "id": "b2c25",
           "title": {
             "la": "Caput XXV. Idem asseritur ex Conciliis",
-            "en-US": "Caput XXV. Idem asseritur ex Conciliis"
+            "en-US": "Caput XXV. Idem asseritur ex Conciliis",
+            "pt-BR": "Capítulo XXV. O mesmo se demonstra pelos concílios"
           }
         },
         {
           "id": "b2c26",
           "title": {
             "la": "Caput XXVI. Idem asseritur ex responsis Pontificum et Imperatorum",
-            "en-US": "Caput XXVI. Idem asseritur ex responsis Pontificum et Imperatorum"
+            "en-US": "Caput XXVI. Idem asseritur ex responsis Pontificum et Imperatorum",
+            "pt-BR": "Capítulo XXVI. O mesmo se demonstra pelas respostas dos pontífices e dos imperadores"
           }
         },
         {
           "id": "b2c27",
           "title": {
             "la": "Caput XXVII. Idem asseritur testimonio Patrum",
-            "en-US": "Caput XXVII. Idem asseritur testimonio Patrum"
+            "en-US": "Caput XXVII. Idem asseritur testimonio Patrum",
+            "pt-BR": "Capítulo XXVII. O mesmo se demonstra pelo testemunho dos Padres"
           }
         },
         {
           "id": "b2c28",
           "title": {
             "la": "Caput XXVIII. Idem asseritur ratione",
-            "en-US": "Caput XXVIII. Idem asseritur ratione"
+            "en-US": "Caput XXVIII. Idem asseritur ratione",
+            "pt-BR": "Capítulo XXVIII. O mesmo se demonstra pela razão"
           }
         },
         {
           "id": "b2c29",
           "title": {
             "la": "Caput XXIX. Solvitur objectio prima adversariorum",
-            "en-US": "Caput XXIX. Solvitur objectio prima adversariorum"
+            "en-US": "Caput XXIX. Solvitur objectio prima adversariorum",
+            "pt-BR": "Capítulo XXIX. Resolve-se a primeira objeção dos adversários"
           }
         },
         {
           "id": "b2c30",
           "title": {
             "la": "Caput XXX. Solvitur secunda objectio",
-            "en-US": "Caput XXX. Solvitur secunda objectio"
+            "en-US": "Caput XXX. Solvitur secunda objectio",
+            "pt-BR": "Capítulo XXX. Resolve-se a segunda objeção"
           }
         },
         {
           "id": "b2c31",
           "title": {
             "la": "Caput XXXI. Solvitur tertia objectio",
-            "en-US": "Caput XXXI. Solvitur tertia objectio"
+            "en-US": "Caput XXXI. Solvitur tertia objectio",
+            "pt-BR": "Capítulo XXXI. Resolve-se a terceira objeção"
           }
         },
         {
           "id": "b2c33",
           "title": {
             "la": "Caput XXXIII. Solvitur objectio quinta ex Conciliis",
-            "en-US": "Caput XXXIII. Solvitur objectio quinta ex Conciliis"
+            "en-US": "Caput XXXIII. Solvitur objectio quinta ex Conciliis",
+            "pt-BR": "Capítulo XXXIII. Resolve-se a quinta objeção, tirada dos concílios"
           }
         },
         {
           "id": "b2c35",
           "title": {
             "la": "Caput XXXV. Quod juniores vovere possint",
-            "en-US": "Caput XXXV. Quod juniores vovere possint"
+            "en-US": "Caput XXXV. Quod juniores vovere possint",
+            "pt-BR": "Capítulo XXXV. Os mais jovens podem fazer votos"
           }
         },
         {
           "id": "b2c37",
           "title": {
             "la": "Caput XXXVII. Licere conjugatis ex consensu vovere continentiam",
-            "en-US": "Caput XXXVII. Licere conjugatis ex consensu vovere continentiam"
+            "en-US": "Caput XXXVII. Licere conjugatis ex consensu vovere continentiam",
+            "pt-BR": "Capítulo XXXVII. É lícito aos casados fazer voto de continência de comum acordo"
           }
         },
         {
           "id": "b2c38",
           "title": {
             "la": "Caput XXXVIII. Per vota solemnia solvi Matrimonium ratum, non consummatum",
-            "en-US": "Caput XXXVIII. Per vota solemnia solvi Matrimonium ratum, non consummatum"
+            "en-US": "Caput XXXVIII. Per vota solemnia solvi Matrimonium ratum, non consummatum",
+            "pt-BR": "Capítulo XXXVIII. Pelos votos solenes dissolve-se o matrimônio rato e não consumado"
           }
         },
         {
           "id": "b2c39",
           "title": {
             "la": "Caput XXXIX. De Eremitis",
-            "en-US": "Caput XXXIX. De Eremitis"
+            "en-US": "Caput XXXIX. De Eremitis",
+            "pt-BR": "Capítulo XXXIX. Sobre os eremitas"
           }
         }
       ]
