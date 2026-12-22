@@ -17,13 +17,19 @@
   },
   "composed": "1377-1378",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "catherine-of-siena/dialogo",
   "editions": {
     "en-US": {
       "translator": "Algar Thorold",
       "year": 1896
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -40,889 +46,1037 @@
     {
       "id": "c001",
       "title": {
-        "en-US": "Chapter I. How a soul, elevated by desire of the honour of God, and of the salvation of her neighbours, exercising herself in humble prayer, after she had seen the union of the soul, through love, with God, asked of God four requests."
+        "en-US": "Chapter I. How a soul, elevated by desire of the honour of God, and of the salvation of her neighbours, exercising herself in humble prayer, after she had seen the union of the soul, through love, with God, asked of God four requests.",
+        "pt-BR": "Capítulo I. Como uma alma, elevada pelo desejo da honra de Deus e da salvação de seus próximos, exercitando-se na oração humilde, depois de ter visto a união da alma com Deus pelo amor, apresentou a Deus quatro pedidos."
       }
     },
     {
       "id": "c002",
       "title": {
-        "en-US": "Chapter II. How the desire of this soul grew when God showed her the neediness of the world."
+        "en-US": "Chapter II. How the desire of this soul grew when God showed her the neediness of the world.",
+        "pt-BR": "Capítulo II. Como o desejo desta alma cresceu quando Deus lhe mostrou a indigência do mundo."
       }
     },
     {
       "id": "c003",
       "title": {
-        "en-US": "Chapter III. How finite works are not sufficient for punishment or recompense without the perpetual affection of love."
+        "en-US": "Chapter III. How finite works are not sufficient for punishment or recompense without the perpetual affection of love.",
+        "pt-BR": "Capítulo III. Como as obras finitas não bastam para o castigo ou a recompensa sem o afeto contínuo de amor."
       }
     },
     {
       "id": "c004",
       "title": {
-        "en-US": "Chapter IV. How desire and contrition of heart satisfies, both for the guilt and the penalty in oneself and in others; and how sometimes it satisfies for the guilt only, and not the penalty."
+        "en-US": "Chapter IV. How desire and contrition of heart satisfies, both for the guilt and the penalty in oneself and in others; and how sometimes it satisfies for the guilt only, and not the penalty.",
+        "pt-BR": "Capítulo IV. Como o desejo e a contrição do coração satisfazem tanto pela culpa como pela pena em si mesmo e nos outros; e como às vezes satisfazem somente pela culpa, e não pela pena."
       }
     },
     {
       "id": "c005",
       "title": {
-        "en-US": "Chapter V. How very pleasing to God is the willing desire to suffer for Him."
+        "en-US": "Chapter V. How very pleasing to God is the willing desire to suffer for Him.",
+        "pt-BR": "Capítulo V. Como é muito agradável a Deus o desejo de sofrer de boa vontade por Ele."
       }
     },
     {
       "id": "c006",
       "title": {
-        "en-US": "Chapter VI. How every virtue and every defect is obtained by means of our neighbour."
+        "en-US": "Chapter VI. How every virtue and every defect is obtained by means of our neighbour.",
+        "pt-BR": "Capítulo VI. Como toda virtude e todo defeito se adquirem por meio de nosso próximo."
       }
     },
     {
       "id": "c007",
       "title": {
-        "en-US": "Chapter VII. How virtues are accomplished by means of our neighbour, and how it is that virtues differ to such an extent in creatures."
+        "en-US": "Chapter VII. How virtues are accomplished by means of our neighbour, and how it is that virtues differ to such an extent in creatures.",
+        "pt-BR": "Capítulo VII. Como as virtudes se realizam por meio de nosso próximo e por que as virtudes diferem tanto nas criaturas."
       }
     },
     {
       "id": "c008",
       "title": {
-        "en-US": "Chapter VIII. How virtues are proved and fortified by their contraries."
+        "en-US": "Chapter VIII. How virtues are proved and fortified by their contraries.",
+        "pt-BR": "Capítulo VIII. Como as virtudes são provadas e fortalecidas por seus contrários."
       }
     },
     {
       "id": "c009",
       "title": {
-        "en-US": "Chapter IX. How the affection should not place reliance chiefly on penance, but rather on virtues; and how discretion receives life from humility, and renders to each man his due."
+        "en-US": "Chapter IX. How the affection should not place reliance chiefly on penance, but rather on virtues; and how discretion receives life from humility, and renders to each man his due.",
+        "pt-BR": "Capítulo IX. Como o afeto não deve apoiar-se principalmente na penitência, mas nas virtudes; e como a discrição recebe vida da humildade e dá a cada um o que lhe é devido."
       }
     },
     {
       "id": "c010",
       "title": {
-        "en-US": "Chapter X. A parable showing how love, humility, and discretion are united; and how the soul should conform herself to this parable."
+        "en-US": "Chapter X. A parable showing how love, humility, and discretion are united; and how the soul should conform herself to this parable.",
+        "pt-BR": "Capítulo X. Uma parábola que mostra como o amor, a humildade e a discrição estão unidos; e como a alma deve conformar-se a esta parábola."
       }
     },
     {
       "id": "c011",
       "title": {
-        "en-US": "Chapter XI. How penance and other corporal exercises are to be taken as instru ments for arriving at virtue, and not as the principal affection of the soul; and of the light of discretion in various other modes and operations."
+        "en-US": "Chapter XI. How penance and other corporal exercises are to be taken as instru ments for arriving at virtue, and not as the principal affection of the soul; and of the light of discretion in various other modes and operations.",
+        "pt-BR": "Capítulo XI. Como a penitência e outros exercícios corporais devem ser tomados como instrumentos para chegar à virtude, e não como o principal afeto da alma; e da luz da discrição em vários outros modos e operações."
       }
     },
     {
       "id": "c012",
       "title": {
-        "en-US": "Chapter XII. A repetition of several things already said, and how God promises refreshments to His servants, and the reformation of the Holy Church, together with the means of much endurance."
+        "en-US": "Chapter XII. A repetition of several things already said, and how God promises refreshments to His servants, and the reformation of the Holy Church, together with the means of much endurance.",
+        "pt-BR": "Capítulo XII. Repetição de várias coisas já ditas, e como Deus promete alívio a Seus servos e a reforma da santa Igreja, mediante muito sofrimento suportado."
       }
     },
     {
       "id": "c013",
       "title": {
-        "en-US": "Chapter XIII. How this soul grew by means of the divine response, and how her sorrows grew less, and how she prayed to God for the Holy Church, and for her own people."
+        "en-US": "Chapter XIII. How this soul grew by means of the divine response, and how her sorrows grew less, and how she prayed to God for the Holy Church, and for her own people.",
+        "pt-BR": "Capítulo XIII. Como esta alma cresceu por meio da resposta divina, como suas dores diminuíram e como orou a Deus pela santa Igreja e pelos seus."
       }
     },
     {
       "id": "c014",
       "title": {
-        "en-US": "Chapter XIV. How God grieves over the Christian people, and particularly over His ministers; and touches on the subject of the Sacrament of Christ’s Body, and the benefit of the Incarnation."
+        "en-US": "Chapter XIV. How God grieves over the Christian people, and particularly over His ministers; and touches on the subject of the Sacrament of Christ’s Body, and the benefit of the Incarnation.",
+        "pt-BR": "Capítulo XIV. Como Deus se aflige pelo povo cristão e, particularmente, por Seus ministros; e trata do Sacramento do Corpo de Cristo e do benefício da Encarnação."
       }
     },
     {
       "id": "c015",
       "title": {
-        "en-US": "Chapter XV. How sin is more gravely punished after the Passion of Christ than before; and how God promises to do mercy to the world, and to the Holy Church, by means of the prayers and sufferings of His servants."
+        "en-US": "Chapter XV. How sin is more gravely punished after the Passion of Christ than before; and how God promises to do mercy to the world, and to the Holy Church, by means of the prayers and sufferings of His servants.",
+        "pt-BR": "Capítulo XV. Como o pecado é castigado mais gravemente depois da Paixão de Cristo do que antes; e como Deus promete usar de misericórdia para com o mundo e a santa Igreja por meio das orações e dos sofrimentos de Seus servos."
       }
     },
     {
       "id": "c016",
       "title": {
-        "en-US": "Chapter XVI. How this soul, knowing the Divine Goodness, did not remain content to pray only for Christians, but prayed in general for the whole world."
+        "en-US": "Chapter XVI. How this soul, knowing the Divine Goodness, did not remain content to pray only for Christians, but prayed in general for the whole world.",
+        "pt-BR": "Capítulo XVI. Como esta alma, conhecendo a Bondade divina, não se contentou em orar somente pelos cristãos, mas orou em geral pelo mundo inteiro."
       }
     },
     {
       "id": "c017",
       "title": {
-        "en-US": "Chapter XVII. How God laments over His rational creatures, principally on account of the self-love which reigns in them; strengthening the above mentioned soul for greater efforts of prayer and tears."
+        "en-US": "Chapter XVII. How God laments over His rational creatures, principally on account of the self-love which reigns in them; strengthening the above mentioned soul for greater efforts of prayer and tears.",
+        "pt-BR": "Capítulo XVII. Como Deus Se lamenta por Suas criaturas racionais, principalmente pelo amor-próprio que nelas reina, fortalecendo a alma mencionada para maiores esforços de oração e lágrimas."
       }
     },
     {
       "id": "c018",
       "title": {
-        "en-US": "Chapter XVIII. How no man can escape from the hands of God, for God visits him either in Mercy or in Justice."
+        "en-US": "Chapter XVIII. How no man can escape from the hands of God, for God visits him either in Mercy or in Justice.",
+        "pt-BR": "Capítulo XVIII. Como nenhum homem pode escapar das mãos de Deus, pois Deus o visita na Misericórdia ou na Justiça."
       }
     },
     {
       "id": "c019",
       "title": {
-        "en-US": "Chapter XIX. How this soul, growing in amorous heat, yearned to sweat blood; and, accusing herself, made a particular prayer for the spiritual father of her soul."
+        "en-US": "Chapter XIX. How this soul, growing in amorous heat, yearned to sweat blood; and, accusing herself, made a particular prayer for the spiritual father of her soul.",
+        "pt-BR": "Capítulo XIX. Como esta alma, crescendo no ardor amoroso, ansiava por suar sangue; e, acusando-se, fez uma oração particular pelo pai espiritual de sua alma."
       }
     },
     {
       "id": "c020",
       "title": {
-        "en-US": "Chapter XX. How, without enduring tribulations with patience, it is impossible to please God; and how God comforts her and her spiritual father to endure with true patience."
+        "en-US": "Chapter XX. How, without enduring tribulations with patience, it is impossible to please God; and how God comforts her and her spiritual father to endure with true patience.",
+        "pt-BR": "Capítulo XX. Como, sem suportar as tribulações com paciência, é impossível agradar a Deus; e como Deus conforta a ela e a seu pai espiritual para que as suportem com verdadeira paciência."
       }
     },
     {
       "id": "c021",
       "title": {
-        "en-US": "Chapter XXI. How the road to Heaven being broken through the disobedience of Adam, God made of his Son a Bridge by which man could pass."
+        "en-US": "Chapter XXI. How the road to Heaven being broken through the disobedience of Adam, God made of his Son a Bridge by which man could pass.",
+        "pt-BR": "Capítulo XXI. Como, estando interrompido o caminho para o Céu pela desobediência de Adão, Deus fez de Seu Filho uma Ponte pela qual o homem pudesse passar."
       }
     },
     {
       "id": "c022",
       "title": {
-        "en-US": "Chapter XXII. How God induces the soul to look at the greatness of this Bridge, inasmuch as it reaches from earth to Heaven."
+        "en-US": "Chapter XXII. How God induces the soul to look at the greatness of this Bridge, inasmuch as it reaches from earth to Heaven.",
+        "pt-BR": "Capítulo XXII. Como Deus leva a alma a contemplar a grandeza desta Ponte, que se estende da terra ao Céu."
       }
     },
     {
       "id": "c023",
       "title": {
-        "en-US": "Chapter XXIII. How we are all labourers of God in the vineyard of the Holy Church; and how each man has his own vine; and how we all must be united in the Son of God, the True Vine."
+        "en-US": "Chapter XXIII. How we are all labourers of God in the vineyard of the Holy Church; and how each man has his own vine; and how we all must be united in the Son of God, the True Vine.",
+        "pt-BR": "Capítulo XXIII. Como somos todos trabalhadores de Deus na vinha da santa Igreja; como cada homem tem sua própria videira; e como todos devemos estar unidos no Filho de Deus, a verdadeira Videira."
       }
     },
     {
       "id": "c024",
       "title": {
-        "en-US": "Chapter XXIV. How God farms and prunes His vine; and how each man’s vine is so closely united with his neighbour’s, that he cannot either cultivate or ruin the one without the other."
+        "en-US": "Chapter XXIV. How God farms and prunes His vine; and how each man’s vine is so closely united with his neighbour’s, that he cannot either cultivate or ruin the one without the other.",
+        "pt-BR": "Capítulo XXIV. Como Deus cultiva e poda Sua videira; e como a videira de cada homem está tão estreitamente unida à de seu próximo que ele não pode cultivar nem arruinar uma sem a outra."
       }
     },
     {
       "id": "c025",
       "title": {
-        "en-US": "Chapter XXV. How this soul prays God to show her those who cross by the aforesaid Bridge, and those who do not."
+        "en-US": "Chapter XXV. How this soul prays God to show her those who cross by the aforesaid Bridge, and those who do not.",
+        "pt-BR": "Capítulo XXV. Como esta alma pede a Deus que lhe mostre aqueles que atravessam pela referida Ponte e aqueles que não o fazem."
       }
     },
     {
       "id": "c026",
       "title": {
-        "en-US": "Chapter XXVI. How this Bridge has three steps, which signify the three states of the soul; and how, being lifted on high, yet it is not separated from the earth; and how these words are to be understood: “// I am lifted up from the earth, I will draw all things unto Me”"
+        "en-US": "Chapter XXVI. How this Bridge has three steps, which signify the three states of the soul; and how, being lifted on high, yet it is not separated from the earth; and how these words are to be understood: “// I am lifted up from the earth, I will draw all things unto Me”",
+        "pt-BR": "Capítulo XXVI. Como esta Ponte tem três degraus, que significam os três estados da alma; e como, estando elevada ao alto, não está, contudo, separada da terra; e como devem ser entendidas estas palavras: “Se Eu for elevado da terra, atrairei todas as coisas a Mim”"
       }
     },
     {
       "id": "c027",
       "title": {
-        "en-US": "Chapter XXVII. How this Bridge is built of stones which signify virtues; and how on the Bridge is a hostelry where food is given to the travellers; and how he who goes over the Bridge goes to life, while he who goes under It goes to perdition and death."
+        "en-US": "Chapter XXVII. How this Bridge is built of stones which signify virtues; and how on the Bridge is a hostelry where food is given to the travellers; and how he who goes over the Bridge goes to life, while he who goes under It goes to perdition and death.",
+        "pt-BR": "Capítulo XXVII. Como esta Ponte é construída de pedras que significam virtudes; e como sobre a Ponte há uma hospedaria onde se dá alimento aos viajantes; e como quem passa pela Ponte vai para a vida, enquanto quem passa por baixo Dela vai para a perdição e a morte."
       }
     },
     {
       "id": "c028",
       "title": {
-        "en-US": "Chapter XXVIII. How travelling on both of these roads, that is the Bridge and the River, is fatiguing; and of the delight which the soul feels in travelling by the Bridge."
+        "en-US": "Chapter XXVIII. How travelling on both of these roads, that is the Bridge and the River, is fatiguing; and of the delight which the soul feels in travelling by the Bridge.",
+        "pt-BR": "Capítulo XXVIII. Como percorrer ambos os caminhos, isto é, a Ponte e o Rio, é fatigante; e do deleite que a alma sente ao seguir pela Ponte."
       }
     },
     {
       "id": "c029",
       "title": {
-        "en-US": "Chapter XXIX. How this Bridge, having reached to Heaven on the day of the Ascension, did not for that reason leave the earth."
+        "en-US": "Chapter XXIX. How this Bridge, having reached to Heaven on the day of the Ascension, did not for that reason leave the earth.",
+        "pt-BR": "Capítulo XXIX. Como esta Ponte, tendo alcançado o Céu no dia da Ascensão, nem por isso deixou a terra."
       }
     },
     {
       "id": "c030",
       "title": {
-        "en-US": "Chapter XXX. How this soul wondering at the mercy of God, relates many gifts and graces given to the human race."
+        "en-US": "Chapter XXX. How this soul wondering at the mercy of God, relates many gifts and graces given to the human race.",
+        "pt-BR": "Capítulo XXX. Como esta alma, maravilhada com a misericórdia de Deus, enumera muitos dons e graças concedidos ao gênero humano."
       }
     },
     {
       "id": "c031",
       "title": {
-        "en-US": "Chapter XXXI. Of the baseness of those who pass by the river under the Bridge; and how the soul, that passes underneath, is called by God the tree of death, whose roots are held in four vices."
+        "en-US": "Chapter XXXI. Of the baseness of those who pass by the river under the Bridge; and how the soul, that passes underneath, is called by God the tree of death, whose roots are held in four vices.",
+        "pt-BR": "Capítulo XXXI. Da vileza daqueles que passam pelo rio sob a Ponte; e como a alma que passa por baixo é chamada por Deus de árvore da morte, cujas raízes estão presas em quatro vícios."
       }
     },
     {
       "id": "c032",
       "title": {
-        "en-US": "Chapter XXXII. How the fruits of this tree are as diverse as are the sins; and first, of the sin of sensuality."
+        "en-US": "Chapter XXXII. How the fruits of this tree are as diverse as are the sins; and first, of the sin of sensuality.",
+        "pt-BR": "Capítulo XXXII. Como os frutos desta árvore são tão diversos quanto os pecados; e, primeiramente, do pecado da sensualidade."
       }
     },
     {
       "id": "c033",
       "title": {
-        "en-US": "Chapter XXXIII. How the fruit of others is avarice; and of the evils that proceed"
+        "en-US": "Chapter XXXIII. How the fruit of others is avarice; and of the evils that proceed",
+        "pt-BR": "Capítulo XXXIII. Como o fruto de outros é a avareza; e dos males que procedem"
       }
     },
     {
       "id": "c034",
       "title": {
-        "en-US": "Chapter XXXIV. How some others hold positions of authority, and bring forth fruits of injustice."
+        "en-US": "Chapter XXXIV. How some others hold positions of authority, and bring forth fruits of injustice.",
+        "pt-BR": "Capítulo XXXIV. Como alguns outros ocupam posições de autoridade e produzem frutos de injustiça."
       }
     },
     {
       "id": "c035",
       "title": {
-        "en-US": "Chapter XXXV. How through these and through other defects, one falls into false judgment; and of the indignity to which one comes."
+        "en-US": "Chapter XXXV. How through these and through other defects, one falls into false judgment; and of the indignity to which one comes.",
+        "pt-BR": "Capítulo XXXV. Como, por esses e por outros defeitos, se cai no falso juízo; e da indignidade a que se chega."
       }
     },
     {
       "id": "c036",
       "title": {
-        "en-US": "Chapter XXXVI. Of the words that Christ said: “/ will send the Holy Spirit, who will reprove the world of injustice and of false judgment “; and how one of these reproofs is continuous."
+        "en-US": "Chapter XXXVI. Of the words that Christ said: “/ will send the Holy Spirit, who will reprove the world of injustice and of false judgment “; and how one of these reproofs is continuous.",
+        "pt-BR": "Capítulo XXXVI. Das palavras que Cristo disse: “Enviarei o Espírito Santo, que repreenderá o mundo pela injustiça e pelo falso juízo”; e como uma dessas repreensões é contínua."
       }
     },
     {
       "id": "c037",
       "title": {
-        "en-US": "Chapter XXXVII. Of the second reproof of injustice, and of false judgment, in general and in particular."
+        "en-US": "Chapter XXXVII. Of the second reproof of injustice, and of false judgment, in general and in particular.",
+        "pt-BR": "Capítulo XXXVII. Da segunda repreensão da injustiça e do falso juízo, em geral e em particular."
       }
     },
     {
       "id": "c038",
       "title": {
-        "en-US": "Chapter XXXVIII. Of the four principal torments of the damned, from which follow all the others; and particularly of the foulness of the Devil."
+        "en-US": "Chapter XXXVIII. Of the four principal torments of the damned, from which follow all the others; and particularly of the foulness of the Devil.",
+        "pt-BR": "Capítulo XXXVIII. Dos quatro principais tormentos dos condenados, dos quais decorrem todos os outros; e, particularmente, da imundície do Demônio."
       }
     },
     {
       "id": "c039",
       "title": {
-        "en-US": "Chapter XXXIX. Of the third reproof which is made on the Day of Judgment."
+        "en-US": "Chapter XXXIX. Of the third reproof which is made on the Day of Judgment.",
+        "pt-BR": "Capítulo XXXIX. Da terceira repreensão, que se faz no Dia do Juízo."
       }
     },
     {
       "id": "c040",
       "title": {
-        "en-US": "Chapter XL. How the damned cannot desire any good."
+        "en-US": "Chapter XL. How the damned cannot desire any good.",
+        "pt-BR": "Capítulo XL. Como os condenados não podem desejar nenhum bem."
       }
     },
     {
       "id": "c041",
       "title": {
-        "en-US": "Chapter XLI. Of the glory of the Blessed."
+        "en-US": "Chapter XLI. Of the glory of the Blessed.",
+        "pt-BR": "Capítulo XLI. Da glória dos bem-aventurados."
       }
     },
     {
       "id": "c042",
       "title": {
-        "en-US": "Chapter XLII. How, after the General Judgment, the pain of the damned will increase."
+        "en-US": "Chapter XLII. How, after the General Judgment, the pain of the damned will increase.",
+        "pt-BR": "Capítulo XLII. Como, depois do Juízo universal, a pena dos condenados aumentará."
       }
     },
     {
       "id": "c043",
       "title": {
-        "en-US": "Chapter XLIII. Of the use of temptations, and how every soul in her extremity sees her final place either of pain or of glory, before she is sepa rated from the body."
+        "en-US": "Chapter XLIII. Of the use of temptations, and how every soul in her extremity sees her final place either of pain or of glory, before she is sepa rated from the body.",
+        "pt-BR": "Capítulo XLIII. Da utilidade das tentações e de como toda alma, em sua hora extrema, vê seu lugar definitivo, de pena ou de glória, antes de separar-se do corpo."
       }
     },
     {
       "id": "c044",
       "title": {
-        "en-US": "Chapter XLIV. How the Devil gets hold of souls, under pretence of some good: and, how those are deceived who keep by the river, and not by the aforesaid Bridge, for, wishing to fly pains, they fall into them; and of the vision of a tree, that this soul once had."
+        "en-US": "Chapter XLIV. How the Devil gets hold of souls, under pretence of some good: and, how those are deceived who keep by the river, and not by the aforesaid Bridge, for, wishing to fly pains, they fall into them; and of the vision of a tree, that this soul once had.",
+        "pt-BR": "Capítulo XLIV. Como o Demônio se apodera das almas sob o pretexto de algum bem; e como são enganados aqueles que seguem pelo rio e não pela referida Ponte, pois, querendo fugir das penas, nelas caem; e da visão de uma árvore que esta alma teve certa vez."
       }
     },
     {
       "id": "c045",
       "title": {
-        "en-US": "Chapter XLV. How, the world having germinated thorns, who those are whom they do not harm; although no one passes.this life without pain."
+        "en-US": "Chapter XLV. How, the world having germinated thorns, who those are whom they do not harm; although no one passes.this life without pain.",
+        "pt-BR": "Capítulo XLV. Como, tendo o mundo feito brotar espinhos, há aqueles a quem eles não causam dano; embora ninguém passe esta vida sem pena."
       }
     },
     {
       "id": "c046",
       "title": {
-        "en-US": "Chapter XLVI. Of the evils which proceed from the blindness of the intellect; and how good works not done in a state of grace are not profitable for eternal life."
+        "en-US": "Chapter XLVI. Of the evils which proceed from the blindness of the intellect; and how good works not done in a state of grace are not profitable for eternal life.",
+        "pt-BR": "Capítulo XLVI. Dos males que procedem da cegueira do entendimento; e como as boas obras que não são feitas em estado de graça não aproveitam para a vida eterna."
       }
     },
     {
       "id": "c047",
       "title": {
-        "en-US": "Chapter XLVII. How the commandments cannot be observed by those who do not observe the counsels; and how every state, which a man may choose, if he have a good and holy will, is pleasing to God."
+        "en-US": "Chapter XLVII. How the commandments cannot be observed by those who do not observe the counsels; and how every state, which a man may choose, if he have a good and holy will, is pleasing to God.",
+        "pt-BR": "Capítulo XLVII. Como os mandamentos não podem ser observados por aqueles que não observam os conselhos; e como todo estado que um homem escolha, se tiver uma vontade boa e santa, é agradável a Deus."
       }
     },
     {
       "id": "c048",
       "title": {
-        "en-US": "Chapter XLVIII. How worldly men cannot be satisfied with their possessions; and of the suffering their perverse will causes them even in this life."
+        "en-US": "Chapter XLVIII. How worldly men cannot be satisfied with their possessions; and of the suffering their perverse will causes them even in this life.",
+        "pt-BR": "Capítulo XLVIII. Como os homens mundanos não podem satisfazer-se com seus bens; e do sofrimento que sua vontade perversa lhes causa ainda nesta vida."
       }
     },
     {
       "id": "c049",
       "title": {
-        "en-US": "Chapter XLIX. How servile fear is not sufficient to give eternal life; and how, by the exercise of this fear, one arrives at the love of virtue."
+        "en-US": "Chapter XLIX. How servile fear is not sufficient to give eternal life; and how, by the exercise of this fear, one arrives at the love of virtue.",
+        "pt-BR": "Capítulo XLIX. Como o temor servil não basta para dar a vida eterna; e como, pelo exercício desse temor, se chega ao amor à virtude."
       }
     },
     {
       "id": "c050",
       "title": {
-        "en-US": "Chapter L. How this soul was in great bitterness, on account of the blindness of those who are drowned below in the river."
+        "en-US": "Chapter L. How this soul was in great bitterness, on account of the blindness of those who are drowned below in the river.",
+        "pt-BR": "Capítulo L. Como esta alma se encontrava em grande amargura pela cegueira daqueles que se afogam embaixo, no rio."
       }
     },
     {
       "id": "c051",
       "title": {
-        "en-US": "Chapter LI. How the three steps figured in the Bridge, that is, in the Son of GOD, signify the three powers of the soul."
+        "en-US": "Chapter LI. How the three steps figured in the Bridge, that is, in the Son of GOD, signify the three powers of the soul.",
+        "pt-BR": "Capítulo LI. Como os três degraus figurados na Ponte, isto é, no Filho de DEUS, significam as três potências da alma."
       }
     },
     {
       "id": "c052",
       "title": {
-        "en-US": "Chapter LII. How if the three aforesaid powers are not united, there cannot be perseverance, without which no man arrives at his end."
+        "en-US": "Chapter LII. How if the three aforesaid powers are not united, there cannot be perseverance, without which no man arrives at his end.",
+        "pt-BR": "Capítulo LII. Como, se as três potências referidas não estiverem unidas, não pode haver perseverança, sem a qual nenhum homem chega a seu fim."
       }
     },
     {
       "id": "c053",
       "title": {
-        "en-US": "Chapter LIII. An exposition on Christ’s words: “Whosoever thirtieth, let him come to Me and drink.”"
+        "en-US": "Chapter LIII. An exposition on Christ’s words: “Whosoever thirtieth, let him come to Me and drink.”",
+        "pt-BR": "Capítulo LIII. Exposição das palavras de Cristo: “Quem tiver sede venha a Mim e beba”."
       }
     },
     {
       "id": "c054",
       "title": {
-        "en-US": "Chapter LIV. The general method by which every rational creature can come out of the sea of the world, and go by the aforesaid holy Bridge."
+        "en-US": "Chapter LIV. The general method by which every rational creature can come out of the sea of the world, and go by the aforesaid holy Bridge.",
+        "pt-BR": "Capítulo LIV. O modo geral pelo qual toda criatura racional pode sair do mar do mundo e seguir pela referida santa Ponte."
       }
     },
     {
       "id": "c055",
       "title": {
-        "en-US": "Chapter LV. A brief repetition of some things already said."
+        "en-US": "Chapter LV. A brief repetition of some things already said.",
+        "pt-BR": "Capítulo LV. Breve repetição de algumas coisas já ditas."
       }
     },
     {
       "id": "c056",
       "title": {
-        "en-US": "Chapter LVI. How GOD, wishing to show to this devoted soul that the three steps of the holy Bridge, signify in particular the three states of the soul, tells her that she should rise above herself, to consider this truth."
+        "en-US": "Chapter LVI. How GOD, wishing to show to this devoted soul that the three steps of the holy Bridge, signify in particular the three states of the soul, tells her that she should rise above herself, to consider this truth.",
+        "pt-BR": "Capítulo LVI. Como DEUS, querendo mostrar a esta alma devota que os três degraus da santa Ponte significam em particular os três estados da alma, lhe diz que deve elevar-se acima de si mesma para considerar essa verdade."
       }
     },
     {
       "id": "c057",
       "title": {
-        "en-US": "Chapter LVII. How this devoted soul looking in the Divine mirror saw the creatures going in diverse ways."
+        "en-US": "Chapter LVII. How this devoted soul looking in the Divine mirror saw the creatures going in diverse ways.",
+        "pt-BR": "Capítulo LVII. Como esta alma devota, olhando no espelho divino, viu as criaturas seguirem por diversos caminhos."
       }
     },
     {
       "id": "c058",
       "title": {
-        "en-US": "Chapter LVIII. How servile fear is not sufficient, without the love of virtue, to give eternal life; and how the law of fear and that of love are united."
+        "en-US": "Chapter LVIII. How servile fear is not sufficient, without the love of virtue, to give eternal life; and how the law of fear and that of love are united.",
+        "pt-BR": "Capítulo LVIII. Como o temor servil, sem o amor à virtude, não basta para dar a vida eterna; e como a lei do temor e a do amor estão unidas."
       }
     },
     {
       "id": "c059",
       "title": {
-        "en-US": "Chapter LIX. How, by exercising oneself in servile fear, which is the state of imperfection, by which is meant the first step of the holy Bridge, one arrives at the second step, which is the state of perfection."
+        "en-US": "Chapter LIX. How, by exercising oneself in servile fear, which is the state of imperfection, by which is meant the first step of the holy Bridge, one arrives at the second step, which is the state of perfection.",
+        "pt-BR": "Capítulo LIX. Como, pelo exercício do temor servil, que é o estado de imperfeição, pelo qual se entende o primeiro degrau da santa Ponte, se chega ao segundo degrau, que é o estado de perfeição."
       }
     },
     {
       "id": "c060",
       "title": {
-        "en-US": "Chapter LX. Of the imperfection of those who love GOD for their own profit, delight and consolation."
+        "en-US": "Chapter LX. Of the imperfection of those who love GOD for their own profit, delight and consolation.",
+        "pt-BR": "Capítulo LX. Da imperfeição daqueles que amam a DEUS por seu próprio proveito, deleite e consolação."
       }
     },
     {
       "id": "c061",
       "title": {
-        "en-US": "Chapter LXI. Of the way in which GOD manifests Himself to the soul who loves Him."
+        "en-US": "Chapter LXI. Of the way in which GOD manifests Himself to the soul who loves Him.",
+        "pt-BR": "Capítulo LXI. Do modo como DEUS Se manifesta à alma que O ama."
       }
     },
     {
       "id": "c062",
       "title": {
-        "en-US": "Chapter LXII. Why Christ did not say / will manifest My Father, but I will manifest Myself."
+        "en-US": "Chapter LXII. Why Christ did not say / will manifest My Father, but I will manifest Myself.",
+        "pt-BR": "Capítulo LXII. Por que Cristo não disse Manifestarei Meu Pai, mas Eu Me manifestarei."
       }
     },
     {
       "id": "c063",
       "title": {
-        "en-US": "Chapter LXIII. How the soul, after having mounted the first step of the Bridge, should proceed to mount the second."
+        "en-US": "Chapter LXIII. How the soul, after having mounted the first step of the Bridge, should proceed to mount the second.",
+        "pt-BR": "Capítulo LXIII. Como a alma, depois de subir o primeiro degrau da Ponte, deve prosseguir para subir o segundo."
       }
     },
     {
       "id": "c064",
       "title": {
-        "en-US": "Chapter LXIV. How an imperfect lover of GOD loves his neighbour also imperfectly, and of the signs of this imperfect love."
+        "en-US": "Chapter LXIV. How an imperfect lover of GOD loves his neighbour also imperfectly, and of the signs of this imperfect love.",
+        "pt-BR": "Capítulo LXIV. Como aquele que ama imperfeitamente a DEUS também ama imperfeitamente seu próximo; e dos sinais desse amor imperfeito."
       }
     },
     {
       "id": "c065",
       "title": {
-        "en-US": "Chapter LXV. Of the means which the soul takes to arrive at pure and generous love; and here begins the Treatise of Prayer."
+        "en-US": "Chapter LXV. Of the means which the soul takes to arrive at pure and generous love; and here begins the Treatise of Prayer.",
+        "pt-BR": "Capítulo LXV. Dos meios de que a alma se serve para chegar ao amor puro e generoso; e aqui começa o Tratado da oração."
       }
     },
     {
       "id": "c066",
       "title": {
-        "en-US": "Chapter LXVI. Here, touching something concerning the Sacrament of the Body of Christ, the complete doctrine is given; and how the soul proceeds from vocal to mental prayer, and a vision is related which this devout soul once received."
+        "en-US": "Chapter LXVI. Here, touching something concerning the Sacrament of the Body of Christ, the complete doctrine is given; and how the soul proceeds from vocal to mental prayer, and a vision is related which this devout soul once received.",
+        "pt-BR": "Capítulo LXVI. Aqui, ao tratar de algo relativo ao Sacramento do Corpo de Cristo, apresenta-se a doutrina completa; e de como a alma passa da oração vocal à mental, e se relata uma visão que esta alma devota recebeu certa vez."
       }
     },
     {
       "id": "c067",
       "title": {
-        "en-US": "Chapter LXVII. Of the mistake which worldly men make who desire to serve God for their own consolation and delight."
+        "en-US": "Chapter LXVII. Of the mistake which worldly men make who desire to serve God for their own consolation and delight.",
+        "pt-BR": "Capítulo LXVII. Do erro dos homens mundanos que desejam servir a Deus por sua própria consolação e deleite."
       }
     },
     {
       "id": "c068",
       "title": {
-        "en-US": "Chapter LXVIII. How the servants of God are deceived who go on loving God in the aforesaid way."
+        "en-US": "Chapter LXVIII. How the servants of God are deceived who go on loving God in the aforesaid way.",
+        "pt-BR": "Capítulo LXVIII. Como se enganam os servos de Deus que continuam a amar a Deus do modo referido."
       }
     },
     {
       "id": "c069",
       "title": {
-        "en-US": "Chapter LXIX. Of those who, in order not to lose their own peace of mind and consolations, do not succour their neighbour in his necessities."
+        "en-US": "Chapter LXIX. Of those who, in order not to lose their own peace of mind and consolations, do not succour their neighbour in his necessities.",
+        "pt-BR": "Capítulo LXIX. Daqueles que, para não perder a própria paz de espírito e as consolações, não socorrem seu próximo nas necessidades."
       }
     },
     {
       "id": "c070",
       "title": {
-        "en-US": "Chapter LXX. Of the deception, which those fall into, who have placed all their affections in consolations and mental visions."
+        "en-US": "Chapter LXX. Of the deception, which those fall into, who have placed all their affections in consolations and mental visions.",
+        "pt-BR": "Capítulo LXX. Do engano em que caem aqueles que colocaram todos os seus afetos nas consolações e nas visões mentais."
       }
     },
     {
       "id": "c071",
       "title": {
-        "en-US": "Chapter LXXI. How it is possible for the aforesaid souls, who take delight in consolations and mental visions, to be deceived by the Devil in a form of light; and how to know when a vision is from GOD, and when from the Devil."
+        "en-US": "Chapter LXXI. How it is possible for the aforesaid souls, who take delight in consolations and mental visions, to be deceived by the Devil in a form of light; and how to know when a vision is from GOD, and when from the Devil.",
+        "pt-BR": "Capítulo LXXI. Como é possível que as referidas almas, que se deleitam nas consolações e nas visões mentais, sejam enganadas pelo Demônio sob uma forma de luz; e como conhecer quando uma visão vem de DEUS e quando vem do Demônio."
       }
     },
     {
       "id": "c072",
       "title": {
-        "en-US": "Chapter LXXII. How the soul who truly knows herself, wisely guards against all the aforesaid deceptions."
+        "en-US": "Chapter LXXII. How the soul who truly knows herself, wisely guards against all the aforesaid deceptions.",
+        "pt-BR": "Capítulo LXXII. Como a alma que verdadeiramente conhece a si mesma se guarda sabiamente de todos os enganos referidos."
       }
     },
     {
       "id": "c073",
       "title": {
-        "en-US": "Chapter LXXIII. Of the method by which the soul separates herself from imperfect love, and attains to perfect love, friendly and filial."
+        "en-US": "Chapter LXXIII. Of the method by which the soul separates herself from imperfect love, and attains to perfect love, friendly and filial.",
+        "pt-BR": "Capítulo LXXIII. Do modo pelo qual a alma se separa do amor imperfeito e alcança o amor perfeito, de amizade e filial."
       }
     },
     {
       "id": "c074",
       "title": {
-        "en-US": "Chapter LXXIV. Of the signs by which the soul knows she has arrived at perfect love."
+        "en-US": "Chapter LXXIV. Of the signs by which the soul knows she has arrived at perfect love.",
+        "pt-BR": "Capítulo LXXIV. Dos sinais pelos quais a alma conhece que chegou ao amor perfeito."
       }
     },
     {
       "id": "c075",
       "title": {
-        "en-US": "Chapter LXXV. How they who are imperfect desire to follow the Father alone, but they who are perfect desire to follow the Son. And of a vision, which this holy soul had, concerning diverse baptisms, and of many other beautiful and useful things."
+        "en-US": "Chapter LXXV. How they who are imperfect desire to follow the Father alone, but they who are perfect desire to follow the Son. And of a vision, which this holy soul had, concerning diverse baptisms, and of many other beautiful and useful things.",
+        "pt-BR": "Capítulo LXXV. Como os imperfeitos desejam seguir somente o Pai, mas os perfeitos desejam seguir o Filho. E de uma visão que esta santa alma teve acerca de diversos batismos e de muitas outras coisas belas e úteis."
       }
     },
     {
       "id": "c076",
       "title": {
-        "en-US": "Chapter LXXVI. How the soul, having mounted the third step of the holy Bridge, that is, having arrived at the Mouth, at once makes use of it—and how the death of self-will is the true sign that the soul has arrived there."
+        "en-US": "Chapter LXXVI. How the soul, having mounted the third step of the holy Bridge, that is, having arrived at the Mouth, at once makes use of it—and how the death of self-will is the true sign that the soul has arrived there.",
+        "pt-BR": "Capítulo LXXVI. Como a alma, tendo subido o terceiro degrau da santa Ponte, isto é, tendo chegado à Boca, imediatamente faz uso dela — e como a morte da própria vontade é o verdadeiro sinal de que a alma ali chegou."
       }
     },
     {
       "id": "c077",
       "title": {
-        "en-US": "Chapter LXXVII. Of the works of the soul after she has ascended the aforesaid holy step."
+        "en-US": "Chapter LXXVII. Of the works of the soul after she has ascended the aforesaid holy step.",
+        "pt-BR": "Capítulo LXXVII. Das obras da alma depois de subir o referido santo degrau."
       }
     },
     {
       "id": "c078",
       "title": {
-        "en-US": "Chapter LXXVIII. Of the fourth state, which is, nevertheless, not separated from the third, and of the works of the soul who has arrived at this state, and how she is never left by GOD, Who remains with her in continual sentiment."
+        "en-US": "Chapter LXXVIII. Of the fourth state, which is, nevertheless, not separated from the third, and of the works of the soul who has arrived at this state, and how she is never left by GOD, Who remains with her in continual sentiment.",
+        "pt-BR": "Capítulo LXXVIII. Do quarto estado, que, contudo, não está separado do terceiro; e das obras da alma que chegou a esse estado, e de como ela nunca é abandonada por DEUS, que permanece com ela num sentimento contínuo de Sua presença."
       }
     },
     {
       "id": "c079",
       "title": {
-        "en-US": "Chapter LXXIX. How GOD does not withdraw Himself from the aforesaid perfect ones by sentiment or by grace, but how He withdraws the union of Himself from them."
+        "en-US": "Chapter LXXIX. How GOD does not withdraw Himself from the aforesaid perfect ones by sentiment or by grace, but how He withdraws the union of Himself from them.",
+        "pt-BR": "Capítulo LXXIX. Como DEUS não Se retira dos referidos perfeitos quanto ao sentimento nem quanto à graça, mas retira deles a união Consigo."
       }
     },
     {
       "id": "c080",
       "title": {
-        "en-US": "Chapter LXXX. How worldly people render glory and praise to GOD, whether they will or no."
+        "en-US": "Chapter LXXX. How worldly people render glory and praise to GOD, whether they will or no.",
+        "pt-BR": "Capítulo LXXX. Como as pessoas mundanas dão glória e louvor a DEUS, queiram ou não."
       }
     },
     {
       "id": "c081",
       "title": {
-        "en-US": "Chapter LXXXI. How even the devils render glory and praise to GOD."
+        "en-US": "Chapter LXXXI. How even the devils render glory and praise to GOD.",
+        "pt-BR": "Capítulo LXXXI. Como até os demônios dão glória e louvor a DEUS."
       }
     },
     {
       "id": "c082",
       "title": {
-        "en-US": "Chapter LXXXII. How the soul, after she has passed through this life, sees fully the praise and glory of My Name in everything, and, though, in her the pain of desire is ended, the desire is not."
+        "en-US": "Chapter LXXXII. How the soul, after she has passed through this life, sees fully the praise and glory of My Name in everything, and, though, in her the pain of desire is ended, the desire is not.",
+        "pt-BR": "Capítulo LXXXII. Como a alma, depois de passar por esta vida, vê plenamente em tudo o louvor e a glória de Meu Nome e, embora nela tenha terminado a pena do desejo, o desejo não terminou."
       }
     },
     {
       "id": "c083",
       "title": {
-        "en-US": "Chapter LXXXIII. How after Saint Paul was drawn to the glory of the blessed, he desired to be loosened from the body, as they do, who have reached the aforesaid third and fourth states."
+        "en-US": "Chapter LXXXIII. How after Saint Paul was drawn to the glory of the blessed, he desired to be loosened from the body, as they do, who have reached the aforesaid third and fourth states.",
+        "pt-BR": "Capítulo LXXXIII. Como São Paulo, depois de ser atraído à glória dos bem-aventurados, desejou desligar-se do corpo, como fazem aqueles que alcançaram os referidos terceiro e quarto estados."
       }
     },
     {
       "id": "c084",
       "title": {
-        "en-US": "Chapter LXXXIV. How the soul who finds herself in the unitive state desires infinitely to leave the barren earthly state and unite herself to GOD."
+        "en-US": "Chapter LXXXIV. How the soul who finds herself in the unitive state desires infinitely to leave the barren earthly state and unite herself to GOD.",
+        "pt-BR": "Capítulo LXXXIV. Como a alma que se encontra no estado unitivo deseja infinitamente deixar o estéril estado terreno e unir-se a DEUS."
       }
     },
     {
       "id": "c085",
       "title": {
-        "en-US": "Chapter LXXXV. How they, who are arrived at the aforesaid unitive state, have the eye of their intellect illuminated by supernatural light infused by grace. And how it is better to go for counsel for the salvation of the soul, to a humble and holy conscience than to a proud lettered man."
+        "en-US": "Chapter LXXXV. How they, who are arrived at the aforesaid unitive state, have the eye of their intellect illuminated by supernatural light infused by grace. And how it is better to go for counsel for the salvation of the soul, to a humble and holy conscience than to a proud lettered man.",
+        "pt-BR": "Capítulo LXXXV. Como aqueles que chegaram ao referido estado unitivo têm o olho de seu entendimento iluminado pela luz sobrenatural infundida pela graça. E como é melhor buscar conselho para a salvação da alma numa consciência humilde e santa do que num homem letrado e soberbo."
       }
     },
     {
       "id": "c086",
       "title": {
-        "en-US": "Chapter LXXXVI. A useful repetition of many things already said and how GOD leads this devout soul to pray to Him for every creature, and for the Holy Church."
+        "en-US": "Chapter LXXXVI. A useful repetition of many things already said and how GOD leads this devout soul to pray to Him for every creature, and for the Holy Church.",
+        "pt-BR": "Capítulo LXXXVI. Repetição útil de muitas coisas já ditas e de como DEUS leva esta alma devota a orar a Ele por toda criatura e pela santa Igreja."
       }
     },
     {
       "id": "c087",
       "title": {
-        "en-US": "Chapter LXXXVII. How this devout soul seeks knowledge from God concerning the state and fruit of tears."
+        "en-US": "Chapter LXXXVII. How this devout soul seeks knowledge from God concerning the state and fruit of tears.",
+        "pt-BR": "Capítulo LXXXVII. Como esta alma devota pede a Deus conhecimento acerca do estado e do fruto das lágrimas."
       }
     },
     {
       "id": "c088",
       "title": {
-        "en-US": "Chapter LXXXVIII. How there are five kinds of tears."
+        "en-US": "Chapter LXXXVIII. How there are five kinds of tears.",
+        "pt-BR": "Capítulo LXXXVIII. Como há cinco espécies de lágrimas."
       }
     },
     {
       "id": "c089",
       "title": {
-        "en-US": "Chapter LXXXIX. Of the difference of these tears, arising from the explanation of the aforesaid states of the soul."
+        "en-US": "Chapter LXXXIX. Of the difference of these tears, arising from the explanation of the aforesaid states of the soul.",
+        "pt-BR": "Capítulo LXXXIX. Da diferença dessas lágrimas, segundo a explicação dos referidos estados da alma."
       }
     },
     {
       "id": "c090",
       "title": {
-        "en-US": "Chapter XC. A repetition of the preceding chapter: and how the Devil flees those who have arrived at the fifth kind of tears, and how the assaults of the Devil are the true means of reaching this stage."
+        "en-US": "Chapter XC. A repetition of the preceding chapter: and how the Devil flees those who have arrived at the fifth kind of tears, and how the assaults of the Devil are the true means of reaching this stage.",
+        "pt-BR": "Capítulo XC. Repetição do capítulo anterior; e de como o Demônio foge daqueles que chegaram à quinta espécie de lágrimas, e de como os ataques do Demônio são os verdadeiros meios de alcançar esse estágio."
       }
     },
     {
       "id": "c091",
       "title": {
-        "en-US": "Chapter XCI. How those who desire the tears of the eyes and cannot have them, have tears of fire; and why God withdraws from them physical tears."
+        "en-US": "Chapter XCI. How those who desire the tears of the eyes and cannot have them, have tears of fire; and why God withdraws from them physical tears.",
+        "pt-BR": "Capítulo XCI. Como aqueles que desejam as lágrimas dos olhos e não podem tê-las têm lágrimas de fogo; e por que Deus lhes retira as lágrimas físicas."
       }
     },
     {
       "id": "c092",
       "title": {
-        "en-US": "Chapter XCII. How the four stages of the soul, to which belong the five aforesaid states of tears, produce tears of infinite value: and how God wishes to be served as the Infinite, and not as anything finite."
+        "en-US": "Chapter XCII. How the four stages of the soul, to which belong the five aforesaid states of tears, produce tears of infinite value: and how God wishes to be served as the Infinite, and not as anything finite.",
+        "pt-BR": "Capítulo XCII. Como os quatro estágios da alma, aos quais pertencem os cinco referidos estados de lágrimas, produzem lágrimas de valor infinito; e como Deus quer ser servido como o Infinito, e não como algo finito."
       }
     },
     {
       "id": "c093",
       "title": {
-        "en-US": "Chapter XCIII. Of the fruit of worldly men’s tears."
+        "en-US": "Chapter XCIII. Of the fruit of worldly men’s tears.",
+        "pt-BR": "Capítulo XCIII. Do fruto das lágrimas dos homens mundanos."
       }
     },
     {
       "id": "c094",
       "title": {
-        "en-US": "Chapter XCIV. How the aforesaid worldly weepers are struck by four different winds."
+        "en-US": "Chapter XCIV. How the aforesaid worldly weepers are struck by four different winds.",
+        "pt-BR": "Capítulo XCIV. Como os referidos homens mundanos que choram são atingidos por quatro ventos diferentes."
       }
     },
     {
       "id": "c095",
       "title": {
-        "en-US": "Chapter XCV. Of the fruit of the second and third kinds of tears."
+        "en-US": "Chapter XCV. Of the fruit of the second and third kinds of tears.",
+        "pt-BR": "Capítulo XCV. Do fruto da segunda e da terceira espécies de lágrimas."
       }
     },
     {
       "id": "c096",
       "title": {
-        "en-US": "Chapter XCVI. Of the fruit of the fourth and unitive tears."
+        "en-US": "Chapter XCVI. Of the fruit of the fourth and unitive tears.",
+        "pt-BR": "Capítulo XCVI. Do fruto das quartas lágrimas, as unitivas."
       }
     },
     {
       "id": "c097",
       "title": {
-        "en-US": "Chapter XCVII. Y"
+        "en-US": "Chapter XCVII. Y",
+        "pt-BR": "Capítulo XCVII. Y"
       }
     },
     {
       "id": "c098",
       "title": {
-        "en-US": "Chapter XCVIII. How the light of reason is necessary to every soul that wishes to serve God in truth; and first of the light of reason in general."
+        "en-US": "Chapter XCVIII. How the light of reason is necessary to every soul that wishes to serve God in truth; and first of the light of reason in general.",
+        "pt-BR": "Capítulo XCVIII. Como a luz da razão é necessária a toda alma que deseja servir a Deus em verdade; e, primeiramente, da luz da razão em geral."
       }
     },
     {
       "id": "c099",
       "title": {
-        "en-US": "Chapter XCIX. Of those who have placed their desire rather in the mortification of the body than in the destruction of their own will; and of the second light, more perfect than the former general one."
+        "en-US": "Chapter XCIX. Of those who have placed their desire rather in the mortification of the body than in the destruction of their own will; and of the second light, more perfect than the former general one.",
+        "pt-BR": "Capítulo XCIX. Daqueles que colocaram seu desejo mais na mortificação do corpo do que na destruição da própria vontade; e da segunda luz, mais perfeita do que a primeira, geral."
       }
     },
     {
       "id": "c100",
       "title": {
-        "en-US": "Chapter C. Of the third and most perfect state, and of reason, and of the works done by the soul who has arrived at this light. And of a beautiful vision which this devout soul once received, in which the method of arriving at perfect purity is fully treated, and the means to avoid judging our neighbour is spoken of."
+        "en-US": "Chapter C. Of the third and most perfect state, and of reason, and of the works done by the soul who has arrived at this light. And of a beautiful vision which this devout soul once received, in which the method of arriving at perfect purity is fully treated, and the means to avoid judging our neighbour is spoken of.",
+        "pt-BR": "Capítulo C. Do terceiro e mais perfeito estado, da razão e das obras feitas pela alma que chegou a essa luz. E de uma bela visão que esta alma devota recebeu certa vez, na qual se trata plenamente do modo de chegar à perfeita pureza e se fala do meio de evitar julgar nosso próximo."
       }
     },
     {
       "id": "c101",
       "title": {
-        "en-US": "Chapter CI. In what way they, who stand in the above-mentioned third most perfect light, receive the earnest of eternal life in this life."
+        "en-US": "Chapter CI. In what way they, who stand in the above-mentioned third most perfect light, receive the earnest of eternal life in this life.",
+        "pt-BR": "Capítulo CI. De que modo aqueles que se encontram na referida terceira e mais perfeita luz recebem nesta vida o penhor da vida eterna."
       }
     },
     {
       "id": "c102",
       "title": {
-        "en-US": "Chapter CII. How one should reprove one’s neighbour, without falling into false judgment."
+        "en-US": "Chapter CII. How one should reprove one’s neighbour, without falling into false judgment.",
+        "pt-BR": "Capítulo CII. Como se deve repreender o próximo sem cair no falso juízo."
       }
     },
     {
       "id": "c103",
       "title": {
-        "en-US": "Chapter CIII. How, if God should manifest to a person, praying for another, the mind of that other full of darkness, he should not be judged on that account to be in a state of sin."
+        "en-US": "Chapter CIII. How, if God should manifest to a person, praying for another, the mind of that other full of darkness, he should not be judged on that account to be in a state of sin.",
+        "pt-BR": "Capítulo CIII. Como, se Deus manifestar a uma pessoa que ora por outra a mente desta cheia de trevas, não se deve por isso julgá-la em estado de pecado."
       }
     },
     {
       "id": "c104",
       "title": {
-        "en-US": "Chapter CIV. How penance should not be taken for the foundation or principal end in itself: but rather the affection and love of virtue."
+        "en-US": "Chapter CIV. How penance should not be taken for the foundation or principal end in itself: but rather the affection and love of virtue.",
+        "pt-BR": "Capítulo CIV. Como a penitência não deve ser tomada como fundamento ou fim principal em si mesma, mas antes o afeto e o amor à virtude."
       }
     },
     {
       "id": "c105",
       "title": {
-        "en-US": "Chapter CV. A brief repetition of the above-mentioned things; with an addition concerning the reprehension of the neighbour."
+        "en-US": "Chapter CV. A brief repetition of the above-mentioned things; with an addition concerning the reprehension of the neighbour.",
+        "pt-BR": "Capítulo CV. Breve repetição das coisas mencionadas, com um acréscimo acerca da repreensão do próximo."
       }
     },
     {
       "id": "c106",
       "title": {
-        "en-US": "Chapter CVI. Of the means of knowing when visitations and mental visions come from God or the Devil."
+        "en-US": "Chapter CVI. Of the means of knowing when visitations and mental visions come from God or the Devil.",
+        "pt-BR": "Capítulo CVI. Dos meios de conhecer quando as visitações e as visões mentais vêm de Deus ou do Demônio."
       }
     },
     {
       "id": "c107",
       "title": {
-        "en-US": "Chapter CVII. How God is the Fulfiller of the holy desires of His servants; and how they please Him much who ask and knock at the door of His Truth with perseverance."
+        "en-US": "Chapter CVII. How God is the Fulfiller of the holy desires of His servants; and how they please Him much who ask and knock at the door of His Truth with perseverance.",
+        "pt-BR": "Capítulo CVII. Como Deus realiza os santos desejos de Seus servos; e como muito Lhe agradam aqueles que pedem e batem à porta de Sua Verdade com perseverança."
       }
     },
     {
       "id": "c108",
       "title": {
-        "en-US": "Chapter CVIII. How this soul, rendering thanks to God, humiliates herself; then she prays for the whole world and particularly for the mystical body of the holy Church, and for her spiritual children, and for the two fathers of her soul; and, after these things, she asks to hear something about the defects of the ministers of the holy Church."
+        "en-US": "Chapter CVIII. How this soul, rendering thanks to God, humiliates herself; then she prays for the whole world and particularly for the mystical body of the holy Church, and for her spiritual children, and for the two fathers of her soul; and, after these things, she asks to hear something about the defects of the ministers of the holy Church.",
+        "pt-BR": "Capítulo CVIII. Como esta alma, dando graças a Deus, se humilha; depois ora pelo mundo inteiro e, particularmente, pelo corpo místico da santa Igreja, por seus filhos espirituais e pelos dois pais de sua alma; e, depois dessas coisas, pede para ouvir algo acerca dos defeitos dos ministros da santa Igreja."
       }
     },
     {
       "id": "c109",
       "title": {
-        "en-US": "Chapter CIX. How God renders this soul attentive to prayer, replying to one of the above mentioned petitions."
+        "en-US": "Chapter CIX. How God renders this soul attentive to prayer, replying to one of the above mentioned petitions.",
+        "pt-BR": "Capítulo CIX. Como Deus torna esta alma atenta à oração, respondendo a uma das petições mencionadas."
       }
     },
     {
       "id": "c110",
       "title": {
-        "en-US": "Chapter CX. Of the dignity of the priest; and of the Sacrament of the Body of Christ; and of worthy and unworthy communicants."
+        "en-US": "Chapter CX. Of the dignity of the priest; and of the Sacrament of the Body of Christ; and of worthy and unworthy communicants.",
+        "pt-BR": "Capítulo CX. Da dignidade do sacerdote; do Sacramento do Corpo de Cristo; e dos que comungam digna e indignamente."
       }
     },
     {
       "id": "c111",
       "title": {
-        "en-US": "Chapter CXI. How the bodily sentiments are all deceived in the aforesaid Sacrament, but not those of the soul, therefore it is, with the latter, that one must see, taste, and touch It; and of a beautiful vision this soul had upon this subject."
+        "en-US": "Chapter CXI. How the bodily sentiments are all deceived in the aforesaid Sacrament, but not those of the soul, therefore it is, with the latter, that one must see, taste, and touch It; and of a beautiful vision this soul had upon this subject.",
+        "pt-BR": "Capítulo CXI. Como os sentidos corporais são todos enganados no referido Sacramento, mas não os da alma, de modo que é com estes últimos que se deve vê-Lo, saboreá-Lo e tocá-Lo; e de uma bela visão que esta alma teve sobre esse assunto."
       }
     },
     {
       "id": "c112",
       "title": {
-        "en-US": "Chapter CXII. Of the excellent state of the soul who receives the sacrament in grace."
+        "en-US": "Chapter CXII. Of the excellent state of the soul who receives the sacrament in grace.",
+        "pt-BR": "Capítulo CXII. Do excelente estado da alma que recebe o sacramento em graça."
       }
     },
     {
       "id": "c113",
       "title": {
-        "en-US": "Chapter CXIII. How the things which have been said about the excellence of this- Sacrament, have been said that we might know better the dignity of priests; and how God demands in them greater purity than in other creatures."
+        "en-US": "Chapter CXIII. How the things which have been said about the excellence of this- Sacrament, have been said that we might know better the dignity of priests; and how God demands in them greater purity than in other creatures.",
+        "pt-BR": "Capítulo CXIII. Como as coisas ditas acerca da excelência deste Sacramento foram ditas para que conheçamos melhor a dignidade dos sacerdotes; e como Deus exige neles maior pureza do que nas outras criaturas."
       }
     },
     {
       "id": "c114",
       "title": {
-        "en-US": "Chapter CXIV. How the Sacraments should not be sold or bought, and how they who receive them should succour the ministers in temporal things, which the ministers should dispense in three divisions."
+        "en-US": "Chapter CXIV. How the Sacraments should not be sold or bought, and how they who receive them should succour the ministers in temporal things, which the ministers should dispense in three divisions.",
+        "pt-BR": "Capítulo CXIV. Como os Sacramentos não devem ser vendidos nem comprados, e como aqueles que os recebem devem socorrer os ministros nas coisas temporais, que os ministros devem distribuir em três partes."
       }
     },
     {
       "id": "c115",
       "title": {
-        "en-US": "Chapter CXV. Of the dignity of priests; and how the virtue of the Sacraments is not diminished by the faults either of the minister or of the recipient; And how God does not wish seculars to occupy themselves in correcting the clergy."
+        "en-US": "Chapter CXV. Of the dignity of priests; and how the virtue of the Sacraments is not diminished by the faults either of the minister or of the recipient; And how God does not wish seculars to occupy themselves in correcting the clergy.",
+        "pt-BR": "Capítulo CXV. Da dignidade dos sacerdotes; e de como a virtude dos Sacramentos não é diminuída pelas faltas do ministro nem de quem os recebe; e de como Deus não quer que os leigos se ocupem em corrigir o clero."
       }
     },
     {
       "id": "c116",
       "title": {
-        "en-US": "Chapter CXVI. How God considers persecutions directed against the holy Church or her ministers as directed against Himself; and how this sin is graver than any other."
+        "en-US": "Chapter CXVI. How God considers persecutions directed against the holy Church or her ministers as directed against Himself; and how this sin is graver than any other.",
+        "pt-BR": "Capítulo CXVI. Como Deus considera as perseguições dirigidas contra a santa Igreja ou seus ministros como dirigidas contra Si mesmo; e como esse pecado é mais grave do que qualquer outro."
       }
     },
     {
       "id": "c117",
       "title": {
-        "en-US": "Chapter CXVII. Here God speaks against those, who persecute the holy Church and His ministers, in various ways."
+        "en-US": "Chapter CXVII. Here God speaks against those, who persecute the holy Church and His ministers, in various ways.",
+        "pt-BR": "Capítulo CXVII. Aqui Deus fala contra aqueles que perseguem de vários modos a santa Igreja e Seus ministros."
       }
     },
     {
       "id": "c118",
       "title": {
-        "en-US": "Chapter CXVIII. A brief repetition of the above things, concerning the holy Church and her ministers."
+        "en-US": "Chapter CXVIII. A brief repetition of the above things, concerning the holy Church and her ministers.",
+        "pt-BR": "Capítulo CXVIII. Breve repetição das coisas ditas acerca da santa Igreja e de seus ministros."
       }
     },
     {
       "id": "c119",
       "title": {
-        "en-US": "Chapter CXIX. Of the excellence, virtues, and holy works of virtuous and holy ministers; and how such are like the sun."
+        "en-US": "Chapter CXIX. Of the excellence, virtues, and holy works of virtuous and holy ministers; and how such are like the sun.",
+        "pt-BR": "Capítulo CXIX. Da excelência, das virtudes e das santas obras dos ministros virtuosos e santos; e de como eles são semelhantes ao sol."
       }
     },
     {
       "id": "c120",
       "title": {
-        "en-US": "Chapter CXX. A brief repetition of the preceding chapter; and of the reverence which should be paid to priests, whether they are good or bad."
+        "en-US": "Chapter CXX. A brief repetition of the preceding chapter; and of the reverence which should be paid to priests, whether they are good or bad.",
+        "pt-BR": "Capítulo CXX. Breve repetição do capítulo anterior; e da reverência que se deve prestar aos sacerdotes, sejam bons ou maus."
       }
     },
     {
       "id": "c121",
       "title": {
-        "en-US": "Chapter CXXI. Of the sins and evil life of wicked priests and ministers."
+        "en-US": "Chapter CXXI. Of the sins and evil life of wicked priests and ministers.",
+        "pt-BR": "Capítulo CXXI. Dos pecados e da má vida dos sacerdotes e ministros perversos."
       }
     },
     {
       "id": "c122",
       "title": {
-        "en-US": "Chapter CXXII. How injustice reigns in the above-mentioned wicked ministers; and that particularly in that they do not correct their subjects."
+        "en-US": "Chapter CXXII. How injustice reigns in the above-mentioned wicked ministers; and that particularly in that they do not correct their subjects.",
+        "pt-BR": "Capítulo CXXII. Como a injustiça reina nos referidos ministros perversos, particularmente por não corrigirem seus súditos."
       }
     },
     {
       "id": "c123",
       "title": {
-        "en-US": "Chapter CXXIII. Of many other defects of the said ministers; and in particular of their frequenting taverns and gambling and harlotry."
+        "en-US": "Chapter CXXIII. Of many other defects of the said ministers; and in particular of their frequenting taverns and gambling and harlotry.",
+        "pt-BR": "Capítulo CXXIII. De muitos outros defeitos dos referidos ministros; e, em particular, de frequentarem tavernas e se entregarem aos jogos de azar e à prostituição."
       }
     },
     {
       "id": "c124",
       "title": {
-        "en-US": "Chapter CXXIV. How among the said ministers reigns unnatural sin; and of a beautiful vision which this soul had on the subject."
+        "en-US": "Chapter CXXIV. How among the said ministers reigns unnatural sin; and of a beautiful vision which this soul had on the subject.",
+        "pt-BR": "Capítulo CXXIV. Como entre os referidos ministros reina o pecado contra a natureza; e de uma bela visão que esta alma teve sobre esse assunto."
       }
     },
     {
       "id": "c125",
       "title": {
-        "en-US": "Chapter CXXV. How, through the above-mentioned defects, subjects do not receive correction; and of the defects of religious; and how, from these evils not being corrected, many others follow."
+        "en-US": "Chapter CXXV. How, through the above-mentioned defects, subjects do not receive correction; and of the defects of religious; and how, from these evils not being corrected, many others follow.",
+        "pt-BR": "Capítulo CXXV. Como, pelos defeitos mencionados, os súditos não recebem correção; e dos defeitos dos religiosos; e como, por não serem corrigidos esses males, muitos outros se seguem."
       }
     },
     {
       "id": "c126",
       "title": {
-        "en-US": "Chapter CXXVI. How among these wicked ministers reigns the sin of lustfulness."
+        "en-US": "Chapter CXXVI. How among these wicked ministers reigns the sin of lustfulness.",
+        "pt-BR": "Capítulo CXXVI. Como entre esses ministros perversos reina o pecado da luxúria."
       }
     },
     {
       "id": "c127",
       "title": {
-        "en-US": "Chapter CXXVII. How avarice reigns among the said ministers, who not only lend money with usury, but also sell and buy benefices and prelacies; and of the evils which have been brought about in Holy Church by this cupidity."
+        "en-US": "Chapter CXXVII. How avarice reigns among the said ministers, who not only lend money with usury, but also sell and buy benefices and prelacies; and of the evils which have been brought about in Holy Church by this cupidity.",
+        "pt-BR": "Capítulo CXXVII. Como a avareza reina entre os referidos ministros, que não somente emprestam dinheiro com usura, mas também vendem e compram benefícios e prelazias; e dos males que essa cupidez produziu na santa Igreja."
       }
     },
     {
       "id": "c128",
       "title": {
-        "en-US": "Chapter CXXVIII. How pride reigns among these ministers, by which they lose their knowledge; and how, having lost their knowledge, they fall into the sin of seeming to consecrate, while they do not really do so."
+        "en-US": "Chapter CXXVIII. How pride reigns among these ministers, by which they lose their knowledge; and how, having lost their knowledge, they fall into the sin of seeming to consecrate, while they do not really do so.",
+        "pt-BR": "Capítulo CXXVIII. Como a soberba reina entre esses ministros, pela qual perdem seu conhecimento; e como, tendo perdido o conhecimento, caem no pecado de aparentar consagrar, quando na realidade não o fazem."
       }
     },
     {
       "id": "c129",
       "title": {
-        "en-US": "Chapter CXXIX. Of many other sins which are committed through pride and self-love."
+        "en-US": "Chapter CXXIX. Of many other sins which are committed through pride and self-love.",
+        "pt-BR": "Capítulo CXXIX. De muitos outros pecados que se cometem pela soberba e pelo amor-próprio."
       }
     },
     {
       "id": "c130",
       "title": {
-        "en-US": "Chapter CXXX. Of many other sins which the said wretched ministers commit."
+        "en-US": "Chapter CXXX. Of many other sins which the said wretched ministers commit.",
+        "pt-BR": "Capítulo CXXX. De muitos outros pecados que os referidos ministros miseráveis cometem."
       }
     },
     {
       "id": "c131",
       "title": {
-        "en-US": "Chapter CXXXI. Of the difference between the death of a just man and that of a sinner, and first of the death of the just man."
+        "en-US": "Chapter CXXXI. Of the difference between the death of a just man and that of a sinner, and first of the death of the just man.",
+        "pt-BR": "Capítulo CXXXI. Da diferença entre a morte de um justo e a de um pecador, e, primeiramente, da morte do justo."
       }
     },
     {
       "id": "c132",
       "title": {
-        "en-US": "Chapter CXXXII. Of the death of sinners, and of their pains in the hour of death."
+        "en-US": "Chapter CXXXII. Of the death of sinners, and of their pains in the hour of death.",
+        "pt-BR": "Capítulo CXXXII. Da morte dos pecadores e de suas penas na hora da morte."
       }
     },
     {
       "id": "c133",
       "title": {
-        "en-US": "Chapter CXXXIII. A brief repetition of many things said above, and how GOD alto gether forbids that priests should be touched by the hand of seculars: and how He invites this soul to weep over these wretched priests."
+        "en-US": "Chapter CXXXIII. A brief repetition of many things said above, and how GOD alto gether forbids that priests should be touched by the hand of seculars: and how He invites this soul to weep over these wretched priests.",
+        "pt-BR": "Capítulo CXXXIII. Breve repetição de muitas coisas ditas acima, e de como DEUS proíbe inteiramente que os sacerdotes sejam tocados pela mão dos leigos; e de como convida esta alma a chorar por esses sacerdotes miseráveis."
       }
     },
     {
       "id": "c134",
       "title": {
-        "en-US": "Chapter CXXXIV. How this devout soul, praising and thanking GOD, made a prayer for the Holy Church."
+        "en-US": "Chapter CXXXIV. How this devout soul, praising and thanking GOD, made a prayer for the Holy Church.",
+        "pt-BR": "Capítulo CXXXIV. Como esta alma devota, louvando e dando graças a DEUS, fez uma oração pela santa Igreja."
       }
     },
     {
       "id": "c135",
       "title": {
-        "en-US": "Chapter CXXXV. Here begins the treatise of obedience, and first of where obedience may be found, and what it is that destroys it, and what is the sign of a man’s possessing it, and what accompanies and nourishes obedience."
+        "en-US": "Chapter CXXXV. Here begins the treatise of obedience, and first of where obedience may be found, and what it is that destroys it, and what is the sign of a man’s possessing it, and what accompanies and nourishes obedience.",
+        "pt-BR": "Capítulo CXXXV. Aqui começa o tratado da obediência: primeiramente, de onde se pode encontrar a obediência, do que a destrói, do sinal de que um homem a possui e do que acompanha e nutre a obediência."
       }
     },
     {
       "id": "c136",
       "title": {
-        "en-US": "Chapter CXXXVI. How obedience is the key with which Heaven is opened, and how the soul should fasten it by means of a cord to her girdle, and of the excellences of obedience."
+        "en-US": "Chapter CXXXVI. How obedience is the key with which Heaven is opened, and how the soul should fasten it by means of a cord to her girdle, and of the excellences of obedience.",
+        "pt-BR": "Capítulo CXXXVI. Como a obediência é a chave com que se abre o Céu, e como a alma deve prendê-la por um cordão ao cinto; e das excelências da obediência."
       }
     },
     {
       "id": "c137",
       "title": {
-        "en-US": "Chapter CXXXVII. Here both the misery of the disobedient and the excellence of the obedient are spoken of."
+        "en-US": "Chapter CXXXVII. Here both the misery of the disobedient and the excellence of the obedient are spoken of.",
+        "pt-BR": "Capítulo CXXXVII. Aqui se fala tanto da miséria dos desobedientes como da excelência dos obedientes."
       }
     },
     {
       "id": "c138",
       "title": {
-        "en-US": "Chapter CXXXVIII. Of those who have such love for obedience that they do not remain content with the general obedience of precepts, but take on themselves a particular obedience."
+        "en-US": "Chapter CXXXVIII. Of those who have such love for obedience that they do not remain content with the general obedience of precepts, but take on themselves a particular obedience.",
+        "pt-BR": "Capítulo CXXXVIII. Daqueles que têm tanto amor à obediência que não se contentam com a obediência geral aos preceitos, mas assumem uma obediência particular."
       }
     },
     {
       "id": "c139",
       "title": {
-        "en-US": "Chapter CXXXIX. How a soul advances from general to particular obedience; and of the excellence of the religous orders."
+        "en-US": "Chapter CXXXIX. How a soul advances from general to particular obedience; and of the excellence of the religous orders.",
+        "pt-BR": "Capítulo CXXXIX. Como uma alma avança da obediência geral à particular; e da excelência das ordens religiosas."
       }
     },
     {
       "id": "c140",
       "title": {
-        "en-US": "Chapter CXL. Of the excellence of the obedient, and of the misery of the disobedient members of the religious orders."
+        "en-US": "Chapter CXL. Of the excellence of the obedient, and of the misery of the disobedient members of the religious orders.",
+        "pt-BR": "Capítulo CXL. Da excelência dos obedientes e da miséria dos membros desobedientes das ordens religiosas."
       }
     },
     {
       "id": "c141",
       "title": {
-        "en-US": "Chapter CXLI. How the truly obedient receive a hundredfold for one, and also eternal life; and what is meant by this one, and this hundred fold."
+        "en-US": "Chapter CXLI. How the truly obedient receive a hundredfold for one, and also eternal life; and what is meant by this one, and this hundred fold.",
+        "pt-BR": "Capítulo CXLI. Como os verdadeiramente obedientes recebem o cêntuplo por um, e também a vida eterna; e o que se entende por esse um e por esse cêntuplo."
       }
     },
     {
       "id": "c142",
       "title": {
-        "en-US": "Chapter CXLII. Of the perversities, miseries, and labours of the disobedient man; and of the miserable fruits which proceed from disobedience."
+        "en-US": "Chapter CXLII. Of the perversities, miseries, and labours of the disobedient man; and of the miserable fruits which proceed from disobedience.",
+        "pt-BR": "Capítulo CXLII. Das perversidades, misérias e trabalhos do homem desobediente; e dos frutos miseráveis que procedem da desobediência."
       }
     },
     {
       "id": "c143",
       "title": {
-        "en-US": "Chapter CXLIII. Of the imperfection of those who live tepidly in religion, because they guard against mortal sin only; and of the remedy by which they can be cured of their tepidity."
+        "en-US": "Chapter CXLIII. Of the imperfection of those who live tepidly in religion, because they guard against mortal sin only; and of the remedy by which they can be cured of their tepidity.",
+        "pt-BR": "Capítulo CXLIII. Da imperfeição daqueles que vivem com tibieza na vida religiosa, porque se guardam somente do pecado mortal; e do remédio pelo qual podem ser curados de sua tibieza."
       }
     },
     {
       "id": "c144",
       "title": {
-        "en-US": "Chapter CXLIV. Of the excellence of obedience, and of the advantages which it brings to him who truly lays hold of it."
+        "en-US": "Chapter CXLIV. Of the excellence of obedience, and of the advantages which it brings to him who truly lays hold of it.",
+        "pt-BR": "Capítulo CXLIV. Da excelência da obediência e dos benefícios que traz àquele que verdadeiramente a abraça."
       }
     },
     {
       "id": "c145",
       "title": {
-        "en-US": "Chapter CXLV. A distinction between two kinds of obedience; the one that of religious, and the other that paid to any secular person."
+        "en-US": "Chapter CXLV. A distinction between two kinds of obedience; the one that of religious, and the other that paid to any secular person.",
+        "pt-BR": "Capítulo CXLV. Distinção entre duas espécies de obediência: a dos religiosos e a que se presta a qualquer pessoa secular."
       }
     },
     {
       "id": "c146",
       "title": {
-        "en-US": "Chapter CXLVI. How God does not reward merit according to the labour of the obedient, nor according to the length of time which it takes, but according to the love and promptitude of the truly obedient; and of the miracles which God has performed by means of this virtue; and of discretion in obedience, and of the works and reward of the truly obedient man."
+        "en-US": "Chapter CXLVI. How God does not reward merit according to the labour of the obedient, nor according to the length of time which it takes, but according to the love and promptitude of the truly obedient; and of the miracles which God has performed by means of this virtue; and of discretion in obedience, and of the works and reward of the truly obedient man.",
+        "pt-BR": "Capítulo CXLVI. Como Deus não recompensa o mérito segundo o trabalho do obediente, nem segundo o tempo que ele exige, mas segundo o amor e a prontidão do verdadeiramente obediente; e dos milagres que Deus realizou por meio dessa virtude; e da discrição na obediência, e das obras e da recompensa do homem verdadeiramente obediente."
       }
     },
     {
       "id": "c147",
       "title": {
-        "en-US": "Chapter CXLVII. This is a brief repetition of the entire book."
+        "en-US": "Chapter CXLVII. This is a brief repetition of the entire book.",
+        "pt-BR": "Capítulo CXLVII. Esta é uma breve repetição de todo o livro."
       }
     },
     {
       "id": "c148",
       "title": {
-        "en-US": "Chapter CXLVIII. How this most devout soul, thanking and praising God, makes prayer for the whole world and for the Holy Church, and commending the virtue of faith brings this work to an end."
+        "en-US": "Chapter CXLVIII. How this most devout soul, thanking and praising God, makes prayer for the whole world and for the Holy Church, and commending the virtue of faith brings this work to an end.",
+        "pt-BR": "Capítulo CXLVIII. Como esta alma devotíssima, dando graças e louvando a Deus, faz uma oração pelo mundo inteiro e pela santa Igreja e, enaltecendo a virtude da fé, leva esta obra ao fim."
       }
     }
   ]
