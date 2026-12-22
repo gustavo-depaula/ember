@@ -18,13 +18,19 @@
   },
   "composed": "1698",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/relation-sur-le-quietisme",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,37 +47,43 @@
     {
       "id": "relation",
       "title": {
-        "fr-FR": "Relation sur le quiétisme"
+        "fr-FR": "Relation sur le quiétisme",
+        "pt-BR": "Relação sobre o quietismo"
       }
     },
     {
       "id": "remarques",
       "title": {
-        "fr-FR": "Remarques sur la réponse de M. l’archevêque de Cambrai à la Relation sur le quiétisme"
+        "fr-FR": "Remarques sur la réponse de M. l’archevêque de Cambrai à la Relation sur le quiétisme",
+        "pt-BR": "Observações sobre a resposta do Sr. arcebispo de Cambrai à Relação sobre o quietismo"
       },
       "children": [
         {
           "id": "articles-1-3",
           "title": {
-            "fr-FR": "Articles I-III"
+            "fr-FR": "Articles I-III",
+            "pt-BR": "Artigos I-III"
           }
         },
         {
           "id": "articles-4-7",
           "title": {
-            "fr-FR": "Articles IV-VII"
+            "fr-FR": "Articles IV-VII",
+            "pt-BR": "Artigos IV-VII"
           }
         },
         {
           "id": "articles-8-11",
           "title": {
-            "fr-FR": "Articles VIII-XI"
+            "fr-FR": "Articles VIII-XI",
+            "pt-BR": "Artigos VIII-XI"
           }
         },
         {
           "id": "conclusion",
           "title": {
-            "fr-FR": "Conclusion"
+            "fr-FR": "Conclusion",
+            "pt-BR": "Conclusão"
           }
         }
       ]
