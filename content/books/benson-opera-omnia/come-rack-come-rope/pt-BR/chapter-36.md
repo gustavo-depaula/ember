@@ -1,0 +1,111 @@
+# Capítulo IX
+
+## I
+
+Uma grande multidão murmurante enchia cada trecho plano de chão, de calçamento e de parapeito. Havia gente até sobre a balaustrada da ponte de Santa Maria; a uns quatrocentos metros dali, fileiras de pessoas recortavam-se contra o céu nas bordas dos telhados. Não se via nenhuma superfície plana desocupada, a não ser no largo trecho do rio e perto da cabeceira da ponte, no espaço circular, cercado de capacetes de aço e pontas de lança, onde se erguiam a forca e a escada. Bem ao lado delas, uma coluna de fumaça negra subia pesadamente no ar da manhã, avolumando-se ao se espalhar pelo ar límpido. Um murmúrio baixo e constante de conversas elevava-se sem cessar.
+
+* * * * *
+
+Não havia, na memória de ninguém, um enforcamento que tivesse despertado tamanho interesse. Homens de Derbyshire eram enforcados com bastante frequência; um criminoso costumava ter na multidão pelo menos uma dúzia de amigos, a quem gritava do alto da escada. Já se haviam executado padres de seminário com frequência suficiente para que aquilo perdesse a novidade aos olhos da turba; ora, três tinham sido mortos ali, naquele mesmo lugar, pouco mais de dois meses antes. Não proporcionavam diversão, certamente; morriam quietos demais; e o interesse peculiar daquilo estava em contemplar o fato de que morriam por causa da religião. Também se haviam enforcado cavalheiros ali de vez em quando — pessoas refinadas, vestidas com suas melhores roupas, que tiravam cuidadosamente as peças exteriores e, em um ou dois casos, as haviam entregado a um criado; cavalheiros a quem o xerife apertava a mão antes do fim, que fitavam a turba imperturbáveis ou até fingiam não perceber a presença do vulgo. Mas aquele enforcamento era sublime.
+
+Primeiro, ele era um homem de Derbyshire, padre de seminário e cavalheiro — três pontos. Contudo, isso era apenas a base do extraordinário interesse que despertava. Pois, além disso, fora torturado no cavalete além do que se podia acreditar. Durante três dias antes da sentença, o próprio sr. Topcliffe se ocupara dele. (Sim, o sr. Topcliffe era aquele homem alto que se hospedava na praça do mercado e sempre saía com dois criados... Também ficaria com Padley, diziam, como recompensa por todo o seu zelo.) Naturalmente, o jovem sr. Audrey (pois esse era seu verdadeiro nome — não Alban; aquilo era um *pseudônimo* papista, como todos eles usavam) — o sr. Audrey não passara cada um daqueles dias inteiros no cavalete. Mas estivera na sala do cavalete oito ou nove horas no primeiro dia, quatro no segundo e seis ou sete no terceiro. E não respondera a uma única pergunta de modo diferente daquele como respondera antes de jamais ter sido posto no cavalete. (Havia, em muitos habitantes de Derbyshire, um vago sentimento de orgulho a esse respeito. Um homem de Derbyshire, ao que parecia, levava vantagem até sobre um londrino e servidor juramentado de Sua Graça.) Dizia-se que seria preciso ajudar o sr. Audrey a subir a escada, embora, desde a sentença, já fizesse uma semana inteira que não era torturado no cavalete.
+
+Depois, o próprio julgamento fora cheio de interesse. Um padre papista era, naturalmente, uma presa legítima. (Ora, a própria Armada Espanhola estivera cheia deles, diziam, todos vindos para subjugar a Inglaterra... Bem, àquela altura já tinham recebido sua boa dose de água salgada e ferro inglês.) Mas aquele papista revidara e proporcionara diversão. Recusara-se terminantemente a cair nas armadilhas, embora as perguntas fossem rápidas e sutis o bastante para enredar qualquer letrado. É certo que não negara ser padre; mas dissera que era isso que a Coroa precisava provar: não estava ali como testemunha, dissera, mas como prisioneiro; chegara até a pedir-lhes que respeitassem a dignidade de seus próprios cargos judiciais! Mas havia uma série de coisas contra ele, e, mesmo que nenhuma delas tivesse sido provada, ainda assim a simples soma bastava; não havia fumaça sem fogo, diziam os citadores de provérbios. Alegava-se que tivera conhecimento da conspiração contra a Rainha (a conspiração do jovem sr. Babington, que vendera sua casa ali perto apenas uma ou duas semanas antes de ser preso); ele negara isso, mas admitira ter falado com Sua Graça logo depois da conspiração; e essa era uma circunstância altamente suspeita: se admitia tanto, podia-se presumir o resto sem receio. Além disso, dizia-se que tomara parte em tentativas de libertar a Rainha dos Escoceses, até mesmo de Fotheringay; e que estivera no pátio do castelo, com vários criados armados, no próprio momento de sua execução. Mais uma vez, se admitia ter estado presente, embora negasse os criados armados, podia-se presumir o resto. Por fim, como era padre e vira Sua Graça numa época em que não lhe permitiam um capelão, era certo que devia ter-lhe ministrado suas superstições papistas, e isso ele não negara nem afirmara: respondera que ainda precisavam provar que era padre. O próprio espetáculo do julgamento também fora notável; primeiro, havia a aparência extraordinária do prisioneiro, curvado em dois como um velho, com o rosto de um morto, embora não pudesse ter mais de trinta anos, quando muito; e depois havia o número incomum de magistrados presentes no tribunal, além dos juízes, e do próprio lorde Shrewsbury, que presidira à tortura no cavalete. Fora também um dos homens de Sua Senhoria quem ajudara a identificar o prisioneiro.
+
+Mas o interesse supremo estava em circunstâncias ainda mais espantosas — na história da senhorita Manners, que assistira a todo o julgamento com o sr. Biddell, o advogado, e conseguira pelo menos duas entrevistas com o prisioneiro, uma antes da tortura e outra depois da sentença. Fora na casa da senhorita Manners, em Booth’s Edge, que o padre havia sido preso; e corria abertamente o rumor de que, embora o sr. Audrey tivesse sido noivo dela, ela própria o dispensara do compromisso e o enviara a Reims, para tudo acabar assim. E, ainda assim, suportava vir vê-lo de novo; e, diziam, estaria em algum lugar na multidão até mesmo na hora de sua morte.
+
+Por fim, a história de como o padre fora preso pelo próprio pai — o velho sr. Audrey, de Matstead, aquele que agora jazia doente na casa do sr. Columbell — vinha coroar todo o resto. Cem rumores corriam de um lado para outro: um dizia que o velho nada soubera da presença do filho no país, mas o julgara ainda em terras estrangeiras. Outro, que sabia estar ele na Inglaterra, mas não no condado; um terceiro, que sabia muito bem quem estava na casa que fora revistar e que a revistara e o prendera de propósito, para pôr sua própria lealdade acima de qualquer suspeita. As opiniões divergiam quanto à retidão de semelhante ação...
+
+* * * * *
+
+Assim, a grande multidão de cabeças — homens vindos de toda a região, das fazendas, das casas distantes e das colinas selvagens, misturados aos habitantes da cidade —, aquela multidão, dividida em níveis e grupos pelo rio, pelas casas e pelas vielas, movia-se de um lado para outro ao sol de outubro e fazia subir, com a coluna de fumaça que saía em redemoinhos de sob o caldeirão de alcatrão borbulhante junto à forca, um murmúrio contínuo de conversas, semelhante ao som das rodas de grandes carroças que avançassem devagar.
+
+Sentia-se atordoado e cego, mas também com uma espécie de leveza, ao sair pelo portão da prisão para aquela massa compacta de rostos, contida pelos guardas em torno do espaço livre onde esperavam o cavalo e a grade de arrasto. Umas doze pessoas estavam dentro do cordão de guardas; conhecia várias de vista; duas ou três eram magistrados; outra era um oficial; duas eram ministros com suas Bíblias.
+
+É difícil dizer se estava com medo. O medo estava ali, de fato — sabia muito bem que, no seu caso, ao menos, a execução seria feita como a lei ordenava; que o retirariam da corda antes que tivesse tempo de morrer e que a carnificina seria praticada enquanto ainda estivesse consciente dela. A morte também era temível, em qualquer caso... Contudo, havia tantas outras coisas a ocupá-lo — havia a certeza exultante de que morreria por sua fé e por nada mais; pois lhe haviam oferecido a vida se fosse à igreja; e nada tinham provado quanto à sua cumplicidade em qualquer conspiração, e como poderiam, se não houvera cumplicidade alguma? Havia a dor de seu corpo atormentado a ocupá-lo; uma dor que passara das agonias agudas e localizadas dos tendões rompidos e das articulações torcidas a uma vasta miséria física que lhe inundava o corpo inteiro; uma dor que nunca cessava; com a qual sonhava sombriamente, como um faminto sonha com a comida que não pode comer, e para a qual despertava de novo vinte vezes por noite, como para uma companheira mais próxima dele do que os pensamentos com que procurava distrair-se. Essa dor, ao menos, logo teria fim. Havia também uma curiosidade intermitente sobre como e o que aconteceria à sua alma em fuga quando a carnificina estivesse concluída. “Cear no Céu” era uma expressão usada por um de seus predecessores no limiar da morte... Que significava aquilo?... E em outras ocasiões não houvera curiosidade, mas uma entrega às antigas imagens da infância. Nessas horas, o Céu lhe aparecia como um jardim de verão, com pavilhões, água corrente e canto de pássaros... um jardim onde enfim repousaria, livre de seu corpo dilacerado e daquela mente febril, que era tudo o que a dor lhe deixara; onde Maria passeava, cheia de graça e maternal, com suas virgens ao redor; onde o Cordeiro de Deus Crucificado conversaria com ele como um homem conversa com seu amigo e lhe permitiria deitar-se aos Pés Traspassados... onde a glória de Deus repousava como eterna luz do sol sobre tudo o que ali havia; sobre o Rio da Vida e o bosque das árvores que servem para curar todas as feridas.
+
+E, por último, havia uma mistura confusa de pensamentos mais humanos, que diziam respeito a outras pessoas. Não conseguia lembrar-se claramente de todas elas; seus nomes e rostos vinham e iam. Marjorie, seu pai, o sr. John FitzHerbert e o sr. Anthony, a quem haviam permitido vir vê-lo; Dick Sampson, que entrara com Marjorie na segunda visita e lhe beijara as mãos. De uma coisa, ao menos, lembrava-se claramente enquanto estava ali: de como pedira à senhorita Manners, ainda agora, que não fosse para o outro lado do mar tornar-se freira, como desejara; mas que continuasse seu trabalho em Derbyshire, se pudesse.
+
+Assim, ficou ali, curvado em dois sobre duas bengalas, piscando e procurando distinguir os rostos, a perguntar-se se o rugido que irrompera à sua aparição era de raiva, de acolhida ou de compaixão, e sorrindo — sorrindo de modo lastimável, não por vontade própria, mas porque os músculos da boca se haviam movido assim e ele não conseguia voltar a contraí-los.
+
+* * * * *
+
+Logo compreendeu que devia deitar-se na grade de arrasto, com a cabeça voltada para as patas traseiras do cavalo.
+
+Era uma operação difícil, que precisava ser feita com cuidado. Entregou as duas bengalas a um homem e segurou-lhe o braço. Então se ajoelhou, agarrado àquele braço como uma criança ao de um nadador em mar revolto, e deixou-se baixar suavemente. Mas não conseguia esticar as pernas, de modo que o deixaram meio de lado e o amarraram assim. A posição era espantosamente incômoda e, antes de estar acomodado, por duas vezes o suor lhe jorrou de repente do rosto ao descobrir algum novo caminho da dor no corpo...
+
+Deram uma ou duas ordens em voz alta, aos gritos; houve grande confusão e um arrastar de pés, e o estalo de um chicote. Então, com um solavanco que lhe dilacerou todo o ser, foi arrancado do lugar; a dor cresceu e cresceu, até parecer que já não havia espaço para ela em todo o mundo de Deus; e ele fechou os olhos para não ver os telhados das casas, os rostos e o céu girarem naquela dança louca de sacudidelas...
+
+Depois disso, pouco percebeu do trajeto. Na maior parte do tempo, manteve os olhos bem fechados; soluçou alto umas seis vezes, quando a grade subia e caía nos trechos irregulares da rua. Duas ou três vezes abriu os olhos para ver o que significavam os sons, sobretudo uma voz alta, aos berros, quase ao seu ouvido, que lhe gritava passagens da Escritura.
+
+“*Temos apenas um Mediador entre Deus e o homem, o Homem Cristo Jesus*...”
+
+“*Nós, pois, sendo justificados pela fé... Pois, se pelas obras da Lei somos justificados*...”
+
+A isso abriu bem os olhos, e lá estava o rosto de um dos ministros, subindo e descendo contra o céu, afogueado e sem fôlego, mas indomável, a berrar enquanto trotava para acompanhar o cavalo.
+
+Então tornou a fechar os olhos. Sabia que também poderia trocar citações, se fosse isso o que se exigia. Talvez, se fosse um homem melhor e mais mortificado, conseguisse fazê-lo, como os mártires às vezes haviam feito. Mas não podia... talvez tivesse uma palavra a dizer dali a pouco, se lhe fosse permitido; agora, porém, não. A dor o ocupava; precisava lidar com ela e conter, se pudesse, aqueles soluços que de vez em quando lhe eram arrancados. Começara muito mal sua jornada, pensou; precisava morrer com mais dignidade.
+
+* * * * *
+
+O fim chegou inesperadamente. Justamente quando julgava ter recuperado o domínio de si, ao menos para não emitir som algum, a grade parou. Cerrou os dentes para enfrentar o terrível solavanco com que ela voltaria a mover-se; mas não se moveu. Em vez disso, havia um homem abaixado junto dele, desatando suas amarras. Ficou inteiramente imóvel quando elas foram soltas; não sabia que membro mover primeiro e temia mover qualquer um.
+
+“Vamos, então”, disse a voz, com um toque de compaixão, pareceu-lhe.
+
+Cerrou os dentes, agarrou o braço e ergueu-se — primeiro de joelhos, depois de pé, ficando a oscilar. Um rugido indescritível elevava-se sem cessar de todos os lados; mas ainda via pouco da multidão. Estava num espaço desimpedido, guardado por soldados. Havia ali umas duas dúzias de pessoas; três ou quatro a cavalo; e uma delas lhe pareceu ser lorde Shrewsbury, mas não tinha certeza, pois a cabeça se recortava contra o brilho do sol. Virou-se um pouco, ainda agarrado ao braço do homem e sem saber o que fazer, e viu uma escada atrás de si; ergueu os olhos e viu que o alto dela se apoiava na trave de uma única forca, que dessa trave pendia uma corda e que uma figura sentada a cavalo na trave se ocupava daquela corda. O choque da visão o acalmou e lhe deu coragem; ou melhor, desviou toda a sua atenção de si mesmo... Tornou a baixar os olhos, e atrás da forca subia uma coluna de fumaça densa, em meio à qual um caldeirão pendia de um tripé. Ao lado do caldeirão havia um grande cepo de madeira, com um cutelo e uma faca sobre ele... Inspirou longa e firmemente, tornou a soltar o ar e voltou-se para lorde Shrewsbury. Ao virar-se, viu-o fazer um sinal e sentiu que o agarravam por trás.
+
+## III
+
+Por fim, alcançou com as mãos o degrau da escada em que repousava o pé do carrasco, ouvindo, enquanto subia penosamente, o rugido das vozes aumentar até um volume inacreditável. Era impossível que alguém falasse de modo que ele pudesse ouvir, mas viu as mãos acima de si num gesto eloquente e compreendeu que devia virar-se. Fez isso com cautela, agarrando-se ao pé do homem, e assim ficou, meio sentado num degrau, segurando-o como podia com as duas mãos. Então sentiu uma corda passar em torno dos pulsos, aproximando-os um do outro... Enquanto se virava, o rugido das vozes diminuiu até se tornar um murmúrio; o murmúrio morreu no silêncio, e ele compreendeu e se lembrou. Era chegada a hora de falar... Pela última vez reuniu todas as suas forças. Com o silêncio repentino, a clareza voltou à sua mente, e ele se lembrou, palavra por palavra, do pequeno discurso que ensaiara tantas vezes na última semana. Decorara-o, temendo que Deus não lhe desse palavras se confiasse na inspiração do momento, que Deus não julgasse conveniente conceder-lhe sequer aquela consolação interior que fora negada a tantos santos — e sem a qual, contudo, não poderia falar do coração. Tivera razão, agora sabia: não havia consolação religiosa; não sentia nada daquele estranho êxtase que sacudia o coração e transfigurara outras mortes como a sua; não tinha nada da presença de espírito que Campion demonstrara. Via apenas o céu límpido de outubro acima de si, cortado pelos telhados orlados de cabeças (um bando de aves o atravessou lentamente quando ergueu os olhos); e, embaixo, aquele pavimento incontável de cabeças, agora imóveis como um campo de trigo numa tarde sem vento, um vislumbre do rio — o rio, lembrou-se mesmo naquele instante, que descia de Hathersage e Padley e de seu antigo lar. Mas não havia nenhuma visão manifesta, como vagamente esperara ver, nenhuma glória inimaginável surgindo devagar através dos véus em que Deus Se oculta na terra, nenhum rosto radiante sorrindo diante do seu — apenas aquela arena de rostos humanos atentos, erguidos para ele, esperando seu último sermão... Julgou ver rostos conhecidos, embora os perdesse de novo quando seus olhos prosseguiam — o sr. Barton, o velho ministro de Matstead; Dick; o sr. Bassett... Seus rostos pareciam aterrorizados... Contudo, isso já não lhe dizia respeito.
+
+Quando ia falar, sentiu mãos em torno do pescoço e depois o toque de uma corda que lhe passou pelo rosto. Por um instante indescritível, o terror o tomou; fechou os olhos e cerrou os dentes. O espasmo passou, e, assim que as mãos se retiraram, começou:
+
+* * * * *
+
+“Boa gente” — (ao som de sua voz, aguda e entrecortada, o silêncio tornou-se absoluto. O canto tênue de um galo, vindo de longe, do campo, chegou como um fio e cessou) — “Boa gente: morro aqui como católico, por meu sacerdócio, que agora confesso diante de todo o mundo.” (Uma agitação de cabeças e movimentos embaixo o distraiu. Mas continuou imediatamente.) “Alegaram contra mim crimes em que não tive ação nem participação, contra a vida de Sua Graça e a paz de seus domínios.”
+
+“Rezai por Sua Graça”, soou uma voz estridente abaixo dele.
+
+“Vou fazê-lo daqui a pouco... Dizem que morro por isso, por ter tomado parte em conspirações das quais nada soube até estar tudo consumado. Contudo, ofereceram-me a vida, bastando que eu me conformasse e fosse à igreja; de modo que vedes muito bem...”
+
+Uma tempestade de vozes confusas o interrompeu. Não conseguia distinguir nenhuma frase, de modo que esperou até que voltassem a cessar.
+
+“De modo que vedes muito bem”, bradou, “por que é que morro. É pela fé católica...”
+
+“Rufai os tambores! Rufai os tambores!”, gritou uma voz. Começou um rufar; mas um uivo de fera ergueu-se de toda a multidão. Quando voltou a morrer, o tambor estava em silêncio. Ele olhou para baixo, para lorde Shrewsbury, e o viu cochichando com um oficial. Então continuou:
+
+“É pela fé católica, portanto, que morro — aquela que outrora foi a fé de toda a Inglaterra — e que, rogo, um dia volte a ser sua fé. Nela vivi e nela morrerei. E rogo ainda a Deus que todos os que hoje me ouvem tenham a graça de acolhê-la como eu — como a verdadeira Religião Cristã (e nenhuma outra) — revelada por nosso Salvador Cristo.”
+
+A multidão estava de novo inteiramente quieta. Sua Senhoria acabara de cochichar e olhava para cima. Mas o padre já fizera seu pequeno sermão e julgou melhor rezar em voz alta antes que lhe faltassem as forças. Os joelhos já tremiam violentamente sob ele, e o suor tornava a jorrar-lhe do rosto, menos pelo esforço de falar do que pela dor que esse esforço lhe causava. Parecia não haver em seu corpo um só nervo que não doesse.
+
+“Peço, então, a todos os católicos que me ouvem que se unam a mim em oração... Primeiro, pela Igreja Católica de Cristo em todo o mundo, por sua paz e seu progresso... Depois, por nossa Inglaterra, pela conversão de todos os seus filhos; e, acima de tudo, por Sua Graça, minha Rainha e vossa, para que Deus a abençoe e salve neste mundo, e à sua alma eternamente no outro. Por essas e todas as outras intenções semelhantes, pedirei a todos os católicos que se unam a mim e rezem o *Pai-Nosso*; e, quando eu estiver em agonia, que rezem mais um por minha alma.”
+
+“*Pai nosso*...”
+
+De todo aquele espaço apinhado a oração se elevou, em grandes e pesadas ondas de som. Houve gritos de escárnio três ou quatro vezes, mas cada um deles foi subitamente interrompido... As ondas de som rolaram ao redor e cessaram, e o silêncio foi profundo. O padre abriu os olhos; tornou a fechá-los. Então, em voz alta, começou a clamar:
+
+“Assim como vossos braços, ó Cristo, se estenderam...”
+
+* * * * *
+
+Parou de novo, arrancado até daquele intenso ponto de concentração a que se forçava, pelo som espantoso que lhe chegou aos ouvidos. Ouvira, ao terminar o *Pai-Nosso*, um ruído que não conseguira interpretar: mas nada mais acontecera. Agora, porém, o mundo inteiro parecia gritar e oscilar: ouvia o tropel de cavalos embaixo — vozes que protestavam alto.
+
+Abriu os olhos; o clamor morreu de novo no mesmo instante... Por um momento seus olhos vagaram pelas cabeças e subiram ao céu, para ver se alguma visão... Então olhou para baixo...
+
+Contra a escada em que estava, a figura de um homem se contorcia e abraçava os degraus, de joelhos no chão. Vestia-se estranhamente, com uma espécie de roupão solto e uma touca de dormir de seda bem justa, e tinha os pés descalços. A cabeça do homem estava baixa, e o padre não podia ver-lhe o rosto. Olhou além, em busca de alguma explicação, e lá estava, inteiramente sozinha, uma jovem de capa com capuz, que ergueu para ele os grandes olhos. Quando tornou a baixar o olhar, a cabeça do homem havia tombado para trás, e o rosto o fitava, tão desfigurado por uma súplica muda que nem ele, a princípio, o reconheceu...
+
+Então viu que era seu pai e compreendeu o bastante, ao menos, para agir como padre pela última vez.
+
+Sorriu um pouco, inclinou a cabeça para a frente, como do alto de uma cruz, e falou...
+
+“*Absolvo te a peccatis tuis in nomine Patris et Filii et Spiritus Sancti*...”
+
+## VI
+
+Só voltou a despertar uma vez, depois que o estrangulamento e a escuridão passaram. Não podia ver nem ouvir nada, salvo um murmúrio pesado, que não era desagradável. Mas havia um último nó de Dor, para o qual todas as outras haviam passado, agudo e frio como água, e ficava em torno do coração.
+
+“Ó Cristo...”, sussurrou, e assim morreu.
+
+FIM
+
+Fim de Venha o Cavalete! Venha a Corda!, de Robert Hugh Benson, do Project Gutenberg

@@ -15,13 +15,19 @@
   },
   "composed": 1912,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "benson/come-rack-come-rope",
   "editions": {
     "en-US": {
       "editor": "Robert Hugh Benson (New York: P. J. Kenedy & Sons, 1912)",
       "year": 1912
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,67 +44,78 @@
     {
       "id": "preface",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "part-1",
       "title": {
-        "en-US": "Part I"
+        "en-US": "Part I",
+        "pt-BR": "Parte I"
       },
       "children": [
         {
           "id": "chapter-01",
           "title": {
-            "en-US": "Chapter I"
+            "en-US": "Chapter I",
+            "pt-BR": "Capítulo I"
           }
         },
         {
           "id": "chapter-02",
           "title": {
-            "en-US": "Chapter II"
+            "en-US": "Chapter II",
+            "pt-BR": "Capítulo II"
           }
         },
         {
           "id": "chapter-03",
           "title": {
-            "en-US": "Chapter III"
+            "en-US": "Chapter III",
+            "pt-BR": "Capítulo III"
           }
         },
         {
           "id": "chapter-04",
           "title": {
-            "en-US": "Chapter IV"
+            "en-US": "Chapter IV",
+            "pt-BR": "Capítulo IV"
           }
         },
         {
           "id": "chapter-05",
           "title": {
-            "en-US": "Chapter V"
+            "en-US": "Chapter V",
+            "pt-BR": "Capítulo V"
           }
         },
         {
           "id": "chapter-06",
           "title": {
-            "en-US": "Chapter VI"
+            "en-US": "Chapter VI",
+            "pt-BR": "Capítulo VI"
           }
         },
         {
           "id": "chapter-07",
           "title": {
-            "en-US": "Chapter VII"
+            "en-US": "Chapter VII",
+            "pt-BR": "Capítulo VII"
           }
         },
         {
           "id": "chapter-08",
           "title": {
-            "en-US": "Chapter VIII"
+            "en-US": "Chapter VIII",
+            "pt-BR": "Capítulo VIII"
           }
         },
         {
           "id": "chapter-09",
           "title": {
-            "en-US": "Chapter IX"
+            "en-US": "Chapter IX",
+            "pt-BR": "Capítulo IX"
           }
         }
       ]
@@ -106,67 +123,78 @@
     {
       "id": "part-2",
       "title": {
-        "en-US": "Part II"
+        "en-US": "Part II",
+        "pt-BR": "Parte II"
       },
       "children": [
         {
           "id": "chapter-10",
           "title": {
-            "en-US": "Chapter I"
+            "en-US": "Chapter I",
+            "pt-BR": "Capítulo I"
           }
         },
         {
           "id": "chapter-11",
           "title": {
-            "en-US": "Chapter II"
+            "en-US": "Chapter II",
+            "pt-BR": "Capítulo II"
           }
         },
         {
           "id": "chapter-12",
           "title": {
-            "en-US": "Chapter III"
+            "en-US": "Chapter III",
+            "pt-BR": "Capítulo III"
           }
         },
         {
           "id": "chapter-13",
           "title": {
-            "en-US": "Chapter IV"
+            "en-US": "Chapter IV",
+            "pt-BR": "Capítulo IV"
           }
         },
         {
           "id": "chapter-14",
           "title": {
-            "en-US": "Chapter V"
+            "en-US": "Chapter V",
+            "pt-BR": "Capítulo V"
           }
         },
         {
           "id": "chapter-15",
           "title": {
-            "en-US": "Chapter VI"
+            "en-US": "Chapter VI",
+            "pt-BR": "Capítulo VI"
           }
         },
         {
           "id": "chapter-16",
           "title": {
-            "en-US": "Chapter VII"
+            "en-US": "Chapter VII",
+            "pt-BR": "Capítulo VII"
           }
         },
         {
           "id": "chapter-17",
           "title": {
-            "en-US": "Chapter VIII"
+            "en-US": "Chapter VIII",
+            "pt-BR": "Capítulo VIII"
           }
         },
         {
           "id": "chapter-18",
           "title": {
-            "en-US": "Chapter IX"
+            "en-US": "Chapter IX",
+            "pt-BR": "Capítulo IX"
           }
         },
         {
           "id": "chapter-19",
           "title": {
-            "en-US": "Chapter X"
+            "en-US": "Chapter X",
+            "pt-BR": "Capítulo X"
           }
         }
       ]
@@ -174,55 +202,64 @@
     {
       "id": "part-3",
       "title": {
-        "en-US": "Part III"
+        "en-US": "Part III",
+        "pt-BR": "Parte III"
       },
       "children": [
         {
           "id": "chapter-20",
           "title": {
-            "en-US": "Chapter I"
+            "en-US": "Chapter I",
+            "pt-BR": "Capítulo I"
           }
         },
         {
           "id": "chapter-21",
           "title": {
-            "en-US": "Chapter II"
+            "en-US": "Chapter II",
+            "pt-BR": "Capítulo II"
           }
         },
         {
           "id": "chapter-22",
           "title": {
-            "en-US": "Chapter III"
+            "en-US": "Chapter III",
+            "pt-BR": "Capítulo III"
           }
         },
         {
           "id": "chapter-23",
           "title": {
-            "en-US": "Chapter IV"
+            "en-US": "Chapter IV",
+            "pt-BR": "Capítulo IV"
           }
         },
         {
           "id": "chapter-24",
           "title": {
-            "en-US": "Chapter V"
+            "en-US": "Chapter V",
+            "pt-BR": "Capítulo V"
           }
         },
         {
           "id": "chapter-25",
           "title": {
-            "en-US": "Chapter VI"
+            "en-US": "Chapter VI",
+            "pt-BR": "Capítulo VI"
           }
         },
         {
           "id": "chapter-26",
           "title": {
-            "en-US": "Chapter VII"
+            "en-US": "Chapter VII",
+            "pt-BR": "Capítulo VII"
           }
         },
         {
           "id": "chapter-27",
           "title": {
-            "en-US": "Chapter VIII"
+            "en-US": "Chapter VIII",
+            "pt-BR": "Capítulo VIII"
           }
         }
       ]
@@ -230,61 +267,71 @@
     {
       "id": "part-4",
       "title": {
-        "en-US": "Part IV"
+        "en-US": "Part IV",
+        "pt-BR": "Parte IV"
       },
       "children": [
         {
           "id": "chapter-28",
           "title": {
-            "en-US": "Chapter I"
+            "en-US": "Chapter I",
+            "pt-BR": "Capítulo I"
           }
         },
         {
           "id": "chapter-29",
           "title": {
-            "en-US": "Chapter II"
+            "en-US": "Chapter II",
+            "pt-BR": "Capítulo II"
           }
         },
         {
           "id": "chapter-30",
           "title": {
-            "en-US": "Chapter III"
+            "en-US": "Chapter III",
+            "pt-BR": "Capítulo III"
           }
         },
         {
           "id": "chapter-31",
           "title": {
-            "en-US": "Chapter IV"
+            "en-US": "Chapter IV",
+            "pt-BR": "Capítulo IV"
           }
         },
         {
           "id": "chapter-32",
           "title": {
-            "en-US": "Chapter V"
+            "en-US": "Chapter V",
+            "pt-BR": "Capítulo V"
           }
         },
         {
           "id": "chapter-33",
           "title": {
-            "en-US": "Chapter VI"
+            "en-US": "Chapter VI",
+            "pt-BR": "Capítulo VI"
           }
         },
         {
           "id": "chapter-34",
           "title": {
-            "en-US": "Chapter VII"
+            "en-US": "Chapter VII",
+            "pt-BR": "Capítulo VII"
           }
         },
         {
           "id": "chapter-35",
           "title": {
-            "en-US": "Chapter VIII"
+            "en-US": "Chapter VIII",
+            "pt-BR": "Capítulo VIII"
           }
         },
         {
           "id": "chapter-36",
           "title": {
-            "en-US": "Chapter IX"
+            "en-US": "Chapter IX",
+            "pt-BR": "Capítulo IX"
           }
         }
       ]
