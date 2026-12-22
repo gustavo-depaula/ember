@@ -14,17 +14,23 @@
   "description": {
     "fr-FR": "Réponse de Dom Guéranger (1870), à la veille du concile du Vatican, au livre de Mgr Maret, évêque de Sura, Du Concile général et de la paix religieuse : neuf préjugés contre ce livre, puis l’étude de l’infaillibilité personnelle du pontife romain comme dogme, avec le bref de Pie IX et des appendices. En opuscules : les trois Défenses de l’Église romaine contre le P. Gratry, et les deux écrits sur la définition de l’infaillibilité (réponse à Mgr Dupanloup, réponse aux dernières objections). Deuxième édition, Paris, Palmé, 1870.",
     "en-US": "Dom Guéranger’s reply (1870), on the eve of the Vatican Council, to Mgr Maret’s book Du Concile général et de la paix religieuse: nine prejudices against that book, then a study of the personal infallibility of the Roman pontiff as a dogma, with the brief of Pius IX and appendices. As pamphlets: the three Defences of the Roman Church against Fr Gratry and the two writings on the definition of infallibility (reply to Mgr Dupanloup, reply to the last objections). Second edition, Paris, Palmé, 1870.",
-    "pt-BR": "Resposta de Dom Guéranger (1870), às vésperas do Concílio do Vaticano, ao livro de Mons. Maret, Du Concile général et de la paix religieuse: nove preconceitos contra esse livro, depois o estudo da infalibilidade pessoal do pontífice romano como dogma, com o breve de Pio IX e apêndices. Como opúsculos: as três Defesas da Igreja romana contra o P. Gratry e os dois escritos sobre a definição da infalibilidade (resposta a Mons. Dupanloup, resposta às últimas objeções). Segunda edição, Paris, Palmé, 1870."
+    "pt-BR": "Resposta de Dom Guéranger (1870), às vésperas do Concílio do Vaticano, ao livro de Mons. Maret, bispo de Sura, Du Concile général et de la paix religieuse: nove preconceitos contra esse livro, depois o estudo da infalibilidade pessoal do pontífice romano como dogma, com o breve de Pio IX e apêndices. Como opúsculos: as três Defesas da Igreja romana contra o P. Gratry e os dois escritos sobre a definição da infalibilidade (resposta a Mons. Dupanloup, resposta às últimas objeções). Segunda edição, Paris, Palmé, 1870."
   },
   "composed": "1870",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "gueranger/monarchie-pontificale",
   "editions": {
     "fr-FR": {
       "editor": "Palmé (Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,122 +47,142 @@
     {
       "id": "bref-pie-ix",
       "title": {
-        "fr-FR": "Bref de N. S. P. le pape Pie IX (12 mars 1870)"
+        "fr-FR": "Bref de N. S. P. le pape Pie IX (12 mars 1870)",
+        "pt-BR": "Breve de Nosso Santíssimo Padre, o papa Pio IX (12 de março de 1870)"
       }
     },
     {
       "id": "preface",
       "title": {
-        "fr-FR": "Préface"
+        "fr-FR": "Préface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "introduction",
       "title": {
-        "fr-FR": "Introduction"
+        "fr-FR": "Introduction",
+        "pt-BR": "Introdução"
       }
     },
     {
       "id": "prejuge-1",
       "title": {
-        "fr-FR": "Premier préjugé. L’auteur semble supposer un état de guerre qui n’existe pas"
+        "fr-FR": "Premier préjugé. L’auteur semble supposer un état de guerre qui n’existe pas",
+        "pt-BR": "Primeiro preconceito. O autor parece supor um estado de guerra que não existe"
       }
     },
     {
       "id": "prejuge-2",
       "title": {
-        "fr-FR": "Deuxième préjugé. L’auteur n’a pas suffisamment connu la situation respective des deux Écoles qu’il oppose avec raison l’une à l’autre"
+        "fr-FR": "Deuxième préjugé. L’auteur n’a pas suffisamment connu la situation respective des deux Écoles qu’il oppose avec raison l’une à l’autre",
+        "pt-BR": "Segundo preconceito. O autor não conheceu suficientemente a situação respectiva das duas Escolas que com razão contrapõe uma à outra"
       }
     },
     {
       "id": "prejuge-3",
       "title": {
-        "fr-FR": "Troisième préjugé. L’auteur, dans l’examen théologique des questions, procède d’une manière qui ne saurait conduire à une conclusion sûre"
+        "fr-FR": "Troisième préjugé. L’auteur, dans l’examen théologique des questions, procède d’une manière qui ne saurait conduire à une conclusion sûre",
+        "pt-BR": "Terceiro preconceito. O autor, no exame teológico das questões, procede de uma maneira que não pode conduzir a uma conclusão segura"
       }
     },
     {
       "id": "prejuge-4",
       "title": {
-        "fr-FR": "Quatrième préjugé. L’auteur n’a pas tenu compte du seul véritable point de la question"
+        "fr-FR": "Quatrième préjugé. L’auteur n’a pas tenu compte du seul véritable point de la question",
+        "pt-BR": "Quarto preconceito. O autor não levou em conta o único verdadeiro ponto da questão"
       }
     },
     {
       "id": "prejuge-5",
       "title": {
-        "fr-FR": "Cinquième préjugé. L’auteur ne semble pas posséder la notion complète du Concile œcuménique"
+        "fr-FR": "Cinquième préjugé. L’auteur ne semble pas posséder la notion complète du Concile œcuménique",
+        "pt-BR": "Quinto preconceito. O autor não parece possuir a noção completa do Concílio ecumênico"
       }
     },
     {
       "id": "prejuge-6",
       "title": {
-        "fr-FR": "Sixième préjugé. L’auteur applique à l’Église les conditions des gouvernements humains"
+        "fr-FR": "Sixième préjugé. L’auteur applique à l’Église les conditions des gouvernements humains",
+        "pt-BR": "Sexto preconceito. O autor aplica à Igreja as condições dos governos humanos"
       }
     },
     {
       "id": "prejuge-7",
       "title": {
-        "fr-FR": "Septième préjugé. L’esprit du livre semble dirigé en sens inverse d’une des vérités de la foi"
+        "fr-FR": "Septième préjugé. L’esprit du livre semble dirigé en sens inverse d’une des vérités de la foi",
+        "pt-BR": "Sétimo preconceito. O espírito do livro parece orientar-se em sentido contrário a uma das verdades da fé"
       }
     },
     {
       "id": "prejuge-8",
       "title": {
-        "fr-FR": "Huitième préjugé. L’auteur se contredit plus d’une fois dans le cours de son livre"
+        "fr-FR": "Huitième préjugé. L’auteur se contredit plus d’une fois dans le cours de son livre",
+        "pt-BR": "Oitavo preconceito. O autor se contradiz mais de uma vez ao longo de seu livro"
       }
     },
     {
       "id": "prejuge-9",
       "title": {
-        "fr-FR": "Neuvième préjugé. L’auteur n’est pas toujours exact sur les faits historiques"
+        "fr-FR": "Neuvième préjugé. L’auteur n’est pas toujours exact sur les faits historiques",
+        "pt-BR": "Nono preconceito. O autor nem sempre é exato quanto aos fatos históricos"
       }
     },
     {
       "id": "infaillibilite-dogme",
       "title": {
-        "fr-FR": "L’infaillibilité personnelle du pontife romain peut-elle être l’objet d’une définition doctrinale qui en fasse un dogme de foi catholique ?"
+        "fr-FR": "L’infaillibilité personnelle du pontife romain peut-elle être l’objet d’une définition doctrinale qui en fasse un dogme de foi catholique ?",
+        "pt-BR": "A infalibilidade pessoal do pontífice romano pode ser objeto de uma definição doutrinal que a torne um dogma de fé católica?"
       }
     },
     {
       "id": "appendices",
       "title": {
-        "fr-FR": "Appendices"
+        "fr-FR": "Appendices",
+        "pt-BR": "Apêndices"
       }
     },
     {
       "id": "opuscula",
       "title": {
         "fr-FR": "Opuscules de 1870",
-        "en-US": "Pamphlets of 1870"
+        "en-US": "Pamphlets of 1870",
+        "pt-BR": "Opúsculos de 1870"
       },
       "children": [
         {
           "id": "gratry-1",
           "title": {
-            "fr-FR": "Défense de l’Église romaine contre les accusations du R. P. Gratry (première lettre)"
+            "fr-FR": "Défense de l’Église romaine contre les accusations du R. P. Gratry (première lettre)",
+            "pt-BR": "Defesa da Igreja romana contra as acusações do Rev. P. Gratry (primeira carta)"
           }
         },
         {
           "id": "gratry-2",
           "title": {
-            "fr-FR": "Deuxième défense de l’Église romaine contre les accusations du R. P. Gratry"
+            "fr-FR": "Deuxième défense de l’Église romaine contre les accusations du R. P. Gratry",
+            "pt-BR": "Segunda defesa da Igreja romana contra as acusações do Rev. P. Gratry"
           }
         },
         {
           "id": "gratry-3",
           "title": {
-            "fr-FR": "Troisième défense de l’Église romaine contre les accusations du R. P. Gratry"
+            "fr-FR": "Troisième défense de l’Église romaine contre les accusations du R. P. Gratry",
+            "pt-BR": "Terceira defesa da Igreja romana contra as acusações do Rev. P. Gratry"
           }
         },
         {
           "id": "definition-infaillibilite",
           "title": {
-            "fr-FR": "De la définition de l’infaillibilité papale, à propos de la lettre de Mgr d’Orléans à Mgr de Malines"
+            "fr-FR": "De la définition de l’infaillibilité papale, à propos de la lettre de Mgr d’Orléans à Mgr de Malines",
+            "pt-BR": "Da definição da infalibilidade papal, a propósito da carta do bispo de Orléans ao arcebispo de Malines"
           }
         },
         {
           "id": "reponse-objections",
           "title": {
-            "fr-FR": "Réponses aux dernières objections contre la définition de l’infaillibilité du pontife romain"
+            "fr-FR": "Réponses aux dernières objections contre la définition de l’infaillibilité du pontife romain",
+            "pt-BR": "Respostas às últimas objeções contra a definição da infalibilidade do pontífice romano"
           }
         }
       ]
