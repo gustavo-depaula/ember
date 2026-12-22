@@ -12,17 +12,23 @@
   },
   "description": {
     "en-US": "Twenty sermons of Bernard for Advent, Christmas Eve, Christmas Day and the Circumcision, in the English of a priest of Mount Melleray (Dublin, 1921), the first volume of his Sermons for the Seasons and Principal Festivals of the Year. The translator arranges and divides the sermons by the liturgical calendar, so this is a separate book of the same work as the Latin Sermones de tempore.",
-    "pt-BR": "Sermões de São Bernardo na tradução inglesa de um sacerdote de Mount Melleray (Dublin)."
+    "pt-BR": "Vinte sermões de São Bernardo para o Advento, a Vigília de Natal, o dia de Natal e a Circuncisão, na tradução inglesa de um sacerdote de Mount Melleray (Dublin, 1921), primeiro volume dos seus Sermons for the Seasons and Principal Festivals of the Year. O tradutor ordena e divide os sermões segundo o calendário litúrgico; por isso este é um livro à parte da mesma obra que os Sermones de tempore latinos."
   },
   "composed": "c. 1135-1153",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bernard/sermones-de-tempore",
   "editions": {
     "en-US": {
       "translator": "A priest of Mount Melleray (Ailbe Luddy)",
       "year": 1921
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,133 +45,155 @@
     {
       "id": "s01",
       "title": {
-        "en-US": "First Sermon for Advent: On the Coming of Christ and the Circumstances Which Attended it"
+        "en-US": "First Sermon for Advent: On the Coming of Christ and the Circumstances Which Attended it",
+        "pt-BR": "Primeiro sermão do Advento: Sobre a vinda de Cristo e as circunstâncias que a acompanharam"
       }
     },
     {
       "id": "s02",
       "title": {
-        "en-US": "Second Sermon for Advent: On the Words of the Prophet Isaias to King Achaz"
+        "en-US": "Second Sermon for Advent: On the Words of the Prophet Isaias to King Achaz",
+        "pt-BR": "Segundo sermão do Advento: Sobre as palavras do profeta Isaías ao rei Acaz"
       }
     },
     {
       "id": "s03",
       "title": {
-        "en-US": "Third Sermon for Advent: On the Three Advents of the Lord, and the Seven Pillars Which We Ought to Erect Within Us"
+        "en-US": "Third Sermon for Advent: On the Three Advents of the Lord, and the Seven Pillars Which We Ought to Erect Within Us",
+        "pt-BR": "Terceiro sermão do Advento: Sobre os três adventos do Senhor e as sete colunas que devemos erguer dentro de nós"
       }
     },
     {
       "id": "s04",
       "title": {
-        "en-US": "Fourth Sermon for Advent: On True and False Virtue and That Our Virtues Must be Modelled on the Virtues of Christ. Length of Days is in (his) Right Hand, and in (his) Left Hand"
+        "en-US": "Fourth Sermon for Advent: On True and False Virtue and That Our Virtues Must be Modelled on the Virtues of Christ. Length of Days is in (his) Right Hand, and in (his) Left Hand",
+        "pt-BR": "Quarto sermão do Advento: Sobre a virtude verdadeira e a falsa, e como as nossas virtudes devem modelar-se pelas virtudes de Cristo. “A duração dos dias está na (sua) mão direita, e na (sua) mão esquerda”"
       }
     },
     {
       "id": "s05",
       "title": {
-        "en-US": "Fifth Sermon for Advent: On the Second and Secret Advent, and How We Are to Keep the Words of Christ"
+        "en-US": "Fifth Sermon for Advent: On the Second and Secret Advent, and How We Are to Keep the Words of Christ",
+        "pt-BR": "Quinto sermão do Advento: Sobre o segundo e secreto advento, e como devemos guardar as palavras de Cristo"
       }
     },
     {
       "id": "s06",
       "title": {
-        "en-US": "Sixth Sermon for Advent: On the Glorification of the Body, and How it Must be Merited"
+        "en-US": "Sixth Sermon for Advent: On the Glorification of the Body, and How it Must be Merited",
+        "pt-BR": "Sexto sermão do Advento: Sobre a glorificação do corpo e como se deve merecê-la"
       }
     },
     {
       "id": "s07",
       "title": {
-        "en-US": "Seventh Sermon for Advent: On Our Threefold Need of Christ. If God be for Us, Who is Against Us ?’’—rom. Viii. 31"
+        "en-US": "Seventh Sermon for Advent: On Our Threefold Need of Christ. If God be for Us, Who is Against Us ?’’—rom. Viii. 31",
+        "pt-BR": "Sétimo sermão do Advento: Sobre a nossa tríplice necessidade de Cristo. “Se Deus é por nós, quem será contra nós?” — Romanos 8:31"
       }
     },
     {
       "id": "s08",
       "title": {
-        "en-US": "First Sermon for Christmas Eve: On the Three Benefits Which We Owe to the Birth of Christ"
+        "en-US": "First Sermon for Christmas Eve: On the Three Benefits Which We Owe to the Birth of Christ",
+        "pt-BR": "Primeiro sermão da Vigília de Natal: Sobre os três benefícios que devemos ao nascimento de Cristo"
       }
     },
     {
       "id": "s09",
       "title": {
-        "en-US": "Second Sermon for Christmas Eve: On the Spiritual Jews and the Spiritual Jerusalem"
+        "en-US": "Second Sermon for Christmas Eve: On the Spiritual Jews and the Spiritual Jerusalem",
+        "pt-BR": "Segundo sermão da Vigília de Natal: Sobre os judeus espirituais e a Jerusalém espiritual"
       }
     },
     {
       "id": "s10",
       "title": {
-        "en-US": "Third Sermon for Christmas Eve: On the Three Days, the Three Watches, the Three Winds, and the Three Unions"
+        "en-US": "Third Sermon for Christmas Eve: On the Three Days, the Three Watches, the Three Winds, and the Three Unions",
+        "pt-BR": "Terceiro sermão da Vigília de Natal: Sobre os três dias, as três vigílias, os três ventos e as três uniões"
       }
     },
     {
       "id": "s11",
       "title": {
-        "en-US": "Fourth Sermon for Christmas Eve: On the Spiritual Riches Which Christ Brought on Earth. Length of Days is in (his) Right Hand and in (his) Left Hand Riches and Glory.’’—prov. Iii. 16"
+        "en-US": "Fourth Sermon for Christmas Eve: On the Spiritual Riches Which Christ Brought on Earth. Length of Days is in (his) Right Hand and in (his) Left Hand Riches and Glory.’’—prov. Iii. 16",
+        "pt-BR": "Quarto sermão da Vigília de Natal: Sobre as riquezas espirituais que Cristo trouxe à terra. “A duração dos dias está na (sua) mão direita, e na (sua) mão esquerda riquezas e glória” — Provérbios 3:16"
       }
     },
     {
       "id": "s12",
       "title": {
-        "en-US": "Fifth Sermon for Christmas Eve: On the Manner in Which We Must Prepare and Sanctify Ourselves for the Vision of God"
+        "en-US": "Fifth Sermon for Christmas Eve: On the Manner in Which We Must Prepare and Sanctify Ourselves for the Vision of God",
+        "pt-BR": "Quinto sermão da Vigília de Natal: Sobre o modo como devemos preparar-nos e santificar-nos para a visão de Deus"
       }
     },
     {
       "id": "s13",
       "title": {
-        "en-US": "Sixth Sermon for Christmas Eve: On the Manner in Which Each of Us Should Make Himself a Bethlehem of Juda, So That Christ May be Born in His Soul"
+        "en-US": "Sixth Sermon for Christmas Eve: On the Manner in Which Each of Us Should Make Himself a Bethlehem of Juda, So That Christ May be Born in His Soul",
+        "pt-BR": "Sexto sermão da Vigília de Natal: Sobre o modo como cada um de nós deve fazer de si mesmo uma Belém de Judá, para que Cristo nasça na sua alma"
       }
     },
     {
       "id": "s14",
       "title": {
-        "en-US": "First Sermon for Christmas Day: On the Fountains of the Saviour"
+        "en-US": "First Sermon for Christmas Day: On the Fountains of the Saviour",
+        "pt-BR": "Primeiro sermão do dia de Natal: Sobre as fontes do Salvador"
       }
     },
     {
       "id": "s15",
       "title": {
-        "en-US": "Second Sermon for Christmas Day: On the Three Principal Works of God, and the Special Virtue Conspicuous in Each"
+        "en-US": "Second Sermon for Christmas Day: On the Three Principal Works of God, and the Special Virtue Conspicuous in Each",
+        "pt-BR": "Segundo sermão do dia de Natal: Sobre as três principais obras de Deus e a virtude especial que resplandece em cada uma"
       }
     },
     {
       "id": "s16",
       "title": {
-        "en-US": "Third Sermon for Christmas Day: On the Place, Time, and Other Circumstances of the Nativity"
+        "en-US": "Third Sermon for Christmas Day: On the Place, Time, and Other Circumstances of the Nativity",
+        "pt-BR": "Terceiro sermão do dia de Natal: Sobre o lugar, o tempo e as outras circunstâncias da Natividade"
       }
     },
     {
       "id": "s17",
       "title": {
-        "en-US": "Fourth Sermon for Christmas Day"
+        "en-US": "Fourth Sermon for Christmas Day",
+        "pt-BR": "Quarto sermão do dia de Natal"
       }
     },
     {
       "id": "s18",
       "title": {
-        "en-US": "Fifth Sermon for Christmas Day: On Man’s Twofold Misery and the Twofold Mercy of God, and on the Consolation Which the Poor Find in the Nativity"
+        "en-US": "Fifth Sermon for Christmas Day: On Man’s Twofold Misery and the Twofold Mercy of God, and on the Consolation Which the Poor Find in the Nativity",
+        "pt-BR": "Quinto sermão do dia de Natal: Sobre a dupla miséria do homem e a dupla misericórdia de Deus, e sobre a consolação que os pobres encontram na Natividade"
       }
     },
     {
       "id": "s19",
       "title": {
-        "en-US": "Sermon for the Feast of the Holy Innocents: On the Three Kinds of Sanctity or Martyr- Dom, Represented by St. Stephen, St. John Evangelist, and the Holy Innocents"
+        "en-US": "Sermon for the Feast of the Holy Innocents: On the Three Kinds of Sanctity or Martyr- Dom, Represented by St. Stephen, St. John Evangelist, and the Holy Innocents",
+        "pt-BR": "Sermão da festa dos Santos Inocentes: Sobre as três espécies de santidade ou de martírio, representadas por Santo Estêvão, São João Evangelista e os Santos Inocentes"
       }
     },
     {
       "id": "s20",
       "title": {
-        "en-US": "First Sermon for the Feast of Circumcision: On the Different Kinds of Circumcision ; on the Name of Salvation and the Three Witnesses"
+        "en-US": "First Sermon for the Feast of Circumcision: On the Different Kinds of Circumcision ; on the Name of Salvation and the Three Witnesses",
+        "pt-BR": "Primeiro sermão da festa da Circuncisão: Sobre as diferentes espécies de circuncisão; sobre o nome de salvação e as três testemunhas"
       }
     },
     {
       "id": "s21",
       "title": {
-        "en-US": "Second Sermon for the Feast of Circumcision: On the Manner in Which the Name of Jesus Has Been Poured Out in the Saviour’s Other Titles"
+        "en-US": "Second Sermon for the Feast of Circumcision: On the Manner in Which the Name of Jesus Has Been Poured Out in the Saviour’s Other Titles",
+        "pt-BR": "Segundo sermão da festa da Circuncisão: Sobre o modo como o nome de Jesus foi derramado nos outros títulos do Salvador"
       }
     },
     {
       "id": "s22",
       "title": {
-        "en-US": "Sermon for the Octave of the Feast of Circumcision: On the Eight Mystical Days of the Soul’s Progress"
+        "en-US": "Sermon for the Octave of the Feast of Circumcision: On the Eight Mystical Days of the Soul’s Progress",
+        "pt-BR": "Sermão da oitava da festa da Circuncisão: Sobre os oito dias místicos do progresso da alma"
       }
     }
   ]
