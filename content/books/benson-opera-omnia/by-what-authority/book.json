@@ -15,13 +15,19 @@
   },
   "composed": 1904,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "benson/by-what-authority",
   "editions": {
     "en-US": {
       "editor": "Robert Hugh Benson (London: Isbister, 1904)",
       "year": 1904
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,79 +44,92 @@
     {
       "id": "part-1",
       "title": {
-        "en-US": "Part I"
+        "en-US": "Part I",
+        "pt-BR": "Parte I"
       },
       "children": [
         {
           "id": "chapter-01",
           "title": {
-            "en-US": "Chapter I. The Situation"
+            "en-US": "Chapter I. The Situation",
+            "pt-BR": "Capítulo I. A Situação"
           }
         },
         {
           "id": "chapter-02",
           "title": {
-            "en-US": "Chapter II. The Hall and the House"
+            "en-US": "Chapter II. The Hall and the House",
+            "pt-BR": "Capítulo II. A Casa Senhorial e a Casa da Viúva"
           }
         },
         {
           "id": "chapter-03",
           "title": {
-            "en-US": "Chapter III. London Town"
+            "en-US": "Chapter III. London Town",
+            "pt-BR": "Capítulo III. A Cidade de Londres"
           }
         },
         {
           "id": "chapter-04",
           "title": {
-            "en-US": "Chapter IV. Mary Corbet"
+            "en-US": "Chapter IV. Mary Corbet",
+            "pt-BR": "Capítulo IV. Mary Corbet"
           }
         },
         {
           "id": "chapter-05",
           "title": {
-            "en-US": "Chapter V. A Rider from London"
+            "en-US": "Chapter V. A Rider from London",
+            "pt-BR": "Capítulo V. Um Cavaleiro de Londres"
           }
         },
         {
           "id": "chapter-06",
           "title": {
-            "en-US": "Chapter VI. Mr. Stewart"
+            "en-US": "Chapter VI. Mr. Stewart",
+            "pt-BR": "Capítulo VI. O Sr. Stewart"
           }
         },
         {
           "id": "chapter-07",
           "title": {
-            "en-US": "Chapter VII. The Door in the Garden-wall"
+            "en-US": "Chapter VII. The Door in the Garden-wall",
+            "pt-BR": "Capítulo VII. A Porta no Muro do Jardim"
           }
         },
         {
           "id": "chapter-08",
           "title": {
-            "en-US": "Chapter VIII. The Taking of Mr. Stewart"
+            "en-US": "Chapter VIII. The Taking of Mr. Stewart",
+            "pt-BR": "Capítulo VIII. A Prisão do Sr. Stewart"
           }
         },
         {
           "id": "chapter-09",
           "title": {
-            "en-US": "Chapter IX. Village Justice"
+            "en-US": "Chapter IX. Village Justice",
+            "pt-BR": "Capítulo IX. A Justiça da Aldeia"
           }
         },
         {
           "id": "chapter-10",
           "title": {
-            "en-US": "Chapter X. A Confessor"
+            "en-US": "Chapter X. A Confessor",
+            "pt-BR": "Capítulo X. Um Confessor"
           }
         },
         {
           "id": "chapter-11",
           "title": {
-            "en-US": "Chapter XI. Master Calvin"
+            "en-US": "Chapter XI. Master Calvin",
+            "pt-BR": "Capítulo XI. Mestre Calvino"
           }
         },
         {
           "id": "chapter-12",
           "title": {
-            "en-US": "Chapter XII. A Winding-up"
+            "en-US": "Chapter XII. A Winding-up",
+            "pt-BR": "Capítulo XII. Um Desfecho"
           }
         }
       ]
@@ -118,91 +137,106 @@
     {
       "id": "part-2",
       "title": {
-        "en-US": "Part II"
+        "en-US": "Part II",
+        "pt-BR": "Parte II"
       },
       "children": [
         {
           "id": "chapter-13",
           "title": {
-            "en-US": "Chapter I. Anthony in London"
+            "en-US": "Chapter I. Anthony in London",
+            "pt-BR": "Capítulo I. Anthony em Londres"
           }
         },
         {
           "id": "chapter-14",
           "title": {
-            "en-US": "Chapter II. Some New Lessons"
+            "en-US": "Chapter II. Some New Lessons",
+            "pt-BR": "Capítulo II. Algumas Lições Novas"
           }
         },
         {
           "id": "chapter-15",
           "title": {
-            "en-US": "Chapter III. Hubert's Return"
+            "en-US": "Chapter III. Hubert's Return",
+            "pt-BR": "Capítulo III. O Regresso de Hubert"
           }
         },
         {
           "id": "chapter-16",
           "title": {
-            "en-US": "Chapter IV. A Counter-march"
+            "en-US": "Chapter IV. A Counter-march",
+            "pt-BR": "Capítulo IV. Uma Contramarcha"
           }
         },
         {
           "id": "chapter-17",
           "title": {
-            "en-US": "Chapter V. The Coming of the Jesuits"
+            "en-US": "Chapter V. The Coming of the Jesuits",
+            "pt-BR": "Capítulo V. A Chegada dos Jesuítas"
           }
         },
         {
           "id": "chapter-18",
           "title": {
-            "en-US": "Chapter VI. Some Contrasts"
+            "en-US": "Chapter VI. Some Contrasts",
+            "pt-BR": "Capítulo VI. Alguns Contrastes"
           }
         },
         {
           "id": "chapter-19",
           "title": {
-            "en-US": "Chapter VII. A Message from the City"
+            "en-US": "Chapter VII. A Message from the City",
+            "pt-BR": "Capítulo VII. Uma Mensagem da City"
           }
         },
         {
           "id": "chapter-20",
           "title": {
-            "en-US": "Chapter VIII. The Massing-house"
+            "en-US": "Chapter VIII. The Massing-house",
+            "pt-BR": "Capítulo VIII. A Casa de Missa"
           }
         },
         {
           "id": "chapter-21",
           "title": {
-            "en-US": "Chapter IX. From Fulham to Greenwich"
+            "en-US": "Chapter IX. From Fulham to Greenwich",
+            "pt-BR": "Capítulo IX. De Fulham a Greenwich"
           }
         },
         {
           "id": "chapter-22",
           "title": {
-            "en-US": "Chapter X. The Appeal to Cæsar"
+            "en-US": "Chapter X. The Appeal to Cæsar",
+            "pt-BR": "Capítulo X. O Apelo a César"
           }
         },
         {
           "id": "chapter-23",
           "title": {
-            "en-US": "Chapter XI. A Station of the Cross"
+            "en-US": "Chapter XI. A Station of the Cross",
+            "pt-BR": "Capítulo XI. Uma Estação da Via-Sacra"
           }
         },
         {
           "id": "chapter-24",
           "title": {
-            "en-US": "Chapter XII. A Strife of Tongues"
+            "en-US": "Chapter XII. A Strife of Tongues",
+            "pt-BR": "Capítulo XII. Uma Disputa de Línguas"
           }
         },
         {
           "id": "chapter-25",
           "title": {
-            "en-US": "Chapter XIII. The Spiritual Exercises"
+            "en-US": "Chapter XIII. The Spiritual Exercises",
+            "pt-BR": "Capítulo XIII. Os Exercícios Espirituais"
           }
         },
         {
           "id": "chapter-26",
           "title": {
-            "en-US": "Chapter XIV. Easter Day"
+            "en-US": "Chapter XIV. Easter Day",
+            "pt-BR": "Capítulo XIV. O Dia de Páscoa"
           }
         }
       ]
@@ -210,97 +244,113 @@
     {
       "id": "part-3",
       "title": {
-        "en-US": "Part III"
+        "en-US": "Part III",
+        "pt-BR": "Parte III"
       },
       "children": [
         {
           "id": "chapter-27",
           "title": {
-            "en-US": "Chapter I. The Coming of Spain"
+            "en-US": "Chapter I. The Coming of Spain",
+            "pt-BR": "Capítulo I. A Chegada da Espanha"
           }
         },
         {
           "id": "chapter-28",
           "title": {
-            "en-US": "Chapter II. Men of War and Peace"
+            "en-US": "Chapter II. Men of War and Peace",
+            "pt-BR": "Capítulo II. Homens de Guerra e de Paz"
           }
         },
         {
           "id": "chapter-29",
           "title": {
-            "en-US": "Chapter III. Home-coming"
+            "en-US": "Chapter III. Home-coming",
+            "pt-BR": "Capítulo III. O Regresso ao Lar"
           }
         },
         {
           "id": "chapter-30",
           "title": {
-            "en-US": "Chapter IV. Stanfield Place"
+            "en-US": "Chapter IV. Stanfield Place",
+            "pt-BR": "Capítulo IV. Stanfield Place"
           }
         },
         {
           "id": "chapter-31",
           "title": {
-            "en-US": "Chapter V. Joseph Lackington"
+            "en-US": "Chapter V. Joseph Lackington",
+            "pt-BR": "Capítulo V. Joseph Lackington"
           }
         },
         {
           "id": "chapter-32",
           "title": {
-            "en-US": "Chapter VI. A Departure"
+            "en-US": "Chapter VI. A Departure",
+            "pt-BR": "Capítulo VI. Uma Partida"
           }
         },
         {
           "id": "chapter-33",
           "title": {
-            "en-US": "Chapter VII. Northern Religion"
+            "en-US": "Chapter VII. Northern Religion",
+            "pt-BR": "Capítulo VII. A Religião do Norte"
           }
         },
         {
           "id": "chapter-34",
           "title": {
-            "en-US": "Chapter VIII. In Stanstead Woods"
+            "en-US": "Chapter VIII. In Stanstead Woods",
+            "pt-BR": "Capítulo VIII. Nos Bosques de Stanstead"
           }
         },
         {
           "id": "chapter-35",
           "title": {
-            "en-US": "Chapter IX. The Alarm"
+            "en-US": "Chapter IX. The Alarm",
+            "pt-BR": "Capítulo IX. O Alarme"
           }
         },
         {
           "id": "chapter-36",
           "title": {
-            "en-US": "Chapter X. The Passage to the Garden-house"
+            "en-US": "Chapter X. The Passage to the Garden-house",
+            "pt-BR": "Capítulo X. A Passagem para o Pavilhão do Jardim"
           }
         },
         {
           "id": "chapter-37",
           "title": {
-            "en-US": "Chapter XI. The Garden-house"
+            "en-US": "Chapter XI. The Garden-house",
+            "pt-BR": "Capítulo XI. O Pavilhão do Jardim"
           }
         },
         {
           "id": "chapter-38",
           "title": {
-            "en-US": "Chapter XII. The Night-ride"
+            "en-US": "Chapter XII. The Night-ride",
+            "pt-BR": "Capítulo XII. A Cavalgada Noturna"
           }
         },
         {
           "id": "chapter-39",
           "title": {
-            "en-US": "Chapter XIII. In Prison"
+            "en-US": "Chapter XIII. In Prison",
+            "pt-BR": "Capítulo XIII. Na Prisão"
           }
         },
         {
           "id": "chapter-40",
           "title": {
-            "en-US": "Chapter XIV. An Open Door"
+            "en-US": "Chapter XIV. An Open Door",
+            "pt-BR": "Capítulo XIV. Uma Porta Aberta"
           }
         },
         {
           "id": "chapter-41",
           "title": {
-            "en-US": "Chapter XV. The Rolling of the Stone"
+            "en-US": "Chapter XV. The Rolling of the Stone",
+            "pt-BR": "Capítulo XV. O Rolar da Pedra"
           }
         }
       ]
