@@ -12,19 +12,25 @@
     "pt-BR": "São Boaventura"
   },
   "description": {
-    "la": "Septem collationes de decem praeceptis Decalogi, Parisiis anno 1267 habitae. Textus ex editione Quaracchi (Opera omnia V, 1891), ex scanno OCR, sine notis criticis.",
+    "la": "Septem collationes de decem praeceptis Decalogi, Parisiis anno 1267 habitae. Textus ex editione Quaracchi (Opera omnia V, 1891), ex scanno OCR, sine notis criticis. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
     "en-US": "Seven collations on the Ten Commandments, preached at Paris in Lent 1267. The text is the Quaracchi edition (Opera omnia V, 1891) from an OCR scan, without the editors’ critical notes.",
     "pt-BR": "Sete colações sobre os dez mandamentos, pregadas em Paris na Quaresma de 1267."
   },
   "composed": "1267",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/collationes-de-decem-praeceptis",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1891
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,43 +47,50 @@
     {
       "id": "c01",
       "title": {
-        "la": "Collatio I"
+        "la": "Collatio I",
+        "pt-BR": "Colação I"
       }
     },
     {
       "id": "c02",
       "title": {
-        "la": "Collatio II"
+        "la": "Collatio II",
+        "pt-BR": "Colação II"
       }
     },
     {
       "id": "c03",
       "title": {
-        "la": "Collatio III"
+        "la": "Collatio III",
+        "pt-BR": "Colação III"
       }
     },
     {
       "id": "c04",
       "title": {
-        "la": "Collatio IV"
+        "la": "Collatio IV",
+        "pt-BR": "Colação IV"
       }
     },
     {
       "id": "c05",
       "title": {
-        "la": "Collatio V"
+        "la": "Collatio V",
+        "pt-BR": "Colação V"
       }
     },
     {
       "id": "c06",
       "title": {
-        "la": "Collatio VI"
+        "la": "Collatio VI",
+        "pt-BR": "Colação VI"
       }
     },
     {
       "id": "c07",
       "title": {
-        "la": "Collatio VII"
+        "la": "Collatio VII",
+        "pt-BR": "Colação VII"
       }
     }
   ]
