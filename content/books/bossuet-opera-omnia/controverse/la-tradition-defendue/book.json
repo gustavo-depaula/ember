@@ -18,13 +18,19 @@
   },
   "composed": "1700",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/la-tradition-defendue",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,55 +47,64 @@
     {
       "id": "premiere-partie",
       "title": {
-        "fr-FR": "Première partie : que la tradition est nécessaire pour entendre le précepte de la communion sous une ou sous deux espèces"
+        "fr-FR": "Première partie : que la tradition est nécessaire pour entendre le précepte de la communion sous une ou sous deux espèces",
+        "pt-BR": "Primeira parte: a tradição é necessária para entender o preceito da comunhão sob uma ou sob duas espécies"
       },
       "children": [
         {
           "id": "avertissement",
           "title": {
-            "fr-FR": "Avertissement"
+            "fr-FR": "Avertissement",
+            "pt-BR": "Advertência"
           }
         },
         {
           "id": "partie1-chap-001",
           "title": {
-            "fr-FR": "Chapitre Premier. Premier argument tiré du baptême par infusion ou aspersion"
+            "fr-FR": "Chapitre Premier. Premier argument tiré du baptême par infusion ou aspersion",
+            "pt-BR": "Capítulo Primeiro. Primeiro argumento tirado do batismo por infusão ou aspersão"
           }
         },
         {
           "id": "partie1-chap-002",
           "title": {
-            "fr-FR": "Chapitre II. Du baptême des petits enfants: de celui qui est donné par les hérétiques: de celui qui est donné par les simples fidèles en cas de nécessité"
+            "fr-FR": "Chapitre II. Du baptême des petits enfants: de celui qui est donné par les hérétiques: de celui qui est donné par les simples fidèles en cas de nécessité",
+            "pt-BR": "Capítulo II. Do batismo das crianças pequenas: daquele que é dado pelos hereges: daquele que é dado pelos simples fiéis em caso de necessidade"
           }
         },
         {
           "id": "partie1-chap-003",
           "title": {
-            "fr-FR": "Chapitre III. Second argument tiré de l'Eucharistie. Les protestants n'observent point dans la célébration de la Cène ce que Jésus-Christ a fait, et ils omettent plusieurs choses importantes"
+            "fr-FR": "Chapitre III. Second argument tiré de l'Eucharistie. Les protestants n'observent point dans la célébration de la Cène ce que Jésus-Christ a fait, et ils omettent plusieurs choses importantes",
+            "pt-BR": "Capítulo III. Segundo argumento tirado da Eucaristia. Os protestantes não observam na celebração da Ceia o que Jesus Cristo fez e omitem várias coisas importantes"
           }
         },
         {
           "id": "partie1-chap-004",
           "title": {
-            "fr-FR": "Chapitre IV. De la forme de l'Eucharistie: les protestants ne joignent pas la parole à l'action"
+            "fr-FR": "Chapitre IV. De la forme de l'Eucharistie: les protestants ne joignent pas la parole à l'action",
+            "pt-BR": "Capítulo IV. Da forma da Eucaristia: os protestantes não unem a palavra à ação"
           }
         },
         {
           "id": "partie1-chap-005",
           "title": {
-            "fr-FR": "Chapitre V. Que la seule tradition explique quel est le ministre de l'Eucharistie, et décide de la Communion des petits enfants"
+            "fr-FR": "Chapitre V. Que la seule tradition explique quel est le ministre de l'Eucharistie, et décide de la Communion des petits enfants",
+            "pt-BR": "Capítulo V. Só a tradição explica quem é o ministro da Eucaristia e decide sobre a Comunhão das crianças pequenas"
           }
         },
         {
           "id": "partie1-chap-006",
           "title": {
-            "fr-FR": "Chapitre VI. La Communion de ceux qui ne peuvent pas boire du vin: M. Jurieu abandonné, quoiqu'il soit le seul qui raisonne bien selon les principes communs des protestants. L'hydromel et ce qu'on mange au lieu de pain dans quelques pays, peuvent selon les protestants servir pour l'Eucharistie"
+            "fr-FR": "Chapitre VI. La Communion de ceux qui ne peuvent pas boire du vin: M. Jurieu abandonné, quoiqu'il soit le seul qui raisonne bien selon les principes communs des protestants. L'hydromel et ce qu'on mange au lieu de pain dans quelques pays, peuvent selon les protestants servir pour l'Eucharistie",
+            "pt-BR": "Capítulo VI. A Comunhão dos que não podem beber vinho: o Sr. Jurieu é abandonado, embora seja o único que raciocina bem segundo os princípios comuns dos protestantes. O hidromel e o que se come em lugar de pão em alguns países podem, segundo os protestantes, servir para a Eucaristia"
           }
         },
         {
           "id": "partie1-chap-007",
           "title": {
-            "fr-FR": "Chapitre VII. De la prière pour les morts. Tradition rapportée dans le Traité de la Communion"
+            "fr-FR": "Chapitre VII. De la prière pour les morts. Tradition rapportée dans le Traité de la Communion",
+            "pt-BR": "Capítulo VII. Da oração pelos mortos. Tradição relatada no Tratado da comunhão"
           }
         }
       ]
@@ -97,295 +112,344 @@
     {
       "id": "seconde-partie",
       "title": {
-        "fr-FR": "Seconde partie : qu’il y a toujours dans l’Église chrétienne et catholique des exemples approuvés, et une tradition constante de la communion sous une espèce"
+        "fr-FR": "Seconde partie : qu’il y a toujours dans l’Église chrétienne et catholique des exemples approuvés, et une tradition constante de la communion sous une espèce",
+        "pt-BR": "Segunda parte: sempre há na Igreja cristã e católica exemplos aprovados e uma tradição constante da comunhão sob uma espécie"
       },
       "children": [
         {
           "id": "partie2-chap-001",
           "title": {
-            "fr-FR": "Chapitre Premier. Que l'examen de la tradition est nécessaire, et qu'il n'est ni impossible ni embarrassant: histoire de la Communion sous une espèce. Que, de l'aveu de nos adversaires, elle s'est établie sans contradiction"
+            "fr-FR": "Chapitre Premier. Que l'examen de la tradition est nécessaire, et qu'il n'est ni impossible ni embarrassant: histoire de la Communion sous une espèce. Que, de l'aveu de nos adversaires, elle s'est établie sans contradiction",
+            "pt-BR": "Capítulo Primeiro. O exame da tradição é necessário e não é impossível nem embaraçoso: história da Comunhão sob uma espécie. Pela confissão de nossos adversários, ela se estabeleceu sem oposição"
           }
         },
         {
           "id": "partie2-chap-002",
           "title": {
-            "fr-FR": "Chapitre II. Décret du concile de Constance: équité de ce décret"
+            "fr-FR": "Chapitre II. Décret du concile de Constance: équité de ce décret",
+            "pt-BR": "Capítulo II. Decreto do concílio de Constança: equidade desse decreto"
           }
         },
         {
           "id": "partie2-chap-003",
           "title": {
-            "fr-FR": "Chapitre III. Il n'y a que contention dans les discours des ministres: ils rejettent l'argument dont Pierre de Dresde et Jacobel se servaient pour autoriser leur révolte"
+            "fr-FR": "Chapitre III. Il n'y a que contention dans les discours des ministres: ils rejettent l'argument dont Pierre de Dresde et Jacobel se servaient pour autoriser leur révolte",
+            "pt-BR": "Capítulo III. Só há contenda nos discursos dos ministros: rejeitam o argumento de que Pedro de Dresden e Jacobelo se serviam para legitimar sua revolta"
           }
         },
         {
           "id": "partie2-chap-004",
           "title": {
-            "fr-FR": "Chapitre IV. Mépris de Luther et des premiers réformateurs, pour les défenseurs de la Communion sous les deux espèces"
+            "fr-FR": "Chapitre IV. Mépris de Luther et des premiers réformateurs, pour les défenseurs de la Communion sous les deux espèces",
+            "pt-BR": "Capítulo IV. Desprezo de Lutero e dos primeiros reformadores pelos defensores da Comunhão sob as duas espécies"
           }
         },
         {
           "id": "partie2-chap-005",
           "title": {
-            "fr-FR": "Chapitre V. La Communion sous une ou sous deux espèces reconnue indifférente dans la Confession d’Augsbourg"
+            "fr-FR": "Chapitre V. La Communion sous une ou sous deux espèces reconnue indifférente dans la Confession d’Augsbourg",
+            "pt-BR": "Capítulo V. A Comunhão sob uma ou sob duas espécies reconhecida como indiferente na Confissão de Augsburgo"
           }
         },
         {
           "id": "partie2-chap-006",
           "title": {
-            "fr-FR": "Chapitre VI. La Communion sous une ou sous deux espèces jugée égale, dès la première antiquité, du consentement unanime de tous les chrétiens"
+            "fr-FR": "Chapitre VI. La Communion sous une ou sous deux espèces jugée égale, dès la première antiquité, du consentement unanime de tous les chrétiens",
+            "pt-BR": "Capítulo VI. A Comunhão sob uma ou sob duas espécies julgada equivalente, desde a mais remota Antiguidade, pelo consentimento unânime de todos os cristãos"
           }
         },
         {
           "id": "partie2-chap-007",
           "title": {
-            "fr-FR": "Chapitre VII. De la Communion domestique"
+            "fr-FR": "Chapitre VII. De la Communion domestique",
+            "pt-BR": "Capítulo VII. Da Comunhão doméstica"
           }
         },
         {
           "id": "partie2-chap-008",
           "title": {
-            "fr-FR": "Chapitre VIII. Pourquoi l'on a fait la réserve de l'Eucharistie plutôt sous l'espèce du pain que sous celle du vin: que les solitaires ne recevaient que l'espèce du pain"
+            "fr-FR": "Chapitre VIII. Pourquoi l'on a fait la réserve de l'Eucharistie plutôt sous l'espèce du pain que sous celle du vin: que les solitaires ne recevaient que l'espèce du pain",
+            "pt-BR": "Capítulo VIII. Por que se reservou a Eucaristia sob a espécie do pão de preferência à do vinho: os solitários só recebiam a espécie do pão"
           }
         },
         {
           "id": "partie2-chap-009",
           "title": {
-            "fr-FR": "Chapitre IX. La réserve de l'Eucharistie aussi nécessaire pour tous les fidèles, surtout dans les temps de persécution, que pour les solitaires: on ne réservait que l'espèce du pain: preuves tirées de Tertullien et de l'histoire de saint Satyre"
+            "fr-FR": "Chapitre IX. La réserve de l'Eucharistie aussi nécessaire pour tous les fidèles, surtout dans les temps de persécution, que pour les solitaires: on ne réservait que l'espèce du pain: preuves tirées de Tertullien et de l'histoire de saint Satyre",
+            "pt-BR": "Capítulo IX. A reserva da Eucaristia tão necessária para todos os fiéis, sobretudo nos tempos de perseguição, como para os solitários: só se reservava a espécie do pão: provas tiradas de Tertuliano e da história de São Sátiro"
           }
         },
         {
           "id": "partie2-chap-010",
           "title": {
-            "fr-FR": "Chapitre X. Suite des preuves de la réserve sous la seule espèce du pain: saint Optat: Jean Moschus"
+            "fr-FR": "Chapitre X. Suite des preuves de la réserve sous la seule espèce du pain: saint Optat: Jean Moschus",
+            "pt-BR": "Capítulo X. Continuação das provas da reserva sob a única espécie do pão: Santo Optato: João Mosco"
           }
         },
         {
           "id": "partie2-chap-011",
           "title": {
-            "fr-FR": "Chapitre XI. Suite: Sacramentaire de Reims; dispute du cardinal Humbert avec les Grecs"
+            "fr-FR": "Chapitre XI. Suite: Sacramentaire de Reims; dispute du cardinal Humbert avec les Grecs",
+            "pt-BR": "Capítulo XI. Continuação: Sacramentário de Reims; disputa do cardeal Humberto com os gregos"
           }
         },
         {
           "id": "partie2-chap-012",
           "title": {
-            "fr-FR": "Chapitre XII. Suite: Actes de saint Tharsice et des martyrs de Nicomédie"
+            "fr-FR": "Chapitre XII. Suite: Actes de saint Tharsice et des martyrs de Nicomédie",
+            "pt-BR": "Capítulo XII. Continuação: Atos de São Tarcísio e dos mártires de Nicomédia"
           }
         },
         {
           "id": "partie2-chap-013",
           "title": {
-            "fr-FR": "Chapitre XIII. Suite: Vie de sainte Eudoxe"
+            "fr-FR": "Chapitre XIII. Suite: Vie de sainte Eudoxe",
+            "pt-BR": "Capítulo XIII. Continuação: Vida de Santa Eudóxia"
           }
         },
         {
           "id": "partie2-chap-014",
           "title": {
-            "fr-FR": "Chapitre XIV. Communion des malades"
+            "fr-FR": "Chapitre XIV. Communion des malades",
+            "pt-BR": "Capítulo XIV. Comunhão dos doentes"
           }
         },
         {
           "id": "partie2-chap-015",
           "title": {
-            "fr-FR": "Chapitre XV. De la Réserve"
+            "fr-FR": "Chapitre XV. De la Réserve",
+            "pt-BR": "Capítulo XV. Da Reserva"
           }
         },
         {
           "id": "partie2-chap-016",
           "title": {
-            "fr-FR": "Chapitre XVI. De la Communion de saint Ambroise mourant"
+            "fr-FR": "Chapitre XVI. De la Communion de saint Ambroise mourant",
+            "pt-BR": "Capítulo XVI. Da Comunhão de Santo Ambrósio moribundo"
           }
         },
         {
           "id": "partie2-chap-017",
           "title": {
-            "fr-FR": "Chapitre XVII. Les ministres abusent de la synecdoque: deux raisons d'exclure cette figure des passages où le corps de Notre-Seigneur est nommé seul, et en particulier dans ceux où il s'agit de la Communion des mourants"
+            "fr-FR": "Chapitre XVII. Les ministres abusent de la synecdoque: deux raisons d'exclure cette figure des passages où le corps de Notre-Seigneur est nommé seul, et en particulier dans ceux où il s'agit de la Communion des mourants",
+            "pt-BR": "Capítulo XVII. Os ministros abusam da sinédoque: duas razões para excluir essa figura das passagens em que só se nomeia o corpo de Nosso Senhor, e em particular daquelas em que se trata da Comunhão dos moribundos"
           }
         },
         {
           "id": "partie2-chap-018",
           "title": {
-            "fr-FR": "Chapitre XVIII. Examen des endroits où il est parlé de la Réserve"
+            "fr-FR": "Chapitre XVIII. Examen des endroits où il est parlé de la Réserve",
+            "pt-BR": "Capítulo XVIII. Exame dos trechos em que se fala da Reserva"
           }
         },
         {
           "id": "partie2-chap-019",
           "title": {
-            "fr-FR": "Chapitre XIX. Suite de la même matière"
+            "fr-FR": "Chapitre XIX. Suite de la même matière",
+            "pt-BR": "Capítulo XIX. Continuação da mesma matéria"
           }
         },
         {
           "id": "partie2-chap-020",
           "title": {
-            "fr-FR": "Chapitre XX. Suite: examen d'un canon du deuxième concile de Tours"
+            "fr-FR": "Chapitre XX. Suite: examen d'un canon du deuxième concile de Tours",
+            "pt-BR": "Capítulo XX. Continuação: exame de um cânon do segundo concílio de Tours"
           }
         },
         {
           "id": "partie2-chap-021",
           "title": {
-            "fr-FR": "Chapitre XXI. Réflexions sur la prodigieuse opposition qui se trouve entre les premiers chrétiens et les protestants"
+            "fr-FR": "Chapitre XXI. Réflexions sur la prodigieuse opposition qui se trouve entre les premiers chrétiens et les protestants",
+            "pt-BR": "Capítulo XXI. Reflexões sobre a extraordinária oposição que existe entre os primeiros cristãos e os protestantes"
           }
         },
         {
           "id": "partie2-chap-022",
           "title": {
-            "fr-FR": "Chapitre XXII. Réponses aux objections des ministres contre la réserve de l'Eucharistie"
+            "fr-FR": "Chapitre XXII. Réponses aux objections des ministres contre la réserve de l'Eucharistie",
+            "pt-BR": "Capítulo XXII. Respostas às objeções dos ministros contra a reserva da Eucaristia"
           }
         },
         {
           "id": "partie2-chap-023",
           "title": {
-            "fr-FR": "Chapitre XXIII. Qu'on n'a jamais réservé l'Eucharistie sous l'espèce du vin: réponse aux preuves que les ministres prétendent tirer de l'antiquité"
+            "fr-FR": "Chapitre XXIII. Qu'on n'a jamais réservé l'Eucharistie sous l'espèce du vin: réponse aux preuves que les ministres prétendent tirer de l'antiquité",
+            "pt-BR": "Capítulo XXIII. Nunca se reservou a Eucaristia sob a espécie do vinho: resposta às provas que os ministros pretendem tirar da Antiguidade"
           }
         },
         {
           "id": "partie2-chap-024",
           "title": {
-            "fr-FR": "Chapitre XXIV. Réponse aux preuves que les ministres prétendent tirer des modernes"
+            "fr-FR": "Chapitre XXIV. Réponse aux preuves que les ministres prétendent tirer des modernes",
+            "pt-BR": "Capítulo XXIV. Resposta às provas que os ministros pretendem tirar dos modernos"
           }
         },
         {
           "id": "partie2-chap-025",
           "title": {
-            "fr-FR": "Chapitre XXV. Examen des passages de Baronius"
+            "fr-FR": "Chapitre XXV. Examen des passages de Baronius",
+            "pt-BR": "Capítulo XXV. Exame das passagens de Barônio"
           }
         },
         {
           "id": "partie2-chap-026",
           "title": {
-            "fr-FR": "Chapitre XXVI. Examen de quelques autres endroits où M. de la Roque a cru trouver la réserve de l'Eucharistie sous les deux espèces pour la Communion des malades"
+            "fr-FR": "Chapitre XXVI. Examen de quelques autres endroits où M. de la Roque a cru trouver la réserve de l'Eucharistie sous les deux espèces pour la Communion des malades",
+            "pt-BR": "Capítulo XXVI. Exame de alguns outros trechos em que o Sr. de la Roque julgou encontrar a reserva da Eucaristia sob as duas espécies para a Comunhão dos doentes"
           }
         },
         {
           "id": "partie2-chap-027",
           "title": {
-            "fr-FR": "Chapitre XXVII. Examen des Sacramentaires du Père Ménard"
+            "fr-FR": "Chapitre XXVII. Examen des Sacramentaires du Père Ménard",
+            "pt-BR": "Capítulo XXVII. Exame dos Sacramentários do Padre Ménard"
           }
         },
         {
           "id": "partie2-chap-028",
           "title": {
-            "fr-FR": "Chapitre XXVIII. Examen d'un canon d'un concile de Tours"
+            "fr-FR": "Chapitre XXVIII. Examen d'un canon d'un concile de Tours",
+            "pt-BR": "Capítulo XXVIII. Exame de um cânon de um concílio de Tours"
           }
         },
         {
           "id": "partie2-chap-029",
           "title": {
-            "fr-FR": "Chapitre XXIX. Les pénitents n'étaient pas les seuls qu'on communiait dans la maladie, il était ordinaire de donner la Communion à tous les malades"
+            "fr-FR": "Chapitre XXIX. Les pénitents n'étaient pas les seuls qu'on communiait dans la maladie, il était ordinaire de donner la Communion à tous les malades",
+            "pt-BR": "Capítulo XXIX. Os penitentes não eram os únicos a quem se dava a comunhão na doença; era habitual dar a Comunhão a todos os doentes"
           }
         },
         {
           "id": "partie2-chap-030",
           "title": {
-            "fr-FR": "Chapitre XXX. Communion des enfants sous la seule espèce du vin: chicanes des ministres sur le passage de saint Cyprien: passages de saint Augustin, de saint Paulin, de Gennade"
+            "fr-FR": "Chapitre XXX. Communion des enfants sous la seule espèce du vin: chicanes des ministres sur le passage de saint Cyprien: passages de saint Augustin, de saint Paulin, de Gennade",
+            "pt-BR": "Capítulo XXX. Comunhão das crianças sob a única espécie do vinho: chicanas dos ministros sobre a passagem de São Cipriano: passagens de Santo Agostinho, de São Paulino, de Genádio"
           }
         },
         {
           "id": "partie2-chap-031",
           "title": {
-            "fr-FR": "Chapitre XXXI. Passage de Jobius, auteur grec"
+            "fr-FR": "Chapitre XXXI. Passage de Jobius, auteur grec",
+            "pt-BR": "Capítulo XXXI. Passagem de Jóbio, autor grego"
           }
         },
         {
           "id": "partie2-chap-032",
           "title": {
-            "fr-FR": "Chapitre XXXII. De la nécessité de la Communion des petits enfants: si elle a été crue dans l'ancienne Eglise, et si en tout cas elle fait quelque chose contre nous en cette occasion"
+            "fr-FR": "Chapitre XXXII. De la nécessité de la Communion des petits enfants: si elle a été crue dans l'ancienne Eglise, et si en tout cas elle fait quelque chose contre nous en cette occasion",
+            "pt-BR": "Capítulo XXXII. Da necessidade da Comunhão das crianças pequenas: se nela se acreditou na antiga Igreja e se, em todo caso, ela prova alguma coisa contra nós nesta ocasião"
           }
         },
         {
           "id": "partie2-chap-033",
           "title": {
-            "fr-FR": "Chapitre XXXIII. De la Communion donnée sous la seule espèce du pain aux enfants plus avancés en âge: histoire rapportée par Evagrius et par Grégoire de Tours: second concile de Mâcon"
+            "fr-FR": "Chapitre XXXIII. De la Communion donnée sous la seule espèce du pain aux enfants plus avancés en âge: histoire rapportée par Evagrius et par Grégoire de Tours: second concile de Mâcon",
+            "pt-BR": "Capítulo XXXIII. Da Comunhão dada sob a única espécie do pão às crianças de mais idade: história relatada por Evágrio e por Gregório de Tours: segundo concílio de Mâcon"
           }
         },
         {
           "id": "partie2-chap-034",
           "title": {
-            "fr-FR": "Chapitre XXXIV. De la Communion sous une espèce dans l'office public de l'Eglise"
+            "fr-FR": "Chapitre XXXIV. De la Communion sous une espèce dans l'office public de l'Eglise",
+            "pt-BR": "Capítulo XXXIV. Da Comunhão sob uma espécie no ofício público da Igreja"
           }
         },
         {
           "id": "partie2-chap-035",
           "title": {
-            "fr-FR": "Chapitre XXXV. Le l'Office des Présanctifiés parmi les Grecs: définition de cet office par M. de la Roque, et ses deux différences d'avec le sacrifice parfait"
+            "fr-FR": "Chapitre XXXV. Le l'Office des Présanctifiés parmi les Grecs: définition de cet office par M. de la Roque, et ses deux différences d'avec le sacrifice parfait",
+            "pt-BR": "Capítulo XXXV. Do Ofício dos Pré-santificados entre os gregos: definição desse ofício pelo Sr. de la Roque e suas duas diferenças em relação ao sacrifício perfeito"
           }
         },
         {
           "id": "partie2-chap-036",
           "title": {
-            "fr-FR": "Chapitre XXXVI. Antiquité de l'Office des Présanctifiés"
+            "fr-FR": "Chapitre XXXVI. Antiquité de l'Office des Présanctifiés",
+            "pt-BR": "Capítulo XXXVI. Antiguidade do Ofício dos Pré-santificados"
           }
         },
         {
           "id": "partie2-chap-037",
           "title": {
-            "fr-FR": "Chapitre XXXVII. Le corps et le sang nommes, quoiqu'il n'y ait qu'une espèce, parce que leur substance et leur vertu sont inséparables"
+            "fr-FR": "Chapitre XXXVII. Le corps et le sang nommes, quoiqu'il n'y ait qu'une espèce, parce que leur substance et leur vertu sont inséparables",
+            "pt-BR": "Capítulo XXXVII. O corpo e o sangue são nomeados, embora haja uma só espécie, porque sua substância e sua virtude são inseparáveis"
           }
         },
         {
           "id": "partie2-chap-038",
           "title": {
-            "fr-FR": "Chapitre XXXVIII. De l'Office des présanctifiés parmi les Latins"
+            "fr-FR": "Chapitre XXXVIII. De l'Office des présanctifiés parmi les Latins",
+            "pt-BR": "Capítulo XXXVIII. Do Ofício dos pré-santificados entre os latinos"
           }
         },
         {
           "id": "partie2-chap-039",
           "title": {
-            "fr-FR": "Chapitre XXXIX. Que le vin n'est point consacré par le mélange du corps"
+            "fr-FR": "Chapitre XXXIX. Que le vin n'est point consacré par le mélange du corps",
+            "pt-BR": "Capítulo XXXIX. O vinho não é consagrado pela mistura do corpo"
           }
         },
         {
           "id": "partie2-chap-040",
           "title": {
-            "fr-FR": "Chapitre XL. Réponses aux preuves des ministres: Ordre romain"
+            "fr-FR": "Chapitre XL. Réponses aux preuves des ministres: Ordre romain",
+            "pt-BR": "Capítulo XL. Respostas às provas dos ministros: Ordem romana"
           }
         },
         {
           "id": "partie2-chap-041",
           "title": {
-            "fr-FR": "Chapitre XLI. Suite des Réponses aux preuves des ministres; premier concile d'Orange"
+            "fr-FR": "Chapitre XLI. Suite des Réponses aux preuves des ministres; premier concile d'Orange",
+            "pt-BR": "Capítulo XLI. Continuação das Respostas às provas dos ministros; primeiro concílio de Orange"
           }
         },
         {
           "id": "partie2-chap-042",
           "title": {
-            "fr-FR": "Chapitre XLII. Ce que signifie le mot sanctifié dans l’Ordre romain"
+            "fr-FR": "Chapitre XLII. Ce que signifie le mot sanctifié dans l’Ordre romain",
+            "pt-BR": "Capítulo XLII. O que significa a palavra santificado na Ordem romana"
           }
         },
         {
           "id": "partie2-chap-043",
           "title": {
-            "fr-FR": "Chapitre XLIII. La nouvelle manière de consacrer, imaginée par les ministres, est sans fondement, et ils n'en peuvent tirer aucun avantage"
+            "fr-FR": "Chapitre XLIII. La nouvelle manière de consacrer, imaginée par les ministres, est sans fondement, et ils n'en peuvent tirer aucun avantage",
+            "pt-BR": "Capítulo XLIII. A nova maneira de consagrar, imaginada pelos ministros, não tem fundamento, e dela não podem tirar vantagem alguma"
           }
         },
         {
           "id": "partie2-chap-044",
           "title": {
-            "fr-FR": "Chapitre XLIV. Amalarius et l'abbé Rupert n'autorisent pas la consécration par le mélange"
+            "fr-FR": "Chapitre XLIV. Amalarius et l'abbé Rupert n'autorisent pas la consécration par le mélange",
+            "pt-BR": "Capítulo XLIV. Amalário e o abade Ruperto não autorizam a consagração pela mistura"
           }
         },
         {
           "id": "partie2-chap-045",
           "title": {
-            "fr-FR": "Chapitre XLV. La coutume de mêler de sang de Notre-Seigneur avec du vin n'a jamais été approuvée: dans les églises où l'on communiait le Vendredi saint sous les deux espèces, elles étaient toutes deux réservées de la veille"
+            "fr-FR": "Chapitre XLV. La coutume de mêler de sang de Notre-Seigneur avec du vin n'a jamais été approuvée: dans les églises où l'on communiait le Vendredi saint sous les deux espèces, elles étaient toutes deux réservées de la veille",
+            "pt-BR": "Capítulo XLV. O costume de misturar sangue de Nosso Senhor com vinho nunca foi aprovado: nas igrejas em que se comungava na Sexta-feira Santa sob as duas espécies, ambas eram reservadas da véspera"
           }
         },
         {
           "id": "partie2-chap-046",
           "title": {
-            "fr-FR": "Chapitre XLVI. Absurdités et excès de l’Anonyme pour trouver la consécration du vin dans l'office du Vendredi saint"
+            "fr-FR": "Chapitre XLVI. Absurdités et excès de l’Anonyme pour trouver la consécration du vin dans l'office du Vendredi saint",
+            "pt-BR": "Capítulo XLVI. Absurdos e excessos do Anônimo para encontrar a consagração do vinho no ofício da Sexta-feira Santa"
           }
         },
         {
           "id": "partie2-chap-047",
           "title": {
-            "fr-FR": "Chapitre XLVII. Il est absurde de prétendre que la consécration se fait dans l'office du Vendredi saint par le Pater"
+            "fr-FR": "Chapitre XLVII. Il est absurde de prétendre que la consécration se fait dans l'office du Vendredi saint par le Pater",
+            "pt-BR": "Capítulo XLVII. É absurdo pretender que a consagração se faz no ofício da Sexta-feira Santa pelo Pai-nosso"
           }
         },
         {
           "id": "partie2-chap-048",
           "title": {
-            "fr-FR": "Chapitre XLVIII. Dans l'office des Présanctifiés des Grecs, il n'y a aucune prière à laquelle on puisse attribuer la consécration: la doctrine constante des Grecs et des Latins est que la consécration du calice, comme celle du pain, se fait par les paroles de Jésus-Christ"
+            "fr-FR": "Chapitre XLVIII. Dans l'office des Présanctifiés des Grecs, il n'y a aucune prière à laquelle on puisse attribuer la consécration: la doctrine constante des Grecs et des Latins est que la consécration du calice, comme celle du pain, se fait par les paroles de Jésus-Christ",
+            "pt-BR": "Capítulo XLVIII. No ofício dos Pré-santificados dos gregos, não há oração alguma à qual se possa atribuir a consagração: a doutrina constante dos gregos e dos latinos é que a consagração do cálice, assim como a do pão, se faz pelas palavras de Jesus Cristo"
           }
         }
       ]
