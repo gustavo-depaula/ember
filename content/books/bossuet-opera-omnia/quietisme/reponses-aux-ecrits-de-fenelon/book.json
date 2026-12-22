@@ -18,13 +18,19 @@
   },
   "composed": "1698",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/reponses-aux-ecrits-de-fenelon",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,49 +47,57 @@
     {
       "id": "reponse-theologien",
       "title": {
-        "fr-FR": "Réponse d’un théologien à la première lettre de M. l’archevêque de Cambrai"
+        "fr-FR": "Réponse d’un théologien à la première lettre de M. l’archevêque de Cambrai",
+        "pt-BR": "Resposta de um teólogo à primeira carta do Sr. arcebispo de Cambrai"
       }
     },
     {
       "id": "reponse-prejuges",
       "title": {
-        "fr-FR": "Réponse aux Préjugés décisifs pour M. l’archevêque de Cambrai"
+        "fr-FR": "Réponse aux Préjugés décisifs pour M. l’archevêque de Cambrai",
+        "pt-BR": "Resposta aos Preconceitos decisivos em favor do Sr. arcebispo de Cambrai"
       }
     },
     {
       "id": "passages-eclaircis-1",
       "title": {
-        "fr-FR": "Avertissement sur la signature des docteurs : les passages éclaircis (chapitres I-V)"
+        "fr-FR": "Avertissement sur la signature des docteurs : les passages éclaircis (chapitres I-V)",
+        "pt-BR": "Advertência sobre a assinatura dos doutores: as passagens esclarecidas (capítulos I-V)"
       }
     },
     {
       "id": "passages-eclaircis-2",
       "title": {
-        "fr-FR": "Les passages éclaircis, suite"
+        "fr-FR": "Les passages éclaircis, suite",
+        "pt-BR": "As passagens esclarecidas, continuação"
       }
     },
     {
       "id": "passages-eclaircis-3",
       "title": {
-        "fr-FR": "Les passages éclaircis (chapitres VI-XXVIII)"
+        "fr-FR": "Les passages éclaircis (chapitres VI-XXVIII)",
+        "pt-BR": "As passagens esclarecidas (capítulos VI-XXVIII)"
       }
     },
     {
       "id": "reflexions",
       "title": {
-        "fr-FR": "Réflexions, ou dernier éclaircissement sur la réponse de M. l’archevêque de Cambrai aux Remarques de M. de Meaux"
+        "fr-FR": "Réflexions, ou dernier éclaircissement sur la réponse de M. l’archevêque de Cambrai aux Remarques de M. de Meaux",
+        "pt-BR": "Reflexões, ou último esclarecimento sobre a resposta do Sr. arcebispo de Cambrai às Observações do Sr. de Meaux"
       }
     },
     {
       "id": "mandement",
       "title": {
-        "fr-FR": "Mandement de Monseigneur l’évêque de Meaux"
+        "fr-FR": "Mandement de Monseigneur l’évêque de Meaux",
+        "pt-BR": "Mandamento de Monsenhor o bispo de Meaux"
       }
     },
     {
       "id": "relation-des-actes",
       "title": {
-        "fr-FR": "Relation des actes et délibérations"
+        "fr-FR": "Relation des actes et délibérations",
+        "pt-BR": "Relação dos atos e deliberações"
       }
     }
   ]
