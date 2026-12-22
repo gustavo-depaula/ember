@@ -18,13 +18,19 @@
   },
   "composed": "1655",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/refutation-du-catechisme-de-paul-ferry",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,37 +47,43 @@
     {
       "id": "dedicace-et-avertissement",
       "title": {
-        "fr-FR": "Dédicace et avertissement"
+        "fr-FR": "Dédicace et avertissement",
+        "pt-BR": "Dedicatória e advertência"
       }
     },
     {
       "id": "entree-au-discours",
       "title": {
-        "fr-FR": "Entrée au discours et proposition du sujet"
+        "fr-FR": "Entrée au discours et proposition du sujet",
+        "pt-BR": "Entrada no discurso e proposição do assunto"
       }
     },
     {
       "id": "premiere-verite-001",
       "title": {
-        "fr-FR": "Première vérité, section première : que cette vérité est prouvée par les principes du ministre"
+        "fr-FR": "Première vérité, section première : que cette vérité est prouvée par les principes du ministre",
+        "pt-BR": "Primeira verdade, seção primeira: que esta verdade é provada pelos princípios do ministro"
       }
     },
     {
       "id": "premiere-verite-002",
       "title": {
-        "fr-FR": "Première vérité, section seconde : que la foi du concile de Trente touchant la justification et le mérite des bonnes œuvres nous a été enseignée par l’ancienne Église, et qu’elle établit très solidement la confiance du fidèle en Jésus-Christ seul"
+        "fr-FR": "Première vérité, section seconde : que la foi du concile de Trente touchant la justification et le mérite des bonnes œuvres nous a été enseignée par l’ancienne Église, et qu’elle établit très solidement la confiance du fidèle en Jésus-Christ seul",
+        "pt-BR": "Primeira verdade, seção segunda: que a fé do concílio de Trento acerca da justificação e do mérito das boas obras nos foi ensinada pela antiga Igreja, e que ela estabelece muito solidamente a confiança do fiel em Jesus Cristo somente"
       }
     },
     {
       "id": "seconde-verite",
       "title": {
-        "fr-FR": "Seconde vérité : qu’il est impossible de se sauver en la réformation prétendue"
+        "fr-FR": "Seconde vérité : qu’il est impossible de se sauver en la réformation prétendue",
+        "pt-BR": "Segunda verdade: que é impossível salvar-se na pretensa reforma"
       }
     },
     {
       "id": "conclusion",
       "title": {
-        "fr-FR": "Conclusion : exhortation à nos adversaires de retourner à l’unité de l’Église"
+        "fr-FR": "Conclusion : exhortation à nos adversaires de retourner à l’unité de l’Église",
+        "pt-BR": "Conclusão: exortação aos nossos adversários para que voltem à unidade da Igreja"
       }
     }
   ]
