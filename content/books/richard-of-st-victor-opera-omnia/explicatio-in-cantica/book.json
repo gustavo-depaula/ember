@@ -18,13 +18,19 @@
   },
   "composed": "12th century",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "richard/explicatio-in-cantica",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 196)",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,259 +47,302 @@
     {
       "id": "c001",
       "title": {
-        "la": "Prologus."
+        "la": "Prologus.",
+        "pt-BR": "Prólogo."
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "Caput primum. Quomodo in quiete quaeratur Deus, et de ampliori gratiae desiderio."
+        "la": "Caput primum. Quomodo in quiete quaeratur Deus, et de ampliori gratiae desiderio.",
+        "pt-BR": "Capítulo primeiro. Como Deus é buscado no repouso, e do desejo de uma graça mais ampla."
       }
     },
     {
       "id": "c003",
       "title": {
-        "la": "Caput II. Quomodo tam perfectorum quam imperfectorum exempla considerat anima."
+        "la": "Caput II. Quomodo tam perfectorum quam imperfectorum exempla considerat anima.",
+        "pt-BR": "Capítulo II. Como a alma considera os exemplos tanto dos perfeitos como dos imperfeitos."
       }
     },
     {
       "id": "c004",
       "title": {
-        "la": "Caput III. Quomodo considerata exempla bonorum humilient et accendant."
+        "la": "Caput III. Quomodo considerata exempla bonorum humilient et accendant.",
+        "pt-BR": "Capítulo III. Como os exemplos dos bons, considerados, humilham e inflamam."
       }
     },
     {
       "id": "c005",
       "title": {
-        "la": "Caput IV. Quomodo anima angelorum praesentiam cognoscit, et eis desideria sua pandat."
+        "la": "Caput IV. Quomodo anima angelorum praesentiam cognoscit, et eis desideria sua pandat.",
+        "pt-BR": "Capítulo IV. Como a alma reconhece a presença dos anjos e lhes revela os seus desejos."
       }
     },
     {
       "id": "c006",
       "title": {
-        "la": "Caput V. Quomodo anima post angelorum contemplationem, ad Dei contemplationem transeat et discretionem."
+        "la": "Caput V. Quomodo anima post angelorum contemplationem, ad Dei contemplationem transeat et discretionem.",
+        "pt-BR": "Capítulo V. Como a alma, depois da contemplação dos anjos, passa à contemplação de Deus e ao discernimento."
       }
     },
     {
       "id": "c007",
       "title": {
-        "la": "Caput VI. Quomodo anima Christum in se suscipiat, et de vera dilectione Dei."
+        "la": "Caput VI. Quomodo anima Christum in se suscipiat, et de vera dilectione Dei.",
+        "pt-BR": "Capítulo VI. Como a alma recebe Cristo em si, e da verdadeira dileção de Deus."
       }
     },
     {
       "id": "c008",
       "title": {
-        "la": "Caput VII. Quomodo in secreto mens Deo fruitur, et ab eo de occultis eruditur."
+        "la": "Caput VII. Quomodo in secreto mens Deo fruitur, et ab eo de occultis eruditur.",
+        "pt-BR": "Capítulo VII. Como a mente goza de Deus no segredo e é por ele instruída nas coisas ocultas."
       }
     },
     {
       "id": "c009",
       "title": {
-        "la": "Caput VIII. De meritis et utilitate contemplativae vitae, et quando ad requiem aliquis debeat venire."
+        "la": "Caput VIII. De meritis et utilitate contemplativae vitae, et quando ad requiem aliquis debeat venire.",
+        "pt-BR": "Capítulo VIII. Dos méritos e da utilidade da vida contemplativa, e de quando alguém deve chegar ao repouso."
       }
     },
     {
       "id": "c010",
       "title": {
-        "la": "Caput IX. De spirituali assensu animae, et de discretione et fervore."
+        "la": "Caput IX. De spirituali assensu animae, et de discretione et fervore.",
+        "pt-BR": "Capítulo IX. Do assentimento espiritual da alma, e do discernimento e do fervor."
       }
     },
     {
       "id": "c011",
       "title": {
-        "la": "Caput X. De requie superna et quomodo perfecti hanc desiderant."
+        "la": "Caput X. De requie superna et quomodo perfecti hanc desiderant.",
+        "pt-BR": "Capítulo X. Do repouso do alto e de como os perfeitos o desejam."
       }
     },
     {
       "id": "c012",
       "title": {
-        "la": "Caput XI. De cautela pugnandi contra inimicum, et de remedio contra cordis caecitatem."
+        "la": "Caput XI. De cautela pugnandi contra inimicum, et de remedio contra cordis caecitatem.",
+        "pt-BR": "Capítulo XI. Da cautela no combate contra o inimigo, e do remédio contra a cegueira do coração."
       }
     },
     {
       "id": "c013",
       "title": {
-        "la": "Caput XII. De animae virtutibus et perfectione, munditia, desiderio et discretione."
+        "la": "Caput XII. De animae virtutibus et perfectione, munditia, desiderio et discretione.",
+        "pt-BR": "Capítulo XII. Das virtudes e da perfeição da alma, da pureza, do desejo e do discernimento."
       }
     },
     {
       "id": "c014",
       "title": {
-        "la": "Caput XIII. De modo proficiendi, et de exemplo Christi, et praemio."
+        "la": "Caput XIII. De modo proficiendi, et de exemplo Christi, et praemio.",
+        "pt-BR": "Capítulo XIII. Do modo de progredir, do exemplo de Cristo e do prêmio."
       }
     },
     {
       "id": "c015",
       "title": {
-        "la": "Caput XIV. De humilitate interiori et exteriori, et de triplici ejus distinctione."
+        "la": "Caput XIV. De humilitate interiori et exteriori, et de triplici ejus distinctione.",
+        "pt-BR": "Capítulo XIV. Da humildade interior e exterior, e da sua tríplice distinção."
       }
     },
     {
       "id": "c016",
       "title": {
-        "la": "Caput XV. Quomodo anima terrena despiciat, et interna cognoscat."
+        "la": "Caput XV. Quomodo anima terrena despiciat, et interna cognoscat.",
+        "pt-BR": "Capítulo XV. Como a alma despreza as coisas terrenas e conhece as interiores."
       }
     },
     {
       "id": "c017",
       "title": {
-        "la": "Caput XVI. Quomodo a Christo per orationem meditationes sanctae obtineantur."
+        "la": "Caput XVI. Quomodo a Christo per orationem meditationes sanctae obtineantur.",
+        "pt-BR": "Capítulo XVI. Como, pela oração, se obtêm de Cristo santas meditações."
       }
     },
     {
       "id": "c018",
       "title": {
-        "la": "Caput XVII. De discretione cogitationum, et quomodo ad hanc veniatur."
+        "la": "Caput XVII. De discretione cogitationum, et quomodo ad hanc veniatur.",
+        "pt-BR": "Capítulo XVII. Do discernimento dos pensamentos, e de como se chega a ele."
       }
     },
     {
       "id": "c019",
       "title": {
-        "la": "Caput XVIII. De discretione naturalium, et gratuitorum, et de diversis motibus animae."
+        "la": "Caput XVIII. De discretione naturalium, et gratuitorum, et de diversis motibus animae.",
+        "pt-BR": "Capítulo XVIII. Do discernimento dos dons naturais e dos gratuitos, e dos diversos movimentos da alma."
       }
     },
     {
       "id": "c020",
       "title": {
-        "la": "Caput XIX. De custodia loquendi et dulcedine."
+        "la": "Caput XIX. De custodia loquendi et dulcedine.",
+        "pt-BR": "Capítulo XIX. Da guarda no falar e da doçura."
       }
     },
     {
       "id": "c021",
       "title": {
-        "la": "Caput XX. De pulchritudine animae poenitentis, et humilitate, et occultis ejus meritis."
+        "la": "Caput XX. De pulchritudine animae poenitentis, et humilitate, et occultis ejus meritis.",
+        "pt-BR": "Capítulo XX. Da beleza da alma penitente, da sua humildade e dos seus méritos ocultos."
       }
     },
     {
       "id": "c022",
       "title": {
-        "la": "Caput XXI. De profectu, et fortitudine bonorum, et scripturae documentis."
+        "la": "Caput XXI. De profectu, et fortitudine bonorum, et scripturae documentis.",
+        "pt-BR": "Capítulo XXI. Do progresso e da fortaleza dos bons, e dos ensinamentos da Escritura."
       }
     },
     {
       "id": "c023",
       "title": {
-        "la": "Caput XXII. De vera perfectione et exemplis perfectorum."
+        "la": "Caput XXII. De vera perfectione et exemplis perfectorum.",
+        "pt-BR": "Capítulo XXII. Da verdadeira perfeição e dos exemplos dos perfeitos."
       }
     },
     {
       "id": "c024",
       "title": {
-        "la": "Caput XXIII. De pietate bonorum, et maxime beatae Virginis."
+        "la": "Caput XXIII. De pietate bonorum, et maxime beatae Virginis.",
+        "pt-BR": "Capítulo XXIII. Da piedade dos bons, e sobretudo da bem-aventurada Virgem."
       }
     },
     {
       "id": "c025",
       "title": {
-        "la": "Caput XXIV. De mortificatione, et oratione, et perfecta pulchritudine animae."
+        "la": "Caput XXIV. De mortificatione, et oratione, et perfecta pulchritudine animae.",
+        "pt-BR": "Capítulo XXIV. Da mortificação, da oração e da perfeita beleza da alma."
       }
     },
     {
       "id": "c026",
       "title": {
-        "la": "Caput XXV. De corona beatorum, et quomodo pollutio et alia quaedam sunt mortalia."
+        "la": "Caput XXV. De corona beatorum, et quomodo pollutio et alia quaedam sunt mortalia.",
+        "pt-BR": "Capítulo XXV. Da coroa dos bem-aventurados, e de como a polução e algumas outras coisas são mortais."
       }
     },
     {
       "id": "c027",
       "title": {
-        "la": "Caput XXVI. De beatae virginis Mariae integra et perfecta pulchritudine."
+        "la": "Caput XXVI. De beatae virginis Mariae integra et perfecta pulchritudine.",
+        "pt-BR": "Capítulo XXVI. Da beleza íntegra e perfeita da bem-aventurada Virgem Maria."
       }
     },
     {
       "id": "c028",
       "title": {
-        "la": "Caput XXVII. De spirituali visu, et quomodo Deo placeat cura propriae salutis, et alienae."
+        "la": "Caput XXVII. De spirituali visu, et quomodo Deo placeat cura propriae salutis, et alienae.",
+        "pt-BR": "Capítulo XXVII. Da visão espiritual, e de como agrada a Deus o cuidado da própria salvação e da alheia."
       }
     },
     {
       "id": "c029",
       "title": {
-        "la": "Caput XXVIII. De laude geminae compassionis, et dulci doctrina."
+        "la": "Caput XXVIII. De laude geminae compassionis, et dulci doctrina.",
+        "pt-BR": "Capítulo XXVIII. Do louvor da dupla compaixão, e da doce doutrina."
       }
     },
     {
       "id": "c030",
       "title": {
-        "la": "Caput XXIX. De gemina conclusione animae, et occulto martyrio."
+        "la": "Caput XXIX. De gemina conclusione animae, et occulto martyrio.",
+        "pt-BR": "Capítulo XXIX. Do duplo encerramento da alma, e do martírio oculto."
       }
     },
     {
       "id": "c031",
       "title": {
-        "la": "Caput XXX. De fonte animae et aquis vivis gratiae quae fluunt a Christo."
+        "la": "Caput XXX. De fonte animae et aquis vivis gratiae quae fluunt a Christo.",
+        "pt-BR": "Capítulo XXX. Da fonte da alma e das águas vivas da graça que fluem de Cristo."
       }
     },
     {
       "id": "c032",
       "title": {
-        "la": "Caput XXXI. De consolatione tentationis, et quod hanc sequitur amplior gratia."
+        "la": "Caput XXXI. De consolatione tentationis, et quod hanc sequitur amplior gratia.",
+        "pt-BR": "Capítulo XXXI. Da consolação na tentação, e de que a ela se segue uma graça mais ampla."
       }
     },
     {
       "id": "c033",
       "title": {
-        "la": "Caput XXXII De adventu Christi in anima, et quod per mortificationem pervenitur ad perfectionem."
+        "la": "Caput XXXII De adventu Christi in anima, et quod per mortificationem pervenitur ad perfectionem.",
+        "pt-BR": "Capítulo XXXII Da vinda de Cristo na alma, e de que pela mortificação se chega à perfeição."
       }
     },
     {
       "id": "c034",
       "title": {
-        "la": "Caput XXXIII. De spirituali refectione et usu gratiae."
+        "la": "Caput XXXIII. De spirituali refectione et usu gratiae.",
+        "pt-BR": "Capítulo XXXIII. Da refeição espiritual e do uso da graça."
       }
     },
     {
       "id": "c035",
       "title": {
-        "la": "Caput XXXIV. Quomodo gratia consolatur, et accendit, et de perfectione et mortificatione."
+        "la": "Caput XXXIV. Quomodo gratia consolatur, et accendit, et de perfectione et mortificatione.",
+        "pt-BR": "Capítulo XXXIV. Como a graça consola e inflama, e da perfeição e da mortificação."
       }
     },
     {
       "id": "c036",
       "title": {
-        "la": "Caput XXXV. Quomodo Deus desideratur, et se subtrahit, et quomodo ad salutem adest, et exaudit."
+        "la": "Caput XXXV. Quomodo Deus desideratur, et se subtrahit, et quomodo ad salutem adest, et exaudit.",
+        "pt-BR": "Capítulo XXXV. Como Deus é desejado e se retira, e como está presente para a salvação e atende."
       }
     },
     {
       "id": "c037",
       "title": {
-        "la": "Caput XXXVI. De amore dilecti, et ejus qualitate."
+        "la": "Caput XXXVI. De amore dilecti, et ejus qualitate.",
+        "pt-BR": "Capítulo XXXVI. Do amor do amado e da sua qualidade."
       }
     },
     {
       "id": "c038",
       "title": {
-        "la": "Caput XXXVII. De qualitate membrorum dilecti."
+        "la": "Caput XXXVII. De qualitate membrorum dilecti.",
+        "pt-BR": "Capítulo XXXVII. Da qualidade dos membros do amado."
       }
     },
     {
       "id": "c039",
       "title": {
-        "la": "Caput XXXVIII. De membris dilecti."
+        "la": "Caput XXXVIII. De membris dilecti.",
+        "pt-BR": "Capítulo XXXVIII. Dos membros do amado."
       }
     },
     {
       "id": "c040",
       "title": {
-        "la": "Caput XXXIX. Descriptio aliquorum membrorum dilecti, et Virginis Mariae laudes."
+        "la": "Caput XXXIX. Descriptio aliquorum membrorum dilecti, et Virginis Mariae laudes.",
+        "pt-BR": "Capítulo XXXIX. Descrição de alguns membros do amado, e louvores da Virgem Maria."
       }
     },
     {
       "id": "c041",
       "title": {
-        "la": "Caput XL. De Christo et meritis ejus."
+        "la": "Caput XL. De Christo et meritis ejus.",
+        "pt-BR": "Capítulo XL. De Cristo e dos seus méritos."
       }
     },
     {
       "id": "c042",
       "title": {
-        "la": "Caput XLI. Sponsus sponsam invitat ad haereditatem suscipiendam."
+        "la": "Caput XLI. Sponsus sponsam invitat ad haereditatem suscipiendam.",
+        "pt-BR": "Capítulo XLI. O esposo convida a esposa a receber a herança."
       }
     },
     {
       "id": "c043",
       "title": {
-        "la": "Caput XLII. De assumptione Mariae, et ejus laudibus."
+        "la": "Caput XLII. De assumptione Mariae, et ejus laudibus.",
+        "pt-BR": "Capítulo XLII. Da assunção de Maria e dos seus louvores."
       }
     }
   ]
