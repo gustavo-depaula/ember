@@ -12,17 +12,23 @@
   },
   "description": {
     "en-US": "Fifty-seven letters of spiritual direction by St. John of Ávila, translated into English (Rouen, 1631), to preachers, priests, noblemen, ladies, maidens and religious. Each letter carries the number it has in the Spanish Epistolario espiritual of this corpus; letters that book lacks are marked with their number in Sala Balust's critical edition (BAC 1952) or as unidentified. The translator's preface is not included; his marginal scripture references are footnotes.",
-    "pt-BR": "Cinquenta e sete cartas de direção espiritual de São João de Ávila na tradução inglesa de Rouen (1631)."
+    "pt-BR": "Cinquenta e sete cartas de direção espiritual de São João de Ávila, traduzidas para o inglês (Rouen, 1631), dirigidas a pregadores, sacerdotes, nobres, senhoras, donzelas e religiosos. Cada carta traz o número que tem no Epistolário espiritual espanhol deste corpus; as cartas ausentes daquele livro são identificadas pelo número da edição crítica de Sala Balust (BAC 1952) ou como de número não identificado. O prefácio do tradutor não está incluído; suas referências bíblicas marginais aparecem em notas de rodapé."
   },
   "composed": "1535–1569",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "john-of-avila/epistolario",
   "editions": {
     "en-US": {
       "translator": "anonymous (Rouen: widow of Nicolas Courant)",
       "year": 1631
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,343 +45,400 @@
     {
       "id": "l006",
       "title": {
-        "en-US": "Letter 6. To a certain Priest"
+        "en-US": "Letter 6. To a certain Priest",
+        "pt-BR": "Carta 6. A certo sacerdote"
       }
     },
     {
       "id": "l011",
       "title": {
-        "en-US": "Letter 11. To a great lord"
+        "en-US": "Letter 11. To a great lord",
+        "pt-BR": "Carta 11. A um grande senhor"
       }
     },
     {
       "id": "l013",
       "title": {
-        "en-US": "Letter 13. To a woman"
+        "en-US": "Letter 13. To a woman",
+        "pt-BR": "Carta 13. A uma mulher"
       }
     },
     {
       "id": "l014",
       "title": {
-        "en-US": "Letter 14. To a woman"
+        "en-US": "Letter 14. To a woman",
+        "pt-BR": "Carta 14. A uma mulher"
       }
     },
     {
       "id": "l015",
       "title": {
-        "en-US": "Letter 15. To an afflicted woman"
+        "en-US": "Letter 15. To an afflicted woman",
+        "pt-BR": "Carta 15. A uma mulher aflita"
       }
     },
     {
       "id": "l016",
       "title": {
-        "en-US": "Letter 16. To a Lady"
+        "en-US": "Letter 16. To a Lady",
+        "pt-BR": "Carta 16. A uma senhora"
       }
     },
     {
       "id": "l018",
       "title": {
-        "en-US": "Letter 18. To a Lady"
+        "en-US": "Letter 18. To a Lady",
+        "pt-BR": "Carta 18. A uma senhora"
       }
     },
     {
       "id": "l019",
       "title": {
-        "en-US": "Letter 19. To a lady who asked what charity is"
+        "en-US": "Letter 19. To a lady who asked what charity is",
+        "pt-BR": "Carta 19. A uma senhora que perguntou o que é a caridade"
       }
     },
     {
       "id": "l024",
       "title": {
-        "en-US": "Letter 24. To a virgin"
+        "en-US": "Letter 24. To a virgin",
+        "pt-BR": "Carta 24. A uma virgem"
       }
     },
     {
       "id": "l025",
       "title": {
-        "en-US": "Letter 25. To a Lady"
+        "en-US": "Letter 25. To a Lady",
+        "pt-BR": "Carta 25. A uma senhora"
       }
     },
     {
       "id": "l027",
       "title": {
-        "en-US": "Letter 27. To an afflicted lady"
+        "en-US": "Letter 27. To an afflicted lady",
+        "pt-BR": "Carta 27. A uma senhora aflita"
       }
     },
     {
       "id": "l029",
       "title": {
-        "en-US": "Letter 29. To a certain Lady"
+        "en-US": "Letter 29. To a certain Lady",
+        "pt-BR": "Carta 29. A certa senhora"
       }
     },
     {
       "id": "l030",
       "title": {
-        "en-US": "Letter 30. To a Lady"
+        "en-US": "Letter 30. To a Lady",
+        "pt-BR": "Carta 30. A uma senhora"
       }
     },
     {
       "id": "l032",
       "title": {
-        "en-US": "Letter 32. To John of God"
+        "en-US": "Letter 32. To John of God",
+        "pt-BR": "Carta 32. A João de Deus"
       }
     },
     {
       "id": "l037",
       "title": {
-        "en-US": "Letter 37. To a person"
+        "en-US": "Letter 37. To a person",
+        "pt-BR": "Carta 37. A uma pessoa"
       }
     },
     {
       "id": "l040",
       "title": {
-        "en-US": "Letter 40. To some dear friends of his"
+        "en-US": "Letter 40. To some dear friends of his",
+        "pt-BR": "Carta 40. A alguns queridos amigos seus"
       }
     },
     {
       "id": "l041",
       "title": {
-        "en-US": "Letter 41. To a lady at Christmas"
+        "en-US": "Letter 41. To a lady at Christmas",
+        "pt-BR": "Carta 41. A uma senhora, no Natal"
       }
     },
     {
       "id": "l042",
       "title": {
-        "en-US": "Letter 42. To one who hesitated to begin serving God"
+        "en-US": "Letter 42. To one who hesitated to begin serving God",
+        "pt-BR": "Carta 42. A alguém que hesitava em começar a servir a Deus"
       }
     },
     {
       "id": "l044",
       "title": {
-        "en-US": "Letter 44. To his disciples at Écija"
+        "en-US": "Letter 44. To his disciples at Écija",
+        "pt-BR": "Carta 44. A seus discípulos de Écija"
       }
     },
     {
       "id": "l045",
       "title": {
-        "en-US": "Letter 45. To a Lady in the time of Advent"
+        "en-US": "Letter 45. To a Lady in the time of Advent",
+        "pt-BR": "Carta 45. A uma senhora, no tempo do Advento"
       }
     },
     {
       "id": "l050",
       "title": {
-        "en-US": "Letter 50. To a Cavalier his friend"
+        "en-US": "Letter 50. To a Cavalier his friend",
+        "pt-BR": "Carta 50. A um cavaleiro seu amigo"
       }
     },
     {
       "id": "l052",
       "title": {
-        "en-US": "Letter 52. To a reverend and religious person"
+        "en-US": "Letter 52. To a reverend and religious person",
+        "pt-BR": "Carta 52. A uma pessoa reverenda e religiosa"
       }
     },
     {
       "id": "l058",
       "title": {
-        "en-US": "Letter 58. To a Religious woman"
+        "en-US": "Letter 58. To a Religious woman",
+        "pt-BR": "Carta 58. A uma religiosa"
       }
     },
     {
       "id": "l064",
       "title": {
-        "en-US": "Letter 64. To the same lady"
+        "en-US": "Letter 64. To the same lady",
+        "pt-BR": "Carta 64. À mesma senhora"
       }
     },
     {
       "id": "l070",
       "title": {
-        "en-US": "Letter 70. To a devout Lady"
+        "en-US": "Letter 70. To a devout Lady",
+        "pt-BR": "Carta 70. A uma senhora devota"
       }
     },
     {
       "id": "l073",
       "title": {
-        "en-US": "Letter 73. To a Cavalier his friend"
+        "en-US": "Letter 73. To a Cavalier his friend",
+        "pt-BR": "Carta 73. A um cavaleiro seu amigo"
       }
     },
     {
       "id": "l075",
       "title": {
-        "en-US": "Letter 75. To a Lady"
+        "en-US": "Letter 75. To a Lady",
+        "pt-BR": "Carta 75. A uma senhora"
       }
     },
     {
       "id": "l077",
       "title": {
-        "en-US": "Letter 77. To a lady"
+        "en-US": "Letter 77. To a lady",
+        "pt-BR": "Carta 77. A uma senhora"
       }
     },
     {
       "id": "l078",
       "title": {
-        "en-US": "Letter 78. To a lady"
+        "en-US": "Letter 78. To a lady",
+        "pt-BR": "Carta 78. A uma senhora"
       }
     },
     {
       "id": "l082",
       "title": {
-        "en-US": "Letter 82. To a former disciple, a Jesuit near death"
+        "en-US": "Letter 82. To a former disciple, a Jesuit near death",
+        "pt-BR": "Carta 82. A um antigo discípulo, jesuíta próximo da morte"
       }
     },
     {
       "id": "l083",
       "title": {
-        "en-US": "Letter 83. To a holy religious woman (St. Teresa of Jesus)"
+        "en-US": "Letter 83. To a holy religious woman (St. Teresa of Jesus)",
+        "pt-BR": "Carta 83. A uma santa religiosa (Santa Teresa de Jesus)"
       }
     },
     {
       "id": "l084",
       "title": {
-        "en-US": "Letter 84. To a Religious woman"
+        "en-US": "Letter 84. To a Religious woman",
+        "pt-BR": "Carta 84. A uma religiosa"
       }
     },
     {
       "id": "l085",
       "title": {
-        "en-US": "Letter 85. To a certain Preacher"
+        "en-US": "Letter 85. To a certain Preacher",
+        "pt-BR": "Carta 85. A certo pregador"
       }
     },
     {
       "id": "l086",
       "title": {
-        "en-US": "Letter 86. To a disciple of his"
+        "en-US": "Letter 86. To a disciple of his",
+        "pt-BR": "Carta 86. A um discípulo seu"
       }
     },
     {
       "id": "l087",
       "title": {
-        "en-US": "Letter 87. To a Religious woman"
+        "en-US": "Letter 87. To a Religious woman",
+        "pt-BR": "Carta 87. A uma religiosa"
       }
     },
     {
       "id": "l088",
       "title": {
-        "en-US": "Letter 88. To a maiden living in recollection"
+        "en-US": "Letter 88. To a maiden living in recollection",
+        "pt-BR": "Carta 88. A uma donzela que vive em recolhimento"
       }
     },
     {
       "id": "b018",
       "title": {
-        "en-US": "Letter, Sala Balust no. 18. To a Lord of great quality"
+        "en-US": "Letter, Sala Balust no. 18. To a Lord of great quality",
+        "pt-BR": "Carta, n.º 18 de Sala Balust. A um senhor de alta condição"
       }
     },
     {
       "id": "b035",
       "title": {
-        "en-US": "Letter, Sala Balust no. 35. To a lady, at Pentecost"
+        "en-US": "Letter, Sala Balust no. 35. To a lady, at Pentecost",
+        "pt-BR": "Carta, n.º 35 de Sala Balust. A uma senhora, em Pentecostes"
       }
     },
     {
       "id": "b036",
       "title": {
-        "en-US": "Letter, Sala Balust no. 36. To a friend"
+        "en-US": "Letter, Sala Balust no. 36. To a friend",
+        "pt-BR": "Carta, n.º 36 de Sala Balust. A um amigo"
       }
     },
     {
       "id": "b055",
       "title": {
-        "en-US": "Letter, Sala Balust no. 55. To a Lady"
+        "en-US": "Letter, Sala Balust no. 55. To a Lady",
+        "pt-BR": "Carta, n.º 55 de Sala Balust. A uma senhora"
       }
     },
     {
       "id": "b059",
       "title": {
-        "en-US": "Letter, Sala Balust no. 59. To a devout friend of his"
+        "en-US": "Letter, Sala Balust no. 59. To a devout friend of his",
+        "pt-BR": "Carta, n.º 59 de Sala Balust. A um devoto amigo seu"
       }
     },
     {
       "id": "b106",
       "title": {
-        "en-US": "Letter, Sala Balust no. 106. To a Lady"
+        "en-US": "Letter, Sala Balust no. 106. To a Lady",
+        "pt-BR": "Carta, n.º 106 de Sala Balust. A uma senhora"
       }
     },
     {
       "id": "b111",
       "title": {
-        "en-US": "Letter, Sala Balust no. 111. To a devoted religious Friend of his"
+        "en-US": "Letter, Sala Balust no. 111. To a devoted religious Friend of his",
+        "pt-BR": "Carta, n.º 111 de Sala Balust. A um dedicado amigo seu, religioso"
       }
     },
     {
       "id": "b121",
       "title": {
-        "en-US": "Letter, Sala Balust no. 121. To a certain lady"
+        "en-US": "Letter, Sala Balust no. 121. To a certain lady",
+        "pt-BR": "Carta, n.º 121 de Sala Balust. A certa senhora"
       }
     },
     {
       "id": "b140",
       "title": {
-        "en-US": "Letter, Sala Balust no. 140. To a Cavalier"
+        "en-US": "Letter, Sala Balust no. 140. To a Cavalier",
+        "pt-BR": "Carta, n.º 140 de Sala Balust. A um cavaleiro"
       }
     },
     {
       "id": "b142",
       "title": {
-        "en-US": "Letter, Sala Balust no. 142. To a great man"
+        "en-US": "Letter, Sala Balust no. 142. To a great man",
+        "pt-BR": "Carta, n.º 142 de Sala Balust. A um homem de grande condição"
       }
     },
     {
       "id": "b146",
       "title": {
-        "en-US": "Letter, Sala Balust no. 146. To a Cavalier his friend"
+        "en-US": "Letter, Sala Balust no. 146. To a Cavalier his friend",
+        "pt-BR": "Carta, n.º 146 de Sala Balust. A um cavaleiro seu amigo"
       }
     },
     {
       "id": "b147",
       "title": {
-        "en-US": "Letter, Sala Balust no. 147. To a person"
+        "en-US": "Letter, Sala Balust no. 147. To a person",
+        "pt-BR": "Carta, n.º 147 de Sala Balust. A uma pessoa"
       }
     },
     {
       "id": "b149",
       "title": {
-        "en-US": "Letter, Sala Balust no. 149. To a dear friend of his"
+        "en-US": "Letter, Sala Balust no. 149. To a dear friend of his",
+        "pt-BR": "Carta, n.º 149 de Sala Balust. A um querido amigo seu"
       }
     },
     {
       "id": "b152",
       "title": {
-        "en-US": "Letter, Sala Balust no. 152. To a Cavalier"
+        "en-US": "Letter, Sala Balust no. 152. To a Cavalier",
+        "pt-BR": "Carta, n.º 152 de Sala Balust. A um cavaleiro"
       }
     },
     {
       "id": "b153",
       "title": {
-        "en-US": "Letter, Sala Balust no. 153. To a friend of his"
+        "en-US": "Letter, Sala Balust no. 153. To a friend of his",
+        "pt-BR": "Carta, n.º 153 de Sala Balust. A um amigo seu"
       }
     },
     {
       "id": "u24",
       "title": {
-        "en-US": "Letter, number unidentified. To a devout person"
+        "en-US": "Letter, number unidentified. To a devout person",
+        "pt-BR": "Carta, número não identificado. A uma pessoa devota"
       }
     },
     {
       "id": "u28",
       "title": {
-        "en-US": "Letter, number unidentified. To a Cavalier his friend"
+        "en-US": "Letter, number unidentified. To a Cavalier his friend",
+        "pt-BR": "Carta, número não identificado. A um cavaleiro seu amigo"
       }
     },
     {
       "id": "u42",
       "title": {
-        "en-US": "Letter, number unidentified. To a Cavalier his friend"
+        "en-US": "Letter, number unidentified. To a Cavalier his friend",
+        "pt-BR": "Carta, número não identificado. A um cavaleiro seu amigo"
       }
     },
     {
       "id": "u43",
       "title": {
-        "en-US": "Letter, number unidentified. To a disciple of his"
+        "en-US": "Letter, number unidentified. To a disciple of his",
+        "pt-BR": "Carta, número não identificado. A um discípulo seu"
       }
     },
     {
       "id": "u52",
       "title": {
-        "en-US": "Letter, number unidentified. To a Lady"
+        "en-US": "Letter, number unidentified. To a Lady",
+        "pt-BR": "Carta, número não identificado. A uma senhora"
       }
     },
     {
       "id": "u54",
       "title": {
-        "en-US": "Letter, number unidentified. To a Cavalier"
+        "en-US": "Letter, number unidentified. To a Cavalier",
+        "pt-BR": "Carta, número não identificado. A um cavaleiro"
       }
     }
   ]
