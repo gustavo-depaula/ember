@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "Benson's survey of 1910 of the non-Catholic religions of England: in Part I the Established Church (the High Church, Ritualist, extreme, Low Church and Broad Church parties) and in Part II the non-episcopal sects: Presbyterians, Nonconformists, Congregationalists, Wesleyans, Quakers and modern mystics.",
-    "pt-BR": "O panorama de Benson (1910) das religiões não católicas da Inglaterra: na Parte I a Igreja Estabelecida (partidos High Church, ritualista, extremo, Low Church e Broad Church) e na Parte II as seitas não episcopais: presbiterianos, não conformistas, congregacionalistas, wesleyanos, quacres e místicos modernos."
+    "pt-BR": "O panorama de Benson (1910) das religiões não católicas da Inglaterra: na Parte I a Igreja Estabelecida (os partidos da Alta Igreja, ritualista, extremo, da Baixa Igreja e da Igreja Ampla) e na Parte II as seitas não episcopais: presbiterianos, não conformistas, congregacionalistas, wesleyanos, quacres e místicos modernos."
   },
   "composed": 1910,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "benson/non-catholic-denominations",
   "editions": {
     "en-US": {
       "editor": "Robert Hugh Benson (London: Catholic Truth Society, 1910)",
       "year": 1910
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,43 +44,50 @@
     {
       "id": "part-1",
       "title": {
-        "en-US": "Part I: Episcopalianism"
+        "en-US": "Part I: Episcopalianism",
+        "pt-BR": "Parte I: O episcopalismo"
       },
       "children": [
         {
           "id": "chapter-01",
           "title": {
-            "en-US": "Chapter I. The Established Church of England (General)"
+            "en-US": "Chapter I. The Established Church of England (General)",
+            "pt-BR": "Capítulo I. A Igreja Estabelecida da Inglaterra (Considerações gerais)"
           }
         },
         {
           "id": "chapter-02",
           "title": {
-            "en-US": "Chapter II. The \"Catholic\" Party"
+            "en-US": "Chapter II. The \"Catholic\" Party",
+            "pt-BR": "Capítulo II. O partido “católico”"
           }
         },
         {
           "id": "chapter-03",
           "title": {
-            "en-US": "Chapter III. The \"Catholic\" Party— the Ritualists"
+            "en-US": "Chapter III. The \"Catholic\" Party— the Ritualists",
+            "pt-BR": "Capítulo III. O partido “católico”: os ritualistas"
           }
         },
         {
           "id": "chapter-04",
           "title": {
-            "en-US": "Chapter IV. The Extreme Party"
+            "en-US": "Chapter IV. The Extreme Party",
+            "pt-BR": "Capítulo IV. O partido extremo"
           }
         },
         {
           "id": "chapter-05",
           "title": {
-            "en-US": "Chapter V. The \" Low Church \" Party"
+            "en-US": "Chapter V. The \" Low Church \" Party",
+            "pt-BR": "Capítulo V. O partido da “Baixa Igreja”"
           }
         },
         {
           "id": "chapter-06",
           "title": {
-            "en-US": "Chapter VI. The \"Broad Church\" Party"
+            "en-US": "Chapter VI. The \"Broad Church\" Party",
+            "pt-BR": "Capítulo VI. O partido da “Igreja Ampla”"
           }
         }
       ]
@@ -82,49 +95,57 @@
     {
       "id": "part-2",
       "title": {
-        "en-US": "Part II: The Non-episcopal Sects"
+        "en-US": "Part II: The Non-episcopal Sects",
+        "pt-BR": "Parte II: As seitas não episcopais"
       },
       "children": [
         {
           "id": "chapter-07",
           "title": {
-            "en-US": "Chapter I. Presbyterianism"
+            "en-US": "Chapter I. Presbyterianism",
+            "pt-BR": "Capítulo I. O presbiterianismo"
           }
         },
         {
           "id": "chapter-08",
           "title": {
-            "en-US": "Chapter II. The \"Nonconformists\""
+            "en-US": "Chapter II. The \"Nonconformists\"",
+            "pt-BR": "Capítulo II. Os “não conformistas”"
           }
         },
         {
           "id": "chapter-09",
           "title": {
-            "en-US": "Chapter III"
+            "en-US": "Chapter III",
+            "pt-BR": "Capítulo III"
           }
         },
         {
           "id": "chapter-10",
           "title": {
-            "en-US": "Chapter IV. The Congregationalists"
+            "en-US": "Chapter IV. The Congregationalists",
+            "pt-BR": "Capítulo IV. Os congregacionalistas"
           }
         },
         {
           "id": "chapter-11",
           "title": {
-            "en-US": "Chapter V. The Wesleyan Bodies (General)"
+            "en-US": "Chapter V. The Wesleyan Bodies (General)",
+            "pt-BR": "Capítulo V. As comunidades wesleyanas (Considerações gerais)"
           }
         },
         {
           "id": "chapter-12",
           "title": {
-            "en-US": "Chapter VI. The \"Quakers\" or \"Friends\""
+            "en-US": "Chapter VI. The \"Quakers\" or \"Friends\"",
+            "pt-BR": "Capítulo VI. Os “quacres” ou “Amigos”"
           }
         },
         {
           "id": "chapter-13",
           "title": {
-            "en-US": "Chapter VII. Modern \" Mystics \""
+            "en-US": "Chapter VII. Modern \" Mystics \"",
+            "pt-BR": "Capítulo VII. Os “místicos” modernos"
           }
         }
       ]
