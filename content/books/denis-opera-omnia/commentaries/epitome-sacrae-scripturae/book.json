@@ -24,7 +24,8 @@
     }
   ],
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "toc": [
     {
@@ -40,7 +41,7 @@
       "title": {
         "la": "Liber: Genesis",
         "en-US": "Book: Genesis",
-        "pt-BR": "Livro: Genesis"
+        "pt-BR": "Livro: Gênesis"
       },
       "children": [
         {
@@ -48,7 +49,7 @@
           "title": {
             "la": "Liber: Genesis",
             "en-US": "Book: Genesis",
-            "pt-BR": "Livro: Genesis"
+            "pt-BR": "Livro: Gênesis"
           }
         }
       ]
@@ -58,7 +59,7 @@
       "title": {
         "la": "Liber: Exodi",
         "en-US": "Book: Exodi",
-        "pt-BR": "Livro: Exodi"
+        "pt-BR": "Livro: Êxodo"
       },
       "children": [
         {
@@ -66,7 +67,7 @@
           "title": {
             "la": "Liber: Exodi",
             "en-US": "Book: Exodi",
-            "pt-BR": "Livro: Exodi"
+            "pt-BR": "Livro: Êxodo"
           }
         }
       ]
@@ -76,7 +77,7 @@
       "title": {
         "la": "Liber: Leviticus",
         "en-US": "Book: Leviticus",
-        "pt-BR": "Livro: Leviticus"
+        "pt-BR": "Livro: Levítico"
       },
       "children": [
         {
@@ -84,7 +85,7 @@
           "title": {
             "la": "Liber: Leviticus",
             "en-US": "Book: Leviticus",
-            "pt-BR": "Livro: Leviticus"
+            "pt-BR": "Livro: Levítico"
           }
         }
       ]
@@ -94,7 +95,7 @@
       "title": {
         "la": "Liber: Numeri",
         "en-US": "Book: Numeri",
-        "pt-BR": "Livro: Numeri"
+        "pt-BR": "Livro: Números"
       },
       "children": [
         {
@@ -102,7 +103,7 @@
           "title": {
             "la": "Liber: Numeri",
             "en-US": "Book: Numeri",
-            "pt-BR": "Livro: Numeri"
+            "pt-BR": "Livro: Números"
           }
         }
       ]
@@ -112,7 +113,7 @@
       "title": {
         "la": "Liber: Deuteronomii",
         "en-US": "Book: Deuteronomii",
-        "pt-BR": "Livro: Deuteronomii"
+        "pt-BR": "Livro: Deuteronômio"
       },
       "children": [
         {
@@ -120,7 +121,7 @@
           "title": {
             "la": "Liber: Deuteronomii",
             "en-US": "Book: Deuteronomii",
-            "pt-BR": "Livro: Deuteronomii"
+            "pt-BR": "Livro: Deuteronômio"
           }
         }
       ]
@@ -130,7 +131,7 @@
       "title": {
         "la": "Liber: Josue",
         "en-US": "Book: Josue",
-        "pt-BR": "Livro: Josue"
+        "pt-BR": "Livro: Josué"
       },
       "children": [
         {
@@ -138,7 +139,7 @@
           "title": {
             "la": "Liber: Josue",
             "en-US": "Book: Josue",
-            "pt-BR": "Livro: Josue"
+            "pt-BR": "Livro: Josué"
           }
         }
       ]
@@ -148,7 +149,7 @@
       "title": {
         "la": "Liber: Judicum",
         "en-US": "Book: Judicum",
-        "pt-BR": "Livro: Judicum"
+        "pt-BR": "Livro: Juízes"
       },
       "children": [
         {
@@ -156,7 +157,7 @@
           "title": {
             "la": "Liber: Judicum",
             "en-US": "Book: Judicum",
-            "pt-BR": "Livro: Judicum"
+            "pt-BR": "Livro: Juízes"
           }
         }
       ]
@@ -166,7 +167,7 @@
       "title": {
         "la": "Liber: Ruth",
         "en-US": "Book: Ruth",
-        "pt-BR": "Livro: Ruth"
+        "pt-BR": "Livro: Rute"
       },
       "children": [
         {
@@ -174,7 +175,7 @@
           "title": {
             "la": "Liber: Ruth",
             "en-US": "Book: Ruth",
-            "pt-BR": "Livro: Ruth"
+            "pt-BR": "Livro: Rute"
           }
         }
       ]
@@ -184,7 +185,7 @@
       "title": {
         "la": "Liber: Regum primus",
         "en-US": "Book: Regum primus",
-        "pt-BR": "Livro: Regum primus"
+        "pt-BR": "Livro: 1 Reis"
       },
       "children": [
         {
@@ -192,7 +193,7 @@
           "title": {
             "la": "Liber: Regum primus",
             "en-US": "Book: Regum primus",
-            "pt-BR": "Livro: Regum primus"
+            "pt-BR": "Livro: 1 Reis"
           }
         }
       ]
@@ -202,7 +203,7 @@
       "title": {
         "la": "Liber: Regum secundus",
         "en-US": "Book: Regum secundus",
-        "pt-BR": "Livro: Regum secundus"
+        "pt-BR": "Livro: 2 Reis"
       },
       "children": [
         {
@@ -210,7 +211,7 @@
           "title": {
             "la": "Liber: Regum secundus",
             "en-US": "Book: Regum secundus",
-            "pt-BR": "Livro: Regum secundus"
+            "pt-BR": "Livro: 2 Reis"
           }
         }
       ]
@@ -220,7 +221,7 @@
       "title": {
         "la": "Liber: Regum tertius",
         "en-US": "Book: Regum tertius",
-        "pt-BR": "Livro: Regum tertius"
+        "pt-BR": "Livro: 3 Reis"
       },
       "children": [
         {
@@ -228,7 +229,7 @@
           "title": {
             "la": "Liber: Regum tertius",
             "en-US": "Book: Regum tertius",
-            "pt-BR": "Livro: Regum tertius"
+            "pt-BR": "Livro: 3 Reis"
           }
         }
       ]
@@ -238,7 +239,7 @@
       "title": {
         "la": "Liber: Regum quartus",
         "en-US": "Book: Regum quartus",
-        "pt-BR": "Livro: Regum quartus"
+        "pt-BR": "Livro: 4 Reis"
       },
       "children": [
         {
@@ -246,7 +247,7 @@
           "title": {
             "la": "Liber: Regum quartus",
             "en-US": "Book: Regum quartus",
-            "pt-BR": "Livro: Regum quartus"
+            "pt-BR": "Livro: 4 Reis"
           }
         }
       ]
@@ -256,7 +257,7 @@
       "title": {
         "la": "Liber: Paralipomenon primus",
         "en-US": "Book: Paralipomenon primus",
-        "pt-BR": "Livro: Paralipomenon primus"
+        "pt-BR": "Livro: 1 Paralipômenos"
       },
       "children": [
         {
@@ -264,7 +265,7 @@
           "title": {
             "la": "Liber: Paralipomenon primus",
             "en-US": "Book: Paralipomenon primus",
-            "pt-BR": "Livro: Paralipomenon primus"
+            "pt-BR": "Livro: 1 Paralipômenos"
           }
         }
       ]
@@ -274,7 +275,7 @@
       "title": {
         "la": "Liber: Paralipomenon secundus",
         "en-US": "Book: Paralipomenon secundus",
-        "pt-BR": "Livro: Paralipomenon secundus"
+        "pt-BR": "Livro: 2 Paralipômenos"
       },
       "children": [
         {
@@ -282,7 +283,7 @@
           "title": {
             "la": "Liber: Paralipomenon secundus",
             "en-US": "Book: Paralipomenon secundus",
-            "pt-BR": "Livro: Paralipomenon secundus"
+            "pt-BR": "Livro: 2 Paralipômenos"
           }
         }
       ]
@@ -292,7 +293,7 @@
       "title": {
         "la": "Liber: Judith",
         "en-US": "Book: Judith",
-        "pt-BR": "Livro: Judith"
+        "pt-BR": "Livro: Judite"
       },
       "children": [
         {
@@ -300,7 +301,7 @@
           "title": {
             "la": "Liber: Judith",
             "en-US": "Book: Judith",
-            "pt-BR": "Livro: Judith"
+            "pt-BR": "Livro: Judite"
           }
         }
       ]
@@ -310,7 +311,7 @@
       "title": {
         "la": "Liber: Esther",
         "en-US": "Book: Esther",
-        "pt-BR": "Livro: Esther"
+        "pt-BR": "Livro: Ester"
       },
       "children": [
         {
@@ -318,7 +319,7 @@
           "title": {
             "la": "Liber: Esther",
             "en-US": "Book: Esther",
-            "pt-BR": "Livro: Esther"
+            "pt-BR": "Livro: Ester"
           }
         }
       ]
@@ -328,7 +329,7 @@
       "title": {
         "la": "Liber: Job",
         "en-US": "Book: Job",
-        "pt-BR": "Livro: Job"
+        "pt-BR": "Livro: Jó"
       },
       "children": [
         {
@@ -336,7 +337,7 @@
           "title": {
             "la": "Liber: Job",
             "en-US": "Book: Job",
-            "pt-BR": "Livro: Job"
+            "pt-BR": "Livro: Jó"
           }
         }
       ]
@@ -346,7 +347,7 @@
       "title": {
         "la": "Liber: Proverbiorum",
         "en-US": "Book: Proverbiorum",
-        "pt-BR": "Livro: Proverbiorum"
+        "pt-BR": "Livro: Provérbios"
       },
       "children": [
         {
@@ -354,7 +355,7 @@
           "title": {
             "la": "Liber: Proverbiorum",
             "en-US": "Book: Proverbiorum",
-            "pt-BR": "Livro: Proverbiorum"
+            "pt-BR": "Livro: Provérbios"
           }
         }
       ]
@@ -364,7 +365,7 @@
       "title": {
         "la": "Liber: Ecclesiastici",
         "en-US": "Book: Ecclesiastici",
-        "pt-BR": "Livro: Ecclesiastici"
+        "pt-BR": "Livro: Eclesiástico"
       },
       "children": [
         {
@@ -372,7 +373,7 @@
           "title": {
             "la": "Liber: Ecclesiastici",
             "en-US": "Book: Ecclesiastici",
-            "pt-BR": "Livro: Ecclesiastici"
+            "pt-BR": "Livro: Eclesiástico"
           }
         }
       ]
@@ -382,7 +383,7 @@
       "title": {
         "la": "Liber: Actuum apostolorum",
         "en-US": "Book: Actuum apostolorum",
-        "pt-BR": "Livro: Actuum apostolorum"
+        "pt-BR": "Livro: Atos dos Apóstolos"
       },
       "children": [
         {
@@ -390,7 +391,7 @@
           "title": {
             "la": "Liber: Actuum apostolorum",
             "en-US": "Book: Actuum apostolorum",
-            "pt-BR": "Livro: Actuum apostolorum"
+            "pt-BR": "Livro: Atos dos Apóstolos"
           }
         }
       ]
@@ -398,5 +399,12 @@
   ],
   "arrived": {
     "la": "2026-10-21"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
+    }
   }
 }
