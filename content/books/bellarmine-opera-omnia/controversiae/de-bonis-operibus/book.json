@@ -18,19 +18,25 @@
   },
   "composed": "1586",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/controversiae-de-bonis-operibus",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "la",
-      "url": "https://archive.org/details/operaomnia06bell",
+      "url": "https://archive.org/details/operaomnia06bell_0",
       "edition": "Roberti Bellarmini Opera omnia, ed. Justin Fèvre, tom. 6 (Paris: Vivès, 1870-74).",
       "description": "Archive.org OCR (djvu.txt, Boston College copy) cleaned by script: running heads, page numbers and the reference-only footnote blocks removed, line-end hyphens joined, recognisable OCR slips corrected by a lexicon pass, so some remain. ",
       "tier": "A",
@@ -42,49 +48,56 @@
       "id": "b1",
       "title": {
         "la": "Liber I",
-        "en-US": "Book I"
+        "en-US": "Book I",
+        "pt-BR": "Livro I"
       },
       "children": [
         {
           "id": "b1c01",
           "title": {
             "la": "Caput I. Definitio orationis breviter explicatur",
-            "en-US": "Caput I. Definitio orationis breviter explicatur"
+            "en-US": "Caput I. Definitio orationis breviter explicatur",
+            "pt-BR": "Capítulo I. Explica-se brevemente a definição da oração"
           }
         },
         {
           "id": "b1c02",
           "title": {
             "la": "Caput II. De partitione Orationis",
-            "en-US": "Caput II. De partitione Orationis"
+            "en-US": "Caput II. De partitione Orationis",
+            "pt-BR": "Capítulo II. Da divisão da oração"
           }
         },
         {
           "id": "b1c03",
           "title": {
             "la": "Caput III. De necessitate et utilitate orationis",
-            "en-US": "Caput III. De necessitate et utilitate orationis"
+            "en-US": "Caput III. De necessitate et utilitate orationis",
+            "pt-BR": "Capítulo III. Da necessidade e da utilidade da oração"
           }
         },
         {
           "id": "b1c04",
           "title": {
             "la": "Caput IV. De excellentia orationis Dominicae. l",
-            "en-US": "Caput IV. De excellentia orationis Dominicae. l"
+            "en-US": "Caput IV. De excellentia orationis Dominicae. l",
+            "pt-BR": "Capítulo IV. Da excelência da oração do Senhor"
           }
         },
         {
           "id": "b1c05",
           "title": {
             "la": "Caput V",
-            "en-US": "Caput V"
+            "en-US": "Caput V",
+            "pt-BR": "Capítulo V"
           }
         },
         {
           "id": "b1c06",
           "title": {
             "la": "Caput VI. Exponitur oratio Dominica",
-            "en-US": "Caput VI. Exponitur oratio Dominica"
+            "en-US": "Caput VI. Exponitur oratio Dominica",
+            "pt-BR": "Capítulo VI. Explica-se a oração do Senhor"
           }
         }
       ]
@@ -93,168 +106,192 @@
       "id": "b2",
       "title": {
         "la": "Liber II",
-        "en-US": "Book II"
+        "en-US": "Book II",
+        "pt-BR": "Livro II"
       },
       "children": [
         {
           "id": "b2intro",
           "title": {
             "la": "Praefatio",
-            "en-US": "Praefatio"
+            "en-US": "Praefatio",
+            "pt-BR": "Prefácio"
           }
         },
         {
           "id": "b2c01",
           "title": {
             "la": "Caput I. L)e nomine, et varia acceptione jejunii",
-            "en-US": "Caput I. L)e nomine, et varia acceptione jejunii"
+            "en-US": "Caput I. L)e nomine, et varia acceptione jejunii",
+            "pt-BR": "Capítulo I. Do nome e dos diversos sentidos do jejum"
           }
         },
         {
           "id": "b2c02",
           "title": {
             "la": "Caput II. Unicam in jejunio refectionem, eamque ccenam esse debere, non prandium",
-            "en-US": "Caput II. Unicam in jejunio refectionem, eamque ccenam esse debere, non prandium"
+            "en-US": "Caput II. Unicam in jejunio refectionem, eamque ccenam esse debere, non prandium",
+            "pt-BR": "Capítulo II. No jejum deve haver uma única refeição, e esta deve ser o jantar, não o almoço"
           }
         },
         {
           "id": "b2c03",
           "title": {
             "la": "Caput III. De ciborum delectu referuntur sententia: haereticorum. i",
-            "en-US": "Caput III. De ciborum delectu referuntur sententia: haereticorum. i"
+            "en-US": "Caput III. De ciborum delectu referuntur sententia: haereticorum. i",
+            "pt-BR": "Capítulo III. Apresentam-se as opiniões dos hereges sobre a seleção dos alimentos"
           }
         },
         {
           "id": "b2c04",
           "title": {
             "la": "Caput IV. Refellitur impudens calumnia haereticorum circa ciborum delectum",
-            "en-US": "Caput IV. Refellitur impudens calumnia haereticorum circa ciborum delectum"
+            "en-US": "Caput IV. Refellitur impudens calumnia haereticorum circa ciborum delectum",
+            "pt-BR": "Capítulo IV. Refuta-se a calúnia impudente dos hereges acerca da seleção dos alimentos"
           }
         },
         {
           "id": "b2c05",
           "title": {
             "la": "Caput V",
-            "en-US": "Caput V"
+            "en-US": "Caput V",
+            "pt-BR": "Capítulo V"
           }
         },
         {
           "id": "b2c06",
           "title": {
             "la": "Caput VI. Jejunium in genere lege divina esse praeceptum",
-            "en-US": "Caput VI. Jejunium in genere lege divina esse praeceptum"
+            "en-US": "Caput VI. Jejunium in genere lege divina esse praeceptum",
+            "pt-BR": "Capítulo VI. O jejum em geral é prescrito pela lei divina"
           }
         },
         {
           "id": "b2c07",
           "title": {
             "la": "Caput VII. Lege Ecclesiastica obligari fideles in conscienda ad certa quaedam jejunia, et ciborum delectum",
-            "en-US": "Caput VII. Lege Ecclesiastica obligari fideles in conscienda ad certa quaedam jejunia, et ciborum delectum"
+            "en-US": "Caput VII. Lege Ecclesiastica obligari fideles in conscienda ad certa quaedam jejunia, et ciborum delectum",
+            "pt-BR": "Capítulo VII. Pela lei eclesiástica, os fiéis estão obrigados em consciência a certos jejuns e à seleção dos alimentos"
           }
         },
         {
           "id": "b2c08",
           "title": {
             "la": "Caput VIII. Solvuntur argumenta ex Scripturis contra praeceptum jejunii, et clelectum ciborum",
-            "en-US": "Caput VIII. Solvuntur argumenta ex Scripturis contra praeceptum jejunii, et clelectum ciborum"
+            "en-US": "Caput VIII. Solvuntur argumenta ex Scripturis contra praeceptum jejunii, et clelectum ciborum",
+            "pt-BR": "Capítulo VIII. Responde-se aos argumentos das Escrituras contra o preceito do jejum e a seleção dos alimentos"
           }
         },
         {
           "id": "b2c09",
           "title": {
             "la": "Caput IX. Solvitur objectio ex historia antiquitatis",
-            "en-US": "Caput IX. Solvitur objectio ex historia antiquitatis"
+            "en-US": "Caput IX. Solvitur objectio ex historia antiquitatis",
+            "pt-BR": "Capítulo IX. Responde-se à objeção tirada da história da Antiguidade"
           }
         },
         {
           "id": "b2c10",
           "title": {
             "la": "Caput X. Quinam excipiantur a lege jejunii",
-            "en-US": "Caput X. Quinam excipiantur a lege jejunii"
+            "en-US": "Caput X. Quinam excipiantur a lege jejunii",
+            "pt-BR": "Capítulo X. Quem está isento da lei do jejum"
           }
         },
         {
           "id": "b2c11",
           "title": {
             "la": "Caput XI. Ue fructibus, et utilitate jejunii",
-            "en-US": "Caput XI. Ue fructibus, et utilitate jejunii"
+            "en-US": "Caput XI. Ue fructibus, et utilitate jejunii",
+            "pt-BR": "Capítulo XI. Dos frutos e da utilidade do jejum"
           }
         },
         {
           "id": "b2c12",
           "title": {
             "la": "Caput XII. Solvtm tur obj ectiones",
-            "en-US": "Caput XII. Solvtm tur obj ectiones"
+            "en-US": "Caput XII. Solvtm tur obj ectiones",
+            "pt-BR": "Capítulo XII. Responde-se às objeções"
           }
         },
         {
           "id": "b2c13",
           "title": {
             "la": "Caput XIII. Solvuntur objectiones ex Patribus",
-            "en-US": "Caput XIII. Solvuntur objectiones ex Patribus"
+            "en-US": "Caput XIII. Solvuntur objectiones ex Patribus",
+            "pt-BR": "Capítulo XIII. Responde-se às objeções tiradas dos Padres"
           }
         },
         {
           "id": "b2c14",
           "title": {
             "la": "Caput XIV. Telesphorus jejunium Quadragesima! instituerit, cum ante ipsius tempora vixerit S. Ignatius, qui Quadragesimae apertissime meminit",
-            "en-US": "Caput XIV. Telesphorus jejunium Quadragesima! instituerit, cum ante ipsius tempora vixerit S. Ignatius, qui Quadragesimae apertissime meminit"
+            "en-US": "Caput XIV. Telesphorus jejunium Quadragesima! instituerit, cum ante ipsius tempora vixerit S. Ignatius, qui Quadragesimae apertissime meminit",
+            "pt-BR": "Capítulo XIV. Teria Telésforo instituído o jejum da Quaresma, se antes de seu tempo viveu Santo Inácio, que menciona a Quaresma muito claramente"
           }
         },
         {
           "id": "b2c15",
           "title": {
             "la": "Caput XV. De Quadragesimae varietate",
-            "en-US": "Caput XV. De Quadragesimae varietate"
+            "en-US": "Caput XV. De Quadragesimae varietate",
+            "pt-BR": "Capítulo XV. Da diversidade da Quaresma"
           }
         },
         {
           "id": "b2c16",
           "title": {
             "la": "Caput XVI. De ratione instituendas Quadragesimas",
-            "en-US": "Caput XVI. De ratione instituendas Quadragesimas"
+            "en-US": "Caput XVI. De ratione instituendas Quadragesimas",
+            "pt-BR": "Capítulo XVI. Da razão de se instituir a Quaresma"
           }
         },
         {
           "id": "b2c17",
           "title": {
             "la": "Caput XVII. De jejunio ferise quartae, et feriae sextae",
-            "en-US": "Caput XVII. De jejunio ferise quartae, et feriae sextae"
+            "en-US": "Caput XVII. De jejunio ferise quartae, et feriae sextae",
+            "pt-BR": "Capítulo XVII. Do jejum da quarta-feira e da sexta-feira"
           }
         },
         {
           "id": "b2c18",
           "title": {
             "la": "Caput XVIII. JJe jejunio Sabbali",
-            "en-US": "Caput XVIII. JJe jejunio Sabbali"
+            "en-US": "Caput XVIII. JJe jejunio Sabbali",
+            "pt-BR": "Capítulo XVIII. Do jejum do sábado"
           }
         },
         {
           "id": "b2c19",
           "title": {
             "la": "Caput XIX. De jejunio quatuor temporum",
-            "en-US": "Caput XIX. De jejunio quatuor temporum"
+            "en-US": "Caput XIX. De jejunio quatuor temporum",
+            "pt-BR": "Capítulo XIX. Do jejum das Têmporas"
           }
         },
         {
           "id": "b2c22",
           "title": {
             "la": "Caput XXII",
-            "en-US": "Caput XXII"
+            "en-US": "Caput XXII",
+            "pt-BR": "Capítulo XXII"
           }
         },
         {
           "id": "b2c23",
           "title": {
             "la": "Caput XXIII. De diebus, quibus jejunari non debet",
-            "en-US": "Caput XXIII. De diebus, quibus jejunari non debet"
+            "en-US": "Caput XXIII. De diebus, quibus jejunari non debet",
+            "pt-BR": "Capítulo XXIII. Dos dias em que não se deve jejuar"
           }
         },
         {
           "id": "b2c24",
           "title": {
             "la": "Caput XXIV. De fraudibus, et corruptelis Kemnitii in historia antiquitatis",
-            "en-US": "Caput XXIV. De fraudibus, et corruptelis Kemnitii in historia antiquitatis"
+            "en-US": "Caput XXIV. De fraudibus, et corruptelis Kemnitii in historia antiquitatis",
+            "pt-BR": "Capítulo XXIV. Das fraudes e deturpações de Chemnitz na história da Antiguidade"
           }
         }
       ]
@@ -263,98 +300,112 @@
       "id": "b3",
       "title": {
         "la": "Liber III",
-        "en-US": "Book III"
+        "en-US": "Book III",
+        "pt-BR": "Livro III"
       },
       "children": [
         {
           "id": "b3c01",
           "title": {
             "la": "Caput I. Quid sit eleemosyna",
-            "en-US": "Caput I. Quid sit eleemosyna"
+            "en-US": "Caput I. Quid sit eleemosyna",
+            "pt-BR": "Capítulo I. O que é a esmola"
           }
         },
         {
           "id": "b3c02",
           "title": {
             "la": "Caput II. De partitione eleemosynae",
-            "en-US": "Caput II. De partitione eleemosynae"
+            "en-US": "Caput II. De partitione eleemosynae",
+            "pt-BR": "Capítulo II. Da divisão da esmola"
           }
         },
         {
           "id": "b3c03",
           "title": {
             "la": "Caput III. Eleemosynas non sufficere ad salutem sine fide, spe, dilectione, poenitentia, aliisque ad",
-            "en-US": "Caput III. Eleemosynas non sufficere ad salutem sine fide, spe, dilectione, poenitentia, aliisque ad"
+            "en-US": "Caput III. Eleemosynas non sufficere ad salutem sine fide, spe, dilectione, poenitentia, aliisque ad",
+            "pt-BR": "Capítulo III. As esmolas não bastam para a salvação sem fé, esperança, amor, penitência e outras coisas para"
           }
         },
         {
           "id": "b3c04",
           "title": {
             "la": "Caput IV",
-            "en-US": "Caput IV"
+            "en-US": "Caput IV",
+            "pt-BR": "Capítulo IV"
           }
         },
         {
           "id": "b3c05",
           "title": {
             "la": "Caput V. Unde sumatur eleemosyna; magnitudo",
-            "en-US": "Caput V. Unde sumatur eleemosyna; magnitudo"
+            "en-US": "Caput V. Unde sumatur eleemosyna; magnitudo",
+            "pt-BR": "Capítulo V. De onde se toma a medida da esmola"
           }
         },
         {
           "id": "b3c06",
           "title": {
             "la": "Caput VI. Esse praeceptum aliquod de eleemosyna facienda, idque ad quartum praeceptum Decalogi revocari",
-            "en-US": "Caput VI. Esse praeceptum aliquod de eleemosyna facienda, idque ad quartum praeceptum Decalogi revocari"
+            "en-US": "Caput VI. Esse praeceptum aliquod de eleemosyna facienda, idque ad quartum praeceptum Decalogi revocari",
+            "pt-BR": "Capítulo VI. Há um preceito de dar esmola, e ele se refere ao quarto preceito do Decálogo"
           }
         },
         {
           "id": "b3c07",
           "title": {
             "la": "Caput VII. Divino praecepto divites obligari ad ea pauperibus eroganda, quae sibi supervacanea sunt",
-            "en-US": "Caput VII. Divino praecepto divites obligari ad ea pauperibus eroganda, quae sibi supervacanea sunt"
+            "en-US": "Caput VII. Divino praecepto divites obligari ad ea pauperibus eroganda, quae sibi supervacanea sunt",
+            "pt-BR": "Capítulo VII. Por preceito divino, os ricos estão obrigados a distribuir aos pobres o que lhes é supérfluo"
           }
         },
         {
           "id": "b3c08",
           "title": {
             "la": "Caput VIII. Non solum superflua, sed etiam necessaria interdum erogare, vel praeceptum, vel consilium est",
-            "en-US": "Caput VIII. Non solum superflua, sed etiam necessaria interdum erogare, vel praeceptum, vel consilium est"
+            "en-US": "Caput VIII. Non solum superflua, sed etiam necessaria interdum erogare, vel praeceptum, vel consilium est",
+            "pt-BR": "Capítulo VIII. Distribuir por vezes não só o supérfluo, mas também o necessário, é preceito ou conselho"
           }
         },
         {
           "id": "b3c09",
           "title": {
             "la": "Caput IX. Quando ex male partis eleemosyna fieri possit",
-            "en-US": "Caput IX. Quando ex male partis eleemosyna fieri possit"
+            "en-US": "Caput IX. Quando ex male partis eleemosyna fieri possit",
+            "pt-BR": "Capítulo IX. Quando se pode dar esmola de bens mal adquiridos"
           }
         },
         {
           "id": "b3c10",
           "title": {
             "la": "Caput X. Divitas non esse Christianis illicitas",
-            "en-US": "Caput X. Divitas non esse Christianis illicitas"
+            "en-US": "Caput X. Divitas non esse Christianis illicitas",
+            "pt-BR": "Capítulo X. As riquezas não são ilícitas aos cristãos"
           }
         },
         {
           "id": "b3c11",
           "title": {
             "la": "Caput XI. Solvuntur objectiones",
-            "en-US": "Caput XI. Solvuntur objectiones"
+            "en-US": "Caput XI. Solvuntur objectiones",
+            "pt-BR": "Capítulo XI. Responde-se às objeções"
           }
         },
         {
           "id": "b3c12",
           "title": {
             "la": "Caput XII. Quis eleemosynam facere, et cui eleemosyna fieri debeat. i *\\",
-            "en-US": "Caput XII. Quis eleemosynam facere, et cui eleemosyna fieri debeat. i *\\"
+            "en-US": "Caput XII. Quis eleemosynam facere, et cui eleemosyna fieri debeat. i *\\",
+            "pt-BR": "Capítulo XII. Quem deve dar esmola e a quem ela deve ser dada"
           }
         },
         {
           "id": "b3c13",
           "title": {
             "la": "Caput XIII. Quomodo sit eleemosyna facienda",
-            "en-US": "Caput XIII. Quomodo sit eleemosyna facienda"
+            "en-US": "Caput XIII. Quomodo sit eleemosyna facienda",
+            "pt-BR": "Capítulo XIII. Como se deve dar esmola"
           }
         }
       ]
