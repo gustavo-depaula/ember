@@ -18,13 +18,19 @@
   },
   "composed": "1695",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/elevations-sur-les-mysteres",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1862
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,157 +47,183 @@
     {
       "id": "priere",
       "title": {
-        "fr-FR": "Prière à Jésus-Christ"
+        "fr-FR": "Prière à Jésus-Christ",
+        "pt-BR": "Oração a Jesus Cristo"
       }
     },
     {
       "id": "semaine-01",
       "title": {
-        "fr-FR": "Première Semaine. Élévations à Dieu sur son unité et sa perfection"
+        "fr-FR": "Première Semaine. Élévations à Dieu sur son unité et sa perfection",
+        "pt-BR": "Primeira Semana. Elevações a Deus sobre sua unidade e sua perfeição"
       }
     },
     {
       "id": "semaine-02",
       "title": {
-        "fr-FR": "IIe Semaine. Élévations à la Très-Sainte Trinité"
+        "fr-FR": "IIe Semaine. Élévations à la Très-Sainte Trinité",
+        "pt-BR": "II Semana. Elevações à Santíssima Trindade"
       }
     },
     {
       "id": "semaine-03",
       "title": {
-        "fr-FR": "IIIe Semaine. Élévations sur la création de l'univers"
+        "fr-FR": "IIIe Semaine. Élévations sur la création de l'univers",
+        "pt-BR": "III Semana. Elevações sobre a criação do universo"
       }
     },
     {
       "id": "semaine-04",
       "title": {
-        "fr-FR": "IVe Semaine. Élévations sur la création des anges et celle de l'homme"
+        "fr-FR": "IVe Semaine. Élévations sur la création des anges et celle de l'homme",
+        "pt-BR": "IV Semana. Elevações sobre a criação dos anjos e a do homem"
       }
     },
     {
       "id": "semaine-05",
       "title": {
-        "fr-FR": "Ve Semaine. Suite des singularités sur la création de l'homme"
+        "fr-FR": "Ve Semaine. Suite des singularités sur la création de l'homme",
+        "pt-BR": "V Semana. Continuação das particularidades sobre a criação do homem"
       }
     },
     {
       "id": "semaine-06",
       "title": {
-        "fr-FR": "VIe Semaine. Élévations sur la tentation et le culte de l'homme"
+        "fr-FR": "VIe Semaine. Élévations sur la tentation et le culte de l'homme",
+        "pt-BR": "VI Semana. Elevações sobre a tentação e o culto do homem"
       }
     },
     {
       "id": "semaine-07",
       "title": {
-        "fr-FR": "VIIe Semaine. Sur le péché originel"
+        "fr-FR": "VIIe Semaine. Sur le péché originel",
+        "pt-BR": "VII Semana. Sobre o pecado original"
       }
     },
     {
       "id": "semaine-08",
       "title": {
-        "fr-FR": "VIIIe Semaine. La délivrance promise depuis Adam jusqu'à la Loi"
+        "fr-FR": "VIIIe Semaine. La délivrance promise depuis Adam jusqu'à la Loi",
+        "pt-BR": "VIII Semana. A libertação prometida desde Adão até a Lei"
       }
     },
     {
       "id": "semaine-09",
       "title": {
-        "fr-FR": "IXe Semaine. La Loi et les Prophéties promettent le libérateur, et lui préparent la voie"
+        "fr-FR": "IXe Semaine. La Loi et les Prophéties promettent le libérateur, et lui préparent la voie",
+        "pt-BR": "IX Semana. A Lei e as Profecias prometem o libertador e lhe preparam o caminho"
       }
     },
     {
       "id": "semaine-10",
       "title": {
-        "fr-FR": "Xe Semaine. Elévations sur les Prophéties"
+        "fr-FR": "Xe Semaine. Elévations sur les Prophéties",
+        "pt-BR": "X Semana. Elevações sobre as Profecias"
       }
     },
     {
       "id": "semaine-11",
       "title": {
-        "fr-FR": "XIe Semaine. L'avènement de Saint Jean-Baptiste Précurseur de Jésus-Christ"
+        "fr-FR": "XIe Semaine. L'avènement de Saint Jean-Baptiste Précurseur de Jésus-Christ",
+        "pt-BR": "XI Semana. O advento de São João Batista, Precursor de Jesus Cristo"
       }
     },
     {
       "id": "semaine-12",
       "title": {
-        "fr-FR": "XIIe Semaine"
+        "fr-FR": "XIIe Semaine",
+        "pt-BR": "XII Semana"
       }
     },
     {
       "id": "semaine-13",
       "title": {
-        "fr-FR": "XIIIe Semaine. Onction de Jésus-Christ : Sa Royauté : Sa Généalogie : Son Sacerdoce"
+        "fr-FR": "XIIIe Semaine. Onction de Jésus-Christ : Sa Royauté : Sa Généalogie : Son Sacerdoce",
+        "pt-BR": "XIII Semana. Unção de Jesus Cristo: Sua Realeza: Sua Genealogia: Seu Sacerdócio"
       }
     },
     {
       "id": "semaine-14",
       "title": {
-        "fr-FR": "XIVe Semaine. Les effets que produit sur les hommes le Verbe Incarné incontinent après son Incarnation"
+        "fr-FR": "XIVe Semaine. Les effets que produit sur les hommes le Verbe Incarné incontinent après son Incarnation",
+        "pt-BR": "XIV Semana. Os efeitos que o Verbo Encarnado produz nos homens imediatamente após sua Encarnação"
       }
     },
     {
       "id": "semaine-15",
       "title": {
-        "fr-FR": "XVe Semaine. La Nativité du Saint Précurseur"
+        "fr-FR": "XVe Semaine. La Nativité du Saint Précurseur",
+        "pt-BR": "XV Semana. A Natividade do Santo Precursor"
       }
     },
     {
       "id": "semaine-16",
       "title": {
-        "fr-FR": "XVIe Semaine. La Nativité de Jésus-Christ"
+        "fr-FR": "XVIe Semaine. La Nativité de Jésus-Christ",
+        "pt-BR": "XVI Semana. A Natividade de Jesus Cristo"
       }
     },
     {
       "id": "semaine-17",
       "title": {
-        "fr-FR": "XVIIe Semaine. Suite des Mystères de l'Enfance de Jésus-Christ"
+        "fr-FR": "XVIIe Semaine. Suite des Mystères de l'Enfance de Jésus-Christ",
+        "pt-BR": "XVII Semana. Continuação dos Mistérios da Infância de Jesus Cristo"
       }
     },
     {
       "id": "semaine-18",
       "title": {
-        "fr-FR": "XVIIIe Semaine."
+        "fr-FR": "XVIIIe Semaine.",
+        "pt-BR": "XVIII Semana."
       }
     },
     {
       "id": "semaine-19",
       "title": {
-        "fr-FR": "XIXe Semaine. Commencement des persécutions de l'Enfant Jésus"
+        "fr-FR": "XIXe Semaine. Commencement des persécutions de l'Enfant Jésus",
+        "pt-BR": "XIX Semana. Início das perseguições ao Menino Jesus"
       }
     },
     {
       "id": "semaine-20",
       "title": {
-        "fr-FR": "XXe Semaine. La Vie cachée de Jésus jusqu'à son Baptême"
+        "fr-FR": "XXe Semaine. La Vie cachée de Jésus jusqu'à son Baptême",
+        "pt-BR": "XX Semana. A Vida escondida de Jesus até seu Batismo"
       }
     },
     {
       "id": "semaine-21",
       "title": {
-        "fr-FR": "XXIe Semaine. la prédication de Saint Jean-Baptiste"
+        "fr-FR": "XXIe Semaine. la prédication de Saint Jean-Baptiste",
+        "pt-BR": "XXI Semana. a pregação de São João Batista"
       }
     },
     {
       "id": "semaine-22",
       "title": {
-        "fr-FR": "XXIIe Semaine. Le Baptême de Jésus"
+        "fr-FR": "XXIIe Semaine. Le Baptême de Jésus",
+        "pt-BR": "XXII Semana. O Batismo de Jesus"
       }
     },
     {
       "id": "semaine-23",
       "title": {
-        "fr-FR": "XXIIIe Semaine. Le jeûne et la tentation de Jésus-Christ"
+        "fr-FR": "XXIIIe Semaine. Le jeûne et la tentation de Jésus-Christ",
+        "pt-BR": "XXIII Semana. O jejum e a tentação de Jesus Cristo"
       }
     },
     {
       "id": "semaine-24",
       "title": {
-        "fr-FR": "XXIVe Semaine. Suite du témoignage de saint Jean-Baptiste"
+        "fr-FR": "XXIVe Semaine. Suite du témoignage de saint Jean-Baptiste",
+        "pt-BR": "XXIV Semana. Continuação do testemunho de São João Batista"
       }
     },
     {
       "id": "semaine-25",
       "title": {
-        "fr-FR": "XXVe Semaine : Sur les lieux où Jésus a prêché et pourquoi dans la Galilée"
+        "fr-FR": "XXVe Semaine : Sur les lieux où Jésus a prêché et pourquoi dans la Galilée",
+        "pt-BR": "XXV Semana: Sobre os lugares onde Jesus pregou e por que na Galileia"
       }
     }
   ]
