@@ -18,13 +18,19 @@
   },
   "composed": "1586",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/controversiae-de-christo",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,154 +48,176 @@
       "id": "praefatio",
       "title": {
         "la": "Praefatio",
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "b1",
       "title": {
         "la": "Liber I",
-        "en-US": "Book I"
+        "en-US": "Book I",
+        "pt-BR": "Livro I"
       },
       "children": [
         {
           "id": "b1intro",
           "title": {
             "la": "Praefatio",
-            "en-US": "Praefatio"
+            "en-US": "Praefatio",
+            "pt-BR": "Prefácio"
           }
         },
         {
           "id": "b1c02",
           "title": {
             "la": "Caput II. Explicatur sententia novorum Arianorum",
-            "en-US": "Caput II. Explicatur sententia novorum Arianorum"
+            "en-US": "Caput II. Explicatur sententia novorum Arianorum",
+            "pt-BR": "Capítulo II. Explica-se a doutrina dos novos arianos"
           }
         },
         {
           "id": "b1c03",
           "title": {
             "la": "Caput III. Deum unum numero esse, ex Scripturis et Patribus demonstratur",
-            "en-US": "Caput III. Deum unum numero esse, ex Scripturis et Patribus demonstratur"
+            "en-US": "Caput III. Deum unum numero esse, ex Scripturis et Patribus demonstratur",
+            "pt-BR": "Capítulo III. Demonstra-se pelas Escrituras e pelos Padres que Deus é numericamente um só"
           }
         },
         {
           "id": "b1c04",
           "title": {
             "la": "Caput IV. Divinitas Filii Dei asseritur",
-            "en-US": "Caput IV. Divinitas Filii Dei asseritur"
+            "en-US": "Caput IV. Divinitas Filii Dei asseritur",
+            "pt-BR": "Capítulo IV. Afirma-se a divindade do Filho de Deus"
           }
         },
         {
           "id": "b1c05",
           "title": {
             "la": "Caput V. Secunda Classis ex veteri Testamento",
-            "en-US": "Caput V. Secunda Classis ex veteri Testamento"
+            "en-US": "Caput V. Secunda Classis ex veteri Testamento",
+            "pt-BR": "Capítulo V. Segunda série, do Antigo Testamento"
           }
         },
         {
           "id": "b1c06",
           "title": {
             "la": "Caput VI",
-            "en-US": "Caput VI"
+            "en-US": "Caput VI",
+            "pt-BR": "Capítulo VI"
           }
         },
         {
           "id": "b1c07",
           "title": {
             "la": "Caput VII. Quarta Classis ex nominibus veri Dei",
-            "en-US": "Caput VII. Quarta Classis ex nominibus veri Dei"
+            "en-US": "Caput VII. Quarta Classis ex nominibus veri Dei",
+            "pt-BR": "Capítulo VII. Quarta série, dos nomes do verdadeiro Deus"
           }
         },
         {
           "id": "b1c08",
           "title": {
             "la": "Caput VIII. \\ ' f » r' t; \" j ' |-2l",
-            "en-US": "Caput VIII. \\ ' f » r' t; \" j ' |-2l"
+            "en-US": "Caput VIII. \\ ' f » r' t; \" j ' |-2l",
+            "pt-BR": "Capítulo VIII. \\ ' f » r' t; \" j ' |-2l"
           }
         },
         {
           "id": "b1c09",
           "title": {
             "la": "Caput IX. Sexta Classis ex operibus",
-            "en-US": "Caput IX. Sexta Classis ex operibus"
+            "en-US": "Caput IX. Sexta Classis ex operibus",
+            "pt-BR": "Capítulo IX. Sexta série, das obras"
           }
         },
         {
           "id": "b1c10",
           "title": {
             "la": "Caput X",
-            "en-US": "Caput X"
+            "en-US": "Caput X",
+            "pt-BR": "Capítulo X"
           }
         },
         {
           "id": "b1c11",
           "title": {
             "la": "Caput XI. Octava Classis ex Sibyllis",
-            "en-US": "Caput XI. Octava Classis ex Sibyllis"
+            "en-US": "Caput XI. Octava Classis ex Sibyllis",
+            "pt-BR": "Capítulo XI. Oitava série, das sibilas"
           }
         },
         {
           "id": "b1c12",
           "title": {
             "la": "Caput XII. Mona classis ex divinis testimoniis visionum et miraculorum",
-            "en-US": "Caput XII. Mona classis ex divinis testimoniis visionum et miraculorum"
+            "en-US": "Caput XII. Mona classis ex divinis testimoniis visionum et miraculorum",
+            "pt-BR": "Capítulo XII. Nona série, dos testemunhos divinos de visões e milagres"
           }
         },
         {
           "id": "b1c13",
           "title": {
             "la": "Caput XIII. Demonstratur Divinitas Spiritus sancti",
-            "en-US": "Caput XIII. Demonstratur Divinitas Spiritus sancti"
+            "en-US": "Caput XIII. Demonstratur Divinitas Spiritus sancti",
+            "pt-BR": "Capítulo XIII. Demonstra-se a divindade do Espírito Santo"
           }
         },
         {
           "id": "b1c14",
           "title": {
             "la": "Caput XIV. lib. I, de Trinit. cap. 6. lib. 1 cont. Maxim, in fin. B. Thomas lib. IV. cont. gent. a cap. 16. ad 27",
-            "en-US": "Caput XIV. lib. I, de Trinit. cap. 6. lib. 1 cont. Maxim, in fin. B. Thomas lib. IV. cont. gent. a cap. 16. ad 27"
+            "en-US": "Caput XIV. lib. I, de Trinit. cap. 6. lib. 1 cont. Maxim, in fin. B. Thomas lib. IV. cont. gent. a cap. 16. ad 27",
+            "pt-BR": "Capítulo XIV. Livro I da Trindade, capítulo 6; livro I Contra Maximino, no final. Bem-aventurado Tomás, livro IV Contra os gentios, capítulos 16 a 27"
           }
         },
         {
           "id": "b1c15",
           "title": {
             "la": "Caput XV. Solvitur argumentum Secundum",
-            "en-US": "Caput XV. Solvitur argumentum Secundum"
+            "en-US": "Caput XV. Solvitur argumentum Secundum",
+            "pt-BR": "Capítulo XV. Responde-se ao segundo argumento"
           }
         },
         {
           "id": "b1c16",
           "title": {
             "la": "Caput XVI. Solvitur argumentum Tertium",
-            "en-US": "Caput XVI. Solvitur argumentum Tertium"
+            "en-US": "Caput XVI. Solvitur argumentum Tertium",
+            "pt-BR": "Capítulo XVI. Responde-se ao terceiro argumento"
           }
         },
         {
           "id": "b1c17",
           "title": {
             "la": "Caput XVII. Solvitur argumentum Quartum",
-            "en-US": "Caput XVII. Solvitur argumentum Quartum"
+            "en-US": "Caput XVII. Solvitur argumentum Quartum",
+            "pt-BR": "Capítulo XVII. Responde-se ao quarto argumento"
           }
         },
         {
           "id": "b1c18",
           "title": {
             "la": "Caput XVIII",
-            "en-US": "Caput XVIII"
+            "en-US": "Caput XVIII",
+            "pt-BR": "Capítulo XVIII"
           }
         },
         {
           "id": "b1c19",
           "title": {
             "la": "Caput XIX. Solvitur argumentum Sextum",
-            "en-US": "Caput XIX. Solvitur argumentum Sextum"
+            "en-US": "Caput XIX. Solvitur argumentum Sextum",
+            "pt-BR": "Capítulo XIX. Responde-se ao sexto argumento"
           }
         },
         {
           "id": "b1c20",
           "title": {
             "la": "Caput XX. Solvuntur objectiones contra Divinitatem Spiritus sancti",
-            "en-US": "Caput XX. Solvuntur objectiones contra Divinitatem Spiritus sancti"
+            "en-US": "Caput XX. Solvuntur objectiones contra Divinitatem Spiritus sancti",
+            "pt-BR": "Capítulo XX. Responde-se às objeções contra a divindade do Espírito Santo"
           }
         }
       ]
@@ -198,203 +226,232 @@
       "id": "b2",
       "title": {
         "la": "Liber II",
-        "en-US": "Book II"
+        "en-US": "Book II",
+        "pt-BR": "Livro II"
       },
       "children": [
         {
           "id": "b2intro",
           "title": {
             "la": "Praefatio",
-            "en-US": "Praefatio"
+            "en-US": "Praefatio",
+            "pt-BR": "Prefácio"
           }
         },
         {
           "id": "b2c02",
           "title": {
             "la": "Caput II",
-            "en-US": "Caput II"
+            "en-US": "Caput II",
+            "pt-BR": "Capítulo II"
           }
         },
         {
           "id": "b2c03",
           "title": {
             "la": "Caput III. De vocibus Essentia et Homousios",
-            "en-US": "Caput III. De vocibus Essentia et Homousios"
+            "en-US": "Caput III. De vocibus Essentia et Homousios",
+            "pt-BR": "Capítulo III. Dos termos essência e homousios"
           }
         },
         {
           "id": "b2c04",
           "title": {
             "la": "Caput IV. De vocibus Hypostasis et substantia",
-            "en-US": "Caput IV. De vocibus Hypostasis et substantia"
+            "en-US": "Caput IV. De vocibus Hypostasis et substantia",
+            "pt-BR": "Capítulo IV. Dos termos hipóstase e substância"
           }
         },
         {
           "id": "b2c05",
           "title": {
             "la": "Caput V. De cceteris vocibus",
-            "en-US": "Caput V. De cceteris vocibus"
+            "en-US": "Caput V. De cceteris vocibus",
+            "pt-BR": "Capítulo V. Dos demais termos"
           }
         },
         {
           "id": "b2c06",
           "title": {
             "la": "Caput VI. Ostenditur distinctio personarum",
-            "en-US": "Caput VI. Ostenditur distinctio personarum"
+            "en-US": "Caput VI. Ostenditur distinctio personarum",
+            "pt-BR": "Capítulo VI. Mostra-se a distinção das pessoas"
           }
         },
         {
           "id": "b2c07",
           "title": {
             "la": "Caput VII",
-            "en-US": "Caput VII"
+            "en-US": "Caput VII",
+            "pt-BR": "Capítulo VII"
           }
         },
         {
           "id": "b2c08",
           "title": {
             "la": "Caput VIII. Diluitur argumentum secundum",
-            "en-US": "Caput VIII. Diluitur argumentum secundum"
+            "en-US": "Caput VIII. Diluitur argumentum secundum",
+            "pt-BR": "Capítulo VIII. Refuta-se o segundo argumento"
           }
         },
         {
           "id": "b2c09",
           "title": {
             "la": "Caput IX. Diluitur argumentum tertium",
-            "en-US": "Caput IX. Diluitur argumentum tertium"
+            "en-US": "Caput IX. Diluitur argumentum tertium",
+            "pt-BR": "Capítulo IX. Refuta-se o terceiro argumento"
           }
         },
         {
           "id": "b2c10",
           "title": {
             "la": "Caput X",
-            "en-US": "Caput X"
+            "en-US": "Caput X",
+            "pt-BR": "Capítulo X"
           }
         },
         {
           "id": "b2c11",
           "title": {
             "la": "Caput XI. Diluitur argumentum quintum",
-            "en-US": "Caput XI. Diluitur argumentum quintum"
+            "en-US": "Caput XI. Diluitur argumentum quintum",
+            "pt-BR": "Capítulo XI. Refuta-se o quinto argumento"
           }
         },
         {
           "id": "b2c12",
           "title": {
             "la": "Caput XII. Diluitur argumentum sextum",
-            "en-US": "Caput XII. Diluitur argumentum sextum"
+            "en-US": "Caput XII. Diluitur argumentum sextum",
+            "pt-BR": "Capítulo XII. Refuta-se o sexto argumento"
           }
         },
         {
           "id": "b2c13",
           "title": {
             "la": "Caput XIII. Diluitur argumentum septimum",
-            "en-US": "Caput XIII. Diluitur argumentum septimum"
+            "en-US": "Caput XIII. Diluitur argumentum septimum",
+            "pt-BR": "Capítulo XIII. Refuta-se o sétimo argumento"
           }
         },
         {
           "id": "b2c14",
           "title": {
             "la": "Caput XIV. Diluitur argumentum octavum",
-            "en-US": "Caput XIV. Diluitur argumentum octavum"
+            "en-US": "Caput XIV. Diluitur argumentum octavum",
+            "pt-BR": "Capítulo XIV. Refuta-se o oitavo argumento"
           }
         },
         {
           "id": "b2c15",
           "title": {
             "la": "Caput XV. Diluitur argumentum nonum",
-            "en-US": "Caput XV. Diluitur argumentum nonum"
+            "en-US": "Caput XV. Diluitur argumentum nonum",
+            "pt-BR": "Capítulo XV. Refuta-se o nono argumento"
           }
         },
         {
           "id": "b2c16",
           "title": {
             "la": "Caput XVI",
-            "en-US": "Caput XVI"
+            "en-US": "Caput XVI",
+            "pt-BR": "Capítulo XVI"
           }
         },
         {
           "id": "b2c17",
           "title": {
             "la": "Caput XVII. Diluitur argumentum undecimum",
-            "en-US": "Caput XVII. Diluitur argumentum undecimum"
+            "en-US": "Caput XVII. Diluitur argumentum undecimum",
+            "pt-BR": "Capítulo XVII. Refuta-se o décimo primeiro argumento"
           }
         },
         {
           "id": "b2c19",
           "title": {
             "la": "Caput XIX. An Filius Dei sit autotheos",
-            "en-US": "Caput XIX. An Filius Dei sit autotheos"
+            "en-US": "Caput XIX. An Filius Dei sit autotheos",
+            "pt-BR": "Capítulo XIX. Se o Filho de Deus é autotheos"
           }
         },
         {
           "id": "b2c21",
           "title": {
             "la": "Caput XXI. De Origine hujus hceresis",
-            "en-US": "Caput XXI. De Origine hujus hceresis"
+            "en-US": "Caput XXI. De Origine hujus hceresis",
+            "pt-BR": "Capítulo XXI. Da origem desta heresia"
           }
         },
         {
           "id": "b2c22",
           "title": {
             "la": "Caput XXII. Ex Scripturis ostenditur, Spiritum a Filio procedere",
-            "en-US": "Caput XXII. Ex Scripturis ostenditur, Spiritum a Filio procedere"
+            "en-US": "Caput XXII. Ex Scripturis ostenditur, Spiritum a Filio procedere",
+            "pt-BR": "Capítulo XXII. Mostra-se pelas Escrituras que o Espírito procede do Filho"
           }
         },
         {
           "id": "b2c23",
           "title": {
             "la": "Caput XXIII",
-            "en-US": "Caput XXIII"
+            "en-US": "Caput XXIII",
+            "pt-BR": "Capítulo XXIII"
           }
         },
         {
           "id": "b2c24",
           "title": {
             "la": "Caput XXIV. Idem probatur ex Patribus Latinis",
-            "en-US": "Caput XXIV. Idem probatur ex Patribus Latinis"
+            "en-US": "Caput XXIV. Idem probatur ex Patribus Latinis",
+            "pt-BR": "Capítulo XXIV. Prova-se o mesmo pelos Padres latinos"
           }
         },
         {
           "id": "b2c25",
           "title": {
             "la": "Caput XXV",
-            "en-US": "Caput XXV"
+            "en-US": "Caput XXV",
+            "pt-BR": "Capítulo XXV"
           }
         },
         {
           "id": "b2c26",
           "title": {
             "la": "Caput XXVI. Et ratione idem confirmatur",
-            "en-US": "Caput XXVI. Et ratione idem confirmatur"
+            "en-US": "Caput XXVI. Et ratione idem confirmatur",
+            "pt-BR": "Capítulo XXVI. Confirma-se o mesmo também pela razão"
           }
         },
         {
           "id": "b2c27",
           "title": {
             "la": "Caput XXVII. Solvuntur argumenta Gr oecorum",
-            "en-US": "Caput XXVII. Solvuntur argumenta Gr oecorum"
+            "en-US": "Caput XXVII. Solvuntur argumenta Gr oecorum",
+            "pt-BR": "Capítulo XXVII. Responde-se aos argumentos dos gregos"
           }
         },
         {
           "id": "b2c28",
           "title": {
             "la": "Caput XXVIII. Demonstratur recte factam additionem illam, Filioque",
-            "en-US": "Caput XXVIII. Demonstratur recte factam additionem illam, Filioque"
+            "en-US": "Caput XXVIII. Demonstratur recte factam additionem illam, Filioque",
+            "pt-BR": "Capítulo XXVIII. Demonstra-se que foi corretamente feita a adição Filioque"
           }
         },
         {
           "id": "b2c29",
           "title": {
             "la": "Caput XXIX. Solvuntur objectiones Graecorum",
-            "en-US": "Caput XXIX. Solvuntur objectiones Graecorum"
+            "en-US": "Caput XXIX. Solvuntur objectiones Graecorum",
+            "pt-BR": "Capítulo XXIX. Responde-se às objeções dos gregos"
           }
         },
         {
           "id": "b2c30",
           "title": {
             "la": "Caput XXX. Concluditur disputatio divino testimonio",
-            "en-US": "Caput XXX. Concluditur disputatio divino testimonio"
+            "en-US": "Caput XXX. Concluditur disputatio divino testimonio",
+            "pt-BR": "Capítulo XXX. Conclui-se a disputa com um testemunho divino"
           }
         }
       ]
@@ -403,140 +460,160 @@
       "id": "b3",
       "title": {
         "la": "Liber III",
-        "en-US": "Book III"
+        "en-US": "Book III",
+        "pt-BR": "Livro III"
       },
       "children": [
         {
           "id": "b3intro",
           "title": {
             "la": "Praefatio",
-            "en-US": "Praefatio"
+            "en-US": "Praefatio",
+            "pt-BR": "Prefácio"
           }
         },
         {
           "id": "b3c02",
           "title": {
             "la": "Caput II. Explicatur hceresis Eutychetis",
-            "en-US": "Caput II. Explicatur hceresis Eutychetis"
+            "en-US": "Caput II. Explicatur hceresis Eutychetis",
+            "pt-BR": "Capítulo II. Explica-se a heresia de Êutiques"
           }
         },
         {
           "id": "b3c03",
           "title": {
             "la": "Caput III. Refellitur hceresis Eutychetis",
-            "en-US": "Caput III. Refellitur hceresis Eutychetis"
+            "en-US": "Caput III. Refellitur hceresis Eutychetis",
+            "pt-BR": "Capítulo III. Refuta-se a heresia de Êutiques"
           }
         },
         {
           "id": "b3c04",
           "title": {
             "la": "Caput IV. Solvuntur argumenta, quee fiebant olim adversus ea, quae superiore capite demonstrata sunt",
-            "en-US": "Caput IV. Solvuntur argumenta, quee fiebant olim adversus ea, quae superiore capite demonstrata sunt"
+            "en-US": "Caput IV. Solvuntur argumenta, quee fiebant olim adversus ea, quae superiore capite demonstrata sunt",
+            "pt-BR": "Capítulo IV. Responde-se aos argumentos outrora apresentados contra o que foi demonstrado no capítulo anterior"
           }
         },
         {
           "id": "b3c05",
           "title": {
             "la": "Caput V. Explicatur hceresis Nestorii",
-            "en-US": "Caput V. Explicatur hceresis Nestorii"
+            "en-US": "Caput V. Explicatur hceresis Nestorii",
+            "pt-BR": "Capítulo V. Explica-se a heresia de Nestório"
           }
         },
         {
           "id": "b3c06",
           "title": {
             "la": "Caput VI. Refellitur hceresis Nestorii",
-            "en-US": "Caput VI. Refellitur hceresis Nestorii"
+            "en-US": "Caput VI. Refellitur hceresis Nestorii",
+            "pt-BR": "Capítulo VI. Refuta-se a heresia de Nestório"
           }
         },
         {
           "id": "b3c07",
           "title": {
             "la": "Caput VII. Solvuntur argumenta adversariorum",
-            "en-US": "Caput VII. Solvuntur argumenta adversariorum"
+            "en-US": "Caput VII. Solvuntur argumenta adversariorum",
+            "pt-BR": "Capítulo VII. Responde-se aos argumentos dos adversários"
           }
         },
         {
           "id": "b3c08",
           "title": {
             "la": "Caput VIII. Explicatur, in quo proprie consistat unio hypostatica duarum naturarum",
-            "en-US": "Caput VIII. Explicatur, in quo proprie consistat unio hypostatica duarum naturarum"
+            "en-US": "Caput VIII. Explicatur, in quo proprie consistat unio hypostatica duarum naturarum",
+            "pt-BR": "Capítulo VIII. Explica-se em que consiste propriamente a união hipostática das duas naturezas"
           }
         },
         {
           "id": "b3c09",
           "title": {
             "la": "Caput IX",
-            "en-US": "Caput IX"
+            "en-US": "Caput IX",
+            "pt-BR": "Capítulo IX"
           }
         },
         {
           "id": "b3c10",
           "title": {
             "la": "Caput X. Ex unione hypostatica non fluxisse communicationem idiomatum realem respectu naturarum",
-            "en-US": "Caput X. Ex unione hypostatica non fluxisse communicationem idiomatum realem respectu naturarum"
+            "en-US": "Caput X. Ex unione hypostatica non fluxisse communicationem idiomatum realem respectu naturarum",
+            "pt-BR": "Capítulo X. Da união hipostática não decorreu uma comunicação real dos idiomas quanto às naturezas"
           }
         },
         {
           "id": "b3c11",
           "title": {
             "la": "Caput XI. Refellitur Ubiquitas humanitatis Christi, quia pugnat cum Scripturis",
-            "en-US": "Caput XI. Refellitur Ubiquitas humanitatis Christi, quia pugnat cum Scripturis"
+            "en-US": "Caput XI. Refellitur Ubiquitas humanitatis Christi, quia pugnat cum Scripturis",
+            "pt-BR": "Capítulo XI. Refuta-se a ubiquidade da humanidade de Cristo, porque contradiz as Escrituras"
           }
         },
         {
           "id": "b3c12",
           "title": {
             "la": "Caput XII. Refellitur Ubiquitas corporis Christi, quia repugnat Symbolo Apostolico",
-            "en-US": "Caput XII. Refellitur Ubiquitas corporis Christi, quia repugnat Symbolo Apostolico"
+            "en-US": "Caput XII. Refellitur Ubiquitas corporis Christi, quia repugnat Symbolo Apostolico",
+            "pt-BR": "Capítulo XII. Refuta-se a ubiquidade do corpo de Cristo, porque se opõe ao Símbolo dos Apóstolos"
           }
         },
         {
           "id": "b3c13",
           "title": {
             "la": "Caput XIII. Refellitur Ubiquitas, quia repugnat prcesentice corporis Domini in Eucharistia",
-            "en-US": "Caput XIII. Refellitur Ubiquitas, quia repugnat prcesentice corporis Domini in Eucharistia"
+            "en-US": "Caput XIII. Refellitur Ubiquitas, quia repugnat prcesentice corporis Domini in Eucharistia",
+            "pt-BR": "Capítulo XIII. Refuta-se a ubiquidade, porque se opõe à presença do corpo do Senhor na Eucaristia"
           }
         },
         {
           "id": "b3c14",
           "title": {
             "la": "Caput XIV. Refellitur Ubiquitas testimoniis Patrum",
-            "en-US": "Caput XIV. Refellitur Ubiquitas testimoniis Patrum"
+            "en-US": "Caput XIV. Refellitur Ubiquitas testimoniis Patrum",
+            "pt-BR": "Capítulo XIV. Refuta-se a ubiquidade pelos testemunhos dos Padres"
           }
         },
         {
           "id": "b3c15",
           "title": {
             "la": "Caput XV. Solvitur argumentum haereticorum",
-            "en-US": "Caput XV. Solvitur argumentum haereticorum"
+            "en-US": "Caput XV. Solvitur argumentum haereticorum",
+            "pt-BR": "Capítulo XV. Responde-se ao argumento dos hereges"
           }
         },
         {
           "id": "b3c16",
           "title": {
             "la": "Caput XVI",
-            "en-US": "Caput XVI"
+            "en-US": "Caput XVI",
+            "pt-BR": "Capítulo XVI"
           }
         },
         {
           "id": "b3c18",
           "title": {
             "la": "Caput XVIII. Solvitur argumentum ex Patrum testimoniis petitum",
-            "en-US": "Caput XVIII. Solvitur argumentum ex Patrum testimoniis petitum"
+            "en-US": "Caput XVIII. Solvitur argumentum ex Patrum testimoniis petitum",
+            "pt-BR": "Capítulo XVIII. Responde-se ao argumento tomado dos testemunhos dos Padres"
           }
         },
         {
           "id": "b3c19",
           "title": {
             "la": "Caput XIX. Solvitur argumentum depromptum ex doctrina Scholasticorum",
-            "en-US": "Caput XIX. Solvitur argumentum depromptum ex doctrina Scholasticorum"
+            "en-US": "Caput XIX. Solvitur argumentum depromptum ex doctrina Scholasticorum",
+            "pt-BR": "Capítulo XIX. Responde-se ao argumento extraído da doutrina dos escolásticos"
           }
         },
         {
           "id": "b3c20",
           "title": {
             "la": "Caput XX. Solvitur postrema objectio ex naturali ratione deducta",
-            "en-US": "Caput XX. Solvitur postrema objectio ex naturali ratione deducta"
+            "en-US": "Caput XX. Solvitur postrema objectio ex naturali ratione deducta",
+            "pt-BR": "Capítulo XX. Responde-se à última objeção deduzida da razão natural"
           }
         }
       ]
@@ -545,105 +622,120 @@
       "id": "b4",
       "title": {
         "la": "Liber IV",
-        "en-US": "Book IV"
+        "en-US": "Book IV",
+        "pt-BR": "Livro IV"
       },
       "children": [
         {
           "id": "b4c01",
           "title": {
             "la": "Caput I. Proponitur controversia prima de scientia animae Christi",
-            "en-US": "Caput I. Proponitur controversia prima de scientia animae Christi"
+            "en-US": "Caput I. Proponitur controversia prima de scientia animae Christi",
+            "pt-BR": "Capítulo I. Apresenta-se a primeira controvérsia sobre a ciência da alma de Cristo"
           }
         },
         {
           "id": "b4c03",
           "title": {
             "la": "Caput III",
-            "en-US": "Caput III"
+            "en-US": "Caput III",
+            "pt-BR": "Capítulo III"
           }
         },
         {
           "id": "b4c04",
           "title": {
             "la": "Caput IV. Idem probatur rationibus",
-            "en-US": "Caput IV. Idem probatur rationibus"
+            "en-US": "Caput IV. Idem probatur rationibus",
+            "pt-BR": "Capítulo IV. Prova-se o mesmo por razões"
           }
         },
         {
           "id": "b4c05",
           "title": {
             "la": "Caput V",
-            "en-US": "Caput V"
+            "en-US": "Caput V",
+            "pt-BR": "Capítulo V"
           }
         },
         {
           "id": "b4c07",
           "title": {
             "la": "Caput VII",
-            "en-US": "Caput VII"
+            "en-US": "Caput VII",
+            "pt-BR": "Capítulo VII"
           }
         },
         {
           "id": "b4c08",
           "title": {
             "la": "Caput VIII",
-            "en-US": "Caput VIII"
+            "en-US": "Caput VIII",
+            "pt-BR": "Capítulo VIII"
           }
         },
         {
           "id": "b4c09",
           "title": {
             "la": "Caput IX. Proponitur tertius error refellendus de descensu Christi ad inferos",
-            "en-US": "Caput IX. Proponitur tertius error refellendus de descensu Christi ad inferos"
+            "en-US": "Caput IX. Proponitur tertius error refellendus de descensu Christi ad inferos",
+            "pt-BR": "Capítulo IX. Apresenta-se o terceiro erro a refutar, sobre a descida de Cristo aos infernos"
           }
         },
         {
           "id": "b4c10",
           "title": {
             "la": "Caput X. Inferos esse loca subterranea distincta a sepulchris",
-            "en-US": "Caput X. Inferos esse loca subterranea distincta a sepulchris"
+            "en-US": "Caput X. Inferos esse loca subterranea distincta a sepulchris",
+            "pt-BR": "Capítulo X. Os infernos são lugares subterrâneos distintos dos sepulcros"
           }
         },
         {
           "id": "b4c11",
           "title": {
             "la": "Caput XI. Animas piorum non fuisse in coelo ante Christi ascensionem",
-            "en-US": "Caput XI. Animas piorum non fuisse in coelo ante Christi ascensionem"
+            "en-US": "Caput XI. Animas piorum non fuisse in coelo ante Christi ascensionem",
+            "pt-BR": "Capítulo XI. As almas dos justos não estavam no céu antes da ascensão de Cristo"
           }
         },
         {
           "id": "b4c12",
           "title": {
             "la": "Caput XII. Christum ad inferos descendisse vere, ostenditur ex Scripturis",
-            "en-US": "Caput XII. Christum ad inferos descendisse vere, ostenditur ex Scripturis"
+            "en-US": "Caput XII. Christum ad inferos descendisse vere, ostenditur ex Scripturis",
+            "pt-BR": "Capítulo XII. Mostra-se pelas Escrituras que Cristo desceu verdadeiramente aos infernos"
           }
         },
         {
           "id": "b4c13",
           "title": {
             "la": "Caput XIII. Explicatur locus obscurissimus ex epistola prima S. Petri, cap. III et IV",
-            "en-US": "Caput XIII. Explicatur locus obscurissimus ex epistola prima S. Petri, cap. III et IV"
+            "en-US": "Caput XIII. Explicatur locus obscurissimus ex epistola prima S. Petri, cap. III et IV",
+            "pt-BR": "Capítulo XIII. Explica-se uma passagem muito obscura da Primeira Epístola de São Pedro, capítulos 3 e 4"
           }
         },
         {
           "id": "b4c14",
           "title": {
             "la": "Caput XIV",
-            "en-US": "Caput XIV"
+            "en-US": "Caput XIV",
+            "pt-BR": "Capítulo XIV"
           }
         },
         {
           "id": "b4c15",
           "title": {
             "la": "Caput XV. Christum proprie, ac reipsa descendisse ad, inferos",
-            "en-US": "Caput XV. Christum proprie, ac reipsa descendisse ad, inferos"
+            "en-US": "Caput XV. Christum proprie, ac reipsa descendisse ad, inferos",
+            "pt-BR": "Capítulo XV. Cristo desceu aos infernos em sentido próprio e de fato"
           }
         },
         {
           "id": "b4c16",
           "title": {
             "la": "Caput XVI. Solvuntur quaedam dubia",
-            "en-US": "Caput XVI. Solvuntur quaedam dubia"
+            "en-US": "Caput XVI. Solvuntur quaedam dubia",
+            "pt-BR": "Capítulo XVI. Resolvem-se algumas dúvidas"
           }
         }
       ]
@@ -652,70 +744,80 @@
       "id": "b5",
       "title": {
         "la": "Liber V",
-        "en-US": "Book V"
+        "en-US": "Book V",
+        "pt-BR": "Livro V"
       },
       "children": [
         {
           "id": "b5intro",
           "title": {
             "la": "Praefatio",
-            "en-US": "Praefatio"
+            "en-US": "Praefatio",
+            "pt-BR": "Prefácio"
           }
         },
         {
           "id": "b5c02",
           "title": {
             "la": "Caput II. Refutatur error Stancaride Mediatore",
-            "en-US": "Caput II. Refutatur error Stancaride Mediatore"
+            "en-US": "Caput II. Refutatur error Stancaride Mediatore",
+            "pt-BR": "Capítulo II. Refuta-se o erro de Stancaro sobre o mediador"
           }
         },
         {
           "id": "b5c03",
           "title": {
             "la": "Caput III. Refutantur ex Scripturis errores Calvinistarum et Lutheronorum de Mediatore",
-            "en-US": "Caput III. Refutantur ex Scripturis errores Calvinistarum et Lutheronorum de Mediatore"
+            "en-US": "Caput III. Refutantur ex Scripturis errores Calvinistarum et Lutheronorum de Mediatore",
+            "pt-BR": "Capítulo III. Refutam-se pelas Escrituras os erros dos calvinistas e luteranos sobre o mediador"
           }
         },
         {
           "id": "b5c04",
           "title": {
             "la": "Caput IV. Refellitur idem error ex Patribus",
-            "en-US": "Caput IV. Refellitur idem error ex Patribus"
+            "en-US": "Caput IV. Refellitur idem error ex Patribus",
+            "pt-BR": "Capítulo IV. Refuta-se o mesmo erro pelos Padres"
           }
         },
         {
           "id": "b5c05",
           "title": {
             "la": "Caput V",
-            "en-US": "Caput V"
+            "en-US": "Caput V",
+            "pt-BR": "Capítulo V"
           }
         },
         {
           "id": "b5c07",
           "title": {
             "la": "Caput VII. Explicantur testimonia Patrum, quce adversarii proferunt",
-            "en-US": "Caput VII. Explicantur testimonia Patrum, quce adversarii proferunt"
+            "en-US": "Caput VII. Explicantur testimonia Patrum, quce adversarii proferunt",
+            "pt-BR": "Capítulo VII. Explicam-se os testemunhos dos Padres apresentados pelos adversários"
           }
         },
         {
           "id": "b5c08",
           "title": {
             "la": "Caput VIII. Solvuntur argumenta ex ratione petita",
-            "en-US": "Caput VIII. Solvuntur argumenta ex ratione petita"
+            "en-US": "Caput VIII. Solvuntur argumenta ex ratione petita",
+            "pt-BR": "Capítulo VIII. Responde-se aos argumentos tomados da razão"
           }
         },
         {
           "id": "b5c09",
           "title": {
             "la": "Caput IX. Ostenditur, Christum sibi etiam aliquid meruisse",
-            "en-US": "Caput IX. Ostenditur, Christum sibi etiam aliquid meruisse"
+            "en-US": "Caput IX. Ostenditur, Christum sibi etiam aliquid meruisse",
+            "pt-BR": "Capítulo IX. Mostra-se que Cristo também mereceu algo para si"
           }
         },
         {
           "id": "b5c10",
           "title": {
             "la": "Caput X. Solvuntur argumenta Calvini",
-            "en-US": "Caput X. Solvuntur argumenta Calvini"
+            "en-US": "Caput X. Solvuntur argumenta Calvini",
+            "pt-BR": "Capítulo X. Responde-se aos argumentos de Calvino"
           }
         }
       ]
