@@ -15,20 +15,26 @@
   },
   "composed": 1848,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "faber/essay-beatification-canonization",
   "editions": {
     "en-US": {
       "editor": "Frederick William Faber (London: Richardson and Son, 1848)",
       "year": 1848
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "en-US",
       "url": "https://archive.org/details/anessayonbeatif00fabegoog",
-      "edition": "Essay on Beatification, Canonization and the Processes of the Congregation of Rites (London: Richardson and Son, 1848), Internet Archive full-text OCR.",
+      "edition": "Essay on Beatification, Canonization and the Processes of the Congregation of Rites (London: Richardson and Son, 1848), Internet Archive full-text OCR. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "The dedication and the essay; the publisher's catalogue is dropped. Running heads and page numbers are dropped; the OCR was cleaned of line-break hyphens and the commonest recognition slips, and isolated slips remain. Raw OCR in sources/en-US-originals/.",
       "tier": "A",
       "tierEvidence": "Frederick William Faber died in 1863 and the edition is of 1848, so the text is public domain."
@@ -38,13 +44,15 @@
     {
       "id": "dedication",
       "title": {
-        "en-US": "Dedication"
+        "en-US": "Dedication",
+        "pt-BR": "Dedicatória"
       }
     },
     {
       "id": "essay",
       "title": {
-        "en-US": "On Beatification, Canonization, and the Processes of the Congregation of Rites"
+        "en-US": "On Beatification, Canonization, and the Processes of the Congregation of Rites",
+        "pt-BR": "Sobre a Beatificação, a Canonização e os Processos da Congregação dos Ritos"
       }
     }
   ]
