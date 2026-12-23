@@ -15,13 +15,19 @@
   },
   "composed": 1855,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "faber/blessed-sacrament",
   "editions": {
     "en-US": {
       "editor": "Fr. Frederick William Faber (American edition, Baltimore: Murphy, 1855)",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,61 +44,71 @@
     {
       "id": "preface",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "prologue",
       "title": {
-        "en-US": "Prologue: Triumph"
+        "en-US": "Prologue: Triumph",
+        "pt-BR": "Prólogo: Triunfo"
       }
     },
     {
       "id": "book-1",
       "title": {
-        "en-US": "Book I. The Blessed Sacrament the Greatest Work of God"
+        "en-US": "Book I. The Blessed Sacrament the Greatest Work of God",
+        "pt-BR": "Livro I. O Santíssimo Sacramento, a Maior Obra de Deus"
       },
       "children": [
         {
           "id": "book-1-section-1",
           "title": {
-            "en-US": "Section I. The Canons of the Divine Works"
+            "en-US": "Section I. The Canons of the Divine Works",
+            "pt-BR": "Seção I. Os Cânones das Obras Divinas"
           }
         },
         {
           "id": "book-1-section-2",
           "title": {
-            "en-US": "Section II. These Canons United in Transubstantiation"
+            "en-US": "Section II. These Canons United in Transubstantiation",
+            "pt-BR": "Seção II. Estes Cânones Reunidos na Transubstanciação"
           }
         },
         {
           "id": "book-1-section-3",
           "title": {
-            "en-US": "Section III. Four Great Works of God: Creation, Incarnation, Jus Tification and Glorification"
+            "en-US": "Section III. Four Great Works of God: Creation, Incarnation, Jus Tification and Glorification",
+            "pt-BR": "Seção III. Quatro Grandes Obras de Deus: Criação, Encarnação, Justificação e Glorificação"
           }
         },
         {
           "id": "book-1-section-4",
           "title": {
-            "en-US": "Section IV. The Theology of Transubstantiation"
+            "en-US": "Section IV. The Theology of Transubstantiation",
+            "pt-BR": "Seção IV. A Teologia da Transubstanciação"
           }
         },
         {
           "id": "book-1-section-5",
           "title": {
-            "en-US": "Section V. The Theology of Transubstantiation Continued"
+            "en-US": "Section V. The Theology of Transubstantiation Continued",
+            "pt-BR": "Seção V. Continuação da Teologia da Transubstanciação"
           }
         },
         {
           "id": "book-1-section-6",
           "title": {
-            "en-US": "Section VI. Transubstantiation Compared with the Other Works of God"
+            "en-US": "Section VI. Transubstantiation Compared with the Other Works of God",
+            "pt-BR": "Seção VI. A Transubstanciação Comparada com as Outras Obras de Deus"
           }
         },
         {
           "id": "book-1-section-7",
           "title": {
-            "en-US": "Section VII. The Beauty of Glory and the Beauty of the Blessed Sacrament"
+            "en-US": "Section VII. The Beauty of Glory and the Beauty of the Blessed Sacrament",
+            "pt-BR": "Seção VII. A Beleza da Glória e a Beleza do Santíssimo Sacramento"
           }
         }
       ]
@@ -100,49 +116,57 @@
     {
       "id": "book-2",
       "title": {
-        "en-US": "Book II. The Blessed Sacrament the Devotion of Catholics"
+        "en-US": "Book II. The Blessed Sacrament the Devotion of Catholics",
+        "pt-BR": "Livro II. O Santíssimo Sacramento, a Devoção dos Católicos"
       },
       "children": [
         {
           "id": "book-2-section-1",
           "title": {
-            "en-US": "Section I. The Blessed Sacrament the Subject of a Special Devotion"
+            "en-US": "Section I. The Blessed Sacrament the Subject of a Special Devotion",
+            "pt-BR": "Seção I. O Santíssimo Sacramento, Objeto de uma Devoção Especial"
           }
         },
         {
           "id": "book-2-section-2",
           "title": {
-            "en-US": "Section II. The Spirit of the Blessed Sacrament"
+            "en-US": "Section II. The Spirit of the Blessed Sacrament",
+            "pt-BR": "Seção II. O Espírito do Santíssimo Sacramento"
           }
         },
         {
           "id": "book-2-section-3",
           "title": {
-            "en-US": "Section III. The Babe and the Host"
+            "en-US": "Section III. The Babe and the Host",
+            "pt-BR": "Seção III. O Menino e a Hóstia"
           }
         },
         {
           "id": "book-2-section-4",
           "title": {
-            "en-US": "Section IV. The Mother and the Son"
+            "en-US": "Section IV. The Mother and the Son",
+            "pt-BR": "Seção IV. A Mãe e o Filho"
           }
         },
         {
           "id": "book-2-section-5",
           "title": {
-            "en-US": "Section V. The Foster-father and his Child"
+            "en-US": "Section V. The Foster-father and his Child",
+            "pt-BR": "Seção V. O Pai Adotivo e seu Menino"
           }
         },
         {
           "id": "book-2-section-6",
           "title": {
-            "en-US": "Section VI. Bethlehem, Egypt and Nazareth"
+            "en-US": "Section VI. Bethlehem, Egypt and Nazareth",
+            "pt-BR": "Seção VI. Belém, Egito e Nazaré"
           }
         },
         {
           "id": "book-2-section-7",
           "title": {
-            "en-US": "Section VII. Altar-flowers"
+            "en-US": "Section VII. Altar-flowers",
+            "pt-BR": "Seção VII. Flores do Altar"
           }
         }
       ]
@@ -150,49 +174,57 @@
     {
       "id": "book-3",
       "title": {
-        "en-US": "Book III. The Blessed Sacrament a Picture of God"
+        "en-US": "Book III. The Blessed Sacrament a Picture of God",
+        "pt-BR": "Livro III. O Santíssimo Sacramento, um Retrato de Deus"
       },
       "children": [
         {
           "id": "book-3-section-1",
           "title": {
-            "en-US": "Section I. The Trinity in Unity"
+            "en-US": "Section I. The Trinity in Unity",
+            "pt-BR": "Seção I. A Trindade na Unidade"
           }
         },
         {
           "id": "book-3-section-2",
           "title": {
-            "en-US": "Section II. The Creator in His own Creation"
+            "en-US": "Section II. The Creator in His own Creation",
+            "pt-BR": "Seção II. O Criador em Sua Própria Criação"
           }
         },
         {
           "id": "book-3-section-3",
           "title": {
-            "en-US": "Section III. God Sought and Found"
+            "en-US": "Section III. God Sought and Found",
+            "pt-BR": "Seção III. Deus Procurado e Encontrado"
           }
         },
         {
           "id": "book-3-section-4",
           "title": {
-            "en-US": "Section IV. The Material World"
+            "en-US": "Section IV. The Material World",
+            "pt-BR": "Seção IV. O Mundo Material"
           }
         },
         {
           "id": "book-3-section-5",
           "title": {
-            "en-US": "Section V. God's Ways with Minds and Wills"
+            "en-US": "Section V. God's Ways with Minds and Wills",
+            "pt-BR": "Seção V. Os Caminhos de Deus com as Inteligências e as Vontades"
           }
         },
         {
           "id": "book-3-section-6",
           "title": {
-            "en-US": "Section VI. God in Theology and in the Church"
+            "en-US": "Section VI. God in Theology and in the Church",
+            "pt-BR": "Seção VI. Deus na Teologia e na Igreja"
           }
         },
         {
           "id": "book-3-section-7",
           "title": {
-            "en-US": "Section VII. The Works and Ways, the Weights and Measures, the Failure and Success, of God"
+            "en-US": "Section VII. The Works and Ways, the Weights and Measures, the Failure and Success, of God",
+            "pt-BR": "Seção VII. As Obras e os Caminhos, os Pesos e as Medidas, o Fracasso e o Êxito de Deus"
           }
         }
       ]
@@ -200,49 +232,57 @@
     {
       "id": "book-4",
       "title": {
-        "en-US": "Book IV. The Blessed Sacrament a Picture of Jesus"
+        "en-US": "Book IV. The Blessed Sacrament a Picture of Jesus",
+        "pt-BR": "Livro IV. O Santíssimo Sacramento, um Retrato de Jesus"
       },
       "children": [
         {
           "id": "book-4-section-1",
           "title": {
-            "en-US": "Section I. The Incarnation"
+            "en-US": "Section I. The Incarnation",
+            "pt-BR": "Seção I. A Encarnação"
           }
         },
         {
           "id": "book-4-section-2",
           "title": {
-            "en-US": "Section II. Nature, Grace, and Glory"
+            "en-US": "Section II. Nature, Grace, and Glory",
+            "pt-BR": "Seção II. Natureza, Graça e Glória"
           }
         },
         {
           "id": "book-4-section-3",
           "title": {
-            "en-US": "Section III. The Incarnation a World of its own"
+            "en-US": "Section III. The Incarnation a World of its own",
+            "pt-BR": "Seção III. A Encarnação, um Mundo à Parte"
           }
         },
         {
           "id": "book-4-section-4",
           "title": {
-            "en-US": "Section IV. The Thirty-three Years"
+            "en-US": "Section IV. The Thirty-three Years",
+            "pt-BR": "Seção IV. Os Trinta e Três Anos"
           }
         },
         {
           "id": "book-4-section-5",
           "title": {
-            "en-US": "Section V. The Blessed Sacrament All for Men"
+            "en-US": "Section V. The Blessed Sacrament All for Men",
+            "pt-BR": "Seção V. O Santíssimo Sacramento, Todo para os Homens"
           }
         },
         {
           "id": "book-4-section-6",
           "title": {
-            "en-US": "Section VI. The Magnet of Souls"
+            "en-US": "Section VI. The Magnet of Souls",
+            "pt-BR": "Seção VI. O Ímã das Almas"
           }
         },
         {
           "id": "book-4-section-7",
           "title": {
-            "en-US": "Section VII. The Life of the Church"
+            "en-US": "Section VII. The Life of the Church",
+            "pt-BR": "Seção VII. A Vida da Igreja"
           }
         }
       ]
@@ -250,7 +290,8 @@
     {
       "id": "epilogue",
       "title": {
-        "en-US": "Epilogue: Reparation"
+        "en-US": "Epilogue: Reparation",
+        "pt-BR": "Epílogo: Reparação"
       }
     }
   ]
