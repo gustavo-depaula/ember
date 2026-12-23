@@ -18,13 +18,19 @@
   },
   "composed": "1685",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bossuet/appendix-ad-defensionem",
   "editions": {
     "la": {
       "editor": "Abbé F. Lachat",
       "year": 1865
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,121 +47,141 @@
     {
       "id": "liber-01",
       "title": {
-        "la": "Liber I"
+        "la": "Liber I",
+        "pt-BR": "Livro I"
       },
       "children": [
         {
           "id": "liber-01-001",
           "title": {
-            "la": "Prooemium"
+            "la": "Prooemium",
+            "pt-BR": "Proêmio"
           }
         },
         {
           "id": "liber-01-002",
           "title": {
-            "la": "Caput primum"
+            "la": "Caput primum",
+            "pt-BR": "Capítulo primeiro"
           }
         },
         {
           "id": "liber-01-003",
           "title": {
-            "la": "Caput II"
+            "la": "Caput II",
+            "pt-BR": "Capítulo II"
           }
         },
         {
           "id": "liber-01-004",
           "title": {
-            "la": "Caput III. Circa Florentinum formulam solemnis distinctio : quod Romanus Pontifex regat universalem Ecclesiam distributivè non collective ; de ea distinctione Andreæ Duvallii lo…"
+            "la": "Caput III. Circa Florentinum formulam solemnis distinctio : quod Romanus Pontifex regat universalem Ecclesiam distributivè non collective ; de ea distinctione Andreæ Duvallii lo…",
+            "pt-BR": "Capítulo III. Sobre a fórmula de Florença, uma distinção consagrada: o Romano Pontífice governa a Igreja universal distributivamente, não coletivamente; passagem de André Duval sobre essa distinção…"
           }
         },
         {
           "id": "liber-01-005",
           "title": {
-            "la": "Caput IV. Ex ante dictis probatur cleri Gallicani Declarationem jam in tuto esse, nondum licet prolatis probationibus : Leonis X concilio Lateranensi et adversus Lutherum acta, …"
+            "la": "Caput IV. Ex ante dictis probatur cleri Gallicani Declarationem jam in tuto esse, nondum licet prolatis probationibus : Leonis X concilio Lateranensi et adversus Lutherum acta, …",
+            "pt-BR": "Capítulo IV. Pelo que foi dito, prova-se que a Declaração do clero galicano já está a salvo, embora ainda não tenham sido apresentadas as provas: os atos de Leão X no concílio de Latrão e contra Lutero…"
           }
         },
         {
           "id": "liber-01-006",
           "title": {
-            "la": "Caput V"
+            "la": "Caput V",
+            "pt-BR": "Capítulo V"
           }
         },
         {
           "id": "liber-01-007",
           "title": {
-            "la": "Caput VI"
+            "la": "Caput VI",
+            "pt-BR": "Capítulo VI"
           }
         },
         {
           "id": "liber-01-008",
           "title": {
-            "la": "Caput VII. Quo sensu explicarent : Rogavi pro te, ut non deficiat fides tua, Luc., xxii, 32. Ea de re Glossa notabilis, qua maxime utebantur : sancti Thomæ, sancti Bonaventuræ e…"
+            "la": "Caput VII. Quo sensu explicarent : Rogavi pro te, ut non deficiat fides tua, Luc., xxii, 32. Ea de re Glossa notabilis, qua maxime utebantur : sancti Thomæ, sancti Bonaventuræ e…",
+            "pt-BR": "Capítulo VII. Em que sentido explicavam: Roguei por ti, para que tua fé não desfaleça, Lucas 22:32. Notável Glosa a esse respeito, de que muito se serviam: passagens de Santo Tomás, São Boaventura e…"
           }
         },
         {
           "id": "liber-01-009",
           "title": {
-            "la": "Caput VIII. Scholam Parisiensem in Alliacensis et Gersonis sententia perstitisse, toti orbi notum ; eam sententiam egregii viri ubique docuerunt : cur Parisiensium doctrina dict…"
+            "la": "Caput VIII. Scholam Parisiensem in Alliacensis et Gersonis sententia perstitisse, toti orbi notum ; eam sententiam egregii viri ubique docuerunt : cur Parisiensium doctrina dict…",
+            "pt-BR": "Capítulo VIII. É conhecido de todo o mundo que a escola parisiense persistiu na opinião de d’Ailly e Gerson; homens ilustres ensinaram essa opinião por toda parte: por que foi chamada doutrina dos parisienses…"
           }
         },
         {
           "id": "liber-01-010",
           "title": {
-            "la": "Caput IX"
+            "la": "Caput IX",
+            "pt-BR": "Capítulo IX"
           }
         },
         {
           "id": "liber-01-011",
           "title": {
-            "la": "Caput X. Idem Dionysius Carthusianus exponit qua auctoritate in aliis præter fidem causis, Romanus Pontifex à concilio judicari possit"
+            "la": "Caput X. Idem Dionysius Carthusianus exponit qua auctoritate in aliis præter fidem causis, Romanus Pontifex à concilio judicari possit",
+            "pt-BR": "Capítulo X. O mesmo Dionísio Cartuxo expõe por que autoridade o Romano Pontífice pode ser julgado pelo concílio em outras causas além das de fé"
           }
         },
         {
           "id": "liber-01-012",
           "title": {
-            "la": "Caput XI. De Lovaniensi Facultate : eam cum Parisiensi et Coloniensi circa Constantiensem Basileensemque doctrinam consensisse : Nicolai Dubois Professoris Lovaniensis vana argu…"
+            "la": "Caput XI. De Lovaniensi Facultate : eam cum Parisiensi et Coloniensi circa Constantiensem Basileensemque doctrinam consensisse : Nicolai Dubois Professoris Lovaniensis vana argu…",
+            "pt-BR": "Capítulo XI. Sobre a Faculdade de Lovaina: ela concordou com as de Paris e Colônia acerca da doutrina de Constança e Basileia; vãos argumentos de Nicolas Dubois, professor de Lovaina…"
           }
         },
         {
           "id": "liber-01-013",
           "title": {
-            "la": "Caput XII. Adrianus Florentius, mox Adrianus Papa VI, facultatis Lovaniensis ornamentum, Parisiensium sententiam sequitur : quorumdam Lovaniensium cavillationes"
+            "la": "Caput XII. Adrianus Florentius, mox Adrianus Papa VI, facultatis Lovaniensis ornamentum, Parisiensium sententiam sequitur : quorumdam Lovaniensium cavillationes",
+            "pt-BR": "Capítulo XII. Adriano Florêncio, depois Papa Adriano VI, glória da Faculdade de Lovaina, segue a opinião dos parisienses: sofismas de alguns doutores de Lovaina"
           }
         },
         {
           "id": "liber-01-014",
           "title": {
-            "la": "Caput XIII. An sit verisimile Parisiensium doctrinam post Adrianum VI à Lorantensibus condemnatam ? Lovaniensium erga Adrianum reverentia singularis"
+            "la": "Caput XIII. An sit verisimile Parisiensium doctrinam post Adrianum VI à Lorantensibus condemnatam ? Lovaniensium erga Adrianum reverentia singularis",
+            "pt-BR": "Capítulo XIII. É verossímil que a doutrina dos parisienses tenha sido condenada pelos doutores de Lovaina depois de Adriano VI? Singular reverência dos doutores de Lovaina por Adriano"
           }
         },
         {
           "id": "liber-01-015",
           "title": {
-            "la": "Caput XIV. Jacobi Latomi, Doctoris Lovaniensis, sententia"
+            "la": "Caput XIV. Jacobi Latomi, Doctoris Lovaniensis, sententia",
+            "pt-BR": "Capítulo XIV. Opinião de Jacques Latomus, doutor de Lovaina"
           }
         },
         {
           "id": "liber-01-016",
           "title": {
-            "la": "Caput XV. Joannis Driedonis Lovaniensis sententia, de fide Petri nunquam defectura"
+            "la": "Caput XV. Joannis Driedonis Lovaniensis sententia, de fide Petri nunquam defectura",
+            "pt-BR": "Capítulo XV. Opinião de João Driedo, de Lovaina, sobre a fé de Pedro que nunca há de desfalecer"
           }
         },
         {
           "id": "liber-01-017",
           "title": {
-            "la": "Caput XVI. Articuli Lovaniensis Facultatis, anni 1544, ex præcedente doctrina explicantur, et cum Parisiensibus, anni 1542, conferuntur : Cathedra Petri nunquam defectura"
+            "la": "Caput XVI. Articuli Lovaniensis Facultatis, anni 1544, ex præcedente doctrina explicantur, et cum Parisiensibus, anni 1542, conferuntur : Cathedra Petri nunquam defectura",
+            "pt-BR": "Capítulo XVI. Os artigos da Faculdade de Lovaina de 1544 são explicados pela doutrina precedente e comparados com os de Paris de 1542: a cátedra de Pedro nunca há de desfalecer"
           }
         },
         {
           "id": "liber-01-018",
           "title": {
-            "la": "Caput XVII. Joannis Driedonis sententia de superioritate Papæ eum Parisiensium sententia congruit : horum reverentia in summum Pontificem ; locus Majoris"
+            "la": "Caput XVII. Joannis Driedonis sententia de superioritate Papæ eum Parisiensium sententia congruit : horum reverentia in summum Pontificem ; locus Majoris",
+            "pt-BR": "Capítulo XVII. A opinião de João Driedo sobre a superioridade do Papa concorda com a dos parisienses: reverência destes pelo Sumo Pontífice; passagem de John Mair"
           }
         },
         {
           "id": "liber-01-019",
           "title": {
-            "la": "Caput XVIII. Alii Driedonis loci excutiuntur. Iterum de Cathedræ Petri auctoritate, ex eodem scriptore"
+            "la": "Caput XVIII. Alii Driedonis loci excutiuntur. Iterum de Cathedræ Petri auctoritate, ex eodem scriptore",
+            "pt-BR": "Capítulo XVIII. Examinam-se outras passagens de Driedo. Novamente sobre a autoridade da cátedra de Pedro, segundo o mesmo escritor"
           }
         }
       ]
@@ -163,103 +189,120 @@
     {
       "id": "liber-02",
       "title": {
-        "la": "Liber II"
+        "la": "Liber II",
+        "pt-BR": "Livro II"
       },
       "children": [
         {
           "id": "liber-02-001",
           "title": {
-            "la": "Prooemium"
+            "la": "Prooemium",
+            "pt-BR": "Proêmio"
           }
         },
         {
           "id": "liber-02-002",
           "title": {
-            "la": "Caput primum. Joannes à Turrecrematâ pontificiæ potestatis sub Eugenio IV defensor præcipuas, in fidei quæstionibus concilii auctoritatem Papæ auctoritati anteponebat : communis…"
+            "la": "Caput primum. Joannes à Turrecrematâ pontificiæ potestatis sub Eugenio IV defensor præcipuas, in fidei quæstionibus concilii auctoritatem Papæ auctoritati anteponebat : communis…",
+            "pt-BR": "Capítulo primeiro. João de Torquemada, principal defensor do poder pontifício sob Eugênio IV, antepunha, nas questões de fé, a autoridade do concílio à do Papa: comum…"
           }
         },
         {
           "id": "liber-02-003",
           "title": {
-            "la": "Caput II. Alii Turrecrematæ loci de concilii potiori auctoritate in materia fidei ; quodque Summus Pontifex erronea solemniter definire possit. De pontificia infallibilitate lud…"
+            "la": "Caput II. Alii Turrecrematæ loci de concilii potiori auctoritate in materia fidei ; quodque Summus Pontifex erronea solemniter definire possit. De pontificia infallibilitate lud…",
+            "pt-BR": "Capítulo II. Outras passagens de Torquemada sobre a autoridade superior do concílio em matéria de fé e sobre a possibilidade de o Sumo Pontífice definir solenemente coisas errôneas. Sobre a infalibilidade pontifícia…"
           }
         },
         {
           "id": "liber-02-004",
           "title": {
-            "la": "Caput III. Antonii de Rosellis ejusdem ævi canonistæ Eugenianarum partium sententia"
+            "la": "Caput III. Antonii de Rosellis ejusdem ævi canonistæ Eugenianarum partium sententia",
+            "pt-BR": "Capítulo III. Opinião de Antonio Roselli, canonista da mesma época, partidário de Eugênio"
           }
         },
         {
           "id": "liber-02-005",
           "title": {
-            "la": "Caput IV. Sanctus Antoninus archiepiscopus Florentinus, an bona fide relatus ab anonymo auctore, qui de libertatibus Gallicanis scripsit"
+            "la": "Caput IV. Sanctus Antoninus archiepiscopus Florentinus, an bona fide relatus ab anonymo auctore, qui de libertatibus Gallicanis scripsit",
+            "pt-BR": "Capítulo IV. Santo Antonino, arcebispo de Florença: foi citado de boa-fé pelo autor anônimo que escreveu sobre as liberdades galicanas?"
           }
         },
         {
           "id": "liber-02-006",
           "title": {
-            "la": "Caput V. Thomas à Vio, cardinalis Cajetanus, pontificiam infallibilitatem asserit, nulla in adversarios censuræ nota : primus omnium docuit erroneam esse sententiam quæ superior…"
+            "la": "Caput V. Thomas à Vio, cardinalis Cajetanus, pontificiam infallibilitatem asserit, nulla in adversarios censuræ nota : primus omnium docuit erroneam esse sententiam quæ superior…",
+            "pt-BR": "Capítulo V. Tomás de Vio, cardeal Caetano, afirma a infalibilidade pontifícia sem qualquer qualificação de censura contra os adversários: foi o primeiro a ensinar ser errônea a opinião que atribui a superioridade…"
           }
         },
         {
           "id": "liber-02-007",
           "title": {
-            "la": "Caput VI. Idem Jacobatius cardinalis, pontificiæ superioritatis assertor, in infallibilitatis quæstione quid sentiat"
+            "la": "Caput VI. Idem Jacobatius cardinalis, pontificiæ superioritatis assertor, in infallibilitatis quæstione quid sentiat",
+            "pt-BR": "Capítulo VI. O que pensa o mesmo cardeal Giacobazzi, defensor da superioridade pontifícia, na questão da infalibilidade"
           }
         },
         {
           "id": "liber-02-008",
           "title": {
-            "la": "Caput VII. De fide Petri nunquam defectura, ejusdem Cardinalis loci"
+            "la": "Caput VII. De fide Petri nunquam defectura, ejusdem Cardinalis loci",
+            "pt-BR": "Capítulo VII. Passagens do mesmo cardeal sobre a fé de Pedro que nunca há de desfalecer"
           }
         },
         {
           "id": "liber-02-009",
           "title": {
-            "la": "Caput VIII. Bellarmini judicium : ab illo concilii Lateranensis auctoritas trepidé profertur de sententia superioritatem synodis vindicante : ejusdem censuræ titubantes"
+            "la": "Caput VIII. Bellarmini judicium : ab illo concilii Lateranensis auctoritas trepidé profertur de sententia superioritatem synodis vindicante : ejusdem censuræ titubantes",
+            "pt-BR": "Capítulo VIII. Juízo de Belarmino: ele invoca com hesitação a autoridade do concílio de Latrão acerca da opinião que atribui a superioridade aos sínodos; suas censuras vacilantes"
           }
         },
         {
           "id": "liber-02-010",
           "title": {
-            "la": "Caput IX. Bellarmini circa pontificiam infallibilitatem censura æque anceps : vis notarum ex Melchiore Cano"
+            "la": "Caput IX. Bellarmini circa pontificiam infallibilitatem censura æque anceps : vis notarum ex Melchiore Cano",
+            "pt-BR": "Capítulo IX. A censura de Belarmino acerca da infalibilidade pontifícia é igualmente incerta: o alcance das qualificações segundo Melchior Cano"
           }
         },
         {
           "id": "liber-02-011",
           "title": {
-            "la": "Caput X. Suarez Parisiensium de superioritate sententiam relinquit integram : ipse suam de infallibilitate censuram infringit, falsaque ex Leone X adversus Lutherum refert"
+            "la": "Caput X. Suarez Parisiensium de superioritate sententiam relinquit integram : ipse suam de infallibilitate censuram infringit, falsaque ex Leone X adversus Lutherum refert",
+            "pt-BR": "Capítulo X. Suárez deixa intacta a opinião dos parisienses sobre a superioridade: ele próprio enfraquece sua censura sobre a infalibilidade e relata falsidades acerca dos atos de Leão X contra Lutero"
           }
         },
         {
           "id": "liber-02-012",
           "title": {
-            "la": "Caput XI. Andreas Duvallius Parisiensium de superioritate conciliorum sententiam, et Parisiensis facultatis esse agnoscit, et ab omni hæresis, erroris atque etiam temeritatis no…"
+            "la": "Caput XI. Andreas Duvallius Parisiensium de superioritate conciliorum sententiam, et Parisiensis facultatis esse agnoscit, et ab omni hæresis, erroris atque etiam temeritatis no…",
+            "pt-BR": "Capítulo XI. André Duval reconhece que a opinião dos parisienses sobre a superioridade dos concílios é também a da Faculdade de Paris e a isenta de toda qualificação de heresia, erro e até temeridade…"
           }
         },
         {
           "id": "liber-02-013",
           "title": {
-            "la": "Caput XII. Dominicus à sancta Trinitate, Carmelita discalceatus, libro Romæ recens excuso, docet pontificiam infallibilitatem aut superioritatem nullo Ecclesiœ decreto clare def…"
+            "la": "Caput XII. Dominicus à sancta Trinitate, Carmelita discalceatus, libro Romæ recens excuso, docet pontificiam infallibilitatem aut superioritatem nullo Ecclesiœ decreto clare def…",
+            "pt-BR": "Capítulo XII. Domingos da Santíssima Trindade, carmelita descalço, ensina, em livro recentemente impresso em Roma, que a infalibilidade ou a superioridade pontifícia não foi claramente definida por decreto algum da Igreja…"
           }
         },
         {
           "id": "liber-02-014",
           "title": {
-            "la": "Caput XIII. Recentiorum Lovaniensium aliorumque sententia, ipso progressu immodestior et aperte nimia"
+            "la": "Caput XIII. Recentiorum Lovaniensium aliorumque sententia, ipso progressu immodestior et aperte nimia",
+            "pt-BR": "Capítulo XIII. A opinião dos doutores mais recentes de Lovaina e de outros, cada vez mais imoderada e manifestamente excessiva"
           }
         },
         {
           "id": "liber-02-015",
           "title": {
-            "la": "Caput XIV. Quanta sit Scholasticorum auctoritas, ex Melchiore Cano constituitur, atque hinc efficitur ab omni nos erroris notâ esse liberos"
+            "la": "Caput XIV. Quanta sit Scholasticorum auctoritas, ex Melchiore Cano constituitur, atque hinc efficitur ab omni nos erroris notâ esse liberos",
+            "pt-BR": "Capítulo XIV. Estabelece-se, com base em Melchior Cano, qual é a autoridade dos escolásticos e daí se conclui que estamos livres de toda qualificação de erro"
           }
         },
         {
           "id": "liber-02-016",
           "title": {
-            "la": "Caput XV. Aliæ notæ : quæ ad fidem pertinent paucis diluuntur : sapiens hæresim, male sonans, periculosum in fide quid sit' : schismaticum à D. Strigoniensi inustum, sed ne huju…"
+            "la": "Caput XV. Aliæ notæ : quæ ad fidem pertinent paucis diluuntur : sapiens hæresim, male sonans, periculosum in fide quid sit' : schismaticum à D. Strigoniensi inustum, sed ne huju…",
+            "pt-BR": "Capítulo XV. Outras qualificações: refutam-se brevemente as que dizem respeito à fé; o que significa ter sabor de heresia, soar mal e ser perigoso para a fé; a qualificação de cismático imposta pelo senhor arcebispo de Esztergom, mas nem desta…"
           }
         }
       ]
@@ -267,91 +310,106 @@
     {
       "id": "liber-03",
       "title": {
-        "la": "Liber III"
+        "la": "Liber III",
+        "pt-BR": "Livro III"
       },
       "children": [
         {
           "id": "liber-03-001",
           "title": {
-            "la": "Prooemium"
+            "la": "Prooemium",
+            "pt-BR": "Proêmio"
           }
         },
         {
           "id": "liber-03-002",
           "title": {
-            "la": "Caput primum"
+            "la": "Caput primum",
+            "pt-BR": "Capítulo primeiro"
           }
         },
         {
           "id": "liber-03-003",
           "title": {
-            "la": "Caput II. Falso imputari Parisiensibus, quod saltem in fidei causis, recursus ad concilium semper sit necessarius"
+            "la": "Caput II. Falso imputari Parisiensibus, quod saltem in fidei causis, recursus ad concilium semper sit necessarius",
+            "pt-BR": "Capítulo II. Imputa-se falsamente aos parisienses que, ao menos nas causas de fé, o recurso ao concílio seja sempre necessário"
           }
         },
         {
           "id": "liber-03-004",
           "title": {
-            "la": "Caput III. Quod si unus vel alter Romanus Pontifex in decreto fidei aberraret, nihil fidei Romane, nihil Romanæ cathedræ Sedique apostolicæ noceretur"
+            "la": "Caput III. Quod si unus vel alter Romanus Pontifex in decreto fidei aberraret, nihil fidei Romane, nihil Romanæ cathedræ Sedique apostolicæ noceretur",
+            "pt-BR": "Capítulo III. Se um ou outro Romano Pontífice errasse num decreto de fé, nenhum dano se causaria à fé romana, à cátedra romana ou à Sé apostólica"
           }
         },
         {
           "id": "liber-03-005",
           "title": {
-            "la": "Caput IV. Adversarii quæstionem de superior itate Papæ ad vana redigunt ; casui hæresis evertit eorum generales regulas : Cajetani argutiæ recitantur"
+            "la": "Caput IV. Adversarii quæstionem de superior itate Papæ ad vana redigunt ; casui hæresis evertit eorum generales regulas : Cajetani argutiæ recitantur",
+            "pt-BR": "Capítulo IV. Os adversários reduzem a questão da superioridade do Papa a coisas vãs; o caso de heresia derruba suas regras gerais: expõem-se as sutilezas de Caetano"
           }
         },
         {
           "id": "liber-03-006",
           "title": {
-            "la": "Caput V. Suaris labores æque irriti circa depositionem Papæ in hæresim lapsi"
+            "la": "Caput V. Suaris labores æque irriti circa depositionem Papæ in hæresim lapsi",
+            "pt-BR": "Capítulo V. Os esforços igualmente inúteis de Suárez acerca da deposição do Papa caído em heresia"
           }
         },
         {
           "id": "liber-03-007",
           "title": {
-            "la": "Caput VI. Cajetani ac Suaris absurda effugia, nonnisi aliis absurdioribus evitari posse. Alberti Pighii sententia, quod Papa, nec ut privatus, fieri possit hæreticus ; alii quoq…"
+            "la": "Caput VI. Cajetani ac Suaris absurda effugia, nonnisi aliis absurdioribus evitari posse. Alberti Pighii sententia, quod Papa, nec ut privatus, fieri possit hæreticus ; alii quoq…",
+            "pt-BR": "Capítulo VI. As escapatórias absurdas de Caetano e Suárez só podem ser evitadas por outras ainda mais absurdas. Opinião de Alberto Pighio, segundo a qual o Papa não pode tornar-se herege nem como pessoa privada; também outros…"
           }
         },
         {
           "id": "liber-03-008",
           "title": {
-            "la": "Caput VII. Papam etiam certum, non modò hæreticum, sed et absque hæresi, schismaticum fieri posse Duvallius docet ex Turrecrematà et Gajetano cardinalibus, eumque Ecclesiæ aucto…"
+            "la": "Caput VII. Papam etiam certum, non modò hæreticum, sed et absque hæresi, schismaticum fieri posse Duvallius docet ex Turrecrematà et Gajetano cardinalibus, eumque Ecclesiæ aucto…",
+            "pt-BR": "Capítulo VII. Duval ensina, com base nos cardeais Torquemada e Caetano, que mesmo um Papa de legitimidade certa pode tornar-se não apenas herege, mas também cismático sem heresia, e que ele, pela autoridade da Igreja…"
           }
         },
         {
           "id": "liber-03-009",
           "title": {
-            "la": "Caput VIII. De concilii auctoritate, qua Papa teneatur in fidei causis, Duvallii locus"
+            "la": "Caput VIII. De concilii auctoritate, qua Papa teneatur in fidei causis, Duvallii locus",
+            "pt-BR": "Capítulo VIII. Passagem de Duval sobre a autoridade do concílio, à qual o Papa está sujeito nas causas de fé"
           }
         },
         {
           "id": "liber-03-010",
           "title": {
-            "la": "Caput IX. Propter quæ scelera in Pontificem animadverti possit ; canonistas fere omnes, non iisdem licet verbis, in eamdem rerum summam convenire"
+            "la": "Caput IX. Propter quæ scelera in Pontificem animadverti possit ; canonistas fere omnes, non iisdem licet verbis, in eamdem rerum summam convenire",
+            "pt-BR": "Capítulo IX. Por quais crimes se pode punir o Pontífice; quase todos os canonistas, embora não com as mesmas palavras, concordam na mesma substância"
           }
         },
         {
           "id": "liber-03-011",
           "title": {
-            "la": "Caput X. De infallibilitate, positis quæ necessario conceduntur, nullam superesse veram difficultatem : unum Albertum Pighium consentanea dixisse, sed nova, et inaudita, et fere…"
+            "la": "Caput X. De infallibilitate, positis quæ necessario conceduntur, nullam superesse veram difficultatem : unum Albertum Pighium consentanea dixisse, sed nova, et inaudita, et fere…",
+            "pt-BR": "Capítulo X. Sobre a infalibilidade, estabelecido o que necessariamente se concede, não resta verdadeira dificuldade alguma: somente Alberto Pighio falou com coerência, mas disse coisas novas, inauditas e quase…"
           }
         },
         {
           "id": "liber-03-012",
           "title": {
-            "la": "Caput XI. Ex his consequi Romanos Pontifices in hac quæstione non se commoturos, cuius rei multa sunt argumenta : primum, ex Declarationibus sacræ Facultatis, anno 1663, toto re…"
+            "la": "Caput XI. Ex his consequi Romanos Pontifices in hac quæstione non se commoturos, cuius rei multa sunt argumenta : primum, ex Declarationibus sacræ Facultatis, anno 1663, toto re…",
+            "pt-BR": "Capítulo XI. Disso se segue que os Romanos Pontífices não intervirão nesta questão, para o que há muitos argumentos: o primeiro, extraído das Declarações da sagrada Faculdade, no ano de 1663, em todo o reino…"
           }
         },
         {
           "id": "liber-03-013",
           "title": {
-            "la": "Caput XII. Expositio Doctrinae catholicæ illustrissimi ac reverendissimi Domini Meldensis Episcopi in medium adducitur ; duo Innocentii XI Brevia ad eam approbandam : his consen…"
+            "la": "Caput XII. Expositio Doctrinae catholicæ illustrissimi ac reverendissimi Domini Meldensis Episcopi in medium adducitur ; duo Innocentii XI Brevia ad eam approbandam : his consen…",
+            "pt-BR": "Capítulo XII. Apresenta-se a Exposição da doutrina católica do ilustríssimo e reverendíssimo senhor bispo de Meaux; dois breves de Inocêncio XI para aprová-la: concordes com eles…"
           }
         },
         {
           "id": "liber-03-014",
           "title": {
-            "la": "Caput XIII. Explosa hæreseos, erroris ac schismatis nota, aliæ notæ excutiuntur ; articulos Gallicanos neque esse temerarios, neque scandalosos, neque piarum aurium offensivos ;…"
+            "la": "Caput XIII. Explosa hæreseos, erroris ac schismatis nota, aliæ notæ excutiuntur ; articulos Gallicanos neque esse temerarios, neque scandalosos, neque piarum aurium offensivos ;…",
+            "pt-BR": "Capítulo XIII. Rejeitada a qualificação de heresia, erro e cisma, examinam-se as outras qualificações; os artigos galicanos não são temerários, nem escandalosos, nem ofensivos aos ouvidos piedosos;…"
           }
         }
       ]
