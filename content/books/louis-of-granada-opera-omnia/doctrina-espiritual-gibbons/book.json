@@ -16,13 +16,19 @@
   },
   "composed": "1587",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "louis-of-granada/doctrina-espiritual",
   "editions": {
     "en-US": {
       "translator": "Richard Gibbons (Louvain, 1599)",
       "year": 1599
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,97 +45,113 @@
     {
       "id": "c001",
       "title": {
-        "en-US": "Dedication"
+        "en-US": "Dedication",
+        "pt-BR": "Dedicatória"
       }
     },
     {
       "id": "c002",
       "title": {
-        "en-US": "The Translator to the Reader"
+        "en-US": "The Translator to the Reader",
+        "pt-BR": "O tradutor ao leitor"
       }
     },
     {
       "id": "c003",
       "title": {
-        "en-US": "The Author to the Christian Reader"
+        "en-US": "The Author to the Christian Reader",
+        "pt-BR": "O autor ao leitor cristão"
       }
     },
     {
       "id": "g016",
       "title": {
-        "en-US": "The First Treatise of Mental Praier"
+        "en-US": "The First Treatise of Mental Praier",
+        "pt-BR": "Primeiro tratado, da oração mental"
       },
       "children": [
         {
           "id": "g015",
           "title": {
-            "en-US": "THE FIRST PART WHEREIN IS treated of Meditation"
+            "en-US": "THE FIRST PART WHEREIN IS treated of Meditation",
+            "pt-BR": "Primeira parte, em que se trata da meditação"
           },
           "children": [
             {
               "id": "c004",
               "title": {
-                "en-US": "OF THE FRVITE WHICH WE reape by Praier and Meditation. CHAP. I"
+                "en-US": "OF THE FRVITE WHICH WE reape by Praier and Meditation. CHAP. I",
+                "pt-BR": "Do fruto que colhemos da oração e meditação. Cap. I"
               }
             },
             {
               "id": "c005",
               "title": {
-                "en-US": "OF THE MATTER REQVISITE to be vsed in meditation. CHAP. II"
+                "en-US": "OF THE MATTER REQVISITE to be vsed in meditation. CHAP. II",
+                "pt-BR": "Da matéria que se requer para a meditação. Cap. II"
               }
             },
             {
               "id": "c006",
               "title": {
-                "en-US": "OF THE TIME AND FRVITE OF the foresaid meditations. CHAP. III"
+                "en-US": "OF THE TIME AND FRVITE OF the foresaid meditations. CHAP. III",
+                "pt-BR": "Do tempo e do fruto das referidas meditações. Cap. III"
               }
             },
             {
               "id": "c007",
               "title": {
-                "en-US": "OF SIXE THINGES THAT MAIE concurre in the exercise of praier. CHAP. IV"
+                "en-US": "OF SIXE THINGES THAT MAIE concurre in the exercise of praier. CHAP. IV",
+                "pt-BR": "De seis coisas que podem concorrer no exercício da oração. Cap. IV"
               }
             },
             {
               "id": "c008",
               "title": {
-                "en-US": "OF PREPARATION WHICH IS requifite before praier. CHAP. V"
+                "en-US": "OF PREPARATION WHICH IS requifite before praier. CHAP. V",
+                "pt-BR": "Da preparação que se requer antes da oração. Cap. V"
               }
             },
             {
               "id": "c009",
               "title": {
-                "en-US": "Of Reading. Chap. VI"
+                "en-US": "Of Reading. Chap. VI",
+                "pt-BR": "Da leitura. Cap. VI"
               }
             },
             {
               "id": "c010",
               "title": {
-                "en-US": "Of Meditation. Chap. VII"
+                "en-US": "Of Meditation. Chap. VII",
+                "pt-BR": "Da meditação. Cap. VII"
               }
             },
             {
               "id": "c011",
               "title": {
-                "en-US": "Of Thank Esgiving. Chap. VIII"
+                "en-US": "Of Thank Esgiving. Chap. VIII",
+                "pt-BR": "Da ação de graças. Cap. VIII"
               }
             },
             {
               "id": "c012",
               "title": {
-                "en-US": "Of Offering. Chap. IX"
+                "en-US": "Of Offering. Chap. IX",
+                "pt-BR": "Do oferecimento. Cap. IX"
               }
             },
             {
               "id": "c013",
               "title": {
-                "en-US": "Of Petition. Chap. X"
+                "en-US": "Of Petition. Chap. X",
+                "pt-BR": "Da petição. Cap. X"
               }
             },
             {
               "id": "c014",
               "title": {
-                "en-US": "OF CERTAINE ADVISES, WHICH at to be obserued in this holie exercise. CHAP. XI"
+                "en-US": "OF CERTAINE ADVISES, WHICH at to be obserued in this holie exercise. CHAP. XI",
+                "pt-BR": "De alguns avisos que se devem observar neste santo exercício. Cap. XI"
               }
             }
           ]
@@ -137,7 +159,8 @@
         {
           "id": "c015",
           "title": {
-            "en-US": "The Second Part of This First Treatise, Which Speaketh of Deuotion"
+            "en-US": "The Second Part of This First Treatise, Which Speaketh of Deuotion",
+            "pt-BR": "Segunda parte deste primeiro tratado, que fala da devoção"
           }
         }
       ]
@@ -145,43 +168,50 @@
     {
       "id": "c016",
       "title": {
-        "en-US": "The Second Treatise of Vocal Praier"
+        "en-US": "The Second Treatise of Vocal Praier",
+        "pt-BR": "Segundo tratado, da oração vocal"
       }
     },
     {
       "id": "c017",
       "title": {
-        "en-US": "The Thyrd Treatise, Which Conteineth An Instrvction. and Rvle to Live Wel, Generall to All Sort of…"
+        "en-US": "The Thyrd Treatise, Which Conteineth An Instrvction. and Rvle to Live Wel, Generall to All Sort of…",
+        "pt-BR": "Terceiro tratado, que contém uma instrução e regra de bem viver, geral para toda sorte de…"
       }
     },
     {
       "id": "g022",
       "title": {
-        "en-US": "The Foverth Treatise, Conteining An Instrvction or Rvle of Good Life, Especiallie for Those, That…"
+        "en-US": "The Foverth Treatise, Conteining An Instrvction or Rvle of Good Life, Especiallie for Those, That…",
+        "pt-BR": "Quarto tratado, que contém uma instrução ou regra de boa vida, especialmente para aqueles que…"
       },
       "children": [
         {
           "id": "c018",
           "title": {
-            "en-US": "To the Reader"
+            "en-US": "To the Reader",
+            "pt-BR": "Ao leitor"
           }
         },
         {
           "id": "c019",
           "title": {
-            "en-US": "AN INSTRVCTION, OR RVLE OF good life, for those that begin to serue God especiallie in Religion"
+            "en-US": "AN INSTRVCTION, OR RVLE OF good life, for those that begin to serue God especiallie in Religion",
+            "pt-BR": "Instrução ou regra de boa vida para os que começam a servir a Deus, especialmente na religião"
           }
         },
         {
           "id": "c020",
           "title": {
-            "en-US": "The Firste Parte of This Treatise, Speaking of the Mortification of Over Vices, and Passions, and…"
+            "en-US": "The Firste Parte of This Treatise, Speaking of the Mortification of Over Vices, and Passions, and…",
+            "pt-BR": "Primeira parte deste tratado, que fala da mortificação de nossos vícios e paixões, e…"
           }
         },
         {
           "id": "c021",
           "title": {
-            "en-US": "The Second Parte of This Treatise Which Speaketh of Vertues"
+            "en-US": "The Second Parte of This Treatise Which Speaketh of Vertues",
+            "pt-BR": "Segunda parte deste tratado, que fala das virtudes"
           }
         }
       ]
@@ -189,13 +219,15 @@
     {
       "id": "c022",
       "title": {
-        "en-US": "The Fyft Treatise of the Sacrament of Penance"
+        "en-US": "The Fyft Treatise of the Sacrament of Penance",
+        "pt-BR": "Quinto tratado, do sacramento da Penitência"
       }
     },
     {
       "id": "c023",
       "title": {
-        "en-US": "The Sixth Treatise, How We Ovght to Prepare Ovr Selves for the Receiving of the Most Blessed…"
+        "en-US": "The Sixth Treatise, How We Ovght to Prepare Ovr Selves for the Receiving of the Most Blessed…",
+        "pt-BR": "Sexto tratado, de como nos devemos preparar para receber o santíssimo…"
       }
     }
   ]
