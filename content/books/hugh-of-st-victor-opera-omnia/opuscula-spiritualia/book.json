@@ -18,13 +18,19 @@
   },
   "composed": "c. 1125-1140",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "hugh/opuscula-spiritualia",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 176)",
       "year": 1854
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -137,19 +143,22 @@
     {
       "id": "g01",
       "title": {
-        "la": "De laude charitatis"
+        "la": "De laude charitatis",
+        "pt-BR": "Do louvor da caridade"
       },
       "children": [
         {
           "id": "c001",
           "title": {
-            "la": "Prologus."
+            "la": "Prologus.",
+            "pt-BR": "Prólogo."
           }
         },
         {
           "id": "c002",
           "title": {
-            "la": "De laude charitatis."
+            "la": "De laude charitatis.",
+            "pt-BR": "Do louvor da caridade."
           }
         }
       ]
@@ -157,67 +166,78 @@
     {
       "id": "c003",
       "title": {
-        "la": "De amore sponsi ad sponsam"
+        "la": "De amore sponsi ad sponsam",
+        "pt-BR": "Do amor do esposo pela esposa"
       }
     },
     {
       "id": "g02",
       "title": {
-        "la": "De modo orandi"
+        "la": "De modo orandi",
+        "pt-BR": "Do modo de orar"
       },
       "children": [
         {
           "id": "c004",
           "title": {
-            "la": "Prologus."
+            "la": "Prologus.",
+            "pt-BR": "Prólogo."
           }
         },
         {
           "id": "c005",
           "title": {
-            "la": "Caput I. Quod ex propriae miseriae et divinae misericordiae consideratione ad orandum Deum incitari debemus."
+            "la": "Caput I. Quod ex propriae miseriae et divinae misericordiae consideratione ad orandum Deum incitari debemus.",
+            "pt-BR": "Capítulo I. Que devemos ser incitados a orar a Deus pela consideração da nossa própria miséria e da misericórdia divina."
           }
         },
         {
           "id": "c006",
           "title": {
-            "la": "Caput II. De tribus speciebus orationis et generibus supplicationis."
+            "la": "Caput II. De tribus speciebus orationis et generibus supplicationis.",
+            "pt-BR": "Capítulo II. Das três espécies de oração e dos gêneros de súplica."
           }
         },
         {
           "id": "c007",
           "title": {
-            "la": "Caput III. Quid postulatio et quid insinuatio."
+            "la": "Caput III. Quid postulatio et quid insinuatio.",
+            "pt-BR": "Capítulo III. O que é a postulação e o que é a insinuação."
           }
         },
         {
           "id": "c008",
           "title": {
-            "la": "Caput IV. Cur orantes legimus interdum ea, in quibus nullae petitionis exprimuntur verba."
+            "la": "Caput IV. Cur orantes legimus interdum ea, in quibus nullae petitionis exprimuntur verba.",
+            "pt-BR": "Capítulo IV. Por que, ao orar, lemos às vezes textos em que não se exprimem palavras de petição."
           }
         },
         {
           "id": "c009",
           "title": {
-            "la": "Caput V. Tribus potissimum modis orantium affectus in Deum excitari."
+            "la": "Caput V. Tribus potissimum modis orantium affectus in Deum excitari.",
+            "pt-BR": "Capítulo V. Que o afeto dos que oram é excitado para Deus principalmente de três modos."
           }
         },
         {
           "id": "c010",
           "title": {
-            "la": "Caput VI. Quantum gratus sit Deo fervens orantis affectus."
+            "la": "Caput VI. Quantum gratus sit Deo fervens orantis affectus.",
+            "pt-BR": "Capítulo VI. Quão agradável a Deus é o afeto fervoroso de quem ora."
           }
         },
         {
           "id": "c011",
           "title": {
-            "la": "Caput VII. De diversis affectuum modis, et quibus psalmis quisque adaptetur."
+            "la": "Caput VII. De diversis affectuum modis, et quibus psalmis quisque adaptetur.",
+            "pt-BR": "Capítulo VII. Dos diversos modos de afeto, e a que salmos se adapta cada um."
           }
         },
         {
           "id": "c012",
           "title": {
-            "la": "Caput VIII. Quod in eodem psalmo saepius ab uno affectu in alium fiat transitus."
+            "la": "Caput VIII. Quod in eodem psalmo saepius ab uno affectu in alium fiat transitus.",
+            "pt-BR": "Capítulo VIII. Que no mesmo salmo se passa frequentemente de um afeto a outro."
           }
         }
       ]
@@ -225,31 +245,36 @@
     {
       "id": "g03",
       "title": {
-        "la": "De quinque septenis"
+        "la": "De quinque septenis",
+        "pt-BR": "Dos cinco setenários"
       },
       "children": [
         {
           "id": "c013",
           "title": {
-            "la": "Caput ii.— Quantam perniciem homini inferant septem vitia mortalia."
+            "la": "Caput ii.— Quantam perniciem homini inferant septem vitia mortalia.",
+            "pt-BR": "Capítulo II.— Quão grande ruína causam ao homem os sete vícios mortais."
           }
         },
         {
           "id": "c014",
           "title": {
-            "la": "Caput iii.— Quibus sancti Spiritus donis tres primae Dominicae orationis petitiones respondeant: Et quibus vitiis medeantur."
+            "la": "Caput iii.— Quibus sancti Spiritus donis tres primae Dominicae orationis petitiones respondeant: Et quibus vitiis medeantur.",
+            "pt-BR": "Capítulo III.— A que dons do Espírito Santo correspondem as três primeiras petições da Oração do Senhor, e a que vícios dão remédio."
           }
         },
         {
           "id": "c015",
           "title": {
-            "la": "Caput iv.— Quibus item donis quatuor postremae petitiones accommodentur, et quibus malis remedium praestent."
+            "la": "Caput iv.— Quibus item donis quatuor postremae petitiones accommodentur, et quibus malis remedium praestent.",
+            "pt-BR": "Capítulo IV.— A que dons se acomodam igualmente as quatro últimas petições, e a que males dão remédio."
           }
         },
         {
           "id": "c016",
           "title": {
-            "la": "Caput v.— De septem donis Spiritus sancti, seorsum."
+            "la": "Caput v.— De septem donis Spiritus sancti, seorsum.",
+            "pt-BR": "Capítulo V.— Dos sete dons do Espírito Santo, em separado."
           }
         }
       ]
@@ -257,37 +282,43 @@
     {
       "id": "c017",
       "title": {
-        "la": "De artificio meditandi"
+        "la": "De artificio meditandi",
+        "pt-BR": "Da arte de meditar"
       }
     },
     {
       "id": "c018",
       "title": {
-        "la": "De potestate et voluntate Dei"
+        "la": "De potestate et voluntate Dei",
+        "pt-BR": "Do poder e da vontade de Deus"
       }
     },
     {
       "id": "c019",
       "title": {
-        "la": "De quatuor voluntatibus in Christo"
+        "la": "De quatuor voluntatibus in Christo",
+        "pt-BR": "Das quatro vontades em Cristo"
       }
     },
     {
       "id": "g04",
       "title": {
-        "la": "De sapientia animae Christi"
+        "la": "De sapientia animae Christi",
+        "pt-BR": "Da sabedoria da alma de Cristo"
       },
       "children": [
         {
           "id": "c020",
           "title": {
-            "la": "Praefatio."
+            "la": "Praefatio.",
+            "pt-BR": "Prefácio."
           }
         },
         {
           "id": "c021",
           "title": {
-            "la": "Sequitur Decisio quaestionis de anima Christi, utrum aequalem cum divinitate scientiam habuerit."
+            "la": "Sequitur Decisio quaestionis de anima Christi, utrum aequalem cum divinitate scientiam habuerit.",
+            "pt-BR": "Segue-se a decisão da questão sobre a alma de Cristo: se teve ciência igual à da divindade."
           }
         }
       ]
@@ -295,37 +326,43 @@
     {
       "id": "g05",
       "title": {
-        "la": "De virginitate beatae Mariae"
+        "la": "De virginitate beatae Mariae",
+        "pt-BR": "Da virgindade da bem-aventurada Maria"
       },
       "children": [
         {
           "id": "c022",
           "title": {
-            "la": "Prologus."
+            "la": "Prologus.",
+            "pt-BR": "Prólogo."
           }
         },
         {
           "id": "c023",
           "title": {
-            "la": "Caput I. Quod Maria in consensu conjugali virginitatis propositam non mutavit."
+            "la": "Caput I. Quod Maria in consensu conjugali virginitatis propositam non mutavit.",
+            "pt-BR": "Capítulo I. Que Maria, no consentimento conjugal, não mudou o propósito de virgindade."
           }
         },
         {
           "id": "c024",
           "title": {
-            "la": "Caput II. Quod sacrosancta et perpetua virgo Maria non de viro, sed de Spiritu sancto concepit, quem et peperit Altissimi Patris unigenitum, Christum Deum et hominem."
+            "la": "Caput II. Quod sacrosancta et perpetua virgo Maria non de viro, sed de Spiritu sancto concepit, quem et peperit Altissimi Patris unigenitum, Christum Deum et hominem.",
+            "pt-BR": "Capítulo II. Que a sacrossanta e perpétua Virgem Maria concebeu não de varão, mas do Espírito Santo, aquele que deu à luz, o Unigênito do Pai Altíssimo, Cristo, Deus e homem."
           }
         },
         {
           "id": "c025",
           "title": {
-            "la": "Caput III. Quod sine doloris et sine virginitatis detrimento Maria Christum peperit."
+            "la": "Caput III. Quod sine doloris et sine virginitatis detrimento Maria Christum peperit.",
+            "pt-BR": "Capítulo III. Que Maria deu à luz Cristo sem dor e sem detrimento da virgindade."
           }
         },
         {
           "id": "c026",
           "title": {
-            "la": "Caput IV. Quaestio, utrum probabile sit, matrimonium sine consensu coitus contrahi posse."
+            "la": "Caput IV. Quaestio, utrum probabile sit, matrimonium sine consensu coitus contrahi posse.",
+            "pt-BR": "Capítulo IV. Questão: se é provável que o matrimônio possa ser contraído sem o consentimento na união carnal."
           }
         }
       ]
@@ -333,25 +370,29 @@
     {
       "id": "g06",
       "title": {
-        "la": "Explanatio in Canticum beatae Mariae"
+        "la": "Explanatio in Canticum beatae Mariae",
+        "pt-BR": "Explicação do Cântico da bem-aventurada Maria"
       },
       "children": [
         {
           "id": "c027",
           "title": {
-            "la": "Prologus."
+            "la": "Prologus.",
+            "pt-BR": "Prólogo."
           }
         },
         {
           "id": "c028",
           "title": {
-            "la": "Incipit explanatio. (pars 1)"
+            "la": "Incipit explanatio. (pars 1)",
+            "pt-BR": "Começa a explicação. (parte 1)"
           }
         },
         {
           "id": "c029",
           "title": {
-            "la": "Incipit explanatio. (pars 2)"
+            "la": "Incipit explanatio. (pars 2)",
+            "pt-BR": "Começa a explicação. (parte 2)"
           }
         }
       ]
@@ -359,133 +400,155 @@
     {
       "id": "g07",
       "title": {
-        "la": "De fructibus carnis et spiritus"
+        "la": "De fructibus carnis et spiritus",
+        "pt-BR": "Dos frutos da carne e do espírito"
       },
       "children": [
         {
           "id": "c030",
           "title": {
-            "la": "Caput I."
+            "la": "Caput I.",
+            "pt-BR": "Capítulo I."
           }
         },
         {
           "id": "c031",
           "title": {
-            "la": "Prologus."
+            "la": "Prologus.",
+            "pt-BR": "Prólogo."
           }
         },
         {
           "id": "c032",
           "title": {
-            "la": "Caput I. De tribus virtutibus theologicis, et quatuor cardinalibus ex humilitate nascentibus."
+            "la": "Caput I. De tribus virtutibus theologicis, et quatuor cardinalibus ex humilitate nascentibus.",
+            "pt-BR": "Capítulo I. Das três virtudes teologais e das quatro cardeais, que nascem da humildade."
           }
         },
         {
           "id": "c033",
           "title": {
-            "la": "Caput II. De parium inter se et cum imparibus collatione, ut virtutum cum virtutibus, viliorum cum vitiis ac virtutum cum vitiis."
+            "la": "Caput II. De parium inter se et cum imparibus collatione, ut virtutum cum virtutibus, viliorum cum vitiis ac virtutum cum vitiis.",
+            "pt-BR": "Capítulo II. Da comparação dos pares entre si e com os desiguais, isto é, das virtudes com as virtudes, dos vícios com os vícios e das virtudes com os vícios."
           }
         },
         {
           "id": "c034",
           "title": {
-            "la": "Caput III. De superbia, et ejus comitibus."
+            "la": "Caput III. De superbia, et ejus comitibus.",
+            "pt-BR": "Capítulo III. Da soberba e dos seus companheiros."
           }
         },
         {
           "id": "c035",
           "title": {
-            "la": "Caput IV. De vana gloria, et comitibus ejus."
+            "la": "Caput IV. De vana gloria, et comitibus ejus.",
+            "pt-BR": "Capítulo IV. Da vanglória e dos seus companheiros."
           }
         },
         {
           "id": "c036",
           "title": {
-            "la": "Caput V. De invidia, et comitibus ejus."
+            "la": "Caput V. De invidia, et comitibus ejus.",
+            "pt-BR": "Capítulo V. Da inveja e dos seus companheiros."
           }
         },
         {
           "id": "c037",
           "title": {
-            "la": "Caput VI. De ira, et comitatu ejus."
+            "la": "Caput VI. De ira, et comitatu ejus.",
+            "pt-BR": "Capítulo VI. Da ira e do seu séquito."
           }
         },
         {
           "id": "c038",
           "title": {
-            "la": "Caput VII. De tristitia seu acedia et comitatu ejus."
+            "la": "Caput VII. De tristitia seu acedia et comitatu ejus.",
+            "pt-BR": "Capítulo VII. Da tristeza ou acídia e do seu séquito."
           }
         },
         {
           "id": "c039",
           "title": {
-            "la": "Caput VIII. De avaritia et comitatu ejus."
+            "la": "Caput VIII. De avaritia et comitatu ejus.",
+            "pt-BR": "Capítulo VIII. Da avareza e do seu séquito."
           }
         },
         {
           "id": "c040",
           "title": {
-            "la": "Caput IX. De ingluvie ventris seu gula, et comitatu ejus."
+            "la": "Caput IX. De ingluvie ventris seu gula, et comitatu ejus.",
+            "pt-BR": "Capítulo IX. Da voracidade do ventre ou gula e do seu séquito."
           }
         },
         {
           "id": "c041",
           "title": {
-            "la": "Caput X. De luxuria et comitatu ejus."
+            "la": "Caput X. De luxuria et comitatu ejus.",
+            "pt-BR": "Capítulo X. Da luxúria e do seu séquito."
           }
         },
         {
           "id": "c042",
           "title": {
-            "la": "Caput XI. De humilitate, et ejus comitibus."
+            "la": "Caput XI. De humilitate, et ejus comitibus.",
+            "pt-BR": "Capítulo XI. Da humildade e dos seus companheiros."
           }
         },
         {
           "id": "c043",
           "title": {
-            "la": "Caput XII. De prudentia, et comitatu ejus."
+            "la": "Caput XII. De prudentia, et comitatu ejus.",
+            "pt-BR": "Capítulo XII. Da prudência e do seu séquito."
           }
         },
         {
           "id": "c044",
           "title": {
-            "la": "Caput XIII. De justitia et comitatu ejus."
+            "la": "Caput XIII. De justitia et comitatu ejus.",
+            "pt-BR": "Capítulo XIII. Da justiça e do seu séquito."
           }
         },
         {
           "id": "c045",
           "title": {
-            "la": "Caput XIV. De fortitudine et comitibus ipsius"
+            "la": "Caput XIV. De fortitudine et comitibus ipsius",
+            "pt-BR": "Capítulo XIV. Da fortaleza e dos seus companheiros"
           }
         },
         {
           "id": "c046",
           "title": {
-            "la": "Caput XV. De temperantia, et ejus comitibus."
+            "la": "Caput XV. De temperantia, et ejus comitibus.",
+            "pt-BR": "Capítulo XV. Da temperança e dos seus companheiros."
           }
         },
         {
           "id": "c047",
           "title": {
-            "la": "Caput XVI. De fide et ejus comitibus."
+            "la": "Caput XVI. De fide et ejus comitibus.",
+            "pt-BR": "Capítulo XVI. Da fé e dos seus companheiros."
           }
         },
         {
           "id": "c048",
           "title": {
-            "la": "Caput XVII. De spe et ejus comitibus."
+            "la": "Caput XVII. De spe et ejus comitibus.",
+            "pt-BR": "Capítulo XVII. Da esperança e dos seus companheiros."
           }
         },
         {
           "id": "c049",
           "title": {
-            "la": "Caput XVIII. De charitate et comitatu ejus."
+            "la": "Caput XVIII. De charitate et comitatu ejus.",
+            "pt-BR": "Capítulo XVIII. Da caridade e do seu séquito."
           }
         },
         {
           "id": "c050",
           "title": {
-            "la": "Caput XIX. De dilectione, et ejus ratione duplici."
+            "la": "Caput XIX. De dilectione, et ejus ratione duplici.",
+            "pt-BR": "Capítulo XIX. Do amor e da sua dupla razão."
           }
         }
       ]
@@ -493,31 +556,36 @@
     {
       "id": "g08",
       "title": {
-        "la": "Institutiones in Decalogum"
+        "la": "Institutiones in Decalogum",
+        "pt-BR": "Instruções sobre o Decálogo"
       },
       "children": [
         {
           "id": "c051",
           "title": {
-            "la": "Caput i.— De tribus praeceptis prioris tabulae."
+            "la": "Caput i.— De tribus praeceptis prioris tabulae.",
+            "pt-BR": "Capítulo I.— Dos três preceitos da primeira tábua."
           }
         },
         {
           "id": "c052",
           "title": {
-            "la": "Caput ii.— De septem mandatis secundae tabulae."
+            "la": "Caput ii.— De septem mandatis secundae tabulae.",
+            "pt-BR": "Capítulo II.— Dos sete mandamentos da segunda tábua."
           }
         },
         {
           "id": "c053",
           "title": {
-            "la": "Caput iii.— De ordine praeceptorum Dei."
+            "la": "Caput iii.— De ordine praeceptorum Dei.",
+            "pt-BR": "Capítulo III.— Da ordem dos preceitos de Deus."
           }
         },
         {
           "id": "c054",
           "title": {
-            "la": "Caput iv.— De substantia dilectionis et charitate ordinata."
+            "la": "Caput iv.— De substantia dilectionis et charitate ordinata.",
+            "pt-BR": "Capítulo IV.— Da substância do amor e da caridade ordenada."
           }
         }
       ]
@@ -525,25 +593,29 @@
     {
       "id": "g09",
       "title": {
-        "la": "Epistolae"
+        "la": "Epistolae",
+        "pt-BR": "Cartas"
       },
       "children": [
         {
           "id": "c055",
           "title": {
-            "la": "Epistola prima. Ad ranulphum de mauriaco. Quod charitas nunquam excidit."
+            "la": "Epistola prima. Ad ranulphum de mauriaco. Quod charitas nunquam excidit.",
+            "pt-BR": "Primeira carta. A Ranulfo de Mauriaco. Que a caridade jamais passa."
           }
         },
         {
           "id": "c056",
           "title": {
-            "la": "Epistola II. Ad eumdem. De solutione quatuor quaestionum per Ranulphum de Mauriaco propositarum."
+            "la": "Epistola II. Ad eumdem. De solutione quatuor quaestionum per Ranulphum de Mauriaco propositarum.",
+            "pt-BR": "Carta II. Ao mesmo. Da solução de quatro questões propostas por Ranulfo de Mauriaco."
           }
         },
         {
           "id": "c057",
           "title": {
-            "la": "Epistola III. Ad joannem hispalensem archiepiscopum. Quod non solum corde tenenda, sed et ore confitenda sit fides Christiana."
+            "la": "Epistola III. Ad joannem hispalensem archiepiscopum. Quod non solum corde tenenda, sed et ore confitenda sit fides Christiana.",
+            "pt-BR": "Carta III. A João, arcebispo de Sevilha. Que a fé cristã não só deve ser guardada no coração, mas também confessada com a boca."
           }
         }
       ]
