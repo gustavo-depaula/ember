@@ -15,13 +15,19 @@
   },
   "composed": 1870,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "manning/vatican-council-and-its-definitions",
   "editions": {
     "en-US": {
       "editor": "Henry Edward Manning (New York: D. and J. Sadlier, 1887)",
       "year": 1887
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,49 +44,57 @@
     {
       "id": "chapter-1",
       "title": {
-        "en-US": "Chapter I. The World and the Council"
+        "en-US": "Chapter I. The World and the Council",
+        "pt-BR": "Capítulo I. O Mundo e o Concílio"
       }
     },
     {
       "id": "chapter-2",
       "title": {
-        "en-US": "Chapter II. The Two Constitutions"
+        "en-US": "Chapter II. The Two Constitutions",
+        "pt-BR": "Capítulo II. As Duas Constituições"
       }
     },
     {
       "id": "chapter-3",
       "title": {
-        "en-US": "Chapter III. The Terminology of the Doctrine of Infallibility"
+        "en-US": "Chapter III. The Terminology of the Doctrine of Infallibility",
+        "pt-BR": "Capítulo III. A Terminologia da Doutrina da Infalibilidade"
       }
     },
     {
       "id": "chapter-4",
       "title": {
-        "en-US": "Chapter IV. Scientific History of the Catholic Rule of Faith"
+        "en-US": "Chapter IV. Scientific History of the Catholic Rule of Faith",
+        "pt-BR": "Capítulo IV. História Científica da Regra da Fé Católica"
       }
     },
     {
       "id": "chapter-5",
       "title": {
-        "en-US": "Chapter V. Result of the Definition: Tradition of England"
+        "en-US": "Chapter V. Result of the Definition: Tradition of England",
+        "pt-BR": "Capítulo V. Resultado da Definição: A Tradição da Inglaterra"
       }
     },
     {
       "id": "appendix",
       "title": {
-        "en-US": "Appendix"
+        "en-US": "Appendix",
+        "pt-BR": "Apêndice"
       }
     },
     {
       "id": "dei-filius",
       "title": {
-        "en-US": "Dogmatic Constitution on the Catholic Faith"
+        "en-US": "Dogmatic Constitution on the Catholic Faith",
+        "pt-BR": "Constituição Dogmática sobre a Fé Católica"
       }
     },
     {
       "id": "pastor-aeternus",
       "title": {
-        "en-US": "First Dogmatic Constitution on the Church of Christ"
+        "en-US": "First Dogmatic Constitution on the Church of Christ",
+        "pt-BR": "Primeira Constituição Dogmática sobre a Igreja de Cristo"
       }
     }
   ]
