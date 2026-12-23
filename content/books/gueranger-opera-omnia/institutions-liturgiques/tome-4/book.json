@@ -18,13 +18,19 @@
   },
   "composed": "1840-1851",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "gueranger/institutions-liturgiques",
   "editions": {
     "fr-FR": {
       "editor": "Société générale de librairie catholique, Victor Palmé (Paris)",
       "year": 1885
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,97 +47,113 @@
     {
       "id": "note-editeur",
       "title": {
-        "fr-FR": "Note de l’éditeur"
+        "fr-FR": "Note de l’éditeur",
+        "pt-BR": "Nota do editor"
       }
     },
     {
       "id": "premiere-defense-preface",
       "title": {
-        "fr-FR": "Première défense : Préface"
+        "fr-FR": "Première défense : Préface",
+        "pt-BR": "Primeira defesa: Prefácio"
       }
     },
     {
       "id": "lettre-archeveque-toulouse-1",
       "title": {
-        "fr-FR": "Lettre à Monseigneur l’archevêque de Toulouse (partie 1)"
+        "fr-FR": "Lettre à Monseigneur l’archevêque de Toulouse (partie 1)",
+        "pt-BR": "Carta a Sua Excelência Reverendíssima, o arcebispo de Toulouse (parte 1)"
       }
     },
     {
       "id": "lettre-archeveque-toulouse-2",
       "title": {
-        "fr-FR": "Lettre à Monseigneur l’archevêque de Toulouse (partie 2)"
+        "fr-FR": "Lettre à Monseigneur l’archevêque de Toulouse (partie 2)",
+        "pt-BR": "Carta a Sua Excelência Reverendíssima, o arcebispo de Toulouse (parte 2)"
       }
     },
     {
       "id": "lettre-archeveque-toulouse-3",
       "title": {
-        "fr-FR": "Lettre à Monseigneur l’archevêque de Toulouse (partie 3)"
+        "fr-FR": "Lettre à Monseigneur l’archevêque de Toulouse (partie 3)",
+        "pt-BR": "Carta a Sua Excelência Reverendíssima, o arcebispo de Toulouse (parte 3)"
       }
     },
     {
       "id": "lettre-archeveque-toulouse-4",
       "title": {
-        "fr-FR": "Lettre à Monseigneur l’archevêque de Toulouse (partie 4)"
+        "fr-FR": "Lettre à Monseigneur l’archevêque de Toulouse (partie 4)",
+        "pt-BR": "Carta a Sua Excelência Reverendíssima, o arcebispo de Toulouse (parte 4)"
       }
     },
     {
       "id": "piece-justificative",
       "title": {
-        "fr-FR": "Pièce justificative"
+        "fr-FR": "Pièce justificative",
+        "pt-BR": "Peça justificativa"
       }
     },
     {
       "id": "nouvelle-defense-preface",
       "title": {
-        "fr-FR": "Nouvelle défense : Préface"
+        "fr-FR": "Nouvelle défense : Préface",
+        "pt-BR": "Nova defesa: Prefácio"
       }
     },
     {
       "id": "premiere-lettre-orleans",
       "title": {
-        "fr-FR": "Première lettre à Monseigneur l’évêque d’Orléans"
+        "fr-FR": "Première lettre à Monseigneur l’évêque d’Orléans",
+        "pt-BR": "Primeira carta a Sua Excelência Reverendíssima, o bispo de Orléans"
       }
     },
     {
       "id": "appendice-premiere-lettre",
       "title": {
-        "fr-FR": "Appendice"
+        "fr-FR": "Appendice",
+        "pt-BR": "Apêndice"
       }
     },
     {
       "id": "deuxieme-lettre-preface",
       "title": {
-        "fr-FR": "Deuxième lettre : Préface"
+        "fr-FR": "Deuxième lettre : Préface",
+        "pt-BR": "Segunda carta: Prefácio"
       }
     },
     {
       "id": "deuxieme-lettre-orleans-1",
       "title": {
-        "fr-FR": "Deuxième lettre à Monseigneur l’évêque d’Orléans (partie 1)"
+        "fr-FR": "Deuxième lettre à Monseigneur l’évêque d’Orléans (partie 1)",
+        "pt-BR": "Segunda carta a Sua Excelência Reverendíssima, o bispo de Orléans (parte 1)"
       }
     },
     {
       "id": "deuxieme-lettre-orleans-2",
       "title": {
-        "fr-FR": "Deuxième lettre à Monseigneur l’évêque d’Orléans (partie 2)"
+        "fr-FR": "Deuxième lettre à Monseigneur l’évêque d’Orléans (partie 2)",
+        "pt-BR": "Segunda carta a Sua Excelência Reverendíssima, o bispo de Orléans (parte 2)"
       }
     },
     {
       "id": "troisieme-lettre-preface",
       "title": {
-        "fr-FR": "Troisième lettre : Préface"
+        "fr-FR": "Troisième lettre : Préface",
+        "pt-BR": "Terceira carta: Prefácio"
       }
     },
     {
       "id": "troisieme-lettre-orleans-1",
       "title": {
-        "fr-FR": "Troisième lettre à Monseigneur l’évêque d’Orléans (partie 1)"
+        "fr-FR": "Troisième lettre à Monseigneur l’évêque d’Orléans (partie 1)",
+        "pt-BR": "Terceira carta a Sua Excelência Reverendíssima, o bispo de Orléans (parte 1)"
       }
     },
     {
       "id": "troisieme-lettre-orleans-2",
       "title": {
-        "fr-FR": "Troisième lettre à Monseigneur l’évêque d’Orléans (partie 2)"
+        "fr-FR": "Troisième lettre à Monseigneur l’évêque d’Orléans (partie 2)",
+        "pt-BR": "Terceira carta a Sua Excelência Reverendíssima, o bispo de Orléans (parte 2)"
       }
     }
   ]
