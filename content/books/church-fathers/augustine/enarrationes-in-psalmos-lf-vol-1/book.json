@@ -12,17 +12,23 @@
   },
   "description": {
     "en-US": "Augustine’s Enarrationes in Psalmos in the full Oxford translation of the Library of the Fathers (volume I of the Psalms, 1847): Psalms 1–36, one chapter per psalm, with the separate expositions, sermons and discourses of a psalm as sections. The translation numbers the psalms as the English Bible does; the Vulgate number (Augustine’s own) is added to the title where it differs. This is the complete text, which the condensed NPNF version in the other book of this work abridges.",
-    "pt-BR": "As Enarrationes in Psalmos de Agostinho na tradução oxfordiana completa da Library of the Fathers (volume I dos Salmos, 1847): Salmos 1–36, um capítulo por salmo. A numeração é a da Bíblia inglesa; onde difere, o título traz o número da Vulgata, que é o de Agostinho."
+    "pt-BR": "As Enarrationes in Psalmos de Agostinho na tradução oxfordiana completa da Library of the Fathers (volume I dos Salmos, 1847): Salmos 1–36, um capítulo por salmo, com as diferentes exposições, sermões e discursos de cada salmo organizados em seções. A numeração é a da Bíblia inglesa; onde difere, o título traz o número da Vulgata, que é o de Agostinho. Este é o texto completo, que a versão condensada da NPNF, disponível no outro livro desta obra, abrevia."
   },
   "composed": "392-420",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "augustine/enarrationes-in-psalmos",
   "editions": {
     "en-US": {
       "translator": "Members of the English Church (Library of the Fathers, ed. E. B. Pusey)",
       "year": 1847
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,211 +45,246 @@
     {
       "id": "ps-001",
       "title": {
-        "en-US": "Psalm 1"
+        "en-US": "Psalm 1",
+        "pt-BR": "Salmo 1"
       }
     },
     {
       "id": "ps-002",
       "title": {
-        "en-US": "Psalm 2"
+        "en-US": "Psalm 2",
+        "pt-BR": "Salmo 2"
       }
     },
     {
       "id": "ps-003",
       "title": {
-        "en-US": "Psalm 3"
+        "en-US": "Psalm 3",
+        "pt-BR": "Salmo 3"
       }
     },
     {
       "id": "ps-004",
       "title": {
-        "en-US": "Psalm 4"
+        "en-US": "Psalm 4",
+        "pt-BR": "Salmo 4"
       }
     },
     {
       "id": "ps-005",
       "title": {
-        "en-US": "Psalm 5"
+        "en-US": "Psalm 5",
+        "pt-BR": "Salmo 5"
       }
     },
     {
       "id": "ps-006",
       "title": {
-        "en-US": "Psalm 6"
+        "en-US": "Psalm 6",
+        "pt-BR": "Salmo 6"
       }
     },
     {
       "id": "ps-007",
       "title": {
-        "en-US": "Psalm 7"
+        "en-US": "Psalm 7",
+        "pt-BR": "Salmo 7"
       }
     },
     {
       "id": "ps-008",
       "title": {
-        "en-US": "Psalm 8"
+        "en-US": "Psalm 8",
+        "pt-BR": "Salmo 8"
       }
     },
     {
       "id": "ps-009",
       "title": {
-        "en-US": "Psalm 9"
+        "en-US": "Psalm 9",
+        "pt-BR": "Salmo 9"
       }
     },
     {
       "id": "ps-011",
       "title": {
-        "en-US": "Psalm 11 (Vulgate 10)"
+        "en-US": "Psalm 11 (Vulgate 10)",
+        "pt-BR": "Salmo 11 (Vulgata 10)"
       }
     },
     {
       "id": "ps-012",
       "title": {
-        "en-US": "Psalm 12 (Vulgate 11)"
+        "en-US": "Psalm 12 (Vulgate 11)",
+        "pt-BR": "Salmo 12 (Vulgata 11)"
       }
     },
     {
       "id": "ps-013",
       "title": {
-        "en-US": "Psalm 13 (Vulgate 12)"
+        "en-US": "Psalm 13 (Vulgate 12)",
+        "pt-BR": "Salmo 13 (Vulgata 12)"
       }
     },
     {
       "id": "ps-014",
       "title": {
-        "en-US": "Psalm 14 (Vulgate 13)"
+        "en-US": "Psalm 14 (Vulgate 13)",
+        "pt-BR": "Salmo 14 (Vulgata 13)"
       }
     },
     {
       "id": "ps-015",
       "title": {
-        "en-US": "Psalm 15 (Vulgate 14)"
+        "en-US": "Psalm 15 (Vulgate 14)",
+        "pt-BR": "Salmo 15 (Vulgata 14)"
       }
     },
     {
       "id": "ps-016",
       "title": {
-        "en-US": "Psalm 16 (Vulgate 15)"
+        "en-US": "Psalm 16 (Vulgate 15)",
+        "pt-BR": "Salmo 16 (Vulgata 15)"
       }
     },
     {
       "id": "ps-017",
       "title": {
-        "en-US": "Psalm 17 (Vulgate 16)"
+        "en-US": "Psalm 17 (Vulgate 16)",
+        "pt-BR": "Salmo 17 (Vulgata 16)"
       }
     },
     {
       "id": "ps-018",
       "title": {
-        "en-US": "Psalm 18 (Vulgate 17)"
+        "en-US": "Psalm 18 (Vulgate 17)",
+        "pt-BR": "Salmo 18 (Vulgata 17)"
       }
     },
     {
       "id": "ps-019",
       "title": {
-        "en-US": "Psalm 19 (Vulgate 18)"
+        "en-US": "Psalm 19 (Vulgate 18)",
+        "pt-BR": "Salmo 19 (Vulgata 18)"
       }
     },
     {
       "id": "ps-020",
       "title": {
-        "en-US": "Psalm 20 (Vulgate 19)"
+        "en-US": "Psalm 20 (Vulgate 19)",
+        "pt-BR": "Salmo 20 (Vulgata 19)"
       }
     },
     {
       "id": "ps-021",
       "title": {
-        "en-US": "Psalm 21 (Vulgate 20)"
+        "en-US": "Psalm 21 (Vulgate 20)",
+        "pt-BR": "Salmo 21 (Vulgata 20)"
       }
     },
     {
       "id": "ps-022",
       "title": {
-        "en-US": "Psalm 22 (Vulgate 21)"
+        "en-US": "Psalm 22 (Vulgate 21)",
+        "pt-BR": "Salmo 22 (Vulgata 21)"
       }
     },
     {
       "id": "ps-023",
       "title": {
-        "en-US": "Psalm 23 (Vulgate 22)"
+        "en-US": "Psalm 23 (Vulgate 22)",
+        "pt-BR": "Salmo 23 (Vulgata 22)"
       }
     },
     {
       "id": "ps-024",
       "title": {
-        "en-US": "Psalm 24 (Vulgate 23)"
+        "en-US": "Psalm 24 (Vulgate 23)",
+        "pt-BR": "Salmo 24 (Vulgata 23)"
       }
     },
     {
       "id": "ps-025",
       "title": {
-        "en-US": "Psalm 25 (Vulgate 24)"
+        "en-US": "Psalm 25 (Vulgate 24)",
+        "pt-BR": "Salmo 25 (Vulgata 24)"
       }
     },
     {
       "id": "ps-026",
       "title": {
-        "en-US": "Psalm 26 (Vulgate 25)"
+        "en-US": "Psalm 26 (Vulgate 25)",
+        "pt-BR": "Salmo 26 (Vulgata 25)"
       }
     },
     {
       "id": "ps-027",
       "title": {
-        "en-US": "Psalm 27 (Vulgate 26)"
+        "en-US": "Psalm 27 (Vulgate 26)",
+        "pt-BR": "Salmo 27 (Vulgata 26)"
       }
     },
     {
       "id": "ps-028",
       "title": {
-        "en-US": "Psalm 28 (Vulgate 27)"
+        "en-US": "Psalm 28 (Vulgate 27)",
+        "pt-BR": "Salmo 28 (Vulgata 27)"
       }
     },
     {
       "id": "ps-029",
       "title": {
-        "en-US": "Psalm 29 (Vulgate 28)"
+        "en-US": "Psalm 29 (Vulgate 28)",
+        "pt-BR": "Salmo 29 (Vulgata 28)"
       }
     },
     {
       "id": "ps-030",
       "title": {
-        "en-US": "Psalm 30 (Vulgate 29)"
+        "en-US": "Psalm 30 (Vulgate 29)",
+        "pt-BR": "Salmo 30 (Vulgata 29)"
       }
     },
     {
       "id": "ps-031",
       "title": {
-        "en-US": "Psalm 31 (Vulgate 30)"
+        "en-US": "Psalm 31 (Vulgate 30)",
+        "pt-BR": "Salmo 31 (Vulgata 30)"
       }
     },
     {
       "id": "ps-032",
       "title": {
-        "en-US": "Psalm 32 (Vulgate 31)"
+        "en-US": "Psalm 32 (Vulgate 31)",
+        "pt-BR": "Salmo 32 (Vulgata 31)"
       }
     },
     {
       "id": "ps-033",
       "title": {
-        "en-US": "Psalm 33 (Vulgate 32)"
+        "en-US": "Psalm 33 (Vulgate 32)",
+        "pt-BR": "Salmo 33 (Vulgata 32)"
       }
     },
     {
       "id": "ps-034",
       "title": {
-        "en-US": "Psalm 34 (Vulgate 33)"
+        "en-US": "Psalm 34 (Vulgate 33)",
+        "pt-BR": "Salmo 34 (Vulgata 33)"
       }
     },
     {
       "id": "ps-035",
       "title": {
-        "en-US": "Psalm 35 (Vulgate 34)"
+        "en-US": "Psalm 35 (Vulgate 34)",
+        "pt-BR": "Salmo 35 (Vulgata 34)"
       }
     },
     {
       "id": "ps-036",
       "title": {
-        "en-US": "Psalm 36 (Vulgate 35)"
+        "en-US": "Psalm 36 (Vulgate 35)",
+        "pt-BR": "Salmo 36 (Vulgata 35)"
       }
     }
   ]
