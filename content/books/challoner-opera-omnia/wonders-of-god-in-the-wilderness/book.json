@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "The Wonders of God in the Wilderness, or The Lives of the Eastern Deserts (1755): Challoner's lives of the Fathers of the desert, from St. John the Baptist, St. Paul the first hermit and St. Antony to St. Hilarion, St. Pachomius, the two Macarii, Simon Stylites, St. Sabas, John Climacus, John the Almoner and the penitent women Thais, Pelagia and Mary of Egypt.",
-    "pt-BR": "As Maravilhas de Deus no Deserto, ou As Vidas dos Padres dos Desertos do Oriente (1755): as vidas dos Padres do deserto por Challoner, de S. João Batista, S. Paulo, primeiro eremita, e S. Antão a S. Hilarião, S. Pacômio, os dois Macários, Simão Estilita, S. Sabas, João Clímaco, João Esmoler e as penitentes Tais, Pelagia e Maria do Egito."
+    "pt-BR": "As Maravilhas de Deus no Deserto, ou As Vidas dos Padres dos Desertos do Oriente (1755): as vidas dos Padres do deserto por Challoner, de S. João Batista, S. Paulo, primeiro eremita, e S. Antão a S. Hilarião, S. Pacômio, os dois Macários, Simão Estilita, S. Sabas, João Clímaco, João Esmoler e as penitentes Tais, Pelágia e Maria do Egito."
   },
   "composed": 1755,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "challoner/wonders-of-god-in-the-wilderness",
   "editions": {
     "en-US": {
       "editor": "Bp. Richard Challoner (New York: D. and J. Sadlier, 1852)",
       "year": 1852
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,169 +44,197 @@
     {
       "id": "introduction",
       "title": {
-        "en-US": "Introduction"
+        "en-US": "Introduction",
+        "pt-BR": "Introdução"
       }
     },
     {
       "id": "st-john-baptist",
       "title": {
-        "en-US": "St. John the Baptist"
+        "en-US": "St. John the Baptist",
+        "pt-BR": "São João Batista"
       }
     },
     {
       "id": "st-paul-first-hermit",
       "title": {
-        "en-US": "St. Paul, the First Hermit"
+        "en-US": "St. Paul, the First Hermit",
+        "pt-BR": "São Paulo, primeiro eremita"
       }
     },
     {
       "id": "st-antony",
       "title": {
-        "en-US": "St. Antony"
+        "en-US": "St. Antony",
+        "pt-BR": "Santo Antão"
       }
     },
     {
       "id": "st-hilarion",
       "title": {
-        "en-US": "St. Hilarion"
+        "en-US": "St. Hilarion",
+        "pt-BR": "Santo Hilarião"
       }
     },
     {
       "id": "st-malchus",
       "title": {
-        "en-US": "St. Malchus"
+        "en-US": "St. Malchus",
+        "pt-BR": "São Malco"
       }
     },
     {
       "id": "ss-pachomius-palemon",
       "title": {
-        "en-US": "SS. Pachomius and Palemon"
+        "en-US": "SS. Pachomius and Palemon",
+        "pt-BR": "Santos Pacômio e Palêmon"
       }
     },
     {
       "id": "st-ammon",
       "title": {
-        "en-US": "St. Ammon, Abbot"
+        "en-US": "St. Ammon, Abbot",
+        "pt-BR": "Santo Amom, abade"
       }
     },
     {
       "id": "st-paul-simple",
       "title": {
-        "en-US": "St. Paul the Simple"
+        "en-US": "St. Paul the Simple",
+        "pt-BR": "São Paulo, o Simples"
       }
     },
     {
       "id": "st-macarius-elder",
       "title": {
-        "en-US": "St. Macarius the Elder"
+        "en-US": "St. Macarius the Elder",
+        "pt-BR": "São Macário, o Velho"
       }
     },
     {
       "id": "st-macarius-alexandria",
       "title": {
-        "en-US": "St. Macarius of Alexandria"
+        "en-US": "St. Macarius of Alexandria",
+        "pt-BR": "São Macário de Alexandria"
       }
     },
     {
       "id": "ss-isidore-pambo",
       "title": {
-        "en-US": "SS. Isidore and Pambo"
+        "en-US": "SS. Isidore and Pambo",
+        "pt-BR": "Santos Isidoro e Pambo"
       }
     },
     {
       "id": "st-julian-sabbas",
       "title": {
-        "en-US": "St. Julian Sabbas"
+        "en-US": "St. Julian Sabbas",
+        "pt-BR": "São Juliano Sabas"
       }
     },
     {
       "id": "st-abraham",
       "title": {
-        "en-US": "St. Abraham"
+        "en-US": "St. Abraham",
+        "pt-BR": "São Abraão"
       }
     },
     {
       "id": "st-john-egypt",
       "title": {
-        "en-US": "St. John of Egypt"
+        "en-US": "St. John of Egypt",
+        "pt-BR": "São João do Egito"
       }
     },
     {
       "id": "st-arsenius",
       "title": {
-        "en-US": "St. Arsenius"
+        "en-US": "St. Arsenius",
+        "pt-BR": "Santo Arsênio"
       }
     },
     {
       "id": "st-nilammon",
       "title": {
-        "en-US": "St. Nilammon"
+        "en-US": "St. Nilammon",
+        "pt-BR": "São Nilamom"
       }
     },
     {
       "id": "st-simon-stylites",
       "title": {
-        "en-US": "St. Simon Stylites"
+        "en-US": "St. Simon Stylites",
+        "pt-BR": "São Simão Estilita"
       }
     },
     {
       "id": "st-euthymius",
       "title": {
-        "en-US": "St. Euthymius"
+        "en-US": "St. Euthymius",
+        "pt-BR": "Santo Eutímio"
       }
     },
     {
       "id": "st-theodosius",
       "title": {
-        "en-US": "St. Theodosius the Cenobiarch"
+        "en-US": "St. Theodosius the Cenobiarch",
+        "pt-BR": "São Teodósio, o Cenobiarca"
       }
     },
     {
       "id": "st-sabas",
       "title": {
-        "en-US": "St. Sabas"
+        "en-US": "St. Sabas",
+        "pt-BR": "São Sabas"
       }
     },
     {
       "id": "st-john-silent",
       "title": {
-        "en-US": "St. John the Silent"
+        "en-US": "St. John the Silent",
+        "pt-BR": "São João, o Silencioso"
       }
     },
     {
       "id": "st-john-climacus",
       "title": {
-        "en-US": "St. John Climacus"
+        "en-US": "St. John Climacus",
+        "pt-BR": "São João Clímaco"
       }
     },
     {
       "id": "st-john-almoner",
       "title": {
-        "en-US": "St. John the Almoner"
+        "en-US": "St. John the Almoner",
+        "pt-BR": "São João Esmoler"
       }
     },
     {
       "id": "st-syncletica",
       "title": {
-        "en-US": "St. Syncletica"
+        "en-US": "St. Syncletica",
+        "pt-BR": "Santa Sinclética"
       }
     },
     {
       "id": "st-thais",
       "title": {
-        "en-US": "St. Thais the Penitent"
+        "en-US": "St. Thais the Penitent",
+        "pt-BR": "Santa Tais, a Penitente"
       }
     },
     {
       "id": "st-pelagia",
       "title": {
-        "en-US": "St. Pelagia the Penitent"
+        "en-US": "St. Pelagia the Penitent",
+        "pt-BR": "Santa Pelágia, a Penitente"
       }
     },
     {
       "id": "st-mary-egypt",
       "title": {
-        "en-US": "St. Mary of Egypt"
+        "en-US": "St. Mary of Egypt",
+        "pt-BR": "Santa Maria do Egito"
       }
     }
   ]
