@@ -18,20 +18,26 @@
   },
   "composed": "1700–1712",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/memoires-et-plans-de-gouvernement",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "fr-FR",
       "url": "https://archive.org/details/oeuvrescomplte07fn",
-      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 7, p. 180–; archive.org OCR (ABBYY).",
+      "edition": "Œuvres complètes de Fénelon, Paris, Leroux et Jouby, 1851 (éd. Gosselin, Saint-Sulpice), tome 7, p. 180–; archive.org OCR (ABBYY). Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "Machine-cleaned OCR: running heads, page numbers and hyphenation removed, paragraphs rejoined, obvious character errors corrected by a vote against the corpus vocabulary; period spelling kept. Residual OCR errors remain (see PROBLEMS.md).",
       "tier": "A",
       "tierEvidence": "Fénelon died in 1715; the 1851 edition is public domain."
@@ -41,25 +47,29 @@
     {
       "id": "01-memoires-succession-d-espagne",
       "title": {
-        "fr-FR": "Mémoires sur la guerre de la succession d’Espagne et sur la paix"
+        "fr-FR": "Mémoires sur la guerre de la succession d’Espagne et sur la paix",
+        "pt-BR": "Memoriais sobre a guerra da sucessão da Espanha e sobre a paz"
       },
       "children": [
         {
           "id": "01-memoires-succession-d-espagne-01",
           "title": {
-            "fr-FR": "Mémoires sur la guerre de la succession d’Espagne et sur la paix, partie 1"
+            "fr-FR": "Mémoires sur la guerre de la succession d’Espagne et sur la paix, partie 1",
+            "pt-BR": "Memoriais sobre a guerra da sucessão da Espanha e sobre a paz, parte 1"
           }
         },
         {
           "id": "01-memoires-succession-d-espagne-02",
           "title": {
-            "fr-FR": "Mémoires sur la guerre de la succession d’Espagne et sur la paix, partie 2"
+            "fr-FR": "Mémoires sur la guerre de la succession d’Espagne et sur la paix, partie 2",
+            "pt-BR": "Memoriais sobre a guerra da sucessão da Espanha e sobre a paz, parte 2"
           }
         },
         {
           "id": "01-memoires-succession-d-espagne-03",
           "title": {
-            "fr-FR": "Mémoires sur la guerre de la succession d’Espagne et sur la paix, partie 3"
+            "fr-FR": "Mémoires sur la guerre de la succession d’Espagne et sur la paix, partie 3",
+            "pt-BR": "Memoriais sobre a guerra da sucessão da Espanha e sobre a paz, parte 3"
           }
         }
       ]
@@ -67,19 +77,22 @@
     {
       "id": "02-memoire-sur-cambrai",
       "title": {
-        "fr-FR": "Mémoire sur Cambrai"
+        "fr-FR": "Mémoire sur Cambrai",
+        "pt-BR": "Memorial sobre Cambrai"
       }
     },
     {
       "id": "03-plans-de-gouvernement",
       "title": {
-        "fr-FR": "Plans de gouvernement concertés avec le duc de Chevreuse (Tables de Chaulnes)"
+        "fr-FR": "Plans de gouvernement concertés avec le duc de Chevreuse (Tables de Chaulnes)",
+        "pt-BR": "Planos de governo concertados com o duque de Chevreuse (Tábuas de Chaulnes)"
       }
     },
     {
       "id": "04-memoires-sur-la-regence",
       "title": {
-        "fr-FR": "Mémoires sur les précautions et les mesures à prendre après la mort du duc de Bourgogne"
+        "fr-FR": "Mémoires sur les précautions et les mesures à prendre après la mort du duc de Bourgogne",
+        "pt-BR": "Memoriais sobre as precauções e as medidas a tomar após a morte do duque de Borgonha"
       }
     }
   ]
