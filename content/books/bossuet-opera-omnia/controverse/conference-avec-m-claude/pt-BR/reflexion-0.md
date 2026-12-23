@@ -1,0 +1,7 @@
+# Reflexões sobre um escrito do Sr. Claude
+
+Viu-se na Advertência que está no início deste livro que, depois de ter lido o meu relato, o Sr. Claude fez uma resposta à instrução que eu dera à senhorita de Duras, e que lhe juntou uma Relação da nossa Conferência, que ele fizera, segundo indica nesse mesmo escrito, “logo no dia seguinte ao nosso encontro”.
+
+Recebi de diversos lugares, e até das províncias mais afastadas, esse escrito do Sr. Claude com a sua Relação: mas a cópia mais completa e mais correta que dele vi foi-me comunicada pelo senhor duque de Chevreuse, que a obtivera de uma dama de qualidade da religião pretensamente reformada. Vi também nas mãos do senhor de Chevreuse uma declaração assinada pelo Sr. Claude, na qual ele reconhece como seu todo o escrito; de sorte que não se pode duvidar de que seja dele.
+
+Encontro nesse escrito muitas coisas que confirmam manifestamente tudo o que se acaba de ler no meu. Não pretendo destacar aqui todas essas coisas, nem responder àquelas em que o Sr. Claude me parece, pela fraqueza de sua causa, tão pouco de acordo consigo mesmo como conosco. Para fazer tais observações, é preciso que um escrito esteja nas mãos de todos, e que cada um possa ver se lhe citamos bem as passagens e se lhe tomamos bem o sentido e a sequência; é preciso, numa palavra, que seja público. Sê-lo-á quando aprouver ao Sr. Claude. Farei, entretanto, algumas reflexões sobre coisas que não creio que ele possa contestar, e que podem ajudar muito os pretensos reformados a tomar uma boa resolução sobre a matéria que tratamos.
