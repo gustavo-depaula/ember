@@ -18,13 +18,19 @@
   },
   "composed": "1840-1851",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "gueranger/institutions-liturgiques",
   "editions": {
     "fr-FR": {
       "editor": "Société générale de librairie catholique, Victor Palmé (Paris)",
       "year": 1883
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,85 +47,99 @@
     {
       "id": "preface",
       "title": {
-        "fr-FR": "Préface"
+        "fr-FR": "Préface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "chapitre-01",
       "title": {
-        "fr-FR": "Deuxième partie. Chapitre I. Importance des livres de la Liturgie dans l’étude de la science liturgique"
+        "fr-FR": "Deuxième partie. Chapitre I. Importance des livres de la Liturgie dans l’étude de la science liturgique",
+        "pt-BR": "Segunda parte. Capítulo I. Importância dos livros da Liturgia no estudo da ciência litúrgica"
       }
     },
     {
       "id": "chapitre-02",
       "title": {
-        "fr-FR": "Chapitre II. De l’antiquité des livres liturgiques"
+        "fr-FR": "Chapitre II. De l’antiquité des livres liturgiques",
+        "pt-BR": "Capítulo II. Da antiguidade dos livros litúrgicos"
       }
     },
     {
       "id": "chapitre-03-1",
       "title": {
-        "fr-FR": "Chapitre III. De la langue des livres liturgiques (partie 1)"
+        "fr-FR": "Chapitre III. De la langue des livres liturgiques (partie 1)",
+        "pt-BR": "Capítulo III. Da língua dos livros litúrgicos (parte 1)"
       }
     },
     {
       "id": "chapitre-03-2",
       "title": {
-        "fr-FR": "Chapitre III. De la langue des livres liturgiques (partie 2)"
+        "fr-FR": "Chapitre III. De la langue des livres liturgiques (partie 2)",
+        "pt-BR": "Capítulo III. Da língua dos livros litúrgicos (parte 2)"
       }
     },
     {
       "id": "chapitre-04",
       "title": {
-        "fr-FR": "Chapitre IV. De la traduction des livres liturgiques en langue vulgaire"
+        "fr-FR": "Chapitre IV. De la traduction des livres liturgiques en langue vulgaire",
+        "pt-BR": "Capítulo IV. Da tradução dos livros litúrgicos em língua vulgar"
       }
     },
     {
       "id": "chapitre-05",
       "title": {
-        "fr-FR": "Chapitre V. De la publication et de la correction des livres liturgiques"
+        "fr-FR": "Chapitre V. De la publication et de la correction des livres liturgiques",
+        "pt-BR": "Capítulo V. Da publicação e da correção dos livros litúrgicos"
       }
     },
     {
       "id": "chapitre-06",
       "title": {
-        "fr-FR": "Chapitre VI. Des livres liturgiques avant l’invention de l’imprimerie"
+        "fr-FR": "Chapitre VI. Des livres liturgiques avant l’invention de l’imprimerie",
+        "pt-BR": "Capítulo VI. Dos livros litúrgicos antes da invenção da imprensa"
       }
     },
     {
       "id": "chapitre-07",
       "title": {
-        "fr-FR": "Chapitre VII. Des livres liturgiques depuis l’invention de l’imprimerie"
+        "fr-FR": "Chapitre VII. Des livres liturgiques depuis l’invention de l’imprimerie",
+        "pt-BR": "Capítulo VII. Dos livros litúrgicos desde a invenção da imprensa"
       }
     },
     {
       "id": "chapitre-08-1",
       "title": {
-        "fr-FR": "Chapitre VIII. Ornements intérieurs et extérieurs des livres liturgiques (partie 1)"
+        "fr-FR": "Chapitre VIII. Ornements intérieurs et extérieurs des livres liturgiques (partie 1)",
+        "pt-BR": "Capítulo VIII. Ornamentos interiores e exteriores dos livros litúrgicos (parte 1)"
       }
     },
     {
       "id": "chapitre-08-2",
       "title": {
-        "fr-FR": "Chapitre VIII. Ornements intérieurs et extérieurs des livres liturgiques (partie 2)"
+        "fr-FR": "Chapitre VIII. Ornements intérieurs et extérieurs des livres liturgiques (partie 2)",
+        "pt-BR": "Capítulo VIII. Ornamentos interiores e exteriores dos livros litúrgicos (parte 2)"
       }
     },
     {
       "id": "lettre-archeveque-reims-1",
       "title": {
-        "fr-FR": "Lettre à Monseigneur l’archevêque de Rheims sur le droit de la Liturgie (partie 1)"
+        "fr-FR": "Lettre à Monseigneur l’archevêque de Rheims sur le droit de la Liturgie (partie 1)",
+        "pt-BR": "Carta a Sua Excelência Reverendíssima, o arcebispo de Reims, sobre o direito da Liturgia (parte 1)"
       }
     },
     {
       "id": "lettre-archeveque-reims-2",
       "title": {
-        "fr-FR": "Lettre à Monseigneur l’archevêque de Rheims sur le droit de la Liturgie (partie 2)"
+        "fr-FR": "Lettre à Monseigneur l’archevêque de Rheims sur le droit de la Liturgie (partie 2)",
+        "pt-BR": "Carta a Sua Excelência Reverendíssima, o arcebispo de Reims, sobre o direito da Liturgia (parte 2)"
       }
     },
     {
       "id": "lettre-archeveque-reims-3",
       "title": {
-        "fr-FR": "Lettre à Monseigneur l’archevêque de Rheims sur le droit de la Liturgie (partie 3)"
+        "fr-FR": "Lettre à Monseigneur l’archevêque de Rheims sur le droit de la Liturgie (partie 3)",
+        "pt-BR": "Carta a Sua Excelência Reverendíssima, o arcebispo de Reims, sobre o direito da Liturgia (parte 3)"
       }
     }
   ]
