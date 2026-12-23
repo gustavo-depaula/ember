@@ -16,13 +16,19 @@
   },
   "composed": "1678",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "bossuet/conference-avec-m-claude",
   "editions": {
     "en-US": {
       "translator": "Anonymous (London/Dublin)",
       "year": 1842
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,19 +45,22 @@
     {
       "id": "prefaces",
       "title": {
-        "en-US": "Prefaces"
+        "en-US": "Prefaces",
+        "pt-BR": "Prefácios"
       }
     },
     {
       "id": "conference",
       "title": {
-        "en-US": "The Conference"
+        "en-US": "The Conference",
+        "pt-BR": "A Conferência"
       }
     },
     {
       "id": "reflections",
       "title": {
-        "en-US": "Reflections on a Treatise of M. Claude"
+        "en-US": "Reflections on a Treatise of M. Claude",
+        "pt-BR": "Reflexões sobre um tratado do Sr. Claude"
       }
     }
   ]
