@@ -15,20 +15,26 @@
   },
   "composed": 1737,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "challoner/catholic-christian-instructed",
   "editions": {
     "en-US": {
       "editor": "Bp. Richard Challoner (New York: D. and J. Sadlier, 1853)",
       "year": 1853
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
     {
       "language": "en-US",
       "url": "https://archive.org/details/catholicchristia02chal",
-      "edition": "The Catholic Christian Instructed, in the Sacraments, Sacrifice, Ceremonies, and Observances of the Church, by way of Question and Answer (New York: D. and J. Sadlier, 1853), Internet Archive full-text OCR.",
+      "edition": "The Catholic Christian Instructed, in the Sacraments, Sacrifice, Ceremonies, and Observances of the Church, by way of Question and Answer (New York: D. and J. Sadlier, 1853), Internet Archive full-text OCR. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
       "description": "The author's preface is kept; the contents and the advertisements are dropped. Sections of a chapter are headings within it. Running heads and page numbers are dropped; the OCR was cleaned of line-break hyphens and the commonest recognition slips, and isolated slips remain. Raw OCR in sources/en-US-originals/.",
       "tier": "A",
       "tierEvidence": "Bp. Richard Challoner died in 1781 and the edition is of 1853, so the text is public domain."
@@ -38,175 +44,204 @@
     {
       "id": "preface",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "chapter-1",
       "title": {
-        "en-US": "Chapter I. Of the Sign of the Cross"
+        "en-US": "Chapter I. Of the Sign of the Cross",
+        "pt-BR": "Capítulo I. Do sinal da cruz"
       }
     },
     {
       "id": "chapter-2",
       "title": {
-        "en-US": "Chapter II. Of the Sacrament of Baptism"
+        "en-US": "Chapter II. Of the Sacrament of Baptism",
+        "pt-BR": "Capítulo II. Do sacramento do batismo"
       }
     },
     {
       "id": "chapter-3",
       "title": {
-        "en-US": "Chapter III. Of the Ceremonies of Baptism; And of the Manner of Administering This Sacrament in the Catholic Church"
+        "en-US": "Chapter III. Of the Ceremonies of Baptism; And of the Manner of Administering This Sacrament in the Catholic Church",
+        "pt-BR": "Capítulo III. Das cerimônias do batismo e do modo de administrar este sacramento na Igreja Católica"
       }
     },
     {
       "id": "chapter-4",
       "title": {
-        "en-US": "Chapter IV. Of the Sacrament of Confirmation, and of the Manner of Administering It"
+        "en-US": "Chapter IV. Of the Sacrament of Confirmation, and of the Manner of Administering It",
+        "pt-BR": "Capítulo IV. Do sacramento da confirmação e do modo de administrá-lo"
       }
     },
     {
       "id": "chapter-5",
       "title": {
-        "en-US": "Chapter V. Of the Sacrament of the Eucharist"
+        "en-US": "Chapter V. Of the Sacrament of the Eucharist",
+        "pt-BR": "Capítulo V. Do sacramento da Eucaristia"
       }
     },
     {
       "id": "chapter-6",
       "title": {
-        "en-US": "Chapter VI. Of the Sacrifice of the Mass"
+        "en-US": "Chapter VI. Of the Sacrifice of the Mass",
+        "pt-BR": "Capítulo VI. Do sacrifício da Missa"
       }
     },
     {
       "id": "chapter-7",
       "title": {
-        "en-US": "Chapter VII. Of Hearing Mass; Where Also of the Order and Ceremonies of the Mass; And the Devotion Proper for That Time"
+        "en-US": "Chapter VII. Of Hearing Mass; Where Also of the Order and Ceremonies of the Mass; And the Devotion Proper for That Time",
+        "pt-BR": "Capítulo VII. De assistir à Missa; também da ordem e das cerimônias da Missa e da devoção própria desse momento"
       }
     },
     {
       "id": "chapter-8",
       "title": {
-        "en-US": "Chapter VIII. Of the Saying Mass in Latin"
+        "en-US": "Chapter VIII. Of the Saying Mass in Latin",
+        "pt-BR": "Capítulo VIII. Da celebração da Missa em latim"
       }
     },
     {
       "id": "chapter-9",
       "title": {
-        "en-US": "Chapter IX. Of the Sacrament of Penance! of Confession, and the Preparation for It  of Absolution, Etc"
+        "en-US": "Chapter IX. Of the Sacrament of Penance! of Confession, and the Preparation for It  of Absolution, Etc",
+        "pt-BR": "Capítulo IX. Do sacramento da penitência; da confissão e da preparação para ela; da absolvição etc."
       }
     },
     {
       "id": "chapter-10",
       "title": {
-        "en-US": "Chapter X. Of Indulgences and Jubilees"
+        "en-US": "Chapter X. Of Indulgences and Jubilees",
+        "pt-BR": "Capítulo X. Das indulgências e dos jubileus"
       }
     },
     {
       "id": "chapter-11",
       "title": {
-        "en-US": "Chapter XI. Of the Sacrament of Extreme Unction"
+        "en-US": "Chapter XI. Of the Sacrament of Extreme Unction",
+        "pt-BR": "Capítulo XI. Do sacramento da extrema-unção"
       }
     },
     {
       "id": "chapter-12",
       "title": {
-        "en-US": "Chapter XII. The Order of the Recommendation of a Soul That Is Just Departing"
+        "en-US": "Chapter XII. The Order of the Recommendation of a Soul That Is Just Departing",
+        "pt-BR": "Capítulo XII. O rito da encomendação de uma alma que está para partir"
       }
     },
     {
       "id": "chapter-13",
       "title": {
-        "en-US": "Chapter XIII. Of the Office for the Burial of the Dead"
+        "en-US": "Chapter XIII. Of the Office for the Burial of the Dead",
+        "pt-BR": "Capítulo XIII. Do ofício da sepultura dos mortos"
       }
     },
     {
       "id": "chapter-14",
       "title": {
-        "en-US": "Chapter XIV. Of Prayers for the Dead, and of Purgatory"
+        "en-US": "Chapter XIV. Of Prayers for the Dead, and of Purgatory",
+        "pt-BR": "Capítulo XIV. Das orações pelos defuntos e do purgatório"
       }
     },
     {
       "id": "chapter-15",
       "title": {
-        "en-US": "Chapter XV. Of the Sacrament of Holy Orders"
+        "en-US": "Chapter XV. Of the Sacrament of Holy Orders",
+        "pt-BR": "Capítulo XV. Do sacramento da ordem"
       }
     },
     {
       "id": "chapter-16",
       "title": {
-        "en-US": "Chapter XVI. Of the Superiority of the Bishops, and of the Supremacy of the Pope"
+        "en-US": "Chapter XVI. Of the Superiority of the Bishops, and of the Supremacy of the Pope",
+        "pt-BR": "Capítulo XVI. Da superioridade dos bispos e da supremacia do papa"
       }
     },
     {
       "id": "chapter-17",
       "title": {
-        "en-US": "Chapter XVII. Of the Celibacy of the Clergy"
+        "en-US": "Chapter XVII. Of the Celibacy of the Clergy",
+        "pt-BR": "Capítulo XVII. Do celibato do clero"
       }
     },
     {
       "id": "chapter-18",
       "title": {
-        "en-US": "Chapter XVIII. Of Religious Orders and Confraternities"
+        "en-US": "Chapter XVIII. Of Religious Orders and Confraternities",
+        "pt-BR": "Capítulo XVIII. Das ordens religiosas e das confrarias"
       }
     },
     {
       "id": "chapter-19",
       "title": {
-        "en-US": "Chapter XIX. Of the Sacrament of Matrimony, and of the Nuptial Benediction"
+        "en-US": "Chapter XIX. Of the Sacrament of Matrimony, and of the Nuptial Benediction",
+        "pt-BR": "Capítulo XIX. Do sacramento do matrimônio e da bênção nupcial"
       }
     },
     {
       "id": "chapter-20",
       "title": {
-        "en-US": "Chapter XX. Of the Churching of Women After Child Bearing"
+        "en-US": "Chapter XX. Of the Churching of Women After Child Bearing",
+        "pt-BR": "Capítulo XX. Da bênção das mulheres após o parto"
       }
     },
     {
       "id": "chapter-21",
       "title": {
-        "en-US": "Chapter XXI. Of the Fasts of the Catholic Church"
+        "en-US": "Chapter XXI. Of the Fasts of the Catholic Church",
+        "pt-BR": "Capítulo XXI. Dos jejuns da Igreja Católica"
       }
     },
     {
       "id": "chapter-22",
       "title": {
-        "en-US": "Chapter XXII. Of the Church Office, or the Canonical Hours of Prayer in the Catholic Church"
+        "en-US": "Chapter XXII. Of the Church Office, or the Canonical Hours of Prayer in the Catholic Church",
+        "pt-BR": "Capítulo XXII. Do ofício eclesiástico, ou das horas canônicas de oração na Igreja Católica"
       }
     },
     {
       "id": "chapter-23",
       "title": {
-        "en-US": "Chapter XXIII. Of the Festivals of the Catholic Church; Where Also of the Holy Week, and the Ceremonies Thereof"
+        "en-US": "Chapter XXIII. Of the Festivals of the Catholic Church; Where Also of the Holy Week, and the Ceremonies Thereof",
+        "pt-BR": "Capítulo XXIII. Das festas da Igreja Católica; também da Semana Santa e de suas cerimônias"
       }
     },
     {
       "id": "chapter-24",
       "title": {
-        "en-US": "Chapter XXIV. Of the Invocation of Angels and Saints"
+        "en-US": "Chapter XXIV. Of the Invocation of Angels and Saints",
+        "pt-BR": "Capítulo XXIV. Da invocação dos anjos e dos santos"
       }
     },
     {
       "id": "chapter-25",
       "title": {
-        "en-US": "Chapter XXV. Of the Devotion of Catholics to the Blessed Virgin, Mary; Of her Perpetual Virginity; Of the Beads, Rosary, and Angelus Domini"
+        "en-US": "Chapter XXV. Of the Devotion of Catholics to the Blessed Virgin, Mary; Of her Perpetual Virginity; Of the Beads, Rosary, and Angelus Domini",
+        "pt-BR": "Capítulo XXV. Da devoção dos católicos à Virgem bendita Maria; de sua virgindade perpétua; do terço, do rosário e do Angelus Domini"
       }
     },
     {
       "id": "chapter-26",
       "title": {
-        "en-US": "Chapter XXVI. Of the Use and Veneration of Relics in the Catholic Church"
+        "en-US": "Chapter XXVI. Of the Use and Veneration of Relics in the Catholic Church",
+        "pt-BR": "Capítulo XXVI. Do uso e da veneração das relíquias na Igreja Católica"
       }
     },
     {
       "id": "chapter-27",
       "title": {
-        "en-US": "Chapter XXVII. Of the Use of Pictures and Images in the Catholic Church"
+        "en-US": "Chapter XXVII. Of the Use of Pictures and Images in the Catholic Church",
+        "pt-BR": "Capítulo XXVII. Do uso de pinturas e imagens na Igreja Católica"
       }
     },
     {
       "id": "chapter-28",
       "title": {
-        "en-US": "Chapter XXVIII. Of Exorcisms, and Benedictions or Blessings of Creatures in the Catholic Church, and of Thb Use of Holy Water"
+        "en-US": "Chapter XXVIII. Of Exorcisms, and Benedictions or Blessings of Creatures in the Catholic Church, and of Thb Use of Holy Water",
+        "pt-BR": "Capítulo XXVIII. Dos exorcismos e das bênçãos das criaturas na Igreja Católica e do uso da água benta"
       }
     }
   ]
