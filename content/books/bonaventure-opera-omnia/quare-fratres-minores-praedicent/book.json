@@ -12,19 +12,25 @@
     "pt-BR": "São Boaventura"
   },
   "description": {
-    "la": "Tractatus quare Fratres Minores praedicent et confessiones audiant, cum additamento (opus dubium). Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis.",
+    "la": "Tractatus quare Fratres Minores praedicent et confessiones audiant, cum additamento (opus dubium). Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
     "en-US": "A treatise on why the Friars Minor preach and hear confessions, with an addition (a work of doubtful authorship attributed to Bonaventure). The Latin is the Quaracchi edition (Opera omnia VIII, 1898) from an OCR scan, without the editors’ critical notes.",
     "pt-BR": "Por que os Frades Menores pregam e ouvem confissões."
   },
   "composed": "13th century",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/quare-fratres-minores-praedicent",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1898
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "text",
       "title": {
-        "la": "Quare Fratres Minores praedicent et confessiones audiant"
+        "la": "Quare Fratres Minores praedicent et confessiones audiant",
+        "pt-BR": "Por que os Frades Menores pregam e ouvem confissões"
       }
     }
   ]
