@@ -12,19 +12,25 @@
     "pt-BR": "São Roberto Belarmino"
   },
   "description": {
-    "la": "Ex Disputationibus de controversiis christianae fidei adversus huius temporis haereticos (1586-93): De gratia primi hominis. Textus ex editione Vivès (1870-74), ex scanno OCR.",
+    "la": "Ex Disputationibus de controversiis christianae fidei adversus huius temporis haereticos (1586-93): De gratia primi hominis. Textus ex editione Vivès (1870-74), ex scanno OCR. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
     "en-US": "From the Disputations on the Controversies of the Christian Faith (1586-93): the grace and state of the first man before the fall. Latin only: the Vivès edition (1870-74) from an OCR scan.",
     "pt-BR": "Das Disputas sobre as controvérsias da fé cristã (1586-93): Sobre a graça do primeiro homem."
   },
   "composed": "1586",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/controversiae-de-gratia-primi-hominis",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,119 +48,136 @@
       "id": "c01",
       "title": {
         "la": "Caput I. Proponitur controversia, fuerit necne primus homo cum dono aliquo supematurali conditus",
-        "en-US": "Caput I. Proponitur controversia, fuerit necne primus homo cum dono aliquo supematurali conditus"
+        "en-US": "Caput I. Proponitur controversia, fuerit necne primus homo cum dono aliquo supematurali conditus",
+        "pt-BR": "Capítulo I. Propõe-se a controvérsia: se o primeiro homem foi ou não criado com algum dom sobrenatural"
       }
     },
     {
       "id": "c03",
       "title": {
         "la": "Caput III. Primum hominem gratiam gratum facientem in creatione accepisse",
-        "en-US": "Caput III. Primum hominem gratiam gratum facientem in creatione accepisse"
+        "en-US": "Caput III. Primum hominem gratiam gratum facientem in creatione accepisse",
+        "pt-BR": "Capítulo III. O primeiro homem recebeu na criação a graça santificante"
       }
     },
     {
       "id": "c04",
       "title": {
         "la": "Caput IV. Non eguisse primum hominem in statu innocentia; auxilio speciali, quo excitaretur ad bene operandum, vel ad vitanda peccata",
-        "en-US": "Caput IV. Non eguisse primum hominem in statu innocentia; auxilio speciali, quo excitaretur ad bene operandum, vel ad vitanda peccata"
+        "en-US": "Caput IV. Non eguisse primum hominem in statu innocentia; auxilio speciali, quo excitaretur ad bene operandum, vel ad vitanda peccata",
+        "pt-BR": "Capítulo IV. O primeiro homem, no estado de inocência, não precisou de auxílio especial que o estimulasse a agir bem ou a evitar os pecados"
       }
     },
     {
       "id": "c05",
       "title": {
         "la": "Caput V. Super natur ale donum fuisse rectitudinem, quam primus homo in creatione accepit",
-        "en-US": "Caput V. Super natur ale donum fuisse rectitudinem, quam primus homo in creatione accepit"
+        "en-US": "Caput V. Super natur ale donum fuisse rectitudinem, quam primus homo in creatione accepit",
+        "pt-BR": "Capítulo V. A retidão que o primeiro homem recebeu na criação foi um dom sobrenatural"
       }
     },
     {
       "id": "c06",
       "title": {
         "la": "Caput VI",
-        "en-US": "Caput VI"
+        "en-US": "Caput VI",
+        "pt-BR": "Capítulo VI"
       }
     },
     {
       "id": "c07",
       "title": {
         "la": "Caput VII. Refelluntur argumenta contra superiorem sententiam",
-        "en-US": "Caput VII. Refelluntur argumenta contra superiorem sententiam"
+        "en-US": "Caput VII. Refelluntur argumenta contra superiorem sententiam",
+        "pt-BR": "Capítulo VII. Refutam-se os argumentos contra a opinião precedente"
       }
     },
     {
       "id": "c09",
       "title": {
         "la": "Caput IX",
-        "en-US": "Caput IX"
+        "en-US": "Caput IX",
+        "pt-BR": "Capítulo IX"
       }
     },
     {
       "id": "c10",
       "title": {
         "la": "Caput X. Paradisum terrestrem, corporalemque fuisse, in quo Adam in statu innocentiae habitavit",
-        "en-US": "Caput X. Paradisum terrestrem, corporalemque fuisse, in quo Adam in statu innocentiae habitavit"
+        "en-US": "Caput X. Paradisum terrestrem, corporalemque fuisse, in quo Adam in statu innocentiae habitavit",
+        "pt-BR": "Capítulo X. O paraíso em que Adão habitou no estado de inocência era terrestre e corporal"
       }
     },
     {
       "id": "c11",
       "title": {
         "la": "Caput XI. Solvuntur objectiones",
-        "en-US": "Caput XI. Solvuntur objectiones"
+        "en-US": "Caput XI. Solvuntur objectiones",
+        "pt-BR": "Capítulo XI. Responde-se às objeções"
       }
     },
     {
       "id": "c12",
       "title": {
         "la": "Caput XII. Locum terrestris paradisi, a cognitione humana remotissimum esse",
-        "en-US": "Caput XII. Locum terrestris paradisi, a cognitione humana remotissimum esse"
+        "en-US": "Caput XII. Locum terrestris paradisi, a cognitione humana remotissimum esse",
+        "pt-BR": "Capítulo XII. O lugar do paraíso terrestre está remotíssimo do conhecimento humano"
       }
     },
     {
       "id": "c13",
       "title": {
         "la": "Caput XIII. Solvuntur objectiones",
-        "en-US": "Caput XIII. Solvuntur objectiones"
+        "en-US": "Caput XIII. Solvuntur objectiones",
+        "pt-BR": "Capítulo XIII. Responde-se às objeções"
       }
     },
     {
       "id": "c14",
       "title": {
         "la": "Caput XIV. Paradisum adhuc superesse",
-        "en-US": "Caput XIV. Paradisum adhuc superesse"
+        "en-US": "Caput XIV. Paradisum adhuc superesse",
+        "pt-BR": "Capítulo XIV. O paraíso ainda existe"
       }
     },
     {
       "id": "c15",
       "title": {
         "la": "Caput XV. In paradiso non solum homines,, in statu innocentiae, sed etiam animantia rationis expertia habitatura fuisse",
-        "en-US": "Caput XV. In paradiso non solum homines,, in statu innocentiae, sed etiam animantia rationis expertia habitatura fuisse"
+        "en-US": "Caput XV. In paradiso non solum homines,, in statu innocentiae, sed etiam animantia rationis expertia habitatura fuisse",
+        "pt-BR": "Capítulo XV. No paraíso habitariam, no estado de inocência, não só os homens, mas também os animais irracionais"
       }
     },
     {
       "id": "c16",
       "title": {
         "la": "Caput XVI. Cherubin custodientia paradisum, non spectra aliqua, sed veros, sanclosque Angelos fuisse",
-        "en-US": "Caput XVI. Cherubin custodientia paradisum, non spectra aliqua, sed veros, sanclosque Angelos fuisse"
+        "en-US": "Caput XVI. Cherubin custodientia paradisum, non spectra aliqua, sed veros, sanclosque Angelos fuisse",
+        "pt-BR": "Capítulo XVI. Os querubins que guardavam o paraíso eram anjos verdadeiros e santos, e não espectros"
       }
     },
     {
       "id": "c17",
       "title": {
         "la": "Caput XVII. Cur diceretur lignum quoddam arbor scienlix boni et mali",
-        "en-US": "Caput XVII. Cur diceretur lignum quoddam arbor scienlix boni et mali"
+        "en-US": "Caput XVII. Cur diceretur lignum quoddam arbor scienlix boni et mali",
+        "pt-BR": "Capítulo XVII. Por que certa árvore era chamada árvore da ciência do bem e do mal"
       }
     },
     {
       "id": "c18",
       "title": {
         "la": "Caput XVIII. Lignum vitx perfectam immortalitatem afferre potuisse",
-        "en-US": "Caput XVIII. Lignum vitx perfectam immortalitatem afferre potuisse"
+        "en-US": "Caput XVIII. Lignum vitx perfectam immortalitatem afferre potuisse",
+        "pt-BR": "Capítulo XVIII. A árvore da vida podia conferir perfeita imortalidade"
       }
     },
     {
       "id": "c19",
       "title": {
         "la": "Caput XIX. Solvuntur objectiones",
-        "en-US": "Caput XIX. Solvuntur objectiones"
+        "en-US": "Caput XIX. Solvuntur objectiones",
+        "pt-BR": "Capítulo XIX. Responde-se às objeções"
       }
     }
   ]
