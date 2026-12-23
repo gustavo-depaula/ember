@@ -18,13 +18,19 @@
   },
   "composed": "12th century",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "hugh/quaestiones-in-epistolas-pauli",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 175)",
       "year": 1854
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,169 +47,197 @@
     {
       "id": "c001",
       "title": {
-        "la": "I. In epistolam ad romanos. (pars 1)"
+        "la": "I. In epistolam ad romanos. (pars 1)",
+        "pt-BR": "I. Sobre a epístola aos Romanos. (parte 1)"
       }
     },
     {
       "id": "c002",
       "title": {
-        "la": "I. In epistolam ad romanos. (pars 2)"
+        "la": "I. In epistolam ad romanos. (pars 2)",
+        "pt-BR": "I. Sobre a epístola aos Romanos. (parte 2)"
       }
     },
     {
       "id": "c003",
       "title": {
-        "la": "I. In epistolam ad romanos. (pars 3)"
+        "la": "I. In epistolam ad romanos. (pars 3)",
+        "pt-BR": "I. Sobre a epístola aos Romanos. (parte 3)"
       }
     },
     {
       "id": "c004",
       "title": {
-        "la": "I. In epistolam ad romanos. (pars 4)"
+        "la": "I. In epistolam ad romanos. (pars 4)",
+        "pt-BR": "I. Sobre a epístola aos Romanos. (parte 4)"
       }
     },
     {
       "id": "c005",
       "title": {
-        "la": "I. In epistolam ad romanos. (pars 5)"
+        "la": "I. In epistolam ad romanos. (pars 5)",
+        "pt-BR": "I. Sobre a epístola aos Romanos. (parte 5)"
       }
     },
     {
       "id": "c006",
       "title": {
-        "la": "I. In epistolam ad romanos. (pars 6)"
+        "la": "I. In epistolam ad romanos. (pars 6)",
+        "pt-BR": "I. Sobre a epístola aos Romanos. (parte 6)"
       }
     },
     {
       "id": "c007",
       "title": {
-        "la": "I. In epistolam ad romanos. (pars 7)"
+        "la": "I. In epistolam ad romanos. (pars 7)",
+        "pt-BR": "I. Sobre a epístola aos Romanos. (parte 7)"
       }
     },
     {
       "id": "c008",
       "title": {
-        "la": "I. In epistolam ad romanos. (pars 8)"
+        "la": "I. In epistolam ad romanos. (pars 8)",
+        "pt-BR": "I. Sobre a epístola aos Romanos. (parte 8)"
       }
     },
     {
       "id": "c009",
       "title": {
-        "la": "I. In epistolam ad romanos. (pars 9)"
+        "la": "I. In epistolam ad romanos. (pars 9)",
+        "pt-BR": "I. Sobre a epístola aos Romanos. (parte 9)"
       }
     },
     {
       "id": "c010",
       "title": {
-        "la": "I. In epistolam ad romanos. (pars 10)"
+        "la": "I. In epistolam ad romanos. (pars 10)",
+        "pt-BR": "I. Sobre a epístola aos Romanos. (parte 10)"
       }
     },
     {
       "id": "c011",
       "title": {
-        "la": "II. In epistolam I ad corinthios. (pars 1)"
+        "la": "II. In epistolam I ad corinthios. (pars 1)",
+        "pt-BR": "II. Sobre a primeira epístola aos Coríntios. (parte 1)"
       }
     },
     {
       "id": "c012",
       "title": {
-        "la": "II. In epistolam I ad corinthios. (pars 2)"
+        "la": "II. In epistolam I ad corinthios. (pars 2)",
+        "pt-BR": "II. Sobre a primeira epístola aos Coríntios. (parte 2)"
       }
     },
     {
       "id": "c013",
       "title": {
-        "la": "II. In epistolam I ad corinthios. (pars 3)"
+        "la": "II. In epistolam I ad corinthios. (pars 3)",
+        "pt-BR": "II. Sobre a primeira epístola aos Coríntios. (parte 3)"
       }
     },
     {
       "id": "c014",
       "title": {
-        "la": "II. In epistolam I ad corinthios. (pars 4)"
+        "la": "II. In epistolam I ad corinthios. (pars 4)",
+        "pt-BR": "II. Sobre a primeira epístola aos Coríntios. (parte 4)"
       }
     },
     {
       "id": "c015",
       "title": {
-        "la": "III. In epistolam II ad corinthios."
+        "la": "III. In epistolam II ad corinthios.",
+        "pt-BR": "III. Sobre a segunda epístola aos Coríntios."
       }
     },
     {
       "id": "c016",
       "title": {
-        "la": "IV. In epistolam ad galatas."
+        "la": "IV. In epistolam ad galatas.",
+        "pt-BR": "IV. Sobre a epístola aos Gálatas."
       }
     },
     {
       "id": "c017",
       "title": {
-        "la": "V. In epistolam ad ephesios."
+        "la": "V. In epistolam ad ephesios.",
+        "pt-BR": "V. Sobre a epístola aos Efésios."
       }
     },
     {
       "id": "c018",
       "title": {
-        "la": "VI. In epistolam ad philippenses."
+        "la": "VI. In epistolam ad philippenses.",
+        "pt-BR": "VI. Sobre a epístola aos Filipenses."
       }
     },
     {
       "id": "c019",
       "title": {
-        "la": "VII. In epistolam ad colossenses."
+        "la": "VII. In epistolam ad colossenses.",
+        "pt-BR": "VII. Sobre a epístola aos Colossenses."
       }
     },
     {
       "id": "c020",
       "title": {
-        "la": "VIII. In epistolam I ad thessalonicenses."
+        "la": "VIII. In epistolam I ad thessalonicenses.",
+        "pt-BR": "VIII. Sobre a primeira epístola aos Tessalonicenses."
       }
     },
     {
       "id": "c021",
       "title": {
-        "la": "IX. In epistolam II ad thessalonicenses."
+        "la": "IX. In epistolam II ad thessalonicenses.",
+        "pt-BR": "IX. Sobre a segunda epístola aos Tessalonicenses."
       }
     },
     {
       "id": "c022",
       "title": {
-        "la": "X. In epistolam I ad timotheum."
+        "la": "X. In epistolam I ad timotheum.",
+        "pt-BR": "X. Sobre a primeira epístola a Timóteo."
       }
     },
     {
       "id": "c023",
       "title": {
-        "la": "XI. In epistolam II ad timotheum."
+        "la": "XI. In epistolam II ad timotheum.",
+        "pt-BR": "XI. Sobre a segunda epístola a Timóteo."
       }
     },
     {
       "id": "c024",
       "title": {
-        "la": "XII. In epistolam ad titum."
+        "la": "XII. In epistolam ad titum.",
+        "pt-BR": "XII. Sobre a epístola a Tito."
       }
     },
     {
       "id": "c025",
       "title": {
-        "la": "XIII. In epistolam ad philemonem."
+        "la": "XIII. In epistolam ad philemonem.",
+        "pt-BR": "XIII. Sobre a epístola a Filêmon."
       }
     },
     {
       "id": "c026",
       "title": {
-        "la": "XIV. In epistolam ad hebraeos. (pars 1)"
+        "la": "XIV. In epistolam ad hebraeos. (pars 1)",
+        "pt-BR": "XIV. Sobre a epístola aos Hebreus. (parte 1)"
       }
     },
     {
       "id": "c027",
       "title": {
-        "la": "XIV. In epistolam ad hebraeos. (pars 2)"
+        "la": "XIV. In epistolam ad hebraeos. (pars 2)",
+        "pt-BR": "XIV. Sobre a epístola aos Hebreus. (parte 2)"
       }
     },
     {
       "id": "c028",
       "title": {
-        "la": "XIV. In epistolam ad hebraeos. (pars 3)"
+        "la": "XIV. In epistolam ad hebraeos. (pars 3)",
+        "pt-BR": "XIV. Sobre a epístola aos Hebreus. (parte 3)"
       }
     }
   ]
