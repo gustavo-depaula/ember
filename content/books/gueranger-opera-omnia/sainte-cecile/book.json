@@ -18,13 +18,19 @@
   },
   "composed": "1849",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "gueranger/sainte-cecile",
   "editions": {
     "en-US": {
       "translator": "Anonymous (Philadelphia)",
       "year": 1866
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,241 +47,281 @@
     {
       "id": "preface",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "01",
       "title": {
-        "en-US": "Chapter 1. Alexander Severus"
+        "en-US": "Chapter 1. Alexander Severus",
+        "pt-BR": "Capítulo 1. Alexandre Severo"
       }
     },
     {
       "id": "02",
       "title": {
-        "en-US": "Chapter 2. Dispositions of the Magistrates of the Empire with regard to Christianity"
+        "en-US": "Chapter 2. Dispositions of the Magistrates of the Empire with regard to Christianity",
+        "pt-BR": "Capítulo 2. Disposições dos magistrados do império em relação ao cristianismo"
       }
     },
     {
       "id": "03",
       "title": {
-        "en-US": "Chapter 3. Martyrs under Alexander Severus"
+        "en-US": "Chapter 3. Martyrs under Alexander Severus",
+        "pt-BR": "Capítulo 3. Mártires sob Alexandre Severo"
       }
     },
     {
       "id": "04",
       "title": {
-        "en-US": "Chapter 4. Saint Cecilia"
+        "en-US": "Chapter 4. Saint Cecilia",
+        "pt-BR": "Capítulo 4. Santa Cecília"
       }
     },
     {
       "id": "05",
       "title": {
-        "en-US": "Chapter 5. House in which Cecilia passed her youth"
+        "en-US": "Chapter 5. House in which Cecilia passed her youth",
+        "pt-BR": "Capítulo 5. Casa em que Cecília passou a juventude"
       }
     },
     {
       "id": "06",
       "title": {
-        "en-US": "Chapter 6. Anxiety of St"
+        "en-US": "Chapter 6. Anxiety of St",
+        "pt-BR": "Capítulo 6. Ansiedade de S."
       }
     },
     {
       "id": "07",
       "title": {
-        "en-US": "Chapter 7. Valerian repairs to Pope Saint Urban"
+        "en-US": "Chapter 7. Valerian repairs to Pope Saint Urban",
+        "pt-BR": "Capítulo 7. Valeriano se dirige ao papa Santo Urbano"
       }
     },
     {
       "id": "08",
       "title": {
-        "en-US": "Chapter 8. Interview of Tiburtius with St"
+        "en-US": "Chapter 8. Interview of Tiburtius with St",
+        "pt-BR": "Capítulo 8. Encontro de Tibúrcio com S."
       }
     },
     {
       "id": "09",
       "title": {
-        "en-US": "Chapter 9. Alexander Severus leaves Rome"
+        "en-US": "Chapter 9. Alexander Severus leaves Rome",
+        "pt-BR": "Capítulo 9. Alexandre Severo deixa Roma"
       }
     },
     {
       "id": "10",
       "title": {
-        "en-US": "Chapter 10. Interrogatory of Valerian"
+        "en-US": "Chapter 10. Interrogatory of Valerian",
+        "pt-BR": "Capítulo 10. Interrogatório de Valeriano"
       }
     },
     {
       "id": "11",
       "title": {
-        "en-US": "Chapter 11. Conversion of Maximus, Notary of Almachius"
+        "en-US": "Chapter 11. Conversion of Maximus, Notary of Almachius",
+        "pt-BR": "Capítulo 11. Conversão de Máximo, notário de Almáquio"
       }
     },
     {
       "id": "12",
       "title": {
-        "en-US": "Chapter 12. Martyrdom of St"
+        "en-US": "Chapter 12. Martyrdom of St",
+        "pt-BR": "Capítulo 12. Martírio de S."
       }
     },
     {
       "id": "13",
       "title": {
-        "en-US": "Chapter 13. Interrogatory of St"
+        "en-US": "Chapter 13. Interrogatory of St",
+        "pt-BR": "Capítulo 13. Interrogatório de S."
       }
     },
     {
       "id": "14",
       "title": {
-        "en-US": "Chapter 14. Martyrdom of St"
+        "en-US": "Chapter 14. Martyrdom of St",
+        "pt-BR": "Capítulo 14. Martírio de S."
       }
     },
     {
       "id": "15",
       "title": {
-        "en-US": "Chapter 15. Martyrdom of St"
+        "en-US": "Chapter 15. Martyrdom of St",
+        "pt-BR": "Capítulo 15. Martírio de S."
       }
     },
     {
       "id": "16",
       "title": {
-        "en-US": "Chapter 16. Zeal of the Roman Pontiffs in collecting the Acts of the Martyrs"
+        "en-US": "Chapter 16. Zeal of the Roman Pontiffs in collecting the Acts of the Martyrs",
+        "pt-BR": "Capítulo 16. Zelo dos Pontífices romanos em reunir os Atos dos Mártires"
       }
     },
     {
       "id": "17",
       "title": {
-        "en-US": "Chapter 17. Compilation of the Acts of S. Cecilia, in the Fifth Century, in their present form"
+        "en-US": "Chapter 17. Compilation of the Acts of S. Cecilia, in the Fifth Century, in their present form",
+        "pt-BR": "Capítulo 17. Compilação dos Atos de Santa Cecília, no século V, em sua forma atual"
       }
     },
     {
       "id": "18",
       "title": {
-        "en-US": "Chapter 18. Testimonies of the Liturgies of the West in favor of the Acts of St"
+        "en-US": "Chapter 18. Testimonies of the Liturgies of the West in favor of the Acts of St",
+        "pt-BR": "Capítulo 18. Testemunhos das liturgias do Ocidente em favor dos Atos de S."
       }
     },
     {
       "id": "19",
       "title": {
-        "en-US": "Chapter 19. The Appian Way from the Fourth Century to the Ninth"
+        "en-US": "Chapter 19. The Appian Way from the Fourth Century to the Ninth",
+        "pt-BR": "Capítulo 19. A Via Ápia do século IV ao IX"
       }
     },
     {
       "id": "20",
       "title": {
-        "en-US": "Chapter 20. Events relating to St"
+        "en-US": "Chapter 20. Events relating to St",
+        "pt-BR": "Capítulo 20. Acontecimentos relativos a S."
       }
     },
     {
       "id": "21",
       "title": {
-        "en-US": "Chapter 21. Events relating to Cecilia and her Basilica throughout the Seventh and Eighth Centuries"
+        "en-US": "Chapter 21. Events relating to Cecilia and her Basilica throughout the Seventh and Eighth Centuries",
+        "pt-BR": "Capítulo 21. Acontecimentos relativos a Cecília e à sua basílica ao longo dos séculos VII e VIII"
       }
     },
     {
       "id": "22",
       "title": {
-        "en-US": "Chapter 22. Discovery of Cecilia's body by Pope St"
+        "en-US": "Chapter 22. Discovery of Cecilia's body by Pope St",
+        "pt-BR": "Capítulo 22. Descoberta do corpo de Cecília pelo papa S."
       }
     },
     {
       "id": "23",
       "title": {
-        "en-US": "Chapter 23. Translation ot the bodies of Saints Cecilia, Valerian, Tiburtius, Maximus, Urban, and Lucius"
+        "en-US": "Chapter 23. Translation ot the bodies of Saints Cecilia, Valerian, Tiburtius, Maximus, Urban, and Lucius",
+        "pt-BR": "Capítulo 23. Trasladação dos corpos dos santos Cecília, Valeriano, Tibúrcio, Máximo, Urbano e Lúcio"
       }
     },
     {
       "id": "24",
       "title": {
-        "en-US": "Chapter 24. Confirmation of the Acts of St"
+        "en-US": "Chapter 24. Confirmation of the Acts of St",
+        "pt-BR": "Capítulo 24. Confirmação dos Atos de S."
       }
     },
     {
       "id": "25",
       "title": {
-        "en-US": "Chapter 25. Events relating to Cecilia in her Basilica throughout the course of the Ninth and Tenth Centuries"
+        "en-US": "Chapter 25. Events relating to Cecilia in her Basilica throughout the course of the Ninth and Tenth Centuries",
+        "pt-BR": "Capítulo 25. Acontecimentos relativos a Cecília em sua basílica ao longo dos séculos IX e X"
       }
     },
     {
       "id": "26",
       "title": {
-        "en-US": "Chapter 26. Events relating to St"
+        "en-US": "Chapter 26. Events relating to St",
+        "pt-BR": "Capítulo 26. Acontecimentos relativos a S."
       }
     },
     {
       "id": "27",
       "title": {
-        "en-US": "Chapter 27. Events relating to Cecilia and her Basilica throughout the Fifteenth and Sixteenth Centuries, Homage paid by literature and the Arts to the Roman Virgin"
+        "en-US": "Chapter 27. Events relating to Cecilia and her Basilica throughout the Fifteenth and Sixteenth Centuries, Homage paid by literature and the Arts to the Roman Virgin",
+        "pt-BR": "Capítulo 27. Acontecimentos relativos a Cecília e à sua basílica ao longo dos séculos XV e XVI, homenagem prestada pela literatura e pelas artes à virgem romana"
       }
     },
     {
       "id": "28",
       "title": {
-        "en-US": "Chapter 28. Cardinal Paul Emilius Sfondrato"
+        "en-US": "Chapter 28. Cardinal Paul Emilius Sfondrato",
+        "pt-BR": "Capítulo 28. Cardeal Paulo Emílio Sfondrato"
       }
     },
     {
       "id": "29",
       "title": {
-        "en-US": "Chapter 29. Sfondrato acquaints Clement VIII.. with the discovery of Cecilia's body"
+        "en-US": "Chapter 29. Sfondrato acquaints Clement VIII.. with the discovery of Cecilia's body",
+        "pt-BR": "Capítulo 29. Sfondrato comunica a Clemente VIII a descoberta do corpo de Cecília"
       }
     },
     {
       "id": "30",
       "title": {
-        "en-US": "Chapter 30. Sfondrato's preparations for the translation of Cecilia's body"
+        "en-US": "Chapter 30. Sfondrato's preparations for the translation of Cecilia's body",
+        "pt-BR": "Capítulo 30. Preparativos de Sfondrato para a trasladação do corpo de Cecília"
       }
     },
     {
       "id": "31",
       "title": {
-        "en-US": "Chapter 31. Translation of Cecilia's body by Clement VIII"
+        "en-US": "Chapter 31. Translation of Cecilia's body by Clement VIII",
+        "pt-BR": "Capítulo 31. Trasladação do corpo de Cecília por Clemente VIII"
       }
     },
     {
       "id": "32",
       "title": {
-        "en-US": "Chapter 32. Confirmation of the Acts of St"
+        "en-US": "Chapter 32. Confirmation of the Acts of St",
+        "pt-BR": "Capítulo 32. Confirmação dos Atos de S."
       }
     },
     {
       "id": "33",
       "title": {
-        "en-US": "Chapter 33. Sfondrato discovers the body of St"
+        "en-US": "Chapter 33. Sfondrato discovers the body of St",
+        "pt-BR": "Capítulo 33. Sfondrato descobre o corpo de S."
       }
     },
     {
       "id": "34",
       "title": {
-        "en-US": "Chapter 34. The Jansenistic school attacks the Acts of the Holy Martyr"
+        "en-US": "Chapter 34. The Jansenistic school attacks the Acts of the Holy Martyr",
+        "pt-BR": "Capítulo 34. A escola jansenista ataca os Atos da santa mártir"
       }
     },
     {
       "id": "35",
       "title": {
-        "en-US": "Chapter 35. Continuation of the same subject"
+        "en-US": "Chapter 35. Continuation of the same subject",
+        "pt-BR": "Capítulo 35. Continuação do mesmo assunto"
       }
     },
     {
       "id": "36",
       "title": {
-        "en-US": "Chapter 36. Continuation of the same subject"
+        "en-US": "Chapter 36. Continuation of the same subject",
+        "pt-BR": "Capítulo 36. Continuação do mesmo assunto"
       }
     },
     {
       "id": "37",
       "title": {
-        "en-US": "Chapter 37. Events relating to Cecilia and her Basilica throughout the Eighteenth Century"
+        "en-US": "Chapter 37. Events relating to Cecilia and her Basilica throughout the Eighteenth Century",
+        "pt-BR": "Capítulo 37. Acontecimentos relativos a Cecília e à sua basílica ao longo do século XVIII"
       }
     },
     {
       "id": "38",
       "title": {
-        "en-US": "Chapter 38. Events relating to St"
+        "en-US": "Chapter 38. Events relating to St",
+        "pt-BR": "Capítulo 38. Acontecimentos relativos a S."
       }
     },
     {
       "id": "appendix",
       "title": {
-        "en-US": "Appendix"
+        "en-US": "Appendix",
+        "pt-BR": "Apêndice"
       }
     }
   ]
