@@ -12,17 +12,23 @@
   },
   "description": {
     "en-US": "Richard Hopkins's 1582 English version of the first part of Louis of Granada's Libro de la oración y meditación: the great profit of consideration, the five parts of prayer, the fourteen meditations for the mornings and evenings of the week, the advices for meditation and the six points of the Redemption. The Spanish book's second part (on devotion) is not in this volume, and the division of chapters differs, so it is its own book.",
-    "pt-BR": "A versão inglesa de Richard Hopkins (1582) da primeira parte do Libro de la oración y meditación de Luís de Granada."
+    "pt-BR": "A versão inglesa de Richard Hopkins, de 1582, da primeira parte do Libro de la oración y meditación de Frei Luís de Granada: o grande proveito da consideração, as cinco partes da oração, as catorze meditações para as manhãs e noites da semana, os conselhos para a meditação e os seis pontos da Redenção. A segunda parte do livro espanhol, sobre a devoção, não está neste volume, e a divisão dos capítulos é diferente, de modo que constitui um livro próprio."
   },
   "composed": "1554",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "louis-of-granada/libro-de-la-oracion",
   "editions": {
     "en-US": {
       "translator": "Richard Hopkins (1582)",
       "year": 1582
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,103 +45,120 @@
     {
       "id": "c001",
       "title": {
-        "en-US": "Dedication"
+        "en-US": "Dedication",
+        "pt-BR": "Dedicatória"
       }
     },
     {
       "id": "c002",
       "title": {
-        "en-US": "The Translator to the Reader"
+        "en-US": "The Translator to the Reader",
+        "pt-BR": "O tradutor ao leitor"
       }
     },
     {
       "id": "c003",
       "title": {
-        "en-US": "An Exhortation to the Christian Reader"
+        "en-US": "An Exhortation to the Christian Reader",
+        "pt-BR": "Uma exortação ao leitor cristão"
       }
     },
     {
       "id": "c004",
       "title": {
-        "en-US": "The Author's Dedication"
+        "en-US": "The Author's Dedication",
+        "pt-BR": "Dedicatória do autor"
       }
     },
     {
       "id": "c005",
       "title": {
-        "en-US": "The Prologue and Argument of This Book"
+        "en-US": "The Prologue and Argument of This Book",
+        "pt-BR": "Prólogo e argumento deste livro"
       }
     },
     {
       "id": "g030",
       "title": {
-        "en-US": "THE FIRST PARTE, WHICH TREATETH OF the matter of consideration"
+        "en-US": "THE FIRST PARTE, WHICH TREATETH OF the matter of consideration",
+        "pt-BR": "PRIMEIRA PARTE, QUE TRATA DA matéria da consideração"
       },
       "children": [
         {
           "id": "c006",
           "title": {
-            "en-US": "THE FIRST CHAPTER. Wherein is treated of the great profitt, and necessitie of consideration"
+            "en-US": "THE FIRST CHAPTER. Wherein is treated of the great profitt, and necessitie of consideration",
+            "pt-BR": "PRIMEIRO CAPÍTULO. No qual se trata do grande proveito e da necessidade da consideração"
           }
         },
         {
           "id": "g022",
           "title": {
-            "en-US": "Of the Five Partes of Praier. Cap. II"
+            "en-US": "Of the Five Partes of Praier. Cap. II",
+            "pt-BR": "Das cinco partes da oração. Cap. II"
           },
           "children": [
             {
               "id": "c007",
               "title": {
-                "en-US": "Of the Five Partes of Praier. Cap. II"
+                "en-US": "Of the Five Partes of Praier. Cap. II",
+                "pt-BR": "Das cinco partes da oração. Cap. II"
               }
             },
             {
               "id": "g015",
               "title": {
-                "en-US": "HERE FOLLOWE THE FIRST SEVEN MEDITATIONS FOR the seuen daies of the weke in the morninges"
+                "en-US": "HERE FOLLOWE THE FIRST SEVEN MEDITATIONS FOR the seuen daies of the weke in the morninges",
+                "pt-BR": "SEGUEM-SE AS PRIMEIRAS SETE MEDITAÇÕES PARA as manhãs dos sete dias da semana"
               },
               "children": [
                 {
                   "id": "c008",
                   "title": {
-                    "en-US": "Mondaie Morninge"
+                    "en-US": "Mondaie Morninge",
+                    "pt-BR": "Segunda-feira de manhã"
                   }
                 },
                 {
                   "id": "c009",
                   "title": {
-                    "en-US": "Tewsdaie Morninge"
+                    "en-US": "Tewsdaie Morninge",
+                    "pt-BR": "Terça-feira de manhã"
                   }
                 },
                 {
                   "id": "c010",
                   "title": {
-                    "en-US": "Wensdaie in the Morninge"
+                    "en-US": "Wensdaie in the Morninge",
+                    "pt-BR": "Quarta-feira de manhã"
                   }
                 },
                 {
                   "id": "c011",
                   "title": {
-                    "en-US": "Thvrsdaie Morninge"
+                    "en-US": "Thvrsdaie Morninge",
+                    "pt-BR": "Quinta-feira de manhã"
                   }
                 },
                 {
                   "id": "c012",
                   "title": {
-                    "en-US": "Fridaie Morninge"
+                    "en-US": "Fridaie Morninge",
+                    "pt-BR": "Sexta-feira de manhã"
                   }
                 },
                 {
                   "id": "c013",
                   "title": {
-                    "en-US": "Sattvrdaie Morninge"
+                    "en-US": "Sattvrdaie Morninge",
+                    "pt-BR": "Sábado de manhã"
                   }
                 },
                 {
                   "id": "c014",
                   "title": {
-                    "en-US": "Sondaie Morninge"
+                    "en-US": "Sondaie Morninge",
+                    "pt-BR": "Domingo de manhã"
                   }
                 }
               ]
@@ -143,49 +166,57 @@
             {
               "id": "g022",
               "title": {
-                "en-US": "HERE BEGINNE THE OTHER SEVEN MEDITATIONS FOR THE SAME SEVEN daies in the nightes. And althowghe…"
+                "en-US": "HERE BEGINNE THE OTHER SEVEN MEDITATIONS FOR THE SAME SEVEN daies in the nightes. And althowghe…",
+                "pt-BR": "AQUI COMEÇAM AS OUTRAS SETE MEDITAÇÕES PARA AS NOITES DOS MESMOS SETE dias. E embora…"
               },
               "children": [
                 {
                   "id": "c015",
                   "title": {
-                    "en-US": "Mondaie Nighte"
+                    "en-US": "Mondaie Nighte",
+                    "pt-BR": "Segunda-feira à noite"
                   }
                 },
                 {
                   "id": "c016",
                   "title": {
-                    "en-US": "Tewsdaie Nighte. of the Miseries of This Lyfe"
+                    "en-US": "Tewsdaie Nighte. of the Miseries of This Lyfe",
+                    "pt-BR": "Terça-feira à noite. Das misérias desta vida"
                   }
                 },
                 {
                   "id": "c017",
                   "title": {
-                    "en-US": "Wensdaie Nighte. Of the Hower of Deathe"
+                    "en-US": "Wensdaie Nighte. Of the Hower of Deathe",
+                    "pt-BR": "Quarta-feira à noite. Da hora da morte"
                   }
                 },
                 {
                   "id": "c018",
                   "title": {
-                    "en-US": "Thvrsdaie Nighte. Of the Generall Daye of Ivdgement"
+                    "en-US": "Thvrsdaie Nighte. Of the Generall Daye of Ivdgement",
+                    "pt-BR": "Quinta-feira à noite. Do dia do Juízo universal"
                   }
                 },
                 {
                   "id": "c019",
                   "title": {
-                    "en-US": "Frydaie Nighte. Of the Paynes of Hell"
+                    "en-US": "Frydaie Nighte. Of the Paynes of Hell",
+                    "pt-BR": "Sexta-feira à noite. Das penas do inferno"
                   }
                 },
                 {
                   "id": "c020",
                   "title": {
-                    "en-US": "Sattvrdaie Nighte. of the Everlastinge Glorie and Felicitie of the Kingdome of Heaven"
+                    "en-US": "Sattvrdaie Nighte. of the Everlastinge Glorie and Felicitie of the Kingdome of Heaven",
+                    "pt-BR": "Sábado à noite. Da glória e felicidade eternas do Reino do céu"
                   }
                 },
                 {
                   "id": "c021",
                   "title": {
-                    "en-US": "Sondaie Nighte. of the Benefites of Almightie God"
+                    "en-US": "Sondaie Nighte. of the Benefites of Almightie God",
+                    "pt-BR": "Domingo à noite. Dos benefícios de Deus todo-poderoso"
                   }
                 }
               ]
@@ -195,49 +226,57 @@
         {
           "id": "c022",
           "title": {
-            "en-US": "Of Five Partes That Maie Be Exercised in Prayer. Cap. IIII"
+            "en-US": "Of Five Partes That Maie Be Exercised in Prayer. Cap. IIII",
+            "pt-BR": "Das cinco partes que se podem praticar na oração. Cap. IIII"
           }
         },
         {
           "id": "c023",
           "title": {
-            "en-US": "Of Preparation, which is a thinge verie requisite to be vsed before praier, and meditation. CAP. V"
+            "en-US": "Of Preparation, which is a thinge verie requisite to be vsed before praier, and meditation. CAP. V",
+            "pt-BR": "Da preparação, que é muito necessária antes da oração e da meditação. CAP. V"
           }
         },
         {
           "id": "c024",
           "title": {
-            "en-US": "Of Readinge. Cap. VI"
+            "en-US": "Of Readinge. Cap. VI",
+            "pt-BR": "Da leitura. Cap. VI"
           }
         },
         {
           "id": "c025",
           "title": {
-            "en-US": "Of Meditation. Cap. VII"
+            "en-US": "Of Meditation. Cap. VII",
+            "pt-BR": "Da meditação. Cap. VII"
           }
         },
         {
           "id": "c026",
           "title": {
-            "en-US": "Of Thankes-Gevinge. Cap. VIII"
+            "en-US": "Of Thankes-Gevinge. Cap. VIII",
+            "pt-BR": "Da ação de graças. Cap. VIII"
           }
         },
         {
           "id": "c027",
           "title": {
-            "en-US": "Of Petition. Cap. IX"
+            "en-US": "Of Petition. Cap. IX",
+            "pt-BR": "Da petição. Cap. IX"
           }
         },
         {
           "id": "c028",
           "title": {
-            "en-US": "CERTAIN ADVISES TO BE OBSERVED IN THESE FIVE partes aboue named, and espetially in Meditation. CAP.…"
+            "en-US": "CERTAIN ADVISES TO BE OBSERVED IN THESE FIVE partes aboue named, and espetially in Meditation. CAP.…",
+            "pt-BR": "ALGUNS CONSELHOS A OBSERVAR NESTAS CINCO partes acima mencionadas, especialmente na meditação. CAP.…"
           }
         },
         {
           "id": "c029",
           "title": {
-            "en-US": "OF SIXE POYNTES THAT ARE TO BE MEDITATED VPON, in the holie Passion of our Sauiour Iesus Christ.…"
+            "en-US": "OF SIXE POYNTES THAT ARE TO BE MEDITATED VPON, in the holie Passion of our Sauiour Iesus Christ.…",
+            "pt-BR": "DOS SEIS PONTOS SOBRE OS QUAIS SE DEVE MEDITAR na santa Paixão de nosso Salvador Jesus Cristo.…"
           }
         }
       ]
