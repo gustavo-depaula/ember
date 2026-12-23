@@ -12,17 +12,23 @@
   },
   "description": {
     "en-US": "Augustine’s Enarrationes in Psalmos in the full Oxford translation of the Library of the Fathers (volume II of the Psalms, 1848): Psalms 37–52, one chapter per psalm, with the separate expositions, sermons and discourses of a psalm as sections. The translation numbers the psalms as the English Bible does; the Vulgate number (Augustine’s own) is added to the title where it differs. This is the complete text, which the condensed NPNF version in the other book of this work abridges.",
-    "pt-BR": "As Enarrationes in Psalmos de Agostinho na tradução oxfordiana completa da Library of the Fathers (volume II dos Salmos, 1848): Salmos 37–52, um capítulo por salmo. A numeração é a da Bíblia inglesa; onde difere, o título traz o número da Vulgata, que é o de Agostinho."
+    "pt-BR": "As Enarrationes in Psalmos de Agostinho na tradução oxfordiana completa da Library of the Fathers (volume II dos Salmos, 1848): Salmos 37–52, um capítulo por salmo, com as diferentes exposições, sermões e discursos de cada salmo apresentados como seções. A tradução numera os salmos conforme a Bíblia inglesa; o número da Vulgata, usado pelo próprio Agostinho, é acrescentado ao título quando difere. Este é o texto completo, que a versão condensada da NPNF, apresentada no outro livro desta obra, abrevia."
   },
   "composed": "392-420",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "augustine/enarrationes-in-psalmos",
   "editions": {
     "en-US": {
       "translator": "Members of the English Church (Library of the Fathers, ed. E. B. Pusey)",
       "year": 1848
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,97 +45,113 @@
     {
       "id": "ps-037",
       "title": {
-        "en-US": "Psalm 37 (Vulgate 36)"
+        "en-US": "Psalm 37 (Vulgate 36)",
+        "pt-BR": "Salmo 37 (Vulgata 36)"
       }
     },
     {
       "id": "ps-038",
       "title": {
-        "en-US": "Psalm 38 (Vulgate 37)"
+        "en-US": "Psalm 38 (Vulgate 37)",
+        "pt-BR": "Salmo 38 (Vulgata 37)"
       }
     },
     {
       "id": "ps-039",
       "title": {
-        "en-US": "Psalm 39 (Vulgate 38)"
+        "en-US": "Psalm 39 (Vulgate 38)",
+        "pt-BR": "Salmo 39 (Vulgata 38)"
       }
     },
     {
       "id": "ps-040",
       "title": {
-        "en-US": "Psalm 40 (Vulgate 39)"
+        "en-US": "Psalm 40 (Vulgate 39)",
+        "pt-BR": "Salmo 40 (Vulgata 39)"
       }
     },
     {
       "id": "ps-041",
       "title": {
-        "en-US": "Psalm 41 (Vulgate 40)"
+        "en-US": "Psalm 41 (Vulgate 40)",
+        "pt-BR": "Salmo 41 (Vulgata 40)"
       }
     },
     {
       "id": "ps-042",
       "title": {
-        "en-US": "Psalm 42 (Vulgate 41)"
+        "en-US": "Psalm 42 (Vulgate 41)",
+        "pt-BR": "Salmo 42 (Vulgata 41)"
       }
     },
     {
       "id": "ps-043",
       "title": {
-        "en-US": "Psalm 43 (Vulgate 42)"
+        "en-US": "Psalm 43 (Vulgate 42)",
+        "pt-BR": "Salmo 43 (Vulgata 42)"
       }
     },
     {
       "id": "ps-044",
       "title": {
-        "en-US": "Psalm 44 (Vulgate 43)"
+        "en-US": "Psalm 44 (Vulgate 43)",
+        "pt-BR": "Salmo 44 (Vulgata 43)"
       }
     },
     {
       "id": "ps-045",
       "title": {
-        "en-US": "Psalm 45 (Vulgate 44)"
+        "en-US": "Psalm 45 (Vulgate 44)",
+        "pt-BR": "Salmo 45 (Vulgata 44)"
       }
     },
     {
       "id": "ps-046",
       "title": {
-        "en-US": "Psalm 46 (Vulgate 45)"
+        "en-US": "Psalm 46 (Vulgate 45)",
+        "pt-BR": "Salmo 46 (Vulgata 45)"
       }
     },
     {
       "id": "ps-047",
       "title": {
-        "en-US": "Psalm 47 (Vulgate 46)"
+        "en-US": "Psalm 47 (Vulgate 46)",
+        "pt-BR": "Salmo 47 (Vulgata 46)"
       }
     },
     {
       "id": "ps-048",
       "title": {
-        "en-US": "Psalm 48 (Vulgate 47)"
+        "en-US": "Psalm 48 (Vulgate 47)",
+        "pt-BR": "Salmo 48 (Vulgata 47)"
       }
     },
     {
       "id": "ps-049",
       "title": {
-        "en-US": "Psalm 49 (Vulgate 48)"
+        "en-US": "Psalm 49 (Vulgate 48)",
+        "pt-BR": "Salmo 49 (Vulgata 48)"
       }
     },
     {
       "id": "ps-050",
       "title": {
-        "en-US": "Psalm 50 (Vulgate 49)"
+        "en-US": "Psalm 50 (Vulgate 49)",
+        "pt-BR": "Salmo 50 (Vulgata 49)"
       }
     },
     {
       "id": "ps-051",
       "title": {
-        "en-US": "Psalm 51 (Vulgate 50)"
+        "en-US": "Psalm 51 (Vulgate 50)",
+        "pt-BR": "Salmo 51 (Vulgata 50)"
       }
     },
     {
       "id": "ps-052",
       "title": {
-        "en-US": "Psalm 52 (Vulgate 51)"
+        "en-US": "Psalm 52 (Vulgate 51)",
+        "pt-BR": "Salmo 52 (Vulgata 51)"
       }
     }
   ]
