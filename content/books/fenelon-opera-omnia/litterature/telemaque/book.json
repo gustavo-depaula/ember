@@ -18,13 +18,19 @@
   },
   "composed": "1693–1699",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/telemaque",
   "editions": {
     "fr-FR": {
       "editor": "Firmin Didot frères, Paris",
       "year": 1841
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,109 +47,127 @@
     {
       "id": "livre-01",
       "title": {
-        "fr-FR": "Livre I"
+        "fr-FR": "Livre I",
+        "pt-BR": "Livro I"
       }
     },
     {
       "id": "livre-02",
       "title": {
-        "fr-FR": "Livre II"
+        "fr-FR": "Livre II",
+        "pt-BR": "Livro II"
       }
     },
     {
       "id": "livre-03",
       "title": {
-        "fr-FR": "Livre III"
+        "fr-FR": "Livre III",
+        "pt-BR": "Livro III"
       }
     },
     {
       "id": "livre-04",
       "title": {
-        "fr-FR": "Livre IV"
+        "fr-FR": "Livre IV",
+        "pt-BR": "Livro IV"
       }
     },
     {
       "id": "livre-05",
       "title": {
-        "fr-FR": "Livre V"
+        "fr-FR": "Livre V",
+        "pt-BR": "Livro V"
       }
     },
     {
       "id": "livre-06",
       "title": {
-        "fr-FR": "Livre VI"
+        "fr-FR": "Livre VI",
+        "pt-BR": "Livro VI"
       }
     },
     {
       "id": "livre-07",
       "title": {
-        "fr-FR": "Livre VII"
+        "fr-FR": "Livre VII",
+        "pt-BR": "Livro VII"
       }
     },
     {
       "id": "livre-08",
       "title": {
-        "fr-FR": "Livre VIII"
+        "fr-FR": "Livre VIII",
+        "pt-BR": "Livro VIII"
       }
     },
     {
       "id": "livre-09",
       "title": {
-        "fr-FR": "Livre IX"
+        "fr-FR": "Livre IX",
+        "pt-BR": "Livro IX"
       }
     },
     {
       "id": "livre-10",
       "title": {
-        "fr-FR": "Livre X"
+        "fr-FR": "Livre X",
+        "pt-BR": "Livro X"
       }
     },
     {
       "id": "livre-11",
       "title": {
-        "fr-FR": "Livre XI"
+        "fr-FR": "Livre XI",
+        "pt-BR": "Livro XI"
       }
     },
     {
       "id": "livre-12",
       "title": {
-        "fr-FR": "Livre XII"
+        "fr-FR": "Livre XII",
+        "pt-BR": "Livro XII"
       }
     },
     {
       "id": "livre-13",
       "title": {
-        "fr-FR": "Livre XIII"
+        "fr-FR": "Livre XIII",
+        "pt-BR": "Livro XIII"
       }
     },
     {
       "id": "livre-14",
       "title": {
-        "fr-FR": "Livre XIV"
+        "fr-FR": "Livre XIV",
+        "pt-BR": "Livro XIV"
       }
     },
     {
       "id": "livre-15",
       "title": {
-        "fr-FR": "Livre XV"
+        "fr-FR": "Livre XV",
+        "pt-BR": "Livro XV"
       }
     },
     {
       "id": "livre-16",
       "title": {
-        "fr-FR": "Livre XVI"
+        "fr-FR": "Livre XVI",
+        "pt-BR": "Livro XVI"
       }
     },
     {
       "id": "livre-17",
       "title": {
-        "fr-FR": "Livre XVII"
+        "fr-FR": "Livre XVII",
+        "pt-BR": "Livro XVII"
       }
     },
     {
       "id": "livre-18",
       "title": {
-        "fr-FR": "Livre XVIII"
+        "fr-FR": "Livre XVIII",
+        "pt-BR": "Livro XVIII"
       }
     }
   ]
