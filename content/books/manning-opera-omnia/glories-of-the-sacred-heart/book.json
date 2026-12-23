@@ -15,13 +15,19 @@
   },
   "composed": 1876,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "manning/glories-of-the-sacred-heart",
   "editions": {
     "en-US": {
       "editor": "Henry Edward Manning (London: Burns and Oates, 1876)",
       "year": 1876
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -29,7 +35,7 @@
       "language": "en-US",
       "url": "https://archive.org/details/a591669400mannuoft",
       "edition": "The Glories of the Sacred Heart (London: Burns and Oates, 1876), University of Toronto scan, Internet Archive full-text OCR.",
-      "description": "The preface and the ten chapters with their three appendices; the contents and the index are dropped. Running heads and page numbers are dropped; the OCR was cleaned of line-break hyphens and the commonest recognition slips, and isolated slips remain. Raw OCR in sources/en-US-originals/.",
+      "description": "The preface and the ten chapters with their three appendices; the contents are dropped; the index is retained. Running heads and page numbers are dropped; the OCR was cleaned of line-break hyphens and the commonest recognition slips, and isolated slips remain. Raw OCR in sources/en-US-originals/.",
       "tier": "A",
       "tierEvidence": "Cardinal Henry Edward Manning died in 1892 and the edition is of 1876, so the text is public domain."
     }
@@ -38,85 +44,99 @@
     {
       "id": "preface",
       "title": {
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "chapter-1",
       "title": {
-        "en-US": "Chapter I. The Divine Glory of the Sacred Heart"
+        "en-US": "Chapter I. The Divine Glory of the Sacred Heart",
+        "pt-BR": "Capítulo I. A Glória Divina do Sagrado Coração"
       }
     },
     {
       "id": "appendix-1",
       "title": {
-        "en-US": "Appendix I. The Deification of the Sacred Humanity"
+        "en-US": "Appendix I. The Deification of the Sacred Humanity",
+        "pt-BR": "Apêndice I. A Deificação da Sagrada Humanidade"
       }
     },
     {
       "id": "appendix-2",
       "title": {
-        "en-US": "Appendix II. The Adoration of the Deified Humanity"
+        "en-US": "Appendix II. The Adoration of the Deified Humanity",
+        "pt-BR": "Apêndice II. A Adoração da Humanidade Deificada"
       }
     },
     {
       "id": "appendix-3",
       "title": {
-        "en-US": "Appendix III. The Adoration of the Sacred Heart"
+        "en-US": "Appendix III. The Adoration of the Sacred Heart",
+        "pt-BR": "Apêndice III. A Adoração do Sagrado Coração"
       }
     },
     {
       "id": "chapter-2",
       "title": {
-        "en-US": "Chapter II. The Sacred Heart God's Way of Love"
+        "en-US": "Chapter II. The Sacred Heart God's Way of Love",
+        "pt-BR": "Capítulo II. O Sagrado Coração, Caminho do Amor de Deus"
       }
     },
     {
       "id": "chapter-3",
       "title": {
-        "en-US": "Chapter III. Dogma the Source of Devotion"
+        "en-US": "Chapter III. Dogma the Source of Devotion",
+        "pt-BR": "Capítulo III. O Dogma, Fonte da Devoção"
       }
     },
     {
       "id": "chapter-4",
       "title": {
-        "en-US": "Chapter IV. The Science of the Sacred Heart"
+        "en-US": "Chapter IV. The Science of the Sacred Heart",
+        "pt-BR": "Capítulo IV. A Ciência do Sagrado Coração"
       }
     },
     {
       "id": "chapter-5",
       "title": {
-        "en-US": "Chapter V. The Last Will of the Sacred Heart"
+        "en-US": "Chapter V. The Last Will of the Sacred Heart",
+        "pt-BR": "Capítulo V. A Última Vontade do Sagrado Coração"
       }
     },
     {
       "id": "chapter-6",
       "title": {
-        "en-US": "Chapter VI. The Temporal Glory of the Sacred Heart"
+        "en-US": "Chapter VI. The Temporal Glory of the Sacred Heart",
+        "pt-BR": "Capítulo VI. A Glória Temporal do Sagrado Coração"
       }
     },
     {
       "id": "chapter-7",
       "title": {
-        "en-US": "Chapter VII. The Transforming Power of the Sacred Heart"
+        "en-US": "Chapter VII. The Transforming Power of the Sacred Heart",
+        "pt-BR": "Capítulo VII. O Poder Transformador do Sagrado Coração"
       }
     },
     {
       "id": "chapter-8",
       "title": {
-        "en-US": "Chapter VIII. The Sure Way of Likeness to the Sacred Heart"
+        "en-US": "Chapter VIII. The Sure Way of Likeness to the Sacred Heart",
+        "pt-BR": "Capítulo VIII. O Caminho Seguro para a Semelhança com o Sagrado Coração"
       }
     },
     {
       "id": "chapter-9",
       "title": {
-        "en-US": "Chapter IX. The Signs of the Sacred Heart"
+        "en-US": "Chapter IX. The Signs of the Sacred Heart",
+        "pt-BR": "Capítulo IX. Os Sinais do Sagrado Coração"
       }
     },
     {
       "id": "chapter-10",
       "title": {
-        "en-US": "Chapter X. The Eternal Glory of the Sacred Heart"
+        "en-US": "Chapter X. The Eternal Glory of the Sacred Heart",
+        "pt-BR": "Capítulo X. A Glória Eterna do Sagrado Coração"
       }
     }
   ]
