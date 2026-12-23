@@ -18,13 +18,19 @@
   },
   "composed": "1586",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/controversiae-de-ecclesia-triumphante",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,140 +48,160 @@
       "id": "b1",
       "title": {
         "la": "Liber I",
-        "en-US": "Book I"
+        "en-US": "Book I",
+        "pt-BR": "Livro I"
       },
       "children": [
         {
           "id": "b1c01",
           "title": {
             "la": "Caput I. Argumenta haereticorum, quibus illi probare nituntur, Sanctos nondum esse beatos etc",
-            "en-US": "Caput I. Argumenta haereticorum, quibus illi probare nituntur, Sanctos nondum esse beatos etc"
+            "en-US": "Caput I. Argumenta haereticorum, quibus illi probare nituntur, Sanctos nondum esse beatos etc",
+            "pt-BR": "Capítulo I. Argumentos dos hereges com os quais procuram provar que os santos ainda não são bem-aventurados etc."
           }
         },
         {
           "id": "b1c02",
           "title": {
             "la": "Caput II. Animas Sanctorum jam nunc frui Dei visione, demonstratur testimonio Ecclesire",
-            "en-US": "Caput II. Animas Sanctorum jam nunc frui Dei visione, demonstratur testimonio Ecclesire"
+            "en-US": "Caput II. Animas Sanctorum jam nunc frui Dei visione, demonstratur testimonio Ecclesire",
+            "pt-BR": "Capítulo II. Demonstra-se pelo testemunho da Igreja que as almas dos santos já desfrutam agora da visão de Deus"
           }
         },
         {
           "id": "b1c03",
           "title": {
             "la": "Caput III. Idem Scripturarum testimoniis demonstratur",
-            "en-US": "Caput III. Idem Scripturarum testimoniis demonstratur"
+            "en-US": "Caput III. Idem Scripturarum testimoniis demonstratur",
+            "pt-BR": "Capítulo III. Demonstra-se o mesmo pelos testemunhos das Escrituras"
           }
         },
         {
           "id": "b1c04",
           "title": {
             "la": "Caput IV. CAPUT IV",
-            "en-US": "Caput IV. CAPUT IV"
+            "en-US": "Caput IV. CAPUT IV",
+            "pt-BR": "Capítulo IV. CAPÍTULO IV"
           }
         },
         {
           "id": "b1c05",
           "title": {
             "la": "Caput V. Idem probatur testimoniis Latinorum",
-            "en-US": "Caput V. Idem probatur testimoniis Latinorum"
+            "en-US": "Caput V. Idem probatur testimoniis Latinorum",
+            "pt-BR": "Capítulo V. Prova-se o mesmo pelos testemunhos dos latinos"
           }
         },
         {
           "id": "b1c06",
           "title": {
             "la": "Caput VI. Idem confirmatur rationibus, quce tamen in Scripturis fundamentum habeant",
-            "en-US": "Caput VI. Idem confirmatur rationibus, quce tamen in Scripturis fundamentum habeant"
+            "en-US": "Caput VI. Idem confirmatur rationibus, quce tamen in Scripturis fundamentum habeant",
+            "pt-BR": "Capítulo VI. Confirma-se o mesmo por razões que têm fundamento nas Escrituras"
           }
         },
         {
           "id": "b1c07",
           "title": {
             "la": "Caput VII. Sanctos recte ab Ecclesia canonizari",
-            "en-US": "Caput VII. Sanctos recte ab Ecclesia canonizari"
+            "en-US": "Caput VII. Sanctos recte ab Ecclesia canonizari",
+            "pt-BR": "Capítulo VII. A Igreja canoniza legitimamente os santos"
           }
         },
         {
           "id": "b1c08",
           "title": {
             "la": "Caput VIII. Cujus sit Sanctos canonizare",
-            "en-US": "Caput VIII. Cujus sit Sanctos canonizare"
+            "en-US": "Caput VIII. Cujus sit Sanctos canonizare",
+            "pt-BR": "Capítulo VIII. A quem compete canonizar os santos"
           }
         },
         {
           "id": "b1c09",
           "title": {
             "la": "Caput IX. Credendum esse, Pontificem non errare in Sanctorum canonizalione",
-            "en-US": "Caput IX. Credendum esse, Pontificem non errare in Sanctorum canonizalione"
+            "en-US": "Caput IX. Credendum esse, Pontificem non errare in Sanctorum canonizalione",
+            "pt-BR": "Capítulo IX. Deve-se crer que o Pontífice não erra na canonização dos santos"
           }
         },
         {
           "id": "b1c10",
           "title": {
             "la": "Caput X",
-            "en-US": "Caput X"
+            "en-US": "Caput X",
+            "pt-BR": "Capítulo X"
           }
         },
         {
           "id": "b1c11",
           "title": {
             "la": "Caput XI. Proponitur quaestio de cultu Sanctorum cum argumentis adversariorum",
-            "en-US": "Caput XI. Proponitur quaestio de cultu Sanctorum cum argumentis adversariorum"
+            "en-US": "Caput XI. Proponitur quaestio de cultu Sanctorum cum argumentis adversariorum",
+            "pt-BR": "Capítulo XI. Apresenta-se a questão do culto dos santos com os argumentos dos adversários"
           }
         },
         {
           "id": "b1c12",
           "title": {
             "la": "Caput XII",
-            "en-US": "Caput XII"
+            "en-US": "Caput XII",
+            "pt-BR": "Capítulo XII"
           }
         },
         {
           "id": "b1c13",
           "title": {
             "la": "Caput XIII",
-            "en-US": "Caput XIII"
+            "en-US": "Caput XIII",
+            "pt-BR": "Capítulo XIII"
           }
         },
         {
           "id": "b1c14",
           "title": {
             "la": "Caput XIV. Solvuntur argumenta initio proposita",
-            "en-US": "Caput XIV. Solvuntur argumenta initio proposita"
+            "en-US": "Caput XIV. Solvuntur argumenta initio proposita",
+            "pt-BR": "Capítulo XIV. Resolvem-se os argumentos apresentados no início"
           }
         },
         {
           "id": "b1c15",
           "title": {
             "la": "Caput XV. Proponitur controversia de invocatione Sanctorum",
-            "en-US": "Caput XV. Proponitur controversia de invocatione Sanctorum"
+            "en-US": "Caput XV. Proponitur controversia de invocatione Sanctorum",
+            "pt-BR": "Capítulo XV. Apresenta-se a controvérsia sobre a invocação dos santos"
           }
         },
         {
           "id": "b1c17",
           "title": {
             "la": "Caput XVII. Quomodo Sancti invocandi non sint",
-            "en-US": "Caput XVII. Quomodo Sancti invocandi non sint"
+            "en-US": "Caput XVII. Quomodo Sancti invocandi non sint",
+            "pt-BR": "Capítulo XVII. De que modo os santos não devem ser invocados"
           }
         },
         {
           "id": "b1c18",
           "title": {
             "la": "Caput XVIII",
-            "en-US": "Caput XVIII"
+            "en-US": "Caput XVIII",
+            "pt-BR": "Capítulo XVIII"
           }
         },
         {
           "id": "b1c19",
           "title": {
             "la": "Caput XIX. Sanctos esse invocandos",
-            "en-US": "Caput XIX. Sanctos esse invocandos"
+            "en-US": "Caput XIX. Sanctos esse invocandos",
+            "pt-BR": "Capítulo XIX. Os santos devem ser invocados"
           }
         },
         {
           "id": "b1c20",
           "title": {
             "la": "Caput XX. Solvuntur argumenta adversariorum",
-            "en-US": "Caput XX. Solvuntur argumenta adversariorum"
+            "en-US": "Caput XX. Solvuntur argumenta adversariorum",
+            "pt-BR": "Capítulo XX. Resolvem-se os argumentos dos adversários"
           }
         }
       ]
@@ -184,203 +210,232 @@
       "id": "b2",
       "title": {
         "la": "Liber II",
-        "en-US": "Book II"
+        "en-US": "Book II",
+        "pt-BR": "Livro II"
       },
       "children": [
         {
           "id": "b2c01",
           "title": {
             "la": "Caput I. Proponuntur argumenta contra cultum reliquiarum",
-            "en-US": "Caput I. Proponuntur argumenta contra cultum reliquiarum"
+            "en-US": "Caput I. Proponuntur argumenta contra cultum reliquiarum",
+            "pt-BR": "Capítulo I. Apresentam-se os argumentos contra o culto das relíquias"
           }
         },
         {
           "id": "b2c02",
           "title": {
             "la": "Caput II. Deteguntur mendacia Centuriatorum",
-            "en-US": "Caput II. Deteguntur mendacia Centuriatorum"
+            "en-US": "Caput II. Deteguntur mendacia Centuriatorum",
+            "pt-BR": "Capítulo II. Desmascaram-se as mentiras dos Centuriadores"
           }
         },
         {
           "id": "b2c03",
           "title": {
             "la": "Caput III. Assetitur veritas, et probatur",
-            "en-US": "Caput III. Assetitur veritas, et probatur"
+            "en-US": "Caput III. Assetitur veritas, et probatur",
+            "pt-BR": "Capítulo III. Afirma-se e prova-se a verdade"
           }
         },
         {
           "id": "b2c04",
           "title": {
             "la": "Caput IV. Solvuntur argumenta adversariorum",
-            "en-US": "Caput IV. Solvuntur argumenta adversariorum"
+            "en-US": "Caput IV. Solvuntur argumenta adversariorum",
+            "pt-BR": "Capítulo IV. Resolvem-se os argumentos dos adversários"
           }
         },
         {
           "id": "b2c05",
           "title": {
             "la": "Caput V. De nomine Imaginis et Idoli",
-            "en-US": "Caput V. De nomine Imaginis et Idoli"
+            "en-US": "Caput V. De nomine Imaginis et Idoli",
+            "pt-BR": "Capítulo V. Dos termos imagem e ídolo"
           }
         },
         {
           "id": "b2c06",
           "title": {
             "la": "Caput VI. De principibus Iconomachorum",
-            "en-US": "Caput VI. De principibus Iconomachorum"
+            "en-US": "Caput VI. De principibus Iconomachorum",
+            "pt-BR": "Capítulo VI. Dos líderes dos iconoclastas"
           }
         },
         {
           "id": "b2c07",
           "title": {
             "la": "Caput VII. Licere imagines et facere, et habere",
-            "en-US": "Caput VII. Licere imagines et facere, et habere"
+            "en-US": "Caput VII. Licere imagines et facere, et habere",
+            "pt-BR": "Capítulo VII. É lícito fazer e possuir imagens"
           }
         },
         {
           "id": "b2c08",
           "title": {
             "la": "Caput VIII. Non esse prohibitas imagines Dei",
-            "en-US": "Caput VIII. Non esse prohibitas imagines Dei"
+            "en-US": "Caput VIII. Non esse prohibitas imagines Dei",
+            "pt-BR": "Capítulo VIII. As imagens de Deus não são proibidas"
           }
         },
         {
           "id": "b2c10",
           "title": {
             "la": "Caput X. Imagines utiles esse etiam extra historiam",
-            "en-US": "Caput X. Imagines utiles esse etiam extra historiam"
+            "en-US": "Caput X. Imagines utiles esse etiam extra historiam",
+            "pt-BR": "Capítulo X. As imagens são úteis também fora da representação histórica"
           }
         },
         {
           "id": "b2c11",
           "title": {
             "la": "Caput XI. Proponitur queestio de cultu imaginum, cum argumentis adversariorum",
-            "en-US": "Caput XI. Proponitur queestio de cultu imaginum, cum argumentis adversariorum"
+            "en-US": "Caput XI. Proponitur queestio de cultu imaginum, cum argumentis adversariorum",
+            "pt-BR": "Capítulo XI. Apresenta-se a questão do culto das imagens com os argumentos dos adversários"
           }
         },
         {
           "id": "b2c12",
           "title": {
             "la": "Caput XII. Imagines Christi et Sanctorum recte coli",
-            "en-US": "Caput XII. Imagines Christi et Sanctorum recte coli"
+            "en-US": "Caput XII. Imagines Christi et Sanctorum recte coli",
+            "pt-BR": "Capítulo XII. As imagens de Cristo e dos santos recebem culto legitimamente"
           }
         },
         {
           "id": "b2c13",
           "title": {
             "la": "Caput XIII. Solvuntur argumenta adve?'sariorum",
-            "en-US": "Caput XIII. Solvuntur argumenta adve?'sariorum"
+            "en-US": "Caput XIII. Solvuntur argumenta adve?'sariorum",
+            "pt-BR": "Capítulo XIII. Resolvem-se os argumentos dos adversários"
           }
         },
         {
           "id": "b2c15",
           "title": {
             "la": "Caput XV. Solvitur argumentum tertium",
-            "en-US": "Caput XV. Solvitur argumentum tertium"
+            "en-US": "Caput XV. Solvitur argumentum tertium",
+            "pt-BR": "Capítulo XV. Resolve-se o terceiro argumento"
           }
         },
         {
           "id": "b2c16",
           "title": {
             "la": "Caput XVI. Solvitur argumentum quartum",
-            "en-US": "Caput XVI. Solvitur argumentum quartum"
+            "en-US": "Caput XVI. Solvitur argumentum quartum",
+            "pt-BR": "Capítulo XVI. Resolve-se o quarto argumento"
           }
         },
         {
           "id": "b2c17",
           "title": {
             "la": "Caput XVII. Solvitui' argumentum quintum",
-            "en-US": "Caput XVII. Solvitui' argumentum quintum"
+            "en-US": "Caput XVII. Solvitui' argumentum quintum",
+            "pt-BR": "Capítulo XVII. Resolve-se o quinto argumento"
           }
         },
         {
           "id": "b2c18",
           "title": {
             "la": "Caput XVIII. Solvitur argumentum Sextum",
-            "en-US": "Caput XVIII. Solvitur argumentum Sextum"
+            "en-US": "Caput XVIII. Solvitur argumentum Sextum",
+            "pt-BR": "Capítulo XVIII. Resolve-se o sexto argumento"
           }
         },
         {
           "id": "b2c19",
           "title": {
             "la": "Caput XIX. Solvitur argumentum septimum",
-            "en-US": "Caput XIX. Solvitur argumentum septimum"
+            "en-US": "Caput XIX. Solvitur argumentum septimum",
+            "pt-BR": "Capítulo XIX. Resolve-se o sétimo argumento"
           }
         },
         {
           "id": "b2c20",
           "title": {
             "la": "Caput XX. Proponitur quaestio: Quo genere cultus imagines sint honoranda!",
-            "en-US": "Caput XX. Proponitur quaestio: Quo genere cultus imagines sint honoranda!"
+            "en-US": "Caput XX. Proponitur quaestio: Quo genere cultus imagines sint honoranda!",
+            "pt-BR": "Capítulo XX. Apresenta-se a questão: com que gênero de culto devem ser honradas as imagens"
           }
         },
         {
           "id": "b2c21",
           "title": {
             "la": "Caput XXI. Imagines per se et proprie colendas",
-            "en-US": "Caput XXI. Imagines per se et proprie colendas"
+            "en-US": "Caput XXI. Imagines per se et proprie colendas",
+            "pt-BR": "Capítulo XXI. As imagens devem receber culto por si mesmas e propriamente"
           }
         },
         {
           "id": "b2c22",
           "title": {
             "la": "Caput XXII. Non esse dicendum, imaginibus deberi cultum latriae",
-            "en-US": "Caput XXII. Non esse dicendum, imaginibus deberi cultum latriae"
+            "en-US": "Caput XXII. Non esse dicendum, imaginibus deberi cultum latriae",
+            "pt-BR": "Capítulo XXII. Não se deve dizer que às imagens é devido o culto de latria"
           }
         },
         {
           "id": "b2c23",
           "title": {
             "la": "Caput XXIII. Imagines Christi improprie, vel per accidens posse honorari cultu latriae",
-            "en-US": "Caput XXIII. Imagines Christi improprie, vel per accidens posse honorari cultu latriae"
+            "en-US": "Caput XXIII. Imagines Christi improprie, vel per accidens posse honorari cultu latriae",
+            "pt-BR": "Capítulo XXIII. As imagens de Cristo podem ser honradas impropriamente, ou por acidente, com o culto de latria"
           }
         },
         {
           "id": "b2c24",
           "title": {
             "la": "Caput XXIV. Imagines per se, et proprie non esse colendas eo cultu, quo exemplar ipsum colitur",
-            "en-US": "Caput XXIV. Imagines per se, et proprie non esse colendas eo cultu, quo exemplar ipsum colitur"
+            "en-US": "Caput XXIV. Imagines per se, et proprie non esse colendas eo cultu, quo exemplar ipsum colitur",
+            "pt-BR": "Capítulo XXIV. As imagens não devem receber, por si mesmas e propriamente, o culto prestado ao próprio modelo"
           }
         },
         {
           "id": "b2c25",
           "title": {
             "la": "Caput XXV. Quo genere cultus adorentur imagines",
-            "en-US": "Caput XXV. Quo genere cultus adorentur imagines"
+            "en-US": "Caput XXV. Quo genere cultus adorentur imagines",
+            "pt-BR": "Capítulo XXV. Com que gênero de culto se adoram as imagens"
           }
         },
         {
           "id": "b2c26",
           "title": {
             "la": "Caput XXVI. De adoratione Crucis",
-            "en-US": "Caput XXVI. De adoratione Crucis"
+            "en-US": "Caput XXVI. De adoratione Crucis",
+            "pt-BR": "Capítulo XXVI. Da adoração da Cruz"
           }
         },
         {
           "id": "b2c27",
           "title": {
             "la": "Caput XXVII. De Cruce vera Domini",
-            "en-US": "Caput XXVII. De Cruce vera Domini"
+            "en-US": "Caput XXVII. De Cruce vera Domini",
+            "pt-BR": "Capítulo XXVII. Da verdadeira Cruz do Senhor"
           }
         },
         {
           "id": "b2c28",
           "title": {
             "la": "Caput XXVIII. De imagine Crucis",
-            "en-US": "Caput XXVIII. De imagine Crucis"
+            "en-US": "Caput XXVIII. De imagine Crucis",
+            "pt-BR": "Capítulo XXVIII. Da imagem da Cruz"
           }
         },
         {
           "id": "b2c29",
           "title": {
             "la": "Caput XXIX. De signo Crucis",
-            "en-US": "Caput XXIX. De signo Crucis"
+            "en-US": "Caput XXIX. De signo Crucis",
+            "pt-BR": "Capítulo XXIX. Do sinal da Cruz"
           }
         },
         {
           "id": "b2c30",
           "title": {
             "la": "Caput XXX. Solvuntur objectiones haereticorum",
-            "en-US": "Caput XXX. Solvuntur objectiones haereticorum"
+            "en-US": "Caput XXX. Solvuntur objectiones haereticorum",
+            "pt-BR": "Capítulo XXX. Resolvem-se as objeções dos hereges"
           }
         }
       ]
@@ -389,126 +444,144 @@
       "id": "b3",
       "title": {
         "la": "Liber III",
-        "en-US": "Book III"
+        "en-US": "Book III",
+        "pt-BR": "Livro III"
       },
       "children": [
         {
           "id": "b3intro",
           "title": {
             "la": "Praefatio",
-            "en-US": "Praefatio"
+            "en-US": "Praefatio",
+            "pt-BR": "Prefácio"
           }
         },
         {
           "id": "b3c01",
           "title": {
             "la": "Caput I. De erroribus circa templa",
-            "en-US": "Caput I. De erroribus circa templa"
+            "en-US": "Caput I. De erroribus circa templa",
+            "pt-BR": "Capítulo I. Dos erros acerca dos templos"
           }
         },
         {
           "id": "b3c02",
           "title": {
             "la": "Caput II. An templa, sint erigenda",
-            "en-US": "Caput II. An templa, sint erigenda"
+            "en-US": "Caput II. An templa, sint erigenda",
+            "pt-BR": "Capítulo II. Se devem ser erigidos templos"
           }
         },
         {
           "id": "b3c03",
           "title": {
             "la": "Caput III. De fonna",
-            "en-US": "Caput III. De fonna"
+            "en-US": "Caput III. De fonna",
+            "pt-BR": "Capítulo III. Da forma"
           }
         },
         {
           "id": "b3c04",
           "title": {
             "la": "Caput IV. De fine",
-            "en-US": "Caput IV. De fine"
+            "en-US": "Caput IV. De fine",
+            "pt-BR": "Capítulo IV. Da finalidade"
           }
         },
         {
           "id": "b3c06",
           "title": {
             "la": "Caput VI",
-            "en-US": "Caput VI"
+            "en-US": "Caput VI",
+            "pt-BR": "Capítulo VI"
           }
         },
         {
           "id": "b3c07",
           "title": {
             "la": "Caput VII. De benedictionibus aquee, salis, cinerum, cerei etc. i",
-            "en-US": "Caput VII. De benedictionibus aquee, salis, cinerum, cerei etc. i"
+            "en-US": "Caput VII. De benedictionibus aquee, salis, cinerum, cerei etc. i",
+            "pt-BR": "Capítulo VII. Das bênçãos da água, do sal, das cinzas, do círio etc."
           }
         },
         {
           "id": "b3c08",
           "title": {
             "la": "Caput VIII. De Peregrinationibus",
-            "en-US": "Caput VIII. De Peregrinationibus"
+            "en-US": "Caput VIII. De Peregrinationibus",
+            "pt-BR": "Capítulo VIII. Das peregrinações"
           }
         },
         {
           "id": "b3c09",
           "title": {
             "la": "Caput IX. De votis quce nuncupantur Sanctis",
-            "en-US": "Caput IX. De votis quce nuncupantur Sanctis"
+            "en-US": "Caput IX. De votis quce nuncupantur Sanctis",
+            "pt-BR": "Capítulo IX. Dos votos feitos aos santos"
           }
         },
         {
           "id": "b3c10",
           "title": {
             "la": "Caput X. An sint festi dies a Christianis celebrandi",
-            "en-US": "Caput X. An sint festi dies a Christianis celebrandi"
+            "en-US": "Caput X. An sint festi dies a Christianis celebrandi",
+            "pt-BR": "Capítulo X. Se os cristãos devem celebrar dias de festa"
           }
         },
         {
           "id": "b3c11",
           "title": {
             "la": "Caput XI. De Dominica die",
-            "en-US": "Caput XI. De Dominica die"
+            "en-US": "Caput XI. De Dominica die",
+            "pt-BR": "Capítulo XI. Do domingo"
           }
         },
         {
           "id": "b3c12",
           "title": {
             "la": "Caput XII. De Pascha",
-            "en-US": "Caput XII. De Pascha"
+            "en-US": "Caput XII. De Pascha",
+            "pt-BR": "Capítulo XII. Da Páscoa"
           }
         },
         {
           "id": "b3c13",
           "title": {
             "la": "Caput XIII. De Pentecoste",
-            "en-US": "Caput XIII. De Pentecoste"
+            "en-US": "Caput XIII. De Pentecoste",
+            "pt-BR": "Capítulo XIII. De Pentecostes"
           }
         },
         {
           "id": "b3c14",
           "title": {
             "la": "Caput XIV. De Septuagesima et sequentibus Dominicis",
-            "en-US": "Caput XIV. De Septuagesima et sequentibus Dominicis"
+            "en-US": "Caput XIV. De Septuagesima et sequentibus Dominicis",
+            "pt-BR": "Capítulo XIV. Da Septuagésima e dos domingos seguintes"
           }
         },
         {
           "id": "b3c15",
           "title": {
             "la": "Caput XV. De reliquis festis Domini",
-            "en-US": "Caput XV. De reliquis festis Domini"
+            "en-US": "Caput XV. De reliquis festis Domini",
+            "pt-BR": "Capítulo XV. Das demais festas do Senhor"
           }
         },
         {
           "id": "b3c16",
           "title": {
             "la": "Caput XVI. De festis Sanctorum",
-            "en-US": "Caput XVI. De festis Sanctorum"
+            "en-US": "Caput XVI. De festis Sanctorum",
+            "pt-BR": "Capítulo XVI. Das festas dos santos"
           }
         },
         {
           "id": "b3c17",
           "title": {
             "la": "Caput XVII. De Vigiliis",
-            "en-US": "Caput XVII. De Vigiliis"
+            "en-US": "Caput XVII. De Vigiliis",
+            "pt-BR": "Capítulo XVII. Das vigílias"
           }
         }
       ]
