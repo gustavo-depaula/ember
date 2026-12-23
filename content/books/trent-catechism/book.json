@@ -11,17 +11,23 @@
   },
   "description": {
     "en-US": "The Roman Catechism, composed by order of the Council of Trent (1566) and promulgated by Pope St. Pius V as a doctrinal manual for parish priests. Structured in four parts: the Apostles' Creed, the Sacraments, the Decalogue, and the Lord's Prayer. Translation by John A. McHugh, O.P. and Charles J. Callan, O.P. (1923).",
-    "pt-BR": "O Catecismo Romano, redigido por decreto do Concílio de Trento (1566) e publicado pelo Papa São Pio V como manual doutrinal para os párocos. Estruturado em quatro partes: o Símbolo dos Apóstolos, os Sacramentos, o Decálogo e a Oração Dominical. Tradução de Frei Leopoldo Pires Martins, OFM (Editora Vozes, Petrópolis, 1951)."
+    "pt-BR": "O Catecismo Romano, redigido por decreto do Concílio de Trento (1566) e publicado pelo Papa São Pio V como manual doutrinal para os párocos. Estruturado em quatro partes: o Símbolo dos Apóstolos, os Sacramentos, o Decálogo e a Oração Dominical. Tradução para o português por Ember, a partir da edição inglesa de John A. McHugh e Charles J. Callan (1923)."
   },
   "composed": 1566,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "council-of-trent/roman-catechism",
   "editions": {
     "en-US": {
       "translator": "John A. McHugh and Charles J. Callan",
       "year": 1923
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
