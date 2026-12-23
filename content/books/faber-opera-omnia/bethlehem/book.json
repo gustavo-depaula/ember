@@ -15,13 +15,19 @@
   },
   "composed": 1860,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "faber/bethlehem",
   "editions": {
     "en-US": {
       "editor": "Fr. Frederick William Faber (London: Burns and Lambert, 1860; this printing 1900)",
       "year": 1900
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,61 +44,71 @@
     {
       "id": "prefatory-epistle",
       "title": {
-        "en-US": "Prefatory Epistle"
+        "en-US": "Prefatory Epistle",
+        "pt-BR": "Epístola Prefacial"
       }
     },
     {
       "id": "chapter-1",
       "title": {
-        "en-US": "Chapter I. The Bosom of the Eternal Father"
+        "en-US": "Chapter I. The Bosom of the Eternal Father",
+        "pt-BR": "Capítulo I. O Seio do Pai Eterno"
       }
     },
     {
       "id": "chapter-2",
       "title": {
-        "en-US": "Chapter II. The Bosom of Mary"
+        "en-US": "Chapter II. The Bosom of Mary",
+        "pt-BR": "Capítulo II. O Seio de Maria"
       }
     },
     {
       "id": "chapter-3",
       "title": {
-        "en-US": "Chapter III. The Midnight Cave"
+        "en-US": "Chapter III. The Midnight Cave",
+        "pt-BR": "Capítulo III. A Gruta da Meia-Noite"
       }
     },
     {
       "id": "chapter-4",
       "title": {
-        "en-US": "Chapter IV. The First Worshippers"
+        "en-US": "Chapter IV. The First Worshippers",
+        "pt-BR": "Capítulo IV. Os Primeiros Adoradores"
       }
     },
     {
       "id": "chapter-5",
       "title": {
-        "en-US": "Chapter V. The Infant God"
+        "en-US": "Chapter V. The Infant God",
+        "pt-BR": "Capítulo V. O Deus Menino"
       }
     },
     {
       "id": "chapter-6",
       "title": {
-        "en-US": "Chapter VI. Soul and Body"
+        "en-US": "Chapter VI. Soul and Body",
+        "pt-BR": "Capítulo VI. Alma e Corpo"
       }
     },
     {
       "id": "chapter-7",
       "title": {
-        "en-US": "Chapter VII. Calvary Before its Time"
+        "en-US": "Chapter VII. Calvary Before its Time",
+        "pt-BR": "Capítulo VII. O Calvário Antes do Tempo"
       }
     },
     {
       "id": "chapter-8",
       "title": {
-        "en-US": "Chapter VIII. Heaven Already"
+        "en-US": "Chapter VIII. Heaven Already",
+        "pt-BR": "Capítulo VIII. O Céu Já"
       }
     },
     {
       "id": "chapter-9",
       "title": {
-        "en-US": "Chapter IX. The Feet of the Eternal Father"
+        "en-US": "Chapter IX. The Feet of the Eternal Father",
+        "pt-BR": "Capítulo IX. Os Pés do Pai Eterno"
       }
     }
   ]
