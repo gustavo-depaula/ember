@@ -12,17 +12,23 @@
   },
   "description": {
     "en-US": "Augustine’s Enarrationes in Psalmos in the full Oxford translation of the Library of the Fathers (volume III of the Psalms, 1849): Psalms 53–75, one chapter per psalm, with the separate expositions, sermons and discourses of a psalm as sections. The translation numbers the psalms as the English Bible does; the Vulgate number (Augustine’s own) is added to the title where it differs. This is the complete text, which the condensed NPNF version in the other book of this work abridges.",
-    "pt-BR": "As Enarrationes in Psalmos de Agostinho na tradução oxfordiana completa da Library of the Fathers (volume III dos Salmos, 1849): Salmos 53–75, um capítulo por salmo. A numeração é a da Bíblia inglesa; onde difere, o título traz o número da Vulgata, que é o de Agostinho."
+    "pt-BR": "As Enarrationes in Psalmos de Agostinho na tradução oxfordiana completa da Library of the Fathers (volume III dos Salmos, 1849): Salmos 53–75, um capítulo por salmo, com as exposições, os sermões e os discursos separados de cada salmo como seções. A numeração é a da Bíblia inglesa; onde difere, o título traz o número da Vulgata, que é o de Agostinho. Este é o texto completo, que a versão condensada da NPNF, no outro livro desta obra, abrevia."
   },
   "composed": "392-420",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "augustine/enarrationes-in-psalmos",
   "editions": {
     "en-US": {
       "translator": "Members of the English Church (Library of the Fathers, ed. E. B. Pusey)",
       "year": 1849
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,121 +45,141 @@
     {
       "id": "ps-053",
       "title": {
-        "en-US": "Psalm 53 (Vulgate 52)"
+        "en-US": "Psalm 53 (Vulgate 52)",
+        "pt-BR": "Salmo 53 (Vulgata 52)"
       }
     },
     {
       "id": "ps-054",
       "title": {
-        "en-US": "Psalm 54 (Vulgate 53)"
+        "en-US": "Psalm 54 (Vulgate 53)",
+        "pt-BR": "Salmo 54 (Vulgata 53)"
       }
     },
     {
       "id": "ps-055-056",
       "title": {
-        "en-US": "Psalms 55–56 (Vulgate 54–55)"
+        "en-US": "Psalms 55–56 (Vulgate 54–55)",
+        "pt-BR": "Salmos 55–56 (Vulgata 54–55)"
       }
     },
     {
       "id": "ps-057",
       "title": {
-        "en-US": "Psalm 57 (Vulgate 56)"
+        "en-US": "Psalm 57 (Vulgate 56)",
+        "pt-BR": "Salmo 57 (Vulgata 56)"
       }
     },
     {
       "id": "ps-058",
       "title": {
-        "en-US": "Psalm 58 (Vulgate 57)"
+        "en-US": "Psalm 58 (Vulgate 57)",
+        "pt-BR": "Salmo 58 (Vulgata 57)"
       }
     },
     {
       "id": "ps-059",
       "title": {
-        "en-US": "Psalm 59 (Vulgate 58)"
+        "en-US": "Psalm 59 (Vulgate 58)",
+        "pt-BR": "Salmo 59 (Vulgata 58)"
       }
     },
     {
       "id": "ps-060",
       "title": {
-        "en-US": "Psalm 60 (Vulgate 59)"
+        "en-US": "Psalm 60 (Vulgate 59)",
+        "pt-BR": "Salmo 60 (Vulgata 59)"
       }
     },
     {
       "id": "ps-061",
       "title": {
-        "en-US": "Psalm 61 (Vulgate 60)"
+        "en-US": "Psalm 61 (Vulgate 60)",
+        "pt-BR": "Salmo 61 (Vulgata 60)"
       }
     },
     {
       "id": "ps-062",
       "title": {
-        "en-US": "Psalm 62 (Vulgate 61)"
+        "en-US": "Psalm 62 (Vulgate 61)",
+        "pt-BR": "Salmo 62 (Vulgata 61)"
       }
     },
     {
       "id": "ps-063",
       "title": {
-        "en-US": "Psalm 63 (Vulgate 62)"
+        "en-US": "Psalm 63 (Vulgate 62)",
+        "pt-BR": "Salmo 63 (Vulgata 62)"
       }
     },
     {
       "id": "ps-064",
       "title": {
-        "en-US": "Psalm 64 (Vulgate 63)"
+        "en-US": "Psalm 64 (Vulgate 63)",
+        "pt-BR": "Salmo 64 (Vulgata 63)"
       }
     },
     {
       "id": "ps-065",
       "title": {
-        "en-US": "Psalm 65 (Vulgate 64)"
+        "en-US": "Psalm 65 (Vulgate 64)",
+        "pt-BR": "Salmo 65 (Vulgata 64)"
       }
     },
     {
       "id": "ps-066",
       "title": {
-        "en-US": "Psalm 66 (Vulgate 65)"
+        "en-US": "Psalm 66 (Vulgate 65)",
+        "pt-BR": "Salmo 66 (Vulgata 65)"
       }
     },
     {
       "id": "ps-067-068",
       "title": {
-        "en-US": "Psalms 67–68 (Vulgate 66–67)"
+        "en-US": "Psalms 67–68 (Vulgate 66–67)",
+        "pt-BR": "Salmos 67–68 (Vulgata 66–67)"
       }
     },
     {
       "id": "ps-069",
       "title": {
-        "en-US": "Psalm 69 (Vulgate 68)"
+        "en-US": "Psalm 69 (Vulgate 68)",
+        "pt-BR": "Salmo 69 (Vulgata 68)"
       }
     },
     {
       "id": "ps-070",
       "title": {
-        "en-US": "Psalm 70 (Vulgate 69)"
+        "en-US": "Psalm 70 (Vulgate 69)",
+        "pt-BR": "Salmo 70 (Vulgata 69)"
       }
     },
     {
       "id": "ps-071",
       "title": {
-        "en-US": "Psalm 71 (Vulgate 70)"
+        "en-US": "Psalm 71 (Vulgate 70)",
+        "pt-BR": "Salmo 71 (Vulgata 70)"
       }
     },
     {
       "id": "ps-072-073",
       "title": {
-        "en-US": "Psalms 72–73 (Vulgate 71–72)"
+        "en-US": "Psalms 72–73 (Vulgate 71–72)",
+        "pt-BR": "Salmos 72–73 (Vulgata 71–72)"
       }
     },
     {
       "id": "ps-074",
       "title": {
-        "en-US": "Psalm 74 (Vulgate 73)"
+        "en-US": "Psalm 74 (Vulgate 73)",
+        "pt-BR": "Salmo 74 (Vulgata 73)"
       }
     },
     {
       "id": "ps-075",
       "title": {
-        "en-US": "Psalm 75 (Vulgate 74)"
+        "en-US": "Psalm 75 (Vulgate 74)",
+        "pt-BR": "Salmo 75 (Vulgata 74)"
       }
     }
   ]
