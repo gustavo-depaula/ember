@@ -19,7 +19,8 @@
   "composed": "1308-1320",
   "languages": [
     "it",
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "dante/commedia",
   "editions": {
@@ -30,6 +31,11 @@
     "en-US": {
       "translator": "Henry Wadsworth Longfellow",
       "year": 1867
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "it",
+      "year": 2026
     }
   },
   "sources": [
@@ -63,238 +69,272 @@
           "id": "inferno-01",
           "title": {
             "it": "Inferno, Canto I",
-            "en-US": "Inferno, Canto I"
+            "en-US": "Inferno, Canto I",
+            "pt-BR": "Inferno, Canto I"
           }
         },
         {
           "id": "inferno-02",
           "title": {
             "it": "Inferno, Canto II",
-            "en-US": "Inferno, Canto II"
+            "en-US": "Inferno, Canto II",
+            "pt-BR": "Inferno, Canto II"
           }
         },
         {
           "id": "inferno-03",
           "title": {
             "it": "Inferno, Canto III",
-            "en-US": "Inferno, Canto III"
+            "en-US": "Inferno, Canto III",
+            "pt-BR": "Inferno, Canto III"
           }
         },
         {
           "id": "inferno-04",
           "title": {
             "it": "Inferno, Canto IV",
-            "en-US": "Inferno, Canto IV"
+            "en-US": "Inferno, Canto IV",
+            "pt-BR": "Inferno, Canto IV"
           }
         },
         {
           "id": "inferno-05",
           "title": {
             "it": "Inferno, Canto V",
-            "en-US": "Inferno, Canto V"
+            "en-US": "Inferno, Canto V",
+            "pt-BR": "Inferno, Canto V"
           }
         },
         {
           "id": "inferno-06",
           "title": {
             "it": "Inferno, Canto VI",
-            "en-US": "Inferno, Canto VI"
+            "en-US": "Inferno, Canto VI",
+            "pt-BR": "Inferno, Canto VI"
           }
         },
         {
           "id": "inferno-07",
           "title": {
             "it": "Inferno, Canto VII",
-            "en-US": "Inferno, Canto VII"
+            "en-US": "Inferno, Canto VII",
+            "pt-BR": "Inferno, Canto VII"
           }
         },
         {
           "id": "inferno-08",
           "title": {
             "it": "Inferno, Canto VIII",
-            "en-US": "Inferno, Canto VIII"
+            "en-US": "Inferno, Canto VIII",
+            "pt-BR": "Inferno, Canto VIII"
           }
         },
         {
           "id": "inferno-09",
           "title": {
             "it": "Inferno, Canto IX",
-            "en-US": "Inferno, Canto IX"
+            "en-US": "Inferno, Canto IX",
+            "pt-BR": "Inferno, Canto IX"
           }
         },
         {
           "id": "inferno-10",
           "title": {
             "it": "Inferno, Canto X",
-            "en-US": "Inferno, Canto X"
+            "en-US": "Inferno, Canto X",
+            "pt-BR": "Inferno, Canto X"
           }
         },
         {
           "id": "inferno-11",
           "title": {
             "it": "Inferno, Canto XI",
-            "en-US": "Inferno, Canto XI"
+            "en-US": "Inferno, Canto XI",
+            "pt-BR": "Inferno, Canto XI"
           }
         },
         {
           "id": "inferno-12",
           "title": {
             "it": "Inferno, Canto XII",
-            "en-US": "Inferno, Canto XII"
+            "en-US": "Inferno, Canto XII",
+            "pt-BR": "Inferno, Canto XII"
           }
         },
         {
           "id": "inferno-13",
           "title": {
             "it": "Inferno, Canto XIII",
-            "en-US": "Inferno, Canto XIII"
+            "en-US": "Inferno, Canto XIII",
+            "pt-BR": "Inferno, Canto XIII"
           }
         },
         {
           "id": "inferno-14",
           "title": {
             "it": "Inferno, Canto XIV",
-            "en-US": "Inferno, Canto XIV"
+            "en-US": "Inferno, Canto XIV",
+            "pt-BR": "Inferno, Canto XIV"
           }
         },
         {
           "id": "inferno-15",
           "title": {
             "it": "Inferno, Canto XV",
-            "en-US": "Inferno, Canto XV"
+            "en-US": "Inferno, Canto XV",
+            "pt-BR": "Inferno, Canto XV"
           }
         },
         {
           "id": "inferno-16",
           "title": {
             "it": "Inferno, Canto XVI",
-            "en-US": "Inferno, Canto XVI"
+            "en-US": "Inferno, Canto XVI",
+            "pt-BR": "Inferno, Canto XVI"
           }
         },
         {
           "id": "inferno-17",
           "title": {
             "it": "Inferno, Canto XVII",
-            "en-US": "Inferno, Canto XVII"
+            "en-US": "Inferno, Canto XVII",
+            "pt-BR": "Inferno, Canto XVII"
           }
         },
         {
           "id": "inferno-18",
           "title": {
             "it": "Inferno, Canto XVIII",
-            "en-US": "Inferno, Canto XVIII"
+            "en-US": "Inferno, Canto XVIII",
+            "pt-BR": "Inferno, Canto XVIII"
           }
         },
         {
           "id": "inferno-19",
           "title": {
             "it": "Inferno, Canto XIX",
-            "en-US": "Inferno, Canto XIX"
+            "en-US": "Inferno, Canto XIX",
+            "pt-BR": "Inferno, Canto XIX"
           }
         },
         {
           "id": "inferno-20",
           "title": {
             "it": "Inferno, Canto XX",
-            "en-US": "Inferno, Canto XX"
+            "en-US": "Inferno, Canto XX",
+            "pt-BR": "Inferno, Canto XX"
           }
         },
         {
           "id": "inferno-21",
           "title": {
             "it": "Inferno, Canto XXI",
-            "en-US": "Inferno, Canto XXI"
+            "en-US": "Inferno, Canto XXI",
+            "pt-BR": "Inferno, Canto XXI"
           }
         },
         {
           "id": "inferno-22",
           "title": {
             "it": "Inferno, Canto XXII",
-            "en-US": "Inferno, Canto XXII"
+            "en-US": "Inferno, Canto XXII",
+            "pt-BR": "Inferno, Canto XXII"
           }
         },
         {
           "id": "inferno-23",
           "title": {
             "it": "Inferno, Canto XXIII",
-            "en-US": "Inferno, Canto XXIII"
+            "en-US": "Inferno, Canto XXIII",
+            "pt-BR": "Inferno, Canto XXIII"
           }
         },
         {
           "id": "inferno-24",
           "title": {
             "it": "Inferno, Canto XXIV",
-            "en-US": "Inferno, Canto XXIV"
+            "en-US": "Inferno, Canto XXIV",
+            "pt-BR": "Inferno, Canto XXIV"
           }
         },
         {
           "id": "inferno-25",
           "title": {
             "it": "Inferno, Canto XXV",
-            "en-US": "Inferno, Canto XXV"
+            "en-US": "Inferno, Canto XXV",
+            "pt-BR": "Inferno, Canto XXV"
           }
         },
         {
           "id": "inferno-26",
           "title": {
             "it": "Inferno, Canto XXVI",
-            "en-US": "Inferno, Canto XXVI"
+            "en-US": "Inferno, Canto XXVI",
+            "pt-BR": "Inferno, Canto XXVI"
           }
         },
         {
           "id": "inferno-27",
           "title": {
             "it": "Inferno, Canto XXVII",
-            "en-US": "Inferno, Canto XXVII"
+            "en-US": "Inferno, Canto XXVII",
+            "pt-BR": "Inferno, Canto XXVII"
           }
         },
         {
           "id": "inferno-28",
           "title": {
             "it": "Inferno, Canto XXVIII",
-            "en-US": "Inferno, Canto XXVIII"
+            "en-US": "Inferno, Canto XXVIII",
+            "pt-BR": "Inferno, Canto XXVIII"
           }
         },
         {
           "id": "inferno-29",
           "title": {
             "it": "Inferno, Canto XXIX",
-            "en-US": "Inferno, Canto XXIX"
+            "en-US": "Inferno, Canto XXIX",
+            "pt-BR": "Inferno, Canto XXIX"
           }
         },
         {
           "id": "inferno-30",
           "title": {
             "it": "Inferno, Canto XXX",
-            "en-US": "Inferno, Canto XXX"
+            "en-US": "Inferno, Canto XXX",
+            "pt-BR": "Inferno, Canto XXX"
           }
         },
         {
           "id": "inferno-31",
           "title": {
             "it": "Inferno, Canto XXXI",
-            "en-US": "Inferno, Canto XXXI"
+            "en-US": "Inferno, Canto XXXI",
+            "pt-BR": "Inferno, Canto XXXI"
           }
         },
         {
           "id": "inferno-32",
           "title": {
             "it": "Inferno, Canto XXXII",
-            "en-US": "Inferno, Canto XXXII"
+            "en-US": "Inferno, Canto XXXII",
+            "pt-BR": "Inferno, Canto XXXII"
           }
         },
         {
           "id": "inferno-33",
           "title": {
             "it": "Inferno, Canto XXXIII",
-            "en-US": "Inferno, Canto XXXIII"
+            "en-US": "Inferno, Canto XXXIII",
+            "pt-BR": "Inferno, Canto XXXIII"
           }
         },
         {
           "id": "inferno-34",
           "title": {
             "it": "Inferno, Canto XXXIV",
-            "en-US": "Inferno, Canto XXXIV"
+            "en-US": "Inferno, Canto XXXIV",
+            "pt-BR": "Inferno, Canto XXXIV"
           }
         }
       ]
@@ -311,231 +351,264 @@
           "id": "purgatorio-01",
           "title": {
             "it": "Purgatorio, Canto I",
-            "en-US": "Purgatorio, Canto I"
+            "en-US": "Purgatorio, Canto I",
+            "pt-BR": "Purgatório, Canto I"
           }
         },
         {
           "id": "purgatorio-02",
           "title": {
             "it": "Purgatorio, Canto II",
-            "en-US": "Purgatorio, Canto II"
+            "en-US": "Purgatorio, Canto II",
+            "pt-BR": "Purgatório, Canto II"
           }
         },
         {
           "id": "purgatorio-03",
           "title": {
             "it": "Purgatorio, Canto III",
-            "en-US": "Purgatorio, Canto III"
+            "en-US": "Purgatorio, Canto III",
+            "pt-BR": "Purgatório, Canto III"
           }
         },
         {
           "id": "purgatorio-04",
           "title": {
             "it": "Purgatorio, Canto IV",
-            "en-US": "Purgatorio, Canto IV"
+            "en-US": "Purgatorio, Canto IV",
+            "pt-BR": "Purgatório, Canto IV"
           }
         },
         {
           "id": "purgatorio-05",
           "title": {
             "it": "Purgatorio, Canto V",
-            "en-US": "Purgatorio, Canto V"
+            "en-US": "Purgatorio, Canto V",
+            "pt-BR": "Purgatório, Canto V"
           }
         },
         {
           "id": "purgatorio-06",
           "title": {
             "it": "Purgatorio, Canto VI",
-            "en-US": "Purgatorio, Canto VI"
+            "en-US": "Purgatorio, Canto VI",
+            "pt-BR": "Purgatório, Canto VI"
           }
         },
         {
           "id": "purgatorio-07",
           "title": {
             "it": "Purgatorio, Canto VII",
-            "en-US": "Purgatorio, Canto VII"
+            "en-US": "Purgatorio, Canto VII",
+            "pt-BR": "Purgatório, Canto VII"
           }
         },
         {
           "id": "purgatorio-08",
           "title": {
             "it": "Purgatorio, Canto VIII",
-            "en-US": "Purgatorio, Canto VIII"
+            "en-US": "Purgatorio, Canto VIII",
+            "pt-BR": "Purgatório, Canto VIII"
           }
         },
         {
           "id": "purgatorio-09",
           "title": {
             "it": "Purgatorio, Canto IX",
-            "en-US": "Purgatorio, Canto IX"
+            "en-US": "Purgatorio, Canto IX",
+            "pt-BR": "Purgatório, Canto IX"
           }
         },
         {
           "id": "purgatorio-10",
           "title": {
             "it": "Purgatorio, Canto X",
-            "en-US": "Purgatorio, Canto X"
+            "en-US": "Purgatorio, Canto X",
+            "pt-BR": "Purgatório, Canto X"
           }
         },
         {
           "id": "purgatorio-11",
           "title": {
             "it": "Purgatorio, Canto XI",
-            "en-US": "Purgatorio, Canto XI"
+            "en-US": "Purgatorio, Canto XI",
+            "pt-BR": "Purgatório, Canto XI"
           }
         },
         {
           "id": "purgatorio-12",
           "title": {
             "it": "Purgatorio, Canto XII",
-            "en-US": "Purgatorio, Canto XII"
+            "en-US": "Purgatorio, Canto XII",
+            "pt-BR": "Purgatório, Canto XII"
           }
         },
         {
           "id": "purgatorio-13",
           "title": {
             "it": "Purgatorio, Canto XIII",
-            "en-US": "Purgatorio, Canto XIII"
+            "en-US": "Purgatorio, Canto XIII",
+            "pt-BR": "Purgatório, Canto XIII"
           }
         },
         {
           "id": "purgatorio-14",
           "title": {
             "it": "Purgatorio, Canto XIV",
-            "en-US": "Purgatorio, Canto XIV"
+            "en-US": "Purgatorio, Canto XIV",
+            "pt-BR": "Purgatório, Canto XIV"
           }
         },
         {
           "id": "purgatorio-15",
           "title": {
             "it": "Purgatorio, Canto XV",
-            "en-US": "Purgatorio, Canto XV"
+            "en-US": "Purgatorio, Canto XV",
+            "pt-BR": "Purgatório, Canto XV"
           }
         },
         {
           "id": "purgatorio-16",
           "title": {
             "it": "Purgatorio, Canto XVI",
-            "en-US": "Purgatorio, Canto XVI"
+            "en-US": "Purgatorio, Canto XVI",
+            "pt-BR": "Purgatório, Canto XVI"
           }
         },
         {
           "id": "purgatorio-17",
           "title": {
             "it": "Purgatorio, Canto XVII",
-            "en-US": "Purgatorio, Canto XVII"
+            "en-US": "Purgatorio, Canto XVII",
+            "pt-BR": "Purgatório, Canto XVII"
           }
         },
         {
           "id": "purgatorio-18",
           "title": {
             "it": "Purgatorio, Canto XVIII",
-            "en-US": "Purgatorio, Canto XVIII"
+            "en-US": "Purgatorio, Canto XVIII",
+            "pt-BR": "Purgatório, Canto XVIII"
           }
         },
         {
           "id": "purgatorio-19",
           "title": {
             "it": "Purgatorio, Canto XIX",
-            "en-US": "Purgatorio, Canto XIX"
+            "en-US": "Purgatorio, Canto XIX",
+            "pt-BR": "Purgatório, Canto XIX"
           }
         },
         {
           "id": "purgatorio-20",
           "title": {
             "it": "Purgatorio, Canto XX",
-            "en-US": "Purgatorio, Canto XX"
+            "en-US": "Purgatorio, Canto XX",
+            "pt-BR": "Purgatório, Canto XX"
           }
         },
         {
           "id": "purgatorio-21",
           "title": {
             "it": "Purgatorio, Canto XXI",
-            "en-US": "Purgatorio, Canto XXI"
+            "en-US": "Purgatorio, Canto XXI",
+            "pt-BR": "Purgatório, Canto XXI"
           }
         },
         {
           "id": "purgatorio-22",
           "title": {
             "it": "Purgatorio, Canto XXII",
-            "en-US": "Purgatorio, Canto XXII"
+            "en-US": "Purgatorio, Canto XXII",
+            "pt-BR": "Purgatório, Canto XXII"
           }
         },
         {
           "id": "purgatorio-23",
           "title": {
             "it": "Purgatorio, Canto XXIII",
-            "en-US": "Purgatorio, Canto XXIII"
+            "en-US": "Purgatorio, Canto XXIII",
+            "pt-BR": "Purgatório, Canto XXIII"
           }
         },
         {
           "id": "purgatorio-24",
           "title": {
             "it": "Purgatorio, Canto XXIV",
-            "en-US": "Purgatorio, Canto XXIV"
+            "en-US": "Purgatorio, Canto XXIV",
+            "pt-BR": "Purgatório, Canto XXIV"
           }
         },
         {
           "id": "purgatorio-25",
           "title": {
             "it": "Purgatorio, Canto XXV",
-            "en-US": "Purgatorio, Canto XXV"
+            "en-US": "Purgatorio, Canto XXV",
+            "pt-BR": "Purgatório, Canto XXV"
           }
         },
         {
           "id": "purgatorio-26",
           "title": {
             "it": "Purgatorio, Canto XXVI",
-            "en-US": "Purgatorio, Canto XXVI"
+            "en-US": "Purgatorio, Canto XXVI",
+            "pt-BR": "Purgatório, Canto XXVI"
           }
         },
         {
           "id": "purgatorio-27",
           "title": {
             "it": "Purgatorio, Canto XXVII",
-            "en-US": "Purgatorio, Canto XXVII"
+            "en-US": "Purgatorio, Canto XXVII",
+            "pt-BR": "Purgatório, Canto XXVII"
           }
         },
         {
           "id": "purgatorio-28",
           "title": {
             "it": "Purgatorio, Canto XXVIII",
-            "en-US": "Purgatorio, Canto XXVIII"
+            "en-US": "Purgatorio, Canto XXVIII",
+            "pt-BR": "Purgatório, Canto XXVIII"
           }
         },
         {
           "id": "purgatorio-29",
           "title": {
             "it": "Purgatorio, Canto XXIX",
-            "en-US": "Purgatorio, Canto XXIX"
+            "en-US": "Purgatorio, Canto XXIX",
+            "pt-BR": "Purgatório, Canto XXIX"
           }
         },
         {
           "id": "purgatorio-30",
           "title": {
             "it": "Purgatorio, Canto XXX",
-            "en-US": "Purgatorio, Canto XXX"
+            "en-US": "Purgatorio, Canto XXX",
+            "pt-BR": "Purgatório, Canto XXX"
           }
         },
         {
           "id": "purgatorio-31",
           "title": {
             "it": "Purgatorio, Canto XXXI",
-            "en-US": "Purgatorio, Canto XXXI"
+            "en-US": "Purgatorio, Canto XXXI",
+            "pt-BR": "Purgatório, Canto XXXI"
           }
         },
         {
           "id": "purgatorio-32",
           "title": {
             "it": "Purgatorio, Canto XXXII",
-            "en-US": "Purgatorio, Canto XXXII"
+            "en-US": "Purgatorio, Canto XXXII",
+            "pt-BR": "Purgatório, Canto XXXII"
           }
         },
         {
           "id": "purgatorio-33",
           "title": {
             "it": "Purgatorio, Canto XXXIII",
-            "en-US": "Purgatorio, Canto XXXIII"
+            "en-US": "Purgatorio, Canto XXXIII",
+            "pt-BR": "Purgatório, Canto XXXIII"
           }
         }
       ]
@@ -552,231 +625,264 @@
           "id": "paradiso-01",
           "title": {
             "it": "Paradiso, Canto I",
-            "en-US": "Paradiso, Canto I"
+            "en-US": "Paradiso, Canto I",
+            "pt-BR": "Paraíso, Canto I"
           }
         },
         {
           "id": "paradiso-02",
           "title": {
             "it": "Paradiso, Canto II",
-            "en-US": "Paradiso, Canto II"
+            "en-US": "Paradiso, Canto II",
+            "pt-BR": "Paraíso, Canto II"
           }
         },
         {
           "id": "paradiso-03",
           "title": {
             "it": "Paradiso, Canto III",
-            "en-US": "Paradiso, Canto III"
+            "en-US": "Paradiso, Canto III",
+            "pt-BR": "Paraíso, Canto III"
           }
         },
         {
           "id": "paradiso-04",
           "title": {
             "it": "Paradiso, Canto IV",
-            "en-US": "Paradiso, Canto IV"
+            "en-US": "Paradiso, Canto IV",
+            "pt-BR": "Paraíso, Canto IV"
           }
         },
         {
           "id": "paradiso-05",
           "title": {
             "it": "Paradiso, Canto V",
-            "en-US": "Paradiso, Canto V"
+            "en-US": "Paradiso, Canto V",
+            "pt-BR": "Paraíso, Canto V"
           }
         },
         {
           "id": "paradiso-06",
           "title": {
             "it": "Paradiso, Canto VI",
-            "en-US": "Paradiso, Canto VI"
+            "en-US": "Paradiso, Canto VI",
+            "pt-BR": "Paraíso, Canto VI"
           }
         },
         {
           "id": "paradiso-07",
           "title": {
             "it": "Paradiso, Canto VII",
-            "en-US": "Paradiso, Canto VII"
+            "en-US": "Paradiso, Canto VII",
+            "pt-BR": "Paraíso, Canto VII"
           }
         },
         {
           "id": "paradiso-08",
           "title": {
             "it": "Paradiso, Canto VIII",
-            "en-US": "Paradiso, Canto VIII"
+            "en-US": "Paradiso, Canto VIII",
+            "pt-BR": "Paraíso, Canto VIII"
           }
         },
         {
           "id": "paradiso-09",
           "title": {
             "it": "Paradiso, Canto IX",
-            "en-US": "Paradiso, Canto IX"
+            "en-US": "Paradiso, Canto IX",
+            "pt-BR": "Paraíso, Canto IX"
           }
         },
         {
           "id": "paradiso-10",
           "title": {
             "it": "Paradiso, Canto X",
-            "en-US": "Paradiso, Canto X"
+            "en-US": "Paradiso, Canto X",
+            "pt-BR": "Paraíso, Canto X"
           }
         },
         {
           "id": "paradiso-11",
           "title": {
             "it": "Paradiso, Canto XI",
-            "en-US": "Paradiso, Canto XI"
+            "en-US": "Paradiso, Canto XI",
+            "pt-BR": "Paraíso, Canto XI"
           }
         },
         {
           "id": "paradiso-12",
           "title": {
             "it": "Paradiso, Canto XII",
-            "en-US": "Paradiso, Canto XII"
+            "en-US": "Paradiso, Canto XII",
+            "pt-BR": "Paraíso, Canto XII"
           }
         },
         {
           "id": "paradiso-13",
           "title": {
             "it": "Paradiso, Canto XIII",
-            "en-US": "Paradiso, Canto XIII"
+            "en-US": "Paradiso, Canto XIII",
+            "pt-BR": "Paraíso, Canto XIII"
           }
         },
         {
           "id": "paradiso-14",
           "title": {
             "it": "Paradiso, Canto XIV",
-            "en-US": "Paradiso, Canto XIV"
+            "en-US": "Paradiso, Canto XIV",
+            "pt-BR": "Paraíso, Canto XIV"
           }
         },
         {
           "id": "paradiso-15",
           "title": {
             "it": "Paradiso, Canto XV",
-            "en-US": "Paradiso, Canto XV"
+            "en-US": "Paradiso, Canto XV",
+            "pt-BR": "Paraíso, Canto XV"
           }
         },
         {
           "id": "paradiso-16",
           "title": {
             "it": "Paradiso, Canto XVI",
-            "en-US": "Paradiso, Canto XVI"
+            "en-US": "Paradiso, Canto XVI",
+            "pt-BR": "Paraíso, Canto XVI"
           }
         },
         {
           "id": "paradiso-17",
           "title": {
             "it": "Paradiso, Canto XVII",
-            "en-US": "Paradiso, Canto XVII"
+            "en-US": "Paradiso, Canto XVII",
+            "pt-BR": "Paraíso, Canto XVII"
           }
         },
         {
           "id": "paradiso-18",
           "title": {
             "it": "Paradiso, Canto XVIII",
-            "en-US": "Paradiso, Canto XVIII"
+            "en-US": "Paradiso, Canto XVIII",
+            "pt-BR": "Paraíso, Canto XVIII"
           }
         },
         {
           "id": "paradiso-19",
           "title": {
             "it": "Paradiso, Canto XIX",
-            "en-US": "Paradiso, Canto XIX"
+            "en-US": "Paradiso, Canto XIX",
+            "pt-BR": "Paraíso, Canto XIX"
           }
         },
         {
           "id": "paradiso-20",
           "title": {
             "it": "Paradiso, Canto XX",
-            "en-US": "Paradiso, Canto XX"
+            "en-US": "Paradiso, Canto XX",
+            "pt-BR": "Paraíso, Canto XX"
           }
         },
         {
           "id": "paradiso-21",
           "title": {
             "it": "Paradiso, Canto XXI",
-            "en-US": "Paradiso, Canto XXI"
+            "en-US": "Paradiso, Canto XXI",
+            "pt-BR": "Paraíso, Canto XXI"
           }
         },
         {
           "id": "paradiso-22",
           "title": {
             "it": "Paradiso, Canto XXII",
-            "en-US": "Paradiso, Canto XXII"
+            "en-US": "Paradiso, Canto XXII",
+            "pt-BR": "Paraíso, Canto XXII"
           }
         },
         {
           "id": "paradiso-23",
           "title": {
             "it": "Paradiso, Canto XXIII",
-            "en-US": "Paradiso, Canto XXIII"
+            "en-US": "Paradiso, Canto XXIII",
+            "pt-BR": "Paraíso, Canto XXIII"
           }
         },
         {
           "id": "paradiso-24",
           "title": {
             "it": "Paradiso, Canto XXIV",
-            "en-US": "Paradiso, Canto XXIV"
+            "en-US": "Paradiso, Canto XXIV",
+            "pt-BR": "Paraíso, Canto XXIV"
           }
         },
         {
           "id": "paradiso-25",
           "title": {
             "it": "Paradiso, Canto XXV",
-            "en-US": "Paradiso, Canto XXV"
+            "en-US": "Paradiso, Canto XXV",
+            "pt-BR": "Paraíso, Canto XXV"
           }
         },
         {
           "id": "paradiso-26",
           "title": {
             "it": "Paradiso, Canto XXVI",
-            "en-US": "Paradiso, Canto XXVI"
+            "en-US": "Paradiso, Canto XXVI",
+            "pt-BR": "Paraíso, Canto XXVI"
           }
         },
         {
           "id": "paradiso-27",
           "title": {
             "it": "Paradiso, Canto XXVII",
-            "en-US": "Paradiso, Canto XXVII"
+            "en-US": "Paradiso, Canto XXVII",
+            "pt-BR": "Paraíso, Canto XXVII"
           }
         },
         {
           "id": "paradiso-28",
           "title": {
             "it": "Paradiso, Canto XXVIII",
-            "en-US": "Paradiso, Canto XXVIII"
+            "en-US": "Paradiso, Canto XXVIII",
+            "pt-BR": "Paraíso, Canto XXVIII"
           }
         },
         {
           "id": "paradiso-29",
           "title": {
             "it": "Paradiso, Canto XXIX",
-            "en-US": "Paradiso, Canto XXIX"
+            "en-US": "Paradiso, Canto XXIX",
+            "pt-BR": "Paraíso, Canto XXIX"
           }
         },
         {
           "id": "paradiso-30",
           "title": {
             "it": "Paradiso, Canto XXX",
-            "en-US": "Paradiso, Canto XXX"
+            "en-US": "Paradiso, Canto XXX",
+            "pt-BR": "Paraíso, Canto XXX"
           }
         },
         {
           "id": "paradiso-31",
           "title": {
             "it": "Paradiso, Canto XXXI",
-            "en-US": "Paradiso, Canto XXXI"
+            "en-US": "Paradiso, Canto XXXI",
+            "pt-BR": "Paraíso, Canto XXXI"
           }
         },
         {
           "id": "paradiso-32",
           "title": {
             "it": "Paradiso, Canto XXXII",
-            "en-US": "Paradiso, Canto XXXII"
+            "en-US": "Paradiso, Canto XXXII",
+            "pt-BR": "Paraíso, Canto XXXII"
           }
         },
         {
           "id": "paradiso-33",
           "title": {
             "it": "Paradiso, Canto XXXIII",
-            "en-US": "Paradiso, Canto XXXIII"
+            "en-US": "Paradiso, Canto XXXIII",
+            "pt-BR": "Paraíso, Canto XXXIII"
           }
         }
       ]
