@@ -18,13 +18,19 @@
   },
   "composed": 1650,
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "olier/opuscules",
   "editions": {
     "fr-FR": {
       "editor": "Jacques-Paul Migne",
       "year": 1856
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,103 +47,120 @@
     {
       "id": "memoires-01",
       "title": {
-        "fr-FR": "Extraits des Mémoires, partie 1"
+        "fr-FR": "Extraits des Mémoires, partie 1",
+        "pt-BR": "Extratos das Memórias, parte 1"
       }
     },
     {
       "id": "memoires-02",
       "title": {
-        "fr-FR": "Extraits des Mémoires, partie 2"
+        "fr-FR": "Extraits des Mémoires, partie 2",
+        "pt-BR": "Extratos das Memórias, parte 2"
       }
     },
     {
       "id": "memoires-03",
       "title": {
-        "fr-FR": "Extraits des Mémoires, partie 3"
+        "fr-FR": "Extraits des Mémoires, partie 3",
+        "pt-BR": "Extratos das Memórias, parte 3"
       }
     },
     {
       "id": "memoires-04",
       "title": {
-        "fr-FR": "Extraits des Mémoires, partie 4"
+        "fr-FR": "Extraits des Mémoires, partie 4",
+        "pt-BR": "Extratos das Memórias, parte 4"
       }
     },
     {
       "id": "memoires-05",
       "title": {
-        "fr-FR": "Extraits des Mémoires, partie 5"
+        "fr-FR": "Extraits des Mémoires, partie 5",
+        "pt-BR": "Extratos das Memórias, parte 5"
       }
     },
     {
       "id": "memoires-06",
       "title": {
-        "fr-FR": "Extraits des Mémoires, partie 6"
+        "fr-FR": "Extraits des Mémoires, partie 6",
+        "pt-BR": "Extratos das Memórias, parte 6"
       }
     },
     {
       "id": "memoires-07",
       "title": {
-        "fr-FR": "Extraits des Mémoires, partie 7"
+        "fr-FR": "Extraits des Mémoires, partie 7",
+        "pt-BR": "Extratos das Memórias, parte 7"
       }
     },
     {
       "id": "esprit-directeur-00",
       "title": {
-        "fr-FR": "L’esprit d’un directeur des âmes"
+        "fr-FR": "L’esprit d’un directeur des âmes",
+        "pt-BR": "O espírito de um diretor de almas"
       }
     },
     {
       "id": "esprit-directeur-01",
       "title": {
-        "fr-FR": "L’esprit d’un directeur, article 1"
+        "fr-FR": "L’esprit d’un directeur, article 1",
+        "pt-BR": "O espírito de um diretor, artigo 1"
       }
     },
     {
       "id": "esprit-directeur-02",
       "title": {
-        "fr-FR": "L’esprit d’un directeur, article 2"
+        "fr-FR": "L’esprit d’un directeur, article 2",
+        "pt-BR": "O espírito de um diretor, artigo 2"
       }
     },
     {
       "id": "esprit-directeur-03",
       "title": {
-        "fr-FR": "L’esprit d’un directeur, article 3"
+        "fr-FR": "L’esprit d’un directeur, article 3",
+        "pt-BR": "O espírito de um diretor, artigo 3"
       }
     },
     {
       "id": "esprit-directeur-04",
       "title": {
-        "fr-FR": "L’esprit d’un directeur, article 4"
+        "fr-FR": "L’esprit d’un directeur, article 4",
+        "pt-BR": "O espírito de um diretor, artigo 4"
       }
     },
     {
       "id": "esprit-directeur-05",
       "title": {
-        "fr-FR": "L’esprit d’un directeur, article 5"
+        "fr-FR": "L’esprit d’un directeur, article 5",
+        "pt-BR": "O espírito de um diretor, artigo 5"
       }
     },
     {
       "id": "esprit-directeur-06",
       "title": {
-        "fr-FR": "L’esprit d’un directeur, article 6"
+        "fr-FR": "L’esprit d’un directeur, article 6",
+        "pt-BR": "O espírito de um diretor, artigo 6"
       }
     },
     {
       "id": "esprit-directeur-07",
       "title": {
-        "fr-FR": "L’esprit d’un directeur, article 7"
+        "fr-FR": "L’esprit d’un directeur, article 7",
+        "pt-BR": "O espírito de um diretor, artigo 7"
       }
     },
     {
       "id": "regles-avis-examen-01",
       "title": {
-        "fr-FR": "Règles, avis et examen sur les vertus, partie 1"
+        "fr-FR": "Règles, avis et examen sur les vertus, partie 1",
+        "pt-BR": "Regras, avisos e exame sobre as virtudes, parte 1"
       }
     },
     {
       "id": "regles-avis-examen-02",
       "title": {
-        "fr-FR": "Règles, avis et examen sur les vertus, partie 2"
+        "fr-FR": "Règles, avis et examen sur les vertus, partie 2",
+        "pt-BR": "Regras, avisos e exame sobre as virtudes, parte 2"
       }
     }
   ]
