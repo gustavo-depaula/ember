@@ -15,13 +15,19 @@
   },
   "composed": 1877,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "manning/miscellanies",
   "editions": {
     "en-US": {
       "editor": "Henry Edward Manning (London: Burns and Oates, 1877)",
       "year": 1877
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,73 +44,85 @@
     {
       "id": "essay-1",
       "title": {
-        "en-US": "I. Roma Eterna"
+        "en-US": "I. Roma Eterna",
+        "pt-BR": "I. Roma Eterna"
       }
     },
     {
       "id": "essay-2",
       "title": {
-        "en-US": "II. The Work and the Wants of the Catholic Church in England"
+        "en-US": "II. The Work and the Wants of the Catholic Church in England",
+        "pt-BR": "II. A Obra e as Necessidades da Igreja Católica na Inglaterra"
       }
     },
     {
       "id": "essay-3",
       "title": {
-        "en-US": "III. On the Subjects Proper to the Academia"
+        "en-US": "III. On the Subjects Proper to the Academia",
+        "pt-BR": "III. Sobre os Temas Próprios da Academia"
       }
     },
     {
       "id": "essay-4",
       "title": {
-        "en-US": "IV. Father Faber"
+        "en-US": "IV. Father Faber",
+        "pt-BR": "IV. O Padre Faber"
       }
     },
     {
       "id": "essay-5",
       "title": {
-        "en-US": "V. The Visit of Garibaldi to England"
+        "en-US": "V. The Visit of Garibaldi to England",
+        "pt-BR": "V. A Visita de Garibaldi à Inglaterra"
       }
     },
     {
       "id": "essay-6",
       "title": {
-        "en-US": "VI. Cardinal Wiseman"
+        "en-US": "VI. Cardinal Wiseman",
+        "pt-BR": "VI. O Cardeal Wiseman"
       }
     },
     {
       "id": "essay-7",
       "title": {
-        "en-US": "VII. Inaugural Address"
+        "en-US": "VII. Inaugural Address",
+        "pt-BR": "VII. Discurso Inaugural"
       }
     },
     {
       "id": "essay-8",
       "title": {
-        "en-US": "VIII. French Infidelity"
+        "en-US": "VIII. French Infidelity",
+        "pt-BR": "VIII. A Incredulidade Francesa"
       }
     },
     {
       "id": "essay-9",
       "title": {
-        "en-US": "IX. Ireland"
+        "en-US": "IX. Ireland",
+        "pt-BR": "IX. A Irlanda"
       }
     },
     {
       "id": "essay-10",
       "title": {
-        "en-US": "X. Inaugural Address"
+        "en-US": "X. Inaugural Address",
+        "pt-BR": "X. Discurso Inaugural"
       }
     },
     {
       "id": "essay-11",
       "title": {
-        "en-US": "XI. On Progress"
+        "en-US": "XI. On Progress",
+        "pt-BR": "XI. Sobre o Progresso"
       }
     },
     {
       "id": "essay-12",
       "title": {
-        "en-US": "XII. The Daemon of Socrates"
+        "en-US": "XII. The Daemon of Socrates",
+        "pt-BR": "XII. O Demônio de Sócrates"
       }
     }
   ]
