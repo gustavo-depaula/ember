@@ -18,13 +18,19 @@
   },
   "composed": "1700",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/instructions-sur-les-promesses-de-l-eglise",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,55 +47,64 @@
     {
       "id": "instruction-1",
       "title": {
-        "fr-FR": "Instruction pastorale sur les promesses de l’Église"
+        "fr-FR": "Instruction pastorale sur les promesses de l’Église",
+        "pt-BR": "Instrução pastoral sobre as promessas da Igreja"
       }
     },
     {
       "id": "instruction-2",
       "title": {
-        "fr-FR": "Seconde instruction pastorale sur les promesses de Jésus-Christ à son Église"
+        "fr-FR": "Seconde instruction pastorale sur les promesses de Jésus-Christ à son Église",
+        "pt-BR": "Segunda instrução pastoral sobre as promessas de Jesus Cristo à sua Igreja"
       },
       "children": [
         {
           "id": "instruction-2-sec-0",
           "title": {
-            "fr-FR": "Seconde instruction pastorale sur les promesses de Jésus-Christ à son Église"
+            "fr-FR": "Seconde instruction pastorale sur les promesses de Jésus-Christ à son Église",
+            "pt-BR": "Segunda instrução pastoral sobre as promessas de Jesus Cristo à sua Igreja"
           }
         },
         {
           "id": "instruction-2-sec-001",
           "title": {
-            "fr-FR": "Remarques Sur le Traité du ministre, et premièrement sur ce qu'il autorise le schisme"
+            "fr-FR": "Remarques Sur le Traité du ministre, et premièrement sur ce qu'il autorise le schisme",
+            "pt-BR": "Observações sobre o tratado do ministro, e primeiramente sobre o fato de ele autorizar o cisma"
           }
         },
         {
           "id": "instruction-2-sec-002",
           "title": {
-            "fr-FR": "Remarques Sur Le Fait De Paschase Radbert, Où le ministre tâche de marquer une innovation positive"
+            "fr-FR": "Remarques Sur Le Fait De Paschase Radbert, Où le ministre tâche de marquer une innovation positive",
+            "pt-BR": "Observações sobre o caso de Pascásio Radberto, em que o ministro procura assinalar uma inovação positiva"
           }
         },
         {
           "id": "instruction-2-sec-003",
           "title": {
-            "fr-FR": "Remarques sur le fait des grecs"
+            "fr-FR": "Remarques sur le fait des grecs",
+            "pt-BR": "Observações sobre o caso dos gregos"
           }
         },
         {
           "id": "instruction-2-sec-004",
           "title": {
-            "fr-FR": "Remarques sur l'histoire de l'arianisme"
+            "fr-FR": "Remarques sur l'histoire de l'arianisme",
+            "pt-BR": "Observações sobre a história do arianismo"
           }
         },
         {
           "id": "instruction-2-sec-005",
           "title": {
-            "fr-FR": "Réponse A diverses calomnies qu'on nous fait sur l'Ecriture et sur d'autres points"
+            "fr-FR": "Réponse A diverses calomnies qu'on nous fait sur l'Ecriture et sur d'autres points",
+            "pt-BR": "Resposta a diversas calúnias que nos levantam sobre a Escritura e sobre outros pontos"
           }
         },
         {
           "id": "instruction-2-sec-006",
           "title": {
-            "fr-FR": "Conclusion et abrégé de tout ce discours"
+            "fr-FR": "Conclusion et abrégé de tout ce discours",
+            "pt-BR": "Conclusão e resumo de todo este discurso"
           }
         }
       ]
