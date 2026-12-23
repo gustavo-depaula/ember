@@ -18,13 +18,19 @@
   },
   "composed": "c. 709-716",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bede/super-epistolas-catholicas",
   "editions": {
     "la": {
       "editor": "Migne, Patrologia Latina 91-93 (1862-1863), after Giles (1843-44)",
       "year": 1862
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -45,28 +51,32 @@
       "id": "u01",
       "title": {
         "la": "Epistola Iacobi",
-        "en-US": "Epistle of James"
+        "en-US": "Epistle of James",
+        "pt-BR": "Epístola de Tiago"
       }
     },
     {
       "id": "u02",
       "title": {
         "la": "Epistola I Petri",
-        "en-US": "First Epistle of Peter"
+        "en-US": "First Epistle of Peter",
+        "pt-BR": "Primeira Epístola de Pedro"
       }
     },
     {
       "id": "u03",
       "title": {
         "la": "Epistola II Petri",
-        "en-US": "Second Epistle of Peter"
+        "en-US": "Second Epistle of Peter",
+        "pt-BR": "Segunda Epístola de Pedro"
       }
     },
     {
       "id": "u04",
       "title": {
         "la": "Epistolae Ioannis et epistola Iudae",
-        "en-US": "Epistles of John and Epistle of Jude"
+        "en-US": "Epistles of John and Epistle of Jude",
+        "pt-BR": "Epístolas de João e Epístola de Judas"
       }
     }
   ]
