@@ -15,13 +15,19 @@
   },
   "composed": "1849-1862",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "faber/hymns",
   "editions": {
     "en-US": {
       "editor": "Fr. Frederick William Faber (Father Faber's Hymns, New York: P. J. Kenedy / Murphy)",
       "year": 1880
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -45,109 +51,127 @@
         {
           "id": "hymn-001",
           "title": {
-            "en-US": "1. The Unity of God"
+            "en-US": "1. The Unity of God",
+            "pt-BR": "1. A Unidade de Deus"
           }
         },
         {
           "id": "hymn-002",
           "title": {
-            "en-US": "2. The Holy Trinity"
+            "en-US": "2. The Holy Trinity",
+            "pt-BR": "2. A Santíssima Trindade"
           }
         },
         {
           "id": "hymn-003",
           "title": {
-            "en-US": "3. Majesty Divine"
+            "en-US": "3. Majesty Divine",
+            "pt-BR": "3. Majestade Divina"
           }
         },
         {
           "id": "hymn-004",
           "title": {
-            "en-US": "4. God"
+            "en-US": "4. God",
+            "pt-BR": "4. Deus"
           }
         },
         {
           "id": "hymn-005",
           "title": {
-            "en-US": "5. The Eternity of God"
+            "en-US": "5. The Eternity of God",
+            "pt-BR": "5. A Eternidade de Deus"
           }
         },
         {
           "id": "hymn-006",
           "title": {
-            "en-US": "6. The Greatness of God"
+            "en-US": "6. The Greatness of God",
+            "pt-BR": "6. A Grandeza de Deus"
           }
         },
         {
           "id": "hymn-007",
           "title": {
-            "en-US": "7. The Will of God"
+            "en-US": "7. The Will of God",
+            "pt-BR": "7. A Vontade de Deus"
           }
         },
         {
           "id": "hymn-008",
           "title": {
-            "en-US": "8. The Eternal Father"
+            "en-US": "8. The Eternal Father",
+            "pt-BR": "8. O Pai Eterno"
           }
         },
         {
           "id": "hymn-009",
           "title": {
-            "en-US": "9. Our Heavenly Father"
+            "en-US": "9. Our Heavenly Father",
+            "pt-BR": "9. Nosso Pai Celeste"
           }
         },
         {
           "id": "hymn-010",
           "title": {
-            "en-US": "10. My Father"
+            "en-US": "10. My Father",
+            "pt-BR": "10. Meu Pai"
           }
         },
         {
           "id": "hymn-011",
           "title": {
-            "en-US": "11. The God of My Childhood"
+            "en-US": "11. The God of My Childhood",
+            "pt-BR": "11. O Deus da Minha Infância"
           }
         },
         {
           "id": "hymn-012",
           "title": {
-            "en-US": "12. The Eternal Word"
+            "en-US": "12. The Eternal Word",
+            "pt-BR": "12. O Verbo Eterno"
           }
         },
         {
           "id": "hymn-013",
           "title": {
-            "en-US": "13. Jesus is God"
+            "en-US": "13. Jesus is God",
+            "pt-BR": "13. Jesus é Deus"
           }
         },
         {
           "id": "hymn-014",
           "title": {
-            "en-US": "14. Jesus, My God and My All"
+            "en-US": "14. Jesus, My God and My All",
+            "pt-BR": "14. Jesus, Meu Deus e Meu Tudo"
           }
         },
         {
           "id": "hymn-015",
           "title": {
-            "en-US": "15. The Eternal Spirit"
+            "en-US": "15. The Eternal Spirit",
+            "pt-BR": "15. O Espírito Eterno"
           }
         },
         {
           "id": "hymn-016",
           "title": {
-            "en-US": "16. Veni Creator"
+            "en-US": "16. Veni Creator",
+            "pt-BR": "16. Veni Creator"
           }
         },
         {
           "id": "hymn-017",
           "title": {
-            "en-US": "17. Veni Sancte Spiritus"
+            "en-US": "17. Veni Sancte Spiritus",
+            "pt-BR": "17. Veni Sancte Spiritus"
           }
         },
         {
           "id": "hymn-018",
           "title": {
-            "en-US": "18. Holy Ghost, Come Down upon Thy Children"
+            "en-US": "18. Holy Ghost, Come Down upon Thy Children",
+            "pt-BR": "18. Espírito Santo, Descei sobre os Vossos Filhos"
           }
         }
       ]
@@ -162,115 +186,134 @@
         {
           "id": "hymn-019",
           "title": {
-            "en-US": "19. The Life of Our Lord"
+            "en-US": "19. The Life of Our Lord",
+            "pt-BR": "19. A Vida de Nosso Senhor"
           }
         },
         {
           "id": "hymn-020",
           "title": {
-            "en-US": "20. Christmas Night"
+            "en-US": "20. Christmas Night",
+            "pt-BR": "20. Noite de Natal"
           }
         },
         {
           "id": "hymn-021",
           "title": {
-            "en-US": "21. The Infant Jesus"
+            "en-US": "21. The Infant Jesus",
+            "pt-BR": "21. O Menino Jesus"
           }
         },
         {
           "id": "hymn-022",
           "title": {
-            "en-US": "22. The Three Kings"
+            "en-US": "22. The Three Kings",
+            "pt-BR": "22. Os Três Reis"
           }
         },
         {
           "id": "hymn-023",
           "title": {
-            "en-US": "23. The Purification"
+            "en-US": "23. The Purification",
+            "pt-BR": "23. A Purificação"
           }
         },
         {
           "id": "hymn-024",
           "title": {
-            "en-US": "24. Lent"
+            "en-US": "24. Lent",
+            "pt-BR": "24. Quaresma"
           }
         },
         {
           "id": "hymn-025",
           "title": {
-            "en-US": "25. The Agony"
+            "en-US": "25. The Agony",
+            "pt-BR": "25. A Agonia"
           }
         },
         {
           "id": "hymn-026",
           "title": {
-            "en-US": "26. Jesus Crucified"
+            "en-US": "26. Jesus Crucified",
+            "pt-BR": "26. Jesus Crucificado"
           }
         },
         {
           "id": "hymn-027",
           "title": {
-            "en-US": "27. The Precious Blood"
+            "en-US": "27. The Precious Blood",
+            "pt-BR": "27. O Preciosíssimo Sangue"
           }
         },
         {
           "id": "hymn-028",
           "title": {
-            "en-US": "28. Blood is the Price of Heaven"
+            "en-US": "28. Blood is the Price of Heaven",
+            "pt-BR": "28. O Sangue é o Preço do Céu"
           }
         },
         {
           "id": "hymn-029",
           "title": {
-            "en-US": "29. We Come to Thee, Sweet Saviour"
+            "en-US": "29. We Come to Thee, Sweet Saviour",
+            "pt-BR": "29. Vimos a Vós, Doce Salvador"
           }
         },
         {
           "id": "hymn-030",
           "title": {
-            "en-US": "30. The Descent of Jesus to Limbus"
+            "en-US": "30. The Descent of Jesus to Limbus",
+            "pt-BR": "30. A Descida de Jesus ao Limbo"
           }
         },
         {
           "id": "hymn-031",
           "title": {
-            "en-US": "31. Jesus Risen"
+            "en-US": "31. Jesus Risen",
+            "pt-BR": "31. Jesus Ressuscitado"
           }
         },
         {
           "id": "hymn-032",
           "title": {
-            "en-US": "32. The Apparition of Jesus to our Blessed Lady"
+            "en-US": "32. The Apparition of Jesus to our Blessed Lady",
+            "pt-BR": "32. A Aparição de Jesus a Nossa Senhora"
           }
         },
         {
           "id": "hymn-033",
           "title": {
-            "en-US": "33. The Ascension"
+            "en-US": "33. The Ascension",
+            "pt-BR": "33. A Ascensão"
           }
         },
         {
           "id": "hymn-034",
           "title": {
-            "en-US": "34. Pentecost"
+            "en-US": "34. Pentecost",
+            "pt-BR": "34. Pentecostes"
           }
         },
         {
           "id": "hymn-035",
           "title": {
-            "en-US": "35. The Descent of the Holy Ghost"
+            "en-US": "35. The Descent of the Holy Ghost",
+            "pt-BR": "35. A Descida do Espírito Santo"
           }
         },
         {
           "id": "hymn-036",
           "title": {
-            "en-US": "36. Corpus Christi"
+            "en-US": "36. Corpus Christi",
+            "pt-BR": "36. Corpus Christi"
           }
         },
         {
           "id": "hymn-037",
           "title": {
-            "en-US": "37. The Sacred Heart"
+            "en-US": "37. The Sacred Heart",
+            "pt-BR": "37. O Sagrado Coração"
           }
         }
       ]
@@ -285,163 +328,190 @@
         {
           "id": "hymn-038",
           "title": {
-            "en-US": "38. To our Blessed Lady"
+            "en-US": "38. To our Blessed Lady",
+            "pt-BR": "38. A Nossa Senhora"
           }
         },
         {
           "id": "hymn-039",
           "title": {
-            "en-US": "39. The Immaculate Conception"
+            "en-US": "39. The Immaculate Conception",
+            "pt-BR": "39. A Imaculada Conceição"
           }
         },
         {
           "id": "hymn-040",
           "title": {
-            "en-US": "40. Sine Labe Originali Concepta"
+            "en-US": "40. Sine Labe Originali Concepta",
+            "pt-BR": "40. Sine Labe Originali Concepta"
           }
         },
         {
           "id": "hymn-041",
           "title": {
-            "en-US": "41. Immaculate! Immaculate!"
+            "en-US": "41. Immaculate! Immaculate!",
+            "pt-BR": "41. Imaculada! Imaculada!"
           }
         },
         {
           "id": "hymn-042",
           "title": {
-            "en-US": "42. The Nativity of our Lady"
+            "en-US": "42. The Nativity of our Lady",
+            "pt-BR": "42. A Natividade de Nossa Senhora"
           }
         },
         {
           "id": "hymn-043",
           "title": {
-            "en-US": "43. Our Lady's Presentation"
+            "en-US": "43. Our Lady's Presentation",
+            "pt-BR": "43. A Apresentação de Nossa Senhora"
           }
         },
         {
           "id": "hymn-044",
           "title": {
-            "en-US": "44. Our Lady's Expectation"
+            "en-US": "44. Our Lady's Expectation",
+            "pt-BR": "44. A Expectação de Nossa Senhora"
           }
         },
         {
           "id": "hymn-045",
           "title": {
-            "en-US": "45. The Happy Gate of Heaven"
+            "en-US": "45. The Happy Gate of Heaven",
+            "pt-BR": "45. A Ditosa Porta do Céu"
           }
         },
         {
           "id": "hymn-046",
           "title": {
-            "en-US": "46. The Dolors of our Lady"
+            "en-US": "46. The Dolors of our Lady",
+            "pt-BR": "46. As Dores de Nossa Senhora"
           }
         },
         {
           "id": "hymn-047",
           "title": {
-            "en-US": "47. The Assumption"
+            "en-US": "47. The Assumption",
+            "pt-BR": "47. A Assunção"
           }
         },
         {
           "id": "hymn-048",
           "title": {
-            "en-US": "48. Mary, our Mother, Reigns on High"
+            "en-US": "48. Mary, our Mother, Reigns on High",
+            "pt-BR": "48. Maria, Nossa Mãe, Reina nas Alturas"
           }
         },
         {
           "id": "hymn-049",
           "title": {
-            "en-US": "49. The Grandeurs of Mary"
+            "en-US": "49. The Grandeurs of Mary",
+            "pt-BR": "49. As Grandezas de Maria"
           }
         },
         {
           "id": "hymn-050",
           "title": {
-            "en-US": "50. The Immaculate Heart of Mary"
+            "en-US": "50. The Immaculate Heart of Mary",
+            "pt-BR": "50. O Imaculado Coração de Maria"
           }
         },
         {
           "id": "hymn-051",
           "title": {
-            "en-US": "51. Month of May"
+            "en-US": "51. Month of May",
+            "pt-BR": "51. Mês de Maio"
           }
         },
         {
           "id": "hymn-052",
           "title": {
-            "en-US": "52. Oh! Balmy and Bright"
+            "en-US": "52. Oh! Balmy and Bright",
+            "pt-BR": "52. Oh! Suave e Radiante"
           }
         },
         {
           "id": "hymn-053",
           "title": {
-            "en-US": "53. Mary, the Flower of Heaven"
+            "en-US": "53. Mary, the Flower of Heaven",
+            "pt-BR": "53. Maria, a Flor do Céu"
           }
         },
         {
           "id": "hymn-054",
           "title": {
-            "en-US": "54. Sweet Mother-maid"
+            "en-US": "54. Sweet Mother-maid",
+            "pt-BR": "54. Doce Mãe e Virgem"
           }
         },
         {
           "id": "hymn-055",
           "title": {
-            "en-US": "55. Consolatrix Afflictorum"
+            "en-US": "55. Consolatrix Afflictorum",
+            "pt-BR": "55. Consolatrix Afflictorum"
           }
         },
         {
           "id": "hymn-056",
           "title": {
-            "en-US": "56. The Queen of Purgatory"
+            "en-US": "56. The Queen of Purgatory",
+            "pt-BR": "56. A Rainha do Purgatório"
           }
         },
         {
           "id": "hymn-057",
           "title": {
-            "en-US": "57. For our Lady's Minor Feasts"
+            "en-US": "57. For our Lady's Minor Feasts",
+            "pt-BR": "57. Para as Festas Menores de Nossa Senhora"
           }
         },
         {
           "id": "hymn-058",
           "title": {
-            "en-US": "58. A Daily Hymn to Mary"
+            "en-US": "58. A Daily Hymn to Mary",
+            "pt-BR": "58. Hino Diário a Maria"
           }
         },
         {
           "id": "hymn-059",
           "title": {
-            "en-US": "59. The Orphan's Consecration to Mary"
+            "en-US": "59. The Orphan's Consecration to Mary",
+            "pt-BR": "59. A Consagração do Órfão a Maria"
           }
         },
         {
           "id": "hymn-060",
           "title": {
-            "en-US": "60. Saint Joseph"
+            "en-US": "60. Saint Joseph",
+            "pt-BR": "60. São José"
           }
         },
         {
           "id": "hymn-061",
           "title": {
-            "en-US": "61. The Patronage of Saint Joseph"
+            "en-US": "61. The Patronage of Saint Joseph",
+            "pt-BR": "61. O Patrocínio de São José"
           }
         },
         {
           "id": "hymn-062",
           "title": {
-            "en-US": "62. Saint Joseph our Father"
+            "en-US": "62. Saint Joseph our Father",
+            "pt-BR": "62. São José, Nosso Pai"
           }
         },
         {
           "id": "hymn-063",
           "title": {
-            "en-US": "63. The Holy Family"
+            "en-US": "63. The Holy Family",
+            "pt-BR": "63. A Sagrada Família"
           }
         },
         {
           "id": "hymn-064",
           "title": {
-            "en-US": "64. The Banner of the Holy Family"
+            "en-US": "64. The Banner of the Holy Family",
+            "pt-BR": "64. O Estandarte da Sagrada Família"
           }
         }
       ]
@@ -456,151 +526,176 @@
         {
           "id": "hymn-065",
           "title": {
-            "en-US": "65. The Creation of the Angels"
+            "en-US": "65. The Creation of the Angels",
+            "pt-BR": "65. A Criação dos Anjos"
           }
         },
         {
           "id": "hymn-066",
           "title": {
-            "en-US": "66. Saint Michael"
+            "en-US": "66. Saint Michael",
+            "pt-BR": "66. São Miguel"
           }
         },
         {
           "id": "hymn-067",
           "title": {
-            "en-US": "67. Saint Gabriel"
+            "en-US": "67. Saint Gabriel",
+            "pt-BR": "67. São Gabriel"
           }
         },
         {
           "id": "hymn-068",
           "title": {
-            "en-US": "68. Saint Raphael"
+            "en-US": "68. Saint Raphael",
+            "pt-BR": "68. São Rafael"
           }
         },
         {
           "id": "hymn-069",
           "title": {
-            "en-US": "69. The Guardian Angel"
+            "en-US": "69. The Guardian Angel",
+            "pt-BR": "69. O Anjo da Guarda"
           }
         },
         {
           "id": "hymn-070",
           "title": {
-            "en-US": "70. Saint Peter and Saint Paul"
+            "en-US": "70. Saint Peter and Saint Paul",
+            "pt-BR": "70. São Pedro e São Paulo"
           }
         },
         {
           "id": "hymn-071",
           "title": {
-            "en-US": "71. Saint John the Evangelist"
+            "en-US": "71. Saint John the Evangelist",
+            "pt-BR": "71. São João Evangelista"
           }
         },
         {
           "id": "hymn-072",
           "title": {
-            "en-US": "72. Saint Anne"
+            "en-US": "72. Saint Anne",
+            "pt-BR": "72. Sant'Ana"
           }
         },
         {
           "id": "hymn-073",
           "title": {
-            "en-US": "73. Saint Mary Magdalene"
+            "en-US": "73. Saint Mary Magdalene",
+            "pt-BR": "73. Santa Maria Madalena"
           }
         },
         {
           "id": "hymn-074",
           "title": {
-            "en-US": "74. Saint Martha"
+            "en-US": "74. Saint Martha",
+            "pt-BR": "74. Santa Marta"
           }
         },
         {
           "id": "hymn-075",
           "title": {
-            "en-US": "75. Saint Benedict"
+            "en-US": "75. Saint Benedict",
+            "pt-BR": "75. São Bento"
           }
         },
         {
           "id": "hymn-076",
           "title": {
-            "en-US": "76. Saint Innocence"
+            "en-US": "76. Saint Innocence",
+            "pt-BR": "76. Santa Inocência"
           }
         },
         {
           "id": "hymn-077",
           "title": {
-            "en-US": "77. Saint Patrick's Day"
+            "en-US": "77. Saint Patrick's Day",
+            "pt-BR": "77. Dia de São Patrício"
           }
         },
         {
           "id": "hymn-078",
           "title": {
-            "en-US": "78. Saint Wilfrid"
+            "en-US": "78. Saint Wilfrid",
+            "pt-BR": "78. São Vilfrido"
           }
         },
         {
           "id": "hymn-079",
           "title": {
-            "en-US": "79. Saint Philip Neri"
+            "en-US": "79. Saint Philip Neri",
+            "pt-BR": "79. São Filipe Neri"
           }
         },
         {
           "id": "hymn-080",
           "title": {
-            "en-US": "80. Saint Philip in England"
+            "en-US": "80. Saint Philip in England",
+            "pt-BR": "80. São Filipe na Inglaterra"
           }
         },
         {
           "id": "hymn-081",
           "title": {
-            "en-US": "81. Saint Philip's Penitents"
+            "en-US": "81. Saint Philip's Penitents",
+            "pt-BR": "81. Os Penitentes de São Filipe"
           }
         },
         {
           "id": "hymn-082",
           "title": {
-            "en-US": "82. Saint Philip's Picture"
+            "en-US": "82. Saint Philip's Picture",
+            "pt-BR": "82. O Retrato de São Filipe"
           }
         },
         {
           "id": "hymn-083",
           "title": {
-            "en-US": "83. Saint Philip's Charity"
+            "en-US": "83. Saint Philip's Charity",
+            "pt-BR": "83. A Caridade de São Filipe"
           }
         },
         {
           "id": "hymn-084",
           "title": {
-            "en-US": "84. Saint Philip and the Middle Ages"
+            "en-US": "84. Saint Philip and the Middle Ages",
+            "pt-BR": "84. São Filipe e a Idade Média"
           }
         },
         {
           "id": "hymn-085",
           "title": {
-            "en-US": "85. Saint Philip and Saint Martin"
+            "en-US": "85. Saint Philip and Saint Martin",
+            "pt-BR": "85. São Filipe e São Martinho"
           }
         },
         {
           "id": "hymn-086",
           "title": {
-            "en-US": "86. Saint Philip's Death"
+            "en-US": "86. Saint Philip's Death",
+            "pt-BR": "86. A Morte de São Filipe"
           }
         },
         {
           "id": "hymn-087",
           "title": {
-            "en-US": "87. Saint Philip's Home"
+            "en-US": "87. Saint Philip's Home",
+            "pt-BR": "87. O Lar de São Filipe"
           }
         },
         {
           "id": "hymn-088",
           "title": {
-            "en-US": "88. Evening Hymn at the Oratory"
+            "en-US": "88. Evening Hymn at the Oratory",
+            "pt-BR": "88. Hino da Tarde no Oratório"
           }
         },
         {
           "id": "hymn-089",
           "title": {
-            "en-US": "89. Saint Vincent of Paul"
+            "en-US": "89. Saint Vincent of Paul",
+            "pt-BR": "89. São Vicente de Paulo"
           }
         }
       ]
@@ -615,223 +710,260 @@
         {
           "id": "hymn-090",
           "title": {
-            "en-US": "90. Holy Communion"
+            "en-US": "90. Holy Communion",
+            "pt-BR": "90. A Sagrada Comunhão"
           }
         },
         {
           "id": "hymn-091",
           "title": {
-            "en-US": "91. Thanksgiving after Communion"
+            "en-US": "91. Thanksgiving after Communion",
+            "pt-BR": "91. Ação de Graças depois da Comunhão"
           }
         },
         {
           "id": "hymn-092",
           "title": {
-            "en-US": "92. Flowers for the Altar"
+            "en-US": "92. Flowers for the Altar",
+            "pt-BR": "92. Flores para o Altar"
           }
         },
         {
           "id": "hymn-093",
           "title": {
-            "en-US": "93. Faith of Our Fathers"
+            "en-US": "93. Faith of Our Fathers",
+            "pt-BR": "93. Fé de Nossos Pais"
           }
         },
         {
           "id": "hymn-094",
           "title": {
-            "en-US": "94. The Thought of God"
+            "en-US": "94. The Thought of God",
+            "pt-BR": "94. O Pensamento de Deus"
           }
         },
         {
           "id": "hymn-095",
           "title": {
-            "en-US": "95. The Fear of God"
+            "en-US": "95. The Fear of God",
+            "pt-BR": "95. O Temor de Deus"
           }
         },
         {
           "id": "hymn-096",
           "title": {
-            "en-US": "96. Peevishness"
+            "en-US": "96. Peevishness",
+            "pt-BR": "96. O Mau Humor"
           }
         },
         {
           "id": "hymn-097",
           "title": {
-            "en-US": "97. Predestination"
+            "en-US": "97. Predestination",
+            "pt-BR": "97. A Predestinação"
           }
         },
         {
           "id": "hymn-098",
           "title": {
-            "en-US": "98. The Right Must Win"
+            "en-US": "98. The Right Must Win",
+            "pt-BR": "98. O Bem Há de Vencer"
           }
         },
         {
           "id": "hymn-099",
           "title": {
-            "en-US": "99. Desire of God"
+            "en-US": "99. Desire of God",
+            "pt-BR": "99. Desejo de Deus"
           }
         },
         {
           "id": "hymn-100",
           "title": {
-            "en-US": "100. School Hymn"
+            "en-US": "100. School Hymn",
+            "pt-BR": "100. Hino Escolar"
           }
         },
         {
           "id": "hymn-101",
           "title": {
-            "en-US": "101. The True Shepherd"
+            "en-US": "101. The True Shepherd",
+            "pt-BR": "101. O Verdadeiro Pastor"
           }
         },
         {
           "id": "hymn-102",
           "title": {
-            "en-US": "102. Come to Jesus"
+            "en-US": "102. Come to Jesus",
+            "pt-BR": "102. Vinde a Jesus"
           }
         },
         {
           "id": "hymn-103",
           "title": {
-            "en-US": "103. Invitation to the Mission"
+            "en-US": "103. Invitation to the Mission",
+            "pt-BR": "103. Convite à Missão"
           }
         },
         {
           "id": "hymn-104",
           "title": {
-            "en-US": "104. The Wages of Sin"
+            "en-US": "104. The Wages of Sin",
+            "pt-BR": "104. O Salário do Pecado"
           }
         },
         {
           "id": "hymn-105",
           "title": {
-            "en-US": "105. A Good Confession"
+            "en-US": "105. A Good Confession",
+            "pt-BR": "105. Uma Boa Confissão"
           }
         },
         {
           "id": "hymn-106",
           "title": {
-            "en-US": "106. The Act of Contrition"
+            "en-US": "106. The Act of Contrition",
+            "pt-BR": "106. O Ato de Contrição"
           }
         },
         {
           "id": "hymn-107",
           "title": {
-            "en-US": "107. Conversion"
+            "en-US": "107. Conversion",
+            "pt-BR": "107. Conversão"
           }
         },
         {
           "id": "hymn-108",
           "title": {
-            "en-US": "108. The Work of Grace"
+            "en-US": "108. The Work of Grace",
+            "pt-BR": "108. A Obra da Graça"
           }
         },
         {
           "id": "hymn-109",
           "title": {
-            "en-US": "109. Forgiveness of Injuries"
+            "en-US": "109. Forgiveness of Injuries",
+            "pt-BR": "109. O Perdão das Ofensas"
           }
         },
         {
           "id": "hymn-110",
           "title": {
-            "en-US": "110. The World"
+            "en-US": "110. The World",
+            "pt-BR": "110. O Mundo"
           }
         },
         {
           "id": "hymn-111",
           "title": {
-            "en-US": "111. The End of Man"
+            "en-US": "111. The End of Man",
+            "pt-BR": "111. O Fim do Homem"
           }
         },
         {
           "id": "hymn-112",
           "title": {
-            "en-US": "112. The Remembrance of Mercy"
+            "en-US": "112. The Remembrance of Mercy",
+            "pt-BR": "112. A Lembrança da Misericórdia"
           }
         },
         {
           "id": "hymn-113",
           "title": {
-            "en-US": "113. The Christian's Song on His March to Heaven"
+            "en-US": "113. The Christian's Song on His March to Heaven",
+            "pt-BR": "113. O Cântico do Cristão em Marcha para o Céu"
           }
         },
         {
           "id": "hymn-114",
           "title": {
-            "en-US": "114. Fight for Sion"
+            "en-US": "114. Fight for Sion",
+            "pt-BR": "114. Lutai por Sião"
           }
         },
         {
           "id": "hymn-115",
           "title": {
-            "en-US": "115. Perfection"
+            "en-US": "115. Perfection",
+            "pt-BR": "115. A Perfeição"
           }
         },
         {
           "id": "hymn-116",
           "title": {
-            "en-US": "116. The Gifts of God"
+            "en-US": "116. The Gifts of God",
+            "pt-BR": "116. Os Dons de Deus"
           }
         },
         {
           "id": "hymn-117",
           "title": {
-            "en-US": "117. True Love"
+            "en-US": "117. True Love",
+            "pt-BR": "117. O Verdadeiro Amor"
           }
         },
         {
           "id": "hymn-118",
           "title": {
-            "en-US": "118. Self-love"
+            "en-US": "118. Self-love",
+            "pt-BR": "118. O Amor-Próprio"
           }
         },
         {
           "id": "hymn-119",
           "title": {
-            "en-US": "119. Harsh Judgments"
+            "en-US": "119. Harsh Judgments",
+            "pt-BR": "119. Juízos Severos"
           }
         },
         {
           "id": "hymn-120",
           "title": {
-            "en-US": "120. Distractions in Prayer"
+            "en-US": "120. Distractions in Prayer",
+            "pt-BR": "120. Distrações na Oração"
           }
         },
         {
           "id": "hymn-121",
           "title": {
-            "en-US": "121. Sweetness in Prayer"
+            "en-US": "121. Sweetness in Prayer",
+            "pt-BR": "121. Doçura na Oração"
           }
         },
         {
           "id": "hymn-122",
           "title": {
-            "en-US": "122. Dryness in Prayer"
+            "en-US": "122. Dryness in Prayer",
+            "pt-BR": "122. Aridez na Oração"
           }
         },
         {
           "id": "hymn-123",
           "title": {
-            "en-US": "123. The Pain of Love"
+            "en-US": "123. The Pain of Love",
+            "pt-BR": "123. A Dor do Amor"
           }
         },
         {
           "id": "hymn-124",
           "title": {
-            "en-US": "124. Low Spirits"
+            "en-US": "124. Low Spirits",
+            "pt-BR": "124. Desânimo"
           }
         },
         {
           "id": "hymn-125",
           "title": {
-            "en-US": "125. Light in Darkness"
+            "en-US": "125. Light in Darkness",
+            "pt-BR": "125. Luz nas Trevas"
           }
         },
         {
           "id": "hymn-126",
           "title": {
-            "en-US": "126. Divine Favors"
+            "en-US": "126. Divine Favors",
+            "pt-BR": "126. Favores Divinos"
           }
         }
       ]
@@ -846,43 +978,50 @@
         {
           "id": "hymn-127",
           "title": {
-            "en-US": "127. The Unbelieving World"
+            "en-US": "127. The Unbelieving World",
+            "pt-BR": "127. O Mundo Incrédulo"
           }
         },
         {
           "id": "hymn-128",
           "title": {
-            "en-US": "128. The Old Laborer"
+            "en-US": "128. The Old Laborer",
+            "pt-BR": "128. O Velho Trabalhador"
           }
         },
         {
           "id": "hymn-129",
           "title": {
-            "en-US": "129. The Emigrant's Song"
+            "en-US": "129. The Emigrant's Song",
+            "pt-BR": "129. O Canto do Emigrante"
           }
         },
         {
           "id": "hymn-130",
           "title": {
-            "en-US": "130. Music"
+            "en-US": "130. Music",
+            "pt-BR": "130. A Música"
           }
         },
         {
           "id": "hymn-131",
           "title": {
-            "en-US": "131. The Starry Skies"
+            "en-US": "131. The Starry Skies",
+            "pt-BR": "131. Os Céus Estrelados"
           }
         },
         {
           "id": "hymn-132",
           "title": {
-            "en-US": "132. The Sorrowful World"
+            "en-US": "132. The Sorrowful World",
+            "pt-BR": "132. O Mundo Dolente"
           }
         },
         {
           "id": "hymn-133",
           "title": {
-            "en-US": "133. Autumn"
+            "en-US": "133. Autumn",
+            "pt-BR": "133. Outono"
           }
         }
       ]
@@ -897,103 +1036,120 @@
         {
           "id": "hymn-134",
           "title": {
-            "en-US": "134. The Memory of the Dead"
+            "en-US": "134. The Memory of the Dead",
+            "pt-BR": "134. A Memória dos Mortos"
           }
         },
         {
           "id": "hymn-135",
           "title": {
-            "en-US": "135. The Eternal Years"
+            "en-US": "135. The Eternal Years",
+            "pt-BR": "135. Os Anos Eternos"
           }
         },
         {
           "id": "hymn-136",
           "title": {
-            "en-US": "136. After a Death"
+            "en-US": "136. After a Death",
+            "pt-BR": "136. Depois de uma Morte"
           }
         },
         {
           "id": "hymn-137",
           "title": {
-            "en-US": "137. The Pilgrims of the Night"
+            "en-US": "137. The Pilgrims of the Night",
+            "pt-BR": "137. Os Peregrinos da Noite"
           }
         },
         {
           "id": "hymn-138",
           "title": {
-            "en-US": "138. Wishes About Death"
+            "en-US": "138. Wishes About Death",
+            "pt-BR": "138. Desejos sobre a Morte"
           }
         },
         {
           "id": "hymn-139",
           "title": {
-            "en-US": "139. The Paths of Death"
+            "en-US": "139. The Paths of Death",
+            "pt-BR": "139. Os Caminhos da Morte"
           }
         },
         {
           "id": "hymn-140",
           "title": {
-            "en-US": "140. The Length of Death"
+            "en-US": "140. The Length of Death",
+            "pt-BR": "140. A Duração da Morte"
           }
         },
         {
           "id": "hymn-141",
           "title": {
-            "en-US": "141. The House of Mourning"
+            "en-US": "141. The House of Mourning",
+            "pt-BR": "141. A Casa do Luto"
           }
         },
         {
           "id": "hymn-142",
           "title": {
-            "en-US": "142. The Violence of Grief"
+            "en-US": "142. The Violence of Grief",
+            "pt-BR": "142. A Violência da Dor"
           }
         },
         {
           "id": "hymn-143",
           "title": {
-            "en-US": "143. Deep Grief"
+            "en-US": "143. Deep Grief",
+            "pt-BR": "143. Dor Profunda"
           }
         },
         {
           "id": "hymn-144",
           "title": {
-            "en-US": "144. Grief and Loss"
+            "en-US": "144. Grief and Loss",
+            "pt-BR": "144. Dor e Perda"
           }
         },
         {
           "id": "hymn-145",
           "title": {
-            "en-US": "145. The Shadow of the Rock"
+            "en-US": "145. The Shadow of the Rock",
+            "pt-BR": "145. A Sombra da Rocha"
           }
         },
         {
           "id": "hymn-146",
           "title": {
-            "en-US": "146. A Child's Death"
+            "en-US": "146. A Child's Death",
+            "pt-BR": "146. A Morte de uma Criança"
           }
         },
         {
           "id": "hymn-147",
           "title": {
-            "en-US": "147. The Land Beyond the Sea"
+            "en-US": "147. The Land Beyond the Sea",
+            "pt-BR": "147. A Terra Além do Mar"
           }
         },
         {
           "id": "hymn-148",
           "title": {
-            "en-US": "148. The Shore of Eternity"
+            "en-US": "148. The Shore of Eternity",
+            "pt-BR": "148. A Praia da Eternidade"
           }
         },
         {
           "id": "hymn-149",
           "title": {
-            "en-US": "149. Paradise"
+            "en-US": "149. Paradise",
+            "pt-BR": "149. O Paraíso"
           }
         },
         {
           "id": "hymn-150",
           "title": {
-            "en-US": "150. Heaven"
+            "en-US": "150. Heaven",
+            "pt-BR": "150. O Céu"
           }
         }
       ]
