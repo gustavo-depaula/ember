@@ -12,19 +12,25 @@
     "pt-BR": "São Boaventura"
   },
   "description": {
-    "la": "Novem collationes de donis Spiritus Sancti, Parisiis anno 1268 habitae: de gratia, de virtutibus et donis, et de gradibus ascensus ad sapientiam. Textus ex editione Quaracchi (Opera omnia V, 1891), ex scanno OCR, sine notis criticis.",
+    "la": "Novem collationes de donis Spiritus Sancti, Parisiis anno 1268 habitae: de gratia, de virtutibus et donis, et de gradibus ascensus ad sapientiam. Textus ex editione Quaracchi (Opera omnia V, 1891), ex scanno OCR, sine notis criticis. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
     "en-US": "Nine collations on the gifts of the Holy Spirit, preached at Paris in 1268: grace, the virtues and the gifts, and the steps by which the soul rises to wisdom. The text is the Quaracchi edition (Opera omnia V, 1891) from an OCR scan, without the editors’ critical notes.",
-    "pt-BR": "Nove colações sobre os dons do Espírito Santo, pregadas em Paris em 1268."
+    "pt-BR": "Nove colações sobre os dons do Espírito Santo, pregadas em Paris em 1268: a graça, as virtudes e os dons, e os graus pelos quais a alma sobe à sabedoria. Texto da edição de Quaracchi (Opera omnia V, 1891), obtido por OCR de uma digitalização, sem as notas críticas dos editores."
   },
   "composed": "1268",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/collationes-de-septem-donis",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1891
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,55 +47,64 @@
     {
       "id": "c01",
       "title": {
-        "la": "Collatio I"
+        "la": "Collatio I",
+        "pt-BR": "Colação I"
       }
     },
     {
       "id": "c02",
       "title": {
-        "la": "Collatio II"
+        "la": "Collatio II",
+        "pt-BR": "Colação II"
       }
     },
     {
       "id": "c03",
       "title": {
-        "la": "Collatio III"
+        "la": "Collatio III",
+        "pt-BR": "Colação III"
       }
     },
     {
       "id": "c04",
       "title": {
-        "la": "Collatio IV"
+        "la": "Collatio IV",
+        "pt-BR": "Colação IV"
       }
     },
     {
       "id": "c05",
       "title": {
-        "la": "Collatio V"
+        "la": "Collatio V",
+        "pt-BR": "Colação V"
       }
     },
     {
       "id": "c06",
       "title": {
-        "la": "Collatio VI"
+        "la": "Collatio VI",
+        "pt-BR": "Colação VI"
       }
     },
     {
       "id": "c07",
       "title": {
-        "la": "Collatio VII"
+        "la": "Collatio VII",
+        "pt-BR": "Colação VII"
       }
     },
     {
       "id": "c08",
       "title": {
-        "la": "Collatio VIII"
+        "la": "Collatio VIII",
+        "pt-BR": "Colação VIII"
       }
     },
     {
       "id": "c09",
       "title": {
-        "la": "Collatio IX"
+        "la": "Collatio IX",
+        "pt-BR": "Colação IX"
       }
     }
   ]
