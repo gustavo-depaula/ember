@@ -24,7 +24,8 @@
     }
   ],
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "toc": [
     {
@@ -2974,13 +2975,21 @@
         {
           "id": "c348",
           "title": {
+            "la": "Capitulum 14",
+            "en-US": "Chapter 14",
+            "pt-BR": "Capítulo 14"
+          }
+        },
+        {
+          "id": "c349",
+          "title": {
             "la": "Capitulum 15",
             "en-US": "Chapter 15",
             "pt-BR": "Capítulo 15"
           }
         },
         {
-          "id": "c349",
+          "id": "c350",
           "title": {
             "la": "Capitulum 16",
             "en-US": "Chapter 16",
@@ -2988,7 +2997,7 @@
           }
         },
         {
-          "id": "c350",
+          "id": "c351",
           "title": {
             "la": "Capitulum 17",
             "en-US": "Chapter 17",
@@ -2996,7 +3005,7 @@
           }
         },
         {
-          "id": "c351",
+          "id": "c352",
           "title": {
             "la": "Capitulum 18",
             "en-US": "Chapter 18",
@@ -3004,7 +3013,7 @@
           }
         },
         {
-          "id": "c352",
+          "id": "c353",
           "title": {
             "la": "Capitulum 19",
             "en-US": "Chapter 19",
@@ -3012,7 +3021,7 @@
           }
         },
         {
-          "id": "c353",
+          "id": "c354",
           "title": {
             "la": "Capitulum 20",
             "en-US": "Chapter 20",
@@ -3020,19 +3029,11 @@
           }
         },
         {
-          "id": "c354",
+          "id": "c355",
           "title": {
             "la": "Capitulum 21",
             "en-US": "Chapter 21",
             "pt-BR": "Capítulo 21"
-          }
-        },
-        {
-          "id": "c355",
-          "title": {
-            "la": "Capitulum 22",
-            "en-US": "Chapter 22",
-            "pt-BR": "Capítulo 22"
           }
         },
         {
@@ -4262,5 +4263,12 @@
   ],
   "arrived": {
     "la": "2026-10-21"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
+    }
   }
 }
