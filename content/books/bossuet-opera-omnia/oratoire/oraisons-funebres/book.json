@@ -18,13 +18,19 @@
   },
   "composed": "1669–1687",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/oraisons-funebres",
   "editions": {
     "fr-FR": {
       "editor": "Recueil des oraisons funèbres, Paris, Grégoire Dupuis",
       "year": 1699
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,37 +47,43 @@
     {
       "id": "henriette-marie",
       "title": {
-        "fr-FR": "Oraison funèbre de Henriette-Marie de France, reine de la Grande-Bretagne"
+        "fr-FR": "Oraison funèbre de Henriette-Marie de France, reine de la Grande-Bretagne",
+        "pt-BR": "Oração fúnebre de Henriqueta Maria de França, rainha da Grã-Bretanha"
       }
     },
     {
       "id": "henriette-anne",
       "title": {
-        "fr-FR": "Oraison funèbre de Henriette-Anne d’Angleterre, duchesse d’Orléans"
+        "fr-FR": "Oraison funèbre de Henriette-Anne d’Angleterre, duchesse d’Orléans",
+        "pt-BR": "Oração fúnebre de Henriqueta Ana da Inglaterra, duquesa de Orléans"
       }
     },
     {
       "id": "marie-therese",
       "title": {
-        "fr-FR": "Oraison funèbre de Marie-Thérèse d’Autriche, reine de France"
+        "fr-FR": "Oraison funèbre de Marie-Thérèse d’Autriche, reine de France",
+        "pt-BR": "Oração fúnebre de Maria Teresa da Áustria, rainha da França"
       }
     },
     {
       "id": "anne-de-gonzague",
       "title": {
-        "fr-FR": "Oraison funèbre d’Anne de Gonzague de Clèves, princesse palatine"
+        "fr-FR": "Oraison funèbre d’Anne de Gonzague de Clèves, princesse palatine",
+        "pt-BR": "Oração fúnebre de Ana de Gonzaga de Clèves, princesa palatina"
       }
     },
     {
       "id": "le-tellier",
       "title": {
-        "fr-FR": "Oraison funèbre de Michel Le Tellier, chancelier de France"
+        "fr-FR": "Oraison funèbre de Michel Le Tellier, chancelier de France",
+        "pt-BR": "Oração fúnebre de Michel Le Tellier, chanceler da França"
       }
     },
     {
       "id": "conde",
       "title": {
-        "fr-FR": "Oraison funèbre de Louis de Bourbon, prince de Condé"
+        "fr-FR": "Oraison funèbre de Louis de Bourbon, prince de Condé",
+        "pt-BR": "Oração fúnebre de Luís de Bourbon, príncipe de Condé"
       }
     }
   ],
