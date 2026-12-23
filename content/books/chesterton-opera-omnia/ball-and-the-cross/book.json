@@ -15,13 +15,19 @@
   },
   "composed": "1909",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "chesterton/ball-and-the-cross",
   "editions": {
     "en-US": {
       "editor": "Wells Gardner, Darton & Co.",
       "year": 1910
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,121 +44,141 @@
     {
       "id": "ch01-a-discussion-somewhat-in-the-air",
       "title": {
-        "en-US": "I. A Discussion Somewhat in the Air"
+        "en-US": "I. A Discussion Somewhat in the Air",
+        "pt-BR": "I. Uma discussão um tanto no ar"
       }
     },
     {
       "id": "ch02-the-religion-of-the-stipendiary-magistrate",
       "title": {
-        "en-US": "II. The Religion of the Stipendiary Magistrate"
+        "en-US": "II. The Religion of the Stipendiary Magistrate",
+        "pt-BR": "II. A religião do magistrado assalariado"
       }
     },
     {
       "id": "ch03-some-old-curiosities",
       "title": {
-        "en-US": "III. Some Old Curiosities"
+        "en-US": "III. Some Old Curiosities",
+        "pt-BR": "III. Algumas velhas curiosidades"
       }
     },
     {
       "id": "ch04-a-discussion-at-dawn",
       "title": {
-        "en-US": "IV. A Discussion at Dawn"
+        "en-US": "IV. A Discussion at Dawn",
+        "pt-BR": "IV. Uma discussão ao amanhecer"
       }
     },
     {
       "id": "ch05-the-peacemaker",
       "title": {
-        "en-US": "V. The Peacemaker"
+        "en-US": "V. The Peacemaker",
+        "pt-BR": "V. O pacificador"
       }
     },
     {
       "id": "ch06-the-other-philosopher",
       "title": {
-        "en-US": "VI. The Other Philosopher"
+        "en-US": "VI. The Other Philosopher",
+        "pt-BR": "VI. O outro filósofo"
       }
     },
     {
       "id": "ch07-the-village-of-grassley-in-the-hole",
       "title": {
-        "en-US": "VII. The Village of Grassley-in-the-hole"
+        "en-US": "VII. The Village of Grassley-in-the-hole",
+        "pt-BR": "VII. A aldeia de Grassley-in-the-hole"
       }
     },
     {
       "id": "ch08-an-interlude-of-argument",
       "title": {
-        "en-US": "VIII. An Interlude of Argument"
+        "en-US": "VIII. An Interlude of Argument",
+        "pt-BR": "VIII. Um interlúdio de argumentação"
       }
     },
     {
       "id": "ch09-the-strange-lady",
       "title": {
-        "en-US": "IX. The Strange Lady"
+        "en-US": "IX. The Strange Lady",
+        "pt-BR": "IX. A dama estranha"
       }
     },
     {
       "id": "ch10-the-swords-rejoined",
       "title": {
-        "en-US": "X. The Swords Rejoined"
+        "en-US": "X. The Swords Rejoined",
+        "pt-BR": "X. As espadas se cruzam de novo"
       }
     },
     {
       "id": "ch11-a-scandal-in-the-village",
       "title": {
-        "en-US": "XI. A Scandal in the Village"
+        "en-US": "XI. A Scandal in the Village",
+        "pt-BR": "XI. Um escândalo na aldeia"
       }
     },
     {
       "id": "ch12-the-desert-island",
       "title": {
-        "en-US": "XII. The Desert Island"
+        "en-US": "XII. The Desert Island",
+        "pt-BR": "XII. A ilha deserta"
       }
     },
     {
       "id": "ch13-the-garden-of-peace",
       "title": {
-        "en-US": "XIII. The Garden of Peace"
+        "en-US": "XIII. The Garden of Peace",
+        "pt-BR": "XIII. O jardim da paz"
       }
     },
     {
       "id": "ch14-a-museum-of-souls",
       "title": {
-        "en-US": "XIV. A Museum of Souls"
+        "en-US": "XIV. A Museum of Souls",
+        "pt-BR": "XIV. Um museu de almas"
       }
     },
     {
       "id": "ch15-the-dream-of-macian",
       "title": {
-        "en-US": "XV. The Dream of Macian"
+        "en-US": "XV. The Dream of Macian",
+        "pt-BR": "XV. O sonho de MacIan"
       }
     },
     {
       "id": "ch16-the-dream-of-turnbull",
       "title": {
-        "en-US": "XVI. The Dream of Turnbull"
+        "en-US": "XVI. The Dream of Turnbull",
+        "pt-BR": "XVI. O sonho de Turnbull"
       }
     },
     {
       "id": "ch17-the-idiot",
       "title": {
-        "en-US": "XVII. The Idiot"
+        "en-US": "XVII. The Idiot",
+        "pt-BR": "XVII. O idiota"
       }
     },
     {
       "id": "ch18-a-riddle-of-faces",
       "title": {
-        "en-US": "XVIII. A Riddle of Faces"
+        "en-US": "XVIII. A Riddle of Faces",
+        "pt-BR": "XVIII. Um enigma de rostos"
       }
     },
     {
       "id": "ch19-the-last-parley",
       "title": {
-        "en-US": "XIX. The Last Parley"
+        "en-US": "XIX. The Last Parley",
+        "pt-BR": "XIX. O último colóquio"
       }
     },
     {
       "id": "ch20-dies-irae",
       "title": {
-        "en-US": "XX. Dies Irae"
+        "en-US": "XX. Dies Irae",
+        "pt-BR": "XX. Dies Irae"
       }
     }
   ]
