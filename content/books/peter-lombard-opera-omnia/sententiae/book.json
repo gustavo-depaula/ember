@@ -18,13 +18,19 @@
   },
   "composed": "c. 1155-1158",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "peter-lombard/sententiae",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 192)",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "prologus",
       "title": {
-        "la": "Prologus"
+        "la": "Prologus",
+        "pt-BR": "Prólogo"
       }
     },
     {
@@ -50,294 +57,343 @@
         {
           "id": "l1-d01",
           "title": {
-            "la": "Distinctio I"
+            "la": "Distinctio I",
+            "pt-BR": "Distinção I"
           }
         },
         {
           "id": "l1-d02",
           "title": {
-            "la": "Distinctio II. De mysterio Trinitatis et unitatis."
+            "la": "Distinctio II. De mysterio Trinitatis et unitatis.",
+            "pt-BR": "Distinção II. Do mistério da Trindade e da unidade."
           }
         },
         {
           "id": "l1-d03",
           "title": {
-            "la": "Distinctio III. Incipit ostendere quomodo per creaturam potuerit cognosci creator."
+            "la": "Distinctio III. Incipit ostendere quomodo per creaturam potuerit cognosci creator.",
+            "pt-BR": "Distinção III. Começa a mostrar como o Criador pôde ser conhecido por meio da criatura."
           }
         },
         {
           "id": "l1-d04",
           "title": {
-            "la": "Distinctio IV. Hic quaeritur utrum concedendum sit quod Deus se genuerit."
+            "la": "Distinctio IV. Hic quaeritur utrum concedendum sit quod Deus se genuerit.",
+            "pt-BR": "Distinção IV. Aqui se pergunta se se deve admitir que Deus gerou a si mesmo."
           }
         },
         {
           "id": "l1-d05",
           "title": {
-            "la": "Distinctio V. Hic quaeritur an pater genuit divinam essentiam, vel ipsa filium, an essentia genuit essentiam, vel ipsa nec genuit, nec genita est."
+            "la": "Distinctio V. Hic quaeritur an pater genuit divinam essentiam, vel ipsa filium, an essentia genuit essentiam, vel ipsa nec genuit, nec genita est.",
+            "pt-BR": "Distinção V. Aqui se pergunta se o Pai gerou a essência divina, ou ela o Filho, se a essência gerou a essência, ou se ela nem gerou nem foi gerada."
           }
         },
         {
           "id": "l1-d06",
           "title": {
-            "la": "Distinctio VI. Utrum pater voluntate genuit filium, an necessitate; et an volens vel nolens sit Deus."
+            "la": "Distinctio VI. Utrum pater voluntate genuit filium, an necessitate; et an volens vel nolens sit Deus.",
+            "pt-BR": "Distinção VI. Se o Pai gerou o Filho por vontade ou por necessidade; e se é Deus querendo ou não querendo."
           }
         },
         {
           "id": "l1-d07",
           "title": {
-            "la": "Distinctio VII. Hic quaeritur an pater potuerit vel voluerit gignere filium."
+            "la": "Distinctio VII. Hic quaeritur an pater potuerit vel voluerit gignere filium.",
+            "pt-BR": "Distinção VII. Aqui se pergunta se o Pai pôde ou quis gerar o Filho."
           }
         },
         {
           "id": "l1-d08",
           "title": {
-            "la": "Distinctio VIII. De veritate, et proprietate, et incommutabilitate, et simplicitate essentiae Dei."
+            "la": "Distinctio VIII. De veritate, et proprietate, et incommutabilitate, et simplicitate essentiae Dei.",
+            "pt-BR": "Distinção VIII. Da verdade, propriedade, imutabilidade e simplicidade da essência de Deus."
           }
         },
         {
           "id": "l1-d09",
           "title": {
-            "la": "Distinctio IX. De distinctione trium personarum."
+            "la": "Distinctio IX. De distinctione trium personarum.",
+            "pt-BR": "Distinção IX. Da distinção das três pessoas."
           }
         },
         {
           "id": "l1-d10",
           "title": {
-            "la": "Distinctio X. Hic de Spiritu Sancto agitur, et prius quod sit amor patris et filii dicitur."
+            "la": "Distinctio X. Hic de Spiritu Sancto agitur, et prius quod sit amor patris et filii dicitur.",
+            "pt-BR": "Distinção X. Aqui se trata do Espírito Santo e primeiro se diz que é o amor do Pai e do Filho."
           }
         },
         {
           "id": "l1-d11",
           "title": {
-            "la": "Distinctio XI. Quod Spiritus Sanctus procedit a patre et filio."
+            "la": "Distinctio XI. Quod Spiritus Sanctus procedit a patre et filio.",
+            "pt-BR": "Distinção XI. Que o Espírito Santo procede do Pai e do Filho."
           }
         },
         {
           "id": "l1-d12",
           "title": {
-            "la": "Distinctio XII. Utrum Spiritus Sanctus prius vel plenius procedat a patre quam a filio."
+            "la": "Distinctio XII. Utrum Spiritus Sanctus prius vel plenius procedat a patre quam a filio.",
+            "pt-BR": "Distinção XII. Se o Espírito Santo procede do Pai antes ou mais plenamente que do Filho."
           }
         },
         {
           "id": "l1-d13",
           "title": {
-            "la": "Distinctio XIII. Quare Spiritus Sanctus cum sit de substantia patris, non dicatur genitus vel filius, sed tantum procedens."
+            "la": "Distinctio XIII. Quare Spiritus Sanctus cum sit de substantia patris, non dicatur genitus vel filius, sed tantum procedens.",
+            "pt-BR": "Distinção XIII. Por que o Espírito Santo, sendo da substância do Pai, não é chamado gerado ou Filho, mas somente procedente."
           }
         },
         {
           "id": "l1-d14",
           "title": {
-            "la": "Distinctio XIV. Quod gemina est processio Spiritus Sancti."
+            "la": "Distinctio XIV. Quod gemina est processio Spiritus Sancti.",
+            "pt-BR": "Distinção XIV. Que é dupla a processão do Espírito Santo."
           }
         },
         {
           "id": "l1-d15",
           "title": {
-            "la": "Distinctio XV. Utrum Spiritus Sanctus a seipso detur."
+            "la": "Distinctio XV. Utrum Spiritus Sanctus a seipso detur.",
+            "pt-BR": "Distinção XV. Se o Espírito Santo é dado por si mesmo."
           }
         },
         {
           "id": "l1-d16",
           "title": {
-            "la": "Distinctio XVI. De missione Spiritus Sancti, quae fit duobus modis, visibiliter et invisibiliter."
+            "la": "Distinctio XVI. De missione Spiritus Sancti, quae fit duobus modis, visibiliter et invisibiliter.",
+            "pt-BR": "Distinção XVI. Da missão do Espírito Santo, que se realiza de dois modos, visível e invisivelmente."
           }
         },
         {
           "id": "l1-d17",
           "title": {
-            "la": "Distinctio XVII. De missione Spiritus Sancti, qua invisibiliter mittitur."
+            "la": "Distinctio XVII. De missione Spiritus Sancti, qua invisibiliter mittitur.",
+            "pt-BR": "Distinção XVII. Da missão do Espírito Santo, pela qual é enviado invisivelmente."
           }
         },
         {
           "id": "l1-d18",
           "title": {
-            "la": "Distinctio XVIII. Utrum eadem ratione Spiritus Sanctus dicatur donum et datum sive donatum."
+            "la": "Distinctio XVIII. Utrum eadem ratione Spiritus Sanctus dicatur donum et datum sive donatum.",
+            "pt-BR": "Distinção XVIII. Se pela mesma razão o Espírito Santo é chamado dom e dado ou doado."
           }
         },
         {
           "id": "l1-d19",
           "title": {
-            "la": "Distinctio XIX. Hic de aequalitate trium personarum."
+            "la": "Distinctio XIX. Hic de aequalitate trium personarum.",
+            "pt-BR": "Distinção XIX. Aqui, da igualdade das três pessoas."
           }
         },
         {
           "id": "l1-d20",
           "title": {
-            "la": "Distinctio XX. Ostenso quod aliqua personarum aliam non superat magnitudine, nunc ostendit quod alia non excellit aliam potentia."
+            "la": "Distinctio XX. Ostenso quod aliqua personarum aliam non superat magnitudine, nunc ostendit quod alia non excellit aliam potentia.",
+            "pt-BR": "Distinção XX. Mostrado que nenhuma das pessoas supera outra em grandeza, mostra agora que nenhuma excede outra em poder."
           }
         },
         {
           "id": "l1-d21",
           "title": {
-            "la": "Distinctio XXI. Quaeritur quomodo possit dici solus pater, vel solus Spiritus Sanctus, cum sint inseparabiles."
+            "la": "Distinctio XXI. Quaeritur quomodo possit dici solus pater, vel solus Spiritus Sanctus, cum sint inseparabiles.",
+            "pt-BR": "Distinção XXI. Pergunta-se como se pode dizer somente o Pai ou somente o Espírito Santo, sendo eles inseparáveis."
           }
         },
         {
           "id": "l1-d22",
           "title": {
-            "la": "Distinctio XXII. De nominum differentia quibus utimur loquentes de Deo."
+            "la": "Distinctio XXII. De nominum differentia quibus utimur loquentes de Deo.",
+            "pt-BR": "Distinção XXII. Da diferença dos nomes que usamos ao falar de Deus."
           }
         },
         {
           "id": "l1-d23",
           "title": {
-            "la": "Distinctio XXIII. De hoc nomine quod est persona, quod cum secundum substantiam dicatur, tamen pluraliter, non singulariter, in summa accipitur."
+            "la": "Distinctio XXIII. De hoc nomine quod est persona, quod cum secundum substantiam dicatur, tamen pluraliter, non singulariter, in summa accipitur.",
+            "pt-BR": "Distinção XXIII. Do nome pessoa, que, embora seja dito segundo a substância, é tomado no plural, e não no singular, quando se considera o conjunto."
           }
         },
         {
           "id": "l1-d24",
           "title": {
-            "la": "Distinctio XXIV. Quid significetur his nominibus unus vel una, duo vel duae, tres vel tria, trinus vel trinitas, plures vel pluralitas, distinctio vel distinctae, cum his utimur de Deo loquentes."
+            "la": "Distinctio XXIV. Quid significetur his nominibus unus vel una, duo vel duae, tres vel tria, trinus vel trinitas, plures vel pluralitas, distinctio vel distinctae, cum his utimur de Deo loquentes.",
+            "pt-BR": "Distinção XXIV. O que se significa pelos nomes um ou uma, dois ou duas, três, trino ou Trindade, vários ou pluralidade, distinção ou distintas, quando os usamos ao falar de Deus."
           }
         },
         {
           "id": "l1-d25",
           "title": {
-            "la": "Distinctio XXV. Quid significatur cum dicitur pluraliter, tres personae, vel duae personae."
+            "la": "Distinctio XXV. Quid significatur cum dicitur pluraliter, tres personae, vel duae personae.",
+            "pt-BR": "Distinção XXV. O que se significa quando se diz no plural três pessoas ou duas pessoas."
           }
         },
         {
           "id": "l1-d26",
           "title": {
-            "la": "Distinctio XXVI. De proprietatibus personarum, sed prius de hoc nomine hypostasis."
+            "la": "Distinctio XXVI. De proprietatibus personarum, sed prius de hoc nomine hypostasis.",
+            "pt-BR": "Distinção XXVI. Das propriedades das pessoas, mas primeiro do nome hipóstase."
           }
         },
         {
           "id": "l1-d27",
           "title": {
-            "la": "Distinctio XXVII. An easdem proprietates assignent augustinus et hilarius; et an ista sint quae dicuntur paternitas, filiatio, et processio."
+            "la": "Distinctio XXVII. An easdem proprietates assignent augustinus et hilarius; et an ista sint quae dicuntur paternitas, filiatio, et processio.",
+            "pt-BR": "Distinção XXVII. Se Agostinho e Hilário atribuem as mesmas propriedades; e se elas são as que se chamam paternidade, filiação e processão."
           }
         },
         {
           "id": "l1-d28",
           "title": {
-            "la": "Distinctio XXVIII. Quod non tantum tres praedictae proprietates sunt in personis, sed etiam aliae quae aliis significantur nominibus, ut ingenitus."
+            "la": "Distinctio XXVIII. Quod non tantum tres praedictae proprietates sunt in personis, sed etiam aliae quae aliis significantur nominibus, ut ingenitus.",
+            "pt-BR": "Distinção XXVIII. Que não há nas pessoas somente as três propriedades mencionadas, mas também outras significadas por outros nomes, como ingênito."
           }
         },
         {
           "id": "l1-d29",
           "title": {
-            "la": "Distinctio XXIX. De principio; quod relative dicitur, et multiplicem notat relationem."
+            "la": "Distinctio XXIX. De principio; quod relative dicitur, et multiplicem notat relationem.",
+            "pt-BR": "Distinção XXIX. Do princípio, que é dito relativamente e indica uma relação múltipla."
           }
         },
         {
           "id": "l1-d30",
           "title": {
-            "la": "Distinctio XXX. De his quae temporaliter de Deo dicuntur et relative secundum accidens, quod non Deo, sed creaturis accidit."
+            "la": "Distinctio XXX. De his quae temporaliter de Deo dicuntur et relative secundum accidens, quod non Deo, sed creaturis accidit.",
+            "pt-BR": "Distinção XXX. Das coisas que se dizem de Deus temporal e relativamente segundo um acidente que sobrevém às criaturas, e não a Deus."
           }
         },
         {
           "id": "l1-d31",
           "title": {
-            "la": "Distinctio XXXI. Quomodo dicatur filius aequalis patri: an secundum substantiam, an secundum relationem; ita et similis."
+            "la": "Distinctio XXXI. Quomodo dicatur filius aequalis patri: an secundum substantiam, an secundum relationem; ita et similis.",
+            "pt-BR": "Distinção XXXI. Como se diz que o Filho é igual ao Pai: se segundo a substância ou segundo a relação; e igualmente semelhante."
           }
         },
         {
           "id": "l1-d32",
           "title": {
-            "la": "Distinctio XXXII. Utrum pater vel filius per Spiritum Sanctum diligat, cum diligere idem Deo sit quod esse."
+            "la": "Distinctio XXXII. Utrum pater vel filius per Spiritum Sanctum diligat, cum diligere idem Deo sit quod esse.",
+            "pt-BR": "Distinção XXXII. Se o Pai ou o Filho ama pelo Espírito Santo, sendo para Deus amar o mesmo que ser."
           }
         },
         {
           "id": "l1-d33",
           "title": {
-            "la": "Distinctio XXXIII. Utrum proprietates personarum sint ipsae personae vel Deus, id est, divina essentia."
+            "la": "Distinctio XXXIII. Utrum proprietates personarum sint ipsae personae vel Deus, id est, divina essentia.",
+            "pt-BR": "Distinção XXXIII. Se as propriedades das pessoas são as próprias pessoas ou Deus, isto é, a essência divina."
           }
         },
         {
           "id": "l1-d34",
           "title": {
-            "la": "Distinctio XXXIV. Opinio quorumdam non idem esse personam et essentiam vel naturam dicentium, et eamdem essentiam non posse esse patrem, et filium, et Spiritum Sanctum."
+            "la": "Distinctio XXXIV. Opinio quorumdam non idem esse personam et essentiam vel naturam dicentium, et eamdem essentiam non posse esse patrem, et filium, et Spiritum Sanctum.",
+            "pt-BR": "Distinção XXXIV. Opinião de alguns que dizem não serem a mesma coisa a pessoa e a essência ou natureza, e que a mesma essência não pode ser o Pai, o Filho e o Espírito Santo."
           }
         },
         {
           "id": "l1-d35",
           "title": {
-            "la": "Distinctio XXXV. De quibusdam quae secundum substantiam de Deo dicuntur, quae specialem efflagitant tractatum, scilicet de scientia, et de praescientia, et providentia, et dispositione, praedestinatione, voluntate et potentia."
+            "la": "Distinctio XXXV. De quibusdam quae secundum substantiam de Deo dicuntur, quae specialem efflagitant tractatum, scilicet de scientia, et de praescientia, et providentia, et dispositione, praedestinatione, voluntate et potentia.",
+            "pt-BR": "Distinção XXXV. De certas coisas ditas de Deus segundo a substância que exigem um tratamento especial, a saber, ciência, presciência, providência, disposição, predestinação, vontade e poder."
           }
         },
         {
           "id": "l1-d36",
           "title": {
-            "la": "Distinctio XXXVI. Utrum concedendum sit omnia esse in Dei essentia, vel in eo per essentiam, ut omnia dicuntur esse in Dei cognitione vel praescientia."
+            "la": "Distinctio XXXVI. Utrum concedendum sit omnia esse in Dei essentia, vel in eo per essentiam, ut omnia dicuntur esse in Dei cognitione vel praescientia.",
+            "pt-BR": "Distinção XXXVI. Se se deve admitir que todas as coisas estão na essência de Deus ou nele pela essência, como se diz que todas estão no conhecimento ou na presciência de Deus."
           }
         },
         {
           "id": "l1-d37",
           "title": {
-            "la": "Distinctio XXXVII. Quibus modis dicatur Deus esse in rebus."
+            "la": "Distinctio XXXVII. Quibus modis dicatur Deus esse in rebus.",
+            "pt-BR": "Distinção XXXVII. De que modos se diz que Deus está nas coisas."
           }
         },
         {
           "id": "l1-d38",
           "title": {
-            "la": "Distinctio XXXVIII. Hic redit ad propositum, repetens superius dicta ut addat alia."
+            "la": "Distinctio XXXVIII. Hic redit ad propositum, repetens superius dicta ut addat alia.",
+            "pt-BR": "Distinção XXXVIII. Aqui retorna ao assunto proposto, retomando o que foi dito acima para acrescentar outras coisas."
           }
         },
         {
           "id": "l1-d39",
           "title": {
-            "la": "Distinctio XXXIX. Utrum scientia Dei possit augeri vel minui, vel aliquo modo mutari; utrumque enim videtur posse probari."
+            "la": "Distinctio XXXIX. Utrum scientia Dei possit augeri vel minui, vel aliquo modo mutari; utrumque enim videtur posse probari.",
+            "pt-BR": "Distinção XXXIX. Se a ciência de Deus pode aumentar ou diminuir, ou mudar de algum modo; pois ambas as posições parecem poder ser provadas."
           }
         },
         {
           "id": "l1-d40",
           "title": {
-            "la": "Distinctio XL. Quid sit praedestinatio, et in quo differat a praescientia."
+            "la": "Distinctio XL. Quid sit praedestinatio, et in quo differat a praescientia.",
+            "pt-BR": "Distinção XL. O que é a predestinação e em que difere da presciência."
           }
         },
         {
           "id": "l1-d41",
           "title": {
-            "la": "Distinctio XLI. Utrum aliquod sit meritum obdurationis et misericordiae."
+            "la": "Distinctio XLI. Utrum aliquod sit meritum obdurationis et misericordiae.",
+            "pt-BR": "Distinção XLI. Se há algum mérito que seja causa do endurecimento e da misericórdia."
           }
         },
         {
           "id": "l1-d42",
           "title": {
-            "la": "Distinctio XLII. De omnipotentia Dei, ubi prius consideratur quare dicatur omnipotens."
+            "la": "Distinctio XLII. De omnipotentia Dei, ubi prius consideratur quare dicatur omnipotens.",
+            "pt-BR": "Distinção XLII. Da onipotência de Deus, considerando-se primeiro por que é chamado onipotente."
           }
         },
         {
           "id": "l1-d43",
           "title": {
-            "la": "Distinctio XLIII. Opinio quorumdam dicentium Deum nil posse nisi quod facit."
+            "la": "Distinctio XLIII. Opinio quorumdam dicentium Deum nil posse nisi quod facit.",
+            "pt-BR": "Distinção XLIII. Opinião de alguns que dizem que Deus nada pode além daquilo que faz."
           }
         },
         {
           "id": "l1-d44",
           "title": {
-            "la": "Distinctio XLIV. An Deus possit facere aliquid melius quam facit."
+            "la": "Distinctio XLIV. An Deus possit facere aliquid melius quam facit.",
+            "pt-BR": "Distinção XLIV. Se Deus pode fazer algo melhor do que faz."
           }
         },
         {
           "id": "l1-d45",
           "title": {
-            "la": "Distinctio XLV. De voluntate Dei, quae essentia Dei est una et aeterna, et de signis ejus."
+            "la": "Distinctio XLV. De voluntate Dei, quae essentia Dei est una et aeterna, et de signis ejus.",
+            "pt-BR": "Distinção XLV. Da vontade de Deus, que é a essência una e eterna de Deus, e de seus sinais."
           }
         },
         {
           "id": "l1-d46",
           "title": {
-            "la": "Distinctio XLVI. Illi sententiae qua dictum est Dei voluntatem non posse cassari, quae ipse est, quaedam videntur obviare."
+            "la": "Distinctio XLVI. Illi sententiae qua dictum est Dei voluntatem non posse cassari, quae ipse est, quaedam videntur obviare.",
+            "pt-BR": "Distinção XLVI. Certas coisas parecem opor-se à afirmação de que a vontade de Deus, que é ele mesmo, não pode ser frustrada."
           }
         },
         {
           "id": "l1-d47",
           "title": {
-            "la": "Distinctio XLVII. Quod voluntas Dei semper impletur de homine, quocumque se vertat."
+            "la": "Distinctio XLVII. Quod voluntas Dei semper impletur de homine, quocumque se vertat.",
+            "pt-BR": "Distinção XLVII. Que a vontade de Deus sempre se cumpre a respeito do homem, para onde quer que ele se volte."
           }
         },
         {
           "id": "l1-d48",
           "title": {
-            "la": "Distinctio XLVIII. Quod aliquando homo bona voluntate aliud vult quam Deus; et aliquando mala id quod Deus bona voluntate vult."
+            "la": "Distinctio XLVIII. Quod aliquando homo bona voluntate aliud vult quam Deus; et aliquando mala id quod Deus bona voluntate vult.",
+            "pt-BR": "Distinção XLVIII. Que às vezes o homem, com boa vontade, quer algo diferente de Deus; e às vezes, com má vontade, quer aquilo que Deus quer com boa vontade."
           }
         }
       ],
       "title": {
-        "la": "Liber Primus. De mysterio Trinitatis"
+        "la": "Liber Primus. De mysterio Trinitatis",
+        "pt-BR": "Livro Primeiro. Do mistério da Trindade"
       }
     },
     {
@@ -346,270 +402,315 @@
         {
           "id": "l2-d01",
           "title": {
-            "la": "Distinctio I. Unum esse rerum principium ostendit; non plura, ut quidam putaverunt."
+            "la": "Distinctio I. Unum esse rerum principium ostendit; non plura, ut quidam putaverunt.",
+            "pt-BR": "Distinção I. Mostra que há um só princípio das coisas, e não vários, como alguns pensaram."
           }
         },
         {
           "id": "l2-d02",
           "title": {
-            "la": "Distinctio II. Quae consideranda sunt de angelica natura."
+            "la": "Distinctio II. Quae consideranda sunt de angelica natura.",
+            "pt-BR": "Distinção II. O que se deve considerar sobre a natureza angélica."
           }
         },
         {
           "id": "l2-d03",
           "title": {
-            "la": "Distinctio III. Quales facti fuerint angeli, et quod quatuor eis attributa sunt in ipso initio suae conditionis."
+            "la": "Distinctio III. Quales facti fuerint angeli, et quod quatuor eis attributa sunt in ipso initio suae conditionis.",
+            "pt-BR": "Distinção III. Como foram feitos os anjos e que quatro coisas lhes foram atribuídas no próprio início de sua criação."
           }
         },
         {
           "id": "l2-d04",
           "title": {
-            "la": "Distinctio IV. An perfectos et beatos creavit Deus angelos, an miseros et imperfectos."
+            "la": "Distinctio IV. An perfectos et beatos creavit Deus angelos, an miseros et imperfectos.",
+            "pt-BR": "Distinção IV. Se Deus criou os anjos perfeitos e bem-aventurados ou infelizes e imperfeitos."
           }
         },
         {
           "id": "l2-d05",
           "title": {
-            "la": "Distinctio V. De conversione et confirmatione stantium, et aversione et lapsu cadentium."
+            "la": "Distinctio V. De conversione et confirmatione stantium, et aversione et lapsu cadentium.",
+            "pt-BR": "Distinção V. Da conversão e confirmação dos que permaneceram firmes, e do afastamento e queda dos que caíram."
           }
         },
         {
           "id": "l2-d06",
           "title": {
-            "la": "Distinctio VI. Quod de majoribus et minoribus quidam ceciderunt, inter quos unus fuit celsior, scilicet lucifer."
+            "la": "Distinctio VI. Quod de majoribus et minoribus quidam ceciderunt, inter quos unus fuit celsior, scilicet lucifer.",
+            "pt-BR": "Distinção VI. Que alguns dos maiores e dos menores caíram, entre os quais um era mais elevado, a saber, Lúcifer."
           }
         },
         {
           "id": "l2-d07",
           "title": {
-            "la": "Distinctio VII. Quod boni angeli a Deo sunt confirmati per gratiam ut peccare non possint; et mali ita obdurati in malo, ut bene vivere nequeant."
+            "la": "Distinctio VII. Quod boni angeli a Deo sunt confirmati per gratiam ut peccare non possint; et mali ita obdurati in malo, ut bene vivere nequeant.",
+            "pt-BR": "Distinção VII. Que os anjos bons foram confirmados por Deus mediante a graça para que não possam pecar; e os maus, de tal modo endurecidos no mal que não podem viver bem."
           }
         },
         {
           "id": "l2-d08",
           "title": {
-            "la": "Distinctio VIII. Utrum angeli omnes corporei sint, quod quibusdam visum est. quibus augustinus consentire videtur, dicens angelos omnes ante casum habuisse corpora tenuia et spiritualia: sed in casu mutata in deterius malorum corpora, ut in eis possent pati."
+            "la": "Distinctio VIII. Utrum angeli omnes corporei sint, quod quibusdam visum est. quibus augustinus consentire videtur, dicens angelos omnes ante casum habuisse corpora tenuia et spiritualia: sed in casu mutata in deterius malorum corpora, ut in eis possent pati.",
+            "pt-BR": "Distinção VIII. Se todos os anjos são corpóreos, como pareceu a alguns. Agostinho parece concordar com eles, dizendo que todos os anjos, antes da queda, tinham corpos tênues e espirituais; mas, na queda, os corpos dos maus foram mudados para pior, para que neles pudessem sofrer."
           }
         },
         {
           "id": "l2-d09",
           "title": {
-            "la": "Distinctio IX. De ordinum distinctione, qui et quot sint."
+            "la": "Distinctio IX. De ordinum distinctione, qui et quot sint.",
+            "pt-BR": "Distinção IX. Da distinção das ordens, quais e quantas são."
           }
         },
         {
           "id": "l2-d10",
           "title": {
-            "la": "Distinctio X. An omnes spiritus coelestes mittantur; et ponit duas opiniones, et auctoritates quibus innituntur."
+            "la": "Distinctio X. An omnes spiritus coelestes mittantur; et ponit duas opiniones, et auctoritates quibus innituntur.",
+            "pt-BR": "Distinção X. Se todos os espíritos celestes são enviados; e apresenta duas opiniões e as autoridades em que se apoiam."
           }
         },
         {
           "id": "l2-d11",
           "title": {
-            "la": "Distinctio XI. Quod quaeque anima habet angelum bonum ad sui custodiam delegatum, et malum ad exercitium."
+            "la": "Distinctio XI. Quod quaeque anima habet angelum bonum ad sui custodiam delegatum, et malum ad exercitium.",
+            "pt-BR": "Distinção XI. Que cada alma tem um anjo bom designado para sua guarda e um mau para sua provação."
           }
         },
         {
           "id": "l2-d12",
           "title": {
-            "la": "Distinctio XII. Ost considerationem de angelis habitam, agitur de aliarum rerum creatione, et praecipue de operum sex dierum distinctione."
+            "la": "Distinctio XII. Ost considerationem de angelis habitam, agitur de aliarum rerum creatione, et praecipue de operum sex dierum distinctione.",
+            "pt-BR": "Distinção XII. Depois da consideração dos anjos, trata-se da criação das outras coisas, e principalmente da distinção das obras dos seis dias."
           }
         },
         {
           "id": "l2-d13",
           "title": {
-            "la": "Distinctio XIII. Quae fuerit prima distinctionis operatio."
+            "la": "Distinctio XIII. Quae fuerit prima distinctionis operatio.",
+            "pt-BR": "Distinção XIII. Qual foi a primeira obra da distinção."
           }
         },
         {
           "id": "l2-d14",
           "title": {
-            "la": "Distinctio XIV. De opere secundae diei, in qua factum est firmamentum."
+            "la": "Distinctio XIV. De opere secundae diei, in qua factum est firmamentum.",
+            "pt-BR": "Distinção XIV. Da obra do segundo dia, no qual foi feito o firmamento."
           }
         },
         {
           "id": "l2-d15",
           "title": {
-            "la": "Distinctio XV. De opere quintae diei, quando creavit Deus ex aquis volatilia et natatilia."
+            "la": "Distinctio XV. De opere quintae diei, quando creavit Deus ex aquis volatilia et natatilia.",
+            "pt-BR": "Distinção XV. Da obra do quinto dia, quando Deus criou das águas os animais que voam e os que nadam."
           }
         },
         {
           "id": "l2-d16",
           "title": {
-            "la": "Distinctio XVI. De hominis creatione, ubi considerandum est quare creatus homo, et qualiter sit institutus, quae duo supra tractata sunt; et qualis factus et qualiter lapsus, postremo quomodo sit reparatus; quae discutienda sunt."
+            "la": "Distinctio XVI. De hominis creatione, ubi considerandum est quare creatus homo, et qualiter sit institutus, quae duo supra tractata sunt; et qualis factus et qualiter lapsus, postremo quomodo sit reparatus; quae discutienda sunt.",
+            "pt-BR": "Distinção XVI. Da criação do homem, na qual se deve considerar por que o homem foi criado e como foi constituído, dois pontos tratados acima; e como foi feito, como caiu e, por fim, como foi restaurado, pontos que devem ser discutidos."
           }
         },
         {
           "id": "l2-d17",
           "title": {
-            "la": "Distinctio XVII. De creatione animae, utrum de aliquo facta sit, vel non, et quando facta, et quam gratiam haruerit in creatione."
+            "la": "Distinctio XVII. De creatione animae, utrum de aliquo facta sit, vel non, et quando facta, et quam gratiam haruerit in creatione.",
+            "pt-BR": "Distinção XVII. Da criação da alma, se foi feita de algo ou não, quando foi feita e que graça teve na criação."
           }
         },
         {
           "id": "l2-d18",
           "title": {
-            "la": "Distinctio XVIII. De formatione mulieris."
+            "la": "Distinctio XVIII. De formatione mulieris.",
+            "pt-BR": "Distinção XVIII. Da formação da mulher."
           }
         },
         {
           "id": "l2-d19",
           "title": {
-            "la": "Distinctio XIX. De primo hominis statu ante peccatum, scilicet qualis fuerit secundum corpus et secundum animam."
+            "la": "Distinctio XIX. De primo hominis statu ante peccatum, scilicet qualis fuerit secundum corpus et secundum animam.",
+            "pt-BR": "Distinção XIX. Do primeiro estado do homem antes do pecado, isto é, como era segundo o corpo e segundo a alma."
           }
         },
         {
           "id": "l2-d20",
           "title": {
-            "la": "Distinctio XX. De modo procreationis filiorum si non peccassent primi parentes, et quales nascerentur filii."
+            "la": "Distinctio XX. De modo procreationis filiorum si non peccassent primi parentes, et quales nascerentur filii.",
+            "pt-BR": "Distinção XX. Do modo de procriação dos filhos se os primeiros pais não tivessem pecado, e de como nasceriam os filhos."
           }
         },
         {
           "id": "l2-d21",
           "title": {
-            "la": "Distinctio XXI. De invidia diaboli qua ad hominem tentandum accessit"
+            "la": "Distinctio XXI. De invidia diaboli qua ad hominem tentandum accessit",
+            "pt-BR": "Distinção XXI. Da inveja do diabo, pela qual se aproximou para tentar o homem"
           }
         },
         {
           "id": "l2-d22",
           "title": {
-            "la": "Distinctio XXII. De origine illius peccati."
+            "la": "Distinctio XXII. De origine illius peccati.",
+            "pt-BR": "Distinção XXII. Da origem daquele pecado."
           }
         },
         {
           "id": "l2-d23",
           "title": {
-            "la": "Distinctio XXIII. Quare Deus permiserit hominem tentari, sciens eum esse casurum."
+            "la": "Distinctio XXIII. Quare Deus permiserit hominem tentari, sciens eum esse casurum.",
+            "pt-BR": "Distinção XXIII. Por que Deus permitiu que o homem fosse tentado, sabendo que cairia."
           }
         },
         {
           "id": "l2-d24",
           "title": {
-            "la": "Distinctio XXIV. De gratia hominis, et de potentia ante casum."
+            "la": "Distinctio XXIV. De gratia hominis, et de potentia ante casum.",
+            "pt-BR": "Distinção XXIV. Da graça e do poder do homem antes da queda."
           }
         },
         {
           "id": "l2-d25",
           "title": {
-            "la": "Distinctio XXV. Redit ad liberi arbitrii considerationem."
+            "la": "Distinctio XXV. Redit ad liberi arbitrii considerationem.",
+            "pt-BR": "Distinção XXV. Retorna à consideração do livre-arbítrio."
           }
         },
         {
           "id": "l2-d26",
           "title": {
-            "la": "Distinctio XXVI. De gratia operante et cooperante."
+            "la": "Distinctio XXVI. De gratia operante et cooperante.",
+            "pt-BR": "Distinção XXVI. Da graça operante e cooperante."
           }
         },
         {
           "id": "l2-d27",
           "title": {
-            "la": "Distinctio XXVII. De virtute quid sit, et quid sit actus ejus."
+            "la": "Distinctio XXVII. De virtute quid sit, et quid sit actus ejus.",
+            "pt-BR": "Distinção XXVII. Da virtude, o que é e o que é seu ato."
           }
         },
         {
           "id": "l2-d28",
           "title": {
-            "la": "Distinctio XXVIII. Praedicta repetit ut alia addat, definitam assignationem ponens de gratia et libero arbitrio contra pelagianos."
+            "la": "Distinctio XXVIII. Praedicta repetit ut alia addat, definitam assignationem ponens de gratia et libero arbitrio contra pelagianos.",
+            "pt-BR": "Distinção XXVIII. Retoma o que foi dito para acrescentar outras coisas, apresentando uma exposição precisa sobre a graça e o livre-arbítrio contra os pelagianos."
           }
         },
         {
           "id": "l2-d29",
           "title": {
-            "la": "Distinctio XXIX. Utrum homo ante peccatum eguerit gratia operante et cooperante."
+            "la": "Distinctio XXIX. Utrum homo ante peccatum eguerit gratia operante et cooperante.",
+            "pt-BR": "Distinção XXIX. Se o homem, antes do pecado, necessitava da graça operante e cooperante."
           }
         },
         {
           "id": "l2-d30",
           "title": {
-            "la": "Distinctio XXX. Quod per Adam peccatum et poena transiit in posteros."
+            "la": "Distinctio XXX. Quod per Adam peccatum et poena transiit in posteros.",
+            "pt-BR": "Distinção XXX. Que por Adão o pecado e a pena passaram aos descendentes."
           }
         },
         {
           "id": "l2-d31",
           "title": {
-            "la": "Distinctio XXXI. Quomodo peccatum originale a patribus transeat in filios; an secundum animam, an secundum carnem."
+            "la": "Distinctio XXXI. Quomodo peccatum originale a patribus transeat in filios; an secundum animam, an secundum carnem.",
+            "pt-BR": "Distinção XXXI. Como o pecado original passa dos pais aos filhos; se segundo a alma ou segundo a carne."
           }
         },
         {
           "id": "l2-d32",
           "title": {
-            "la": "Distinctio XXXII. Quomodo originale peccatum dimittatur in baptismo, cum et post sit illa concupiscentia quae dicitur originale peccatum."
+            "la": "Distinctio XXXII. Quomodo originale peccatum dimittatur in baptismo, cum et post sit illa concupiscentia quae dicitur originale peccatum.",
+            "pt-BR": "Distinção XXXII. Como o pecado original é perdoado no batismo, embora permaneça depois aquela concupiscência que se chama pecado original."
           }
         },
         {
           "id": "l2-d33",
           "title": {
-            "la": "Distinctio XXXIII. An peccata omnium praecedentium patrum parvuli originaliter trahant ut peccatum adae."
+            "la": "Distinctio XXXIII. An peccata omnium praecedentium patrum parvuli originaliter trahant ut peccatum adae.",
+            "pt-BR": "Distinção XXXIII. Se as crianças contraem por origem os pecados de todos os antepassados, como o pecado de Adão."
           }
         },
         {
           "id": "l2-d34",
           "title": {
-            "la": "Distinctio XXXIV. Quae de peccato animadvertenda sint."
+            "la": "Distinctio XXXIV. Quae de peccato animadvertenda sint.",
+            "pt-BR": "Distinção XXXIV. O que se deve observar a respeito do pecado."
           }
         },
         {
           "id": "l2-d35",
           "title": {
-            "la": "Distinctio XXXV. Quid sit peccatum."
+            "la": "Distinctio XXXV. Quid sit peccatum.",
+            "pt-BR": "Distinção XXXV. O que é o pecado."
           }
         },
         {
           "id": "l2-d36",
           "title": {
-            "la": "Distinctio XXXVI. Quod quaedam simul sunt peccata et poena peccati; quaedam peccata et causa peccati, alia vero peccata, et causa, et poena peccati."
+            "la": "Distinctio XXXVI. Quod quaedam simul sunt peccata et poena peccati; quaedam peccata et causa peccati, alia vero peccata, et causa, et poena peccati.",
+            "pt-BR": "Distinção XXXVI. Que certas coisas são ao mesmo tempo pecados e pena do pecado; outras, pecados e causa de pecado; outras, porém, pecados, causa e pena do pecado."
           }
         },
         {
           "id": "l2-d37",
           "title": {
-            "la": "Distinctio XXXVII. Aliorum ponit sententiam qui dicunt malos actus nullo modo esse a Deo, nec esse bonos sive in eo quod sunt, sive alio modo."
+            "la": "Distinctio XXXVII. Aliorum ponit sententiam qui dicunt malos actus nullo modo esse a Deo, nec esse bonos sive in eo quod sunt, sive alio modo.",
+            "pt-BR": "Distinção XXXVII. Apresenta a opinião de outros que dizem que os atos maus de modo algum vêm de Deus, nem são bons, seja enquanto existem, seja de outro modo."
           }
         },
         {
           "id": "l2-d38",
           "title": {
-            "la": "Distinctio XXXVIII. De voluntate et ejus fine, ex quo et ipsa judicatur."
+            "la": "Distinctio XXXVIII. De voluntate et ejus fine, ex quo et ipsa judicatur.",
+            "pt-BR": "Distinção XXXVIII. Da vontade e de seu fim, pelo qual ela própria é julgada."
           }
         },
         {
           "id": "l2-d39",
           "title": {
-            "la": "Distinctio XXXIX. Cum voluntas sit de his quae homo naturaliter habet, quare peccatum fore dicatur, cum nullum aliud naturale peccatum sit."
+            "la": "Distinctio XXXIX. Cum voluntas sit de his quae homo naturaliter habet, quare peccatum fore dicatur, cum nullum aliud naturale peccatum sit.",
+            "pt-BR": "Distinção XXXIX. Sendo a vontade uma das coisas que o homem possui naturalmente, por que se diz que é pecado, quando nenhuma outra coisa natural é pecado."
           }
         },
         {
           "id": "l2-d40",
           "title": {
-            "la": "Distinctio XL. An ex fine omnes actus pensari debeant, ut simpliciter boni vel mali dicantur."
+            "la": "Distinctio XL. An ex fine omnes actus pensari debeant, ut simpliciter boni vel mali dicantur.",
+            "pt-BR": "Distinção XL. Se todos os atos devem ser avaliados por seu fim, para serem chamados simplesmente bons ou maus."
           }
         },
         {
           "id": "l2-d41",
           "title": {
-            "la": "Distinctio XLI. An omnis intentio vel actio eorum qui carent fide sit mala."
+            "la": "Distinctio XLI. An omnis intentio vel actio eorum qui carent fide sit mala.",
+            "pt-BR": "Distinção XLI. Se toda intenção ou ação daqueles que não têm fé é má."
           }
         },
         {
           "id": "l2-d42",
           "title": {
-            "la": "Distinctio XLII. An voluntas et actio mala in eodem homine et circa eamdem rem sint unum peccatum, an plura."
+            "la": "Distinctio XLII. An voluntas et actio mala in eodem homine et circa eamdem rem sint unum peccatum, an plura.",
+            "pt-BR": "Distinção XLII. Se a vontade e a ação más, no mesmo homem e acerca da mesma coisa, são um só pecado ou vários."
           }
         },
         {
           "id": "l2-d43",
           "title": {
-            "la": "Distinctio XLIII. De peccato in Spiritum Sanctum, quod dicitur etiam peccatum ad mortem."
+            "la": "Distinctio XLIII. De peccato in Spiritum Sanctum, quod dicitur etiam peccatum ad mortem.",
+            "pt-BR": "Distinção XLIII. Do pecado contra o Espírito Santo, que também se chama pecado para a morte."
           }
         },
         {
           "id": "l2-d44",
           "title": {
-            "la": "Distinctio XLIV. De potentia peccandi; an sit homini vel a se, vel a diabolo, vel a Deo."
+            "la": "Distinctio XLIV. De potentia peccandi; an sit homini vel a se, vel a diabolo, vel a Deo.",
+            "pt-BR": "Distinção XLIV. Do poder de pecar; se o homem o tem de si mesmo, do diabo ou de Deus."
           }
         }
       ],
       "title": {
-        "la": "Liber Secundus. De rerum corporalium et spiritualium creatione et formatione, aliisque pluribus eo pertinentibus"
+        "la": "Liber Secundus. De rerum corporalium et spiritualium creatione et formatione, aliisque pluribus eo pertinentibus",
+        "pt-BR": "Livro Segundo. Da criação e formação das coisas corporais e espirituais, e de muitas outras coisas a isso relacionadas"
       }
     },
     {
@@ -618,246 +719,287 @@
         {
           "id": "l3-d01",
           "title": {
-            "la": "Distinctio I. De incarnatione verbi, aliisque ad hoc spectantibus."
+            "la": "Distinctio I. De incarnatione verbi, aliisque ad hoc spectantibus.",
+            "pt-BR": "Distinção I. Da encarnação do Verbo e de outras coisas a ela relacionadas."
           }
         },
         {
           "id": "l3-d02",
           "title": {
-            "la": "Distinctio II. Quare totam humanam naturam accepit, et quid nomine humanitatis vel humanae naturae intelligendum sit."
+            "la": "Distinctio II. Quare totam humanam naturam accepit, et quid nomine humanitatis vel humanae naturae intelligendum sit.",
+            "pt-BR": "Distinção II. Por que assumiu toda a natureza humana e o que se deve entender pelo nome de humanidade ou natureza humana."
           }
         },
         {
           "id": "l3-d03",
           "title": {
-            "la": "Distinctio III. De carne quam verbum assumpsit, qualis ante fuerit, et qualis assumpta sit."
+            "la": "Distinctio III. De carne quam verbum assumpsit, qualis ante fuerit, et qualis assumpta sit.",
+            "pt-BR": "Distinção III. Da carne que o Verbo assumiu, como era antes e como foi assumida."
           }
         },
         {
           "id": "l3-d04",
           "title": {
-            "la": "Distinctio IV. Quare in scriptura saepius tribuatur incarnatio quae opus est Trinitatis, spiritui sancto, et de ipso Christus etiam conceptus et natus dicatur."
+            "la": "Distinctio IV. Quare in scriptura saepius tribuatur incarnatio quae opus est Trinitatis, spiritui sancto, et de ipso Christus etiam conceptus et natus dicatur.",
+            "pt-BR": "Distinção IV. Por que na Escritura a encarnação, que é obra da Trindade, é atribuída mais frequentemente ao Espírito Santo, e se diz também que dele Cristo foi concebido e nasceu."
           }
         },
         {
           "id": "l3-d05",
           "title": {
-            "la": "Distinctio V. Si persona vel natura personam vel naturam assumpsit, et si natura Dei incarnata sit?"
+            "la": "Distinctio V. Si persona vel natura personam vel naturam assumpsit, et si natura Dei incarnata sit?",
+            "pt-BR": "Distinção V. Se uma pessoa ou uma natureza assumiu uma pessoa ou uma natureza, e se a natureza de Deus se encarnou?"
           }
         },
         {
           "id": "l3-d06",
           "title": {
-            "la": "Distinctio VI. De intelligentia harum locutionum: Deus factus est homo, Deus est homo; an his locutionibus dicatur Deus factus esse aliquid, vel esse aliquid, vel non esse aliquid."
+            "la": "Distinctio VI. De intelligentia harum locutionum: Deus factus est homo, Deus est homo; an his locutionibus dicatur Deus factus esse aliquid, vel esse aliquid, vel non esse aliquid.",
+            "pt-BR": "Distinção VI. Do entendimento destas expressões: Deus se fez homem, Deus é homem; se por essas expressões se diz que Deus se tornou algo, que é algo ou que não é algo."
           }
         },
         {
           "id": "l3-d07",
           "title": {
-            "la": "Distinctio VII. Positis sententiis prolatisque testimoniis, intelligentias propositarum locutionum exequitur secundum singulas sententias, et prius secundum primam."
+            "la": "Distinctio VII. Positis sententiis prolatisque testimoniis, intelligentias propositarum locutionum exequitur secundum singulas sententias, et prius secundum primam.",
+            "pt-BR": "Distinção VII. Apresentadas as opiniões e citados os testemunhos, desenvolve os sentidos das expressões propostas segundo cada opinião, primeiro segundo a primeira."
           }
         },
         {
           "id": "l3-d08",
           "title": {
-            "la": "Distinctio VIII. An divina natura debeat dici nata de virgine."
+            "la": "Distinctio VIII. An divina natura debeat dici nata de virgine.",
+            "pt-BR": "Distinção VIII. Se se deve dizer que a natureza divina nasceu da Virgem."
           }
         },
         {
           "id": "l3-d09",
           "title": {
-            "la": "Distinctio IX. Le adoratione humanitatis Christi; an eadem sit adoratio humanitati et deitati exhibenda."
+            "la": "Distinctio IX. Le adoratione humanitatis Christi; an eadem sit adoratio humanitati et deitati exhibenda.",
+            "pt-BR": "Distinção IX. Da adoração da humanidade de Cristo; se se deve prestar a mesma adoração à humanidade e à divindade."
           }
         },
         {
           "id": "l3-d10",
           "title": {
-            "la": "Distinctio X. An Christus secundum quod homo, sit persona vel aliquid."
+            "la": "Distinctio X. An Christus secundum quod homo, sit persona vel aliquid.",
+            "pt-BR": "Distinção X. Se Cristo, enquanto homem, é pessoa ou algo."
           }
         },
         {
           "id": "l3-d11",
           "title": {
-            "la": "Distinctio XI. Utrum Christus sit creatura, vel creatus, vel factus."
+            "la": "Distinctio XI. Utrum Christus sit creatura, vel creatus, vel factus.",
+            "pt-BR": "Distinção XI. Se Cristo é criatura, criado ou feito."
           }
         },
         {
           "id": "l3-d12",
           "title": {
-            "la": "Distinctio XII. An homo ille semper fuerit vel coeperit esse."
+            "la": "Distinctio XII. An homo ille semper fuerit vel coeperit esse.",
+            "pt-BR": "Distinção XII. Se aquele homem sempre existiu ou começou a existir."
           }
         },
         {
           "id": "l3-d13",
           "title": {
-            "la": "Distinctio XIII. Si Christus secundum naturam hominis in sapientia et gratia proficere potuit, et profecit."
+            "la": "Distinctio XIII. Si Christus secundum naturam hominis in sapientia et gratia proficere potuit, et profecit.",
+            "pt-BR": "Distinção XIII. Se Cristo, segundo a natureza humana, pôde progredir e progrediu em sabedoria e graça."
           }
         },
         {
           "id": "l3-d14",
           "title": {
-            "la": "Distinctio XIV. Si anima Christi habuerit sapientiam parem cum Deo; et si omnia scit quae Deus."
+            "la": "Distinctio XIV. Si anima Christi habuerit sapientiam parem cum Deo; et si omnia scit quae Deus.",
+            "pt-BR": "Distinção XIV. Se a alma de Cristo teve sabedoria igual à de Deus; e se sabe tudo o que Deus sabe."
           }
         },
         {
           "id": "l3-d15",
           "title": {
-            "la": "Distinctio XV. De hominis defectibus quos assumpsit Christus in humana natura."
+            "la": "Distinctio XV. De hominis defectibus quos assumpsit Christus in humana natura.",
+            "pt-BR": "Distinção XV. Das deficiências do homem que Cristo assumiu na natureza humana."
           }
         },
         {
           "id": "l3-d16",
           "title": {
-            "la": "Distinctio XVI. An in Christo fuerit necessitas patiendi et moriendi, quae est defectus generalis."
+            "la": "Distinctio XVI. An in Christo fuerit necessitas patiendi et moriendi, quae est defectus generalis.",
+            "pt-BR": "Distinção XVI. Se em Cristo houve a necessidade de sofrer e morrer, que é uma deficiência geral."
           }
         },
         {
           "id": "l3-d17",
           "title": {
-            "la": "Distinctio XVII. Si omnis Christi oratio vel voluntas expleta sit."
+            "la": "Distinctio XVII. Si omnis Christi oratio vel voluntas expleta sit.",
+            "pt-BR": "Distinção XVII. Se toda oração ou vontade de Cristo foi cumprida."
           }
         },
         {
           "id": "l3-d18",
           "title": {
-            "la": "Distinctio XVIII. Si Christus meruit sibi et nobis, et quid sibi et quid nobis."
+            "la": "Distinctio XVIII. Si Christus meruit sibi et nobis, et quid sibi et quid nobis.",
+            "pt-BR": "Distinção XVIII. Se Cristo mereceu para si e para nós, e o que mereceu para si e para nós."
           }
         },
         {
           "id": "l3-d19",
           "title": {
-            "la": "Distinctio XIX. Hic qualiter a diabolo et a peccato nos redemit per mortem."
+            "la": "Distinctio XIX. Hic qualiter a diabolo et a peccato nos redemit per mortem.",
+            "pt-BR": "Distinção XIX. Aqui, como nos redimiu do diabo e do pecado por sua morte."
           }
         },
         {
           "id": "l3-d20",
           "title": {
-            "la": "Distinctio XX. Quod alio modo potuit liberare hominem, et quare potius isto."
+            "la": "Distinctio XX. Quod alio modo potuit liberare hominem, et quare potius isto.",
+            "pt-BR": "Distinção XX. Que podia libertar o homem de outro modo, e por que preferiu este."
           }
         },
         {
           "id": "l3-d21",
           "title": {
-            "la": "Distinctio XXI. Si in Christo divisio in morte fuit animae vel carnis a verbo."
+            "la": "Distinctio XXI. Si in Christo divisio in morte fuit animae vel carnis a verbo.",
+            "pt-BR": "Distinção XXI. Se em Cristo houve, na morte, separação da alma ou da carne em relação ao Verbo."
           }
         },
         {
           "id": "l3-d22",
           "title": {
-            "la": "Distinctio XXII. Si Christus in morte fuit homo."
+            "la": "Distinctio XXII. Si Christus in morte fuit homo.",
+            "pt-BR": "Distinção XXII. Se Cristo foi homem na morte."
           }
         },
         {
           "id": "l3-d23",
           "title": {
-            "la": "Distinctio XXIII. Si Christus habuerit fidem et spem ut charitatem."
+            "la": "Distinctio XXIII. Si Christus habuerit fidem et spem ut charitatem.",
+            "pt-BR": "Distinção XXIII. Se Cristo teve fé e esperança, como teve caridade."
           }
         },
         {
           "id": "l3-d24",
           "title": {
-            "la": "Distinctio XXIV. Quomodo intelligitur quod scriptum est: ut cum factum fuerit, credatis."
+            "la": "Distinctio XXIV. Quomodo intelligitur quod scriptum est: ut cum factum fuerit, credatis.",
+            "pt-BR": "Distinção XXIV. Como se entende o que está escrito: para que, quando acontecer, creiais."
           }
         },
         {
           "id": "l3-d25",
           "title": {
-            "la": "Distinctio XXV. De fide antiquorum."
+            "la": "Distinctio XXV. De fide antiquorum.",
+            "pt-BR": "Distinção XXV. Da fé dos antigos."
           }
         },
         {
           "id": "l3-d26",
           "title": {
-            "la": "Distinctio XXVI. De spe, quid sit."
+            "la": "Distinctio XXVI. De spe, quid sit.",
+            "pt-BR": "Distinção XXVI. Da esperança, o que é."
           }
         },
         {
           "id": "l3-d27",
           "title": {
-            "la": "Distinctio XXVII. De charitate qua Deus diligitur et proximus, quae in Christo et in nobis est."
+            "la": "Distinctio XXVII. De charitate qua Deus diligitur et proximus, quae in Christo et in nobis est.",
+            "pt-BR": "Distinção XXVII. Da caridade com que se ama a Deus e ao próximo, que está em Cristo e em nós."
           }
         },
         {
           "id": "l3-d28",
           "title": {
-            "la": "Distinctio XXVIII. Si illo praecepto jubemur diligere totum proximum et nos totos."
+            "la": "Distinctio XXVIII. Si illo praecepto jubemur diligere totum proximum et nos totos.",
+            "pt-BR": "Distinção XXVIII. Se por aquele preceito nos é ordenado amar o próximo inteiro e a nós mesmos inteiros."
           }
         },
         {
           "id": "l3-d29",
           "title": {
-            "la": "Distinctio XXIX. De ordine diligendi, quid prius, quid posterius."
+            "la": "Distinctio XXIX. De ordine diligendi, quid prius, quid posterius.",
+            "pt-BR": "Distinção XXIX. Da ordem do amor, o que vem antes e o que vem depois."
           }
         },
         {
           "id": "l3-d30",
           "title": {
-            "la": "Distinctio XXX. Si melius est diligere amicos quam inimicos, vel e converso."
+            "la": "Distinctio XXX. Si melius est diligere amicos quam inimicos, vel e converso.",
+            "pt-BR": "Distinção XXX. Se é melhor amar os amigos que os inimigos, ou o contrário."
           }
         },
         {
           "id": "l3-d31",
           "title": {
-            "la": "Distinctio XXXI. Si charitas semel habita amittatur."
+            "la": "Distinctio XXXI. Si charitas semel habita amittatur.",
+            "pt-BR": "Distinção XXXI. Se a caridade, uma vez possuída, pode ser perdida."
           }
         },
         {
           "id": "l3-d32",
           "title": {
-            "la": "Distinctio XXXII. De charitate Dei."
+            "la": "Distinctio XXXII. De charitate Dei.",
+            "pt-BR": "Distinção XXXII. Da caridade de Deus."
           }
         },
         {
           "id": "l3-d33",
           "title": {
-            "la": "Distinctio XXXIII. De quatuor virtutibus principalibus."
+            "la": "Distinctio XXXIII. De quatuor virtutibus principalibus.",
+            "pt-BR": "Distinção XXXIII. Das quatro virtudes principais."
           }
         },
         {
           "id": "l3-d34",
           "title": {
-            "la": "Distinctio XXXIV. De septem donis Spiritus Sancti."
+            "la": "Distinctio XXXIV. De septem donis Spiritus Sancti.",
+            "pt-BR": "Distinção XXXIV. Dos sete dons do Espírito Santo."
           }
         },
         {
           "id": "l3-d35",
           "title": {
-            "la": "Distinctio XXXV. Quomodo differant sapientia et scientia."
+            "la": "Distinctio XXXV. Quomodo differant sapientia et scientia.",
+            "pt-BR": "Distinção XXXV. Como diferem a sabedoria e a ciência."
           }
         },
         {
           "id": "l3-d36",
           "title": {
-            "la": "Distinctio XXXVI. De connexione virtutum quae non separantur."
+            "la": "Distinctio XXXVI. De connexione virtutum quae non separantur.",
+            "pt-BR": "Distinção XXXVI. Da conexão das virtudes que não se separam."
           }
         },
         {
           "id": "l3-d37",
           "title": {
-            "la": "Distinctio XXXVII. De decem praeceptis, quomodo contineantur in duobus mandatis charitatis."
+            "la": "Distinctio XXXVII. De decem praeceptis, quomodo contineantur in duobus mandatis charitatis.",
+            "pt-BR": "Distinção XXXVII. Dos dez preceitos, como estão contidos nos dois mandamentos da caridade."
           }
         },
         {
           "id": "l3-d38",
           "title": {
-            "la": "Distinctio XXXVIII. De triplici genere mendacii."
+            "la": "Distinctio XXXVIII. De triplici genere mendacii.",
+            "pt-BR": "Distinção XXXVIII. Dos três gêneros de mentira."
           }
         },
         {
           "id": "l3-d39",
           "title": {
-            "la": "Distinctio XXXIX. De perjurio."
+            "la": "Distinctio XXXIX. De perjurio.",
+            "pt-BR": "Distinção XXXIX. Do perjúrio."
           }
         },
         {
           "id": "l3-d40",
           "title": {
-            "la": "Distinctio XL. De sexto et septimo praecepto secundae tabulae."
+            "la": "Distinctio XL. De sexto et septimo praecepto secundae tabulae.",
+            "pt-BR": "Distinção XL. Do sexto e do sétimo preceitos da segunda tábua."
           }
         }
       ],
       "title": {
-        "la": "Liber Tertius. De incarnatione Verbi"
+        "la": "Liber Tertius. De incarnatione Verbi",
+        "pt-BR": "Livro Terceiro. Da encarnação do Verbo"
       }
     },
     {
@@ -866,312 +1008,364 @@
         {
           "id": "l4-d01",
           "title": {
-            "la": "Distinctio I. De sacramentis et signis sacramentalibus."
+            "la": "Distinctio I. De sacramentis et signis sacramentalibus.",
+            "pt-BR": "Distinção I. Dos sacramentos e dos sinais sacramentais."
           }
         },
         {
           "id": "l4-d02",
           "title": {
-            "la": "Distinctio II. De sacramentis novae legis."
+            "la": "Distinctio II. De sacramentis novae legis.",
+            "pt-BR": "Distinção II. Dos sacramentos da nova Lei."
           }
         },
         {
           "id": "l4-d03",
           "title": {
-            "la": "Distinctio III. Quid sit baptismus."
+            "la": "Distinctio III. Quid sit baptismus.",
+            "pt-BR": "Distinção III. O que é o batismo."
           }
         },
         {
           "id": "l4-d04",
           "title": {
-            "la": "Distinctio IV. Quod alii suscipiunt sacramentum et rem, alii sacramentum et non rem, alii rem et non sacramentum."
+            "la": "Distinctio IV. Quod alii suscipiunt sacramentum et rem, alii sacramentum et non rem, alii rem et non sacramentum.",
+            "pt-BR": "Distinção IV. Que alguns recebem o sacramento e a realidade, outros o sacramento sem a realidade, e outros a realidade sem o sacramento."
           }
         },
         {
           "id": "l4-d05",
           "title": {
-            "la": "Distinctio V. Quod baptismus aeque sanctus est a bono et a malo datus bono vel malo."
+            "la": "Distinctio V. Quod baptismus aeque sanctus est a bono et a malo datus bono vel malo.",
+            "pt-BR": "Distinção V. Que o batismo é igualmente santo quando dado por um bom ou por um mau, a um bom ou a um mau."
           }
         },
         {
           "id": "l4-d06",
           "title": {
-            "la": "Distinctio VI. Quibus liceat baptizare."
+            "la": "Distinctio VI. Quibus liceat baptizare.",
+            "pt-BR": "Distinção VI. A quem é lícito batizar."
           }
         },
         {
           "id": "l4-d07",
           "title": {
-            "la": "Distinctio VII. De confirmatione."
+            "la": "Distinctio VII. De confirmatione.",
+            "pt-BR": "Distinção VII. Da confirmação."
           }
         },
         {
           "id": "l4-d08",
           "title": {
-            "la": "Distinctio VIII. De sacramento altaris et eucharistiae."
+            "la": "Distinctio VIII. De sacramento altaris et eucharistiae.",
+            "pt-BR": "Distinção VIII. Do sacramento do altar e da eucaristia."
           }
         },
         {
           "id": "l4-d09",
           "title": {
-            "la": "Distinctio IX. De duobus modis manducandi."
+            "la": "Distinctio IX. De duobus modis manducandi.",
+            "pt-BR": "Distinção IX. Dos dois modos de comer."
           }
         },
         {
           "id": "l4-d10",
           "title": {
-            "la": "Distinctio X. De haeresi aliorum qui dicunt corpus Christi non esse in altari nisi in signo."
+            "la": "Distinctio X. De haeresi aliorum qui dicunt corpus Christi non esse in altari nisi in signo.",
+            "pt-BR": "Distinção X. Da heresia de outros que dizem que o corpo de Cristo não está no altar senão em sinal."
           }
         },
         {
           "id": "l4-d11",
           "title": {
-            "la": "Distinctio XI. De modis conversionis."
+            "la": "Distinctio XI. De modis conversionis.",
+            "pt-BR": "Distinção XI. Dos modos da conversão."
           }
         },
         {
           "id": "l4-d12",
           "title": {
-            "la": "Distinctio XII. Ubi illa accidentia fundantur."
+            "la": "Distinctio XII. Ubi illa accidentia fundantur.",
+            "pt-BR": "Distinção XII. Em que se apoiam aqueles acidentes."
           }
         },
         {
           "id": "l4-d13",
           "title": {
-            "la": "Distinctio XIII. Si haeretici et excommunicati hoc sacramentum conficiant."
+            "la": "Distinctio XIII. Si haeretici et excommunicati hoc sacramentum conficiant.",
+            "pt-BR": "Distinção XIII. Se os hereges e os excomungados realizam este sacramento."
           }
         },
         {
           "id": "l4-d14",
           "title": {
-            "la": "Distinctio XIV. De poenitentia."
+            "la": "Distinctio XIV. De poenitentia.",
+            "pt-BR": "Distinção XIV. Da penitência."
           }
         },
         {
           "id": "l4-d15",
           "title": {
-            "la": "Distinctio XV. Quod pluribus irretitus peccatis non potest poenitere de uno vere, nisi de omnibus poeniteat."
+            "la": "Distinctio XV. Quod pluribus irretitus peccatis non potest poenitere de uno vere, nisi de omnibus poeniteat.",
+            "pt-BR": "Distinção XV. Que aquele que está enredado em vários pecados não pode arrepender-se verdadeiramente de um, se não se arrepender de todos."
           }
         },
         {
           "id": "l4-d16",
           "title": {
-            "la": "Distinctio XVI. De tribus quae in poenitentia consideranda sunt."
+            "la": "Distinctio XVI. De tribus quae in poenitentia consideranda sunt.",
+            "pt-BR": "Distinção XVI. Das três coisas que se devem considerar na penitência."
           }
         },
         {
           "id": "l4-d17",
           "title": {
-            "la": "Distinctio XVII. Tria proponuntur quaerenda, primum an sine confessione dimittatur peccatum."
+            "la": "Distinctio XVII. Tria proponuntur quaerenda, primum an sine confessione dimittatur peccatum.",
+            "pt-BR": "Distinção XVII. Propõem-se três questões, primeiro se o pecado é perdoado sem confissão."
           }
         },
         {
           "id": "l4-d18",
           "title": {
-            "la": "Distinctio XVIII. De remissione sacerdotis."
+            "la": "Distinctio XVIII. De remissione sacerdotis.",
+            "pt-BR": "Distinção XVIII. Da remissão pelo sacerdote."
           }
         },
         {
           "id": "l4-d19",
           "title": {
-            "la": "Distinctio XIX. Quando hae claves dantur et quibus."
+            "la": "Distinctio XIX. Quando hae claves dantur et quibus.",
+            "pt-BR": "Distinção XIX. Quando essas chaves são dadas e a quem."
           }
         },
         {
           "id": "l4-d20",
           "title": {
-            "la": "Distinctio XX. De his qui in fine poenitent."
+            "la": "Distinctio XX. De his qui in fine poenitent.",
+            "pt-BR": "Distinção XX. Daqueles que se arrependem no fim."
           }
         },
         {
           "id": "l4-d21",
           "title": {
-            "la": "Distinctio XXI. De peccatis quae post hanc vitam dimittuntur."
+            "la": "Distinctio XXI. De peccatis quae post hanc vitam dimittuntur.",
+            "pt-BR": "Distinção XXI. Dos pecados que são perdoados depois desta vida."
           }
         },
         {
           "id": "l4-d22",
           "title": {
-            "la": "Distinctio XXII. Si peccata dimissa redeant."
+            "la": "Distinctio XXII. Si peccata dimissa redeant.",
+            "pt-BR": "Distinção XXII. Se os pecados perdoados retornam."
           }
         },
         {
           "id": "l4-d23",
           "title": {
-            "la": "Distinctio XXIII. De sacramento unctionis extremae."
+            "la": "Distinctio XXIII. De sacramento unctionis extremae.",
+            "pt-BR": "Distinção XXIII. Do sacramento da extrema-unção."
           }
         },
         {
           "id": "l4-d24",
           "title": {
-            "la": "Distinctio XXIV. De ordinibus ecclesiasticis."
+            "la": "Distinctio XXIV. De ordinibus ecclesiasticis.",
+            "pt-BR": "Distinção XXIV. Das ordens eclesiásticas."
           }
         },
         {
           "id": "l4-d25",
           "title": {
-            "la": "Distinctio XXV. De ordinatis ab haereticis."
+            "la": "Distinctio XXV. De ordinatis ab haereticis.",
+            "pt-BR": "Distinção XXV. Dos ordenados por hereges."
           }
         },
         {
           "id": "l4-d26",
           "title": {
-            "la": "Distinctio XXVI. De sacramento conjugii, cujus institutio et causa ostenditur."
+            "la": "Distinctio XXVI. De sacramento conjugii, cujus institutio et causa ostenditur.",
+            "pt-BR": "Distinção XXVI. Do sacramento do matrimônio, cuja instituição e causa são mostradas."
           }
         },
         {
           "id": "l4-d27",
           "title": {
-            "la": "Distinctio XXVII. Quae sunt consideranda in conjugio."
+            "la": "Distinctio XXVII. Quae sunt consideranda in conjugio.",
+            "pt-BR": "Distinção XXVII. O que se deve considerar no matrimônio."
           }
         },
         {
           "id": "l4-d28",
           "title": {
-            "la": "Distinctio XXVIII. Si consensus de futuro cum juramento faciat conjugium."
+            "la": "Distinctio XXVIII. Si consensus de futuro cum juramento faciat conjugium.",
+            "pt-BR": "Distinção XXVIII. Se o consentimento para o futuro, com juramento, constitui matrimônio."
           }
         },
         {
           "id": "l4-d29",
           "title": {
-            "la": "Distinctio XXIX. Coactio excludit consensum conjugalem."
+            "la": "Distinctio XXIX. Coactio excludit consensum conjugalem.",
+            "pt-BR": "Distinção XXIX. A coação exclui o consentimento conjugal."
           }
         },
         {
           "id": "l4-d30",
           "title": {
-            "la": "Distinctio XXX. De errore qui evacuat consensum"
+            "la": "Distinctio XXX. De errore qui evacuat consensum",
+            "pt-BR": "Distinção XXX. Do erro que invalida o consentimento"
           }
         },
         {
           "id": "l4-d31",
           "title": {
-            "la": "Distinctio XXXI. De tribus bonis conjugii."
+            "la": "Distinctio XXXI. De tribus bonis conjugii.",
+            "pt-BR": "Distinção XXXI. Dos três bens do matrimônio."
           }
         },
         {
           "id": "l4-d32",
           "title": {
-            "la": "Distinctio XXXII. De solutione carnalis debiti."
+            "la": "Distinctio XXXII. De solutione carnalis debiti.",
+            "pt-BR": "Distinção XXXII. Da prestação do débito carnal."
           }
         },
         {
           "id": "l4-d33",
           "title": {
-            "la": "Distinctio XXXIII. De diversis conjugii legibus."
+            "la": "Distinctio XXXIII. De diversis conjugii legibus.",
+            "pt-BR": "Distinção XXXIII. Das diversas leis do matrimônio."
           }
         },
         {
           "id": "l4-d34",
           "title": {
-            "la": "Distinctio XXXIV. De personis legitimis."
+            "la": "Distinctio XXXIV. De personis legitimis.",
+            "pt-BR": "Distinção XXXIV. Das pessoas legalmente aptas."
           }
         },
         {
           "id": "l4-d35",
           "title": {
-            "la": "Distinctio XXXV. Eodem jure utitur vir et mulier."
+            "la": "Distinctio XXXV. Eodem jure utitur vir et mulier.",
+            "pt-BR": "Distinção XXXV. O homem e a mulher gozam do mesmo direito."
           }
         },
         {
           "id": "l4-d36",
           "title": {
-            "la": "Distinctio XXXVI. Si pro extrema conditione valeat uxor separari a viro, et e converso."
+            "la": "Distinctio XXXVI. Si pro extrema conditione valeat uxor separari a viro, et e converso.",
+            "pt-BR": "Distinção XXXVI. Se, por condição extremamente baixa, a esposa pode separar-se do marido, e vice-versa."
           }
         },
         {
           "id": "l4-d37",
           "title": {
-            "la": "Distinctio XXXVII. In quo ordine nequeat fieri conjugium."
+            "la": "Distinctio XXXVII. In quo ordine nequeat fieri conjugium.",
+            "pt-BR": "Distinção XXXVII. Em que ordem não se pode contrair matrimônio."
           }
         },
         {
           "id": "l4-d38",
           "title": {
-            "la": "Distinctio XXXVIII. De voto."
+            "la": "Distinctio XXXVIII. De voto.",
+            "pt-BR": "Distinção XXXVIII. Do voto."
           }
         },
         {
           "id": "l4-d39",
           "title": {
-            "la": "Distinctio XXXIX. De dispari cultu."
+            "la": "Distinctio XXXIX. De dispari cultu.",
+            "pt-BR": "Distinção XXXIX. Da disparidade de culto."
           }
         },
         {
           "id": "l4-d40",
           "title": {
-            "la": "Distinctio XL. De cognatione carnali et spirituali; et prius de carnali."
+            "la": "Distinctio XL. De cognatione carnali et spirituali; et prius de carnali.",
+            "pt-BR": "Distinção XL. Do parentesco carnal e espiritual; e primeiro do carnal."
           }
         },
         {
           "id": "l4-d41",
           "title": {
-            "la": "Distinctio XLI. De gradibus affinitatis."
+            "la": "Distinctio XLI. De gradibus affinitatis.",
+            "pt-BR": "Distinção XLI. Dos graus de afinidade."
           }
         },
         {
           "id": "l4-d42",
           "title": {
-            "la": "Distinctio XLII. De spirituali cognatione."
+            "la": "Distinctio XLII. De spirituali cognatione.",
+            "pt-BR": "Distinção XLII. Do parentesco espiritual."
           }
         },
         {
           "id": "l4-d43",
           "title": {
-            "la": "Distinctio XLIII. De resurrectionis et judicii conditione."
+            "la": "Distinctio XLIII. De resurrectionis et judicii conditione.",
+            "pt-BR": "Distinção XLIII. Da condição da ressurreição e do juízo."
           }
         },
         {
           "id": "l4-d44",
           "title": {
-            "la": "Distinctio XLIV. De aetate et statura resurgentium."
+            "la": "Distinctio XLIV. De aetate et statura resurgentium.",
+            "pt-BR": "Distinção XLIV. Da idade e da estatura dos ressuscitados."
           }
         },
         {
           "id": "l4-d45",
           "title": {
-            "la": "Distinctio XLV. De diversis animarum receptaculis."
+            "la": "Distinctio XLV. De diversis animarum receptaculis.",
+            "pt-BR": "Distinção XLV. Das diversas moradas das almas."
           }
         },
         {
           "id": "l4-d46",
           "title": {
-            "la": "Distinctio XLVI. Si valde malis detur mitigatio poenae."
+            "la": "Distinctio XLVI. Si valde malis detur mitigatio poenae.",
+            "pt-BR": "Distinção XLVI. Se aos muito maus é concedida mitigação da pena."
           }
         },
         {
           "id": "l4-d47",
           "title": {
-            "la": "Distinctio XLVII. De sententia judicii."
+            "la": "Distinctio XLVII. De sententia judicii.",
+            "pt-BR": "Distinção XLVII. Da sentença do juízo."
           }
         },
         {
           "id": "l4-d48",
           "title": {
-            "la": "Distinctio XLVIII. De forma judicis."
+            "la": "Distinctio XLVIII. De forma judicis.",
+            "pt-BR": "Distinção XLVIII. Da forma do juiz."
           }
         },
         {
           "id": "l4-d49",
           "title": {
-            "la": "Distinctio XLIX. De differentia mansionum in coelo et in inferno."
+            "la": "Distinctio XLIX. De differentia mansionum in coelo et in inferno.",
+            "pt-BR": "Distinção XLIX. Da diferença das moradas no céu e no inferno."
           }
         },
         {
           "id": "l4-d50",
           "title": {
-            "la": "Distinctio L. Si mali in inferno peccabunt."
+            "la": "Distinctio L. Si mali in inferno peccabunt.",
+            "pt-BR": "Distinção L. Se os maus pecarão no inferno."
           }
         }
       ],
       "title": {
-        "la": "Liber Quartus. De sacramentis et signis sacramentalibus"
+        "la": "Liber Quartus. De sacramentis et signis sacramentalibus",
+        "pt-BR": "Livro Quarto. Dos sacramentos e dos sinais sacramentais"
       }
     },
     {
       "id": "articuli",
       "title": {
-        "la": "Articuli in quibus Magister Sententiarum non tenetur communiter ab omnibus"
+        "la": "Articuli in quibus Magister Sententiarum non tenetur communiter ab omnibus",
+        "pt-BR": "Artigos nos quais o Mestre das Sentenças não é seguido comumente por todos"
       }
     }
   ]
