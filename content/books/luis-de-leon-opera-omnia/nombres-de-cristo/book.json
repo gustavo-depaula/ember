@@ -13,13 +13,19 @@
   },
   "composed": "1583–1595",
   "languages": [
-    "es-ES"
+    "es-ES",
+    "pt-BR"
   ],
   "work": "luis-de-leon/nombres-de-cristo",
   "editions": {
     "es-ES": {
       "editor": "es.wikisource transcription (text of the 1587 edition)",
       "year": 1587
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "es-ES",
+      "year": 2026
     }
   },
   "sources": [
@@ -48,55 +54,64 @@
         {
           "id": "l1-dedicatoria",
           "title": {
-            "es-ES": "Dedicatoria"
+            "es-ES": "Dedicatoria",
+            "pt-BR": "Dedicatória"
           }
         },
         {
           "id": "l1-introduccion",
           "title": {
-            "es-ES": "Introducción"
+            "es-ES": "Introducción",
+            "pt-BR": "Introdução"
           }
         },
         {
           "id": "l1-de-los-nombres-en-general",
           "title": {
-            "es-ES": "De los nombres en general"
+            "es-ES": "De los nombres en general",
+            "pt-BR": "Dos nomes em geral"
           }
         },
         {
           "id": "l1-pimpollo",
           "title": {
-            "es-ES": "Pimpollo"
+            "es-ES": "Pimpollo",
+            "pt-BR": "Renovo"
           }
         },
         {
           "id": "l1-faces-de-dios",
           "title": {
-            "es-ES": "Faces de Dios"
+            "es-ES": "Faces de Dios",
+            "pt-BR": "Faces de Deus"
           }
         },
         {
           "id": "l1-camino",
           "title": {
-            "es-ES": "Camino"
+            "es-ES": "Camino",
+            "pt-BR": "Caminho"
           }
         },
         {
           "id": "l1-pastor",
           "title": {
-            "es-ES": "Pastor"
+            "es-ES": "Pastor",
+            "pt-BR": "Pastor"
           }
         },
         {
           "id": "l1-monte",
           "title": {
-            "es-ES": "Monte"
+            "es-ES": "Monte",
+            "pt-BR": "Monte"
           }
         },
         {
           "id": "l1-padre-del-siglo-futuro",
           "title": {
-            "es-ES": "Padre del siglo futuro"
+            "es-ES": "Padre del siglo futuro",
+            "pt-BR": "Pai do século futuro"
           }
         }
       ]
@@ -112,37 +127,43 @@
         {
           "id": "l2-dedicatoria",
           "title": {
-            "es-ES": "Dedicatoria"
+            "es-ES": "Dedicatoria",
+            "pt-BR": "Dedicatória"
           }
         },
         {
           "id": "l2-introduccion",
           "title": {
-            "es-ES": "Introducción"
+            "es-ES": "Introducción",
+            "pt-BR": "Introdução"
           }
         },
         {
           "id": "l2-brazo-de-dios",
           "title": {
-            "es-ES": "Brazo de Dios"
+            "es-ES": "Brazo de Dios",
+            "pt-BR": "Braço de Deus"
           }
         },
         {
           "id": "l2-rey-de-dios",
           "title": {
-            "es-ES": "Rey de Dios"
+            "es-ES": "Rey de Dios",
+            "pt-BR": "Rei de Deus"
           }
         },
         {
           "id": "l2-principe-de-paz",
           "title": {
-            "es-ES": "Príncipe de paz"
+            "es-ES": "Príncipe de paz",
+            "pt-BR": "Príncipe da paz"
           }
         },
         {
           "id": "l2-esposo",
           "title": {
-            "es-ES": "Esposo"
+            "es-ES": "Esposo",
+            "pt-BR": "Esposo"
           }
         }
       ]
@@ -158,37 +179,43 @@
         {
           "id": "l3-dedicatoria",
           "title": {
-            "es-ES": "Dedicatoria"
+            "es-ES": "Dedicatoria",
+            "pt-BR": "Dedicatória"
           }
         },
         {
           "id": "l3-introduccion",
           "title": {
-            "es-ES": "Introducción"
+            "es-ES": "Introducción",
+            "pt-BR": "Introdução"
           }
         },
         {
           "id": "l3-hijo-de-dios",
           "title": {
-            "es-ES": "Hijo de Dios"
+            "es-ES": "Hijo de Dios",
+            "pt-BR": "Filho de Deus"
           }
         },
         {
           "id": "l3-amado",
           "title": {
-            "es-ES": "Amado"
+            "es-ES": "Amado",
+            "pt-BR": "Amado"
           }
         },
         {
           "id": "l3-jesus",
           "title": {
-            "es-ES": "Jesús"
+            "es-ES": "Jesús",
+            "pt-BR": "Jesus"
           }
         },
         {
           "id": "l3-cordero",
           "title": {
-            "es-ES": "Cordero"
+            "es-ES": "Cordero",
+            "pt-BR": "Cordeiro"
           }
         }
       ]
