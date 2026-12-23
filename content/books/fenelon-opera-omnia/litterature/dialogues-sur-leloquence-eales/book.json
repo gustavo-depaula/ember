@@ -16,13 +16,19 @@
   },
   "composed": "1679–1715",
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "fenelon/dialogues-sur-leloquence",
   "editions": {
     "en-US": {
       "translator": "Samuel J. Eales",
       "year": 1897
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -39,25 +45,29 @@
     {
       "id": "introductory-essay",
       "title": {
-        "en-US": "Introductory Essay (Eales)"
+        "en-US": "Introductory Essay (Eales)",
+        "pt-BR": "Ensaio introdutório (Eales)"
       }
     },
     {
       "id": "dialogue-1",
       "title": {
-        "en-US": "First Dialogue"
+        "en-US": "First Dialogue",
+        "pt-BR": "Primeiro diálogo"
       }
     },
     {
       "id": "dialogue-2",
       "title": {
-        "en-US": "Second Dialogue"
+        "en-US": "Second Dialogue",
+        "pt-BR": "Segundo diálogo"
       }
     },
     {
       "id": "dialogue-3",
       "title": {
-        "en-US": "Third Dialogue"
+        "en-US": "Third Dialogue",
+        "pt-BR": "Terceiro diálogo"
       }
     }
   ],
