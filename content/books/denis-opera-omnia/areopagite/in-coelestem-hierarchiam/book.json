@@ -24,7 +24,8 @@
     }
   ],
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "toc": [
     {
@@ -130,7 +131,7 @@
       "title": {
         "la": "Liber: Magni dionysii",
         "en-US": "Book: Magni dionysii",
-        "pt-BR": "Livro: Magni dionysii"
+        "pt-BR": "Livro: Do grande Dionísio"
       },
       "children": [
         {
@@ -138,7 +139,7 @@
           "title": {
             "la": "Liber: Magni dionysii",
             "en-US": "Book: Magni dionysii",
-            "pt-BR": "Livro: Magni dionysii"
+            "pt-BR": "Livro: Do grande Dionísio"
           }
         },
         {
@@ -1526,7 +1527,7 @@
               "title": {
                 "la": "Epilogus et conclusio totius angelici ordinis",
                 "en-US": "Epilogus et conclusio totius angelici ordinis",
-                "pt-BR": "Epilogus et conclusio totius angelici ordinis"
+                "pt-BR": "Epílogo e conclusão de toda a ordem angélica"
               }
             }
           ]
@@ -1626,5 +1627,12 @@
   ],
   "arrived": {
     "la": "2026-10-21"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
+    }
   }
 }
