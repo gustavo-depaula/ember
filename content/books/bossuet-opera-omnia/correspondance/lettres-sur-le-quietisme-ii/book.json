@@ -18,13 +18,19 @@
   },
   "composed": "1698–1703",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/lettres-sur-le-quietisme-ii",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1864
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,1213 +47,1415 @@
     {
       "id": "l001",
       "title": {
-        "fr-FR": "Lettre CCCXLIV. Bossuet à son Neveu. À Compiègne, ce 14 septembre 1698"
+        "fr-FR": "Lettre CCCXLIV. Bossuet à son Neveu. À Compiègne, ce 14 septembre 1698",
+        "pt-BR": "Carta CCCXLIV. Bossuet a seu sobrinho. Compiègne, 14 de setembro de 1698"
       }
     },
     {
       "id": "l002",
       "title": {
-        "fr-FR": "Lettre CCCXLV. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 15 septembre 1698"
+        "fr-FR": "Lettre CCCXLV. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 15 septembre 1698",
+        "pt-BR": "Carta CCCXLV. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 15 de setembro de 1698"
       }
     },
     {
       "id": "l003",
       "title": {
-        "fr-FR": "Lettre CCCXLVI. L’abbé Bossuet à son Oncle. Rome, ce 16 septembre 1698"
+        "fr-FR": "Lettre CCCXLVI. L’abbé Bossuet à son Oncle. Rome, ce 16 septembre 1698",
+        "pt-BR": "Carta CCCXLVI. O abade Bossuet a seu tio. Roma, 16 de setembro de 1698"
       }
     },
     {
       "id": "l004",
       "title": {
-        "fr-FR": "Lettre CCCXLVII. Bossuet à son Neveu. À Compiègne, ce 21 septembre 1698"
+        "fr-FR": "Lettre CCCXLVII. Bossuet à son Neveu. À Compiègne, ce 21 septembre 1698",
+        "pt-BR": "Carta CCCXLVII. Bossuet a seu sobrinho. Compiègne, 21 de setembro de 1698"
       }
     },
     {
       "id": "l005",
       "title": {
-        "fr-FR": "Lettre CCCXLVIII. L’abbé Bossuet à son Oncle. Rome, ce 23 septembre 1698"
+        "fr-FR": "Lettre CCCXLVIII. L’abbé Bossuet à son Oncle. Rome, ce 23 septembre 1698",
+        "pt-BR": "Carta CCCXLVIII. O abade Bossuet a seu tio. Roma, 23 de setembro de 1698"
       }
     },
     {
       "id": "l006",
       "title": {
-        "fr-FR": "Lettre CCCXLIX. Bossuet à son Neveu. À Paris, ce 29 septembre 1698"
+        "fr-FR": "Lettre CCCXLIX. Bossuet à son Neveu. À Paris, ce 29 septembre 1698",
+        "pt-BR": "Carta CCCXLIX. Bossuet a seu sobrinho. Paris, 29 de setembro de 1698"
       }
     },
     {
       "id": "l007",
       "title": {
-        "fr-FR": "Lettre CCCL. L’abbé Bossuet à son Oncle. À Rome, ce 29 septembre 1698"
+        "fr-FR": "Lettre CCCL. L’abbé Bossuet à son Oncle. À Rome, ce 29 septembre 1698",
+        "pt-BR": "Carta CCCL. O abade Bossuet a seu tio. Roma, 29 de setembro de 1698"
       }
     },
     {
       "id": "l008",
       "title": {
-        "fr-FR": "Lettre CCCLI. L’abbé Bossuet à M. de Noailles, Archevêque de Paris. Rome, 29 septembre 1698"
+        "fr-FR": "Lettre CCCLI. L’abbé Bossuet à M. de Noailles, Archevêque de Paris. Rome, 29 septembre 1698",
+        "pt-BR": "Carta CCCLI. O abade Bossuet ao sr. de Noailles, arcebispo de Paris. Roma, 29 de setembro de 1698"
       }
     },
     {
       "id": "l009",
       "title": {
-        "fr-FR": "Lettre CCCLII. L’abbé Bossuet à son Oncle. Rome, ce 30 septembre 1698"
+        "fr-FR": "Lettre CCCLII. L’abbé Bossuet à son Oncle. Rome, ce 30 septembre 1698",
+        "pt-BR": "Carta CCCLII. O abade Bossuet a seu tio. Roma, 30 de setembro de 1698"
       }
     },
     {
       "id": "l010",
       "title": {
-        "fr-FR": "Lettre CCCLIII. Bossuet à son Neveu. À Paris, ce 5 octobre 1698"
+        "fr-FR": "Lettre CCCLIII. Bossuet à son Neveu. À Paris, ce 5 octobre 1698",
+        "pt-BR": "Carta CCCLIII. Bossuet a seu sobrinho. Paris, 5 de outubro de 1698"
       }
     },
     {
       "id": "l011",
       "title": {
-        "fr-FR": "Lettre CCCLIV. Le Cardinal d’Estrées à l’abbé Bossuet. Paris, 6 octobre 1698"
+        "fr-FR": "Lettre CCCLIV. Le Cardinal d’Estrées à l’abbé Bossuet. Paris, 6 octobre 1698",
+        "pt-BR": "Carta CCCLIV. O cardeal d’Estrées ao abade Bossuet. Paris, 6 de outubro de 1698"
       }
     },
     {
       "id": "l012",
       "title": {
-        "fr-FR": "Lettre CCCLV. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. Ce 6 octobre 1698"
+        "fr-FR": "Lettre CCCLV. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. Ce 6 octobre 1698",
+        "pt-BR": "Carta CCCLV. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 6 de outubro de 1698"
       }
     },
     {
       "id": "l013",
       "title": {
-        "fr-FR": "Lettre CCCLVI. L’abbé Bossuet à son Oncle. Rome, ce 7 octobre 1698"
+        "fr-FR": "Lettre CCCLVI. L’abbé Bossuet à son Oncle. Rome, ce 7 octobre 1698",
+        "pt-BR": "Carta CCCLVI. O abade Bossuet a seu tio. Roma, 7 de outubro de 1698"
       }
     },
     {
       "id": "l014",
       "title": {
-        "fr-FR": "Lettre CCCLVII. Le Cardinal de Bouillon à l’abbé Bossuet. À Frescati, ce 7 octobre 1698"
+        "fr-FR": "Lettre CCCLVII. Le Cardinal de Bouillon à l’abbé Bossuet. À Frescati, ce 7 octobre 1698",
+        "pt-BR": "Carta CCCLVII. O cardeal de Bouillon ao abade Bossuet. Frascati, 7 de outubro de 1698"
       }
     },
     {
       "id": "l015",
       "title": {
-        "fr-FR": "Lettre CCCLVIII. Bossuet à son Neveu. À Germigny, ce 12 octobre 1698"
+        "fr-FR": "Lettre CCCLVIII. Bossuet à son Neveu. À Germigny, ce 12 octobre 1698",
+        "pt-BR": "Carta CCCLVIII. Bossuet a seu sobrinho. Germigny, 12 de outubro de 1698"
       }
     },
     {
       "id": "l016",
       "title": {
-        "fr-FR": "Lettre CCCLIX. Bossuet à son.Neveu. À Germigny, ce 13 octobre 1698"
+        "fr-FR": "Lettre CCCLIX. Bossuet à son.Neveu. À Germigny, ce 13 octobre 1698",
+        "pt-BR": "Carta CCCLIX. Bossuet a seu sobrinho. Germigny, 13 de outubro de 1698"
       }
     },
     {
       "id": "l017",
       "title": {
-        "fr-FR": "Lettre CCCLX. M. de Noa1lles, Archevêque de Paris, à l’abbé Bossuet. 13 octobre 1698"
+        "fr-FR": "Lettre CCCLX. M. de Noa1lles, Archevêque de Paris, à l’abbé Bossuet. 13 octobre 1698",
+        "pt-BR": "Carta CCCLX. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 13 de outubro de 1698"
       }
     },
     {
       "id": "l018",
       "title": {
-        "fr-FR": "Lettre CCCLXI. M. le Tellier, Archevêque de Reims, à l’abbé Bossuet. À Fontainebleau, 13 octobre 1698"
+        "fr-FR": "Lettre CCCLXI. M. le Tellier, Archevêque de Reims, à l’abbé Bossuet. À Fontainebleau, 13 octobre 1698",
+        "pt-BR": "Carta CCCLXI. O sr. le Tellier, arcebispo de Reims, ao abade Bossuet. Fontainebleau, 13 de outubro de 1698"
       }
     },
     {
       "id": "l019",
       "title": {
-        "fr-FR": "Epistola CCCLXII. Campionus ad Episcopum Meldensem. Romae, 14 octobris 1698"
+        "fr-FR": "Epistola CCCLXII. Campionus ad Episcopum Meldensem. Romae, 14 octobris 1698",
+        "pt-BR": "Epístola CCCLXII. Campionus ao bispo de Meaux. Roma, 14 de outubro de 1698"
       }
     },
     {
       "id": "l020",
       "title": {
-        "fr-FR": "Lettre CCCLXIII. L’abbé Bossuet à son Oncle. Rome, ce 14 octobre 1698"
+        "fr-FR": "Lettre CCCLXIII. L’abbé Bossuet à son Oncle. Rome, ce 14 octobre 1698",
+        "pt-BR": "Carta CCCLXIII. O abade Bossuet a seu tio. Roma, 14 de outubro de 1698"
       }
     },
     {
       "id": "l021",
       "title": {
-        "fr-FR": "Lettre CCCLXIV. Bossuet à son Neveu. À Meaux, 18 octobre 1698"
+        "fr-FR": "Lettre CCCLXIV. Bossuet à son Neveu. À Meaux, 18 octobre 1698",
+        "pt-BR": "Carta CCCLXIV. Bossuet a seu sobrinho. Meaux, 18 de outubro de 1698"
       }
     },
     {
       "id": "l022",
       "title": {
-        "fr-FR": "Lettre CCCLXV. M. le Tellier, Archevêque de Reims, à l’abbé Bossuet. À Paris, octobre 1698"
+        "fr-FR": "Lettre CCCLXV. M. le Tellier, Archevêque de Reims, à l’abbé Bossuet. À Paris, octobre 1698",
+        "pt-BR": "Carta CCCLXV. O sr. le Tellier, arcebispo de Reims, ao abade Bossuet. Paris, outubro de 1698"
       }
     },
     {
       "id": "l023",
       "title": {
-        "fr-FR": "Mandatum Ad abbatem Bossuetum, ab episcopo Meldensi"
+        "fr-FR": "Mandatum Ad abbatem Bossuetum, ab episcopo Meldensi",
+        "pt-BR": "Mandato ao abade Bossuet, pelo bispo de Meaux"
       }
     },
     {
       "id": "l024",
       "title": {
-        "fr-FR": "Lettre CCCLXVI. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 20 octobre 1698"
+        "fr-FR": "Lettre CCCLXVI. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 20 octobre 1698",
+        "pt-BR": "Carta CCCLXVI. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 20 de outubro de 1698"
       }
     },
     {
       "id": "l025",
       "title": {
-        "fr-FR": "Lettre CCCLXVII. L’abbé Bossuet à son Oncle. Rome, ce 21 octobre 1698"
+        "fr-FR": "Lettre CCCLXVII. L’abbé Bossuet à son Oncle. Rome, ce 21 octobre 1698",
+        "pt-BR": "Carta CCCLXVII. O abade Bossuet a seu tio. Roma, 21 de outubro de 1698"
       }
     },
     {
       "id": "l026",
       "title": {
-        "fr-FR": "Lettre CCCLXVIII. Bossuet à M. de Noailles, Archevêque de Paris. À Fontainebleau, ce 26 octobre 1698"
+        "fr-FR": "Lettre CCCLXVIII. Bossuet à M. de Noailles, Archevêque de Paris. À Fontainebleau, ce 26 octobre 1698",
+        "pt-BR": "Carta CCCLXVIII. Bossuet ao sr. de Noailles, arcebispo de Paris. Fontainebleau, 26 de outubro de 1698"
       }
     },
     {
       "id": "l027",
       "title": {
-        "fr-FR": "Lettre CCCLXIX. Bossuet à M. Pirot. À Fontainebleau, 26 octobre 1698"
+        "fr-FR": "Lettre CCCLXIX. Bossuet à M. Pirot. À Fontainebleau, 26 octobre 1698",
+        "pt-BR": "Carta CCCLXIX. Bossuet ao sr. Pirot. Fontainebleau, 26 de outubro de 1698"
       }
     },
     {
       "id": "l028",
       "title": {
-        "fr-FR": "Lettre CCCLXX. Bossuet à M. de Noailles, Archevêque de Paris. À Fontainebleau, 27 octobre 1698"
+        "fr-FR": "Lettre CCCLXX. Bossuet à M. de Noailles, Archevêque de Paris. À Fontainebleau, 27 octobre 1698",
+        "pt-BR": "Carta CCCLXX. Bossuet ao sr. de Noailles, arcebispo de Paris. Fontainebleau, 27 de outubro de 1698"
       }
     },
     {
       "id": "l029",
       "title": {
-        "fr-FR": "Lettre CCCLXXI. Bossuet à son Neveu. À Fontainebleau, ce 27 octobre 1698"
+        "fr-FR": "Lettre CCCLXXI. Bossuet à son Neveu. À Fontainebleau, ce 27 octobre 1698",
+        "pt-BR": "Carta CCCLXXI. Bossuet a seu sobrinho. Fontainebleau, 27 de outubro de 1698"
       }
     },
     {
       "id": "l030",
       "title": {
-        "fr-FR": "Lettre CCCLXXII. M. de Noailles, Archevêque de Paris. À l’abbé Bossuet. Ce 27 octobre 1698"
+        "fr-FR": "Lettre CCCLXXII. M. de Noailles, Archevêque de Paris. À l’abbé Bossuet. Ce 27 octobre 1698",
+        "pt-BR": "Carta CCCLXXII. O sr. de Noailles, arcebispo de Paris. Ao abade Bossuet. 27 de outubro de 1698"
       }
     },
     {
       "id": "l031",
       "title": {
-        "fr-FR": "Animadversio. Plurium doctorum è Facultate theologiae Parisiensis in diversas propositiones, excerptas è libro cui titulus: Explication des Maximes des Saints, etc"
+        "fr-FR": "Animadversio. Plurium doctorum è Facultate theologiae Parisiensis in diversas propositiones, excerptas è libro cui titulus: Explication des Maximes des Saints, etc",
+        "pt-BR": "Observação de vários doutores da Faculdade de Teologia de Paris sobre diversas proposições extraídas do livro intitulado: Explicação das Máximas dos Santos etc."
       }
     },
     {
       "id": "l032",
       "title": {
-        "fr-FR": "Prima Propositio"
+        "fr-FR": "Prima Propositio",
+        "pt-BR": "Primeira proposição"
       }
     },
     {
       "id": "l033",
       "title": {
-        "fr-FR": "II Propos"
+        "fr-FR": "II Propos",
+        "pt-BR": "II Proposição"
       }
     },
     {
       "id": "l034",
       "title": {
-        "fr-FR": "III Propos"
+        "fr-FR": "III Propos",
+        "pt-BR": "III Proposição"
       }
     },
     {
       "id": "l035",
       "title": {
-        "fr-FR": "IV Propos"
+        "fr-FR": "IV Propos",
+        "pt-BR": "IV Proposição"
       }
     },
     {
       "id": "l036",
       "title": {
-        "fr-FR": "V Propos"
+        "fr-FR": "V Propos",
+        "pt-BR": "V Proposição"
       }
     },
     {
       "id": "l037",
       "title": {
-        "fr-FR": "VI Propos"
+        "fr-FR": "VI Propos",
+        "pt-BR": "VI Proposição"
       }
     },
     {
       "id": "l038",
       "title": {
-        "fr-FR": "VII Propos"
+        "fr-FR": "VII Propos",
+        "pt-BR": "VII Proposição"
       }
     },
     {
       "id": "l039",
       "title": {
-        "fr-FR": "VIII Propos"
+        "fr-FR": "VIII Propos",
+        "pt-BR": "VIII Proposição"
       }
     },
     {
       "id": "l040",
       "title": {
-        "fr-FR": "IX Propos"
+        "fr-FR": "IX Propos",
+        "pt-BR": "IX Proposição"
       }
     },
     {
       "id": "l041",
       "title": {
-        "fr-FR": "X Propos"
+        "fr-FR": "X Propos",
+        "pt-BR": "X Proposição"
       }
     },
     {
       "id": "l042",
       "title": {
-        "fr-FR": "XI Propos"
+        "fr-FR": "XI Propos",
+        "pt-BR": "XI Proposição"
       }
     },
     {
       "id": "l043",
       "title": {
-        "fr-FR": "XII Propos"
+        "fr-FR": "XII Propos",
+        "pt-BR": "XII Proposição"
       }
     },
     {
       "id": "l044",
       "title": {
-        "fr-FR": "Lettre CCCLXXIII. L’abbé Bossuet à son Oncle. Rome, ce 28 octobre 1698"
+        "fr-FR": "Lettre CCCLXXIII. L’abbé Bossuet à son Oncle. Rome, ce 28 octobre 1698",
+        "pt-BR": "Carta CCCLXXIII. O abade Bossuet a seu tio. Roma, 28 de outubro de 1698"
       }
     },
     {
       "id": "l045",
       "title": {
-        "fr-FR": "Lettre CCCLXXI. V. Bossuet à son Neveu. À Meaux, 2 novembre 1698"
+        "fr-FR": "Lettre CCCLXXI. V. Bossuet à son Neveu. À Meaux, 2 novembre 1698",
+        "pt-BR": "Carta CCCLXXIV. Bossuet a seu sobrinho. Meaux, 2 de novembro de 1698"
       }
     },
     {
       "id": "l046",
       "title": {
-        "fr-FR": "Lettre CCCLXXV. M. de Noailles, Archevêque de Paris à l’abbé Bossuet. 3 novembre 1698"
+        "fr-FR": "Lettre CCCLXXV. M. de Noailles, Archevêque de Paris à l’abbé Bossuet. 3 novembre 1698",
+        "pt-BR": "Carta CCCLXXV. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 3 de novembro de 1698"
       }
     },
     {
       "id": "l047",
       "title": {
-        "fr-FR": "Lettre CCCLXXVI. L’abbé Bossuet à son Oncle. Rome, ce 4 novembre 1698"
+        "fr-FR": "Lettre CCCLXXVI. L’abbé Bossuet à son Oncle. Rome, ce 4 novembre 1698",
+        "pt-BR": "Carta CCCLXXVI. O abade Bossuet a seu tio. Roma, 4 de novembro de 1698"
       }
     },
     {
       "id": "l048",
       "title": {
-        "fr-FR": "Lettre CCCLXXVII. Bossuet à son Neveu. À Fontainebleau, ce 10 novembre 1698"
+        "fr-FR": "Lettre CCCLXXVII. Bossuet à son Neveu. À Fontainebleau, ce 10 novembre 1698",
+        "pt-BR": "Carta CCCLXXVII. Bossuet a seu sobrinho. Fontainebleau, 10 de novembro de 1698"
       }
     },
     {
       "id": "l049",
       "title": {
-        "fr-FR": "Lettre CCCLXVIII. L’abbé Bossuet à son Oncle. Rome, ce 11 novembre 1698"
+        "fr-FR": "Lettre CCCLXVIII. L’abbé Bossuet à son Oncle. Rome, ce 11 novembre 1698",
+        "pt-BR": "Carta CCCLXXVIII. O abade Bossuet a seu tio. Roma, 11 de novembro de 1698"
       }
     },
     {
       "id": "l050",
       "title": {
-        "fr-FR": "Lettre CCCLXXIX. Bossuet à son Neveu. À Germigny, 16 novembre 1698"
+        "fr-FR": "Lettre CCCLXXIX. Bossuet à son Neveu. À Germigny, 16 novembre 1698",
+        "pt-BR": "Carta CCCLXXIX. Bossuet a seu sobrinho. Germigny, 16 de novembro de 1698"
       }
     },
     {
       "id": "l051",
       "title": {
-        "fr-FR": "Lettre CCCLXXX. Le P. Mauduit, de l’Oratoire, à Bossuet. 16 novembre 1698"
+        "fr-FR": "Lettre CCCLXXX. Le P. Mauduit, de l’Oratoire, à Bossuet. 16 novembre 1698",
+        "pt-BR": "Carta CCCLXXX. O P. Mauduit, do Oratório, a Bossuet. 16 de novembro de 1698"
       }
     },
     {
       "id": "l052",
       "title": {
-        "fr-FR": "Lettre CCCLXXXI. Bossuet à son Neveu. À Germigny, 17 novembre 1698"
+        "fr-FR": "Lettre CCCLXXXI. Bossuet à son Neveu. À Germigny, 17 novembre 1698",
+        "pt-BR": "Carta CCCLXXXI. Bossuet a seu sobrinho. Germigny, 17 de novembro de 1698"
       }
     },
     {
       "id": "l053",
       "title": {
-        "fr-FR": "Lettre CCCLXXXII. L’abbé Phelippeaux à Bossuet. À Rome, mardi 18 novembre 1698"
+        "fr-FR": "Lettre CCCLXXXII. L’abbé Phelippeaux à Bossuet. À Rome, mardi 18 novembre 1698",
+        "pt-BR": "Carta CCCLXXXII. O abade Phelippeaux a Bossuet. Roma, terça-feira, 18 de novembro de 1698"
       }
     },
     {
       "id": "l054",
       "title": {
-        "fr-FR": "Lettre CCCLXXXIII. L’abbé Bossuet à son Oncle. Rome, ce 18 novembre 1698"
+        "fr-FR": "Lettre CCCLXXXIII. L’abbé Bossuet à son Oncle. Rome, ce 18 novembre 1698",
+        "pt-BR": "Carta CCCLXXXIII. O abade Bossuet a seu tio. Roma, 18 de novembro de 1698"
       }
     },
     {
       "id": "l055",
       "title": {
-        "fr-FR": "Lettre CCCLXXXIV. L’abbé de Gondi à l’abbé Bossuet. Florence, 18 novembre 1698"
+        "fr-FR": "Lettre CCCLXXXIV. L’abbé de Gondi à l’abbé Bossuet. Florence, 18 novembre 1698",
+        "pt-BR": "Carta CCCLXXXIV. O abade de Gondi ao abade Bossuet. Florença, 18 de novembro de 1698"
       }
     },
     {
       "id": "l056",
       "title": {
-        "fr-FR": "Lettre CCCLXXXV. Bossuet à son Neveu. À Meaux, ce 24 novembre 1698"
+        "fr-FR": "Lettre CCCLXXXV. Bossuet à son Neveu. À Meaux, ce 24 novembre 1698",
+        "pt-BR": "Carta CCCLXXXV. Bossuet a seu sobrinho. Meaux, 24 de novembro de 1698"
       }
     },
     {
       "id": "l057",
       "title": {
-        "fr-FR": "Lettre CCCLXXXVI. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 24 novembre 1698"
+        "fr-FR": "Lettre CCCLXXXVI. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 24 novembre 1698",
+        "pt-BR": "Carta CCCLXXXVI. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 24 de novembro de 1698"
       }
     },
     {
       "id": "l058",
       "title": {
-        "fr-FR": "Lettre CCCLXXXVII. Le P. Brion, Religieux Carme, à Bossuet, 24 novembre 1698"
+        "fr-FR": "Lettre CCCLXXXVII. Le P. Brion, Religieux Carme, à Bossuet, 24 novembre 1698",
+        "pt-BR": "Carta CCCLXXXVII. O P. Brion, religioso carmelita, a Bossuet, 24 de novembro de 1698"
       }
     },
     {
       "id": "l059",
       "title": {
-        "fr-FR": "Lettre CCCLXXXVIII (Extrait). M. le Tell1er, Archevêque de Reims, à l’abbé Bossuet. À Paris, ce 25 novembre 1698"
+        "fr-FR": "Lettre CCCLXXXVIII (Extrait). M. le Tell1er, Archevêque de Reims, à l’abbé Bossuet. À Paris, ce 25 novembre 1698",
+        "pt-BR": "Carta CCCLXXXVIII (Excerto). O sr. le Tellier, arcebispo de Reims, ao abade Bossuet. Paris, 25 de novembro de 1698"
       }
     },
     {
       "id": "l060",
       "title": {
-        "fr-FR": "Lettre CCCLXXXIX. De l’abbé Phelippeaux à Bossuet à Rome, ce 25 novembre 1698"
+        "fr-FR": "Lettre CCCLXXXIX. De l’abbé Phelippeaux à Bossuet à Rome, ce 25 novembre 1698",
+        "pt-BR": "Carta CCCLXXXIX. Do abade Phelippeaux a Bossuet. Roma, 25 de novembro de 1698"
       }
     },
     {
       "id": "l061",
       "title": {
-        "fr-FR": "Lettre CCCXC. L’abbé Bossuet à son Oncle. Rome, 25 novembre 1698"
+        "fr-FR": "Lettre CCCXC. L’abbé Bossuet à son Oncle. Rome, 25 novembre 1698",
+        "pt-BR": "Carta CCCXC. O abade Bossuet a seu tio. Roma, 25 de novembro de 1698"
       }
     },
     {
       "id": "l062",
       "title": {
-        "fr-FR": "Lettre CCCXCI. Bossuet à son Neveu. À Versailles, ce 1er décembre 1698"
+        "fr-FR": "Lettre CCCXCI. Bossuet à son Neveu. À Versailles, ce 1er décembre 1698",
+        "pt-BR": "Carta CCCXCI. Bossuet a seu sobrinho. Versalhes, 1º de dezembro de 1698"
       }
     },
     {
       "id": "l063",
       "title": {
-        "fr-FR": "Lettre CCCXCII. M. de Noa1lles, Archevêque de Paris, à l’abbé Bossuet. 2 décembre 1698"
+        "fr-FR": "Lettre CCCXCII. M. de Noa1lles, Archevêque de Paris, à l’abbé Bossuet. 2 décembre 1698",
+        "pt-BR": "Carta CCCXCII. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 2 de dezembro de 1698"
       }
     },
     {
       "id": "l064",
       "title": {
-        "fr-FR": "Lettre CCCXCIII. L’abbé Bossuet à son Oncle. Rome, ce 2 décembre 1698"
+        "fr-FR": "Lettre CCCXCIII. L’abbé Bossuet à son Oncle. Rome, ce 2 décembre 1698",
+        "pt-BR": "Carta CCCXCIII. O abade Bossuet a seu tio. Roma, 2 de dezembro de 1698"
       }
     },
     {
       "id": "l065",
       "title": {
-        "fr-FR": "Lettre CCCXCIV. Le Marquis d’Harcourt, Ambassadeur en Espagne, à Bossuet. Madrid, 5 décembre 1698"
+        "fr-FR": "Lettre CCCXCIV. Le Marquis d’Harcourt, Ambassadeur en Espagne, à Bossuet. Madrid, 5 décembre 1698",
+        "pt-BR": "Carta CCCXCIV. O marquês d’Harcourt, embaixador na Espanha, a Bossuet. Madri, 5 de dezembro de 1698"
       }
     },
     {
       "id": "l066",
       "title": {
-        "fr-FR": "Lettre CCCXCV. Bossuet à M. de la Broue. À Paris, ce 6 décembre 1698"
+        "fr-FR": "Lettre CCCXCV. Bossuet à M. de la Broue. À Paris, ce 6 décembre 1698",
+        "pt-BR": "Carta CCCXCV. Bossuet ao sr. de la Broue. Paris, 6 de dezembro de 1698"
       }
     },
     {
       "id": "l067",
       "title": {
-        "fr-FR": "Lettre CCCXCVI. Bossuet à son Neveu. Paris, 7 décembre 1698"
+        "fr-FR": "Lettre CCCXCVI. Bossuet à son Neveu. Paris, 7 décembre 1698",
+        "pt-BR": "Carta CCCXCVI. Bossuet a seu sobrinho. Paris, 7 de dezembro de 1698"
       }
     },
     {
       "id": "l068",
       "title": {
-        "fr-FR": "Lettre CCCXCVII. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. Paris, 8 décembre 1698"
+        "fr-FR": "Lettre CCCXCVII. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. Paris, 8 décembre 1698",
+        "pt-BR": "Carta CCCXCVII. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. Paris, 8 de dezembro de 1698"
       }
     },
     {
       "id": "l069",
       "title": {
-        "fr-FR": "Lettre CCCXCVIII. L’abbé Bossuet à son Oncle. Mercredi, 10 décembre 1698"
+        "fr-FR": "Lettre CCCXCVIII. L’abbé Bossuet à son Oncle. Mercredi, 10 décembre 1698",
+        "pt-BR": "Carta CCCXCVIII. O abade Bossuet a seu tio. Quarta-feira, 10 de dezembro de 1698"
       }
     },
     {
       "id": "l070",
       "title": {
-        "fr-FR": "Lettre CCCXCIX. Bossuet à son- Neveu. À Paris, 15 décembre 1698"
+        "fr-FR": "Lettre CCCXCIX. Bossuet à son- Neveu. À Paris, 15 décembre 1698",
+        "pt-BR": "Carta CCCXCIX. Bossuet a seu sobrinho. Paris, 15 de dezembro de 1698"
       }
     },
     {
       "id": "l071",
       "title": {
-        "fr-FR": "Lettre CD. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 15 décembre 1698"
+        "fr-FR": "Lettre CD. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 15 décembre 1698",
+        "pt-BR": "Carta CD. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 15 de dezembro de 1698"
       }
     },
     {
       "id": "l072",
       "title": {
-        "fr-FR": "Lettre CDI. M. le Tellier, Archevêque de Reims, à l’abbé Bossuet. À Versailles, lundi 15 décembre 1698"
+        "fr-FR": "Lettre CDI. M. le Tellier, Archevêque de Reims, à l’abbé Bossuet. À Versailles, lundi 15 décembre 1698",
+        "pt-BR": "Carta CDI. O sr. le Tellier, arcebispo de Reims, ao abade Bossuet. Versalhes, segunda-feira, 15 de dezembro de 1698"
       }
     },
     {
       "id": "l073",
       "title": {
-        "fr-FR": "Lettre CDII. L’abbé Bossuet à son Oncle Rome, ce 16 décembre 1698"
+        "fr-FR": "Lettre CDII. L’abbé Bossuet à son Oncle Rome, ce 16 décembre 1698",
+        "pt-BR": "Carta CDII. O abade Bossuet a seu tio. Roma, 16 de dezembro de 1698"
       }
     },
     {
       "id": "l074",
       "title": {
-        "fr-FR": "Lettre CDIII. Le P. Latenal à Bossuet. À Rome, le 16 décembre 1698"
+        "fr-FR": "Lettre CDIII. Le P. Latenal à Bossuet. À Rome, le 16 décembre 1698",
+        "pt-BR": "Carta CDIII. O P. Latenal a Bossuet. Roma, 16 de dezembro de 1698"
       }
     },
     {
       "id": "l075",
       "title": {
-        "fr-FR": "Lettre CDIV. Bossuet à son Neveu. À Paris, ce 21 décembre 1698"
+        "fr-FR": "Lettre CDIV. Bossuet à son Neveu. À Paris, ce 21 décembre 1698",
+        "pt-BR": "Carta CDIV. Bossuet a seu sobrinho. Paris, 21 de dezembro de 1698"
       }
     },
     {
       "id": "l076",
       "title": {
-        "fr-FR": "Lettre CDV. M. de Noa1lles, Archevêque de Paris, à l’abbé Bossuet. 22 décembre 1698"
+        "fr-FR": "Lettre CDV. M. de Noa1lles, Archevêque de Paris, à l’abbé Bossuet. 22 décembre 1698",
+        "pt-BR": "Carta CDV. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 22 de dezembro de 1698"
       }
     },
     {
       "id": "l077",
       "title": {
-        "fr-FR": "Lettre CDVI. M. le Tellier, Archevêque de Reims, à l’Abbe Bossuet. À Paris, ce lundi 22 décembre 1698"
+        "fr-FR": "Lettre CDVI. M. le Tellier, Archevêque de Reims, à l’Abbe Bossuet. À Paris, ce lundi 22 décembre 1698",
+        "pt-BR": "Carta CDVI. O sr. le Tellier, arcebispo de Reims, ao abade Bossuet. Paris, segunda-feira, 22 de dezembro de 1698"
       }
     },
     {
       "id": "l078",
       "title": {
-        "fr-FR": "Lettre CDVII. Le Cardinal d’Estrées à l’abbé Bossuet. À Paris, ce 22 décembre 1698"
+        "fr-FR": "Lettre CDVII. Le Cardinal d’Estrées à l’abbé Bossuet. À Paris, ce 22 décembre 1698",
+        "pt-BR": "Carta CDVII. O cardeal d’Estrées ao abade Bossuet. Paris, 22 de dezembro de 1698"
       }
     },
     {
       "id": "l079",
       "title": {
-        "fr-FR": "Lettre CDVIII. L’abbé Bossuet à son Oncle. À Rome, ce 23 décembre 1698"
+        "fr-FR": "Lettre CDVIII. L’abbé Bossuet à son Oncle. À Rome, ce 23 décembre 1698",
+        "pt-BR": "Carta CDVIII. O abade Bossuet a seu tio. Roma, 23 de dezembro de 1698"
       }
     },
     {
       "id": "l080",
       "title": {
-        "fr-FR": "Lettre CDIX. Louis XIV à Innocent XII. 23 décembre 1698"
+        "fr-FR": "Lettre CDIX. Louis XIV à Innocent XII. 23 décembre 1698",
+        "pt-BR": "Carta CDIX. Luís XIV a Inocêncio XII. 23 de dezembro de 1698"
       }
     },
     {
       "id": "l081",
       "title": {
-        "fr-FR": "Lettre CDX. Bossuet à son Neveu. À Meaux, ce 28 décembre 1698"
+        "fr-FR": "Lettre CDX. Bossuet à son Neveu. À Meaux, ce 28 décembre 1698",
+        "pt-BR": "Carta CDX. Bossuet a seu sobrinho. Meaux, 28 de dezembro de 1698"
       }
     },
     {
       "id": "l082",
       "title": {
-        "fr-FR": "Lettre CDXI. Bossuet à son Neveu. À Meaux, ce 30 décembre 1698"
+        "fr-FR": "Lettre CDXI. Bossuet à son Neveu. À Meaux, ce 30 décembre 1698",
+        "pt-BR": "Carta CDXI. Bossuet a seu sobrinho. Meaux, 30 de dezembro de 1698"
       }
     },
     {
       "id": "l083",
       "title": {
-        "fr-FR": "Lettre CDXII. L’abbé Bossuet à son Oncle. Rome, 30 décembre 1698"
+        "fr-FR": "Lettre CDXII. L’abbé Bossuet à son Oncle. Rome, 30 décembre 1698",
+        "pt-BR": "Carta CDXII. O abade Bossuet a seu tio. Roma, 30 de dezembro de 1698"
       }
     },
     {
       "id": "l084",
       "title": {
-        "fr-FR": "Lettre CDXIII. Bossuet à son Neveu. Paris, ce 5 janvier 1699"
+        "fr-FR": "Lettre CDXIII. Bossuet à son Neveu. Paris, ce 5 janvier 1699",
+        "pt-BR": "Carta CDXIII. Bossuet a seu sobrinho. Paris, 5 de janeiro de 1699"
       }
     },
     {
       "id": "l085",
       "title": {
-        "fr-FR": "Lettre CDXIV. L’abbé Phelippeaux à Bossuet. À Rome, le mardi 6 janvier 1699"
+        "fr-FR": "Lettre CDXIV. L’abbé Phelippeaux à Bossuet. À Rome, le mardi 6 janvier 1699",
+        "pt-BR": "Carta CDXIV. O abade Phelippeaux a Bossuet. Roma, terça-feira, 6 de janeiro de 1699"
       }
     },
     {
       "id": "l086",
       "title": {
-        "fr-FR": "Lettre CDXV. L’abbé Bossuet à son Oncle. Rome, ce 8 janvier 1699"
+        "fr-FR": "Lettre CDXV. L’abbé Bossuet à son Oncle. Rome, ce 8 janvier 1699",
+        "pt-BR": "Carta CDXV. O abade Bossuet a seu tio. Roma, 8 de janeiro de 1699"
       }
     },
     {
       "id": "l087",
       "title": {
-        "fr-FR": "Lettre CDXVI. De l’abbé Bossuet à son Oncle. Rome, ce 9 janvier 1699"
+        "fr-FR": "Lettre CDXVI. De l’abbé Bossuet à son Oncle. Rome, ce 9 janvier 1699",
+        "pt-BR": "Carta CDXVI. Do abade Bossuet a seu tio. Roma, 9 de janeiro de 1699"
       }
     },
     {
       "id": "l088",
       "title": {
-        "fr-FR": "Lettre CDXVII. Bossuet à son Neveu. Versailles, 12 janvier 1699"
+        "fr-FR": "Lettre CDXVII. Bossuet à son Neveu. Versailles, 12 janvier 1699",
+        "pt-BR": "Carta CDXVII. Bossuet a seu sobrinho. Versalhes, 12 de janeiro de 1699"
       }
     },
     {
       "id": "l089",
       "title": {
-        "fr-FR": "Lettre CDXVIII. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 12 Janvier 1699"
+        "fr-FR": "Lettre CDXVIII. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 12 Janvier 1699",
+        "pt-BR": "Carta CDXVIII. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 12 de janeiro de 1699"
       }
     },
     {
       "id": "l090",
       "title": {
-        "fr-FR": "Lettre CDXIX. L’abbé Bossuet à son Oncle. 13 Janvier 1699"
+        "fr-FR": "Lettre CDXIX. L’abbé Bossuet à son Oncle. 13 Janvier 1699",
+        "pt-BR": "Carta CDXIX. O abade Bossuet a seu tio. 13 de janeiro de 1699"
       }
     },
     {
       "id": "l091",
       "title": {
-        "fr-FR": "Lettre CDXX. L’abbé Bossuet à son Oncle. Rome, ce 15 janvier 1699"
+        "fr-FR": "Lettre CDXX. L’abbé Bossuet à son Oncle. Rome, ce 15 janvier 1699",
+        "pt-BR": "Carta CDXX. O abade Bossuet a seu tio. Roma, 15 de janeiro de 1699"
       }
     },
     {
       "id": "l092",
       "title": {
-        "fr-FR": "Lettre CDXXI. L’abbé Bossuet à son Oncle. Rome, 16 janvier 1699"
+        "fr-FR": "Lettre CDXXI. L’abbé Bossuet à son Oncle. Rome, 16 janvier 1699",
+        "pt-BR": "Carta CDXXI. O abade Bossuet a seu tio. Roma, 16 de janeiro de 1699"
       }
     },
     {
       "id": "l093",
       "title": {
-        "fr-FR": "Lettre CDXXII. Bossuet à son Neveu. À Paris, 19 janvier 1699"
+        "fr-FR": "Lettre CDXXII. Bossuet à son Neveu. À Paris, 19 janvier 1699",
+        "pt-BR": "Carta CDXXII. Bossuet a seu sobrinho. Paris, 19 de janeiro de 1699"
       }
     },
     {
       "id": "l094",
       "title": {
-        "fr-FR": "Lettre CDXXIII. MM. Tiberge et de Brisacier à Bossuet"
+        "fr-FR": "Lettre CDXXIII. MM. Tiberge et de Brisacier à Bossuet",
+        "pt-BR": "Carta CDXXIII. Os srs. Tiberge e de Brisacier a Bossuet"
       }
     },
     {
       "id": "l095",
       "title": {
-        "fr-FR": "Lettre CDXXIV. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 19 Janvier 1699"
+        "fr-FR": "Lettre CDXXIV. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 19 Janvier 1699",
+        "pt-BR": "Carta CDXXIV. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 19 de janeiro de 1699"
       }
     },
     {
       "id": "l096",
       "title": {
-        "fr-FR": "Lettre CDXXV. L’abbé Bossuet à son Oncle. Rome, ce 20 janvier 1699"
+        "fr-FR": "Lettre CDXXV. L’abbé Bossuet à son Oncle. Rome, ce 20 janvier 1699",
+        "pt-BR": "Carta CDXXV. O abade Bossuet a seu tio. Roma, 20 de janeiro de 1699"
       }
     },
     {
       "id": "l097",
       "title": {
-        "fr-FR": "Lettre CDXXVI. Bossuet à son Neveu. Paris, 22 janvier 1699"
+        "fr-FR": "Lettre CDXXVI. Bossuet à son Neveu. Paris, 22 janvier 1699",
+        "pt-BR": "Carta CDXXVI. Bossuet a seu sobrinho. Paris, 22 de janeiro de 1699"
       }
     },
     {
       "id": "l098",
       "title": {
-        "fr-FR": "Lettre CDXXVII. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 26 Janvier 1699"
+        "fr-FR": "Lettre CDXXVII. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 26 Janvier 1699",
+        "pt-BR": "Carta CDXXVII. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 26 de janeiro de 1699"
       }
     },
     {
       "id": "l099",
       "title": {
-        "fr-FR": "Lettre CDXXVIII. Bossuet à son Neveu. Paris, 27 janvier 1699"
+        "fr-FR": "Lettre CDXXVIII. Bossuet à son Neveu. Paris, 27 janvier 1699",
+        "pt-BR": "Carta CDXXVIII. Bossuet a seu sobrinho. Paris, 27 de janeiro de 1699"
       }
     },
     {
       "id": "l100",
       "title": {
-        "fr-FR": "Lettre CDXXIX. L’abbé Bossuet à son Oncle. Rome, 27 janvier 1699"
+        "fr-FR": "Lettre CDXXIX. L’abbé Bossuet à son Oncle. Rome, 27 janvier 1699",
+        "pt-BR": "Carta CDXXIX. O abade Bossuet a seu tio. Roma, 27 de janeiro de 1699"
       }
     },
     {
       "id": "l101",
       "title": {
-        "fr-FR": "Lettre CDXXX. Bossuet à son Neveu. À Paris, 2 février 1699"
+        "fr-FR": "Lettre CDXXX. Bossuet à son Neveu. À Paris, 2 février 1699",
+        "pt-BR": "Carta CDXXX. Bossuet a seu sobrinho. Paris, 2 de fevereiro de 1699"
       }
     },
     {
       "id": "l102",
       "title": {
-        "fr-FR": "Mémoire sur la Récrimination"
+        "fr-FR": "Mémoire sur la Récrimination",
+        "pt-BR": "Memorial sobre a recriminação"
       }
     },
     {
       "id": "l103",
       "title": {
-        "fr-FR": "Lettre CDXXXI. Bossuet à son Neveu. Paris, 2 février 1699"
+        "fr-FR": "Lettre CDXXXI. Bossuet à son Neveu. Paris, 2 février 1699",
+        "pt-BR": "Carta CDXXXI. Bossuet a seu sobrinho. Paris, 2 de fevereiro de 1699"
       }
     },
     {
       "id": "l104",
       "title": {
-        "fr-FR": "Lettre CDXXXII. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 2 février 1699"
+        "fr-FR": "Lettre CDXXXII. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 2 février 1699",
+        "pt-BR": "Carta CDXXXII. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 2 de fevereiro de 1699"
       }
     },
     {
       "id": "l105",
       "title": {
-        "fr-FR": "Lettre CDXXXIII. L’abbé Bossuet à son Oncle. Rome, ce 3 février 1699"
+        "fr-FR": "Lettre CDXXXIII. L’abbé Bossuet à son Oncle. Rome, ce 3 février 1699",
+        "pt-BR": "Carta CDXXXIII. O abade Bossuet a seu tio. Roma, 3 de fevereiro de 1699"
       }
     },
     {
       "id": "l106",
       "title": {
-        "fr-FR": "Lettre CDXXXIV. Bossuet à son Neveu. Paris, 9 février 1699"
+        "fr-FR": "Lettre CDXXXIV. Bossuet à son Neveu. Paris, 9 février 1699",
+        "pt-BR": "Carta CDXXXIV. Bossuet a seu sobrinho. Paris, 9 de fevereiro de 1699"
       }
     },
     {
       "id": "l107",
       "title": {
-        "fr-FR": "Lettre CDXXXV. L’abbé Bossuet à son Oncle. Rome, ce 10 février 1690"
+        "fr-FR": "Lettre CDXXXV. L’abbé Bossuet à son Oncle. Rome, ce 10 février 1690",
+        "pt-BR": "Carta CDXXXV. O abade Bossuet a seu tio. Roma, 10 de fevereiro de 1690"
       }
     },
     {
       "id": "l108",
       "title": {
-        "fr-FR": "Lettre CDXXXVI. Bossuet à son Neveu. À Versailles, ce 16 février 1699"
+        "fr-FR": "Lettre CDXXXVI. Bossuet à son Neveu. À Versailles, ce 16 février 1699",
+        "pt-BR": "Carta CDXXXVI. Bossuet a seu sobrinho. Versalhes, 16 de fevereiro de 1699"
       }
     },
     {
       "id": "l109",
       "title": {
-        "fr-FR": "Lettre CDXXXVII. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 16 Février 1699"
+        "fr-FR": "Lettre CDXXXVII. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 16 Février 1699",
+        "pt-BR": "Carta CDXXXVII. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 16 de fevereiro de 1699"
       }
     },
     {
       "id": "l110",
       "title": {
-        "fr-FR": "Lettre CDXXXVIII. L’abbé Bossuet à son Oncle. Rome, 17 février 1699"
+        "fr-FR": "Lettre CDXXXVIII. L’abbé Bossuet à son Oncle. Rome, 17 février 1699",
+        "pt-BR": "Carta CDXXXVIII. O abade Bossuet a seu tio. Roma, 17 de fevereiro de 1699"
       }
     },
     {
       "id": "l111",
       "title": {
-        "fr-FR": "Lettre CDXXXIX. Bossuet à son Neveu. À Versailles, 23 février 1699"
+        "fr-FR": "Lettre CDXXXIX. Bossuet à son Neveu. À Versailles, 23 février 1699",
+        "pt-BR": "Carta CDXXXIX. Bossuet a seu sobrinho. Versalhes, 23 de fevereiro de 1699"
       }
     },
     {
       "id": "l112",
       "title": {
-        "fr-FR": "Lettre CDXL. Bossuet à M. de la Broue. À Versailles, 24 février 1699"
+        "fr-FR": "Lettre CDXL. Bossuet à M. de la Broue. À Versailles, 24 février 1699",
+        "pt-BR": "Carta CDXL. Bossuet ao sr. de la Broue. Versalhes, 24 de fevereiro de 1699"
       }
     },
     {
       "id": "l113",
       "title": {
-        "fr-FR": "Lettre CDXLI. Du Cardinal de Bouillon à Bossuet. Rome, 24 février 1699"
+        "fr-FR": "Lettre CDXLI. Du Cardinal de Bouillon à Bossuet. Rome, 24 février 1699",
+        "pt-BR": "Carta CDXLI. Do cardeal de Bouillon a Bossuet. Roma, 24 de fevereiro de 1699"
       }
     },
     {
       "id": "l114",
       "title": {
-        "fr-FR": "Lettre CDXLII. L’abbé Bossuet à son Oncle. Rome, 24 février 1699"
+        "fr-FR": "Lettre CDXLII. L’abbé Bossuet à son Oncle. Rome, 24 février 1699",
+        "pt-BR": "Carta CDXLII. O abade Bossuet a seu tio. Roma, 24 de fevereiro de 1699"
       }
     },
     {
       "id": "l115",
       "title": {
-        "fr-FR": "Lettre CDXLIII. L’abbé Phelippeaux à Bossuet. Rome, ce 24 février 1699"
+        "fr-FR": "Lettre CDXLIII. L’abbé Phelippeaux à Bossuet. Rome, ce 24 février 1699",
+        "pt-BR": "Carta CDXLIII. O abade Phelippeaux a Bossuet. Roma, 24 de fevereiro de 1699"
       }
     },
     {
       "id": "l116",
       "title": {
-        "fr-FR": "Lettre CDXLIV. L’abbé Bossuet à son Oncle. Rome, 1er mars 1699"
+        "fr-FR": "Lettre CDXLIV. L’abbé Bossuet à son Oncle. Rome, 1er mars 1699",
+        "pt-BR": "Carta CDXLIV. O abade Bossuet a seu tio. Roma, 1º de março de 1699"
       }
     },
     {
       "id": "l117",
       "title": {
-        "fr-FR": "Lettre CDXLV. Bossuet à son Neveu. À Paris, ce 2 mars 1699"
+        "fr-FR": "Lettre CDXLV. Bossuet à son Neveu. À Paris, ce 2 mars 1699",
+        "pt-BR": "Carta CDXLV. Bossuet a seu sobrinho. Paris, 2 de março de 1699"
       }
     },
     {
       "id": "l118",
       "title": {
-        "fr-FR": "Lettre CDXLVI. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 2 mars 1699"
+        "fr-FR": "Lettre CDXLVI. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 2 mars 1699",
+        "pt-BR": "Carta CDXLVI. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 2 de março de 1699"
       }
     },
     {
       "id": "l119",
       "title": {
-        "fr-FR": "Lettre CDXLVII. L’abbé Bossuet à son Oncle. Rome, ce 3 mars 1699"
+        "fr-FR": "Lettre CDXLVII. L’abbé Bossuet à son Oncle. Rome, ce 3 mars 1699",
+        "pt-BR": "Carta CDXLVII. O abade Bossuet a seu tio. Roma, 3 de março de 1699"
       }
     },
     {
       "id": "l120",
       "title": {
-        "fr-FR": "Lettre CDXLVIII. L’abbé Bossuet à son Oncle"
+        "fr-FR": "Lettre CDXLVIII. L’abbé Bossuet à son Oncle",
+        "pt-BR": "Carta CDXLVIII. O abade Bossuet a seu tio"
       }
     },
     {
       "id": "l121",
       "title": {
-        "fr-FR": "Lettre CDXLIX. L’abbé Bossuet à son Oncle"
+        "fr-FR": "Lettre CDXLIX. L’abbé Bossuet à son Oncle",
+        "pt-BR": "Carta CDXLIX. O abade Bossuet a seu tio"
       }
     },
     {
       "id": "l122",
       "title": {
-        "fr-FR": "Lettre CDL. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 9 Mars 1699"
+        "fr-FR": "Lettre CDL. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 9 Mars 1699",
+        "pt-BR": "Carta CDL. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 9 de março de 1699"
       }
     },
     {
       "id": "l123",
       "title": {
-        "fr-FR": "Lettre CDLI. Bossuet à son Neveu. Paris, 9 mars 1699"
+        "fr-FR": "Lettre CDLI. Bossuet à son Neveu. Paris, 9 mars 1699",
+        "pt-BR": "Carta CDLI. Bossuet a seu sobrinho. Paris, 9 de março de 1699"
       }
     },
     {
       "id": "l124",
       "title": {
-        "fr-FR": "Lettre CDLII. L’abbé Renaudot à Bossuet. 9 Mars 1699"
+        "fr-FR": "Lettre CDLII. L’abbé Renaudot à Bossuet. 9 Mars 1699",
+        "pt-BR": "Carta CDLII. O abade Renaudot a Bossuet. 9 de março de 1699"
       }
     },
     {
       "id": "l125",
       "title": {
-        "fr-FR": "Lettre CDLIII. L’abbé Bossuet à son Oncle. Rome, 10 mars 1699"
+        "fr-FR": "Lettre CDLIII. L’abbé Bossuet à son Oncle. Rome, 10 mars 1699",
+        "pt-BR": "Carta CDLIII. O abade Bossuet a seu tio. Roma, 10 de março de 1699"
       }
     },
     {
       "id": "l126",
       "title": {
-        "fr-FR": "Lettre CDLIV. L’abbé Bossuet à son Oncle. 13 Mars 1699"
+        "fr-FR": "Lettre CDLIV. L’abbé Bossuet à son Oncle. 13 Mars 1699",
+        "pt-BR": "Carta CDLIV. O abade Bossuet a seu tio. 13 de março de 1699"
       }
     },
     {
       "id": "l127",
       "title": {
-        "fr-FR": "Lettre CDLV. Bossuet à son Neveu. À Paris, 16 mars 1699"
+        "fr-FR": "Lettre CDLV. Bossuet à son Neveu. À Paris, 16 mars 1699",
+        "pt-BR": "Carta CDLV. Bossuet a seu sobrinho. Paris, 16 de março de 1699"
       }
     },
     {
       "id": "l128",
       "title": {
-        "fr-FR": "Lettre CDLVI. Bossuet à son Neveu. À Paris, ce 16 mars 1699"
+        "fr-FR": "Lettre CDLVI. Bossuet à son Neveu. À Paris, ce 16 mars 1699",
+        "pt-BR": "Carta CDLVI. Bossuet a seu sobrinho. Paris, 16 de março de 1699"
       }
     },
     {
       "id": "l129",
       "title": {
-        "fr-FR": "Lettre Cdlvti. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 16 mars 1699"
+        "fr-FR": "Lettre Cdlvti. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. 16 mars 1699",
+        "pt-BR": "Carta CDLVII. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 16 de março de 1699"
       }
     },
     {
       "id": "l130",
       "title": {
-        "fr-FR": "Mémoire Envoyé à Rome par le Roi. Contre le projet des canons qu’on voulait substituer à la condamnation du livre de M. de Cambray"
+        "fr-FR": "Mémoire Envoyé à Rome par le Roi. Contre le projet des canons qu’on voulait substituer à la condamnation du livre de M. de Cambray",
+        "pt-BR": "Memorial enviado a Roma pelo rei. Contra o projeto dos cânones que se queria substituir à condenação do livro do sr. de Cambrai"
       }
     },
     {
       "id": "l131",
       "title": {
-        "fr-FR": "Epistola CDLVIII. D. Franciscus Campionus ad Episcopum Meldensem. Romae, 17 Martii 1699"
+        "fr-FR": "Epistola CDLVIII. D. Franciscus Campionus ad Episcopum Meldensem. Romae, 17 Martii 1699",
+        "pt-BR": "Epístola CDLVIII. O sr. Francisco Campionus ao bispo de Meaux. Roma, 17 de março de 1699"
       }
     },
     {
       "id": "l132",
       "title": {
-        "fr-FR": "Lettre CDLIX. L’abbé Bossuet à son Oncle. À Rome, ce 17 mars 1699"
+        "fr-FR": "Lettre CDLIX. L’abbé Bossuet à son Oncle. À Rome, ce 17 mars 1699",
+        "pt-BR": "Carta CDLIX. O abade Bossuet a seu tio. Roma, 17 de março de 1699"
       }
     },
     {
       "id": "l133",
       "title": {
-        "fr-FR": "Lettre CDLX. Bossuet à son Neveu. À Paris, ce 23 mars 1699"
+        "fr-FR": "Lettre CDLX. Bossuet à son Neveu. À Paris, ce 23 mars 1699",
+        "pt-BR": "Carta CDLX. Bossuet a seu sobrinho. Paris, 23 de março de 1699"
       }
     },
     {
       "id": "l134",
       "title": {
-        "fr-FR": "Lettre CDLXI. M. le Tellier, Archevêque de Reims, à l’abbé Bossuet. Paris, lundi 23 mars 1699"
+        "fr-FR": "Lettre CDLXI. M. le Tellier, Archevêque de Reims, à l’abbé Bossuet. Paris, lundi 23 mars 1699",
+        "pt-BR": "Carta CDLXI. O sr. le Tellier, arcebispo de Reims, ao abade Bossuet. Paris, segunda-feira, 23 de março de 1699"
       }
     },
     {
       "id": "l135",
       "title": {
-        "fr-FR": "Lettre CDLXII. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. À Paris, ce 24 mars 1699"
+        "fr-FR": "Lettre CDLXII. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. À Paris, ce 24 mars 1699",
+        "pt-BR": "Carta CDLXII. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. Paris, 24 de março de 1699"
       }
     },
     {
       "id": "l136",
       "title": {
-        "fr-FR": "Lettre CDLXIII. L’abbé Phelippeaux à Bossuet. Rome, ce mardi 24 mars 1699"
+        "fr-FR": "Lettre CDLXIII. L’abbé Phelippeaux à Bossuet. Rome, ce mardi 24 mars 1699",
+        "pt-BR": "Carta CDLXIII. O abade Phelippeaux a Bossuet. Roma, terça-feira, 24 de março de 1699"
       }
     },
     {
       "id": "l137",
       "title": {
-        "fr-FR": "Lettre CDLXIV. L’abbé Bossuet à son Oncle. Rome, ce 24 mars 1699"
+        "fr-FR": "Lettre CDLXIV. L’abbé Bossuet à son Oncle. Rome, ce 24 mars 1699",
+        "pt-BR": "Carta CDLXIV. O abade Bossuet a seu tio. Roma, 24 de março de 1699"
       }
     },
     {
       "id": "l138",
       "title": {
-        "fr-FR": "Lettre CDLXV. Bossuet à son Neveu. À Versailles, lundi 30 mars 1699"
+        "fr-FR": "Lettre CDLXV. Bossuet à son Neveu. À Versailles, lundi 30 mars 1699",
+        "pt-BR": "Carta CDLXV. Bossuet a seu sobrinho. Versalhes, segunda-feira, 30 de março de 1699"
       }
     },
     {
       "id": "l139",
       "title": {
-        "fr-FR": "Lettre CDLXVI. L’abbé Bossuet à M. de Noailles, Archevêque de Paris. Rome, 30 mars 1699"
+        "fr-FR": "Lettre CDLXVI. L’abbé Bossuet à M. de Noailles, Archevêque de Paris. Rome, 30 mars 1699",
+        "pt-BR": "Carta CDLXVI. O abade Bossuet ao sr. de Noailles, arcebispo de Paris. Roma, 30 de março de 1699"
       }
     },
     {
       "id": "l140",
       "title": {
-        "fr-FR": "Lettre CDLXVII. L’abbé Bossuet à son Oncle. Rome, ce 31 mars 1699"
+        "fr-FR": "Lettre CDLXVII. L’abbé Bossuet à son Oncle. Rome, ce 31 mars 1699",
+        "pt-BR": "Carta CDLXVII. O abade Bossuet a seu tio. Roma, 31 de março de 1699"
       }
     },
     {
       "id": "l141",
       "title": {
-        "fr-FR": "Epistola CDLXVIII. Innocentius XII ad Ludovicum XIV"
+        "fr-FR": "Epistola CDLXVIII. Innocentius XII ad Ludovicum XIV",
+        "pt-BR": "Epístola CDLXVIII. Inocêncio XII a Luís XIV"
       }
     },
     {
       "id": "l142",
       "title": {
-        "fr-FR": "Lettre CDLXIX. De Bossuet à son Neveu. À Paris, 2 avril 1699"
+        "fr-FR": "Lettre CDLXIX. De Bossuet à son Neveu. À Paris, 2 avril 1699",
+        "pt-BR": "Carta CDLXIX. De Bossuet a seu sobrinho. Paris, 2 de abril de 1699"
       }
     },
     {
       "id": "l143",
       "title": {
-        "fr-FR": "Epistola CDLXX. Cameracensis Arch1ep1scopus ad Innocentium XII. Cameraci, 4 aprilis 1699"
+        "fr-FR": "Epistola CDLXX. Cameracensis Arch1ep1scopus ad Innocentium XII. Cameraci, 4 aprilis 1699",
+        "pt-BR": "Epístola CDLXX. O arcebispo de Cambrai a Inocêncio XII. Cambrai, 4 de abril de 1699"
       }
     },
     {
       "id": "l144",
       "title": {
-        "fr-FR": "Lettre CDLXXI. Fénelon à l’évêque d’Arras"
+        "fr-FR": "Lettre CDLXXI. Fénelon à l’évêque d’Arras",
+        "pt-BR": "Carta CDLXXI. Fénelon ao bispo de Arras"
       }
     },
     {
       "id": "l145",
       "title": {
-        "fr-FR": "Epistola CDLXXII. Cameracensis Archiepiscopus ad Innocentium XII. Cameraci, 10 aprilis 1699"
+        "fr-FR": "Epistola CDLXXII. Cameracensis Archiepiscopus ad Innocentium XII. Cameraci, 10 aprilis 1699",
+        "pt-BR": "Epístola CDLXXII. O arcebispo de Cambrai a Inocêncio XII. Cambrai, 10 de abril de 1699"
       }
     },
     {
       "id": "l146",
       "title": {
-        "fr-FR": "CDLXXIII. Breve Innocentii XII ad Archiepiscopum Cameracensem. Innocentius Papa XII"
+        "fr-FR": "CDLXXIII. Breve Innocentii XII ad Archiepiscopum Cameracensem. Innocentius Papa XII",
+        "pt-BR": "CDLXXIII. Breve de Inocêncio XII ao arcebispo de Cambrai. Papa Inocêncio XII"
       }
     },
     {
       "id": "l147",
       "title": {
-        "fr-FR": "Lettre CDLXXIV. Bossuet à M. de Noailles, Archevêque de Paris. À Meaux, ce 4 avril 1699"
+        "fr-FR": "Lettre CDLXXIV. Bossuet à M. de Noailles, Archevêque de Paris. À Meaux, ce 4 avril 1699",
+        "pt-BR": "Carta CDLXXIV. Bossuet ao sr. de Noailles, arcebispo de Paris. Meaux, 4 de abril de 1699"
       }
     },
     {
       "id": "l148",
       "title": {
-        "fr-FR": "Lettre CDLXXV. Bossuet au Cardinal d’Aguirre Versailles, ce 6 avril 1699"
+        "fr-FR": "Lettre CDLXXV. Bossuet au Cardinal d’Aguirre Versailles, ce 6 avril 1699",
+        "pt-BR": "Carta CDLXXV. Bossuet ao cardeal d’Aguirre. Versalhes, 6 de abril de 1699"
       }
     },
     {
       "id": "l149",
       "title": {
-        "fr-FR": "Lettre CDLXXXVI. Mémoire Présenté au roi le 18 avril 1699, au sujet des assemblées provinciales projetées par Sa Majesté"
+        "fr-FR": "Lettre CDLXXXVI. Mémoire Présenté au roi le 18 avril 1699, au sujet des assemblées provinciales projetées par Sa Majesté",
+        "pt-BR": "Carta CDLXXXVI. Memorial apresentado ao rei em 18 de abril de 1699, a respeito das assembleias provinciais projetadas por Sua Majestade"
       }
     },
     {
       "id": "l150",
       "title": {
-        "fr-FR": "Lettre CDLXXXVII. Bossuet à son Neveu. À Meaux, ce 19 avril 1699"
+        "fr-FR": "Lettre CDLXXXVII. Bossuet à son Neveu. À Meaux, ce 19 avril 1699",
+        "pt-BR": "Carta CDLXXXVII. Bossuet a seu sobrinho. Meaux, 19 de abril de 1699"
       }
     },
     {
       "id": "l151",
       "title": {
-        "fr-FR": "Lettre CDLXXXVIII. L’abbé Bossuet à son Oncle. Rome, ce 21 avril 1699"
+        "fr-FR": "Lettre CDLXXXVIII. L’abbé Bossuet à son Oncle. Rome, ce 21 avril 1699",
+        "pt-BR": "Carta CDLXXXVIII. O abade Bossuet a seu tio. Roma, 21 de abril de 1699"
       }
     },
     {
       "id": "l152",
       "title": {
-        "fr-FR": "Lettre CDLXXXIX. Bossuet à son Neveu. À Paris, ce 27 avril 1699"
+        "fr-FR": "Lettre CDLXXXIX. Bossuet à son Neveu. À Paris, ce 27 avril 1699",
+        "pt-BR": "Carta CDLXXXIX. Bossuet a seu sobrinho. Paris, 27 de abril de 1699"
       }
     },
     {
       "id": "l153",
       "title": {
-        "fr-FR": "Lettre CDXC. L’abbé Bossuet à son Oncle. À Rome, ce 28 avril 1699"
+        "fr-FR": "Lettre CDXC. L’abbé Bossuet à son Oncle. À Rome, ce 28 avril 1699",
+        "pt-BR": "Carta CDXC. O abade Bossuet a seu tio. Roma, 28 de abril de 1699"
       }
     },
     {
       "id": "l154",
       "title": {
-        "fr-FR": "Lettre CDLXXVI. Bossuet à son Neveu. À Versailles, ce 6 avril 1699"
+        "fr-FR": "Lettre CDLXXVI. Bossuet à son Neveu. À Versailles, ce 6 avril 1699",
+        "pt-BR": "Carta CDLXXVI. Bossuet a seu sobrinho. Versalhes, 6 de abril de 1699"
       }
     },
     {
       "id": "l155",
       "title": {
-        "fr-FR": "Lettre CDLXXVII. M de Noailles, Archevêque de Paris, à l’abbé Bossuet. 6 avril 1699"
+        "fr-FR": "Lettre CDLXXVII. M de Noailles, Archevêque de Paris, à l’abbé Bossuet. 6 avril 1699",
+        "pt-BR": "Carta CDLXXVII. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 6 de abril de 1699"
       }
     },
     {
       "id": "l156",
       "title": {
-        "fr-FR": "Lettre CDLXXVIII. Louis XIV à Innocent XII. À Versailles, ce 6 avril 1699"
+        "fr-FR": "Lettre CDLXXVIII. Louis XIV à Innocent XII. À Versailles, ce 6 avril 1699",
+        "pt-BR": "Carta CDLXXVIII. Luís XIV a Inocêncio XII. Versalhes, 6 de abril de 1699"
       }
     },
     {
       "id": "l157",
       "title": {
-        "fr-FR": "Lettre CDLXXIX. L’abbé Bossuet à son Oncle. Rome, ce 7 avril 1699"
+        "fr-FR": "Lettre CDLXXIX. L’abbé Bossuet à son Oncle. Rome, ce 7 avril 1699",
+        "pt-BR": "Carta CDLXXIX. O abade Bossuet a seu tio. Roma, 7 de abril de 1699"
       }
     },
     {
       "id": "l158",
       "title": {
-        "fr-FR": "Lettre CDLXXX. Bossuet à l’abbé Renaudot. À Meaux, 11 avril 1699"
+        "fr-FR": "Lettre CDLXXX. Bossuet à l’abbé Renaudot. À Meaux, 11 avril 1699",
+        "pt-BR": "Carta CDLXXX. Bossuet ao abade Renaudot. Meaux, 11 de abril de 1699"
       }
     },
     {
       "id": "l159",
       "title": {
-        "fr-FR": "Epistola CDLXXXI. D. Campionus ad Episcopum Meldensem. Romæ, 7 aprilis 1699"
+        "fr-FR": "Epistola CDLXXXI. D. Campionus ad Episcopum Meldensem. Romæ, 7 aprilis 1699",
+        "pt-BR": "Epístola CDLXXXI. O sr. Campionus ao bispo de Meaux. Roma, 7 de abril de 1699"
       }
     },
     {
       "id": "l160",
       "title": {
-        "fr-FR": "Lettre CDLXXXII. Bossuet au Cardinal d’Aguirre. À Meaux, le 12 avril 1699"
+        "fr-FR": "Lettre CDLXXXII. Bossuet au Cardinal d’Aguirre. À Meaux, le 12 avril 1699",
+        "pt-BR": "Carta CDLXXXII. Bossuet ao cardeal d’Aguirre. Meaux, 12 de abril de 1699"
       }
     },
     {
       "id": "l161",
       "title": {
-        "fr-FR": "Lettre CDLXXXIII. Bossuet à son Neveu. À Meaux, ce 12 avril 1699"
+        "fr-FR": "Lettre CDLXXXIII. Bossuet à son Neveu. À Meaux, ce 12 avril 1699",
+        "pt-BR": "Carta CDLXXXIII. Bossuet a seu sobrinho. Meaux, 12 de abril de 1699"
       }
     },
     {
       "id": "l162",
       "title": {
-        "fr-FR": "Lettre CDLXXXIV. Le Cardinal d’Estrées à l’abbé Bossuet. Paris, ce 13 avril 1699"
+        "fr-FR": "Lettre CDLXXXIV. Le Cardinal d’Estrées à l’abbé Bossuet. Paris, ce 13 avril 1699",
+        "pt-BR": "Carta CDLXXXIV. O cardeal d’Estrées ao abade Bossuet. Paris, 13 de abril de 1699"
       }
     },
     {
       "id": "l163",
       "title": {
-        "fr-FR": "Lettre CDLXXXV. L’abbé Bossuet à son Oncle. À Rome, ce 14 avril 1699"
+        "fr-FR": "Lettre CDLXXXV. L’abbé Bossuet à son Oncle. À Rome, ce 14 avril 1699",
+        "pt-BR": "Carta CDLXXXV. O abade Bossuet a seu tio. Roma, 14 de abril de 1699"
       }
     },
     {
       "id": "l164",
       "title": {
-        "fr-FR": "Lettre CDXCI. Bossuet à son Neveu. À Versailles, ce 29 avril 1699"
+        "fr-FR": "Lettre CDXCI. Bossuet à son Neveu. À Versailles, ce 29 avril 1699",
+        "pt-BR": "Carta CDXCI. Bossuet a seu sobrinho. Versalhes, 29 de abril de 1699"
       }
     },
     {
       "id": "l165",
       "title": {
-        "fr-FR": "Lettre CDXCII. Le Cardinal de Bouillon à Bossuet. À Rome, ce 7 avril 1699"
+        "fr-FR": "Lettre CDXCII. Le Cardinal de Bouillon à Bossuet. À Rome, ce 7 avril 1699",
+        "pt-BR": "Carta CDXCII. O cardeal de Bouillon a Bossuet. Roma, 7 de abril de 1699"
       }
     },
     {
       "id": "l166",
       "title": {
-        "fr-FR": "Lettre CDXCIII. Bossuet au Marquis de Torci. À Paris, ce 3 mai 1699"
+        "fr-FR": "Lettre CDXCIII. Bossuet au Marquis de Torci. À Paris, ce 3 mai 1699",
+        "pt-BR": "Carta CDXCIII. Bossuet ao marquês de Torci. Paris, 3 de maio de 1699"
       }
     },
     {
       "id": "l167",
       "title": {
-        "fr-FR": "Lettre CDXCIV. Bossuet au Cardinal de Bouillon. À Paris, ce 3 mai 1699"
+        "fr-FR": "Lettre CDXCIV. Bossuet au Cardinal de Bouillon. À Paris, ce 3 mai 1699",
+        "pt-BR": "Carta CDXCIV. Bossuet ao cardeal de Bouillon. Paris, 3 de maio de 1699"
       }
     },
     {
       "id": "l168",
       "title": {
-        "fr-FR": "Lettre CDXCV. Bossuet à M. de la Broue. Paris, ce 2 mai 1699"
+        "fr-FR": "Lettre CDXCV. Bossuet à M. de la Broue. Paris, ce 2 mai 1699",
+        "pt-BR": "Carta CDXCV. Bossuet ao sr. de la Broue. Paris, 2 de maio de 1699"
       }
     },
     {
       "id": "l169",
       "title": {
-        "fr-FR": "Lettre CDXCVI. Bossuet à son Neveu. À Paris, ce 4 mai 1698"
+        "fr-FR": "Lettre CDXCVI. Bossuet à son Neveu. À Paris, ce 4 mai 1698",
+        "pt-BR": "Carta CDXCVI. Bossuet a seu sobrinho. Paris, 4 de maio de 1698"
       }
     },
     {
       "id": "l170",
       "title": {
-        "fr-FR": "Lettre CDXCVII. L’abbé Bossuet à son Oncle. Rome, ce 5 mai 1699"
+        "fr-FR": "Lettre CDXCVII. L’abbé Bossuet à son Oncle. Rome, ce 5 mai 1699",
+        "pt-BR": "Carta CDXCVII. O abade Bossuet a seu tio. Roma, 5 de maio de 1699"
       }
     },
     {
       "id": "l171",
       "title": {
-        "fr-FR": "Lettre CDXCVIII. Le P. Cloche, Général des Dominicains, à Bossuet. Rome, ce 5 mai. 1699"
+        "fr-FR": "Lettre CDXCVIII. Le P. Cloche, Général des Dominicains, à Bossuet. Rome, ce 5 mai. 1699",
+        "pt-BR": "Carta CDXCVIII. O P. Cloche, geral dos dominicanos, a Bossuet. Roma, 5 de maio de 1699"
       }
     },
     {
       "id": "l172",
       "title": {
-        "fr-FR": "Lettre CDXCIX. Le P. Massoulié, Dominicain, à Bossuet. Rome, ce 5 mai 1699"
+        "fr-FR": "Lettre CDXCIX. Le P. Massoulié, Dominicain, à Bossuet. Rome, ce 5 mai 1699",
+        "pt-BR": "Carta CDXCIX. O P. Massoulié, dominicano, a Bossuet. Roma, 5 de maio de 1699"
       }
     },
     {
       "id": "l173",
       "title": {
-        "fr-FR": "Lettre D. Bossuet à son Neveu. À Paris, ce 11 mai 1699"
+        "fr-FR": "Lettre D. Bossuet à son Neveu. À Paris, ce 11 mai 1699",
+        "pt-BR": "Carta D. Bossuet a seu sobrinho. Paris, 11 de maio de 1699"
       }
     },
     {
       "id": "l174",
       "title": {
-        "fr-FR": "Lettre DI. L’abbé Bossuet à son Oncle. À Rome, ce 12 mai 1699"
+        "fr-FR": "Lettre DI. L’abbé Bossuet à son Oncle. À Rome, ce 12 mai 1699",
+        "pt-BR": "Carta DI. O abade Bossuet a seu tio. Roma, 12 de maio de 1699"
       }
     },
     {
       "id": "l175",
       "title": {
-        "fr-FR": "Lettre DII. Bossuet à son Neveu. À Paris, ce 18 mai 1699"
+        "fr-FR": "Lettre DII. Bossuet à son Neveu. À Paris, ce 18 mai 1699",
+        "pt-BR": "Carta DII. Bossuet a seu sobrinho. Paris, 18 de maio de 1699"
       }
     },
     {
       "id": "l176",
       "title": {
-        "fr-FR": "Lettre DIII. L’abbé Bossuet à son Oncle. À Rome, ce 19 mai 1699"
+        "fr-FR": "Lettre DIII. L’abbé Bossuet à son Oncle. À Rome, ce 19 mai 1699",
+        "pt-BR": "Carta DIII. O abade Bossuet a seu tio. Roma, 19 de maio de 1699"
       }
     },
     {
       "id": "l177",
       "title": {
-        "fr-FR": "Lettre DIV. Bossuet à son Neveu. À Versailles, ce 25 mai 1699"
+        "fr-FR": "Lettre DIV. Bossuet à son Neveu. À Versailles, ce 25 mai 1699",
+        "pt-BR": "Carta DIV. Bossuet a seu sobrinho. Versalhes, 25 de maio de 1699"
       }
     },
     {
       "id": "l178",
       "title": {
-        "fr-FR": "Lettre DV. L’abbé Bossuet à son Oncle. À Rome, ce 26 mai 1699"
+        "fr-FR": "Lettre DV. L’abbé Bossuet à son Oncle. À Rome, ce 26 mai 1699",
+        "pt-BR": "Carta DV. O abade Bossuet a seu tio. Roma, 26 de maio de 1699"
       }
     },
     {
       "id": "l179",
       "title": {
-        "fr-FR": "Lettre DVI. Bossuet à son Neveu. À Paris, ce 1er juin 1699"
+        "fr-FR": "Lettre DVI. Bossuet à son Neveu. À Paris, ce 1er juin 1699",
+        "pt-BR": "Carta DVI. Bossuet a seu sobrinho. Paris, 1º de junho de 1699"
       }
     },
     {
       "id": "l180",
       "title": {
-        "fr-FR": "Lettre DVII. L’abbé Bossuet à son Oncle. Rome, ce 2 juin 1699"
+        "fr-FR": "Lettre DVII. L’abbé Bossuet à son Oncle. Rome, ce 2 juin 1699",
+        "pt-BR": "Carta DVII. O abade Bossuet a seu tio. Roma, 2 de junho de 1699"
       }
     },
     {
       "id": "l181",
       "title": {
-        "fr-FR": "Lettre DVIII. Bossuetasonneveu. À Meaux, ce 7 juin 1699"
+        "fr-FR": "Lettre DVIII. Bossuetasonneveu. À Meaux, ce 7 juin 1699",
+        "pt-BR": "Carta DVIII. Bossuet a seu sobrinho. Meaux, 7 de junho de 1699"
       }
     },
     {
       "id": "l182",
       "title": {
-        "fr-FR": "Lettre Dix. Bossuet à son Neveu. À Meaux, ce 8 juin 1699"
+        "fr-FR": "Lettre Dix. Bossuet à son Neveu. À Meaux, ce 8 juin 1699",
+        "pt-BR": "Carta DIX. Bossuet a seu sobrinho. Meaux, 8 de junho de 1699"
       }
     },
     {
       "id": "l183",
       "title": {
-        "fr-FR": "Lettre DX. L’abbé Bossuet à son Oncle. Rome, ce 9 juin 1699"
+        "fr-FR": "Lettre DX. L’abbé Bossuet à son Oncle. Rome, ce 9 juin 1699",
+        "pt-BR": "Carta DX. O abade Bossuet a seu tio. Roma, 9 de junho de 1699"
       }
     },
     {
       "id": "l184",
       "title": {
-        "fr-FR": "DXI. Mémoire de Bossuet à Louis XIV. 12 juin 1699"
+        "fr-FR": "DXI. Mémoire de Bossuet à Louis XIV. 12 juin 1699",
+        "pt-BR": "DXI. Memorial de Bossuet a Luís XIV. 12 de junho de 1699"
       }
     },
     {
       "id": "l185",
       "title": {
-        "fr-FR": "Lettre DXII. Bossuet à Madame de Maintenon. À Meaux, le 12 juin 1699"
+        "fr-FR": "Lettre DXII. Bossuet à Madame de Maintenon. À Meaux, le 12 juin 1699",
+        "pt-BR": "Carta DXII. Bossuet à sra. de Maintenon. Meaux, 12 de junho de 1699"
       }
     },
     {
       "id": "l186",
       "title": {
-        "fr-FR": "Lettre DXIII. Madame de Maintenon à Bossuet. 19 Juin 1699"
+        "fr-FR": "Lettre DXIII. Madame de Maintenon à Bossuet. 19 Juin 1699",
+        "pt-BR": "Carta DXIII. A sra. de Maintenon a Bossuet. 19 de junho de 1699"
       }
     },
     {
       "id": "l187",
       "title": {
-        "fr-FR": "Lettre DXIV. L’abbé Bossuet à son Oncle. Rome, ce 16 juin 1699"
+        "fr-FR": "Lettre DXIV. L’abbé Bossuet à son Oncle. Rome, ce 16 juin 1699",
+        "pt-BR": "Carta DXIV. O abade Bossuet a seu tio. Roma, 16 de junho de 1699"
       }
     },
     {
       "id": "l188",
       "title": {
-        "fr-FR": "Lettre DXV. Dd l’abbé Phelippeaux à Bossuet. Rome, ce 16 juin 1699"
+        "fr-FR": "Lettre DXV. Dd l’abbé Phelippeaux à Bossuet. Rome, ce 16 juin 1699",
+        "pt-BR": "Carta DXV. Do abade Phelippeaux a Bossuet. Roma, 16 de junho de 1699"
       }
     },
     {
       "id": "l189",
       "title": {
-        "fr-FR": "Lettre DXVI. Bossuet à son Neveu. À Meaux, ce 20 juin 1699"
+        "fr-FR": "Lettre DXVI. Bossuet à son Neveu. À Meaux, ce 20 juin 1699",
+        "pt-BR": "Carta DXVI. Bossuet a seu sobrinho. Meaux, 20 de junho de 1699"
       }
     },
     {
       "id": "l190",
       "title": {
-        "fr-FR": "Lettre DXVII. L’abbé Bossuet à son Oncle. Rome, ce 25 juin 1699"
+        "fr-FR": "Lettre DXVII. L’abbé Bossuet à son Oncle. Rome, ce 25 juin 1699",
+        "pt-BR": "Carta DXVII. O abade Bossuet a seu tio. Roma, 25 de junho de 1699"
       }
     },
     {
       "id": "l191",
       "title": {
-        "fr-FR": "Lettre DXVIII. L’abbé Bossuet à son Oncle. Rome, ce 29 juin 1699"
+        "fr-FR": "Lettre DXVIII. L’abbé Bossuet à son Oncle. Rome, ce 29 juin 1699",
+        "pt-BR": "Carta DXVIII. O abade Bossuet a seu tio. Roma, 29 de junho de 1699"
       }
     },
     {
       "id": "l192",
       "title": {
-        "fr-FR": "Lettre DXIX. L’abbé Bossuet à son Oncle. Poggi-Bonzi, à vingt milles de Florence, 3 juillet 1699"
+        "fr-FR": "Lettre DXIX. L’abbé Bossuet à son Oncle. Poggi-Bonzi, à vingt milles de Florence, 3 juillet 1699",
+        "pt-BR": "Carta DXIX. O abade Bossuet a seu tio. Poggi-Bonzi, a vinte milhas de Florença, 3 de julho de 1699"
       }
     },
     {
       "id": "l193",
       "title": {
-        "fr-FR": "Lettre DXX. L’abbé Bossuet à son Oncle. Florence, 9 juillet 1699"
+        "fr-FR": "Lettre DXX. L’abbé Bossuet à son Oncle. Florence, 9 juillet 1699",
+        "pt-BR": "Carta DXX. O abade Bossuet a seu tio. Florença, 9 de julho de 1699"
       }
     },
     {
       "id": "l194",
       "title": {
-        "fr-FR": "Lettre DXXI. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. Le 6 juillet 1699"
+        "fr-FR": "Lettre DXXI. M. de Noailles, Archevêque de Paris, à l’abbé Bossuet. Le 6 juillet 1699",
+        "pt-BR": "Carta DXXI. O sr. de Noailles, arcebispo de Paris, ao abade Bossuet. 6 de julho de 1699"
       }
     },
     {
       "id": "l195",
       "title": {
-        "fr-FR": "Lettre DXXII. Le Prince de Monaco à Bossuet. Rome, ce 7 juillet 1699"
+        "fr-FR": "Lettre DXXII. Le Prince de Monaco à Bossuet. Rome, ce 7 juillet 1699",
+        "pt-BR": "Carta DXXII. O príncipe de Mônaco a Bossuet. Roma, 7 de julho de 1699"
       }
     },
     {
       "id": "l196",
       "title": {
-        "fr-FR": "Lettre DXXIII. Bossuet à son Neveu. À Paris, 12 juillet 1699"
+        "fr-FR": "Lettre DXXIII. Bossuet à son Neveu. À Paris, 12 juillet 1699",
+        "pt-BR": "Carta DXXIII. Bossuet a seu sobrinho. Paris, 12 de julho de 1699"
       }
     },
     {
       "id": "l197",
       "title": {
-        "fr-FR": "Lettre DXXIV. L’abbé Bossuet à son Oncle. Modène, ce 14 juillet"
+        "fr-FR": "Lettre DXXIV. L’abbé Bossuet à son Oncle. Modène, ce 14 juillet",
+        "pt-BR": "Carta DXXIV. O abade Bossuet a seu tio. Módena, 14 de julho"
       }
     },
     {
       "id": "l198",
       "title": {
-        "fr-FR": "Lettre DXXV. P. Roslet, Minime, à l’abbé Bossuet. Le 20 octobre 1699"
+        "fr-FR": "Lettre DXXV. P. Roslet, Minime, à l’abbé Bossuet. Le 20 octobre 1699",
+        "pt-BR": "Carta DXXV. P. Roslet, mínimo, ao abade Bossuet. 20 de outubro de 1699"
       }
     },
     {
       "id": "l199",
       "title": {
-        "fr-FR": "Le P. Latenai, Carme, à l’abbé Bossuet. Rome, ce 20 octobre 1699"
+        "fr-FR": "Le P. Latenai, Carme, à l’abbé Bossuet. Rome, ce 20 octobre 1699",
+        "pt-BR": "O P. Latenai, carmelita, ao abade Bossuet. Roma, 20 de outubro de 1699"
       }
     },
     {
       "id": "l200",
       "title": {
-        "fr-FR": "Lettre DXXVII. Bossuet à M. de Rancé, Ancien Abbé de la Trappe. À Saint-Germain, ce 16 septembre 1700"
+        "fr-FR": "Lettre DXXVII. Bossuet à M. de Rancé, Ancien Abbé de la Trappe. À Saint-Germain, ce 16 septembre 1700",
+        "pt-BR": "Carta DXXVII. Bossuet ao sr. de Rancé, antigo abade da Trapa. Saint-Germain, 16 de setembro de 1700"
       }
     },
     {
       "id": "l201",
       "title": {
-        "fr-FR": "DXXVIII. Mandement de Mr. François DE Salignac DE LA Mothe Fénelon, archevêque de Cambray, Pour la publication de la Constitution de notre saint Père le Pape, portant con"
+        "fr-FR": "DXXVIII. Mandement de Mr. François DE Salignac DE LA Mothe Fénelon, archevêque de Cambray, Pour la publication de la Constitution de notre saint Père le Pape, portant con",
+        "pt-BR": "DXXVIII. Carta pastoral do sr. François de Salignac de la Mothe Fénelon, arcebispo de Cambrai, para a publicação da Constituição de nosso Santo Padre, o Papa, que contém con"
       }
     },
     {
       "id": "l202",
       "title": {
-        "fr-FR": "Lettre DXXIX. M. le Vray à Bossuet. Dijon, 14 mai 1703"
+        "fr-FR": "Lettre DXXIX. M. le Vray à Bossuet. Dijon, 14 mai 1703",
+        "pt-BR": "Carta DXXIX. O sr. le Vray a Bossuet. Dijon, 14 de maio de 1703"
       }
     }
   ]
