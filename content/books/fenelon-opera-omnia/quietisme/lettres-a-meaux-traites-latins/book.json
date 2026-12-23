@@ -18,13 +18,19 @@
   },
   "composed": "1698",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "fenelon/lettres-a-meaux-traites-latins",
   "editions": {
     "fr-FR": {
       "editor": "J.-E.-A. Gosselin (éd. Saint-Sulpice), Paris: Leroux et Jouby / Gaume",
       "year": 1851
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,25 +47,29 @@
     {
       "id": "01-reponse-mystici-in-tuto",
       "title": {
-        "fr-FR": "Première lettre à M. de Meaux : sur l’oraison passive (réponse à Mystici in tuto)"
+        "fr-FR": "Première lettre à M. de Meaux : sur l’oraison passive (réponse à Mystici in tuto)",
+        "pt-BR": "Primeira carta ao Sr. de Meaux: sobre a oração passiva (resposta a Mystici in tuto)"
       },
       "children": [
         {
           "id": "01-reponse-mystici-in-tuto-01",
           "title": {
-            "fr-FR": "Première lettre à M. de Meaux : sur l’oraison passive (réponse à Mystici in tuto), partie 1"
+            "fr-FR": "Première lettre à M. de Meaux : sur l’oraison passive (réponse à Mystici in tuto), partie 1",
+            "pt-BR": "Primeira carta ao Sr. de Meaux: sobre a oração passiva (resposta a Mystici in tuto), parte 1"
           }
         },
         {
           "id": "01-reponse-mystici-in-tuto-02",
           "title": {
-            "fr-FR": "Première lettre à M. de Meaux : sur l’oraison passive (réponse à Mystici in tuto), partie 2"
+            "fr-FR": "Première lettre à M. de Meaux : sur l’oraison passive (réponse à Mystici in tuto), partie 2",
+            "pt-BR": "Primeira carta ao Sr. de Meaux: sobre a oração passiva (resposta a Mystici in tuto), parte 2"
           }
         },
         {
           "id": "01-reponse-mystici-in-tuto-03",
           "title": {
-            "fr-FR": "Première lettre à M. de Meaux : sur l’oraison passive (réponse à Mystici in tuto), partie 3"
+            "fr-FR": "Première lettre à M. de Meaux : sur l’oraison passive (réponse à Mystici in tuto), partie 3",
+            "pt-BR": "Primeira carta ao Sr. de Meaux: sobre a oração passiva (resposta a Mystici in tuto), parte 3"
           }
         }
       ]
@@ -67,19 +77,22 @@
     {
       "id": "02-reponse-schola-in-tuto",
       "title": {
-        "fr-FR": "Deuxième lettre à M. de Meaux : sur la charité (réponse à Schola in tuto)"
+        "fr-FR": "Deuxième lettre à M. de Meaux : sur la charité (réponse à Schola in tuto)",
+        "pt-BR": "Segunda carta ao Sr. de Meaux: sobre a caridade (resposta a Schola in tuto)"
       },
       "children": [
         {
           "id": "02-reponse-schola-in-tuto-01",
           "title": {
-            "fr-FR": "Deuxième lettre à M. de Meaux : sur la charité (réponse à Schola in tuto), partie 1"
+            "fr-FR": "Deuxième lettre à M. de Meaux : sur la charité (réponse à Schola in tuto), partie 1",
+            "pt-BR": "Segunda carta ao Sr. de Meaux: sobre a caridade (resposta a Schola in tuto), parte 1"
           }
         },
         {
           "id": "02-reponse-schola-in-tuto-02",
           "title": {
-            "fr-FR": "Deuxième lettre à M. de Meaux : sur la charité (réponse à Schola in tuto), partie 2"
+            "fr-FR": "Deuxième lettre à M. de Meaux : sur la charité (réponse à Schola in tuto), partie 2",
+            "pt-BR": "Segunda carta ao Sr. de Meaux: sobre a caridade (resposta a Schola in tuto), parte 2"
           }
         }
       ]
@@ -87,49 +100,57 @@
     {
       "id": "03-reponse-quaestiuncula",
       "title": {
-        "fr-FR": "Troisième lettre à M. de Meaux : réponse à l’écrit intitulé Quaestiuncula"
+        "fr-FR": "Troisième lettre à M. de Meaux : réponse à l’écrit intitulé Quaestiuncula",
+        "pt-BR": "Terceira carta ao Sr. de Meaux: resposta ao escrito intitulado Quaestiuncula"
       }
     },
     {
       "id": "04-propositions-justifiees",
       "title": {
-        "fr-FR": "Les principales propositions du livre des Maximes des saints, justifiées par des expressions plus fortes des saints auteurs"
+        "fr-FR": "Les principales propositions du livre des Maximes des saints, justifiées par des expressions plus fortes des saints auteurs",
+        "pt-BR": "As principais proposições do livro das Máximas dos Santos, justificadas por expressões mais fortes dos santos autores"
       },
       "children": [
         {
           "id": "04-propositions-justifiees-01",
           "title": {
-            "fr-FR": "Les principales propositions du livre des Maximes des saints, justifiées par des expressions plus fortes des saints auteurs, partie 1"
+            "fr-FR": "Les principales propositions du livre des Maximes des saints, justifiées par des expressions plus fortes des saints auteurs, partie 1",
+            "pt-BR": "As principais proposições do livro das Máximas dos Santos, justificadas por expressões mais fortes dos santos autores, parte 1"
           }
         },
         {
           "id": "04-propositions-justifiees-02",
           "title": {
-            "fr-FR": "Les principales propositions du livre des Maximes des saints, justifiées par des expressions plus fortes des saints auteurs, partie 2"
+            "fr-FR": "Les principales propositions du livre des Maximes des saints, justifiées par des expressions plus fortes des saints auteurs, partie 2",
+            "pt-BR": "As principais proposições do livro das Máximas dos Santos, justificadas por expressões mais fortes dos santos autores, parte 2"
           }
         },
         {
           "id": "04-propositions-justifiees-03",
           "title": {
-            "fr-FR": "Les principales propositions du livre des Maximes des saints, justifiées par des expressions plus fortes des saints auteurs, partie 3"
+            "fr-FR": "Les principales propositions du livre des Maximes des saints, justifiées par des expressions plus fortes des saints auteurs, partie 3",
+            "pt-BR": "As principais proposições do livro das Máximas dos Santos, justificadas por expressões mais fortes dos santos autores, parte 3"
           }
         },
         {
           "id": "04-propositions-justifiees-04",
           "title": {
-            "fr-FR": "Les principales propositions du livre des Maximes des saints, justifiées par des expressions plus fortes des saints auteurs, partie 4"
+            "fr-FR": "Les principales propositions du livre des Maximes des saints, justifiées par des expressions plus fortes des saints auteurs, partie 4",
+            "pt-BR": "As principais proposições do livro das Máximas dos Santos, justificadas por expressões mais fortes dos santos autores, parte 4"
           }
         },
         {
           "id": "04-propositions-justifiees-05",
           "title": {
-            "fr-FR": "Les principales propositions du livre des Maximes des saints, justifiées par des expressions plus fortes des saints auteurs, partie 5"
+            "fr-FR": "Les principales propositions du livre des Maximes des saints, justifiées par des expressions plus fortes des saints auteurs, partie 5",
+            "pt-BR": "As principais proposições do livro das Máximas dos Santos, justificadas por expressões mais fortes dos santos autores, parte 5"
           }
         },
         {
           "id": "04-propositions-justifiees-06",
           "title": {
-            "fr-FR": "Les principales propositions du livre des Maximes des saints, justifiées par des expressions plus fortes des saints auteurs, partie 6"
+            "fr-FR": "Les principales propositions du livre des Maximes des saints, justifiées par des expressions plus fortes des saints auteurs, partie 6",
+            "pt-BR": "As principais proposições do livro das Máximas dos Santos, justificadas por expressões mais fortes dos santos autores, parte 6"
           }
         }
       ]
