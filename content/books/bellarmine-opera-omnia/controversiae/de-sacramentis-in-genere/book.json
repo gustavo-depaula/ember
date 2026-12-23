@@ -18,13 +18,19 @@
   },
   "composed": "1586",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bellarmine/controversiae-de-sacramentis-in-genere",
   "editions": {
     "la": {
       "editor": "Justin Fèvre (Vivès, Paris)",
       "year": 1870
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -42,77 +48,88 @@
       "id": "praefatio",
       "title": {
         "la": "Praefatio",
-        "en-US": "Preface"
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
       }
     },
     {
       "id": "b1",
       "title": {
         "la": "Liber I",
-        "en-US": "Book I"
+        "en-US": "Book I",
+        "pt-BR": "Livro I"
       },
       "children": [
         {
           "id": "b1intro",
           "title": {
             "la": "Praefatio",
-            "en-US": "Praefatio"
+            "en-US": "Praefatio",
+            "pt-BR": "Prefácio"
           }
         },
         {
           "id": "b1c01",
           "title": {
             "la": "Caput I. De erroribus",
-            "en-US": "Caput I. De erroribus"
+            "en-US": "Caput I. De erroribus",
+            "pt-BR": "Capítulo I. Sobre os erros"
           }
         },
         {
           "id": "b1c02",
           "title": {
             "la": "Caput II. De mendaciis, et calumniis adversariorum",
-            "en-US": "Caput II. De mendaciis, et calumniis adversariorum"
+            "en-US": "Caput II. De mendaciis, et calumniis adversariorum",
+            "pt-BR": "Capítulo II. Sobre as mentiras e calúnias dos adversários"
           }
         },
         {
           "id": "b1c03",
           "title": {
             "la": "Caput III. Mendacia Philippi",
-            "en-US": "Caput III. Mendacia Philippi"
+            "en-US": "Caput III. Mendacia Philippi",
+            "pt-BR": "Capítulo III. As mentiras de Filipe"
           }
         },
         {
           "id": "b1c04",
           "title": {
             "la": "Caput IV. Mendacia Calvini",
-            "en-US": "Caput IV. Mendacia Calvini"
+            "en-US": "Caput IV. Mendacia Calvini",
+            "pt-BR": "Capítulo IV. As mentiras de Calvino"
           }
         },
         {
           "id": "b1c05",
           "title": {
             "la": "Caput V. Mendacia Kemnitii,",
-            "en-US": "Caput V. Mendacia Kemnitii,"
+            "en-US": "Caput V. Mendacia Kemnitii,",
+            "pt-BR": "Capítulo V. As mentiras de Chemnitz,"
           }
         },
         {
           "id": "b1c06",
           "title": {
             "la": "Caput VI. Mendacia Tilemanni Heshusii",
-            "en-US": "Caput VI. Mendacia Tilemanni Heshusii"
+            "en-US": "Caput VI. Mendacia Tilemanni Heshusii",
+            "pt-BR": "Capítulo VI. As mentiras de Tilmann Heshusius"
           }
         },
         {
           "id": "b1c07",
           "title": {
             "la": "Caput VII. Sitne utendum nomine Sacramenti",
-            "en-US": "Caput VII. Sitne utendum nomine Sacramenti"
+            "en-US": "Caput VII. Sitne utendum nomine Sacramenti",
+            "pt-BR": "Capítulo VII. Se se deve usar o nome de sacramento"
           }
         },
         {
           "id": "b1c08",
           "title": {
             "la": "Caput VIII. De etymologia, et notione Mysteidi et Sacramenti",
-            "en-US": "Caput VIII. De etymologia, et notione Mysteidi et Sacramenti"
+            "en-US": "Caput VIII. De etymologia, et notione Mysteidi et Sacramenti",
+            "pt-BR": "Capítulo VIII. Sobre a etimologia e a noção de mistério e sacramento"
           }
         }
       ]
@@ -121,14 +138,16 @@
       "id": "b2",
       "title": {
         "la": "Controversia II",
-        "en-US": "Controversy II"
+        "en-US": "Controversy II",
+        "pt-BR": "Controvérsia II"
       },
       "children": [
         {
           "id": "b2intro",
           "title": {
             "la": "Textus",
-            "en-US": "Textus"
+            "en-US": "Textus",
+            "pt-BR": "Texto"
           }
         }
       ]
@@ -137,14 +156,16 @@
       "id": "b3",
       "title": {
         "la": "Controversia III",
-        "en-US": "Controversy III"
+        "en-US": "Controversy III",
+        "pt-BR": "Controvérsia III"
       },
       "children": [
         {
           "id": "b3intro",
           "title": {
             "la": "Textus",
-            "en-US": "Textus"
+            "en-US": "Textus",
+            "pt-BR": "Texto"
           }
         }
       ]
@@ -153,161 +174,184 @@
       "id": "b4",
       "title": {
         "la": "Controversia IV",
-        "en-US": "Controversy IV"
+        "en-US": "Controversy IV",
+        "pt-BR": "Controvérsia IV"
       },
       "children": [
         {
           "id": "b4intro",
           "title": {
             "la": "Praefatio",
-            "en-US": "Praefatio"
+            "en-US": "Praefatio",
+            "pt-BR": "Prefácio"
           }
         },
         {
           "id": "b4c01",
           "title": {
             "la": "Caput I. Quis sit status quaestionis de efficacia Sacramentorum",
-            "en-US": "Caput I. Quis sit status quaestionis de efficacia Sacramentorum"
+            "en-US": "Caput I. Quis sit status quaestionis de efficacia Sacramentorum",
+            "pt-BR": "Capítulo I. Qual é o estado da questão sobre a eficácia dos sacramentos"
           }
         },
         {
           "id": "b4c02",
           "title": {
             "la": "Caput II. Sententia haereticorum de efficacia Sacramentorum",
-            "en-US": "Caput II. Sententia haereticorum de efficacia Sacramentorum"
+            "en-US": "Caput II. Sententia haereticorum de efficacia Sacramentorum",
+            "pt-BR": "Capítulo II. A opinião dos hereges sobre a eficácia dos sacramentos"
           }
         },
         {
           "id": "b4c03",
           "title": {
             "la": "Caput III. -Quod Sacramenta ex opere operato conferant gratiam, ex Scripturis probatur",
-            "en-US": "Caput III. -Quod Sacramenta ex opere operato conferant gratiam, ex Scripturis probatur"
+            "en-US": "Caput III. -Quod Sacramenta ex opere operato conferant gratiam, ex Scripturis probatur",
+            "pt-BR": "Capítulo III. Prova-se pelas Escrituras que os sacramentos conferem a graça ex opere operato"
           }
         },
         {
           "id": "b4c05",
           "title": {
             "la": "Caput V. Tertia classis argumentorum ex Conciliis",
-            "en-US": "Caput V. Tertia classis argumentorum ex Conciliis"
+            "en-US": "Caput V. Tertia classis argumentorum ex Conciliis",
+            "pt-BR": "Capítulo V. Terceira classe de argumentos, tomados dos Concílios"
           }
         },
         {
           "id": "b4c06",
           "title": {
             "la": "Caput VI. Quarta classis, ex Patribus Graecis",
-            "en-US": "Caput VI. Quarta classis, ex Patribus Graecis"
+            "en-US": "Caput VI. Quarta classis, ex Patribus Graecis",
+            "pt-BR": "Capítulo VI. Quarta classe, tomada dos Padres gregos"
           }
         },
         {
           "id": "b4c07",
           "title": {
             "la": "Caput VII. Idan probatur ex Latinis",
-            "en-US": "Caput VII. Idan probatur ex Latinis"
+            "en-US": "Caput VII. Idan probatur ex Latinis",
+            "pt-BR": "Capítulo VII. Prova-se o mesmo pelos latinos"
           }
         },
         {
           "id": "b4c08",
           "title": {
             "la": "Caput VIII. Sexta classis ex ratione",
-            "en-US": "Caput VIII. Sexta classis ex ratione"
+            "en-US": "Caput VIII. Sexta classis ex ratione",
+            "pt-BR": "Capítulo VIII. Sexta classe, tomada da razão"
           }
         },
         {
           "id": "b4c09",
           "title": {
             "la": "Caput IX. Solvuntur objectiones ex scripturis deprompta",
-            "en-US": "Caput IX. Solvuntur objectiones ex scripturis deprompta"
+            "en-US": "Caput IX. Solvuntur objectiones ex scripturis deprompta",
+            "pt-BR": "Capítulo IX. Resolvem-se as objeções extraídas das Escrituras"
           }
         },
         {
           "id": "b4c10",
           "title": {
             "la": "Caput X. Solvuntur objectiones ex Patribus",
-            "en-US": "Caput X. Solvuntur objectiones ex Patribus"
+            "en-US": "Caput X. Solvuntur objectiones ex Patribus",
+            "pt-BR": "Capítulo X. Resolvem-se as objeções tomadas dos Padres"
           }
         },
         {
           "id": "b4c11",
           "title": {
             "la": "Caput XI. Solvuntur objectiones ex ratione depromptee",
-            "en-US": "Caput XI. Solvuntur objectiones ex ratione depromptee"
+            "en-US": "Caput XI. Solvuntur objectiones ex ratione depromptee",
+            "pt-BR": "Capítulo XI. Resolvem-se as objeções extraídas da razão"
           }
         },
         {
           "id": "b4c12",
           "title": {
             "la": "Caput XII. Explicatur controversia de differentia Sacramentorum legis novae et veteris",
-            "en-US": "Caput XII. Explicatur controversia de differentia Sacramentorum legis novae et veteris"
+            "en-US": "Caput XII. Explicatur controversia de differentia Sacramentorum legis novae et veteris",
+            "pt-BR": "Capítulo XII. Explica-se a controvérsia sobre a diferença entre os sacramentos da nova lei e os da antiga"
           }
         },
         {
           "id": "b4c13",
           "title": {
             "la": "Caput XIII",
-            "en-US": "Caput XIII"
+            "en-US": "Caput XIII",
+            "pt-BR": "Capítulo XIII"
           }
         },
         {
           "id": "b4c14",
           "title": {
             "la": "Caput XIV. Probatur nullum Sacramentum legis naturce, aut scripta, justificasse ex opere operato",
-            "en-US": "Caput XIV. Probatur nullum Sacramentum legis naturce, aut scripta, justificasse ex opere operato"
+            "en-US": "Caput XIV. Probatur nullum Sacramentum legis naturce, aut scripta, justificasse ex opere operato",
+            "pt-BR": "Capítulo XIV. Prova-se que nenhum sacramento da lei natural ou escrita justificou ex opere operato"
           }
         },
         {
           "id": "b4c15",
           "title": {
             "la": "Caput XV. Idem probatur ex Patribus",
-            "en-US": "Caput XV. Idem probatur ex Patribus"
+            "en-US": "Caput XV. Idem probatur ex Patribus",
+            "pt-BR": "Capítulo XV. Prova-se o mesmo pelos Padres"
           }
         },
         {
           "id": "b4c16",
           "title": {
             "la": "Caput XVI. tot",
-            "en-US": "Caput XVI. tot"
+            "en-US": "Caput XVI. tot",
+            "pt-BR": "Capítulo XVI"
           }
         },
         {
           "id": "b4c17",
           "title": {
             "la": "Caput XVII. Solvuntur objectiones",
-            "en-US": "Caput XVII. Solvuntur objectiones"
+            "en-US": "Caput XVII. Solvuntur objectiones",
+            "pt-BR": "Capítulo XVII. Resolvem-se as objeções"
           }
         },
         {
           "id": "b4c18",
           "title": {
             "la": "Caput XVIII. De Charactere",
-            "en-US": "Caput XVIII. De Charactere"
+            "en-US": "Caput XVIII. De Charactere",
+            "pt-BR": "Capítulo XVIII. Sobre o caráter"
           }
         },
         {
           "id": "b4c19",
           "title": {
             "la": "Caput XIX. De charactere sententia Catholicorum. v '”\"“7",
-            "en-US": "Caput XIX. De charactere sententia Catholicorum. v '”\"“7"
+            "en-US": "Caput XIX. De charactere sententia Catholicorum. v '”\"“7",
+            "pt-BR": "Capítulo XIX. A opinião dos católicos sobre o caráter"
           }
         },
         {
           "id": "b4c20",
           "title": {
             "la": "Caput XX. Probatur character ex Scripturis",
-            "en-US": "Caput XX. Probatur character ex Scripturis"
+            "en-US": "Caput XX. Probatur character ex Scripturis",
+            "pt-BR": "Capítulo XX. Prova-se o caráter pelas Escrituras"
           }
         },
         {
           "id": "b4c21",
           "title": {
             "la": "Caput XXI. Idem probatur ex Patribus",
-            "en-US": "Caput XXI. Idem probatur ex Patribus"
+            "en-US": "Caput XXI. Idem probatur ex Patribus",
+            "pt-BR": "Capítulo XXI. Prova-se o mesmo pelos Padres"
           }
         },
         {
           "id": "b4c22",
           "title": {
             "la": "Caput XXII. Idem ostenditur ratione",
-            "en-US": "Caput XXII. Idem ostenditur ratione"
+            "en-US": "Caput XXII. Idem ostenditur ratione",
+            "pt-BR": "Capítulo XXII. Demonstra-se o mesmo pela razão"
           }
         }
       ]
@@ -316,14 +360,16 @@
       "id": "b5",
       "title": {
         "la": "Controversia V",
-        "en-US": "Controversy V"
+        "en-US": "Controversy V",
+        "pt-BR": "Controvérsia V"
       },
       "children": [
         {
           "id": "b5intro",
           "title": {
             "la": "Textus",
-            "en-US": "Textus"
+            "en-US": "Textus",
+            "pt-BR": "Texto"
           }
         }
       ]
@@ -332,14 +378,16 @@
       "id": "b6",
       "title": {
         "la": "Controversia VI",
-        "en-US": "Controversy VI"
+        "en-US": "Controversy VI",
+        "pt-BR": "Controvérsia VI"
       },
       "children": [
         {
           "id": "b6intro",
           "title": {
             "la": "Textus",
-            "en-US": "Textus"
+            "en-US": "Textus",
+            "pt-BR": "Texto"
           }
         }
       ]
