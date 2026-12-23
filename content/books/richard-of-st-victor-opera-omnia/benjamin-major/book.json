@@ -18,13 +18,19 @@
   },
   "composed": "c. 1153-1162",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "richard/benjamin-major",
   "editions": {
     "la": {
       "editor": "J.-P. Migne (Patrologia Latina 196)",
       "year": 1855
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,79 +47,92 @@
     {
       "id": "g01",
       "title": {
-        "la": "Liber primus"
+        "la": "Liber primus",
+        "pt-BR": "Livro primeiro"
       },
       "children": [
         {
           "id": "c001",
           "title": {
-            "la": "Caput primum. De contemplatione ejusque commendatione."
+            "la": "Caput primum. De contemplatione ejusque commendatione.",
+            "pt-BR": "Capítulo primeiro. Da contemplação e do seu louvor."
           }
         },
         {
           "id": "c002",
           "title": {
-            "la": "Caput II. Quod sit utilis, vel grata haec gratia proficientibus in ea."
+            "la": "Caput II. Quod sit utilis, vel grata haec gratia proficientibus in ea.",
+            "pt-BR": "Capítulo II. Quão útil ou agradável é esta graça aos que nela progridem."
           }
         },
         {
           "id": "c003",
           "title": {
-            "la": "Caput III. De contemplationis proprietate, vel in quo differat a meditatione, vel cogitatione."
+            "la": "Caput III. De contemplationis proprietate, vel in quo differat a meditatione, vel cogitatione.",
+            "pt-BR": "Capítulo III. Da propriedade da contemplação, ou em que difere da meditação ou da cogitação."
           }
         },
         {
           "id": "c004",
           "title": {
-            "la": "Caput IV. Definitio singulorum, contemplationis, meditationis, cogitationis."
+            "la": "Caput IV. Definitio singulorum, contemplationis, meditationis, cogitationis.",
+            "pt-BR": "Capítulo IV. Definição de cada uma: contemplação, meditação, cogitação."
           }
         },
         {
           "id": "c005",
           "title": {
-            "la": "Caput V. Quod contemplationis modus multiformiter agitur."
+            "la": "Caput V. Quod contemplationis modus multiformiter agitur.",
+            "pt-BR": "Capítulo V. Que o modo da contemplação se exerce de múltiplas formas."
           }
         },
         {
           "id": "c006",
           "title": {
-            "la": "Caput VI. Quot sint vel quae contemplationis genera."
+            "la": "Caput VI. Quot sint vel quae contemplationis genera.",
+            "pt-BR": "Capítulo VI. Quantos e quais são os gêneros de contemplação."
           }
         },
         {
           "id": "c007",
           "title": {
-            "la": "Caput VII Quae, quibus sint communia."
+            "la": "Caput VII Quae, quibus sint communia.",
+            "pt-BR": "Capítulo VII. Que coisas são comuns, e a quais."
           }
         },
         {
           "id": "c008",
           "title": {
-            "la": "Caput VIII. Quae sint singulorum propria."
+            "la": "Caput VIII. Quae sint singulorum propria.",
+            "pt-BR": "Capítulo VIII. O que é próprio de cada um."
           }
         },
         {
           "id": "c009",
           "title": {
-            "la": "Caput IX. Qua sibi quaeque proportione respondeant, vel quomodo invicem permiscere soleant."
+            "la": "Caput IX. Qua sibi quaeque proportione respondeant, vel quomodo invicem permiscere soleant.",
+            "pt-BR": "Capítulo IX. Em que proporção se correspondem uns aos outros, ou como costumam misturar-se entre si."
           }
         },
         {
           "id": "c010",
           "title": {
-            "la": "Caput X. Quod vix soli perfecti ad omnia sex contemplationum genera proficiunt."
+            "la": "Caput X. Quod vix soli perfecti ad omnia sex contemplationum genera proficiunt.",
+            "pt-BR": "Capítulo X. Que só os perfeitos, e a custo, chegam a todos os seis gêneros de contemplações."
           }
         },
         {
           "id": "c011",
           "title": {
-            "la": "Caput XI. Quomodo prima quatuor contemplationum genera mystice describantur."
+            "la": "Caput XI. Quomodo prima quatuor contemplationum genera mystice describantur.",
+            "pt-BR": "Capítulo XI. Como são descritos misticamente os quatro primeiros gêneros de contemplações."
           }
         },
         {
           "id": "c012",
           "title": {
-            "la": "Caput XII. Quomodo novissima duo contemplationum genera mystice designentur."
+            "la": "Caput XII. Quomodo novissima duo contemplationum genera mystice designentur.",
+            "pt-BR": "Capítulo XII. Como são designados misticamente os dois últimos gêneros de contemplações."
           }
         }
       ]
@@ -121,169 +140,197 @@
     {
       "id": "g02",
       "title": {
-        "la": "Liber secundus"
+        "la": "Liber secundus",
+        "pt-BR": "Livro segundo"
       },
       "children": [
         {
           "id": "c013",
           "title": {
-            "la": "Caput primum. Primum contemplationis genus consistit in consideratione et admiratione rerum visibilium."
+            "la": "Caput primum. Primum contemplationis genus consistit in consideratione et admiratione rerum visibilium.",
+            "pt-BR": "Capítulo primeiro. O primeiro gênero de contemplação consiste na consideração e admiração das coisas visíveis."
           }
         },
         {
           "id": "c014",
           "title": {
-            "la": "Caput II. Quod sit copiosa hujus contemplationis materia, vel quomodo philosophi se exercuerunt in ea."
+            "la": "Caput II. Quod sit copiosa hujus contemplationis materia, vel quomodo philosophi se exercuerunt in ea.",
+            "pt-BR": "Capítulo II. Quão abundante é a matéria desta contemplação, ou como os filósofos se exercitaram nela."
           }
         },
         {
           "id": "c015",
           "title": {
-            "la": "Caput III. De triplici distinctione primae speculationis."
+            "la": "Caput III. De triplici distinctione primae speculationis.",
+            "pt-BR": "Capítulo III. Da tríplice distinção da primeira especulação."
           }
         },
         {
           "id": "c016",
           "title": {
-            "la": "Caput IV. Quod primus gradus hujus speculationis consideratur in materia, forma et natura."
+            "la": "Caput IV. Quod primus gradus hujus speculationis consideratur in materia, forma et natura.",
+            "pt-BR": "Capítulo IV. Que o primeiro grau desta especulação se considera na matéria, na forma e na natureza."
           }
         },
         {
           "id": "c017",
           "title": {
-            "la": "Caput V Quod secundus gradus consideratur in operatione naturae et industriae."
+            "la": "Caput V Quod secundus gradus consideratur in operatione naturae et industriae.",
+            "pt-BR": "Capítulo V. Que o segundo grau se considera na operação da natureza e da habilidade humana."
           }
         },
         {
           "id": "c018",
           "title": {
-            "la": "Caput VI. Quod tertius hujus speculationis gradus consistat tam in humanis quam in divinis constitutionibus."
+            "la": "Caput VI. Quod tertius hujus speculationis gradus consistat tam in humanis quam in divinis constitutionibus.",
+            "pt-BR": "Capítulo VI. Que o terceiro grau desta especulação consiste tanto nas instituições humanas como nas divinas."
           }
         },
         {
           "id": "c019",
           "title": {
-            "la": "Caput VII. Quod secundum contemplationis genus constat in consideranda et admiranda rerum visibilium ratione"
+            "la": "Caput VII. Quod secundum contemplationis genus constat in consideranda et admiranda rerum visibilium ratione",
+            "pt-BR": "Capítulo VII. Que o segundo gênero de contemplação consiste em considerar e admirar a razão das coisas visíveis."
           }
         },
         {
           "id": "c020",
           "title": {
-            "la": "Caput VIII. Quam sit copiosa hujus contemplationis materia."
+            "la": "Caput VIII. Quam sit copiosa hujus contemplationis materia.",
+            "pt-BR": "Capítulo VIII. Quão abundante é a matéria desta contemplação."
           }
         },
         {
           "id": "c021",
           "title": {
-            "la": "Caput IX. Quomodo philosophi se in hujus contemplationis materia exercuerint."
+            "la": "Caput IX. Quomodo philosophi se in hujus contemplationis materia exercuerint.",
+            "pt-BR": "Capítulo IX. Como os filósofos se exercitaram na matéria desta contemplação."
           }
         },
         {
           "id": "c022",
           "title": {
-            "la": "Caput X. De distinctione secundae contemplationis."
+            "la": "Caput X. De distinctione secundae contemplationis.",
+            "pt-BR": "Capítulo X. Da distinção da segunda contemplação."
           }
         },
         {
           "id": "c023",
           "title": {
-            "la": "Caput XI. De proprietate secundae contemplationis."
+            "la": "Caput XI. De proprietate secundae contemplationis.",
+            "pt-BR": "Capítulo XI. Da propriedade da segunda contemplação."
           }
         },
         {
           "id": "c024",
           "title": {
-            "la": "Caput XII. De tertio contemplationis genere."
+            "la": "Caput XII. De tertio contemplationis genere.",
+            "pt-BR": "Capítulo XII. Do terceiro gênero de contemplação."
           }
         },
         {
           "id": "c025",
           "title": {
-            "la": "Caput XIII. Quomodo in hoc contemplationis genere incipiat homo fieri spiritualis."
+            "la": "Caput XIII. Quomodo in hoc contemplationis genere incipiat homo fieri spiritualis.",
+            "pt-BR": "Capítulo XIII. Como neste gênero de contemplação o homem começa a tornar-se espiritual."
           }
         },
         {
           "id": "c026",
           "title": {
-            "la": "Caput XIV. De distinctione eorum quae ad hanc speculationem pertinent."
+            "la": "Caput XIV. De distinctione eorum quae ad hanc speculationem pertinent.",
+            "pt-BR": "Capítulo XIV. Da distinção das coisas que pertencem a esta especulação."
           }
         },
         {
           "id": "c027",
           "title": {
-            "la": "Caput XV. Quod hoc contemplationis genus recte in quinque gradus dividitur."
+            "la": "Caput XV. Quod hoc contemplationis genus recte in quinque gradus dividitur.",
+            "pt-BR": "Capítulo XV. Que este gênero de contemplação se divide com acerto em cinco graus."
           }
         },
         {
           "id": "c028",
           "title": {
-            "la": "Caput XVI. Quod illa quae ad hanc speculationem pertinent aliter adhuc distingui possunt."
+            "la": "Caput XVI. Quod illa quae ad hanc speculationem pertinent aliter adhuc distingui possunt.",
+            "pt-BR": "Capítulo XVI. Que as coisas que pertencem a esta especulação podem ainda distinguir-se de outro modo."
           }
         },
         {
           "id": "c029",
           "title": {
-            "la": "Caput XVII. Quod in hac speculatione corporeae similitudinis manuductione utimur."
+            "la": "Caput XVII. Quod in hac speculatione corporeae similitudinis manuductione utimur.",
+            "pt-BR": "Capítulo XVII. Que nesta especulação nos servimos da condução pela mão da semelhança corpórea."
           }
         },
         {
           "id": "c030",
           "title": {
-            "la": "Caput XVIII. Quod hoc contemplationis genus constat in ratione secundum imaginationem."
+            "la": "Caput XVIII. Quod hoc contemplationis genus constat in ratione secundum imaginationem.",
+            "pt-BR": "Capítulo XVIII. Que este gênero de contemplação consiste na razão segundo a imaginação."
           }
         },
         {
           "id": "c031",
           "title": {
-            "la": "Caput XIX. Quomodo ad permissionem, vel operationem Dei pertineat quidquid radius contemplationis perlustrat."
+            "la": "Caput XIX. Quomodo ad permissionem, vel operationem Dei pertineat quidquid radius contemplationis perlustrat.",
+            "pt-BR": "Capítulo XIX. Como tudo o que o raio da contemplação percorre pertence à permissão ou à operação de Deus."
           }
         },
         {
           "id": "c032",
           "title": {
-            "la": "Caput XX. Quod Dei sapientia, cum sit simplex et una, diversis considerationibus in contemplationem adducitur, et modo scientia, modo praescientia, modo dispositio vel praedestinatio nominatur."
+            "la": "Caput XX. Quod Dei sapientia, cum sit simplex et una, diversis considerationibus in contemplationem adducitur, et modo scientia, modo praescientia, modo dispositio vel praedestinatio nominatur.",
+            "pt-BR": "Capítulo XX. Que a sabedoria de Deus, sendo simples e una, é trazida à contemplação sob diversas considerações, e se chama ora ciência, ora presciência, ora disposição ou predestinação."
           }
         },
         {
           "id": "c033",
           "title": {
-            "la": "Caput XXI. Quod divina sapientia secundum diversos contemplationis modos in quibusdam videatur mirabilior, in quibusdam jucundior."
+            "la": "Caput XXI. Quod divina sapientia secundum diversos contemplationis modos in quibusdam videatur mirabilior, in quibusdam jucundior.",
+            "pt-BR": "Capítulo XXI. Que a sabedoria divina, segundo os diversos modos de contemplação, parece em umas coisas mais admirável, em outras mais agradável."
           }
         },
         {
           "id": "c034",
           "title": {
-            "la": "Caput XXII. In qua speculatione divina praescientia, vel scientia appareat mirabilior."
+            "la": "Caput XXII. In qua speculatione divina praescientia, vel scientia appareat mirabilior.",
+            "pt-BR": "Capítulo XXII. Em que especulação a presciência ou a ciência divina aparece mais admirável."
           }
         },
         {
           "id": "c035",
           "title": {
-            "la": "Caput XXIII. In qua speculatione divina praedestinatio appareat jucundior."
+            "la": "Caput XXIII. In qua speculatione divina praedestinatio appareat jucundior.",
+            "pt-BR": "Capítulo XXIII. Em que especulação a predestinação divina aparece mais agradável."
           }
         },
         {
           "id": "c036",
           "title": {
-            "la": "Caput XXIV. In qua rerum speculatione soleat divina dispositio jucundior apparere."
+            "la": "Caput XXIV. In qua rerum speculatione soleat divina dispositio jucundior apparere.",
+            "pt-BR": "Capítulo XXIV. Em que especulação das coisas a disposição divina costuma aparecer mais agradável."
           }
         },
         {
           "id": "c037",
           "title": {
-            "la": "Caput XXV. Quod contemplationis spectaculum semper comitari debent magna admiratio et ingens exsultatio."
+            "la": "Caput XXV. Quod contemplationis spectaculum semper comitari debent magna admiratio et ingens exsultatio.",
+            "pt-BR": "Capítulo XXV. Que o espetáculo da contemplação deve sempre ser acompanhado de grande admiração e imensa exultação."
           }
         },
         {
           "id": "c038",
           "title": {
-            "la": "Caput XXVI. Quod secundum modum admirationis et exsultationis variatur modus contemplationis."
+            "la": "Caput XXVI. Quod secundum modum admirationis et exsultationis variatur modus contemplationis.",
+            "pt-BR": "Capítulo XXVI. Que o modo da contemplação varia segundo o modo da admiração e da exultação."
           }
         },
         {
           "id": "c039",
           "title": {
-            "la": "Caput XXVII. Quod in omni rerum mutabilium contemplatione necesse sit divinae sapientiae considerationi inhaerere."
+            "la": "Caput XXVII. Quod in omni rerum mutabilium contemplatione necesse sit divinae sapientiae considerationi inhaerere.",
+            "pt-BR": "Capítulo XXVII. Que em toda contemplação das coisas mutáveis é necessário aderir à consideração da sabedoria divina."
           }
         }
       ]
@@ -291,151 +338,176 @@
     {
       "id": "g03",
       "title": {
-        "la": "Liber tertius"
+        "la": "Liber tertius",
+        "pt-BR": "Livro terceiro"
       },
       "children": [
         {
           "id": "c040",
           "title": {
-            "la": "Caput primum. De materia quartae contemplationis ejusque proprietate."
+            "la": "Caput primum. De materia quartae contemplationis ejusque proprietate.",
+            "pt-BR": "Capítulo primeiro. Da matéria da quarta contemplação e da sua propriedade."
           }
         },
         {
           "id": "c041",
           "title": {
-            "la": "Caput II. Quomodo differat, vel quantum emineat hoc contemplationis genus primo vel secundo."
+            "la": "Caput II. Quomodo differat, vel quantum emineat hoc contemplationis genus primo vel secundo.",
+            "pt-BR": "Capítulo II. Como este gênero de contemplação difere do primeiro ou do segundo, ou quanto os sobrepuja."
           }
         },
         {
           "id": "c042",
           "title": {
-            "la": "Caput III. Item quomodo differat, vel superemineat secundo."
+            "la": "Caput III. Item quomodo differat, vel superemineat secundo.",
+            "pt-BR": "Capítulo III. Igualmente, como difere do segundo ou o sobrepuja."
           }
         },
         {
           "id": "c043",
           "title": {
-            "la": "Caput IV. Quomodo differat, vel quantum superemineat tertio."
+            "la": "Caput IV. Quomodo differat, vel quantum superemineat tertio.",
+            "pt-BR": "Capítulo IV. Como difere do terceiro, ou quanto o sobrepuja."
           }
         },
         {
           "id": "c044",
           "title": {
-            "la": "Caput V. Quantum valeat fortiter insistere huic contemplationi, vel quomodo ad ipsam proficiat mens ex multa consideratione et cognitione sui."
+            "la": "Caput V. Quantum valeat fortiter insistere huic contemplationi, vel quomodo ad ipsam proficiat mens ex multa consideratione et cognitione sui.",
+            "pt-BR": "Capítulo V. Quanto vale aplicar-se com fortaleza a esta contemplação, ou como a mente progride para ela por muita consideração e conhecimento de si."
           }
         },
         {
           "id": "c045",
           "title": {
-            "la": "Caput VI. Quomodo ex speculatione sui spiritualium intelligentia comparatur, seu etiam amissa reparatur."
+            "la": "Caput VI. Quomodo ex speculatione sui spiritualium intelligentia comparatur, seu etiam amissa reparatur.",
+            "pt-BR": "Capítulo VI. Como pela especulação de si se adquire a inteligência das coisas espirituais, ou ainda se repara a que se perdeu."
           }
         },
         {
           "id": "c046",
           "title": {
-            "la": "Caput VII. Quomodo ex speculatione sui accepta intelligentia ad omnia dilatatur."
+            "la": "Caput VII. Quomodo ex speculatione sui accepta intelligentia ad omnia dilatatur.",
+            "pt-BR": "Capítulo VII. Como a inteligência recebida pela especulação de si se dilata a todas as coisas."
           }
         },
         {
           "id": "c047",
           "title": {
-            "la": "Caput VIII. De sensu triplici, per quos discurrere habet consideratio sui."
+            "la": "Caput VIII. De sensu triplici, per quos discurrere habet consideratio sui.",
+            "pt-BR": "Capítulo VIII. Do tríplice sentido, pelo qual há de discorrer a consideração de si."
           }
         },
         {
           "id": "c048",
           "title": {
-            "la": "Caput IX. De sensu intellectuali, quo solo possunt invisibilia videri."
+            "la": "Caput IX. De sensu intellectuali, quo solo possunt invisibilia videri.",
+            "pt-BR": "Capítulo IX. Do sentido intelectual, o único pelo qual se podem ver as coisas invisíveis."
           }
         },
         {
           "id": "c049",
           "title": {
-            "la": "Caput X. De intellectuali specula, ejusque supereminentia."
+            "la": "Caput X. De intellectuali specula, ejusque supereminentia.",
+            "pt-BR": "Capítulo X. Da atalaia intelectual e da sua supereminência."
           }
         },
         {
           "id": "c050",
           "title": {
-            "la": "Caput XI. De triplici distinctione quartae speculationis."
+            "la": "Caput XI. De triplici distinctione quartae speculationis.",
+            "pt-BR": "Capítulo XI. Da tríplice distinção da quarta especulação."
           }
         },
         {
           "id": "c051",
           "title": {
-            "la": "Caput XII. De subdistinctione primi gradus hujus contemplationis."
+            "la": "Caput XII. De subdistinctione primi gradus hujus contemplationis.",
+            "pt-BR": "Capítulo XII. Da subdistinção do primeiro grau desta contemplação."
           }
         },
         {
           "id": "c052",
           "title": {
-            "la": "Caput XIII. Quomodo in primo hujus contemplationis gradu meus exercere se debeat, vel quantum ejusmodi exercitatio valeat."
+            "la": "Caput XIII. Quomodo in primo hujus contemplationis gradu meus exercere se debeat, vel quantum ejusmodi exercitatio valeat.",
+            "pt-BR": "Capítulo XIII. Como a mente deve exercitar-se no primeiro grau desta contemplação, ou quanto vale tal exercício."
           }
         },
         {
           "id": "c053",
           "title": {
-            "la": "Caput XIV. Designatio eorum, quae in hoc speculationis gradu comprehendi non possunt."
+            "la": "Caput XIV. Designatio eorum, quae in hoc speculationis gradu comprehendi non possunt.",
+            "pt-BR": "Capítulo XIV. Indicação das coisas que não se podem compreender neste grau de especulação."
           }
         },
         {
           "id": "c054",
           "title": {
-            "la": "Caput XV. Quod nec illa negligere debemus, quae nonnisi ex parte comprehendimus."
+            "la": "Caput XV. Quod nec illa negligere debemus, quae nonnisi ex parte comprehendimus.",
+            "pt-BR": "Capítulo XV. Que também não devemos negligenciar aquelas coisas que só compreendemos em parte."
           }
         },
         {
           "id": "c055",
           "title": {
-            "la": "Caput XVI. De subdistinctione secundi gradus contemplationis."
+            "la": "Caput XVI. De subdistinctione secundi gradus contemplationis.",
+            "pt-BR": "Capítulo XVI. Da subdistinção do segundo grau de contemplação."
           }
         },
         {
           "id": "c056",
           "title": {
-            "la": "Caput XVII. Quod quaedam similiter in secundo hujus contemplationis gradu sunt, quae comprehendi non possunt."
+            "la": "Caput XVII. Quod quaedam similiter in secundo hujus contemplationis gradu sunt, quae comprehendi non possunt.",
+            "pt-BR": "Capítulo XVII. Que no segundo grau desta contemplação há igualmente algumas coisas que não se podem compreender."
           }
         },
         {
           "id": "c057",
           "title": {
-            "la": "Caput XVIII. De prima et secunda distinctione hujus contemplationis, earumque differentia."
+            "la": "Caput XVIII. De prima et secunda distinctione hujus contemplationis, earumque differentia.",
+            "pt-BR": "Capítulo XVIII. Da primeira e da segunda distinção desta contemplação, e da sua diferença."
           }
         },
         {
           "id": "c058",
           "title": {
-            "la": "Caput XIX. Quod nullo sensu nostro comprehendi valeant quae ad tertiam diffinitionem spectant."
+            "la": "Caput XIX. Quod nullo sensu nostro comprehendi valeant quae ad tertiam diffinitionem spectant.",
+            "pt-BR": "Capítulo XIX. Que por nenhum sentido nosso se podem compreender as coisas que dizem respeito à terceira definição."
           }
         },
         {
           "id": "c059",
           "title": {
-            "la": "Caput XX. Quomodo hoc contemplationis genus possit in quinque gradus dividi, et quae pertineant ad primum gradum."
+            "la": "Caput XX. Quomodo hoc contemplationis genus possit in quinque gradus dividi, et quae pertineant ad primum gradum.",
+            "pt-BR": "Capítulo XX. Como este gênero de contemplação pode dividir-se em cinco graus, e que coisas pertencem ao primeiro grau."
           }
         },
         {
           "id": "c060",
           "title": {
-            "la": "Caput XXI. De consideratione eorum quae pertinent ad secundum gradum."
+            "la": "Caput XXI. De consideratione eorum quae pertinent ad secundum gradum.",
+            "pt-BR": "Capítulo XXI. Da consideração das coisas que pertencem ao segundo grau."
           }
         },
         {
           "id": "c061",
           "title": {
-            "la": "Caput XXII. De consideratione eorum quae pertinent ad gradum tertium."
+            "la": "Caput XXII. De consideratione eorum quae pertinent ad gradum tertium.",
+            "pt-BR": "Capítulo XXII. Da consideração das coisas que pertencem ao terceiro grau."
           }
         },
         {
           "id": "c062",
           "title": {
-            "la": "Caput XXIII. De consideratione eorum quae pertinent ad gradum quartum."
+            "la": "Caput XXIII. De consideratione eorum quae pertinent ad gradum quartum.",
+            "pt-BR": "Capítulo XXIII. Da consideração das coisas que pertencem ao quarto grau."
           }
         },
         {
           "id": "c063",
           "title": {
-            "la": "Caput XXIV. De consideratione eorum quae pertinent ad gradum quintum."
+            "la": "Caput XXIV. De consideratione eorum quae pertinent ad gradum quintum.",
+            "pt-BR": "Capítulo XXIV. Da consideração das coisas que pertencem ao quinto grau."
           }
         }
       ]
@@ -443,145 +515,169 @@
     {
       "id": "g04",
       "title": {
-        "la": "Liber quartus"
+        "la": "Liber quartus",
+        "pt-BR": "Livro quarto"
       },
       "children": [
         {
           "id": "c064",
           "title": {
-            "la": "Caput primum. De quinto et sexto contemplationum generibus."
+            "la": "Caput primum. De quinto et sexto contemplationum generibus.",
+            "pt-BR": "Capítulo primeiro. Do quinto e do sexto gêneros de contemplações."
           }
         },
         {
           "id": "c065",
           "title": {
-            "la": "Caput II. Quod rationem humanam excedant, quae ad has novissimas speculationes spectant."
+            "la": "Caput II. Quod rationem humanam excedant, quae ad has novissimas speculationes spectant.",
+            "pt-BR": "Capítulo II. Que as coisas que dizem respeito a estas últimas especulações excedem a razão humana."
           }
         },
         {
           "id": "c066",
           "title": {
-            "la": "Caput III. Quod ea quae supra rationem sunt, gemina distributione distingui possunt, et quae cui generi subsunt."
+            "la": "Caput III. Quod ea quae supra rationem sunt, gemina distributione distingui possunt, et quae cui generi subsunt.",
+            "pt-BR": "Capítulo III. Que as coisas que estão acima da razão podem distinguir-se por dupla divisão, e quais estão sob cada gênero."
           }
         },
         {
           "id": "c067",
           "title": {
-            "la": "Caput IV. Quod sint aliena ab omni imaginatione quae pertinent ad haec contemplationum genera."
+            "la": "Caput IV. Quod sint aliena ab omni imaginatione quae pertinent ad haec contemplationum genera.",
+            "pt-BR": "Capítulo IV. Que as coisas que pertencem a estes gêneros de contemplações são alheias a toda imaginação."
           }
         },
         {
           "id": "c068",
           "title": {
-            "la": "Caput V. Quae sit supereminentia harum novissimarum contemplationum."
+            "la": "Caput V. Quae sit supereminentia harum novissimarum contemplationum.",
+            "pt-BR": "Capítulo V. Qual é a supereminência destas últimas contemplações."
           }
         },
         {
           "id": "c069",
           "title": {
-            "la": "Caput VI. Quod sit arduum, vel difficile in haec novissima contemplationum genera gratiam sibi comparare."
+            "la": "Caput VI. Quod sit arduum, vel difficile in haec novissima contemplationum genera gratiam sibi comparare.",
+            "pt-BR": "Capítulo VI. Quão árduo ou difícil é adquirir a graça destes últimos gêneros de contemplações."
           }
         },
         {
           "id": "c070",
           "title": {
-            "la": "Caput VII. Quod frustra homo ad hos theoricos excessus nititur, nisi divinis revelationibus adjuvetur."
+            "la": "Caput VII. Quod frustra homo ad hos theoricos excessus nititur, nisi divinis revelationibus adjuvetur.",
+            "pt-BR": "Capítulo VII. Que em vão o homem se esforça por chegar a estes excessos teóricos, se não for ajudado por revelações divinas."
           }
         },
         {
           "id": "c071",
           "title": {
-            "la": "Caput VIII. Quod quintum contemplationis genus similitudinum rationem admittit, sextum vero totius similitudinis proprietatem excedit."
+            "la": "Caput VIII. Quod quintum contemplationis genus similitudinum rationem admittit, sextum vero totius similitudinis proprietatem excedit.",
+            "pt-BR": "Capítulo VIII. Que o quinto gênero de contemplação admite a razão das semelhanças, mas o sexto excede a propriedade de toda semelhança."
           }
         },
         {
           "id": "c072",
           "title": {
-            "la": "Caput IX. Quomodo per haec duo contemplationum genera temperatur cuigue amor, et approbatio sui."
+            "la": "Caput IX. Quomodo per haec duo contemplationum genera temperatur cuigue amor, et approbatio sui.",
+            "pt-BR": "Capítulo IX. Como por estes dois gêneros de contemplações se modera em cada um o amor e a aprovação de si."
           }
         },
         {
           "id": "c073",
           "title": {
-            "la": "Caput X. Cum quanta animi aviditate debeant, vel soleant spirituales viri his novissimis contemplationum generibus inhiare."
+            "la": "Caput X. Cum quanta animi aviditate debeant, vel soleant spirituales viri his novissimis contemplationum generibus inhiare.",
+            "pt-BR": "Capítulo X. Com quanta avidez de espírito os homens espirituais devem, ou costumam, anelar por estes últimos gêneros de contemplações."
           }
         },
         {
           "id": "c074",
           "title": {
-            "la": "Caput XI. Quomodo post multam desiderii sui fatigationem alii soleant, alii non soleant ex visitante gratia super semetipsos levari."
+            "la": "Caput XI. Quomodo post multam desiderii sui fatigationem alii soleant, alii non soleant ex visitante gratia super semetipsos levari.",
+            "pt-BR": "Capítulo XI. Como, depois de muito cansaço do seu desejo, uns costumam, outros não, ser levantados acima de si mesmos pela graça que os visita."
           }
         },
         {
           "id": "c075",
           "title": {
-            "la": "Caput XII. Quod ea quae per excessum mentis solent videri, alia possunt, alia omnino non possunt ad communem intelligentiam inclinari."
+            "la": "Caput XII. Quod ea quae per excessum mentis solent videri, alia possunt, alia omnino non possunt ad communem intelligentiam inclinari.",
+            "pt-BR": "Capítulo XII. Que, das coisas que costumam ver-se pelo excesso da mente, umas podem, outras de modo nenhum podem, ser trazidas à inteligência comum."
           }
         },
         {
           "id": "c076",
           "title": {
-            "la": "Caput XIII. Quod omni hora anima sancta et contemplativa ad susceptionem gratiae debeat esse parata."
+            "la": "Caput XIII. Quod omni hora anima sancta et contemplativa ad susceptionem gratiae debeat esse parata.",
+            "pt-BR": "Capítulo XIII. Que a alma santa e contemplativa deve estar preparada a toda hora para receber a graça."
           }
         },
         {
           "id": "c077",
           "title": {
-            "la": "Caput XIV. Quam sit paucorum, ad susceptionem gratiae animum semper habere paratum."
+            "la": "Caput XIV. Quam sit paucorum, ad susceptionem gratiae animum semper habere paratum.",
+            "pt-BR": "Capítulo XIV. Quão poucos têm o espírito sempre preparado para receber a graça."
           }
         },
         {
           "id": "c078",
           "title": {
-            "la": "Caput XV. Quod sit arduum, vel difficile, cuivis perfectae animae seipsam ad semetipsam totam colligere, et in solo Divinitatis desiderio requiescere."
+            "la": "Caput XV. Quod sit arduum, vel difficile, cuivis perfectae animae seipsam ad semetipsam totam colligere, et in solo Divinitatis desiderio requiescere.",
+            "pt-BR": "Capítulo XV. Quão árduo ou difícil é a qualquer alma perfeita recolher-se toda em si mesma e repousar só no desejo da Divindade."
           }
         },
         {
           "id": "c079",
           "title": {
-            "la": "Caput XVI. Quum sit pene impossibile cuivis animae seipsam extra semetipsam totam effundere, et supra semetipsam ire."
+            "la": "Caput XVI. Quum sit pene impossibile cuivis animae seipsam extra semetipsam totam effundere, et supra semetipsam ire.",
+            "pt-BR": "Capítulo XVI. Que é quase impossível a qualquer alma derramar-se toda fora de si mesma e ir acima de si mesma."
           }
         },
         {
           "id": "c080",
           "title": {
-            "la": "Caput XVII. De his quae specialiter pertinent ad quintum genus contemplationis."
+            "la": "Caput XVII. De his quae specialiter pertinent ad quintum genus contemplationis.",
+            "pt-BR": "Capítulo XVII. Das coisas que pertencem especialmente ao quinto gênero de contemplação."
           }
         },
         {
           "id": "c081",
           "title": {
-            "la": "Caput XVIII. De his quae specialiter pertinent ad sextum genus contemplationis."
+            "la": "Caput XVIII. De his quae specialiter pertinent ad sextum genus contemplationis.",
+            "pt-BR": "Capítulo XVIII. Das coisas que pertencem especialmente ao sexto gênero de contemplação."
           }
         },
         {
           "id": "c082",
           "title": {
-            "la": "Caput XIX. De mutua collatione duarum novissimarum speculationum."
+            "la": "Caput XIX. De mutua collatione duarum novissimarum speculationum.",
+            "pt-BR": "Capítulo XIX. Da comparação mútua das duas últimas especulações."
           }
         },
         {
           "id": "c083",
           "title": {
-            "la": "Caput XX. De mutua collatione trium novissimarum speculationum."
+            "la": "Caput XX. De mutua collatione trium novissimarum speculationum.",
+            "pt-BR": "Capítulo XX. Da comparação mútua das três últimas especulações."
           }
         },
         {
           "id": "c084",
           "title": {
-            "la": "Caput XXI. Quod frequentationem trium novissimarum speculationum semper comitetur frequentia divinarum revelationum."
+            "la": "Caput XXI. Quod frequentationem trium novissimarum speculationum semper comitetur frequentia divinarum revelationum.",
+            "pt-BR": "Capítulo XXI. Que a prática frequente das três últimas especulações é sempre acompanhada da frequência das revelações divinas."
           }
         },
         {
           "id": "c085",
           "title": {
-            "la": "Caput XXII. Quod in omni contemplationis genere contingit contemplantem mente excedere."
+            "la": "Caput XXII. Quod in omni contemplationis genere contingit contemplantem mente excedere.",
+            "pt-BR": "Capítulo XXII. Que em todo gênero de contemplação acontece ao contemplante exceder pela mente."
           }
         },
         {
           "id": "c086",
           "title": {
-            "la": "Caput XXIII. Quod excedendi donum alii fortuitum habent, alii tam quasi ex virtute possident."
+            "la": "Caput XXIII. Quod excedendi donum alii fortuitum habent, alii tam quasi ex virtute possident.",
+            "pt-BR": "Capítulo XXIII. Que o dom de exceder, uns o têm como fortuito, outros já o possuem como por virtude."
           }
         }
       ]
@@ -589,127 +685,148 @@
     {
       "id": "g05",
       "title": {
-        "la": "Liber quintus"
+        "la": "Liber quintus",
+        "pt-BR": "Livro quinto"
       },
       "children": [
         {
           "id": "c087",
           "title": {
-            "la": "Caput primum. Quod tribus modis in gratiam contemplationis proficimus."
+            "la": "Caput primum. Quod tribus modis in gratiam contemplationis proficimus.",
+            "pt-BR": "Capítulo primeiro. Que progredimos de três modos na graça da contemplação."
           }
         },
         {
           "id": "c088",
           "title": {
-            "la": "Caput II. Quibus modis soleat omnis contemplatio contingere, mentis videlicet dilatatione, mentis sublevatione, mentis alienatione."
+            "la": "Caput II. Quibus modis soleat omnis contemplatio contingere, mentis videlicet dilatatione, mentis sublevatione, mentis alienatione.",
+            "pt-BR": "Capítulo II. De que modos costuma dar-se toda contemplação, a saber, pela dilatação da mente, pela elevação da mente, pela alienação da mente."
           }
         },
         {
           "id": "c089",
           "title": {
-            "la": "Caput III. De mentis dilatatione, quibus modis soleat accrescere."
+            "la": "Caput III. De mentis dilatatione, quibus modis soleat accrescere.",
+            "pt-BR": "Capítulo III. Da dilatação da mente: de que modos costuma crescer."
           }
         },
         {
           "id": "c090",
           "title": {
-            "la": "Caput IV. De mentis sublevatione, quibus soleat gradibus assurgere."
+            "la": "Caput IV. De mentis sublevatione, quibus soleat gradibus assurgere.",
+            "pt-BR": "Capítulo IV. Da elevação da mente: por que graus costuma erguer-se."
           }
         },
         {
           "id": "c091",
           "title": {
-            "la": "Caput V. Quod triplici ex causa fieri soleat humanae mentis excessus."
+            "la": "Caput V. Quod triplici ex causa fieri soleat humanae mentis excessus.",
+            "pt-BR": "Capítulo V. Que o excesso da mente humana costuma dar-se por tríplice causa."
           }
         },
         {
           "id": "c092",
           "title": {
-            "la": "Caput VI. Quod primus excedendi modus surgat ex magnitudine devotionis."
+            "la": "Caput VI. Quod primus excedendi modus surgat ex magnitudine devotionis.",
+            "pt-BR": "Capítulo VI. Que o primeiro modo de exceder surge da grandeza da devoção."
           }
         },
         {
           "id": "c093",
           "title": {
-            "la": "Caput VII. Quod primus excedendi modus, quandoque fiat ex sola ferventis desiderii exaestuatione."
+            "la": "Caput VII. Quod primus excedendi modus, quandoque fiat ex sola ferventis desiderii exaestuatione.",
+            "pt-BR": "Capítulo VII. Que o primeiro modo de exceder se dá às vezes só pelo ardor do desejo fervente."
           }
         },
         {
           "id": "c094",
           "title": {
-            "la": "Caput VIII. Quod primus excedendi modus, quandoque fiat, tam exaestuanti devotione, quam ex adjuncta sibi divina revelatione."
+            "la": "Caput VIII. Quod primus excedendi modus, quandoque fiat, tam exaestuanti devotione, quam ex adjuncta sibi divina revelatione.",
+            "pt-BR": "Capítulo VIII. Que o primeiro modo de exceder se dá às vezes tanto pela devoção ardente como pela revelação divina que se lhe junta."
           }
         },
         {
           "id": "c095",
           "title": {
-            "la": "Caput IX. Quod secundus excedendi modus fieri soleat ex magnitudine admirationis."
+            "la": "Caput IX. Quod secundus excedendi modus fieri soleat ex magnitudine admirationis.",
+            "pt-BR": "Capítulo IX. Que o segundo modo de exceder costuma dar-se pela grandeza da admiração."
           }
         },
         {
           "id": "c096",
           "title": {
-            "la": "Caput X. Quod secundus excedendi modus quandoque a sola admiratione incipit, et in ferventissimum devotionis desiderium desinit."
+            "la": "Caput X. Quod secundus excedendi modus quandoque a sola admiratione incipit, et in ferventissimum devotionis desiderium desinit.",
+            "pt-BR": "Capítulo X. Que o segundo modo de exceder às vezes começa só pela admiração e termina num ferventíssimo desejo de devoção."
           }
         },
         {
           "id": "c097",
           "title": {
-            "la": "Caput XI. Quod secundus excedendi modus, quandoque a sola admiratione inchoat, et in eodem tenore perseverat."
+            "la": "Caput XI. Quod secundus excedendi modus, quandoque a sola admiratione inchoat, et in eodem tenore perseverat.",
+            "pt-BR": "Capítulo XI. Que o segundo modo de exceder às vezes começa só pela admiração e persevera no mesmo teor."
           }
         },
         {
           "id": "c098",
           "title": {
-            "la": "Caput XII. Quod in secundo excedendi modo, quandoque divina revelatio nostrae meditationi occurrit."
+            "la": "Caput XII. Quod in secundo excedendi modo, quandoque divina revelatio nostrae meditationi occurrit.",
+            "pt-BR": "Capítulo XII. Que no segundo modo de exceder a revelação divina às vezes vem ao encontro da nossa meditação."
           }
         },
         {
           "id": "c099",
           "title": {
-            "la": "Caput XIII. Quod in secundo excedendi modo, divina revelatio quandoque etiam nostram meditationem praevenit."
+            "la": "Caput XIII. Quod in secundo excedendi modo, divina revelatio quandoque etiam nostram meditationem praevenit.",
+            "pt-BR": "Capítulo XIII. Que no segundo modo de exceder a revelação divina às vezes também previne a nossa meditação."
           }
         },
         {
           "id": "c100",
           "title": {
-            "la": "Caput XIV. Quod tertius excedendi modus fieri soleat ex magnitudine jucunditatis."
+            "la": "Caput XIV. Quod tertius excedendi modus fieri soleat ex magnitudine jucunditatis.",
+            "pt-BR": "Capítulo XIV. Que o terceiro modo de exceder costuma dar-se pela grandeza do encanto."
           }
         },
         {
           "id": "c101",
           "title": {
-            "la": "Caput XV. Quod quilibet mentis excessus humanae industriae vel meriti modum excedit."
+            "la": "Caput XV. Quod quilibet mentis excessus humanae industriae vel meriti modum excedit.",
+            "pt-BR": "Capítulo XV. Que qualquer excesso da mente excede a medida da diligência ou do mérito humano."
           }
         },
         {
           "id": "c102",
           "title": {
-            "la": "Caput XVI. Quod in tertio maxime excedendi modo totum pendet ex divino beneficio."
+            "la": "Caput XVI. Quod in tertio maxime excedendi modo totum pendet ex divino beneficio.",
+            "pt-BR": "Capítulo XVI. Que sobretudo no terceiro modo de exceder tudo depende do benefício divino."
           }
         },
         {
           "id": "c103",
           "title": {
-            "la": "Caput XVII. Qui ad hunc tertium ejusmodi gratiae gradum profecerit, unde in idipsum adjuvari possit."
+            "la": "Caput XVII. Qui ad hunc tertium ejusmodi gratiae gradum profecerit, unde in idipsum adjuvari possit.",
+            "pt-BR": "Capítulo XVII. Quem progrediu até este terceiro grau de tal graça, de onde pode ser ajudado para isso mesmo."
           }
         },
         {
           "id": "c104",
           "title": {
-            "la": "Caput XVIII. Quid maxime soleat valere ad innovationem ejusmodi gratiae."
+            "la": "Caput XVIII. Quid maxime soleat valere ad innovationem ejusmodi gratiae.",
+            "pt-BR": "Capítulo XVIII. O que costuma valer mais para a renovação de tal graça."
           }
         },
         {
           "id": "c105",
           "title": {
-            "la": "Caput XIX. Quibus gradibus excrescat humanae mentis excessus."
+            "la": "Caput XIX. Quibus gradibus excrescat humanae mentis excessus.",
+            "pt-BR": "Capítulo XIX. Por que graus cresce o excesso da mente humana."
           }
         },
         {
           "id": "c106",
           "title": {
-            "la": "Nonnullae allegoriae tabernaculi foederis Cum recapitulatione brevissima contentorum in praefato opere de gratia contemplationis."
+            "la": "Nonnullae allegoriae tabernaculi foederis Cum recapitulatione brevissima contentorum in praefato opere de gratia contemplationis.",
+            "pt-BR": "Algumas alegorias do tabernáculo da aliança, com uma brevíssima recapitulação do conteúdo da referida obra sobre a graça da contemplação."
           }
         }
       ]
