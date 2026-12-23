@@ -14,7 +14,7 @@
   "description": {
     "la": "Passio D. N. Jesu Christi juxta IV Evangelistas.",
     "en-US": "Sermons of Denis the Carthusian for the Church's year.",
-    "pt-BR": "Sermões de Dionísio, o Cartuxo, para o ano litúrgico."
+    "pt-BR": "A Paixão de Nosso Senhor Jesus Cristo segundo os quatro Evangelistas."
   },
   "sources": [
     {
@@ -24,7 +24,8 @@
     }
   ],
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "toc": [
     {
@@ -296,7 +297,7 @@
       "title": {
         "la": "Feria secunda Paschæ",
         "en-US": "Feria secunda Paschæ",
-        "pt-BR": "Feria secunda Paschæ"
+        "pt-BR": "Segunda-feira de Páscoa"
       },
       "children": [
         {
@@ -304,7 +305,7 @@
           "title": {
             "la": "Enarratio in epistolam",
             "en-US": "Enarratio in epistolam",
-            "pt-BR": "Enarratio in epistolam"
+            "pt-BR": "Exposição da epístola"
           }
         }
       ]
@@ -312,5 +313,12 @@
   ],
   "arrived": {
     "la": "2026-10-21"
+  },
+  "editions": {
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
+    }
   }
 }
