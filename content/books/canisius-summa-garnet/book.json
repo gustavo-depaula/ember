@@ -15,13 +15,19 @@
   },
   "composed": 1555,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "canisius/summa-doctrinae-christianae",
   "editions": {
     "en-US": {
       "translator": "Henry Garnet",
       "year": 1592
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -35,217 +41,253 @@
     {
       "id": "epigraph",
       "title": {
-        "en-US": "Against Those Who Are Ignorant of Things Necessary to Salvation"
+        "en-US": "Against Those Who Are Ignorant of Things Necessary to Salvation",
+        "pt-BR": "Contra os que ignoram as coisas necessárias à salvação"
       }
     },
     {
       "id": "preface",
       "title": {
-        "en-US": "The Preface to the Reader"
+        "en-US": "The Preface to the Reader",
+        "pt-BR": "Prefácio ao leitor"
       }
     },
     {
       "id": "printer-to-the-reader",
       "title": {
-        "en-US": "The Printer to the Reader"
+        "en-US": "The Printer to the Reader",
+        "pt-BR": "O impressor ao leitor"
       }
     },
     {
       "id": "catalogue-of-fathers-and-councils",
       "title": {
-        "en-US": "A Catalogue of Fathers and Councils Cited in This Book"
+        "en-US": "A Catalogue of Fathers and Councils Cited in This Book",
+        "pt-BR": "Catálogo dos Padres e concílios citados neste livro"
       }
     },
     {
       "id": "chapter-1-faith",
       "title": {
-        "en-US": "Chapter 1: Of Faith, and of the Creed"
+        "en-US": "Chapter 1: Of Faith, and of the Creed",
+        "pt-BR": "Capítulo 1: Da fé e do Credo"
       }
     },
     {
       "id": "chapter-2-hope",
       "title": {
-        "en-US": "Chapter 2: Of Hope"
+        "en-US": "Chapter 2: Of Hope",
+        "pt-BR": "Capítulo 2: Da esperança"
       }
     },
     {
       "id": "angelical-salutation",
       "title": {
-        "en-US": "Of the Angelical Salutation"
+        "en-US": "Of the Angelical Salutation",
+        "pt-BR": "Da saudação angélica"
       }
     },
     {
       "id": "chapter-3-charity",
       "title": {
-        "en-US": "Chapter 3: Of Charity, and the Ten Commandments"
+        "en-US": "Chapter 3: Of Charity, and the Ten Commandments",
+        "pt-BR": "Capítulo 3: Da caridade e dos dez mandamentos"
       }
     },
     {
       "id": "precepts-of-the-church",
       "title": {
-        "en-US": "Of the Precepts of the Church"
+        "en-US": "Of the Precepts of the Church",
+        "pt-BR": "Dos preceitos da Igreja"
       }
     },
     {
       "id": "chapter-4-sacraments",
       "title": {
-        "en-US": "Chapter 4: Of the Sacraments"
+        "en-US": "Chapter 4: Of the Sacraments",
+        "pt-BR": "Capítulo 4: Dos sacramentos"
       }
     },
     {
       "id": "baptism",
       "title": {
-        "en-US": "Of the Sacrament of Baptism"
+        "en-US": "Of the Sacrament of Baptism",
+        "pt-BR": "Do sacramento do Batismo"
       }
     },
     {
       "id": "confirmation",
       "title": {
-        "en-US": "Of the Sacrament of Confirmation"
+        "en-US": "Of the Sacrament of Confirmation",
+        "pt-BR": "Do sacramento da Confirmação"
       }
     },
     {
       "id": "eucharist",
       "title": {
-        "en-US": "Of the Sacrament of the Eucharist"
+        "en-US": "Of the Sacrament of the Eucharist",
+        "pt-BR": "Do sacramento da Eucaristia"
       }
     },
     {
       "id": "penance",
       "title": {
-        "en-US": "Of the Sacrament of Penance"
+        "en-US": "Of the Sacrament of Penance",
+        "pt-BR": "Do sacramento da Penitência"
       }
     },
     {
       "id": "extreme-unction",
       "title": {
-        "en-US": "Of the Sacrament of Extreme Unction"
+        "en-US": "Of the Sacrament of Extreme Unction",
+        "pt-BR": "Do sacramento da Extrema-Unção"
       }
     },
     {
       "id": "orders",
       "title": {
-        "en-US": "Of the Sacrament of Orders"
+        "en-US": "Of the Sacrament of Orders",
+        "pt-BR": "Do sacramento da Ordem"
       }
     },
     {
       "id": "matrimony",
       "title": {
-        "en-US": "Of the Sacrament of Matrimony"
+        "en-US": "Of the Sacrament of Matrimony",
+        "pt-BR": "Do sacramento do Matrimônio"
       }
     },
     {
       "id": "chapter-5-justice",
       "title": {
-        "en-US": "Chapter 5: Of Christian Justice"
+        "en-US": "Chapter 5: Of Christian Justice",
+        "pt-BR": "Capítulo 5: Da justiça cristã"
       }
     },
     {
       "id": "seven-capital-sins",
       "title": {
-        "en-US": "Of the Seven Capital Sins"
+        "en-US": "Of the Seven Capital Sins",
+        "pt-BR": "Dos sete pecados capitais"
       }
     },
     {
       "id": "alien-sins",
       "title": {
-        "en-US": "Of Alien Sins"
+        "en-US": "Of Alien Sins",
+        "pt-BR": "Dos pecados alheios"
       }
     },
     {
       "id": "sins-against-the-holy-ghost",
       "title": {
-        "en-US": "Of Sins against the Holy Ghost"
+        "en-US": "Of Sins against the Holy Ghost",
+        "pt-BR": "Dos pecados contra o Espírito Santo"
       }
     },
     {
       "id": "sins-that-cry-to-heaven",
       "title": {
-        "en-US": "Of Sins That Cry unto Heaven"
+        "en-US": "Of Sins That Cry unto Heaven",
+        "pt-BR": "Dos pecados que clamam ao céu"
       }
     },
     {
       "id": "purging-of-sins",
       "title": {
-        "en-US": "Of the Purging of Sins"
+        "en-US": "Of the Purging of Sins",
+        "pt-BR": "Da purificação dos pecados"
       }
     },
     {
       "id": "three-sorts-of-good-works",
       "title": {
-        "en-US": "Of Three Sorts of Good Works"
+        "en-US": "Of Three Sorts of Good Works",
+        "pt-BR": "Das três espécies de boas obras"
       }
     },
     {
       "id": "alms-and-works-of-mercy",
       "title": {
-        "en-US": "Of Alms and the Works of Mercy"
+        "en-US": "Of Alms and the Works of Mercy",
+        "pt-BR": "Da esmola e das obras de misericórdia"
       }
     },
     {
       "id": "cardinal-virtues",
       "title": {
-        "en-US": "Of the Cardinal Virtues"
+        "en-US": "Of the Cardinal Virtues",
+        "pt-BR": "Das virtudes cardeais"
       }
     },
     {
       "id": "gifts-and-fruits-of-the-holy-ghost",
       "title": {
-        "en-US": "Of the Gifts and Fruits of the Holy Ghost"
+        "en-US": "Of the Gifts and Fruits of the Holy Ghost",
+        "pt-BR": "Dos dons e frutos do Espírito Santo"
       }
     },
     {
       "id": "eight-beatitudes",
       "title": {
-        "en-US": "Of the Eight Beatitudes"
+        "en-US": "Of the Eight Beatitudes",
+        "pt-BR": "Das oito bem-aventuranças"
       }
     },
     {
       "id": "evangelical-counsels",
       "title": {
-        "en-US": "Of the Evangelical Counsels"
+        "en-US": "Of the Evangelical Counsels",
+        "pt-BR": "Dos conselhos evangélicos"
       }
     },
     {
       "id": "four-last-things",
       "title": {
-        "en-US": "Of the Four Last Things of a Man"
+        "en-US": "Of the Four Last Things of a Man",
+        "pt-BR": "Dos quatro novíssimos do homem"
       }
     },
     {
       "id": "appendix-fall-and-justification",
       "title": {
-        "en-US": "Appendix: Of the Fall of Man and Justification"
+        "en-US": "Appendix: Of the Fall of Man and Justification",
+        "pt-BR": "Apêndice: Da queda do homem e da justificação"
       }
     },
     {
       "id": "translator-to-the-reader",
       "title": {
-        "en-US": "The Translator to the Reader"
+        "en-US": "The Translator to the Reader",
+        "pt-BR": "O tradutor ao leitor"
       }
     },
     {
       "id": "exposition",
       "title": {
-        "en-US": "An Exposition of Certain Questions Not Handled in This Book"
+        "en-US": "An Exposition of Certain Questions Not Handled in This Book",
+        "pt-BR": "Exposição de algumas questões não tratadas neste livro"
       }
     },
     {
       "id": "hallowed-creatures",
       "title": {
-        "en-US": "Of Hallowed and Sanctified Creatures in God's Church"
+        "en-US": "Of Hallowed and Sanctified Creatures in God's Church",
+        "pt-BR": "Das criaturas bentas e santificadas na Igreja de Deus"
       }
     },
     {
       "id": "pilgrimage",
       "title": {
-        "en-US": "Of Pilgrimage"
+        "en-US": "Of Pilgrimage",
+        "pt-BR": "Da peregrinação"
       }
     },
     {
       "id": "indulgences",
       "title": {
-        "en-US": "Of Indulgences, or Pardons"
+        "en-US": "Of Indulgences, or Pardons",
+        "pt-BR": "Das indulgências ou perdões"
       }
     }
   ]
