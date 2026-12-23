@@ -12,19 +12,25 @@
     "pt-BR": "São Boaventura"
   },
   "description": {
-    "la": "Epistola de imitatione Christi. Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis.",
+    "la": "Epistola de imitatione Christi. Textus ex editione Quaracchi (Opera omnia VIII, 1898), ex scanno OCR, sine notis criticis. Proofread chapter by chapter against the scan's page images in two vision readings (research/ocr-proof), Dec 2026.",
     "en-US": "A letter on the imitation of Christ. The Latin is the Quaracchi edition (Opera omnia VIII, 1898) from an OCR scan, without the editors’ critical notes.",
     "pt-BR": "Carta sobre a imitação de Cristo."
   },
   "composed": "13th century",
   "languages": [
-    "la"
+    "la",
+    "pt-BR"
   ],
   "work": "bonaventure/epistola-de-imitatione-christi",
   "editions": {
     "la": {
       "editor": "PP. Collegii S. Bonaventurae (Quaracchi)",
       "year": 1898
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "la",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,7 +47,8 @@
     {
       "id": "text",
       "title": {
-        "la": "Epistola de imitatione Christi"
+        "la": "Epistola de imitatione Christi",
+        "pt-BR": "Carta sobre a imitação de Cristo"
       }
     }
   ]
