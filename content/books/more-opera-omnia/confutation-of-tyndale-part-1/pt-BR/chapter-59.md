@@ -1,0 +1,3 @@
+# More
+
+Quanto aos monges cartuxos, quisera Deus que não estivéssemos mais longe da devoção verdadeiramente virtuosa do que esses bons homens estão da superstição ilícita; entre eles, graças a Deus, vemos muitos chegar a idade muito avançada, e nunca ouvi dizer que algum morreu por falta de comer carne. E contudo nunca ouvi[…] dizer que algum deles a tenha comido, salvo alguns que saíram de seus claustros para a Igreja de Lutero, como fez Oto na Alemanha, que fugiu da cartuxa, abandonou o peixe e se entregou inteiramente à carne, tomando uma esposa para sobriedade e mortificação de seus membros monásticos, como diz Tyndale.

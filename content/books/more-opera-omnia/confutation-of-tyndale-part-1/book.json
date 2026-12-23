@@ -15,13 +15,19 @@
   },
   "composed": 1532,
   "languages": [
-    "en-US"
+    "en-US",
+    "pt-BR"
   ],
   "work": "more/confutation-of-tyndale-part-1",
   "editions": {
     "en-US": {
       "editor": "Thomas More (London: William Rastell, 1532)",
       "year": 1532
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
     }
   },
   "sources": [
@@ -38,529 +44,617 @@
     {
       "id": "chapter-01",
       "title": {
-        "en-US": "Chapter 1"
+        "en-US": "Chapter 1",
+        "pt-BR": "Capítulo 1"
       }
     },
     {
       "id": "chapter-02",
       "title": {
-        "en-US": "The preface to the crysten reader"
+        "en-US": "The preface to the crysten reader",
+        "pt-BR": "Prefácio ao leitor cristão"
       }
     },
     {
       "id": "part-3",
       "title": {
-        "en-US": "The preface of Tyndall, wyth th • answere vnto the same"
+        "en-US": "The preface of Tyndall, wyth th • answere vnto the same",
+        "pt-BR": "O prefácio de Tyndale, com a • resposta a ele"
       },
       "children": [
         {
           "id": "chapter-03",
           "title": {
-            "en-US": "Tyndall"
+            "en-US": "Tyndall",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-04",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-05",
           "title": {
-            "en-US": "Tyndall"
+            "en-US": "Tyndall",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-06",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-07",
           "title": {
-            "en-US": "Tyndall"
+            "en-US": "Tyndall",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-08",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-09",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-10",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-11",
           "title": {
-            "en-US": "Tyndall"
+            "en-US": "Tyndall",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-12",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-13",
           "title": {
-            "en-US": "Tyndall"
+            "en-US": "Tyndall",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-14",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-15",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-16",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-17",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-18",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-19",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-20",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-21",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-22",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-23",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-24",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-25",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-26",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-27",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-28",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-29",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-30",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-31",
           "title": {
-            "en-US": "Tyndall"
+            "en-US": "Tyndall",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-32",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-33",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-34",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-35",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-36",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-37",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-38",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-39",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-40",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-41",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-42",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-43",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-44",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-45",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-46",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-47",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-48",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-49",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-50",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-51",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-52",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-53",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-54",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-55",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-56",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-57",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-58",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-59",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-60",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-61",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-62",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-63",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-64",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-65",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-66",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-67",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-68",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-69",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-70",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-71",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-72",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-73",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-74",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-75",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-76",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-77",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-78",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-79",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-80",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-81",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-82",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-83",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-84",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-85",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         },
         {
           "id": "chapter-86",
           "title": {
-            "en-US": "Tyndale"
+            "en-US": "Tyndale",
+            "pt-BR": "Tyndale"
           }
         },
         {
           "id": "chapter-87",
           "title": {
-            "en-US": "More"
+            "en-US": "More",
+            "pt-BR": "More"
           }
         }
       ]
@@ -568,43 +662,50 @@
     {
       "id": "part-4",
       "title": {
-        "en-US": "The seconde boke whych confuteth the defence of Tyndale for his translacyon of the new testament"
+        "en-US": "The seconde boke whych confuteth the defence of Tyndale for his translacyon of the new testament",
+        "pt-BR": "O segundo livro, que refuta a defesa de Tyndale de sua tradução do Novo Testamento"
       },
       "children": [
         {
           "id": "chapter-88",
           "title": {
-            "en-US": "An answere vnto the fyrst chapyter of Tyndales boke, why he trāslateth this worde chyrche in to this worde co"
+            "en-US": "An answere vnto the fyrst chapyter of Tyndales boke, why he trāslateth this worde chyrche in to this worde co",
+            "pt-BR": "Resposta ao primeiro capítulo do livro de Tyndale: por que ele traduz a palavra Igreja pela palavra co"
           }
         },
         {
           "id": "chapter-89",
           "title": {
-            "en-US": "The secunde chapyter why Tyndale vsed congregacyon for chyrche •"
+            "en-US": "The secunde chapyter why Tyndale vsed congregacyon for chyrche •",
+            "pt-BR": "O segundo capítulo: por que Tyndale usou congregação em lugar de Igreja •"
           }
         },
         {
           "id": "chapter-90",
           "title": {
-            "en-US": "Agaynste Tyndales vsynge this worde senior and elder, and not preste"
+            "en-US": "Agaynste Tyndales vsynge this worde senior and elder, and not preste",
+            "pt-BR": "Contra o uso por Tyndale das palavras sênior e ancião, em vez de sacerdote"
           }
         },
         {
           "id": "chapter-91",
           "title": {
-            "en-US": "Agaynste Tyndales translatynge of charitas in to loue rather then into cheryte"
+            "en-US": "Agaynste Tyndales translatynge of charitas in to loue rather then into cheryte",
+            "pt-BR": "Contra a tradução de charitas por Tyndale como amor, em vez de caridade"
           }
         },
         {
           "id": "chapter-92",
           "title": {
-            "en-US": "Agaynste 〈…〉 fauour in stede of grace"
+            "en-US": "Agaynste 〈…〉 fauour in stede of grace",
+            "pt-BR": "Contra 〈…〉 favor em lugar de graça"
           }
         },
         {
           "id": "chapter-93",
           "title": {
-            "en-US": "〈◊〉 Tyndales chaungynge of confessyon in to knowlege, & penauns into repentauns"
+            "en-US": "〈◊〉 Tyndales chaungynge of confessyon in to knowlege, & penauns into repentauns",
+            "pt-BR": "〈◊〉 a substituição por Tyndale de confissão por reconhecimento e de penitência por arrependimento"
           }
         }
       ]
@@ -612,19 +713,22 @@
     {
       "id": "part-5",
       "title": {
-        "en-US": "The thyrde boke, Here after foloweth the thyrde boke, in whyche be treated two chapyters of Tyndales boke / th"
+        "en-US": "The thyrde boke, Here after foloweth the thyrde boke, in whyche be treated two chapyters of Tyndales boke / th",
+        "pt-BR": "O terceiro livro. Segue-se o terceiro livro, no qual se tratam dois capítulos do livro de Tyndale / th"
       },
       "children": [
         {
           "id": "chapter-94",
           "title": {
-            "en-US": "whether the chyrche were before the gospell, or the gospell before the chyrche"
+            "en-US": "whether the chyrche were before the gospell, or the gospell before the chyrche",
+            "pt-BR": "Se a Igreja existia antes do Evangelho, ou o Evangelho antes da Igreja"
           }
         },
         {
           "id": "chapter-95",
           "title": {
-            "en-US": "whyther the apostles left aught vnwriten, that is of necessyte to be byleued"
+            "en-US": "whyther the apostles left aught vnwriten, that is of necessyte to be byleued",
+            "pt-BR": "Se os apóstolos deixaram algo não escrito em que é necessário crer"
           }
         }
       ]

@@ -1,0 +1,3 @@
+# Tyndale
+
+E assim por todas as le[…]s, e igualmente em todas as cerimônias e sacramentos, ele investiga os significados e não quer servir às coisas visíveis. Para ele tanto faz que o sacerdo[…]e celebre a missa com sua veste habitual ou com seus outros paramentos, se estes não lhe ensinarem alguma coisa e sua alma não for por eles edificada. E tão prontamente abrirá a boca[…] enquanto tu lhe pões areia como sal bento na boca, se não lhe mostrares a razão disso; tanto lhe faria ser untado com manteiga não consagrada como un[…]ido com óleo não encantado, se sua alma não for ensinada a compreender alguma coisa por meio disso, e assim por diante.

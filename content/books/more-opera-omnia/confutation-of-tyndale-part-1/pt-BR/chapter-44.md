@@ -1,0 +1,3 @@
+# Tyndale
+
+Há uma palavra chamada […]m latim *[…]cerdos*, em grego *hiere[…]s*, em hebraico coha[…], que significa ministro, oficial, sacrificador ou sacerdote, como A[…]ão era sacerdote e sacrificava pelo povo, e era mediador en[…]re Deus e eles; e […] inglês deveria ter recebido algum outro nome que não sacerdote. Mas o Anticristo[…] nos enganou com termos desconhecidos e estranhos, para nos lançar na confusão e na cegueira supersticiosa. Dessa maneira Cristo é sacerdote para se[…]pre, e todos nós somos sacerdotes por meio dele; e já não precisamos de nenhum sacerdote desses na terra para ser nosso intermediário junto a Deus.

@@ -1,0 +1,9 @@
+# More
+
+Creio que Tyndale não conheceu muitos que guardassem o dia santo com tanto rigor que receassem matar uma pulga, como lhe agrada gracejar. Mas ainda[…] […] preferiria que os homens […] guardassem com o rigor de que ele fala […] guardarem-no tão relaxadamente como fazem. Mas aqueles que o guardam […]ão relaxadamente não t[…]m me[…] de matar uma pulga, posso asse[…]rar-vos, nem de fazer […] tampouco. E quem o guardasse com tanto rigor como […] de u[…] em sua cama o guardaria melh[…] do que os […] da I[…] de Lutero, que não deixam, no dia santo, de […] a […]. Pois, quanto a ouvir a palavra de Deus, em muitos lugares da Alemanha, entre suas santas seitas, onde no princípio eram extraordinariamente ardorosos pelos sermões, agora, pela bênção de Deus, já esfriaram bastante.
+
+Primeiro, em muitos lugares cantavam o ofício em sua língua materna, homens, mulheres e todos; e isso lhes foi um belo divertimento por algum tempo. Mas, depois de se acostumarem um pouco, passou o prazer da novidade e lhe davam um pouco menos de valor que a uma canção a três vozes. Mudaram também a missa e, pouco depois, muitos a abandonaram intei[…]mente.
+
+Então todo o seu gosto se voltou para a pregação, sobretudo porque qualquer um que quisesse podia pregar, dizendo que seguiam o conselho de São Paulo; enquanto um mandava o pregador calar-se e[…] deixá-lo falar por sua vez,[^1] afirmando que o Espíri[…] […] revelado o sentido correto e que o pregador mentia. […] […] transformavam seus sermões em brigas, de modo que às vezes o povo os separava para não pontuarem suas pregações com pu[…] Mas agora, pelo que ouço dizer, esse costume foi bem corrigido: […] deixam um pregar quanto tempo lhe agradar, e ninguém o interrompe uma única vez; pois ali todos se torn[…] tão sabedores, inclusive as mulheres, que quase ninguém vem ouvi-lo. E assim a Igreja de Tyndale e a de Lutero ficam em casa, em seus bordéis, em honra de seu dia santo.
+
+[^1]: 1 Coríntios 14.

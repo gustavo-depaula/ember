@@ -1,0 +1,3 @@
+# More
+
+Vede, isso é dito com muito amor, e ele fala muito bem; e rogo a Deus que seja um daqueles espirituais que assim procedem, mas certamente muitas passagens de cada livro que escreve parecem declarar claramente que tem outra espécie de espírito, diferente desse espírito de amor. E ainda seria difícil, se o mandamento de Deus não nos desse essa advertência; de outro modo, será um tanto difícil a qualquer homem, com base nas outras duas causas, perceber por qualquer investigação que estaria racionalmente obrigado a amar outro tanto quanto a si mesmo, embora elas possam servir para amá-lo muito.
