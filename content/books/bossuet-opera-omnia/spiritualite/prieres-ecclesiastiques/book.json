@@ -18,13 +18,19 @@
   },
   "composed": "1689",
   "languages": [
-    "fr-FR"
+    "fr-FR",
+    "pt-BR"
   ],
   "work": "bossuet/prieres-ecclesiastiques",
   "editions": {
     "fr-FR": {
       "editor": "Abbé F. Lachat",
       "year": 1862
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "fr-FR",
+      "year": 2026
     }
   },
   "sources": [
@@ -41,139 +47,162 @@
     {
       "id": "p008",
       "title": {
-        "fr-FR": "Prières ecclésiastiques : avertissement général pour bien entendre le service divin"
+        "fr-FR": "Prières ecclésiastiques : avertissement général pour bien entendre le service divin",
+        "pt-BR": "Orações eclesiásticas: advertência geral para bem assistir ao ofício divino"
       }
     },
     {
       "id": "p009",
       "title": {
-        "fr-FR": "Prières ecclésiastiques"
+        "fr-FR": "Prières ecclésiastiques",
+        "pt-BR": "Orações eclesiásticas"
       }
     },
     {
       "id": "p010",
       "title": {
-        "fr-FR": "Manière de bien entendre la Sainte Messe"
+        "fr-FR": "Manière de bien entendre la Sainte Messe",
+        "pt-BR": "Maneira de bem assistir à Santa Missa"
       }
     },
     {
       "id": "p011",
       "title": {
-        "fr-FR": "Oraisons ou collectes des dimanches et des principales fêtes"
+        "fr-FR": "Oraisons ou collectes des dimanches et des principales fêtes",
+        "pt-BR": "Orações ou coletas dos domingos e das principais festas"
       }
     },
     {
       "id": "p012",
       "title": {
-        "fr-FR": "Collectes des fêtes de la Sainte Vierge, et des principales fêtes des saints"
+        "fr-FR": "Collectes des fêtes de la Sainte Vierge, et des principales fêtes des saints",
+        "pt-BR": "Coletas das festas da Santa Virgem e das principais festas dos santos"
       }
     },
     {
       "id": "p013",
       "title": {
-        "fr-FR": "L'office de l'Église"
+        "fr-FR": "L'office de l'Église",
+        "pt-BR": "O ofício da Igreja"
       }
     },
     {
       "id": "p014",
       "title": {
-        "fr-FR": "Les psaumes des vêpres des principales fêtes"
+        "fr-FR": "Les psaumes des vêpres des principales fêtes",
+        "pt-BR": "Os salmos das Vésperas das principais festas"
       }
     },
     {
       "id": "p015",
       "title": {
-        "fr-FR": "Hymnes qui se chantent à vepres aux dimanches et aux fêtes principales"
+        "fr-FR": "Hymnes qui se chantent à vepres aux dimanches et aux fêtes principales",
+        "pt-BR": "Hinos que se cantam nas Vésperas aos domingos e nas festas principais"
       }
     },
     {
       "id": "p016",
       "title": {
-        "fr-FR": "Hymnes des fetes de la Sainte Vierge et des saints"
+        "fr-FR": "Hymnes des fetes de la Sainte Vierge et des saints",
+        "pt-BR": "Hinos das festas da Santa Virgem e dos santos"
       }
     },
     {
       "id": "p017",
       "title": {
-        "fr-FR": "Hymnes du commun des saints"
+        "fr-FR": "Hymnes du commun des saints",
+        "pt-BR": "Hinos do comum dos santos"
       }
     },
     {
       "id": "p018",
       "title": {
-        "fr-FR": "Vêpres des morts"
+        "fr-FR": "Vêpres des morts",
+        "pt-BR": "Vésperas dos defuntos"
       }
     },
     {
       "id": "p019",
       "title": {
-        "fr-FR": "Les sept psaumes de la pénitence"
+        "fr-FR": "Les sept psaumes de la pénitence",
+        "pt-BR": "Os sete salmos da penitência"
       }
     },
     {
       "id": "p020",
       "title": {
-        "fr-FR": "Litanies des saints"
+        "fr-FR": "Litanies des saints",
+        "pt-BR": "Ladainha dos santos"
       }
     },
     {
       "id": "p021",
       "title": {
-        "fr-FR": "Litanies du Saint nom de Jésus"
+        "fr-FR": "Litanies du Saint nom de Jésus",
+        "pt-BR": "Ladainha do Santo Nome de Jesus"
       }
     },
     {
       "id": "p022",
       "title": {
-        "fr-FR": "Litanies de la Sainte Vierge"
+        "fr-FR": "Litanies de la Sainte Vierge",
+        "pt-BR": "Ladainha da Santa Virgem"
       }
     },
     {
       "id": "p023",
       "title": {
-        "fr-FR": "Exercice de la confession"
+        "fr-FR": "Exercice de la confession",
+        "pt-BR": "Exercício da confissão"
       }
     },
     {
       "id": "p024",
       "title": {
-        "fr-FR": "Exercice de la Communion"
+        "fr-FR": "Exercice de la Communion",
+        "pt-BR": "Exercício da Comunhão"
       }
     },
     {
       "id": "p025",
       "title": {
-        "fr-FR": "Pratiques ordinaires de dévotion"
+        "fr-FR": "Pratiques ordinaires de dévotion",
+        "pt-BR": "Práticas ordinárias de devoção"
       }
     },
     {
       "id": "jubile",
       "title": {
-        "fr-FR": "Méditations pour le temps du Jubilé"
+        "fr-FR": "Méditations pour le temps du Jubilé",
+        "pt-BR": "Meditações para o tempo do Jubileu"
       },
       "children": [
         {
           "id": "jubile-0",
           "title": {
-            "fr-FR": "Mandement et avertissement"
+            "fr-FR": "Mandement et avertissement",
+            "pt-BR": "Carta pastoral e advertência"
           }
         },
         {
           "id": "jubile-001",
           "title": {
-            "fr-FR": "Première méditation. La rigueur de l'Église"
+            "fr-FR": "Première méditation. La rigueur de l'Église",
+            "pt-BR": "Primeira meditação. O rigor da Igreja"
           }
         },
         {
           "id": "jubile-002",
           "title": {
-            "fr-FR": "Seconde méditation. L'indulgence de l'Église"
+            "fr-FR": "Seconde méditation. L'indulgence de l'Église",
+            "pt-BR": "Segunda meditação. A indulgência da Igreja"
           }
         },
         {
           "id": "jubile-003",
           "title": {
-            "fr-FR": "Instructions nécessaires pour le jubilé"
+            "fr-FR": "Instructions nécessaires pour le jubilé",
+            "pt-BR": "Instruções necessárias para o jubileu"
           }
         }
       ]
