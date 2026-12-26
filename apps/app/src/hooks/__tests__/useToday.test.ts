@@ -2,7 +2,7 @@ import { act, renderHook } from '@testing-library/react'
 import { format } from 'date-fns'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
-import { useToday } from '../useToday'
+import { useDayChoice, useToday } from '../useToday'
 
 const dayOf = (date: Date) => format(date, 'yyyy-MM-dd')
 
@@ -43,5 +43,74 @@ describe('useToday', () => {
       document.dispatchEvent(new Event('visibilitychange'))
     })
     expect(dayOf(result.current)).toBe('2026-10-05')
+  })
+})
+
+// Puts the app in the background or brings it back, as react-native-web's
+// AppState reads it in tests.
+function setVisible(visible: boolean) {
+  Object.defineProperty(document, 'visibilityState', {
+    configurable: true,
+    get: () => (visible ? 'visible' : 'hidden'),
+  })
+  document.dispatchEvent(new Event('visibilitychange'))
+}
+
+describe('useDayChoice', () => {
+  beforeEach(() => {
+    vi.useFakeTimers()
+  })
+  afterEach(() => {
+    setVisible(true)
+    vi.useRealTimers()
+  })
+
+  it('lapses back to today when the day turns', () => {
+    vi.setSystemTime(new Date(2026, 11, 23, 21, 0))
+    const { result } = renderHook(() => useDayChoice<string>())
+    act(() => result.current[1]('2026-12-24'))
+    expect(result.current[0]).toBe('2026-12-24')
+
+    // Before the 4am cutoff it is still the day the choice was made on.
+    act(() => {
+      vi.advanceTimersByTime(6 * 60 * 60_000)
+    })
+    expect(result.current[0]).toBe('2026-12-24')
+
+    act(() => {
+      vi.advanceTimersByTime(60 * 60_000)
+    })
+    expect(result.current[0]).toBeUndefined()
+  })
+
+  it('lapses when the app returns after days in the background', () => {
+    vi.setSystemTime(new Date(2026, 11, 24, 10, 0))
+    const { result } = renderHook(() => useDayChoice<string>())
+    act(() => result.current[1]('2026-12-24'))
+
+    act(() => setVisible(false))
+    vi.setSystemTime(new Date(2026, 11, 26, 9, 0))
+    act(() => setVisible(true))
+    expect(result.current[0]).toBeUndefined()
+  })
+
+  it('lapses after a long stay away on the same day, but not a short one', () => {
+    vi.setSystemTime(new Date(2026, 11, 26, 9, 0))
+    const { result } = renderHook(() => useDayChoice<string>())
+    act(() => result.current[1]('2026-12-31'))
+
+    act(() => setVisible(false))
+    vi.setSystemTime(new Date(2026, 11, 26, 9, 5))
+    act(() => setVisible(true))
+    expect(result.current[0]).toBe('2026-12-31')
+
+    act(() => setVisible(false))
+    vi.setSystemTime(new Date(2026, 11, 26, 11, 0))
+    act(() => setVisible(true))
+    expect(result.current[0]).toBeUndefined()
+
+    // A choice made after the return holds again.
+    act(() => result.current[1]('2026-12-31'))
+    expect(result.current[0]).toBe('2026-12-31')
   })
 })

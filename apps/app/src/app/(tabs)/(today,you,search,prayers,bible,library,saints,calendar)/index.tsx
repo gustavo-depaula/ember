@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { View, YStack } from 'tamagui'
 
@@ -30,7 +29,7 @@ import {
 import { ContinueRow } from '@/features/library'
 import { MissedDaysSheet } from '@/features/plan-of-life'
 import { usePlanFidelity } from '@/features/plan-of-life/useRuleRecord'
-import { ViewedDayContext } from '@/hooks/useToday'
+import { useDayChoice, ViewedDayContext } from '@/hooks/useToday'
 
 const fidelityWeeks = 10
 
@@ -40,10 +39,11 @@ import { useOfTransfers } from '@/lib/missal/useOfTransfers'
 /**
  * Today, on the day its date scrubber has moved to: the day is Today's own,
  * provided to its tree alone, so a look at another day changes what Today
- * shows and nothing the rest of the app records.
+ * shows and nothing the rest of the app records. Today stays mounted for as
+ * long as the app runs, so the look lapses back to today on its own.
  */
 export default function HomeScreen() {
-  const [viewed, setViewed] = useState<string>()
+  const [viewed, setViewed] = useDayChoice<string>()
   return (
     <ViewedDayContext.Provider value={viewed}>
       <HomePage onSelectDate={setViewed} />
@@ -73,6 +73,7 @@ function HomePage({ onSelectDate }: { onSelectDate: (date: string | undefined) =
       date={now}
       season={season}
       today={anchorDate}
+      selected={plan.selectedDate}
       onSelectDate={(date) => onSelectDate(date === anchorDate ? undefined : date)}
     />
   )

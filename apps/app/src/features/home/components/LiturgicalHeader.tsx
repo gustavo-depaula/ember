@@ -25,11 +25,13 @@ export function LiturgicalHeader({
   date,
   season,
   today,
+  selected,
   onSelectDate,
 }: {
   date: Date
   season: LiturgicalSeason
   today: string
+  selected: string
   onSelectDate: (date: string) => void
 }) {
   const { t } = useTranslation()
@@ -79,7 +81,7 @@ export function LiturgicalHeader({
             {weekday} · {t(`home.seasonName.${season}`)}
           </Typography>
         </Pressable>
-        <DateScrubber today={today} onSelectDate={onSelectDate} />
+        <DateScrubber today={today} selected={selected} onSelectDate={onSelectDate} />
       </YStack>
     </>
   )

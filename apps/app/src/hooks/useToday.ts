@@ -1,6 +1,13 @@
 import { logicalDay, normalizeDate } from '@ember/liturgical'
 import { parseISO } from 'date-fns'
-import { createContext, useCallback, useContext, useMemo, useSyncExternalStore } from 'react'
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useMemo,
+  useState,
+  useSyncExternalStore,
+} from 'react'
 import { AppState } from 'react-native'
 import { usePreferencesStore } from '@/stores/preferencesStore'
 
@@ -61,6 +68,37 @@ export function useOnViewedDay() {
   )
 }
 
+/**
+ * A day a screen holds instead of today — the day Today's scrubber moved to,
+ * the day picked on the calendar — that lapses back to `undefined` (today)
+ * once the day turns or the app comes back from a long stay in the
+ * background. Held in plain state it outlives the day it was chosen on: a
+ * screen kept alive for days by the tab stack would go on showing that day,
+ * with nothing to tell it from today.
+ */
+export function useDayChoice<T>(): [T | undefined, (choice: T | undefined) => void] {
+  const today = useToday().getTime()
+  const returns = useSyncExternalStore(subscribeToDay, longReturns, longReturns)
+  const [held, setHeld] = useState<{ choice: T; today: number; returns: number }>()
+  const choose = useCallback(
+    (choice: T | undefined) =>
+      setHeld(choice === undefined ? undefined : { choice, today, returns }),
+    [today, returns],
+  )
+  const current = held && held.today === today && held.returns === returns
+  return [current ? held.choice : undefined, choose]
+}
+
+// How long the app must have been in the background for a held day to lapse:
+// a quick glance at another app keeps it, a return hours later starts on today.
+const longAway = 30 * 60_000
+let returns = 0
+let hiddenSince: number | undefined
+
+function longReturns(): number {
+  return returns
+}
+
 // The live logical day, shared by every `useToday` so an app left open rolls
 // over at the cutoff instead of showing yesterday until something happens to
 // re-render. The same Date object is handed out for the whole day, as
@@ -97,7 +135,16 @@ function watchDay(): () => void {
   // background, so returning to the foreground checks at once.
   const id = setInterval(check, 60_000)
   const sub = AppState.addEventListener('change', (state) => {
-    if (state === 'active') check()
+    if (state !== 'active') {
+      hiddenSince ??= Date.now()
+      return
+    }
+    const away = hiddenSince === undefined ? 0 : Date.now() - hiddenSince
+    hiddenSince = undefined
+    if (away < longAway) return check()
+    returns += 1
+    liveDay()
+    for (const listener of dayListeners) listener()
   })
   return () => {
     clearInterval(id)

@@ -1,5 +1,5 @@
 import { addMonths, subMonths } from 'date-fns'
-import { useCallback, useMemo, useState } from 'react'
+import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Text, XStack, YStack } from 'tamagui'
 
@@ -13,7 +13,7 @@ import {
 } from '@/components'
 import { useMonthCelebrationMap, useYearCalendar } from '@/features/calendar'
 import { CalendarGrid, DayDetail, WallCalendar } from '@/features/calendar/components'
-import { useToday } from '@/hooks/useToday'
+import { useDayChoice, useToday } from '@/hooks/useToday'
 import { formatLocalized } from '@/lib/i18n/dateLocale'
 import { getCelebrationsForDate } from '@/lib/liturgical'
 
@@ -21,12 +21,13 @@ export default function CalendarScreen() {
   const { t } = useTranslation()
   const { medium, expanded } = useWidthClass()
   const now = useToday()
-  const [current, setCurrent] = useState({ year: now.getFullYear(), month: now.getMonth() + 1 })
-  const [selectedDay, setSelectedDay] = useState<number | undefined>(
-    now.getFullYear() === current.year && now.getMonth() + 1 === current.month
-      ? now.getDate()
-      : undefined,
-  )
+  // Until a month or day is picked, the calendar opens on today; a pick lapses
+  // back to it with the day, as Today's scrubber does.
+  const [picked, setPicked] = useDayChoice<{ year: number; month: number; day?: number }>()
+  const current = picked ?? { year: now.getFullYear(), month: now.getMonth() + 1 }
+  const selectedDay = picked ? picked.day : now.getDate()
+  const setSelectedDay = (day: number) =>
+    setPicked({ year: current.year, month: current.month, day })
 
   const { data: calendar, isError: calendarError, refetch } = useYearCalendar(current.year)
   const celebrationMap = useMonthCelebrationMap(current.year, current.month)
@@ -36,17 +37,15 @@ export default function CalendarScreen() {
     return getCelebrationsForDate(calendar, new Date(current.year, current.month - 1, selectedDay))
   }, [calendar, current.year, current.month, selectedDay])
 
-  const goToPrev = useCallback(() => {
+  const goToPrev = () => {
     const prev = subMonths(new Date(current.year, current.month - 1), 1)
-    setCurrent({ year: prev.getFullYear(), month: prev.getMonth() + 1 })
-    setSelectedDay(undefined)
-  }, [current])
+    setPicked({ year: prev.getFullYear(), month: prev.getMonth() + 1 })
+  }
 
-  const goToNext = useCallback(() => {
+  const goToNext = () => {
     const next = addMonths(new Date(current.year, current.month - 1), 1)
-    setCurrent({ year: next.getFullYear(), month: next.getMonth() + 1 })
-    setSelectedDay(undefined)
-  }, [current])
+    setPicked({ year: next.getFullYear(), month: next.getMonth() + 1 })
+  }
 
   const monthLabel = formatLocalized(new Date(current.year, current.month - 1), 'MMMM yyyy')
 

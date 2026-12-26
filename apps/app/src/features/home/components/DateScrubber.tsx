@@ -1,5 +1,5 @@
-import { addDays, format, parseISO } from 'date-fns'
-import { useMemo, useState } from 'react'
+import { addDays, differenceInCalendarDays, format, parseISO } from 'date-fns'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Pressable, StyleSheet, Text, View } from 'react-native'
 import { Gesture, GestureDetector } from 'react-native-gesture-handler'
@@ -38,9 +38,11 @@ const trailScale = 0.6
  */
 export function DateScrubber({
   today,
+  selected,
   onSelectDate,
 }: {
   today: string
+  selected: string
   onSelectDate: (date: string) => void
 }) {
   const { t } = useTranslation()
@@ -51,8 +53,12 @@ export function DateScrubber({
   )
   // Formatted up front: the reaction below runs on the UI thread.
   const keys = useMemo(() => days.map((d) => format(d, 'yyyy-MM-dd')), [days])
-  const [index, setIndex] = useState(span)
-  const offsetX = useSharedValue(-span * itemSize)
+  const selectedIndex = Math.min(
+    Math.max(span + differenceInCalendarDays(parseISO(selected), parseISO(today)), 0),
+    span * 2,
+  )
+  const [index, setIndex] = useState(selectedIndex)
+  const offsetX = useSharedValue(-selectedIndex * itemSize)
   const startX = useSharedValue(0)
   const minOffset = -(days.length - 1) * itemSize
 
@@ -88,18 +94,35 @@ export function DateScrubber({
     [minOffset],
   )
 
-  // Reads `keys`, not `days`: a worklet copies everything it captures to the UI
-  // thread, and worklets refuses to copy a `Date`.
+  // The day this row last reported, to tell its own swipes from a day chosen
+  // elsewhere (`selected` going back to today as the day turns).
+  const reported = useRef(selected)
+  const land = (i: number) => {
+    setIndex(i)
+    if (keys[i] === reported.current) return
+    reported.current = keys[i]
+    lightTap()
+    onSelectDate(keys[i])
+  }
+
   useAnimatedReaction(
     () => clamp(Math.round(-offsetX.value / itemSize), 0, keys.length - 1),
     (current, previous) => {
       if (previous === null || current === previous) return
-      runOnJS(lightTap)()
-      runOnJS(setIndex)(current)
-      runOnJS(onSelectDate)(keys[current])
+      runOnJS(land)(current)
     },
-    [keys, onSelectDate],
+    [land],
   )
+
+  // A day chosen from outside the swipe moves the row there at once. It only
+  // happens while the screen was out of sight, so there's nothing to animate.
+  // biome-ignore lint/correctness/useExhaustiveDependencies: shared values are stable refs
+  useEffect(() => {
+    if (selected === reported.current) return
+    reported.current = selected
+    setIndex(selectedIndex)
+    offsetX.value = -selectedIndex * itemSize
+  }, [selected, selectedIndex])
 
   const month = formatLocalized(days[index], 'MMMM').replace(/^\w/, (c) => c.toUpperCase())
   const away = index !== span
