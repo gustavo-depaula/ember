@@ -1,7 +1,7 @@
 import { format } from 'date-fns'
 import type { Href } from 'expo-router'
 import { useRouter } from 'expo-router'
-import { type ReactNode, useMemo } from 'react'
+import { type ReactNode, useContext, useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useGridCells, useWidthClass } from '@/components'
 import { oneEditionPerWork } from '@/content/books'
@@ -20,7 +20,7 @@ import {
   useSaintOfDayBookImage,
   useSaintOfDayIndex,
 } from '@/features/saints'
-import { useOnViewedDay, useViewedDay } from '@/hooks/useToday'
+import { useOnViewedDay, useViewedDay, ViewedDayContext } from '@/hooks/useToday'
 import { localizeContent } from '@/lib/i18n'
 import { getLiturgicalSeason } from '@/lib/liturgical'
 import { useGospelOfTheDay } from '@/lib/missal/use-gospel-of-the-day'
@@ -266,9 +266,16 @@ function MeditationTile({
   // between them rather than leave a ragged end.
   const { medium } = useWidthClass()
   const { cell } = useGridCells(170, 14, 2)
+  const router = useRouter()
+  const viewed = useContext(ViewedDayContext)
   const onViewedDay = useOnViewedDay()
   // A meditation opens on the day Today shows; a program's page keeps its own dates.
   const href = practiceHref(bareId(id))
+  const prayer = href.pathname === '/pray/[practiceId]'
+  // On another day than today the card opens with a plain push: through the
+  // iOS zoom link the meditation opens on today, not the day Today shows
+  // (Android, which has no zoom, keeps the day either way).
+  const otherDay = prayer && viewed !== undefined
   return (
     <FeatureTile
       width={medium ? cell : undefined}
@@ -278,7 +285,8 @@ function MeditationTile({
       image={artFor(id)}
       tone={toneForKey(id)}
       prayed={prayed}
-      href={href.pathname === '/pray/[practiceId]' ? onViewedDay(href) : href}
+      href={otherDay ? undefined : href}
+      onPress={otherDay ? () => router.push(onViewedDay(href)) : undefined}
     />
   )
 }
