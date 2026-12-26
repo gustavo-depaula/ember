@@ -24,6 +24,8 @@ type ScheduleRule =
   // Wednesday, Friday and Saturday of the four Ember weeks; `only` keeps them
   // to the one week beginning that date.
   | { type: 'ember-days'; only?: string }
+  // The same dates each year, as 'MM-DD': a thanksgiving kept on fixed days.
+  | { type: 'yearly'; dates: string[] }
 
 export type ScheduleContext = {
   season?: LiturgicalSeason
@@ -96,6 +98,9 @@ export function isApplicableOn(schedule: Schedule, date: Date, ctx?: ScheduleCon
     case 'holy-days-of-obligation':
       return ctx?.dayCalendar?.principal?.entry.holyDayOfObligation === true
 
+    case 'yearly':
+      return schedule.dates.includes(monthDay(date))
+
     case 'ember-days': {
       const week = emberWeekOn(date)
       return week !== undefined && (!schedule.only || week.days[0] === schedule.only)
@@ -111,6 +116,10 @@ export function getProgramDay(schedule: Schedule, date: Date): number | undefine
   const start = parseISO(schedule.startDate)
   const day = differenceInCalendarDays(date, start)
   return day >= 0 && day < schedule.totalDays ? day : undefined
+}
+
+function monthDay(date: Date): string {
+  return `${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`
 }
 
 function isNthWeekdayOfMonth(date: Date, n: number, weekday: number): boolean {

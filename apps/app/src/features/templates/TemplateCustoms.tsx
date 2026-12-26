@@ -8,15 +8,26 @@ import { scheduleDaysLabel } from '@/features/plan-of-life/ruleString'
 
 import { resolvePracticeName } from './resolvePractice'
 
-const groupOf = (c: PlanOfLifeTemplatePracticeRef) =>
-  c.schedule.type === 'daily' ? 'daily' : c.schedule.type === 'days-of-week' ? 'weekly' : 'monthly'
+const groupOf = (c: PlanOfLifeTemplatePracticeRef) => {
+  switch (c.schedule.type) {
+    case 'daily':
+      return 'daily'
+    case 'days-of-week':
+      return 'weekly'
+    case 'yearly':
+    case 'fixed-program':
+      return 'yearly'
+    default:
+      return 'monthly'
+  }
+}
 
 const firstDay = (c: PlanOfLifeTemplatePracticeRef) =>
   c.schedule.type === 'days-of-week' ? (c.schedule.days[0] ?? 0) : 0
 
 /**
  * A tradition's customs as open beads beside its rule, each day's first, then
- * the week's and the month's: a tap brings one onto the string, another lets it
+ * the week's, the month's and the year's: a tap brings one onto the string, another lets it
  * go. `chosen` holds the indexes into `customs` that are on.
  */
 export function TemplateCustoms({
@@ -30,7 +41,7 @@ export function TemplateCustoms({
 }) {
   const { t } = useTranslation()
   const indexed = customs.map((custom, index) => ({ custom, index }))
-  const groups = (['daily', 'weekly', 'monthly'] as const)
+  const groups = (['daily', 'weekly', 'monthly', 'yearly'] as const)
     .map((group) => ({
       group,
       items: indexed

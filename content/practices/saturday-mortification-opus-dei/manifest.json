@@ -1,0 +1,41 @@
+{
+	"id": "saturday-mortification-opus-dei",
+	"icon": "cross",
+	"source": {
+		"en-US": "A norm of the plan of life of Opus Dei.",
+		"pt-BR": "Norma do plano de vida do Opus Dei."
+	},
+	"name": {
+		"en-US": "Saturday Mortification",
+		"pt-BR": "Mortificação do sábado"
+	},
+	"categories": ["weekly", "penitential", "marian"],
+	"estimatedMinutes": 1,
+	"flowMode": "scroll",
+	"completion": "flow-end",
+	"description": {
+		"en-US": "On Saturdays, a mortification offered in honour of Our Lady.",
+		"pt-BR": "Aos sábados, uma mortificação oferecida em honra de Nossa Senhora."
+	},
+	"tags": ["opus-dei", "penance", "mortification", "saturday", "marian"],
+	"defaults": {
+		"sortOrder": 13,
+		"slots": [
+			{
+				"schedule": { "type": "days-of-week", "days": [6] },
+				"tier": "ideal"
+			}
+		]
+	},
+	"flow": {
+		"sections": [
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Offer today a mortification in honour of Our Lady.",
+					"pt-BR": "Ofereça hoje uma mortificação em honra de Nossa Senhora."
+				}
+			}
+		]
+	}
+}

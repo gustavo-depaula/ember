@@ -1,0 +1,51 @@
+{
+	"id": "trisagion-triduum",
+	"icon": "trinity",
+	"name": {
+		"en-US": "Trisagion Triduum",
+		"pt-BR": "Tríduo do Triságio"
+	},
+	"subtitle": {
+		"en-US": "the three days before Trinity Sunday",
+		"pt-BR": "os três dias antes do Domingo da Trindade"
+	},
+	"source": {
+		"en-US": "Opus Dei, *Pocket Prayer Book* — [opusdei.org](https://opusdei.org/en/prayers/section/?section1=297&section2=)",
+		"pt-BR": "Opus Dei, *Devocionário* — [opusdei.org](https://opusdei.org/pt-br/prayers/section/?section1=192&section2=)"
+	},
+	"categories": ["program", "trinity", "devotion"],
+	"estimatedMinutes": 10,
+	"flowMode": "scroll",
+	"completion": "flow-end",
+	"holyCard": "trinity",
+	"program": {
+		"totalDays": 3,
+		"progressPolicy": "continue",
+		"completionBehavior": "offer-restart",
+		"ends": { "anchor": "trinity_sunday", "offset": -1 }
+	},
+	"flow": "flow.json",
+	"description": {
+		"en-US": "The Angelic Trisagion on each of the three days before Trinity Sunday: praise of the Father, the Son and the Holy Spirit, built on the angels' *Holy, holy, holy*.",
+		"pt-BR": "O Triságio Angélico em cada um dos três dias antes do Domingo da Trindade: louvor ao Pai, ao Filho e ao Espírito Santo, construído sobre o *Santo, Santo, Santo* dos anjos."
+	},
+	"history": {
+		"en-US": "A custom of Opus Dei: the three days before the solemnity of the Most Holy Trinity are given to the Angelic Trisagion, a hymn of praise to the Father, the Son and the Holy Spirit.",
+		"pt-BR": "Costume do Opus Dei: os três dias que precedem a solenidade da Santíssima Trindade são dedicados ao Triságio Angélico, um hino de louvor ao Pai, ao Filho e ao Espírito Santo."
+	},
+	"howToPray": {
+		"en-US": "Pray the Angelic Trisagion once a day on Thursday, Friday and Saturday before Trinity Sunday.",
+		"pt-BR": "Reze o Triságio Angélico uma vez por dia na quinta, na sexta e no sábado antes do Domingo da Trindade."
+	},
+	"tags": ["triduum", "3-days", "trinity", "trisagion", "opus-dei"],
+	"defaults": {
+		"sortOrder": 267,
+		"slots": [
+			{
+				"schedule": { "type": "daily" },
+				"tier": "extra",
+				"enabled": false
+			}
+		]
+	}
+}

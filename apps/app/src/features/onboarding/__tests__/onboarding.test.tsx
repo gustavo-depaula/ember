@@ -170,9 +170,13 @@ describe('the plan of the Work', () => {
   it('moves confession to Friday, silences one norm, and schedules the rest', async () => {
     const { screen, user } = await boot({ language: 'pt-BR' })
     await user.click(await screen.findByTestId('onboarding-reason-obra'))
-    await user.click(await screen.findByRole('button', { name: 'Adotar este plano' }))
+    // Every custom starts on; all but Psalm 2 on Tuesdays are tapped off.
+    for (const custom of await screen.findAllByTestId(/^template-custom-/)) {
+      if (custom.getAttribute('data-testid') !== 'template-custom-psalm-2') await user.click(custom)
+    }
+    await user.click(await screen.findByRole('button', { name: 'Adotar este plano e 1 costume' }))
     await expect.poll(currentPath).toBe('/onboarding/reminders')
-    expect(plan()).toHaveLength(23)
+    expect(plan()).toHaveLength(17)
 
     await user.click(await screen.findByTestId('reminder-day-practice/confession'))
     await user.click(await screen.findByTestId('reminder-weekday-5'))
@@ -185,16 +189,16 @@ describe('the plan of the Work', () => {
     await expect.poll(currentPath).toBe('/onboarding/pray')
 
     expect(parseNotifyConfig(slotOf('practice/preces-opus-dei')?.notify)).toBeUndefined()
-    // Seventeen daily norms ring, the muted one does not; confession rings on
-    // Friday, the Salve Regina on Saturday, the psalm on Tuesday, the Adoro te
-    // on Thursday.
-    expect(slotsRinging('daily')).toBe(17)
+    // Twelve daily norms ring, the muted one does not; confession rings on
+    // Friday, the Salve Regina and the mortification on Saturday, the psalm on
+    // Tuesday.
+    expect(slotsRinging('daily')).toBe(12)
     expect(triggersOfType('weekly').map((r) => r.trigger)).toEqual(
       expect.arrayContaining([
         expect.objectContaining({ weekday: 6, hour: 10, minute: 0 }),
         expect.objectContaining({ weekday: 7, hour: 18, minute: 15 }),
+        expect.objectContaining({ weekday: 7, hour: 16, minute: 0 }),
         expect.objectContaining({ weekday: 3, hour: 6, minute: 30 }),
-        expect.objectContaining({ weekday: 5, hour: 6, minute: 30 }),
       ]),
     )
     expect(triggersOfType('weekly')).toHaveLength(4)

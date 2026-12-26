@@ -4,10 +4,15 @@ import {
   type PlanOfLifeTemplateManifest,
   type PlanOfLifeTemplatePracticeRef,
 } from '@/content/manifestTypes'
-import { findGroupMemberInSet } from '@/content/resolver'
+import { findGroupMemberInSet, getManifest } from '@/content/resolver'
 import { useEventStore } from '@/db/events'
-import { createPracticeWithSlot, updatePractice } from '@/db/repositories'
+import { createPracticeWithSlot, createProgramCursor, updatePractice } from '@/db/repositories'
 import { planSlots } from '@/features/plan-of-life/due'
+import { calendarStart, traditionalStart } from '@/features/plan-of-life/program'
+import type { Schedule } from '@/features/plan-of-life/schedule'
+import { getToday } from '@/hooks/useToday'
+import { transfersForJurisdiction } from '@/lib/missal/loaders'
+import { usePreferencesStore } from '@/stores/preferencesStore'
 
 /**
  * What adopting a template would do with each of its practices, by index (a
@@ -76,12 +81,15 @@ export async function adoptTemplate(
       await updatePractice(p.replacesId, { activeVariant: p.ref })
       continue
     }
+    const schedule = datedSchedule(p.ref, p.schedule)
     slotKeys.push(
       await createPracticeWithSlot(
         { id: p.ref },
-        { tier: p.tier, time: p.time, schedule: JSON.stringify(p.schedule) },
+        { tier: p.tier, time: p.time, schedule: JSON.stringify(schedule) },
       ),
     )
+    // As joining a program from its own page does.
+    if (schedule.type === 'fixed-program') await createProgramCursor(p.ref)
     added.push(p.ref)
   }
   return { slotKeys, added }
@@ -96,14 +104,18 @@ export function withCustoms(
   return customs.length ? { ...template, practices: [...template.practices, ...customs] } : template
 }
 
-/** The indexes of the template's customs the rule already keeps. */
-export function customsInRule(
-  template: PlanOfLifeTemplateManifest,
-  inRule: ReadonlySet<string>,
-): Set<number> {
-  return new Set(
-    (template.customs ?? []).flatMap((c, i) =>
-      inRule.has(canonicalize(c.ref, 'practice') ?? c.ref) ? [i] : [],
-    ),
-  )
+/**
+ * A template can't write down the day a yearly novena begins, so one kept each
+ * year (`standing`) is dated as it's adopted: the next round its feast sets, or
+ * the one under way.
+ */
+function datedSchedule(ref: string, schedule: Schedule): Schedule {
+  if (schedule.type !== 'fixed-program' || !schedule.standing) return schedule
+  const program = getManifest(ref)?.program
+  if (!program?.ends) return schedule
+  const today = getToday()
+  const transfers = transfersForJurisdiction(usePreferencesStore.getState().jurisdiction)
+  const startDate =
+    traditionalStart(program, today, transfers) ?? calendarStart(program, today, transfers)
+  return startDate ? { ...schedule, totalDays: program.totalDays, startDate } : schedule
 }

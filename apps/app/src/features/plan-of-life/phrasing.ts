@@ -108,6 +108,11 @@ function programSpan(schedule: { totalDays: number; startDate: string }) {
   return { first, last, sameMonth: first.getMonth() === last.getMonth() }
 }
 
+// 'MM-DD' dates in calendar order, as [month index, day].
+function yearlyDates(dates: string[]): [number, number][] {
+  return [...dates].sort().map((d) => [Number(d.slice(0, 2)) - 1, Number(d.slice(3))])
+}
+
 function ptDays(schedule: Schedule): string {
   const season = seasonSuffix(schedule, ptSeason, ' e ')
   switch (schedule.type) {
@@ -156,6 +161,11 @@ function ptDays(schedule: Schedule): string {
       return 'nos dias santos de guarda'
     case 'ember-days':
       return 'nas Têmporas'
+    case 'yearly':
+      return `${joinList(
+        yearlyDates(schedule.dates).map(([m, d]) => `${d === 1 ? '1º' : d} de ${ptMonth[m]}`),
+        'e',
+      )}, cada ano`
     case 'periodic-series':
       return ptDays({ ...schedule.rule, seasons: schedule.seasons } as Schedule)
   }
@@ -268,6 +278,11 @@ function enDays(schedule: Schedule): string {
       return 'on holy days of obligation'
     case 'ember-days':
       return 'on the Ember days'
+    case 'yearly':
+      return `each year on ${joinList(
+        yearlyDates(schedule.dates).map(([m, d]) => `${enMonth[m]} ${d}`),
+        'and',
+      )}`
     case 'periodic-series':
       return enDays({ ...schedule.rule, seasons: schedule.seasons } as Schedule)
   }

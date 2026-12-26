@@ -1,7 +1,6 @@
 export { AdoptSheet } from './AdoptSheet'
 export {
   adoptTemplate,
-  customsInRule,
   type Proposal,
   practicesInRule,
   proposalsOf,

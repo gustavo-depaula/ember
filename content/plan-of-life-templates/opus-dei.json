@@ -39,16 +39,6 @@
       }
     },
     {
-      "ref": "thanksgiving-after-communion",
-      "tier": "essential",
-      "schedule": { "type": "daily" },
-      "time": "07:25",
-      "note": {
-        "en-US": "A few minutes after Communion, alone with the Lord just received.",
-        "pt-BR": "Alguns minutos depois da Comunhão, a sós com o Senhor que se acaba de receber."
-      }
-    },
-    {
       "ref": "mental-prayer-opus-dei",
       "tier": "essential",
       "schedule": { "type": "daily" },
@@ -135,7 +125,7 @@
       "time": "13:30",
       "note": {
         "en-US": "A brief stop before the Tabernacle in the midst of errands and work — a son returning, even for a moment, to his Father's house.",
-        "pt-BR": "uma breve parada diante do Sacrário em meio às tarefas e ao trabalho — um filho que volta, mesmo por um instante, à casa do Pai."
+        "pt-BR": "Uma breve parada diante do Sacrário em meio às tarefas e ao trabalho — um filho que volta, mesmo por um instante, à casa do Pai."
       }
     },
     {
@@ -144,8 +134,8 @@
       "schedule": { "type": "daily" },
       "time": "22:00",
       "note": {
-        "en-US": "The night's accounting of how the little duty of each moment was kept or missed — for in this rule, failures are not shrugged off but confessed.",
-        "pt-BR": "A prestação de contas noturna sobre como o pequeno dever de cada instante foi cumprido ou falhado — pois nesta regra as faltas não se relevam, confessam-se."
+        "en-US": "A few minutes before bed to go over the day before God: to give thanks, ask pardon and make a resolution for tomorrow.",
+        "pt-BR": "Poucos minutos antes de deitar para rever o dia diante de Deus: agradecer, pedir perdão e fazer um propósito para amanhã."
       }
     },
     {
@@ -169,6 +159,16 @@
       }
     },
     {
+      "ref": "saturday-mortification-opus-dei",
+      "tier": "essential",
+      "schedule": { "type": "days-of-week", "days": [6] },
+      "time": "16:00",
+      "note": {
+        "en-US": "On Saturdays, a mortification offered in honour of Our Lady.",
+        "pt-BR": "Aos sábados, uma mortificação oferecida em honra de Nossa Senhora."
+      }
+    },
+    {
       "ref": "preces-opus-dei",
       "tier": "essential",
       "schedule": { "type": "daily" },
@@ -177,10 +177,22 @@
         "en-US": "The vocal prayers of the Work, prayed each day — a litany that binds the member to the whole of Opus Dei, to the Church, the Pope, and the souls entrusted to its apostolate.",
         "pt-BR": "As orações vocais da Obra, rezadas a cada dia — uma ladainha que une o membro a todo o Opus Dei, à Igreja, ao Papa e às almas confiadas ao seu apostolado."
       }
+    }
+  ],
+  "customs": [
+    {
+      "ref": "thanksgiving-after-communion",
+      "tier": "ideal",
+      "schedule": { "type": "daily" },
+      "time": "07:25",
+      "note": {
+        "en-US": "A few minutes after Communion, alone with the Lord just received.",
+        "pt-BR": "Alguns minutos depois da Comunhão, a sós com o Senhor que se acaba de receber."
+      }
     },
     {
       "ref": "mortification-for-the-father",
-      "tier": "essential",
+      "tier": "ideal",
       "schedule": { "type": "daily" },
       "time": "08:30",
       "note": {
@@ -190,7 +202,7 @@
     },
     {
       "ref": "three-hail-marys-opus-dei",
-      "tier": "essential",
+      "tier": "ideal",
       "schedule": { "type": "daily" },
       "time": "22:30",
       "note": {
@@ -200,7 +212,7 @@
     },
     {
       "ref": "holy-water-opus-dei",
-      "tier": "essential",
+      "tier": "ideal",
       "schedule": { "type": "daily" },
       "time": "22:35",
       "note": {
@@ -210,7 +222,7 @@
     },
     {
       "ref": "memorare",
-      "tier": "essential",
+      "tier": "ideal",
       "schedule": { "type": "daily" },
       "time": "07:40",
       "note": {
@@ -220,7 +232,7 @@
     },
     {
       "ref": "psalm-2",
-      "tier": "essential",
+      "tier": "ideal",
       "schedule": { "type": "days-of-week", "days": [2] },
       "time": "06:30",
       "note": {
@@ -230,7 +242,7 @@
     },
     {
       "ref": "adoro-te-devote",
-      "tier": "essential",
+      "tier": "ideal",
       "schedule": { "type": "days-of-week", "days": [4] },
       "time": "06:30",
       "note": {
@@ -240,12 +252,52 @@
     },
     {
       "ref": "athanasian-creed",
-      "tier": "essential",
+      "tier": "ideal",
       "schedule": { "type": "nth-weekday", "n": [3], "day": 0 },
       "time": "08:00",
       "note": {
         "en-US": "Once a month, the Athanasian Creed, the faith in the Trinity confessed at length.",
         "pt-BR": "Uma vez por mês, o Símbolo Atanasiano, a fé na Trindade confessada por extenso."
+      }
+    },
+    {
+      "ref": "trisagion-triduum",
+      "tier": "ideal",
+      "schedule": {
+        "type": "fixed-program",
+        "totalDays": 3,
+        "startDate": "",
+        "standing": true
+      },
+      "time": "19:30",
+      "note": {
+        "en-US": "The Angelic Trisagion on the three days before Trinity Sunday, in praise of the Most Holy Trinity.",
+        "pt-BR": "O Triságio Angélico nos três dias antes do Domingo da Trindade, em louvor da Santíssima Trindade."
+      }
+    },
+    {
+      "ref": "immaculate-conception-novena",
+      "tier": "ideal",
+      "schedule": {
+        "type": "fixed-program",
+        "totalDays": 9,
+        "startDate": "",
+        "standing": true
+      },
+      "time": "07:45",
+      "note": {
+        "en-US": "The nine days that prepare the feast of the Immaculate Conception on 8 December.",
+        "pt-BR": "Os nove dias que preparam a festa da Imaculada Conceição, a 8 de dezembro."
+      }
+    },
+    {
+      "ref": "te-deum",
+      "tier": "ideal",
+      "schedule": { "type": "yearly", "dates": ["02-14", "10-02", "11-28", "12-31"] },
+      "time": "19:30",
+      "note": {
+        "en-US": "Thanksgiving on the Work's anniversaries, 14 February, 2 October and 28 November, and on the last day of the year.",
+        "pt-BR": "Ação de graças nos aniversários da Obra, 14 de fevereiro, 2 de outubro e 28 de novembro, e no último dia do ano."
       }
     }
   ],

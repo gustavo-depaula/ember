@@ -4,7 +4,7 @@ import { ensureManifestBody, getEntry } from '@/content/contentIndex'
 import type { PlanOfLifeTemplateManifest } from '@/content/manifestTypes'
 import { useEventStore } from '@/db/events'
 import { createPracticeWithSlot } from '@/db/repositories'
-import { parseSchedule } from '@/features/plan-of-life/schedule'
+import { isApplicableOn, parseSchedule } from '@/features/plan-of-life/schedule'
 import { renderApp } from '@/test/renderApp'
 import { AdoptSheet } from '../AdoptSheet'
 import { adoptTemplate, withCustoms } from '../adopt'
@@ -35,11 +35,12 @@ describe('adoptTemplate', () => {
     const { slotKeys } = await adoptTemplate(opusDei)
 
     expect(slotKeys).toHaveLength(opusDei.practices.length)
-    expect(slots()).toHaveLength(23)
-    expect(parseSchedule(slotsOf('practice/athanasian-creed')[0].schedule)).toMatchObject({
-      type: 'nth-weekday',
-      n: [3],
-      day: 0,
+    expect(slots()).toHaveLength(16)
+    // Customs wait to be picked.
+    expect(slotsOf('practice/memorare')).toEqual([])
+    expect(parseSchedule(slotsOf('practice/hail-holy-queen')[0].schedule)).toMatchObject({
+      type: 'days-of-week',
+      days: [6],
     })
     // One practice listed twice keeps two times.
     expect(slotsOf('practice/mental-prayer-opus-dei').map((s) => s.time)).toEqual([
@@ -90,31 +91,45 @@ describe('adoptTemplate', () => {
   }, 30_000)
 
   it('adopts the picked customs with the rule, on their own days', async () => {
-    // A rule with three customs to pick, of which two are picked.
-    const beginner = await template('beginner-minimum')
     const opusDei = await template('opus-dei')
-    const custom = (ref: string) => {
-      const found = opusDei.practices.find((p) => p.ref === ref)
-      if (!found) throw new Error(`no ${ref}`)
-      return { ...found, tier: 'ideal' as const }
-    }
-    const withThree = {
-      ...beginner,
-      customs: [custom('psalm-2'), custom('memorare'), custom('athanasian-creed')],
-    }
-    await adoptTemplate(withCustoms(withThree, new Set([0, 2])))
+    const customs = opusDei.customs ?? []
+    const at = (ref: string) => customs.findIndex((c) => c.ref === ref)
+    await adoptTemplate(withCustoms(opusDei, new Set([at('psalm-2'), at('athanasian-creed')])))
 
-    expect(slots()).toHaveLength(beginner.practices.length + 2)
-    expect(parseSchedule(slotsOf('practice/psalm-2')[0].schedule)).toMatchObject({
-      type: 'days-of-week',
-      days: [2],
-    })
+    expect(slots()).toHaveLength(opusDei.practices.length + 2)
+    expect(slotsOf('practice/psalm-2')[0].tier).toBe('ideal')
     expect(parseSchedule(slotsOf('practice/athanasian-creed')[0].schedule)).toMatchObject({
       type: 'nth-weekday',
       n: [3],
       day: 0,
     })
     expect(slotsOf('practice/memorare')).toEqual([])
+  }, 30_000)
+
+  it('dates a yearly custom as it is adopted', async () => {
+    vi.useFakeTimers({ now: new Date(2027, 0, 10), toFake: ['Date'] })
+    try {
+      const opusDei = await template('opus-dei')
+      const customs = opusDei.customs ?? []
+      const at = (ref: string) => customs.findIndex((c) => c.ref === ref)
+      await adoptTemplate(
+        withCustoms(opusDei, new Set([at('trisagion-triduum'), at('te-deum')])),
+        new Set([opusDei.practices.length, opusDei.practices.length + 1]),
+      )
+
+      // The three days before Trinity Sunday, 23 May 2027; kept each year.
+      expect(parseSchedule(slotsOf('practice/trisagion-triduum')[0].schedule)).toMatchObject({
+        type: 'fixed-program',
+        totalDays: 3,
+        startDate: '2027-05-20',
+        standing: true,
+      })
+      const teDeum = parseSchedule(slotsOf('practice/te-deum')[0].schedule)
+      expect(isApplicableOn(teDeum, new Date(2027, 11, 31))).toBe(true)
+      expect(isApplicableOn(teDeum, new Date(2027, 11, 30))).toBe(false)
+    } finally {
+      vi.useRealTimers()
+    }
   }, 30_000)
 
   it('adopts only the chosen rows', async () => {

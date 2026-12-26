@@ -38,6 +38,9 @@ export function cadenceLabel(schedule: Schedule, t: TFunction): string {
     case 'ember-days':
       return t('frequency.emberDays')
 
+    case 'yearly':
+      return t('frequency.yearly')
+
     default:
       return t('frequency.daily')
   }

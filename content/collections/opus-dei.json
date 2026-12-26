@@ -7,19 +7,17 @@
 		"pt-BR": "As Normas de Piedade"
 	},
 	"description": {
-		"en-US": "The daily and weekly norms of Opus Dei's plan of life, gathered in the order they fall through the day — sanctity in ordinary work, built out of small things kept every day.",
-		"pt-BR": "As normas diárias e semanais do plano de vida do Opus Dei, reunidas na ordem em que ocorrem ao longo do dia — a santidade no trabalho comum, feita de pequenas coisas guardadas todos os dias."
+		"en-US": "The daily and weekly norms of Opus Dei's plan of life, and its customs, gathered in the order they fall through the day — sanctity in ordinary work, built out of small things kept every day.",
+		"pt-BR": "As normas diárias e semanais do plano de vida do Opus Dei, e os seus costumes, reunidos na ordem em que ocorrem ao longo do dia — a santidade no trabalho comum, feita de pequenas coisas guardadas todos os dias."
 	},
 	"icon": "sunrise",
 	"languages": ["en-US", "pt-BR"],
 	"tags": ["opus-dei", "plan-of-life", "josemaria", "laity", "daily"],
-	"defaults": {
-		"autoSeed": false
-	},
+	"defaults": { "autoSeed": false },
 	"prologue": {
 		"body": {
-			"en-US": "Opus Dei calls the practices of its plan of life *norms*: not a wish-list of devotions but a fixed rule, kept whether or not the day cooperates. Its foundation is divine filiation — you are a child of God, so there is no sacred hour and secular hour, only one life offered whole — and its method is smallness: the heroic minute at the alarm, a pause for the Angelus at noon, three Hail Marys before sleep.\n\nNothing here binds under sin. But the substance is meant to be defended: Mass and the two half-hours of mental prayer are the load-bearing walls, and a norm that drops out every day is a signal to take to your director, not an accident. The order below is the order of the day, from the first sound of the alarm to the holy water at the bedside.\n\nWhat is proper to each person — the book for spiritual reading, the form of morning offering customary where you are — is settled with your director, not by a list.",
-			"pt-BR": "O Opus Dei chama *normas* às práticas do seu plano de vida: não uma lista de devoções desejáveis, mas uma regra fixa, guardada coopere ou não o dia. O seu fundamento é a filiação divina — você é filho de Deus, e por isso não há hora sagrada e hora profana, mas uma só vida oferecida por inteiro — e o seu método é a pequenez: o minuto heroico ao despertador, uma pausa para o Ângelus ao meio-dia, três Ave-Marias antes de dormir.\n\nNada aqui obriga sob pecado. Mas a substância deve ser defendida: a Missa e as duas meias-horas de oração mental são as paredes-mestras, e uma norma que cai todos os dias é um sinal a levar ao seu diretor, não um acaso. A ordem abaixo é a ordem do dia, do primeiro toque do despertador à água benta à cabeceira.\n\nO que é próprio de cada pessoa — o livro da leitura espiritual, o modo de oferecimento da manhã costumeiro no seu lugar — assenta-se com o diretor, e não por uma lista."
+			"en-US": "Opus Dei calls the practices of its plan of life *norms*: not a wish-list of devotions but a fixed rule, kept whether or not the day cooperates. Its foundation is divine filiation — you are a child of God, so there is no sacred hour and secular hour, only one life offered whole — and its method is smallness: the heroic minute at the alarm, a pause for the Angelus at noon, three Hail Marys before sleep.\n\nNothing here binds under sin. But the substance is meant to be defended: Mass and the two half-hours of mental prayer are the load-bearing walls, and a norm that drops out every day is a signal to take to your director, not an accident. The order below is the order of the day, from the first sound of the alarm to the examination at night; the customs come after.\n\nWhat is proper to each person — the book for spiritual reading, the form of morning offering customary where you are — is settled with your director, not by a list.",
+			"pt-BR": "O Opus Dei chama *normas* às práticas do seu plano de vida: não uma lista de devoções desejáveis, mas uma regra fixa, guardada coopere ou não o dia. O seu fundamento é a filiação divina — você é filho de Deus, e por isso não há hora sagrada e hora profana, mas uma só vida oferecida por inteiro — e o seu método é a pequenez: o minuto heroico ao despertador, uma pausa para o Ângelus ao meio-dia, três Ave-Marias antes de dormir.\n\nNada aqui obriga sob pecado. Mas a substância deve ser defendida: a Missa e as duas meias-horas de oração mental são as paredes-mestras, e uma norma que cai todos os dias é um sinal a levar ao seu diretor, não um acaso. A ordem abaixo é a ordem do dia, do primeiro toque do despertador ao exame da noite; os costumes vêm depois.\n\nO que é próprio de cada pessoa — o livro da leitura espiritual, o modo de oferecimento da manhã costumeiro no seu lugar — assenta-se com o diretor, e não por uma lista."
 		}
 	},
 	"sections": [
@@ -42,8 +40,7 @@
 					"ref": "practice/mental-prayer-opus-dei",
 					"seeAlso": ["collection/mental-prayer"]
 				},
-				{ "kind": "item", "ref": "practice/mass" },
-				{ "kind": "item", "ref": "practice/thanksgiving-after-communion" }
+				{ "kind": "item", "ref": "practice/mass" }
 			]
 		},
 		{
@@ -62,8 +59,7 @@
 				{ "kind": "item", "ref": "practice/angelus" },
 				{ "kind": "item", "ref": "practice/particular-examination" },
 				{ "kind": "item", "ref": "practice/visit-blessed-sacrament" },
-				{ "kind": "item", "ref": "practice/preces-opus-dei" },
-				{ "kind": "item", "ref": "practice/mortification-for-the-father" }
+				{ "kind": "item", "ref": "practice/preces-opus-dei" }
 			]
 		},
 		{
@@ -91,20 +87,15 @@
 			},
 			"description": {
 				"body": {
-					"en-US": "Five decades vocally each day and the mysteries contemplated, the Memorare, the three Hail Marys that close the night, and the Hail Holy Queen on Saturdays.",
-					"pt-BR": "Cinco dezenas rezadas vocalmente cada dia e os mistérios contemplados, o Lembrai-vos, as três Ave-Marias que encerram a noite e a Salve Rainha aos sábados."
+					"en-US": "Five decades vocally each day and the mysteries contemplated, and on Saturdays the Hail Holy Queen and a mortification.",
+					"pt-BR": "Cinco dezenas rezadas vocalmente cada dia e os mistérios contemplados, e, aos sábados, a Salve Rainha e uma mortificação."
 				}
 			},
 			"blocks": [
-				{
-					"kind": "item",
-					"ref": "practice/rosary",
-					"seeAlso": ["collection/marian"]
-				},
-				{ "kind": "item", "ref": "practice/three-hail-marys-opus-dei" },
+				{ "kind": "item", "ref": "practice/rosary", "seeAlso": ["collection/marian"] },
 				{ "kind": "item", "ref": "practice/contemplation-of-the-mysteries" },
 				{ "kind": "item", "ref": "practice/hail-holy-queen" },
-				{ "kind": "item", "ref": "practice/memorare" }
+				{ "kind": "item", "ref": "practice/saturday-mortification-opus-dei" }
 			]
 		},
 		{
@@ -120,20 +111,19 @@
 				}
 			},
 			"blocks": [
-				{ "kind": "item", "ref": "practice/examination-of-conscience" },
-				{ "kind": "item", "ref": "practice/holy-water-opus-dei" }
+				{ "kind": "item", "ref": "practice/examination-of-conscience" }
 			]
 		},
 		{
 			"id": "weekly",
 			"title": {
-				"en-US": "Weekly and Monthly",
-				"pt-BR": "Na Semana e no Mês"
+				"en-US": "Weekly",
+				"pt-BR": "Semanal"
 			},
 			"description": {
 				"body": {
-					"en-US": "Beyond the daily norms: confession each week, even without grave matter; Psalm 2 on Tuesdays; the Adoro te devote on Thursdays; and the Athanasian Creed on the third Sunday of the month.",
-					"pt-BR": "Para além das normas diárias: a confissão cada semana, mesmo sem matéria grave; o Salmo 2 às terças; o Adoro-te devotamente às quintas; e o Símbolo Atanasiano no terceiro domingo do mês."
+					"en-US": "Beyond the daily norms: the sacrament of confession each week, even without grave matter.",
+					"pt-BR": "Para além das normas diárias: o sacramento da confissão cada semana, mesmo sem matéria grave."
 				}
 			},
 			"blocks": [
@@ -141,10 +131,33 @@
 					"kind": "item",
 					"ref": "practice/confession",
 					"seeAlso": ["collection/confession-and-conversion"]
-				},
+				}
+			]
+		},
+		{
+			"id": "customs",
+			"title": {
+				"en-US": "The Customs",
+				"pt-BR": "Os Costumes"
+			},
+			"description": {
+				"body": {
+					"en-US": "Beside the norms, the customs of the Work: through the day, in the week and month, and on its feasts in the year. Like the norms, none binds under sin; they are ways of living the norms more fully.",
+					"pt-BR": "Ao lado das normas, os costumes da Obra: ao longo do dia, na semana e no mês, e nas suas festas ao longo do ano. Como as normas, nenhum obriga sob pecado; são modos de viver as normas mais plenamente."
+				}
+			},
+			"blocks": [
+				{ "kind": "item", "ref": "practice/thanksgiving-after-communion" },
+				{ "kind": "item", "ref": "practice/memorare" },
+				{ "kind": "item", "ref": "practice/mortification-for-the-father" },
+				{ "kind": "item", "ref": "practice/three-hail-marys-opus-dei" },
+				{ "kind": "item", "ref": "practice/holy-water-opus-dei" },
 				{ "kind": "item", "ref": "practice/psalm-2" },
 				{ "kind": "item", "ref": "practice/adoro-te-devote" },
-				{ "kind": "item", "ref": "practice/athanasian-creed" }
+				{ "kind": "item", "ref": "practice/athanasian-creed" },
+				{ "kind": "item", "ref": "practice/trisagion-triduum" },
+				{ "kind": "item", "ref": "practice/immaculate-conception-novena" },
+				{ "kind": "item", "ref": "practice/te-deum" }
 			]
 		},
 		{

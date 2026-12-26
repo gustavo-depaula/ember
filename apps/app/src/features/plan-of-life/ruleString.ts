@@ -97,6 +97,16 @@ export function scheduleDaysLabel(schedule: Schedule, t: TFunction): string | un
       return t('frequency.holyDays').toLowerCase()
     case 'ember-days':
       return t('frequency.emberDays').toLowerCase()
+    case 'yearly': {
+      const months = t('frequency.monthsShort', { returnObjects: true }) as string[]
+      return [...schedule.dates]
+        .sort()
+        .map((d) => `${Number(d.slice(3))} ${months[Number(d.slice(0, 2)) - 1]}`)
+        .join(' · ')
+    }
+    case 'fixed-program':
+      // A novena kept each year comes round with its feast.
+      return schedule.standing ? t('frequency.yearly').toLowerCase() : undefined
     default:
       return t('timeBlock.flexible').toLowerCase()
   }

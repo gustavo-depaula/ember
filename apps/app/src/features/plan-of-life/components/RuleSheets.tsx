@@ -159,10 +159,17 @@ function SheetAction({
 /** The other time that holds a weekday. */
 export type TakenBy = { id: string; time?: string }
 
-// 'ember' is a program's own days: kept through an edit of its hour,
-// never offered as a kind to choose.
-type Kind = 'week' | 'month' | 'holy' | 'ember'
-type Draft = { kind: Kind; days: number[]; n: number[]; day: number; time: string }
+// 'ember' is a program's own days, and 'yearly' a custom's fixed dates: kept
+// through an edit of the hour, never offered as a kind to choose.
+type Kind = 'week' | 'month' | 'holy' | 'ember' | 'yearly'
+type Draft = {
+  kind: Kind
+  days: number[]
+  n: number[]
+  day: number
+  dates: string[]
+  time: string
+}
 
 // A time with no hour yet opens on the next half hour: someone adding a prayer
 // has usually just met it, and a fixed hour gets confirmed unread.
@@ -172,6 +179,7 @@ function draftOf(schedule: Schedule, time: string | undefined): Draft {
     days: [] as number[],
     n: [1],
     day: 6,
+    dates: [] as string[],
     time: time ?? nextHalfHour(),
   }
   switch (schedule.type) {
@@ -187,6 +195,8 @@ function draftOf(schedule: Schedule, time: string | undefined): Draft {
       return { ...base, kind: 'holy' }
     case 'ember-days':
       return { ...base, kind: 'ember' }
+    case 'yearly':
+      return { ...base, kind: 'yearly', dates: schedule.dates }
     default:
       return { ...base, days: [0, 1, 2, 3, 4, 5, 6] }
   }
@@ -196,6 +206,7 @@ function scheduleOf(draft: Draft, seasons: Schedule['seasons']): Schedule {
   const base = seasons?.length ? { seasons } : {}
   if (draft.kind === 'holy') return { type: 'holy-days-of-obligation', ...base }
   if (draft.kind === 'ember') return { type: 'ember-days', ...base }
+  if (draft.kind === 'yearly') return { type: 'yearly', dates: draft.dates, ...base }
   if (draft.kind === 'month') return { type: 'nth-weekday', n: draft.n, day: draft.day, ...base }
   if (draft.days.length === 7) return { type: 'daily', ...base }
   return { type: 'days-of-week', days: [...draft.days].sort((a, b) => a - b), ...base }
@@ -251,6 +262,7 @@ export function WhenSheet({
   const valid =
     draft.kind === 'holy' ||
     draft.kind === 'ember' ||
+    draft.kind === 'yearly' ||
     (draft.kind === 'week' ? draft.days.length > 0 : draft.n.length > 0)
   const claimed = draft.kind === 'week' ? draft.days.filter((d) => taken?.has(d)) : []
   // An office's hour is kept by weekday; the other kinds don't apply to it.

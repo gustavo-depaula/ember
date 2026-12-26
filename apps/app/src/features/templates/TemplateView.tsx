@@ -14,10 +14,9 @@ import type { PlanOfLifeTemplateManifest } from '@/content/manifestTypes'
 import { PrologueProse } from '@/features/collections'
 import { artFor } from '@/features/explore/artMap'
 import { toneByIndex, toneIndexForId } from '@/features/explore/bgColor'
-import { useSlots } from '@/features/plan-of-life'
 import { localizeContent } from '@/lib/i18n'
 
-import { customsInRule, withCustoms } from './adopt'
+import { withCustoms } from './adopt'
 import { TemplateCustoms } from './TemplateCustoms'
 import { TemplateHero } from './TemplateHero'
 import { TemplateString } from './TemplateString'
@@ -44,10 +43,9 @@ export function TemplateView({
 }) {
   const { t } = useTranslation()
   const theme = useTheme()
-  const slots = useSlots()
-  // Customs the plan keeps already show on; the rest wait to be picked.
-  const [chosen, setChosen] = useState(() =>
-    customsInRule(manifest, new Set(slots.map((s) => s.practice_id))),
+  // Every custom comes with the plan unless it is tapped off.
+  const [chosen, setChosen] = useState(
+    () => new Set((manifest.customs ?? []).map((_, index) => index)),
   )
   const toggle = (index: number) =>
     setChosen((prev) => {
