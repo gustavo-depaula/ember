@@ -4,13 +4,8 @@
 	"icon": "sparkles",
 	"name": {
 		"en-US": "Adeste, Fideles",
-		"es": "Adeste, fideles",
-		"fr": "Peuple fidèle",
-		"it": "Adeste, fideles",
 		"la": "Adeste, fideles",
-		"pt-BR": "Adeste, Fideles",
-		"ro": "Crestinilor, astăzi",
-		"sv": "O kom, alla trogna"
+		"pt-BR": "Adeste, Fideles"
 	},
 	"categories": [
 		"seasonal",
@@ -18,12 +13,12 @@
 	],
 	"estimatedMinutes": 2,
 	"description": {
-		"en-US": "*O come, all ye faithful* — the Christmas hymn, in Latin.",
-		"pt-BR": "*Vinde, fiéis* — o hino de Natal, em latim."
+		"en-US": "*O come, all ye faithful* — the Christmas hymn, in Latin and in the English of Oakeley and Brooke.",
+		"pt-BR": "*Cristãos, vinde todos* — o hino de Natal, em latim e na versão cantada no Brasil."
 	},
 	"source": {
-		"en-US": "Opus Dei, *Pocket Prayer Book* — [opusdei.org](https://opusdei.org/en/prayers/section/?section1=304&section2=)",
-		"pt-BR": "Opus Dei, *Devocionário* — [opusdei.org](https://opusdei.org/pt-br/prayers/section/?section1=199&section2=)"
+		"en-US": "Latin: Opus Dei prayer book (Spanish edition). English: F. Oakeley and W. T. Brooke, as in *The Altar Hymnal* (1885), no. 7 — [hymnary.org](https://hymnary.org/hymn/CYBER/4733)",
+		"pt-BR": "Latim: devocionário do Opus Dei (edição espanhola). Português: *Cristãos, vinde todos*, adapt. Fr. Emílio Scheid, OFM, do *Hinário Litúrgico* da CNBB — [musicasparamissa.com.br](https://musicasparamissa.com.br/musica/cristaos-vinde/)"
 	},
 	"flowMode": "scroll",
 	"completion": "flow-end",
