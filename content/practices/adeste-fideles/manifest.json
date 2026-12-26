@@ -4,13 +4,8 @@
 	"icon": "sparkles",
 	"name": {
 		"en-US": "Adeste, Fideles",
-		"es": "Adeste, fideles",
-		"fr": "Peuple fidèle",
-		"it": "Adeste, fideles",
 		"la": "Adeste, fideles",
-		"pt-BR": "Adeste, Fideles",
-		"ro": "Crestinilor, astăzi",
-		"sv": "O kom, alla trogna"
+		"pt-BR": "Adeste, Fideles"
 	},
 	"categories": [
 		"seasonal",
