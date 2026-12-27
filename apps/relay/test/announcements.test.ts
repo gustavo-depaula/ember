@@ -106,7 +106,14 @@ it('keeps a carousel card with its program', async () => {
     days: 9,
     nights: { 'pt-BR': ['Santo Irineu · Eis que virá o Rei'] },
   }
-  await live({ ...novena, id: 'carousel', placement: 'carousel', program })
+  await live({
+    ...novena,
+    id: 'carousel',
+    placement: 'carousel',
+    startsAt: undefined,
+    endsAt: undefined,
+    program,
+  })
   const res = await call('/announcements')
   const { announcements } = (await res.json()) as { announcements: Announcement[] }
   expect(announcements.find((a) => a.id === 'carousel')).toMatchObject({
