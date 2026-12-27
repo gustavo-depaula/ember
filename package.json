@@ -51,8 +51,12 @@
     "*.{ts,tsx}": "biome check --write --no-errors-on-unmatched"
   },
   "pnpm": {
+    "overrides": {
+      "react": "19.3.0",
+      "react-dom": "19.3.0"
+    },
     "patchedDependencies": {
-      "react-native-screens@4.26.2": "patches/react-native-screens@4.26.2.patch"
+      "react-native-screens@4.31.0": "patches/react-native-screens@4.31.0.patch"
     }
   }
 }

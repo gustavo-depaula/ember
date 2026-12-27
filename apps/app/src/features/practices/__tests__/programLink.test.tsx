@@ -23,7 +23,7 @@ const routes = [
 
 it("a novena's web link opens its page of days, with today's marked among them", async () => {
   const { screen } = await renderApp({
-    route: redirectSystemPath({ path: '/pt/oracoes/christmas-novena/', initial: true }),
+    route: redirectSystemPath({ path: '/pt/oracoes/christmas-novena/', initial: false }),
     fixtures: { now: '2026-12-20' },
     routes,
   })
@@ -31,6 +31,12 @@ it("a novena's web link opens its page of days, with today's marked among them",
   expect(screen.getAllByRole('button', { name: /^[IVX]+, / })).toHaveLength(9)
   expect(currentPath()).toBe('/practices/christmas-novena/program')
 }, 20_000)
+
+it('a link that launches the app names the Today tab, which every device has', () => {
+  expect(redirectSystemPath({ path: '/prayers/rosary/', initial: true })).toBe(
+    '/(tabs)/(today)/pray/rosary',
+  )
+})
 
 it('a joined novena lists today among its days', async () => {
   const { screen } = await renderApp({

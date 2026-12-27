@@ -1,5 +1,5 @@
 diff --git a/android/src/main/java/com/swmansion/rnscreens/ScreenViewManager.kt b/android/src/main/java/com/swmansion/rnscreens/ScreenViewManager.kt
-index 4cb201bbd0eb726790e80a64cc9f8183b7010f6e..fd0ff49ea63f98fbf467b68b869cc33d96bf69ac 100644
+index 81a3119..b749310 100644
 --- a/android/src/main/java/com/swmansion/rnscreens/ScreenViewManager.kt
 +++ b/android/src/main/java/com/swmansion/rnscreens/ScreenViewManager.kt
 @@ -148,6 +148,12 @@ open class ScreenViewManager :
@@ -16,10 +16,10 @@ index 4cb201bbd0eb726790e80a64cc9f8183b7010f6e..fd0ff49ea63f98fbf467b68b869cc33d
          view: Screen,
          gestureEnabled: Boolean,
 diff --git a/ios/RNSScreen.h b/ios/RNSScreen.h
-index b1f482c10bcbf1b298c48f3feaa9a7b351a7f6af..225ae68d974bebf86fe494ac1d3653f15a26cd31 100644
+index 620aa58..0b689fe 100644
 --- a/ios/RNSScreen.h
 +++ b/ios/RNSScreen.h
-@@ -105,6 +105,7 @@ NS_ASSUME_NONNULL_BEGIN
+@@ -112,6 +112,7 @@ NS_ASSUME_NONNULL_BEGIN
  @property (nonatomic) UIInterfaceOrientationMask screenOrientation;
  @property (nonatomic) BOOL statusBarHidden;
  @property (nonatomic) BOOL homeIndicatorHidden;
@@ -28,10 +28,10 @@ index b1f482c10bcbf1b298c48f3feaa9a7b351a7f6af..225ae68d974bebf86fe494ac1d3653f1
  // Props controlling UISheetPresentationController
  @property (nonatomic) NSArray<NSNumber *> *sheetAllowedDetents;
 diff --git a/ios/RNSScreen.mm b/ios/RNSScreen.mm
-index 9b66012dc8db1e3af0cb5457f8dad86e7f2fe5e3..031c8e0110f14452788e804befee528dd4a22367 100644
+index 088fb68..e20c926 100644
 --- a/ios/RNSScreen.mm
 +++ b/ios/RNSScreen.mm
-@@ -1283,6 +1283,8 @@ RNS_IGNORE_SUPER_CALL_END
+@@ -1440,6 +1440,8 @@ RNS_IGNORE_SUPER_CALL_END
      [self setHomeIndicatorHidden:newScreenProps.homeIndicatorHidden];
    }
  
@@ -41,10 +41,10 @@ index 9b66012dc8db1e3af0cb5457f8dad86e7f2fe5e3..031c8e0110f14452788e804befee528d
    [self setSheetCornerRadius:newScreenProps.sheetCornerRadius];
    [self setSheetExpandsWhenScrolledToEdge:newScreenProps.sheetExpandsWhenScrolledToEdge];
 diff --git a/ios/RNSScreenStack.mm b/ios/RNSScreenStack.mm
-index 192f5d2c77192f323844b0d11ee179081891e7a4..c218ceb8c9e6adadca846cf8df2e7ddc1c62af5c 100644
+index 1f5bdf5..73a493d 100644
 --- a/ios/RNSScreenStack.mm
 +++ b/ios/RNSScreenStack.mm
-@@ -252,6 +252,93 @@ namespace react = facebook::react;
+@@ -354,6 +354,93 @@ namespace react = facebook::react;
    [RNSScreenStackHeaderConfig willShowViewController:viewController
                                              animated:animated
                                            withConfig:screenView.findHeaderConfig];
@@ -139,10 +139,10 @@ index 192f5d2c77192f323844b0d11ee179081891e7a4..c218ceb8c9e6adadca846cf8df2e7ddc
  
  - (void)presentationControllerDidDismiss:(UIPresentationController *)presentationController
 diff --git a/lib/typescript/types.d.ts b/lib/typescript/types.d.ts
-index 10a31341f4eff258a7f8ea6abae3eddf0dd21218..01853742dffe1d207dae3b8af3fd433a26c1680b 100644
+index 89dc749..8e2d0d0 100644
 --- a/lib/typescript/types.d.ts
 +++ b/lib/typescript/types.d.ts
-@@ -142,6 +142,12 @@ export interface ScreenProps extends ViewProps {
+@@ -160,6 +160,12 @@ export interface ScreenProps extends ViewProps {
       * @platform ios
       */
      homeIndicatorHidden?: boolean | undefined;
@@ -156,10 +156,10 @@ index 10a31341f4eff258a7f8ea6abae3eddf0dd21218..01853742dffe1d207dae3b8af3fd433a
       * Whether the keyboard should hide when swiping to the previous screen. Defaults to `false`.
       *
 diff --git a/src/fabric/ScreenNativeComponent.ts b/src/fabric/ScreenNativeComponent.ts
-index 4fa781c2612781fa7a14800a6e5b025e3ee32ec8..d986d614c24e9c5ac4507981ed04b5d9b42dcc18 100644
+index d122905..67ee636 100644
 --- a/src/fabric/ScreenNativeComponent.ts
 +++ b/src/fabric/ScreenNativeComponent.ts
-@@ -97,6 +97,7 @@ export interface NativeProps extends ViewProps {
+@@ -105,6 +105,7 @@ export interface NativeProps extends ViewProps {
    fullScreenSwipeEnabled?: CT.WithDefault<OptionalBoolean, 'undefined'>;
    fullScreenSwipeShadowEnabled?: CT.WithDefault<boolean, true>;
    homeIndicatorHidden?: boolean | undefined;
@@ -168,10 +168,10 @@ index 4fa781c2612781fa7a14800a6e5b025e3ee32ec8..d986d614c24e9c5ac4507981ed04b5d9
    gestureEnabled?: CT.WithDefault<boolean, true>;
    statusBarColor?: ColorValue | undefined;
 diff --git a/src/types.tsx b/src/types.tsx
-index 9c3ab4c3653ee1769addda8a6464cdf49695a601..a77ec02774b8706f1596dcef2a69e02ab389fbe8 100644
+index 7b2baf2..2c12824 100644
 --- a/src/types.tsx
 +++ b/src/types.tsx
-@@ -218,6 +218,15 @@ export interface ScreenProps extends ViewProps {
+@@ -249,6 +249,15 @@ export interface ScreenProps extends ViewProps {
     * @platform ios
     */
    homeIndicatorHidden?: boolean | undefined;

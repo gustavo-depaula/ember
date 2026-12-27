@@ -29,7 +29,7 @@ Design reference: `docs/design/design-system.md`. Justified text: `docs/design/t
 - Render appearance that reflects state (fill, position, glyph visibility) as plain React style or children; give reanimated decoration only. `useAnimatedStyle` freezes its initial style at mount, and a NativeTabs reattach rebuilds the view from that snapshot.
 - One keyboard owner per ScrollView: never combine `automaticallyAdjustKeyboardInsets` with a `KeyboardAvoidingView`.
 - Large display glyphs (versals, drop caps, cover initials) need a `lineHeight` of about 1.4× `fontSize`; iOS crops the glyph when `lineHeight` ≤ `fontSize`.
-- In expo-file-system's `File`/`Directory` API only `bytes()`, `text()` and `base64()` are async. `write()`, `delete()`, `create()`, `list()` and the `exists`/`size` getters are synchronous JSI calls — never loop over them unyielded, and download with `File.downloadFileAsync` so bytes never enter JS.
+- In expo-file-system's `File`/`Directory` API only `bytes()`, `text()`, `base64()` and `write()` are async (`writeSync()` is the blocking one). `delete()`, `create()`, `list()` and the `exists`/`size` getters are synchronous JSI calls — never loop over them unyielded, and download with `File.downloadFileAsync` so bytes never enter JS.
 - Match user-typed text with `normalizeForSearch` / `matchWords` from `@/lib/search`, never `.toLowerCase().includes()`, which is accent-blind ("Rosario" never finds "Rosário").
 
 ## Testing and debugging

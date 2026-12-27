@@ -13,5 +13,10 @@ export function redirectSystemPath({ path, initial }: { path: string; initial: b
     const id = corpusRef(practiceId, 'practice')
     track('link_opened', { start: initial ? 'cold' : 'warm', ...(id ? { id } : {}) })
   }
-  return practiceId ? `/pray/${encodeURIComponent(practiceId)}` : path
+  if (!practiceId) return path
+  const prayer = `/pray/${encodeURIComponent(practiceId)}`
+  // Every tab holds this route. With no tab open yet the router would take the
+  // first by name, (bible), which a phone doesn't have: it fell back to Today's
+  // own page and the link was lost. A link to a running app stays in its tab.
+  return initial ? `/(tabs)/(today)${prayer}` : prayer
 }

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
-import { InteractionManager } from 'react-native'
+
+const idleDeadline = { timeout: 250 }
 
 /**
  * Progressively grow a render count so long lists of heavy components mount
@@ -7,7 +8,7 @@ import { InteractionManager } from 'react-native'
  * hundreds of nested Tamagui primitives; mounting them synchronously on
  * navigation blocks the JS thread for the whole transition.
  *
- * Chunks are scheduled after interactions + a frame, so each increment lands
+ * Chunks wait for an idle moment and a frame, so each increment lands
  * between frames and appends below the fold — already-mounted items keep
  * their position and never remount (callers must slice a stable array prefix
  * with stable keys).
@@ -34,14 +35,15 @@ export function useProgressiveCount(
     if (visible >= total) return
     let cancelled = false
     let raf: number | undefined
-    const handle = InteractionManager.runAfterInteractions(() => {
+    const handle = requestIdleCallback(() => {
       raf = requestAnimationFrame(() => {
         if (!cancelled) setVisible((v) => Math.min(v + step, total))
       })
-    })
+      // A busy thread must not leave the rest of a prayer unmounted.
+    }, idleDeadline)
     return () => {
       cancelled = true
-      handle.cancel()
+      cancelIdleCallback(handle)
       if (raf !== undefined) cancelAnimationFrame(raf)
     }
   }, [visible, total, step])

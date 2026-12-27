@@ -30,5 +30,5 @@ export async function readManifestSnapshot(): Promise<Record<string, unknown> | 
 }
 
 export async function writeManifestSnapshot(bodies: Record<string, unknown>): Promise<void> {
-  snapshotFile().write(JSON.stringify(bodies))
+  await snapshotFile().write(JSON.stringify(bodies))
 }

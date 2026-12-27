@@ -72,7 +72,8 @@ export function startHealth(): void {
     errorUtils.setGlobalHandler((error, isFatal) => {
       if (isFatal) {
         const crash = { ...described('fatal', error), build: build() ?? 'unknown' }
-        crashFile().write(JSON.stringify(crash))
+        // The app is about to die: the write has to be done before this returns.
+        crashFile().writeSync(JSON.stringify(crash))
       } else {
         countError('uncaught', error)
       }

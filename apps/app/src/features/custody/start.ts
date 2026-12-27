@@ -1,4 +1,4 @@
-import { AppState, InteractionManager } from 'react-native'
+import { AppState } from 'react-native'
 
 import { listCommitments, reconcileAbandonedSessions } from '@/features/custody/db'
 
@@ -9,7 +9,7 @@ import { syncCommitmentSnapshots } from './syncSnapshots'
 
 /**
  * Boot the module once the DB is ready and the corpus has loaded: notification
- * categories now, reconciliation after interactions settle, and a foreground
+ * categories now, reconciliation once the app is idle, and a foreground
  * listener that drains shield events the native extensions queued meanwhile.
  */
 export function startCustody(): void {
@@ -17,7 +17,7 @@ export function startCustody(): void {
     console.error('[startup] custody notifications setup failed', err),
   )
 
-  InteractionManager.runAfterInteractions(() => {
+  requestIdleCallback(() => {
     reconcileAbandonedSessions().catch((err) =>
       console.error('[startup] custody session reconciliation failed', err),
     )

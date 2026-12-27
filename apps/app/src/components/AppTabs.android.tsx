@@ -97,7 +97,8 @@ function useKeyboardShown(): boolean {
 
 function FloatingTabBar({
   state,
-  navigation,
+  emitter,
+  navigateToTab,
   labels,
   blurTarget,
 }: BottomTabBarProps & { labels: Record<string, string>; blurTarget: RefObject<View | null> }) {
@@ -123,12 +124,12 @@ function FloatingTabBar({
         accessibilityState={{ selected }}
         aria-selected={selected}
         onPress={() => {
-          const event = navigation.emit({
+          const event = emitter.emit({
             type: 'tabPress',
             target: route.key,
             canPreventDefault: true,
           })
-          if (!selected && !event.defaultPrevented) navigation.navigate(route.name, route.params)
+          if (!selected && !event.defaultPrevented) navigateToTab(route.key)
         }}
         style={[
           styles.item,
