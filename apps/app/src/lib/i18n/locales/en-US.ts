@@ -125,6 +125,36 @@ export default {
     planOfLife: 'Plan of Life',
     planOfLifeSub: 'Practices & progress',
     planForToday: 'The plan for today',
+    normsOfAlways: {
+      title: 'Norms of always',
+      caption: 'Throughout the day',
+      intro: 'They have no set hour: they go with the whole day, at work and at rest.',
+      now: 'now',
+      pray: 'Pray →',
+      items: {
+        presence: {
+          name: 'Presence of God',
+          note: 'Knowing that God looks at you at every moment, and answering that look.',
+        },
+        love: { name: 'Acts of love', note: 'Telling God, in your heart, that you love Him.' },
+        aspirations: {
+          name: 'Aspirations',
+          note: 'Short phrases, like arrows, that carry the heart to God.',
+        },
+        spiritualCommunions: {
+          name: 'Spiritual communions',
+          note: 'Longing to receive the Lord, even when you cannot receive Him now.',
+        },
+        thanksgiving: {
+          name: 'Acts of thanksgiving',
+          note: 'Lifting the heart to God in thanks, many times a day.',
+        },
+        reparation: {
+          name: 'Acts of reparation',
+          note: 'Making amends to the Lord for one’s own offences and those of others.',
+        },
+      },
+    },
     beyondPlan: 'Beyond the plan',
     planCount: '{{done}} of {{total}}',
     planSetUp: 'Build your plan',

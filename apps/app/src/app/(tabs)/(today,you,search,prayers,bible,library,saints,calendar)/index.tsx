@@ -20,6 +20,7 @@ import {
   EventsRow,
   FidelitySheet,
   LiturgicalHeader,
+  NormsOfAlwaysSheet,
   openFidelity,
   TodayLiturgyPanel,
   TodayPlanPanel,
@@ -168,6 +169,7 @@ function HomePage({ onSelectDate }: { onSelectDate: (date: string | undefined) =
         </YStack>
       </ScreenLayout>
       <TodayPlanSheet plan={plan} />
+      <NormsOfAlwaysSheet />
       <FidelitySheet fidelity={fidelity} weeks={fidelityWeeks} />
       <MissedDaysSheet />
       <ContributionsSheet />

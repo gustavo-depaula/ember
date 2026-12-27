@@ -6,6 +6,7 @@ export {
   FidelitySheet,
   LiturgicalHeader,
   NavigationMedallion,
+  NormsOfAlwaysSheet,
   OfflineCoverageLine,
   openFidelity,
   TodayLiturgyPanel,

@@ -12,14 +12,17 @@ import { CardRow } from '@/features/explore/CardRow'
 import { useOnViewedDay } from '@/hooks/useToday'
 import { localizeContent } from '@/lib/i18n'
 import { useObligations } from '@/lib/liturgical'
+import { followsObraPlan } from '../normsOfAlways'
 import { useMostPrayed } from '../useMostPrayed'
 import type { TodayPlan } from '../useTodayPlan'
+import { NormsOfAlwaysCard } from './NormsOfAlwaysCard'
 import { ObligationCard } from './ObligationCard'
 import { PlanOfLifeCard, planCardSize } from './PlanOfLifeCard'
 import { openTodayPlan } from './TodayPlanSheet'
 
 /**
- * The row under Today's featured carousel: the day's plan of life and any fast
+ * The row under Today's featured carousel: the day's plan of life, the norms
+ * kept all day for someone on the Opus Dei plan, and any fast
  * or abstinence it falls on, then the Rosary, the Bible and Mass — Mass ahead of the other two on a Sunday or a
  * holy day of obligation — and the five practices prayed most in the last 15
  * days that today's plan doesn't already hold.
@@ -68,6 +71,7 @@ export function TodayRow({
           }
         />
       )}
+      {followsObraPlan(plan.slots.map((s) => s.practice_id)) && <NormsOfAlwaysCard />}
       <ObligationCard date={plan.now} />
       {massFirst && massTile}
       {rosary && <PracticeTile id={rosaryId} entry={rosary} />}
