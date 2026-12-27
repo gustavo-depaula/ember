@@ -125,6 +125,36 @@ export default {
     planOfLife: 'Plano de Vida',
     planOfLifeSub: 'Pr\u00e1ticas e progresso',
     planForToday: 'O plano de hoje',
+    normsOfAlways: {
+      title: 'Normas de sempre',
+      caption: 'Ao longo do dia',
+      intro: 'Não têm hora marcada: acompanham o dia inteiro, no trabalho e no descanso.',
+      now: 'agora',
+      pray: 'Rezar →',
+      items: {
+        presence: {
+          name: 'Presença de Deus',
+          note: 'Saber-se olhado por Deus a todo instante e responder a esse olhar.',
+        },
+        love: { name: 'Atos de amor', note: 'Dizer a Deus, no coração, que O ama.' },
+        aspirations: {
+          name: 'Jaculatórias',
+          note: 'Frases breves, como setas, que levam o coração a Deus.',
+        },
+        spiritualCommunions: {
+          name: 'Comunhões espirituais',
+          note: 'Desejar receber o Senhor, mesmo sem poder comungar agora.',
+        },
+        thanksgiving: {
+          name: 'Ações de graças',
+          note: 'Elevar o coração a Deus para agradecer, muitas vezes ao dia.',
+        },
+        reparation: {
+          name: 'Atos de desagravo',
+          note: 'Desagravar o Senhor pelas ofensas próprias e alheias.',
+        },
+      },
+    },
     beyondPlan: 'Além do plano',
     planCount: '{{done}} de {{total}}',
     planSetUp: 'Monte seu plano',
