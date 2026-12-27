@@ -4,16 +4,22 @@ import { useTranslation } from 'react-i18next'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { YStack } from 'tamagui'
 import { Typography } from '@/components/typography'
-import type { PlanOfLifeTemplateManifest } from '@/content/manifestTypes'
-import { AdoptSheet, TemplateView, useTemplateManifest } from '@/features/templates'
+import {
+  AdoptSheet,
+  type TemplateDraft,
+  TemplateView,
+  useTemplateManifest,
+} from '@/features/templates'
 
 export default function TemplateDetailScreen() {
   const { templateId } = useLocalSearchParams<{ templateId: string }>()
   const { t } = useTranslation()
   const insets = useSafeAreaInsets()
   const router = useRouter()
-  // The template to adopt, with the customs picked on the page; none while the sheet is shut.
-  const [adopting, setAdopting] = useState<PlanOfLifeTemplateManifest>()
+  // The template to adopt, with the customs picked and the hours changed on the
+  // page; none while the sheet is shut.
+  const [adopting, setAdopting] = useState<TemplateDraft>()
+  const [opening, setOpening] = useState(0)
 
   const { data: manifest, entryExists, catalogReady } = useTemplateManifest(templateId)
 
@@ -35,11 +41,17 @@ export default function TemplateDetailScreen() {
     <>
       <TemplateView
         manifest={manifest}
-        action={{ label: t('onboarding.adopt'), onPress: setAdopting }}
+        action={{
+          label: t('onboarding.adopt'),
+          onPress: (template) => {
+            setAdopting(template)
+            setOpening((n) => n + 1)
+          },
+        }}
       />
       <AdoptSheet
-        // Its picks start from the template it opens with, customs included.
-        key={adopting?.practices.length ?? 0}
+        // Its picks start afresh from the template it opens with each time.
+        key={opening}
         template={adopting ?? manifest}
         open={!!adopting}
         onClose={() => setAdopting(undefined)}

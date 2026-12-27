@@ -11,6 +11,7 @@ import {
 } from '@/features/plan-of-life/components/WhenInPlace'
 import { hourHue, scheduleDaysLabel } from '@/features/plan-of-life/ruleString'
 
+import type { WhenEdit } from './adopt'
 import { resolvePracticeName } from './resolvePractice'
 
 const groupOf = (c: PlanOfLifeTemplatePracticeRef) => {
@@ -48,10 +49,7 @@ export function TemplateCustoms({
   customs: PlanOfLifeTemplatePracticeRef[]
   chosen: ReadonlySet<number>
   onToggle: (index: number) => void
-  onChange: (
-    index: number,
-    when: Partial<Pick<PlanOfLifeTemplatePracticeRef, 'schedule' | 'time'>>,
-  ) => void
+  onChange: (index: number, when: WhenEdit) => void
 }) {
   const { t } = useTranslation()
   const dark = useThemeName().startsWith('dark')

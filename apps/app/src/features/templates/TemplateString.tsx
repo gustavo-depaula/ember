@@ -2,11 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { useTheme, useThemeName, YStack } from 'tamagui'
 
 import { Typography } from '@/components'
-import {
-  isTemplatePlaceholder,
-  type PlanOfLifeTemplateManifest,
-  type PlanOfLifeTemplatePracticeRef,
-} from '@/content/manifestTypes'
+import { isTemplatePlaceholder, type PlanOfLifeTemplatePracticeRef } from '@/content/manifestTypes'
 import { BeadRow } from '@/features/plan-of-life/components/BeadRow'
 import {
   useWhenInPlace,
@@ -14,13 +10,11 @@ import {
   WhenPanel,
 } from '@/features/plan-of-life/components/WhenInPlace'
 import { beadRadius, hourHue, scheduleDaysLabel } from '@/features/plan-of-life/ruleString'
+import type { TemplateDraft, WhenEdit } from './adopt'
 import { resolvePracticeName } from './resolvePractice'
 
 type Entry = { p: PlanOfLifeTemplatePracticeRef; index: number }
-type Change = (
-  index: number,
-  when: Partial<Pick<PlanOfLifeTemplatePracticeRef, 'schedule' | 'time'>>,
-) => void
+type Change = (index: number, when: WhenEdit) => void
 
 const byHour = ({ p: a }: Entry, { p: b }: Entry) =>
   Number(a.schedule.type !== 'daily') - Number(b.schedule.type !== 'daily') ||
@@ -37,7 +31,7 @@ export function TemplateString({
   template,
   onChange,
 }: {
-  template: PlanOfLifeTemplateManifest
+  template: TemplateDraft
   onChange: Change
 }) {
   const { t } = useTranslation()

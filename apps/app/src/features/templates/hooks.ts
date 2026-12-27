@@ -6,7 +6,7 @@ import type { CatalogEntry, PlanOfLifeTemplateManifest } from '@/content/manifes
 import { useCatalogVersion } from '@/content/useCatalogVersion'
 import { autoPinForPlan, resyncReminders } from '@/features/plan-of-life/hooks'
 
-import { adoptTemplate } from './adopt'
+import { adoptTemplate, type TemplateDraft } from './adopt'
 
 // The beginner's plan first. Anything not listed sorts after, alphabetically.
 const order = ['beginner-minimum', 'opus-dei']
@@ -62,13 +62,8 @@ export function useTemplateManifest(bareId: string | undefined) {
 /** Adopts a template into the rule, as `adoptTemplate`; reminders and offline pins follow. */
 export function useAdoptTemplate() {
   return useMutation({
-    mutationFn: ({
-      template,
-      only,
-    }: {
-      template: PlanOfLifeTemplateManifest
-      only?: ReadonlySet<number>
-    }) => adoptTemplate(template, only),
+    mutationFn: ({ template, only }: { template: TemplateDraft; only?: ReadonlySet<number> }) =>
+      adoptTemplate(template, only),
     onSuccess: ({ added }) => {
       resyncReminders()
       for (const id of added) autoPinForPlan(id)

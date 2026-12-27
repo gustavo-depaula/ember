@@ -1,6 +1,7 @@
 import { BottomSheet } from '@expo/ui/community/bottom-sheet'
+import type { TFunction } from 'i18next'
 import { Check } from 'lucide-react-native'
-import { useMemo, useState } from 'react'
+import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Pressable, ScrollView, useWindowDimensions } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
@@ -8,28 +9,27 @@ import { useTheme, XStack, YStack } from 'tamagui'
 import { pullDown } from '@/components/NativeSheet'
 import { PracticeIcon } from '@/components/PracticeIcon'
 import { Typography } from '@/components/typography'
-import type {
-  PlanOfLifeTemplateManifest,
-  PlanOfLifeTemplatePlaceholder,
-} from '@/content/manifestTypes'
+import type { PlanOfLifeTemplatePlaceholder } from '@/content/manifestTypes'
 import { getManifest } from '@/content/resolver'
 import { useSlots } from '@/features/plan-of-life'
+import { formatSlotTime } from '@/features/plan-of-life/ruleString'
+import { parseSchedule } from '@/features/plan-of-life/schedule'
 import { localizeContent } from '@/lib/i18n'
-import { proposalsOf } from './adopt'
+import { type Proposal, proposalsOf, type TemplateDraft } from './adopt'
 import { cadenceLabel } from './cadence'
 import { useAdoptTemplate } from './hooks'
 import { resolvePracticeIcon, resolvePracticeName } from './resolvePractice'
 
 /**
- * Cherry-pick adopt. Each proposed practice falls into one of four buckets:
+ * Cherry-pick adopt. Each proposed practice falls into one of five buckets:
  *   - placeholder: shown but never adoptable (corpus doesn't host it yet)
  *   - already: exact-ref match in rule — disabled, "already in your rule"
+ *   - moves: in the rule, at an hour or days changed on the template's page
  *   - replaces: a different member of the same alternativeTo group is in rule;
  *     adopting this row flips the existing practice's active_variant to the
  *     tradition's variant, as picking a form on the practice's plan page does
  *   - adoptable: new ref, creates a fresh practice + slot
- * Confirm runs the swaps and the adds; the existing rule's slots/times/tiers
- * are never touched.
+ * Confirm runs the checked rows; what else the rule holds is never touched.
  */
 export function AdoptSheet({
   template,
@@ -37,21 +37,19 @@ export function AdoptSheet({
   onClose,
   onAdopted,
 }: {
-  template: PlanOfLifeTemplateManifest
+  template: TemplateDraft
   open: boolean
   onClose: () => void
   onAdopted?: () => void
 }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const theme = useTheme()
   const insets = useSafeAreaInsets()
   const { height: windowHeight } = useWindowDimensions()
   const slots = useSlots()
   const adopt = useAdoptTemplate()
 
-  const inRule = useMemo(() => new Set(slots.map((s) => s.practice_id)), [slots])
-
-  const proposed = proposalsOf(template, inRule).map((p) => {
+  const proposed = proposalsOf(template, slots).map((p) => {
     if (p.placeholder) {
       const raw = template.practices[p.index] as PlanOfLifeTemplatePlaceholder
       return { ...p, name: localizeContent(raw.name), icon: raw.icon ?? 'prayer' }
@@ -61,6 +59,7 @@ export function AdoptSheet({
       name: resolvePracticeName(p.ref),
       icon: resolvePracticeIcon(p.ref),
       replacesLabel: p.replacesId ? variantDisplayName(p.replacesId) : undefined,
+      change: p.moves ? changeLabel(p, t, i18n.language) : undefined,
     }
   })
 
@@ -71,9 +70,10 @@ export function AdoptSheet({
 
   const [checked, setChecked] = useState<Set<number>>(() => new Set(actionable.map((p) => p.index)))
 
-  const selectedAdds = actionable.filter((p) => checked.has(p.index) && !p.replacesId).length
-  const selectedSwaps = actionable.filter((p) => checked.has(p.index) && !!p.replacesId).length
-  const selectedCount = selectedAdds + selectedSwaps
+  const selected = actionable.filter((p) => checked.has(p.index))
+  const selectedCount = selected.length
+  const selectedSwaps = selected.filter((p) => p.replacesId).length
+  const selectedAdds = selectedCount - selectedSwaps
 
   function toggle(index: number) {
     setChecked((prev) => {
@@ -92,17 +92,17 @@ export function AdoptSheet({
     onAdopted?.()
   }
 
-  const ctaLabel =
-    selectedCount === 0
-      ? t('templates.adoptCtaEmpty')
-      : selectedSwaps === 0
-        ? t('templates.adoptCta', { count: selectedAdds })
-        : selectedAdds === 0
-          ? t('templates.adoptCtaSwapOnly', { count: selectedSwaps, swaps: selectedSwaps })
-          : t('templates.adoptCtaWithSwaps', {
-              count: selectedAdds,
-              swaps: selectedSwaps,
-            })
+  const ctaLabel = (() => {
+    if (selectedCount === 0) return t('templates.adoptCtaEmpty')
+    if (selected.some((p) => p.moves)) {
+      return t('templates.adoptCtaChanges', { count: selectedCount })
+    }
+    if (selectedSwaps === 0) return t('templates.adoptCta', { count: selectedAdds })
+    if (selectedAdds === 0) {
+      return t('templates.adoptCtaSwapOnly', { count: selectedSwaps, swaps: selectedSwaps })
+    }
+    return t('templates.adoptCtaWithSwaps', { count: selectedAdds, swaps: selectedSwaps })
+  })()
 
   return (
     <BottomSheet
@@ -135,14 +135,13 @@ export function AdoptSheet({
             {proposed.map((p) => {
               const disabled = p.placeholder || p.already
               const isChecked = !disabled && checked.has(p.index)
-              const isSwap = !p.placeholder && !p.already && !!p.replacesId
-              const caption = p.placeholder
-                ? t('templates.comingSoon')
-                : p.already
-                  ? t('templates.alreadyInRule')
-                  : isSwap
-                    ? t('templates.willReplace', { name: p.replacesLabel })
-                    : cadenceLabel(p.schedule, t)
+              const alters = !p.placeholder && (p.moves || !!p.replacesId)
+              const caption = (() => {
+                if (p.placeholder) return t('templates.comingSoon')
+                if (p.already) return t('templates.alreadyInRule')
+                const swap = p.replacesId && t('templates.willReplace', { name: p.replacesLabel })
+                return [swap, p.change].filter(Boolean).join(' · ') || cadenceLabel(p.schedule, t)
+              })()
               return (
                 <Pressable
                   key={`${p.placeholder ? 'ph' : p.ref}-${p.index}`}
@@ -166,8 +165,8 @@ export function AdoptSheet({
                       </Typography>
                       <Typography
                         variant="caption"
-                        tone={isSwap ? undefined : 'muted'}
-                        color={isSwap ? '$accent' : undefined}
+                        tone={alters ? undefined : 'muted'}
+                        color={alters ? '$accent' : undefined}
                       >
                         {caption}
                       </Typography>
@@ -202,6 +201,25 @@ export function AdoptSheet({
       </YStack>
     </BottomSheet>
   )
+}
+
+/** What a changed row had and will have: "7h → 8h", its days too when they changed. */
+function changeLabel(
+  { slot, time, schedule }: Extract<Proposal, { placeholder: false }>,
+  t: TFunction,
+  locale: string,
+): string {
+  if (!slot) return ''
+  const hour = (value?: string | null) =>
+    value ? formatSlotTime(value, locale) : t('templates.anytime')
+  const pairs = [
+    [cadenceLabel(parseSchedule(slot.schedule), t), cadenceLabel(schedule, t)],
+    [hour(slot.time), hour(time)],
+  ]
+  return pairs
+    .filter(([from, to]) => from !== to)
+    .map(([from, to]) => `${from} → ${to}`)
+    .join(', ')
 }
 
 /**

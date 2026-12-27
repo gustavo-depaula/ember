@@ -7,7 +7,7 @@ import { createPracticeWithSlot } from '@/db/repositories'
 import { isApplicableOn, parseSchedule } from '@/features/plan-of-life/schedule'
 import { renderApp } from '@/test/renderApp'
 import { AdoptSheet } from '../AdoptSheet'
-import { adoptTemplate, withCustoms } from '../adopt'
+import { adoptTemplate, asKept, type TemplateDraft, type WhenEdit, withCustoms } from '../adopt'
 
 async function template(id: string) {
   const entry = getEntry(`plan-of-life-template/${id}`)
@@ -20,6 +20,12 @@ const slotsOf = (practiceId: string) =>
   slots()
     .filter((s) => s.practice_id === practiceId)
     .sort((a, b) => (a.time ?? '').localeCompare(b.time ?? ''))
+
+/** The template with the `nth` listing of `ref` changed on its page. */
+const edited = (t: TemplateDraft, ref: string, edit: WhenEdit, nth = 0): TemplateDraft => {
+  const at = t.practices.flatMap((p, i) => ('ref' in p && p.ref === ref ? [i] : []))[nth]
+  return { ...t, practices: t.practices.map((p, i) => (i === at ? { ...p, edit } : p)) }
+}
 
 describe('adoptTemplate', () => {
   // Boots the real catalog and an empty plan; each test starts from nothing.
@@ -88,6 +94,48 @@ describe('adoptTemplate', () => {
     expect(
       useEventStore.getState().practices.get('practice/morning-offering')?.active_variant,
     ).toBe('practice/morning-offering-opus-dei')
+  }, 30_000)
+
+  it('moves a practice already kept to the hour and days changed on the page, and nothing else', async () => {
+    const beginner = await template('beginner-minimum')
+    await createPracticeWithSlot({ id: 'practice/rosary' }, { tier: 'essential', time: '06:15' })
+    await createPracticeWithSlot({ id: 'practice/morning-offering' }, { time: '05:45' })
+
+    const changed = edited(beginner, 'rosary', {
+      time: '21:00',
+      schedule: { type: 'days-of-week', days: [1, 3] },
+    })
+    await adoptTemplate(changed)
+
+    const [rosary, ...others] = slotsOf('practice/rosary')
+    expect(others).toEqual([])
+    expect(rosary).toMatchObject({ tier: 'essential', time: '21:00' })
+    expect(parseSchedule(rosary.schedule)).toEqual({ type: 'days-of-week', days: [1, 3] })
+    expect(slotsOf('practice/morning-offering').map((s) => s.time)).toEqual(['05:45'])
+  }, 30_000)
+
+  it('shows a practice at the hour the rule keeps it, each of two times by its nearest', async () => {
+    const beginner = await template('beginner-minimum')
+    await createPracticeWithSlot({ id: 'practice/angelus' }, { time: '18:30' })
+    const angelus = () =>
+      asKept(beginner, slots()).template.practices.flatMap((p) =>
+        'ref' in p && p.ref === 'angelus' ? [p.time] : [],
+      )
+    expect(angelus()).toEqual(['12:00', '18:30'])
+
+    // The evening one moves; the noon one, not in the rule yet, joins it.
+    await adoptTemplate(edited(beginner, 'angelus', { time: '19:00' }, 1))
+    expect(slotsOf('practice/angelus').map((s) => s.time)).toEqual(['12:00', '19:00'])
+    expect(angelus()).toEqual(['12:00', '19:00'])
+  }, 30_000)
+
+  it('gives the switched form the hour changed on the page', async () => {
+    await createPracticeWithSlot({ id: 'practice/morning-offering' }, { time: '06:00' })
+    const opusDei = await template('opus-dei')
+    await adoptTemplate(edited(opusDei, 'morning-offering-opus-dei', { time: '06:40' }))
+
+    expect(slotsOf('practice/morning-offering').map((s) => s.time)).toEqual(['06:40'])
+    expect(slotsOf('practice/morning-offering-opus-dei')).toEqual([])
   }, 30_000)
 
   it('adopts the picked customs with the rule, on their own days', async () => {

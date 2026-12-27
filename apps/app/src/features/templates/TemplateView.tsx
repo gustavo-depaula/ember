@@ -4,27 +4,23 @@ import Animated, { useAnimatedScrollHandler, useSharedValue } from 'react-native
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { useTheme, YStack } from 'tamagui'
 
-import { Slab } from '@/components'
+import { Slab, Typography } from '@/components'
 import { PageColumn } from '@/components/PageColumn'
 import { useWidthClass } from '@/components/pageWidth'
 import { SectionDivider } from '@/components/SectionDivider'
 import { Split } from '@/components/Split'
 import { useBottomClearance } from '@/components/tabAccessory'
-import type {
-  PlanOfLifeTemplateManifest,
-  PlanOfLifeTemplatePracticeRef,
-} from '@/content/manifestTypes'
+import type { PlanOfLifeTemplateManifest } from '@/content/manifestTypes'
 import { PrologueProse } from '@/features/collections'
 import { artFor } from '@/features/explore/artMap'
 import { toneByIndex, toneIndexForId } from '@/features/explore/bgColor'
+import { useSlots } from '@/features/plan-of-life'
 import { localizeContent } from '@/lib/i18n'
 
-import { withCustoms } from './adopt'
+import { asKept, type TemplateDraft, type WhenEdit, withCustoms } from './adopt'
 import { TemplateCustoms } from './TemplateCustoms'
 import { TemplateHero } from './TemplateHero'
 import { TemplateString } from './TemplateString'
-
-type When = Partial<Pick<PlanOfLifeTemplatePracticeRef, 'schedule' | 'time'>>
 
 /**
  * A tradition's page, alike in onboarding and the plan sheet: its painting and
@@ -32,7 +28,9 @@ type When = Partial<Pick<PlanOfLifeTemplatePracticeRef, 'schedule' | 'time'>>
  * the customs to pick beside it (when it keeps any), and the one way in
  * (`action`, handed the template with the picked customs joined to its rule),
  * with an optional `footer` under it. Each practice's days and hour can be
- * changed before adopting; the changes are this page's, never the template's.
+ * changed before adopting; the changes are this page's, never the template's. A
+ * practice already in the plan stands at the hour it has there, and changing it
+ * here changes it there once adopted.
  */
 export function TemplateView({
   manifest,
@@ -42,7 +40,7 @@ export function TemplateView({
   manifest: PlanOfLifeTemplateManifest
   action: {
     label: string
-    onPress: (template: PlanOfLifeTemplateManifest) => void
+    onPress: (template: TemplateDraft) => void
     busy?: boolean
   }
   footer?: ReactNode
@@ -60,12 +58,16 @@ export function TemplateView({
       else next.add(index)
       return next
     })
-  const [rule, setRule] = useState(manifest)
-  const change = (list: 'practices' | 'customs', index: number, when: When) =>
-    setRule((prev) => ({
+  const [draft, setDraft] = useState<TemplateDraft>(manifest)
+  const change = (list: 'practices' | 'customs', index: number, when: WhenEdit) =>
+    setDraft((prev) => ({
       ...prev,
-      [list]: prev[list]?.map((p, i) => (i === index ? { ...p, ...when } : p)),
+      [list]: prev[list]?.map((p, i) =>
+        i === index && !('placeholder' in p) ? { ...p, edit: { ...p.edit, ...when } } : p,
+      ),
     }))
+  const slots = useSlots()
+  const { template: rule, kept } = asKept(draft, slots)
   const insets = useSafeAreaInsets()
   const bottomClearance = useBottomClearance()
   const { expanded } = useWidthClass()
@@ -81,6 +83,7 @@ export function TemplateView({
 
   const proposal = (
     <>
+      {kept ? <Typography variant="caption">{t('templates.keptHours')}</Typography> : null}
       <TemplateString
         template={rule}
         onChange={(index, when) => change('practices', index, when)}
@@ -100,7 +103,7 @@ export function TemplateView({
             ? t('templates.adoptWithCustoms', { label: action.label, count: chosen.size })
             : action.label
         }
-        onPress={() => action.onPress(withCustoms(rule, chosen))}
+        onPress={() => action.onPress(withCustoms(draft, chosen))}
         busy={action.busy}
         testID="template-adopt"
       />

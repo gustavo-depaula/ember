@@ -2,8 +2,8 @@ export { AdoptSheet } from './AdoptSheet'
 export {
   adoptTemplate,
   type Proposal,
-  practicesInRule,
   proposalsOf,
+  type TemplateDraft,
   withCustoms,
 } from './adopt'
 export { cadenceLabel } from './cadence'
