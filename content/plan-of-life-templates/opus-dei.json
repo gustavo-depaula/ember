@@ -22,161 +22,97 @@
       "ref": "morning-offering-opus-dei",
       "tier": "essential",
       "schedule": { "type": "daily" },
-      "time": "06:30",
-      "note": {
-        "en-US": "The Heroic Minute — rising at the fixed hour without hesitation, Serviam! on the lips — followed by the offering of every ordinary task as a child of God.",
-        "pt-BR": "O Minuto Heroico — levantar-se à hora marcada sem hesitar, Serviam! nos lábios — seguido do oferecimento de cada tarefa comum como filho de Deus."
-      }
+      "time": "06:30"
     },
     {
       "ref": "mass",
       "tier": "essential",
       "schedule": { "type": "daily" },
-      "time": "07:00",
-      "note": {
-        "en-US": "The root and center of the interior life, from which the sanctification of the whole working day draws its sap.",
-        "pt-BR": "A raiz e o centro da vida interior, de onde a santificação de toda a jornada de trabalho extrai a sua seiva."
-      }
+      "time": "07:00"
     },
     {
       "ref": "mental-prayer-opus-dei",
       "tier": "essential",
       "schedule": { "type": "daily" },
-      "time": "07:30",
-      "note": {
-        "en-US": "The first of two daily half-hours of conversation with God — the norm Opus Dei holds most jealously, where divine filiation becomes a lived intimacy and not a mere idea.",
-        "pt-BR": "A primeira das duas meias-horas diárias de conversa com Deus — a norma que o Opus Dei guarda com mais zelo, onde a filiação divina se torna intimidade vivida e não mera ideia."
-      }
+      "time": "07:30"
     },
     {
       "ref": "mental-prayer-opus-dei",
       "tier": "essential",
       "schedule": { "type": "daily" },
-      "time": "19:00",
-      "note": {
-        "en-US": "The second period of mental prayer, gathering the work of the day back to God so that labor and prayer become a single offering.",
-        "pt-BR": "O segundo período de oração mental, recolhendo a Deus o trabalho do dia para que labor e oração se tornem um só oferecimento."
-      }
+      "time": "19:00"
     },
     {
       "ref": "new-testament-reading",
       "tier": "essential",
       "schedule": { "type": "daily" },
-      "time": "21:00",
-      "note": {
-        "en-US": "A few minutes of the New Testament itself, taken in order — entering each scene as one more of the people present, so that the Gospel is inhabited and not merely read.",
-        "pt-BR": "Alguns minutos do próprio Novo Testamento, tomado por ordem — entrando em cada cena como mais uma das pessoas presentes, para que o Evangelho seja habitado e não apenas lido."
-      }
+      "time": "21:00"
     },
     {
       "ref": "spiritual-reading",
       "tier": "essential",
       "schedule": { "type": "daily" },
-      "time": "21:30",
-      "note": {
-        "en-US": "Ten or fifteen minutes of a solid spiritual book, read slowly with a pen — steady formation that keeps the rule from hardening into routine.",
-        "pt-BR": "Dez ou quinze minutos de um livro espiritual sólido, lido devagar e de caneta na mão — formação constante que impede a regra de endurecer em rotina."
-      }
+      "time": "21:30"
     },
     {
       "ref": "angelus",
       "tier": "essential",
       "schedule": { "type": "daily" },
-      "time": "12:00",
-      "note": {
-        "en-US": "A pause at midday to recall the Incarnation, breaking the morning's work to remember whose child you are and for whom you labor.",
-        "pt-BR": "Uma pausa ao meio-dia para recordar a Encarnação, interrompendo o trabalho da manhã para lembrar de quem você é filho e por quem trabalha."
-      }
+      "time": "12:00"
     },
     {
       "ref": "rosary",
       "tier": "essential",
       "schedule": { "type": "daily" },
-      "time": "18:00",
-      "note": {
-        "en-US": "The daily Marian devotion St. Josemaría called a powerful weapon — Our Lady's hand resting on the ordinary day.",
-        "pt-BR": "A devoção mariana diária que São Josemaria chamou de arma poderosa — a mão de Nossa Senhora pousada sobre o dia comum."
-      }
+      "time": "18:00"
     },
     {
       "ref": "contemplation-of-the-mysteries",
       "tier": "essential",
       "schedule": { "type": "daily" },
-      "time": "18:20",
-      "note": {
-        "en-US": "The mysteries today's Rosary leaves out, contemplated through the day.",
-        "pt-BR": "Os mistérios que o Terço de hoje não reza, contemplados ao longo do dia."
-      }
+      "time": "18:20"
     },
     {
       "ref": "visit-blessed-sacrament",
       "tier": "essential",
       "schedule": { "type": "daily" },
-      "time": "13:30",
-      "note": {
-        "en-US": "A brief stop before the Tabernacle in the midst of errands and work — a son returning, even for a moment, to his Father's house.",
-        "pt-BR": "Uma breve parada diante do Sacrário em meio às tarefas e ao trabalho — um filho que volta, mesmo por um instante, à casa do Pai."
-      }
+      "time": "13:30"
     },
     {
       "ref": "particular-examination",
       "tier": "essential",
       "schedule": { "type": "daily" },
-      "time": "13:45",
-      "note": {
-        "en-US": "Right after the visit, two or three minutes on the one point settled with your director — the predominant defect to uproot or the virtue to win — counting the morning's falls and setting a purpose for the afternoon.",
-        "pt-BR": "Logo depois da visita, dois ou três minutos sobre o único ponto combinado com o seu diretor — o defeito dominante a arrancar ou a virtude a conquistar —, contando as quedas da manhã e fazendo um propósito para a tarde."
-      }
+      "time": "13:45"
     },
     {
       "ref": "examination-of-conscience",
       "tier": "essential",
       "schedule": { "type": "daily" },
-      "time": "22:00",
-      "note": {
-        "en-US": "A few minutes before bed to go over the day before God: to give thanks, ask pardon and make a resolution for tomorrow.",
-        "pt-BR": "Poucos minutos antes de deitar para rever o dia diante de Deus: agradecer, pedir perdão e fazer um propósito para amanhã."
-      }
+      "time": "22:00"
     },
     {
       "ref": "confession",
       "tier": "essential",
       "schedule": { "type": "days-of-week", "days": [6] },
-      "time": "10:00",
-      "note": {
-        "en-US": "Frequent sacramental confession, the weekly washing that keeps a soul pursuing sanctity in the world honest and clean.",
-        "pt-BR": "A confissão sacramental frequente, a lavagem semanal que mantém íntegra e limpa a alma que busca a santidade no mundo."
-      }
+      "time": "10:00"
     },
     {
       "ref": "hail-holy-queen",
       "tier": "essential",
       "schedule": { "type": "days-of-week", "days": [6] },
-      "time": "18:15",
-      "note": {
-        "en-US": "On Saturdays, the Hail Holy Queen, in honour of Our Lady.",
-        "pt-BR": "Aos sábados, a Salve Rainha, em honra de Nossa Senhora."
-      }
+      "time": "18:15"
     },
     {
       "ref": "saturday-mortification-opus-dei",
       "tier": "essential",
       "schedule": { "type": "days-of-week", "days": [6] },
-      "time": "16:00",
-      "note": {
-        "en-US": "On Saturdays, a mortification offered in honour of Our Lady.",
-        "pt-BR": "Aos sábados, uma mortificação oferecida em honra de Nossa Senhora."
-      }
+      "time": "16:00"
     },
     {
       "ref": "preces-opus-dei",
       "tier": "essential",
       "schedule": { "type": "daily" },
-      "time": "08:00",
-      "note": {
-        "en-US": "The vocal prayers of the Work, prayed each day — a litany that binds the member to the whole of Opus Dei, to the Church, the Pope, and the souls entrusted to its apostolate.",
-        "pt-BR": "As orações vocais da Obra, rezadas a cada dia — uma ladainha que une o membro a todo o Opus Dei, à Igreja, ao Papa e às almas confiadas ao seu apostolado."
-      }
+      "time": "08:00"
     }
   ],
   "customs": [
@@ -184,81 +120,49 @@
       "ref": "thanksgiving-after-communion",
       "tier": "ideal",
       "schedule": { "type": "daily" },
-      "time": "07:25",
-      "note": {
-        "en-US": "A few minutes after Communion, alone with the Lord just received.",
-        "pt-BR": "Alguns minutos depois da Comunhão, a sós com o Senhor que se acaba de receber."
-      }
+      "time": "07:25"
     },
     {
       "ref": "mortification-for-the-father",
       "tier": "ideal",
       "schedule": { "type": "daily" },
-      "time": "08:30",
-      "note": {
-        "en-US": "A small, concrete mortification, offered for the Father and his intentions.",
-        "pt-BR": "Uma mortificação pequena e concreta, oferecida pelo Padre e por suas intenções."
-      }
+      "time": "08:30"
     },
     {
       "ref": "three-hail-marys-opus-dei",
       "tier": "ideal",
       "schedule": { "type": "daily" },
-      "time": "22:30",
-      "note": {
-        "en-US": "Three Hail Marys before sleep, asking Our Lady for the gift of holy purity to guard the day just ended and the one to come.",
-        "pt-BR": "Três Ave-Marias antes de dormir, pedindo a Nossa Senhora o dom da santa pureza para guardar o dia que termina e o que há de vir."
-      }
+      "time": "22:30"
     },
     {
       "ref": "holy-water-opus-dei",
       "tier": "ideal",
       "schedule": { "type": "daily" },
-      "time": "22:35",
-      "note": {
-        "en-US": "On going to bed, the sign of the cross with holy water, the night placed under Our Lady's protection.",
-        "pt-BR": "Ao deitar, o sinal da cruz com água benta, pondo a noite sob a proteção de Nossa Senhora."
-      }
+      "time": "22:35"
     },
     {
       "ref": "memorare",
       "tier": "ideal",
       "schedule": { "type": "daily" },
-      "time": "07:40",
-      "note": {
-        "en-US": "The Memorare each morning, entrusting the day to Our Lady.",
-        "pt-BR": "O Lembrai-vos a cada manhã, confiando o dia a Nossa Senhora."
-      }
+      "time": "07:40"
     },
     {
       "ref": "psalm-2",
       "tier": "ideal",
       "schedule": { "type": "days-of-week", "days": [2] },
-      "time": "06:30",
-      "note": {
-        "en-US": "On Tuesdays, the second Psalm: the nations rage, and the Son is given them as his inheritance.",
-        "pt-BR": "Às terças, o Salmo 2: as nações se agitam, e ao Filho são dadas em herança."
-      }
+      "time": "06:30"
     },
     {
       "ref": "adoro-te-devote",
       "tier": "ideal",
       "schedule": { "type": "days-of-week", "days": [4] },
-      "time": "06:30",
-      "note": {
-        "en-US": "On Thursdays, the day of the Last Supper, the hymn of St Thomas to Christ hidden in the Host.",
-        "pt-BR": "Às quintas, dia da Última Ceia, o hino de Santo Tomás a Cristo escondido na Hóstia."
-      }
+      "time": "06:30"
     },
     {
       "ref": "athanasian-creed",
       "tier": "ideal",
       "schedule": { "type": "nth-weekday", "n": [3], "day": 0 },
-      "time": "08:00",
-      "note": {
-        "en-US": "Once a month, the Athanasian Creed, the faith in the Trinity confessed at length.",
-        "pt-BR": "Uma vez por mês, o Símbolo Atanasiano, a fé na Trindade confessada por extenso."
-      }
+      "time": "08:00"
     },
     {
       "ref": "trisagion-triduum",
@@ -269,11 +173,7 @@
         "startDate": "",
         "standing": true
       },
-      "time": "19:30",
-      "note": {
-        "en-US": "The Angelic Trisagion on the three days before Trinity Sunday, in praise of the Most Holy Trinity.",
-        "pt-BR": "O Triságio Angélico nos três dias antes do Domingo da Trindade, em louvor da Santíssima Trindade."
-      }
+      "time": "19:30"
     },
     {
       "ref": "immaculate-conception-novena",
@@ -284,21 +184,13 @@
         "startDate": "",
         "standing": true
       },
-      "time": "07:45",
-      "note": {
-        "en-US": "The nine days that prepare the feast of the Immaculate Conception on 8 December.",
-        "pt-BR": "Os nove dias que preparam a festa da Imaculada Conceição, a 8 de dezembro."
-      }
+      "time": "07:45"
     },
     {
       "ref": "te-deum",
       "tier": "ideal",
       "schedule": { "type": "yearly", "dates": ["02-14", "10-02", "11-28", "12-31"] },
-      "time": "19:30",
-      "note": {
-        "en-US": "Thanksgiving on the Work's anniversaries, 14 February, 2 October and 28 November, and on the last day of the year.",
-        "pt-BR": "Ação de graças nos aniversários da Obra, 14 de fevereiro, 2 de outubro e 28 de novembro, e no último dia do ano."
-      }
+      "time": "19:30"
     }
   ],
   "collections": ["collection/opus-dei", "collection/mental-prayer"]
