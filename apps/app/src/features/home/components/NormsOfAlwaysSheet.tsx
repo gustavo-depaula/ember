@@ -20,7 +20,7 @@ export function NormsOfAlwaysSheet() {
   const now = normAt(useMinuteOfDay())
 
   return (
-    <NativeSheet sheet={sheet} fraction={0.7}>
+    <NativeSheet sheet={sheet} fraction={0.9}>
       {({ scroll, height }) => (
         <YStack paddingTop="$xl" gap="$sm" height={height}>
           <YStack paddingHorizontal="$lg" gap="$xs">
@@ -63,7 +63,7 @@ function NormRow({ norm, current }: { norm: NormOfAlways; current: boolean }) {
           flex={1}
           fontFamily="$heading"
           fontSize="$4"
-          color={current ? '$accent' : '$color'}
+          color={current ? '$colorMutedBlue' : '$color'}
           accessibilityLabel={current ? `${name}, ${t('home.normsOfAlways.now')}` : name}
         >
           {name}
@@ -73,7 +73,7 @@ function NormRow({ norm, current }: { norm: NormOfAlways; current: boolean }) {
             fontFamily="$heading"
             fontSize="$1"
             letterSpacing={2}
-            color="$accent"
+            color="$colorMutedBlue"
             textTransform="uppercase"
           >
             {t('home.normsOfAlways.now')}
