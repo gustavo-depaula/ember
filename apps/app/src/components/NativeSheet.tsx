@@ -44,7 +44,7 @@ export function NativeSheet({
   /** Part-way up, the screen behind stays in use: it scrolls and takes taps, undimmed. */
   letsThrough?: boolean
   children: (state: {
-    scroll: { scrollEnabled: boolean } & ReturnType<typeof pullDown>
+    scroll: { scrollEnabled: boolean; scrollsToTop?: boolean } & ReturnType<typeof pullDown>
     height: number
     bodyShown: boolean
   }) => ReactElement
@@ -73,6 +73,7 @@ export function NativeSheet({
   // back down part-way, where the native drag takes over.
   const scroll = {
     scrollEnabled: expanded,
+    scrollsToTop: expanded,
     ...pullDown(() => sheet.store.setState({ detent: 0 })),
   }
 

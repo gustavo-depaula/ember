@@ -59,6 +59,7 @@ export function ReaderFrame({
         justifyContent="space-between"
       >
         <ScrollView
+          scrollsToTop={false}
           style={{ flexGrow: 0, width: leftRail }}
           contentContainerStyle={railStyle}
           contentInsetAdjustmentBehavior="never"
@@ -70,6 +71,7 @@ export function ReaderFrame({
           <FrameWidth width={middle}>{children}</FrameWidth>
         </YStack>
         <ScrollView
+          scrollsToTop={false}
           style={{ flexGrow: 0, width: rightRail }}
           contentContainerStyle={railStyle}
           contentInsetAdjustmentBehavior="never"

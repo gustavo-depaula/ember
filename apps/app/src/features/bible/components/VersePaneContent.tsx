@@ -258,6 +258,7 @@ export function PaneKinds({
       <ScrollView
         ref={pagesRef}
         horizontal
+        scrollsToTop={false}
         pagingEnabled
         showsHorizontalScrollIndicator={false}
         contentOffset={{ x: page * width, y: 0 }}
@@ -273,6 +274,8 @@ export function PaneKinds({
             <ScrollView
               // A new verse opens at its beginning, not where the last was left.
               key={`${bookId}-${chapter}-${verse}-${id}`}
+              // The sheet stands over a chapter still in use, which takes the tap.
+              scrollsToTop={false}
               style={{ width }}
               contentContainerStyle={{
                 paddingHorizontal: 24,

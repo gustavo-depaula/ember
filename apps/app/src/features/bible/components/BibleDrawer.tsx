@@ -80,6 +80,7 @@ export function BibleDrawer({
         <View width={width}>
           <BooksPanel
             open={open}
+            inView={open && panel === 'books'}
             books={books}
             bookId={bookId}
             chapter={chapter}
@@ -91,6 +92,7 @@ export function BibleDrawer({
         <View width={width}>
           <EditionsPanel
             visible={panel === 'editions'}
+            inView={open && panel === 'editions'}
             bookId={bookId}
             chapter={chapter}
             onBack={() => setPanel('books')}
@@ -103,6 +105,7 @@ export function BibleDrawer({
 
 function BooksPanel({
   open,
+  inView,
   books,
   bookId,
   chapter,
@@ -111,6 +114,7 @@ function BooksPanel({
   onOpenReadingConfig,
 }: {
   open: boolean
+  inView: boolean
   books: Book[]
   bookId: string
   chapter: number
@@ -188,6 +192,8 @@ function BooksPanel({
       <View flex={1}>
         <ScrollView
           ref={scrollRef}
+          // Beside the page, off the screen, it would still claim the status-bar tap.
+          scrollsToTop={inView}
           flex={1}
           onScroll={handleScroll}
           scrollEventThrottle={64}
@@ -441,11 +447,13 @@ function PlaceList({
 
 function EditionsPanel({
   visible,
+  inView,
   bookId,
   chapter,
   onBack,
 }: {
   visible: boolean
+  inView: boolean
   bookId: string
   chapter: number
   onBack: () => void
@@ -537,7 +545,7 @@ function EditionsPanel({
         <ChevronLeft size={20} color={theme.colorSecondary.val} />
         <Typography variant="section-title">{t('bible.editions')}</Typography>
       </Pressable>
-      <ScrollView flex={1} showsVerticalScrollIndicator={false}>
+      <ScrollView flex={1} scrollsToTop={inView} showsVerticalScrollIndicator={false}>
         <YStack paddingHorizontal="$md" paddingBottom={tabBarClearance}>
           {languages.map((language) => (
             <YStack key={language} accessibilityRole="radiogroup">

@@ -87,6 +87,7 @@ export function EventsRow() {
       </Typography>
       <ScrollView
         horizontal
+        scrollsToTop={false}
         showsHorizontalScrollIndicator={false}
         style={{ marginHorizontal: -pagePadding }}
         contentContainerStyle={{ paddingHorizontal: pagePadding, paddingTop: 6, gap: 16 }}

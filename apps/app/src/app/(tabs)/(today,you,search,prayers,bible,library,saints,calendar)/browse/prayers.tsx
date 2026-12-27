@@ -281,6 +281,7 @@ function FacetRow({ allLabel, facets, labelFor, selected, onSelect }: FacetProps
   return (
     <ScrollView
       horizontal
+      scrollsToTop={false}
       showsHorizontalScrollIndicator={false}
       style={{ marginHorizontal: -24 }}
       contentContainerStyle={{ paddingHorizontal: 24, gap: 20 }}

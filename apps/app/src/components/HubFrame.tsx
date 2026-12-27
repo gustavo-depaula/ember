@@ -78,6 +78,7 @@ export function HubFrame({ index, children }: { index?: ReactNode; children: Rea
           }}
         >
           <ScrollView
+            scrollsToTop={false}
             contentContainerStyle={{ paddingBottom: insets.bottom + bottomClearance + pageGutter }}
             contentInsetAdjustmentBehavior="never"
             showsVerticalScrollIndicator={false}

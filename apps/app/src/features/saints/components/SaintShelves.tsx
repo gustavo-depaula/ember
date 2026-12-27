@@ -74,6 +74,7 @@ function Shelf({ row }: { row: ShelfRow }) {
         renderItem={renderItem}
         keyExtractor={(s) => s.id}
         horizontal
+        scrollsToTop={false}
         showsHorizontalScrollIndicator={false}
         contentContainerStyle={styles.row}
         initialNumToRender={4}

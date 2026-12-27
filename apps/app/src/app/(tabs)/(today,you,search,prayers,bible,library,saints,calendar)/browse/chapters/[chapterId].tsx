@@ -104,7 +104,7 @@ export default function ChapterReaderScreen() {
             </YStack>
           </XStack>
 
-          <ScrollView contentContainerStyle={{ paddingBottom: 48 }}>
+          <ScrollView scrollsToTop={false} contentContainerStyle={{ paddingBottom: 48 }}>
             <ManuscriptFrame contentPadding="$sm">
               <YStack gap="$lg" paddingVertical="$md" paddingHorizontal="$sm">
                 {sections.slice(0, visibleCount).map((primitive, i) => (

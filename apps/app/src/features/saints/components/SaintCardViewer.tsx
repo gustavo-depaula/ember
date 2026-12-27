@@ -103,6 +103,7 @@ export function SaintCardViewer({
         renderItem={renderItem}
         keyExtractor={(item) => item.id}
         horizontal
+        scrollsToTop={false}
         pagingEnabled
         showsHorizontalScrollIndicator={false}
         initialScrollIndex={initialIndex}

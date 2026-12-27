@@ -144,6 +144,7 @@ const SheetTabs = memo(function SheetTabs({
   return (
     <ScrollView
       horizontal
+      scrollsToTop={false}
       showsHorizontalScrollIndicator={false}
       style={{ flexGrow: 0 }}
       contentContainerStyle={{ paddingHorizontal: gutter, gap: 18 }}

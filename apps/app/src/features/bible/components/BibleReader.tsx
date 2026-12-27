@@ -782,6 +782,7 @@ export function BibleReader({ initialDrawerOpen = false }: { initialDrawerOpen?:
               <ScreenLayout scroll={false} modal>
                 <ScrollView
                   ref={scrollRef}
+                  scrollsToTop={!panelOpen}
                   showsVerticalScrollIndicator={false}
                   contentContainerStyle={{
                     flexGrow: 1,

@@ -57,6 +57,7 @@ export function FeaturedCarousel({
       {cardW > 0 && (
         <ScrollView
           horizontal
+          scrollsToTop={false}
           showsHorizontalScrollIndicator={false}
           // A fling glides across several cards at the normal rate, then comes
           // to rest on the nearest one.

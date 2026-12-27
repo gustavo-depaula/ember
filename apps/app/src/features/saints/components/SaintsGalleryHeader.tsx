@@ -81,6 +81,7 @@ export function SaintsGalleryHeader({
           </Typography>
           <ScrollView
             horizontal
+            scrollsToTop={false}
             showsHorizontalScrollIndicator={false}
             contentContainerStyle={styles.strip}
           >

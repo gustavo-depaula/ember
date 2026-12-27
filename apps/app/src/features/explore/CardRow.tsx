@@ -30,6 +30,7 @@ export function CardRow({ children, stretch }: { children: ReactNode; stretch?: 
   return (
     <ScrollView
       horizontal
+      scrollsToTop={false}
       showsHorizontalScrollIndicator={false}
       style={{ marginHorizontal: -24 }}
       contentContainerStyle={{

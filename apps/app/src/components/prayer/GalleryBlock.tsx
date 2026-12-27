@@ -211,6 +211,7 @@ function Carousel({
           renderItem={renderItem}
           keyExtractor={(_, index) => String(index)}
           horizontal
+          scrollsToTop={false}
           showsHorizontalScrollIndicator={false}
           snapToInterval={imageWidth + CAROUSEL_GAP}
           decelerationRate="fast"
@@ -345,6 +346,7 @@ function Row({
         data={items}
         keyExtractor={(_, index) => String(index)}
         horizontal
+        scrollsToTop={false}
         showsHorizontalScrollIndicator={false}
         snapToInterval={slideWidth + ROW_GAP}
         decelerationRate="fast"

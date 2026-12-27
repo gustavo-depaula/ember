@@ -27,6 +27,7 @@ Design reference: `docs/design/design-system.md`. Justified text: `docs/design/t
 
 - Read `e.nativeEvent` values synchronously inside the handler and close over them — never inside a `setState(prev => …)` updater or a deferred callback. RN nullifies the event when the handler returns: a fatal crash in release that jsdom's `fireEvent` cannot reproduce.
 - Render appearance that reflects state (fill, position, glyph visibility) as plain React style or children; give reanimated decoration only. `useAnimatedStyle` freezes its initial style at mount, and a NativeTabs reattach rebuilds the view from that snapshot.
+- One status-bar tap owner per screen: iOS scrolls to top only when a single on-screen scroll view has `scrollsToTop`, and React Native turns it on for all of them. Give every carousel, pager, rail, nested or off-screen scroller `scrollsToTop={false}`.
 - One keyboard owner per ScrollView: never combine `automaticallyAdjustKeyboardInsets` with a `KeyboardAvoidingView`.
 - Large display glyphs (versals, drop caps, cover initials) need a `lineHeight` of about 1.4× `fontSize`; iOS crops the glyph when `lineHeight` ≤ `fontSize`.
 - In expo-file-system's `File`/`Directory` API only `bytes()`, `text()`, `base64()` and `write()` are async (`writeSync()` is the blocking one). `delete()`, `create()`, `list()` and the `exists`/`size` getters are synchronous JSI calls — never loop over them unyielded, and download with `File.downloadFileAsync` so bytes never enter JS.

@@ -34,6 +34,7 @@ export function ReadingStamps() {
     // Bleeds to the screen's edges, so a tile slides off the glass and not into the margin.
     <ScrollView
       horizontal
+      scrollsToTop={false}
       showsHorizontalScrollIndicator={false}
       marginHorizontal={-screenMargin}
       contentContainerStyle={{ paddingHorizontal: screenMargin }}

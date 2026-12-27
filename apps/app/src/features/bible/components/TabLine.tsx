@@ -109,6 +109,7 @@ export function TabLine<Id extends string>({
       <ScrollView
         ref={lineRef}
         horizontal
+        scrollsToTop={false}
         showsHorizontalScrollIndicator={false}
         contentContainerStyle={{ paddingHorizontal: inset, gap: 20 }}
         accessibilityRole="tablist"

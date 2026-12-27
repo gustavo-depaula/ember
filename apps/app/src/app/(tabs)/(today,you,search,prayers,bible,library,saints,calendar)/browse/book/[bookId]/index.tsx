@@ -298,6 +298,7 @@ export default function BookDetailScreen() {
             }
           />
           <ScrollView
+            scrollsToTop={false}
             style={{
               position: 'absolute',
               top: 0,

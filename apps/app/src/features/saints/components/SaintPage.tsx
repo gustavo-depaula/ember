@@ -307,6 +307,8 @@ export const SaintPage = memo(function SaintPage({
     <View width={width} height={height} backgroundColor="$background">
       <Animated.ScrollView
         ref={scrollRef}
+        // The neighbouring saints are mounted to either side.
+        scrollsToTop={visible}
         onScroll={onScroll}
         scrollEventThrottle={16}
         showsVerticalScrollIndicator={false}
@@ -479,6 +481,7 @@ export const SaintPage = memo(function SaintPage({
           >
             <ScrollView
               horizontal
+              scrollsToTop={false}
               showsHorizontalScrollIndicator={false}
               contentContainerStyle={styles.chipsContent}
             >

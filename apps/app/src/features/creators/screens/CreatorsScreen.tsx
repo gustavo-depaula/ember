@@ -143,6 +143,7 @@ export function CreatorsScreen() {
         {/* Bleeds like the carousels, so the chips align with them. */}
         <ScrollView
           horizontal
+          scrollsToTop={false}
           showsHorizontalScrollIndicator={false}
           style={bleedScroll}
           contentContainerStyle={bleedContent(8)}
@@ -176,6 +177,7 @@ export function CreatorsScreen() {
               </XStack>
               <ScrollView
                 horizontal
+                scrollsToTop={false}
                 showsHorizontalScrollIndicator={false}
                 style={bleedScroll}
                 contentContainerStyle={bleedContent(14)}

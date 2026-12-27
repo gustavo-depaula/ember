@@ -128,6 +128,8 @@ export function WordStudy({
       {backTo ? <BackRow place={backTo} onPress={onBack} /> : undefined}
 
       <ScrollView
+        // The sheet stands over a chapter still in use, which takes the tap.
+        scrollsToTop={false}
         contentContainerStyle={{
           paddingHorizontal: 24,
           paddingTop: 8,

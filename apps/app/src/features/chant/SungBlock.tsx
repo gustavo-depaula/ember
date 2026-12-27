@@ -119,6 +119,7 @@ export function SungBlock({
           <ScrollView
             ref={pager}
             horizontal
+            scrollsToTop={false}
             pagingEnabled
             showsHorizontalScrollIndicator={false}
             // Laid out free of the clip once it has a height: a pager held in a box squeezes its

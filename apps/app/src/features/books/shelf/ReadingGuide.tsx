@@ -71,6 +71,7 @@ export function GuideSectionView({ section }: { section: GuideSection }) {
         width > 0 && (
           <ScrollView
             horizontal
+            scrollsToTop={false}
             showsHorizontalScrollIndicator={false}
             snapToInterval={column + 12}
             decelerationRate="fast"
