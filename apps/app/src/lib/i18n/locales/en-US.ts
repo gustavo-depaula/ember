@@ -2015,6 +2015,7 @@ export default {
     openProgram: 'Open the program',
     dateFormat: 'MMMM d',
     dayDateFormat: 'EEEE, MMMM d',
+    daysFromTo: '{{count}} days · {{from}} to {{to}}',
     durationDays: '{{count}}-day program',
     durationMonths: '{{count}}-month devotion',
     occurrenceOf: '{{occurrence}} of {{total}}',

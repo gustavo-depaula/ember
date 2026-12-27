@@ -32,6 +32,7 @@ export function AddSheet({
   title,
   schedule,
   time,
+  ownDays,
   onConfirm,
 }: {
   open: boolean
@@ -40,6 +41,8 @@ export function AddSheet({
   schedule: Schedule
   /** Absent for a practice that suggests no hour. */
   time?: string
+  /** The days of a program, which keeps its own: told, not asked. */
+  ownDays?: string
   onConfirm: (when: { schedule: Schedule; time: string }) => void
 }) {
   const { t, i18n } = useTranslation()
@@ -78,10 +81,18 @@ export function AddSheet({
       ) : null}
       <DayThread time={draft.time} onChange={setTime} />
       <Hairline />
-      <DaysField draft={draft} setDraft={setDraft} />
+      {ownDays ? (
+        <YStack alignItems="center" paddingVertical="$md">
+          <Typography tone="muted" textAlign="center">
+            {ownDays}
+          </Typography>
+        </YStack>
+      ) : (
+        <DaysField draft={draft} setDraft={setDraft} />
+      )}
       <Hairline />
       <SheetAction
-        label={t('rule.add')}
+        label={ownDays ? t('program.join') : t('rule.add')}
         disabled={!isValid(draft)}
         onPress={() =>
           onConfirm({ schedule: scheduleOf(draft, schedule.seasons), time: draft.time })

@@ -1,7 +1,9 @@
 import { useMutation } from '@tanstack/react-query'
-import { format } from 'date-fns'
+import { addDays, format, parseISO } from 'date-fns'
 import { useRouter } from 'expo-router'
+import type { TFunction } from 'i18next'
 import { useMemo, useState } from 'react'
+import { useTranslation } from 'react-i18next'
 
 import { findGroupMemberInSet } from '@/content/resolver'
 import type { PracticeManifest } from '@/content/types'
@@ -22,15 +24,18 @@ import { defaultSlotOf, nextHalfHour } from '@/features/plan-of-life/defaultSlot
 import { autoPinForPlan, resyncReminders } from '@/features/plan-of-life/hooks'
 import { type JoiningHour, joinOffice, officeHours } from '@/features/plan-of-life/offices'
 import { selectEnrollmentSchedule } from '@/features/plan-of-life/program'
+import { scheduleDaysLabel } from '@/features/plan-of-life/ruleString'
 import { normalizeSchedule, parseSchedule, type Schedule } from '@/features/plan-of-life/schedule'
 import { localizeContent } from '@/lib/i18n'
+import { formatLocalized } from '@/lib/i18n/dateLocale'
 
 /**
  * A practice's place in the plan of life: whether it (or a sibling variant) is
  * already there, and how to add it. Adding opens `<PracticePlanEditor>`, which
  * asks the days and hour it joins with, or which hours of an office; nothing
- * is written until it is confirmed. A program keeps its own days, so adding it enrolls it and opens its day list — unless that
- * page is where it was added from (`openOnBegin: false`).
+ * is written until it is confirmed. A program keeps its own days, so it is asked
+ * only the hour; once enrolled its day list opens — unless that page is where it
+ * was added from (`openOnBegin: false`).
  */
 export function usePracticePlan(
   manifest: PracticeManifest | undefined,
@@ -130,45 +135,58 @@ export function usePracticePlan(
   // own days of the month, has no start to choose.
   // `standing` joins it for every time the calendar brings it round; otherwise
   // a program dated by a rule is joined for the one round beginning `startDate`.
-  function beginProgram(
+  function enrollment(
     program: NonNullable<PracticeManifest['program']>,
     startDate?: string,
     standing = false,
-  ) {
-    const onSuccess = async () => {
-      await createProgramCursor(planId)
-      if (openOnBegin) openProgram()
-    }
+  ): Schedule {
     const enrolled = selectEnrollmentSchedule(
       program.progressPolicy,
       normalizeSchedule(slotDefaults?.schedule ?? { type: 'daily' }),
       program.totalDays,
       startDate ?? format(new Date(), 'yyyy-MM-dd'),
     )
-    const schedule: Schedule = {
+    return {
       ...enrolled,
       ...(standing ? { standing: true } : {}),
       ...(enrolled.type === 'ember-days' && !standing ? { only: startDate } : {}),
+    }
+  }
+
+  function beginProgram(schedule: Schedule, time: string) {
+    const data = { schedule: JSON.stringify(schedule), time }
+    const onSuccess = async () => {
+      await createProgramCursor(planId)
+      if (openOnBegin) openProgram()
     }
     // A program begun before left its slot behind: it takes the program's
     // calendar as it's switched on. Left on its old rule, a novena's days would
     // only advance by prayers, and a day missed would never show.
     if (firstSlot) {
       updateSlot.mutate(
-        { id: firstSlot.id, data: { schedule: JSON.stringify(schedule) } },
+        { id: firstSlot.id, data },
         { onSuccess: () => enableSlots.mutate(planId, { onSuccess }) },
       )
       return
     }
-    createPractice.mutate(
-      { id: planId, slot: { ...ownSlot, schedule: JSON.stringify(schedule) } },
-      { onSuccess },
-    )
+    createPractice.mutate({ id: planId, slot: { ...ownSlot, ...data } }, { onSuccess })
   }
 
   function addToPlan({ startDate, standing }: { startDate?: string; standing?: boolean } = {}) {
     if (!planId || !manifest) return
-    if (manifest.program) return beginProgram(manifest.program, startDate, standing)
+    const { program } = manifest
+    if (program) {
+      // Its days are the program's own; only the hour is asked.
+      const schedule = enrollment(program, startDate, standing)
+      setAsking({
+        kind: 'when',
+        schedule,
+        time: firstSlot?.time ?? ownSlot.time,
+        programLength: program.totalDays,
+        add: ({ time }) => beginProgram(schedule, time),
+      })
+      return setOpen(true)
+    }
     // Several times of its own, set up before, come back as they were.
     const hasHours = slots.some((s) => s.pins)
     if (slots.length > 1 && !hasHours) return enableSlots.mutate(planId)
@@ -191,7 +209,14 @@ export function usePracticePlan(
 
 type When = { schedule: Schedule; time: string }
 type Asking =
-  | { kind: 'when'; schedule: Schedule; time?: string; add: (when: When) => void }
+  | {
+      kind: 'when'
+      schedule: Schedule
+      time?: string
+      /** How many days a program has; absent for any other practice. */
+      programLength?: number
+      add: (when: When) => void
+    }
   | {
       kind: 'hours'
       schedule: Schedule
@@ -199,8 +224,21 @@ type Asking =
       add: (joining: { schedule: Schedule; hours: JoiningHour[] }) => void
     }
 
-/** Asks how a practice joins the rule: its days and hour, or an office's hours. */
+/** A program's days as its sheet tells them: its dates when it has them, else its length and rule. */
+function programDays(schedule: Schedule, count: number, t: TFunction): string {
+  if (schedule.type === 'fixed-program') {
+    const start = parseISO(schedule.startDate)
+    const say = (date: Date) => formatLocalized(date, t('program.dateFormat'))
+    return t('program.daysFromTo', { count, from: say(start), to: say(addDays(start, count - 1)) })
+  }
+  const monthly = schedule.type === 'nth-weekday' || schedule.type === 'day-of-month'
+  const length = t(monthly ? 'program.durationMonths' : 'program.durationDays', { count })
+  return [length, scheduleDaysLabel(schedule, t)].filter(Boolean).join(' · ')
+}
+
+/** Asks how a practice joins the rule: its days and hour, a program's hour, or an office's hours. */
 export function PracticePlanEditor({ plan }: { plan: ReturnType<typeof usePracticePlan> }) {
+  const { t } = useTranslation()
   const { asking } = plan
   if (!asking) return undefined
   const sheet = {
@@ -224,6 +262,9 @@ export function PracticePlanEditor({ plan }: { plan: ReturnType<typeof usePracti
     <AddSheet
       {...sheet}
       time={asking.time}
+      ownDays={
+        asking.programLength ? programDays(asking.schedule, asking.programLength, t) : undefined
+      }
       onConfirm={(when) => {
         asking.add(when)
         plan.closeAsking()
