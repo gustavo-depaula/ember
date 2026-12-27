@@ -47,13 +47,21 @@ vi.mock('@/lib/backupFile', () => ({
 const { default: relayApp } = (await import('../../../../../relay/src/app' as string)) as {
   default: { request: (path: string, init: RequestInit, env: unknown) => Promise<Response> }
 }
+const { graceDays, purgeDeleted } = (await import(
+  '../../../../../relay/src/support' as string
+)) as { graceDays: number; purgeDeleted: (db: unknown, now: number) => Promise<void> }
 
 // D1's statement API over better-sqlite3: the same SQL engine the relay runs on.
 function fakeD1() {
   const db = new Database(':memory:')
   const prepare = (sql: string) => {
-    const run = (params: unknown[]) => {
+    // better-sqlite3 takes numbered parameters (`?1`) by name, where D1 takes them in order.
+    const numbered = /\?\d/.test(sql)
+    const run = (values: unknown[]) => {
       const statement = db.prepare(sql)
+      const params = numbered
+        ? [Object.fromEntries(values.map((value, i) => [i + 1, value]))]
+        : values
       if (statement.reader) return { results: statement.all(...params), meta: { changes: 0 } }
       return { results: [], meta: { changes: statement.run(...params).changes } }
     }
@@ -234,15 +242,22 @@ describe('an account on two devices', () => {
     expect(useSync.getState().account).toBeUndefined()
     expect(shelf()).toEqual(['book/mine'])
     expect(useEventStore.getState().devices.size).toBe(0)
-    expect(d1.raw.prepare('SELECT count(*) AS n FROM events').get()).toEqual({ n: 0 })
     await on(laptop)
     await sync()
     expect(erased.times).toBe(1)
 
+    // The relay holds the log for the grace period, so a mistake can be undone, then drops it.
+    const held = () => d1.raw.prepare('SELECT count(*) AS n FROM events').get()
+    const dayMs = 86_400_000
+    await purgeDeleted(d1, Date.now() + (graceDays - 1) * dayMs)
+    expect(held()).toEqual({ n: 2 })
+    await purgeDeleted(d1, Date.now() + graceDays * dayMs)
+    expect(held()).toEqual({ n: 0 })
+
     // Starting again later takes the whole log up, not just what is new.
     await on(phone)
     await startAccount()
-    expect(d1.raw.prepare('SELECT count(*) AS n FROM events').get()).toEqual({ n: 2 })
+    expect(held()).toEqual({ n: 2 })
   })
 
   it('kept only here, with a sync starting the moment the account is gone: still not erased', async () => {
