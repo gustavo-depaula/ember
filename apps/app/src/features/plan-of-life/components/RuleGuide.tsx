@@ -41,8 +41,8 @@ import { pageGutter } from '@/lib/layout'
 import { useAddSlot, useCreatePractice, usePractice, useSlotsForPractice } from '../hooks'
 import { type GuideEntry, type GuideTier, keepsDays, ruleGuide } from '../ruleGuide'
 import { beadRadius, formatSlotTime, hourHue, slotDaysLabel } from '../ruleString'
+import { AddSheet } from './AddSheet'
 import { openPlanSheet } from './PlanSheet'
-import { WhenSheet } from './RuleSheets'
 
 type Report = (key: string, added: boolean) => void
 
@@ -226,8 +226,6 @@ function PracticeRow({
   const plan = usePracticePlan(manifest, { openOnBegin: false })
   const slot = useSlotsForPractice(plan.planPracticeId).find((s) => s.enabled === 1)
   useReport(entry.key, plan.isInPlan, report)
-  // The days-and-hour sheet mounts on first asking and stays, so it can close.
-  const asked = useStays(!!plan.asking)
   if (!manifest) return undefined
   const name = localizeContent(manifest.name)
 
@@ -247,7 +245,7 @@ function PracticeRow({
         }
         addLabel={t('a11y.addToRule', { name })}
       />
-      {asked && <PracticePlanEditor plan={plan} />}
+      <PracticePlanEditor plan={plan} />
     </>
   )
 }
@@ -293,13 +291,12 @@ function MassRow({
         addLabel={t('a11y.addToRule', { name })}
       />
       {asked && (
-        <WhenSheet
+        <AddSheet
           open={asking}
           onClose={() => setAsking(false)}
-          title={t('rule.addToRule')}
+          title={name}
           schedule={{ type: 'days-of-week', days }}
           time={days.includes(0) ? '10:00' : '07:00'}
-          confirmLabel={t('rule.add')}
           onConfirm={({ schedule, time }) => {
             const tier: Tier = days.includes(0) ? 'essential' : 'ideal'
             const data = { tier, time, schedule: JSON.stringify(schedule) }

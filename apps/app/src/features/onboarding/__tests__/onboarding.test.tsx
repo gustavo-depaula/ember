@@ -210,11 +210,10 @@ describe('growing', () => {
   it('adds from the real rule page and carries confession and the Stations to reminders', async () => {
     const { screen, user } = await boot()
     await user.click(await screen.findByTestId('onboarding-reason-grow'))
-    await user.click(await screen.findByRole('button', { name: /Add Confession to your rule/ }))
-    await user.click(await screen.findByRole('button', { name: /Add .*Stations.* to your rule/ }))
-    await user.click(
-      await screen.findByRole('button', { name: /Add .*Examination.* to your rule/ }),
-    )
+    for (const name of [/Add Confession to/, /Add .*Stations.* to/, /Add .*Examination.* to/]) {
+      await user.click(await screen.findByRole('button', { name }))
+      await user.click(await screen.findByRole('button', { name: 'Add' }))
+    }
     await user.click(await screen.findByTestId('rule-guide-continue'))
     await expect.poll(currentPath).toBe('/onboarding/reminders')
 

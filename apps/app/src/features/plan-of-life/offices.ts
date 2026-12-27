@@ -1,10 +1,18 @@
 import { getHourSelect } from '@/content/pins'
 import { loadFlow } from '@/content/resolver'
 import { useEventStore } from '@/db/events'
-import { createPracticeWithSlots, deleteSlot } from '@/db/repositories'
+import {
+  createPracticeWithSlots,
+  deleteSlot,
+  getSlotsForPractice,
+  unarchivePractice,
+  updateSlots,
+} from '@/db/repositories'
+import type { Tier } from '@/db/schema'
 
 import { planSlots } from './due'
 import { resyncReminders } from './hooks'
+import type { Schedule } from './schedule'
 
 /**
  * The Offices kept hour by hour, each a practice whose flow picks its hour.
@@ -76,4 +84,52 @@ export async function setOfficeHours(practiceId: string, hourIds: readonly strin
   }
   resyncReminders()
   return keys
+}
+
+export type JoiningHour = { id: string; time: string }
+
+/**
+ * Brings an Office into the plan with these hours. One that was in it before
+ * keeps its slots, and with them what was prayed: a chosen hour takes its old
+ * slot back at the new time and days, and the rest stay switched off.
+ */
+export async function joinOffice(
+  practiceId: string,
+  { hours, schedule, tier }: { hours: JoiningHour[]; schedule: Schedule; tier: Tier },
+) {
+  const as = getHourSelect(await loadFlow(practiceId))?.as
+  if (!as) throw new Error(`${practiceId} has no hours`)
+  const before = getSlotsForPractice(practiceId)
+  const days = JSON.stringify(schedule)
+  const free = new Set(before)
+  const placed = hours.map((hour) => {
+    // A slot with no hour of its own, from before offices had them, becomes the first new one.
+    const slot =
+      before.find((s) => free.has(s) && s.pins?.[as] === hour.id) ??
+      before.find((s) => free.has(s) && !s.pins)
+    if (slot) free.delete(slot)
+    return { hour, slot }
+  })
+  const added = placed.filter(({ slot }) => !slot).map(({ hour }) => hour)
+  // Unarchiving switches every slot on, so what each becomes is written after it.
+  if (added.length)
+    await createPracticeWithSlots(
+      { id: practiceId, activeVariant: practiceId },
+      added.map((h) => ({ tier, time: h.time, schedule: days, pins: { [as]: h.id } })),
+    )
+  else if (useEventStore.getState().practices.get(practiceId)?.archived)
+    await unarchivePractice(practiceId)
+  await updateSlots([
+    ...placed.flatMap(({ hour, slot }) =>
+      slot
+        ? [
+            {
+              id: slot.id,
+              data: { enabled: 1, time: hour.time, schedule: days, pins: { [as]: hour.id } },
+            },
+          ]
+        : [],
+    ),
+    ...[...free].map((s) => ({ id: s.id, data: { enabled: 0 } })),
+  ])
 }

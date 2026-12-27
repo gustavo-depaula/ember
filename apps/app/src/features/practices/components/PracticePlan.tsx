@@ -1,31 +1,35 @@
+import { useMutation } from '@tanstack/react-query'
 import { format } from 'date-fns'
 import { useRouter } from 'expo-router'
 import { useMemo, useState } from 'react'
-import { useTranslation } from 'react-i18next'
 
-import { getHourSlots } from '@/content/pins'
-import { findGroupMemberInSet, loadFlow } from '@/content/resolver'
+import { findGroupMemberInSet } from '@/content/resolver'
 import type { PracticeManifest } from '@/content/types'
 import { useEventStore } from '@/db/events'
-import { createProgramCursor, getPractice, getSlotsForPractice } from '@/db/repositories'
-import type { Tier } from '@/db/schema'
+import { createProgramCursor } from '@/db/repositories'
 import {
   useCreatePractice,
   useEnableSlotsForPractice,
   useSlotsForPractice,
-  useUnarchivePractice,
   useUpdateSlot,
 } from '@/features/plan-of-life'
-import { WhenSheet } from '@/features/plan-of-life/components/RuleSheets'
-import { defaultSlotOf } from '@/features/plan-of-life/defaultSlot'
+import {
+  AddHoursSheet,
+  AddSheet,
+  type OfferedHour,
+} from '@/features/plan-of-life/components/AddSheet'
+import { defaultSlotOf, nextHalfHour } from '@/features/plan-of-life/defaultSlot'
+import { autoPinForPlan, resyncReminders } from '@/features/plan-of-life/hooks'
+import { type JoiningHour, joinOffice, officeHours } from '@/features/plan-of-life/offices'
 import { selectEnrollmentSchedule } from '@/features/plan-of-life/program'
 import { normalizeSchedule, parseSchedule, type Schedule } from '@/features/plan-of-life/schedule'
+import { localizeContent } from '@/lib/i18n'
 
 /**
  * A practice's place in the plan of life: whether it (or a sibling variant) is
- * already there, and how to add it. Every time in the rule has an hour: one
- * the practice suggests is taken as is, otherwise `<PracticePlanEditor>` asks
- * for it. Adding a program enrolls it and opens its day list — unless that
+ * already there, and how to add it. Adding opens `<PracticePlanEditor>`, which
+ * asks the days and hour it joins with, or which hours of an office; nothing
+ * is written until it is confirmed. A program keeps its own days, so adding it enrolls it and opens its day list — unless that
  * page is where it was added from (`openOnBegin: false`).
  */
 export function usePracticePlan(
@@ -54,35 +58,71 @@ export function usePracticePlan(
   const createPractice = useCreatePractice()
   const updateSlot = useUpdateSlot()
   const enableSlots = useEnableSlotsForPractice()
-  const unarchivePractice = useUnarchivePractice()
   const [asking, setAsking] = useState<Asking>()
+  // The sheet slides away with what it was asking still on it.
+  const [open, setOpen] = useState(false)
+
+  const join = useMutation({
+    mutationFn: (joining: Parameters<typeof joinOffice>[1]) => joinOffice(planId, joining),
+    onSuccess: () => {
+      resyncReminders()
+      autoPinForPlan(planId)
+    },
+  })
+
+  // An office asks which of its hours; any other practice, its days and hour.
+  const ask = useMutation({
+    mutationFn: () => officeHours(planId),
+    onSuccess: (hours) => {
+      const kept = slots.find((s) => s.pins) ?? firstSlot
+      const schedule = kept
+        ? parseSchedule(kept.schedule)
+        : normalizeSchedule(slotDefaults?.schedule ?? { type: 'daily' })
+      const tier = kept?.tier ?? ownSlot.tier
+      if (hours.length > 0) {
+        setAsking({
+          kind: 'hours',
+          schedule,
+          hours: hours.map((h) => {
+            const before = slots.find((s) => s.pins?.[h.as] === h.id)
+            return {
+              id: h.id,
+              label: h.label,
+              time: before?.time ?? h.time ?? nextHalfHour(),
+              kept: !!before,
+            }
+          }),
+          add: (joining) => join.mutate({ ...joining, tier }),
+        })
+      } else {
+        setAsking({
+          kind: 'when',
+          schedule,
+          time: firstSlot?.time ?? ownSlot.time,
+          add: (when) => {
+            const data = { schedule: JSON.stringify(when.schedule), time: when.time }
+            if (!firstSlot)
+              return createPractice.mutate({
+                id: planId,
+                activeVariant: planId,
+                slot: { ...ownSlot, ...data },
+              })
+            updateSlot.mutate(
+              { id: firstSlot.id, data },
+              { onSuccess: () => enableSlots.mutate(planId) },
+            )
+          },
+        })
+      }
+      setOpen(true)
+    },
+  })
 
   const slotDefaults = manifest?.defaults?.slots?.[0]
   const ownSlot = defaultSlotOf(manifest)
-  const suggestedTime = ownSlot.time
-
-  // An office arrives with every hour listed, each its own row to switch off.
-  // Resolves false for any other practice, which the caller adds as one slot.
-  async function addHours(id: string, base: { tier: Tier; schedule: string }) {
-    const hours = getHourSlots(await loadFlow(id)).map((h) => ({ ...base, ...h }))
-    if (hours.length === 0) return false
-    // A practice taken out of the plan keeps its slot, switched off; unpinned,
-    // it becomes the first hour rather than a stray "whole office" row.
-    const kept = getSlotsForPractice(id).find((s) => !s.pins && s.enabled === 0)
-    const [first, ...rest] = hours
-    if (kept) updateSlot.mutate({ id: kept.id, data: { ...first, enabled: 1 } })
-    createPractice.mutate({ id, activeVariant: id, slots: kept ? rest : hours })
-    return true
-  }
 
   function openProgram() {
     router.push({ pathname: '/practices/[manifestId]/program', params: { manifestId: planId } })
-  }
-
-  // With the practice's own hour, or after asking for one.
-  function withTime(schedule: Schedule, fields: Asking['fields'], add: (a: When) => void) {
-    if (suggestedTime) return add({ schedule, time: suggestedTime })
-    setAsking({ schedule, fields, add })
   }
 
   // `startDate` is the day a program kept to the calendar begins — ahead of
@@ -129,29 +169,10 @@ export function usePracticePlan(
   function addToPlan({ startDate, standing }: { startDate?: string; standing?: boolean } = {}) {
     if (!planId || !manifest) return
     if (manifest.program) return beginProgram(manifest.program, startDate, standing)
-    const practice = getPractice(planId)
-    if (practice?.archived) return unarchivePractice.mutate(planId)
-
-    // An office's hours set up before come back as they were.
-    if (firstSlot && (slots.length > 1 || firstSlot.pins)) return enableSlots.mutate(planId)
-    const schedule = firstSlot
-      ? parseSchedule(firstSlot.schedule)
-      : normalizeSchedule(slotDefaults?.schedule ?? { type: 'daily' })
-    const base = { tier: firstSlot?.tier ?? ownSlot.tier, schedule: JSON.stringify(schedule) }
-    void addHours(planId, base).then((added) => {
-      if (added) return
-      // A slot kept from before comes back at its own hour.
-      if (firstSlot?.time) return enableSlots.mutate(planId)
-      withTime(schedule, 'both', (when) => {
-        const data = { schedule: JSON.stringify(when.schedule), time: when.time }
-        if (firstSlot) return updateSlot.mutate({ id: firstSlot.id, data: { ...data, enabled: 1 } })
-        createPractice.mutate({
-          id: planId,
-          activeVariant: planId,
-          slot: { ...ownSlot, ...data },
-        })
-      })
-    })
+    // Several times of its own, set up before, come back as they were.
+    const hasHours = slots.some((s) => s.pins)
+    if (slots.length > 1 && !hasHours) return enableSlots.mutate(planId)
+    ask.mutate()
   }
 
   return {
@@ -161,28 +182,50 @@ export function usePracticePlan(
     /** The id the plan knows this practice by — a sibling variant's when that one was added. */
     planPracticeId: groupMemberInPlan ?? planId,
     addToPlan,
+    name: manifest ? localizeContent(manifest.name) : '',
     asking,
-    closeAsking: () => setAsking(undefined),
+    isAsking: open,
+    closeAsking: () => setOpen(false),
   }
 }
 
 type When = { schedule: Schedule; time: string }
-type Asking = { schedule: Schedule; fields: 'both' | 'time'; add: (when: When) => void }
+type Asking =
+  | { kind: 'when'; schedule: Schedule; time?: string; add: (when: When) => void }
+  | {
+      kind: 'hours'
+      schedule: Schedule
+      hours: OfferedHour[]
+      add: (joining: { schedule: Schedule; hours: JoiningHour[] }) => void
+    }
 
-/** Asks for the days and hour a practice joins the rule with. */
+/** Asks how a practice joins the rule: its days and hour, or an office's hours. */
 export function PracticePlanEditor({ plan }: { plan: ReturnType<typeof usePracticePlan> }) {
-  const { t } = useTranslation()
   const { asking } = plan
+  if (!asking) return undefined
+  const sheet = {
+    open: plan.isAsking,
+    onClose: plan.closeAsking,
+    title: plan.name,
+    schedule: asking.schedule,
+  }
+  if (asking.kind === 'hours')
+    return (
+      <AddHoursSheet
+        {...sheet}
+        hours={asking.hours}
+        onConfirm={(joining) => {
+          asking.add(joining)
+          plan.closeAsking()
+        }}
+      />
+    )
   return (
-    <WhenSheet
-      open={!!asking}
-      onClose={plan.closeAsking}
-      title={t('rule.addToRule')}
-      schedule={asking?.schedule ?? { type: 'daily' }}
-      fields={asking?.fields}
-      confirmLabel={t('rule.add')}
+    <AddSheet
+      {...sheet}
+      time={asking.time}
       onConfirm={(when) => {
-        asking?.add(when)
+        asking.add(when)
         plan.closeAsking()
       }}
     />
