@@ -19,11 +19,14 @@ import { lightTap } from '@/lib/haptics'
 import { localizeContent } from '@/lib/i18n'
 
 import { enrichSlot } from '../getPracticeName'
-import { useArchivedPractices, usePinnedFlows } from '../hooks'
-import { beadRadius, dayPartHue, formatSlotTime, hourHue, slotDaysLabel } from '../ruleString'
+import { useArchivedPractices, usePinnedFlows, useUpdateSlot } from '../hooks'
+import { beadRadius, dayPartHue, hourHue, slotDaysLabel } from '../ruleString'
+import { moveDays } from '../sameHour'
+import { parseSchedule } from '../schedule'
 import { dayPartOrder, getActiveBlocks } from '../timeBlocks'
 import { BeadRow, beadRowHeight, beadX, threadPath } from './BeadRow'
 import { keptOffices } from './OfficeChooser'
+import { useWhenInPlace, WhenLinks, WhenPanel } from './WhenInPlace'
 
 const sheet = createSheet()
 
@@ -31,7 +34,7 @@ export const openPlanSheet = sheet.open
 
 /**
  * The whole rule, drawn up over the You page: the bead string stood upright
- * with each time named, an open bead at its foot that opens the page for
+ * with each time named and changed in place, an open bead at its foot that opens the page for
  * adding a practice (plan/add), and the two whole plans and the Divine Office
  * to begin from.
  */
@@ -102,47 +105,70 @@ function HueKey() {
 }
 
 function UprightString({ slots }: { slots: SlotState[] }) {
-  const { t, i18n } = useTranslation()
+  const { t } = useTranslation()
   const router = useRouter()
   const theme = useTheme()
+  const update = useUpdateSlot()
   const dark = useThemeName().startsWith('dark')
   usePinnedFlows(slots)
-  const ordered = getActiveBlocks(slots).flatMap(({ def }) => def.slots)
+  const { ordered, fieldOf, open } = useWhenInPlace(
+    getActiveBlocks(slots).flatMap(({ def }) => def.slots),
+    (slot) => slot.id,
+  )
 
   return (
     <YStack>
       {ordered.map((slot, i) => {
         const hue = hourHue(slot.time, dark)
-        const days = slotDaysLabel(slot, t)
+        const schedule = parseSchedule(slot.schedule)
         const name = enrichSlot(slot, t).name
-        const when = [days, slot.time && formatSlotTime(slot.time, i18n.language)]
-          .filter(Boolean)
-          .join(' ')
+        const field = fieldOf(slot.id)
+        const time = slot.time ?? undefined
         return (
-          <AnimatedPressable
-            key={slot.id}
-            onPress={() => {
-              lightTap()
-              sheet.close()
-              router.push({
-                pathname: '/plan/[practiceId]',
-                params: { practiceId: slot.practice_id },
-              })
-            }}
-            accessibilityRole="link"
-            accessibilityLabel={`${name} ${when}`}
-          >
+          <YStack key={slot.id}>
             <BeadRow
               index={i}
               count={ordered.length + 1}
               hue={hue}
               radius={beadRadius[slot.tier]}
-              hollow={!!days}
+              hollow={!!slotDaysLabel(slot, t)}
               background={theme.background.val}
               name={name}
-              when={when}
+              onPress={() => {
+                sheet.close()
+                router.push({
+                  pathname: '/plan/[practiceId]',
+                  params: { practiceId: slot.practice_id },
+                })
+              }}
+              when={
+                <WhenLinks
+                  testID={slot.id}
+                  name={name}
+                  schedule={schedule}
+                  time={time}
+                  field={field}
+                  onOpen={(next) => open(slot.id, next)}
+                />
+              }
             />
-          </AnimatedPressable>
+            {field ? (
+              <WhenPanel
+                index={i}
+                hue={hue}
+                last={false}
+                schedule={schedule}
+                time={time}
+                field={field}
+                onOpen={(next) => open(slot.id, next)}
+                onChange={(change) => {
+                  if (change.time) update.mutate({ id: slot.id, data: { time: change.time } })
+                  if (!change.schedule) return
+                  for (const u of moveDays(slot, change.schedule, slots)) update.mutate(u)
+                }}
+              />
+            ) : null}
+          </YStack>
         )
       })}
       <AnimatedPressable

@@ -10,7 +10,10 @@ import { useWidthClass } from '@/components/pageWidth'
 import { SectionDivider } from '@/components/SectionDivider'
 import { Split } from '@/components/Split'
 import { useBottomClearance } from '@/components/tabAccessory'
-import type { PlanOfLifeTemplateManifest } from '@/content/manifestTypes'
+import type {
+  PlanOfLifeTemplateManifest,
+  PlanOfLifeTemplatePracticeRef,
+} from '@/content/manifestTypes'
 import { PrologueProse } from '@/features/collections'
 import { artFor } from '@/features/explore/artMap'
 import { toneByIndex, toneIndexForId } from '@/features/explore/bgColor'
@@ -21,12 +24,15 @@ import { TemplateCustoms } from './TemplateCustoms'
 import { TemplateHero } from './TemplateHero'
 import { TemplateString } from './TemplateString'
 
+type When = Partial<Pick<PlanOfLifeTemplatePracticeRef, 'schedule' | 'time'>>
+
 /**
  * A tradition's page, alike in onboarding and the plan sheet: its painting and
  * name, the manifesto's opening paragraph, the rule as the string it will make,
  * the customs to pick beside it (when it keeps any), and the one way in
  * (`action`, handed the template with the picked customs joined to its rule),
- * with an optional `footer` under it.
+ * with an optional `footer` under it. Each practice's days and hour can be
+ * changed before adopting; the changes are this page's, never the template's.
  */
 export function TemplateView({
   manifest,
@@ -54,6 +60,12 @@ export function TemplateView({
       else next.add(index)
       return next
     })
+  const [rule, setRule] = useState(manifest)
+  const change = (list: 'practices' | 'customs', index: number, when: When) =>
+    setRule((prev) => ({
+      ...prev,
+      [list]: prev[list]?.map((p, i) => (i === index ? { ...p, ...when } : p)),
+    }))
   const insets = useSafeAreaInsets()
   const bottomClearance = useBottomClearance()
   const { expanded } = useWidthClass()
@@ -69,9 +81,18 @@ export function TemplateView({
 
   const proposal = (
     <>
-      <TemplateString template={manifest} />
-      {manifest.customs?.length ? (
-        <TemplateCustoms customs={manifest.customs} chosen={chosen} onToggle={toggle} />
+      <TemplateString
+        template={rule}
+        onChange={(index, when) => change('practices', index, when)}
+      />
+      {manifest.customs?.length && rule.customs ? (
+        <TemplateCustoms
+          listed={manifest.customs}
+          customs={rule.customs}
+          chosen={chosen}
+          onToggle={toggle}
+          onChange={(index, when) => change('customs', index, when)}
+        />
       ) : null}
       <Slab
         label={
@@ -79,7 +100,7 @@ export function TemplateView({
             ? t('templates.adoptWithCustoms', { label: action.label, count: chosen.size })
             : action.label
         }
-        onPress={() => action.onPress(withCustoms(manifest, chosen))}
+        onPress={() => action.onPress(withCustoms(rule, chosen))}
         busy={action.busy}
         testID="template-adopt"
       />

@@ -63,6 +63,30 @@ export function normalizeSchedule(raw: LegacySchedule): Schedule {
   return { type: 'nth-weekday', n: count >= 2 ? [1, 3] : [1], day: 6, ...base }
 }
 
+/** The weekdays a schedule falls on, when they are its to move: not a feast's, a program's or a date's. */
+export function weekdaysOf(schedule: Schedule): number[] | undefined {
+  if (schedule.type === 'daily') return [0, 1, 2, 3, 4, 5, 6]
+  if (schedule.type === 'days-of-week') return schedule.days
+  if (schedule.type === 'nth-weekday') return [schedule.day]
+  return undefined
+}
+
+/**
+ * The schedule with `day` (0 = Sunday) added to its week or taken from it. The
+ * last day stays, as a prayer kept on no day would be lost from the plan; one
+ * kept on a weekday of the month has a single day, which moves.
+ */
+export function toggleWeekday(schedule: Schedule, day: number): Schedule {
+  if (schedule.type === 'nth-weekday') return { ...schedule, day }
+  const days = weekdaysOf(schedule)
+  if (!days) return schedule
+  const next = days.includes(day) ? days.filter((d) => d !== day) : [...days, day]
+  if (next.length === 0) return schedule
+  const base = schedule.seasons?.length ? { seasons: schedule.seasons } : {}
+  if (next.length === 7) return { type: 'daily', ...base }
+  return { type: 'days-of-week', days: next.sort((a, b) => a - b), ...base }
+}
+
 export function isApplicableOn(schedule: Schedule, date: Date, ctx?: ScheduleContext): boolean {
   if (schedule.seasons?.length && ctx?.season && !schedule.seasons.includes(ctx.season)) {
     return false

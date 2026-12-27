@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { type ReactNode, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import Svg, { Circle, Path } from 'react-native-svg'
 import { useTheme, useThemeName, XStack, YStack } from 'tamagui'
@@ -12,7 +12,8 @@ import { beadRowHeight, beadX, railWidth, threadPath } from './BeadRow'
  * An hour of the Office as a bead on the string it will make: in the hue of its
  * time when kept, the open bead when not. `index` and `count` place it on a
  * string of `count` hours; `hint` is a line under the name; `days` names the
- * days it falls on when not every day.
+ * days it falls on when not every day. A `when` of its own takes their place,
+ * beside the row's tap rather than under it.
  */
 export function HourToggle({
   testID,
@@ -22,6 +23,7 @@ export function HourToggle({
   time,
   days,
   hint,
+  when,
   on,
   onToggle,
 }: {
@@ -32,6 +34,7 @@ export function HourToggle({
   time?: string
   days?: string
   hint?: string
+  when?: ReactNode
   on: boolean
   onToggle: () => void
 }) {
@@ -43,8 +46,9 @@ export function HourToggle({
   const [height, setHeight] = useState(beadRowHeight)
   const x = beadX(index)
   const y = height / 2
-  return (
+  const row = (
     <AnimatedPressable
+      style={when ? { flex: 1 } : undefined}
       testID={testID}
       onPress={() => {
         lightTap()
@@ -107,10 +111,19 @@ export function HourToggle({
           </Typography>
           {hint ? <Typography variant="caption">{hint}</Typography> : null}
         </YStack>
-        <Typography tone="muted" fontSize={15}>
-          {[days, time && formatSlotTime(time, i18n.language)].filter(Boolean).join(' ')}
-        </Typography>
+        {when ? null : (
+          <Typography tone="muted" fontSize={15}>
+            {[days, time && formatSlotTime(time, i18n.language)].filter(Boolean).join(' ')}
+          </Typography>
+        )}
       </XStack>
     </AnimatedPressable>
+  )
+  if (!when) return row
+  return (
+    <XStack alignItems="center" gap="$sm">
+      {row}
+      {when}
+    </XStack>
   )
 }

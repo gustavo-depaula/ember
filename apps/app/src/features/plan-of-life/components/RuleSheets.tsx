@@ -75,28 +75,34 @@ export function RuleSheet({
 }
 
 /** A choice set in type: the chosen one inked, the rest in the secondary ink. */
-function Stamp({
+export function Stamp({
+  testID,
   label,
   a11yLabel,
   selected,
   struck = false,
+  narrow = false,
   onPress,
   role = 'button',
 }: {
+  testID?: string
   label: string
   a11yLabel?: string
   selected: boolean
   struck?: boolean
+  /** As wide as its place allows, for a row that shares a line with something else. */
+  narrow?: boolean
   onPress: () => void
   role?: 'button' | 'radio' | 'checkbox'
 }) {
   return (
     <Pressable
+      testID={testID}
       onPress={() => {
         lightTap()
         onPress()
       }}
-      hitSlop={4}
+      hitSlop={narrow ? undefined : 4}
       accessibilityRole={role}
       accessibilityLabel={a11yLabel ?? label}
       accessibilityState={{ selected, checked: selected }}
@@ -104,9 +110,9 @@ function Stamp({
       aria-checked={selected}
     >
       <YStack
-        minWidth={44}
+        minWidth={narrow ? 0 : 44}
         minHeight={44}
-        paddingHorizontal={12}
+        paddingHorizontal={narrow ? 0 : 12}
         alignItems="center"
         justifyContent="center"
         borderRadius={1}
@@ -126,11 +132,11 @@ function Stamp({
   )
 }
 
-function Hairline() {
+export function Hairline() {
   return <YStack height={0.5} backgroundColor="$borderColor" marginVertical="$md" />
 }
 
-function SheetAction({
+export function SheetAction({
   label,
   onPress,
   disabled = false,
@@ -173,7 +179,7 @@ type Draft = {
 
 // A time with no hour yet opens on the next half hour: someone adding a prayer
 // has usually just met it, and a fixed hour gets confirmed unread.
-function draftOf(schedule: Schedule, time: string | undefined): Draft {
+export function draftOf(schedule: Schedule, time: string | undefined): Draft {
   const base = {
     kind: 'week' as Kind,
     days: [] as number[],
@@ -202,7 +208,7 @@ function draftOf(schedule: Schedule, time: string | undefined): Draft {
   }
 }
 
-function scheduleOf(draft: Draft, seasons: Schedule['seasons']): Schedule {
+export function scheduleOf(draft: Draft, seasons: Schedule['seasons']): Schedule {
   const base = seasons?.length ? { seasons } : {}
   if (draft.kind === 'holy') return { type: 'holy-days-of-obligation', ...base }
   if (draft.kind === 'ember') return { type: 'ember-days', ...base }
@@ -216,9 +222,129 @@ function scheduleOf(draft: Draft, seasons: Schedule['seasons']): Schedule {
 const weekDays = [0, 1, 2, 3, 4, 5, 6]
 const ordinals = [1, 2, 3, 4, -1]
 
+// A rule has to name its days to land on the day's plan.
+export function isValid(draft: Draft): boolean {
+  if (draft.kind === 'week') return draft.days.length > 0
+  if (draft.kind === 'month') return draft.n.length > 0
+  return true
+}
+
 /**
- * Days and hour of one time in the rule — the same sheet adds a time, edits
- * one, or asks for the hour a practice is added with. `fields` narrows it to
+ * The days of a time: of the week, of the month, or the holy days. `weekOnly`,
+ * by default for a time whose days another may hold, leaves out the other
+ * kinds: an office's hour is kept by weekday.
+ */
+export function DaysField({
+  draft,
+  setDraft,
+  taken,
+  weekOnly = !!taken?.size,
+}: {
+  draft: Draft
+  setDraft: (change: (draft: Draft) => Draft) => void
+  taken?: Map<number, TakenBy>
+  weekOnly?: boolean
+}) {
+  const { t, i18n } = useTranslation()
+  const words = phrasing(i18n.language)
+  const toggle = (list: number[], x: number) =>
+    list.includes(x) ? list.filter((y) => y !== x) : [...list, x]
+
+  // Days still held elsewhere, one clause per time that holds them.
+  const hint = (() => {
+    if (draft.kind !== 'week' || !taken?.size) return undefined
+    const byTime = new Map<string | undefined, number[]>()
+    for (const [d, by] of taken) {
+      if (draft.days.includes(d)) continue
+      byTime.set(by.time, [...(byTime.get(by.time) ?? []), d])
+    }
+    const groups = [...byTime]
+    if (groups.length === 0) return undefined
+    const others =
+      groups.length === 1 && draft.days.length > 0 && groups[0][1].length + draft.days.length === 7
+    return groups.map(([time, days]) => words.taken(days, time, others)).join('; ')
+  })()
+
+  return (
+    <>
+      {weekOnly ? null : (
+        <XStack justifyContent="center" gap={6} paddingBottom="$md">
+          {(['week', 'month', 'holy'] as const).map((kind) => (
+            <Stamp
+              key={kind}
+              role="radio"
+              label={t(`rule.kind.${kind}`)}
+              selected={draft.kind === kind}
+              onPress={() => setDraft((d) => ({ ...d, kind }))}
+            />
+          ))}
+        </XStack>
+      )}
+      {draft.kind === 'week' ? (
+        <XStack justifyContent="center" gap={2}>
+          {weekDays.map((d) => (
+            <Stamp
+              key={d}
+              role="checkbox"
+              label={t(`day.${dayKeys[d]}`).charAt(0)}
+              a11yLabel={t(`day.${dayKeys[d]}`)}
+              selected={draft.days.includes(d)}
+              struck={taken?.has(d)}
+              onPress={() => setDraft((x) => ({ ...x, days: toggle(x.days, d) }))}
+            />
+          ))}
+        </XStack>
+      ) : null}
+      {hint ? (
+        <Typography
+          fontSize={17}
+          lineHeight={23}
+          color="$colorSecondary"
+          textAlign="center"
+          paddingTop="$sm"
+        >
+          {hint}
+        </Typography>
+      ) : null}
+      {draft.kind === 'month' ? (
+        <YStack gap="$sm">
+          <XStack justifyContent="center" gap={2}>
+            {ordinals.map((n) => (
+              <Stamp
+                key={n}
+                role="checkbox"
+                label={t(`rule.ordinal.${n === -1 ? 'last' : n}`)}
+                selected={draft.n.includes(n)}
+                onPress={() => setDraft((x) => ({ ...x, n: toggle(x.n, n) }))}
+              />
+            ))}
+          </XStack>
+          <XStack justifyContent="center" gap={2}>
+            {weekDays.map((d) => (
+              <Stamp
+                key={d}
+                role="radio"
+                label={t(`day.${dayKeys[d]}`).charAt(0)}
+                a11yLabel={t(`day.${dayKeys[d]}`)}
+                selected={draft.day === d}
+                onPress={() => setDraft((x) => ({ ...x, day: d }))}
+              />
+            ))}
+          </XStack>
+          {isValid(draft) ? (
+            <Typography fontSize={17} lineHeight={23} color="$colorSecondary" textAlign="center">
+              {words.days(scheduleOf(draft, undefined))}
+            </Typography>
+          ) : null}
+        </YStack>
+      ) : null}
+    </>
+  )
+}
+
+/**
+ * Days and hour of one time in the rule — the same sheet adds a time to a
+ * practice or edits one; a practice joins the rule by `AddSheet`. `fields` narrows it to
  * the days (a clause of several times) or the hour (a program's fixed days).
  * `taken` marks days another time of the same hour already holds; picking one
  * claims it, and `onConfirm` reports the claim so the caller can release it.
@@ -247,8 +373,7 @@ export function WhenSheet({
   onConfirm: (result: { schedule: Schedule; time: string; claimed: number[] }) => void
   onRemove?: () => void
 }) {
-  const { t, i18n } = useTranslation()
-  const words = phrasing(i18n.language)
+  const { t } = useTranslation()
   const [draft, setDraft] = useState(() => draftOf(schedule, time))
 
   // Each opening starts from the time being edited.
@@ -259,114 +384,13 @@ export function WhenSheet({
 
   const showDays = fields !== 'time'
   const showTime = fields !== 'days'
-  const valid =
-    draft.kind === 'holy' ||
-    draft.kind === 'ember' ||
-    draft.kind === 'yearly' ||
-    (draft.kind === 'week' ? draft.days.length > 0 : draft.n.length > 0)
   const claimed = draft.kind === 'week' ? draft.days.filter((d) => taken?.has(d)) : []
-  // An office's hour is kept by weekday; the other kinds don't apply to it.
-  const byWeekday = !!taken?.size
-
-  const toggle = (list: number[], x: number) =>
-    list.includes(x) ? list.filter((y) => y !== x) : [...list, x]
-
-  // Days still held elsewhere, one clause per time that holds them.
-  const hint = (() => {
-    if (draft.kind !== 'week' || !taken?.size) return undefined
-    const byTime = new Map<string | undefined, number[]>()
-    for (const [d, by] of taken) {
-      if (draft.days.includes(d)) continue
-      byTime.set(by.time, [...(byTime.get(by.time) ?? []), d])
-    }
-    const groups = [...byTime]
-    if (groups.length === 0) return undefined
-    const others =
-      groups.length === 1 && draft.days.length > 0 && groups[0][1].length + draft.days.length === 7
-    return groups.map(([time, days]) => words.taken(days, time, others)).join('; ')
-  })()
-
   return (
     <RuleSheet open={open} onClose={onClose} title={title}>
       {showDays ? (
         <>
           <Hairline />
-          {byWeekday ? null : (
-            <XStack justifyContent="center" gap={6} paddingBottom="$md">
-              {(['week', 'month', 'holy'] as const).map((kind) => (
-                <Stamp
-                  key={kind}
-                  role="radio"
-                  label={t(`rule.kind.${kind}`)}
-                  selected={draft.kind === kind}
-                  onPress={() => setDraft((d) => ({ ...d, kind }))}
-                />
-              ))}
-            </XStack>
-          )}
-          {draft.kind === 'week' ? (
-            <XStack justifyContent="center" gap={2}>
-              {weekDays.map((d) => (
-                <Stamp
-                  key={d}
-                  role="checkbox"
-                  label={t(`day.${dayKeys[d]}`).charAt(0)}
-                  a11yLabel={t(`day.${dayKeys[d]}`)}
-                  selected={draft.days.includes(d)}
-                  struck={taken?.has(d)}
-                  onPress={() => setDraft((x) => ({ ...x, days: toggle(x.days, d) }))}
-                />
-              ))}
-            </XStack>
-          ) : null}
-          {hint ? (
-            <Typography
-              fontSize={17}
-              lineHeight={23}
-              color="$colorSecondary"
-              textAlign="center"
-              paddingTop="$sm"
-            >
-              {hint}
-            </Typography>
-          ) : null}
-          {draft.kind === 'month' ? (
-            <YStack gap="$sm">
-              <XStack justifyContent="center" gap={2}>
-                {ordinals.map((n) => (
-                  <Stamp
-                    key={n}
-                    role="checkbox"
-                    label={t(`rule.ordinal.${n === -1 ? 'last' : n}`)}
-                    selected={draft.n.includes(n)}
-                    onPress={() => setDraft((x) => ({ ...x, n: toggle(x.n, n) }))}
-                  />
-                ))}
-              </XStack>
-              <XStack justifyContent="center" gap={2}>
-                {weekDays.map((d) => (
-                  <Stamp
-                    key={d}
-                    role="radio"
-                    label={t(`day.${dayKeys[d]}`).charAt(0)}
-                    a11yLabel={t(`day.${dayKeys[d]}`)}
-                    selected={draft.day === d}
-                    onPress={() => setDraft((x) => ({ ...x, day: d }))}
-                  />
-                ))}
-              </XStack>
-              {valid ? (
-                <Typography
-                  fontSize={17}
-                  lineHeight={23}
-                  color="$colorSecondary"
-                  textAlign="center"
-                >
-                  {words.days(scheduleOf(draft, schedule.seasons))}
-                </Typography>
-              ) : null}
-            </YStack>
-          ) : null}
+          <DaysField draft={draft} setDraft={setDraft} taken={taken} />
         </>
       ) : null}
 
@@ -384,7 +408,7 @@ export function WhenSheet({
       <Hairline />
       <SheetAction
         label={confirmLabel}
-        disabled={!valid}
+        disabled={!isValid(draft)}
         onPress={() =>
           onConfirm({ schedule: scheduleOf(draft, schedule.seasons), time: draft.time, claimed })
         }

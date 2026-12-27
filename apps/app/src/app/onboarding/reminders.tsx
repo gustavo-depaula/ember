@@ -17,6 +17,7 @@ import {
   TextLink,
 } from '@/features/onboarding'
 import { useSlots, useUpdateSlot } from '@/features/plan-of-life'
+import { InlineEdit } from '@/features/plan-of-life/components/InlineEdit'
 import { TimeWheel } from '@/features/plan-of-life/components/RuleSheets'
 import { nextHalfHour } from '@/features/plan-of-life/defaultSlot'
 import { enrichSlot } from '@/features/plan-of-life/getPracticeName'
@@ -258,43 +259,5 @@ function ReminderRow({
         />
       ) : null}
     </YStack>
-  )
-}
-
-/** A value changed in place, underlined in gold dots: a day, an hour. */
-function InlineEdit({
-  testID,
-  label,
-  a11y,
-  open,
-  onPress,
-}: {
-  testID: string
-  label: string
-  a11y: string
-  open: boolean
-  onPress: () => void
-}) {
-  return (
-    <AnimatedPressable
-      testID={testID}
-      onPress={() => {
-        lightTap()
-        onPress()
-      }}
-      accessibilityRole="button"
-      accessibilityLabel={a11y}
-      accessibilityState={{ expanded: open }}
-      hitSlop={8}
-    >
-      <Typography
-        fontSize={16}
-        color="$accentHover"
-        textDecorationLine="underline"
-        textDecorationStyle="dotted"
-      >
-        {label}
-      </Typography>
-    </AnimatedPressable>
   )
 }
