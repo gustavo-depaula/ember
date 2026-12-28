@@ -33,6 +33,9 @@
 				"href": "https://opusdei.org/pt-br/article/jaculatorias/"
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "I love you, Lord, my strength!",
@@ -45,6 +48,9 @@
 					"en-US": "Ps 18:2",
 					"pt-BR": "Sl 18,2 · tradução livre"
 				}
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -61,6 +67,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "I love you, my God, and my only desire is to love you until my last breath.",
@@ -74,6 +83,9 @@
 					"pt-BR": "São João Maria Vianney · Oração, trecho"
 				},
 				"href": "https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap2_2650-2696_po.html"
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",

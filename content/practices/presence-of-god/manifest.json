@@ -33,6 +33,9 @@
 				"href": "https://opusdei.org/pt-br/article/conhece-lo-e-conhecer-se-7-procurando-a-conexao/"
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "Lord, you know me. You know when I sit down and when I rise.",
@@ -47,6 +50,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "Even in the darkest valley I fear no evil, for you are with me.",
@@ -59,6 +65,9 @@
 					"en-US": "Ps 23:4 · adapted",
 					"pt-BR": "Sl 23,4 · adaptação"
 				}
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -76,6 +85,9 @@
 				"href": "https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html"
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "You were with me, but I was not with you.",
@@ -89,6 +101,9 @@
 					"pt-BR": "Santo Agostinho · Confissões X, 27, 38"
 				},
 				"href": "https://www.vatican.va/content/francesco/pt/audiences/2022/documents/20221019-udienza-generale.html"
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",

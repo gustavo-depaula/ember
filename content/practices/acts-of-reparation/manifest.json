@@ -33,6 +33,9 @@
 				"href": "https://opusdei.org/pt-br/article/sou-do-ceu-o-relato-de-fatima/"
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "My God, I want to make as many acts of love and reparation as there are turns of each wheel of this vehicle.",
@@ -46,6 +49,9 @@
 					"pt-BR": "São Josemaria · Caminho, 897 · adaptação"
 				},
 				"href": "https://opusdei.org/pt-br/article/presenca-de-deus/"
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -62,6 +68,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "For the sake of his sorrowful Passion, have mercy on us and on the whole world.",
@@ -75,6 +84,9 @@
 					"pt-BR": "Terço da Divina Misericórdia · Diário de Santa Faustina, 476"
 				},
 				"href": "https://www.saint-faustina.org/chaplet-of-the-divine-mercy/"
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",

@@ -39,6 +39,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "Lord, let it be!",
@@ -51,6 +54,9 @@
 					"en-US": "Domine, ut sit!",
 					"pt-BR": "Domine, ut sit!"
 				}
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -88,6 +94,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "All for Jesus!",
@@ -100,6 +109,9 @@
 					"en-US": "Omnia pro Iesu.",
 					"pt-BR": "Omnia pro Iesu."
 				}
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -116,6 +128,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "Thy will be done.",
@@ -130,6 +145,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "The Lord is my light.",
@@ -142,6 +160,9 @@
 					"en-US": "Dominus illuminatio mea.",
 					"pt-BR": "Dominus illuminatio mea."
 				}
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -179,6 +200,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "My Lord and my God!",
@@ -191,6 +215,9 @@
 					"en-US": "Dominus meus et Deus meus.",
 					"pt-BR": "Dominus meus et Deus meus."
 				}
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -207,6 +234,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "Heart of Jesus, I trust in you!",
@@ -219,6 +249,9 @@
 					"en-US": "Cor Jesu, confido in te.",
 					"pt-BR": "Cor Jesu, confido in te."
 				}
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -235,6 +268,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "Jesus, my hope!",
@@ -247,6 +283,9 @@
 					"en-US": "Jesu, spes mea.",
 					"pt-BR": "Jesu, spes mea."
 				}
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -284,6 +323,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "Lamb of God, have mercy on us!",
@@ -296,6 +338,9 @@
 					"en-US": "Agnus Dei, miserere nobis.",
 					"pt-BR": "Agnus Dei, miserere nobis."
 				}
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -312,6 +357,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "Hail, O Cross, our only hope!",
@@ -324,6 +372,9 @@
 					"en-US": "Ave crux, spes unica.",
 					"pt-BR": "Ave crux, spes unica."
 				}
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -361,6 +412,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "Mary, refuge of sinners!",
@@ -373,6 +427,9 @@
 					"en-US": "Maria, refugium peccatorum.",
 					"pt-BR": "Maria, refugium peccatorum."
 				}
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -389,6 +446,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "You are all beautiful, O Mary!",
@@ -403,6 +463,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "Jesus, Mary and Joseph!",
@@ -415,6 +478,9 @@
 					"en-US": "Jesu, Maria, Ioseph.",
 					"pt-BR": "Jesu, Maria, Ioseph."
 				}
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -452,6 +518,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "I will sing of the mercies of the Lord forever.",
@@ -464,6 +533,9 @@
 					"en-US": "Misericordias Domini in aeternum cantabo.",
 					"pt-BR": "Misericordias Domini in aeternum cantabo."
 				}
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -480,6 +552,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "Holy, holy, holy!",
@@ -494,6 +569,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "Blessed be God forever!",
@@ -506,6 +584,9 @@
 					"en-US": "Benedictus Deus in saecula.",
 					"pt-BR": "Benedictus Deus in saecula."
 				}
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -542,6 +623,9 @@
 					"pt-BR": "Mc 9,24 · tradução livre"
 				},
 				"href": "https://bible.usccb.org/bible/mark/9"
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",

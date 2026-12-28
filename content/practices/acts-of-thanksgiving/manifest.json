@@ -33,6 +33,9 @@
 				"href": "https://opusdei.org/pt-br/article/carta-do-prelado-janeiro-2012/"
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "Thank you, forgive me, and help me more.",
@@ -46,6 +49,9 @@
 					"pt-BR": "Beato Álvaro del Portillo"
 				},
 				"href": "https://opusdei.org/pt-br/article/homilia-do-prelado-na-festa-do-b-alvaro-del-portillo-2023/"
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -62,6 +68,9 @@
 				}
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "Father, I thank you for hearing me.",
@@ -75,6 +84,9 @@
 					"pt-BR": "Jesus diante do túmulo de Lázaro · Jo 11,41 · tradução livre"
 				},
 				"href": "https://bible.usccb.org/bible/john/11"
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",

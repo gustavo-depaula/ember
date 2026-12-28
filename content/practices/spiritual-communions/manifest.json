@@ -31,6 +31,9 @@
 				"href": "https://opusdei.org/pt-br/article/comunhao-espiritual-sao-josemaria/"
 			},
 			{
+				"type": "divider"
+			},
+			{
 				"type": "prayer",
 				"inline": {
 					"en-US": "My Jesus, I believe that you are present in the Blessed Sacrament. I love you above all things, and I desire you in my soul. Since I cannot receive you sacramentally now, come at least spiritually into my heart. I embrace you as if you had already come and unite myself wholly to you. Never let me be separated from you.",
@@ -43,6 +46,9 @@
 					"en-US": "St. Alphonsus Liguori · Visit to the Blessed Sacrament",
 					"pt-BR": "Santo Afonso de Ligório · Visita ao Santíssimo"
 				}
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
@@ -58,6 +64,9 @@
 					"pt-BR": "Santa Teresinha · Ato de Oferecimento ao Amor Misericordioso, trecho em tradução livre"
 				},
 				"href": "https://www.carmel.asso.fr/Acte-d-Offrande-a-l-Amour,83.html"
+			},
+			{
+				"type": "divider"
 			},
 			{
 				"type": "prayer",
