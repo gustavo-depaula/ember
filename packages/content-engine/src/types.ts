@@ -72,7 +72,7 @@ export type FlowDefinition = {
 // (KNOWN_SECTION_TYPES) and the workshop flow editor (FlowNodeForm, FlowTree,
 // FlowPreview) — each keeps its own list and otherwise errors or renders `[type]`.
 export type FlowSection = { lang?: string } & (
-  | { type: 'rubric'; text: LocalizedText }
+  | { type: 'rubric'; text: LocalizedText; href?: string }
   | { type: 'divider' }
   | {
       type: 'heading'
@@ -291,7 +291,7 @@ export type FlowSection = { lang?: string } & (
 )
 
 export type RenderedSection =
-  | { type: 'rubric'; label: BilingualText }
+  | { type: 'rubric'; label: BilingualText; href?: string }
   | { type: 'divider' }
   | { type: 'heading'; text: BilingualText }
   | { type: 'image'; src: string; caption?: BilingualText; attribution?: BilingualText }

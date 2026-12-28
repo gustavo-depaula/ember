@@ -81,7 +81,7 @@ export function resolveSection(
 
   switch (section.type) {
     case 'rubric':
-      return [{ type: 'rubric', label: ec.localize(section.text) }]
+      return [{ type: 'rubric', label: ec.localize(section.text), href: section.href }]
 
     case 'divider':
       return [{ type: 'divider' }]

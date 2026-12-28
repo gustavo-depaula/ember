@@ -169,7 +169,10 @@ function HomePage({ onSelectDate }: { onSelectDate: (date: string | undefined) =
         </YStack>
       </ScreenLayout>
       <TodayPlanSheet plan={plan} />
-      <NormsOfAlwaysSheet />
+      <NormsOfAlwaysSheet
+        dayDate={onToday ? undefined : plan.selectedDate}
+        readOnly={plan.isFutureDate}
+      />
       <FidelitySheet fidelity={fidelity} weeks={fidelityWeeks} />
       <MissedDaysSheet />
       <ContributionsSheet />

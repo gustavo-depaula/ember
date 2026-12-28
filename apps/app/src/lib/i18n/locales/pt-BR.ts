@@ -128,9 +128,6 @@ export default {
     normsOfAlways: {
       title: 'Normas de sempre',
       caption: 'Ao longo do dia',
-      intro: 'Não têm hora marcada: acompanham o dia inteiro, no trabalho e no descanso.',
-      now: 'agora',
-      pray: 'Rezar →',
       items: {
         presence: {
           name: 'Presença de Deus',

@@ -1,102 +1,91 @@
-import { useRouter } from 'expo-router'
+import { useFocusEffect, useRouter } from 'expo-router'
+import { ChevronRight } from 'lucide-react-native'
+import { useCallback, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
-import { ScrollView } from 'react-native'
+import { Pressable, ScrollView, useWindowDimensions } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
-import { Text, XStack, YStack } from 'tamagui'
+import { Text, useTheme, XStack, YStack } from 'tamagui'
 
-import { AnimatedPressable, Typography } from '@/components'
+import { PracticeIcon, Typography } from '@/components'
 import { createSheet, NativeSheet } from '@/components/NativeSheet'
-import { useMinuteOfDay } from '@/hooks/useCurrentHour'
-import { type NormOfAlways, normAt, normPractice, normsOfAlways } from '../normsOfAlways'
+import { lightTap } from '@/lib/haptics'
+import { normPractice, normsOfAlways } from '../normsOfAlways'
 
 const sheet = createSheet()
 
 export const openNormsOfAlways = sheet.open
 
-/** The norms kept all day, to read: the one the card shows now marked, and a prayer where there is one. */
-export function NormsOfAlwaysSheet() {
+export function NormsOfAlwaysSheet({ dayDate, readOnly }: { dayDate?: string; readOnly: boolean }) {
   const { t } = useTranslation()
+  const router = useRouter()
+  const theme = useTheme()
   const insets = useSafeAreaInsets()
-  const now = normAt(useMinuteOfDay())
+  const { height: screenHeight, fontScale } = useWindowDimensions()
+  const returnToList = useRef(false)
+  const rowHeight = 54 * Math.max(1, fontScale)
+  const fraction = Math.min(
+    0.9,
+    (100 + rowHeight * normsOfAlways.length + insets.bottom) / screenHeight,
+  )
+
+  useFocusEffect(
+    useCallback(() => {
+      if (!returnToList.current) return
+      returnToList.current = false
+      sheet.open()
+    }, []),
+  )
 
   return (
-    <NativeSheet sheet={sheet} fraction={0.9}>
+    <NativeSheet sheet={sheet} fraction={fraction}>
       {({ scroll, height }) => (
-        <YStack paddingTop="$xl" gap="$sm" height={height}>
-          <YStack paddingHorizontal="$lg" gap="$xs">
-            <Typography variant="screen-title" fontSize="$5">
-              {t('home.normsOfAlways.title')}
-            </Typography>
-            <Text fontFamily="$body" fontStyle="italic" fontSize="$2" color="$colorSecondary">
-              {t('home.normsOfAlways.intro')}
-            </Text>
-          </YStack>
-          <ScrollView showsVerticalScrollIndicator={false} {...scroll}>
-            <YStack paddingHorizontal="$lg" paddingBottom={insets.bottom + 48}>
-              {normsOfAlways.map((norm) => (
-                <NormRow key={norm} norm={norm} current={norm === now} />
-              ))}
+        <YStack paddingTop="$xl" gap="$md" height={height}>
+          <Typography variant="screen-title" fontSize="$5" paddingHorizontal="$lg">
+            {t('home.normsOfAlways.title')}
+          </Typography>
+          <ScrollView {...scroll}>
+            <YStack paddingHorizontal="$lg" paddingBottom={insets.bottom}>
+              {normsOfAlways.map((norm) => {
+                const { practiceId, icon } = normPractice[norm]
+                const name = t(`home.normsOfAlways.items.${norm}.name`)
+                return (
+                  <Pressable
+                    key={norm}
+                    accessibilityRole="button"
+                    accessibilityLabel={name}
+                    onPress={() => {
+                      lightTap()
+                      returnToList.current = true
+                      sheet.close()
+                      router.push({
+                        pathname: '/pray/[practiceId]',
+                        params: {
+                          practiceId,
+                          ...(dayDate && { dayDate }),
+                          ...(readOnly && { read: '1' }),
+                        },
+                      })
+                    }}
+                  >
+                    <XStack
+                      minHeight={rowHeight}
+                      gap="$md"
+                      alignItems="center"
+                      paddingHorizontal="$xs"
+                    >
+                      <PracticeIcon name={icon} size={22} />
+                      <Text flex={1} fontFamily="$body" fontSize="$4" color="$color">
+                        {name}
+                      </Text>
+                      <ChevronRight size={16} color={theme.accentSubtle.val} />
+                    </XStack>
+                  </Pressable>
+                )
+              })}
             </YStack>
           </ScrollView>
         </YStack>
       )}
     </NativeSheet>
-  )
-}
-
-function NormRow({ norm, current }: { norm: NormOfAlways; current: boolean }) {
-  const { t } = useTranslation()
-  const router = useRouter()
-  const practiceId = normPractice[norm]
-  const name = t(`home.normsOfAlways.items.${norm}.name`)
-
-  return (
-    <YStack
-      paddingVertical="$md"
-      gap="$xs"
-      borderBottomWidth={1}
-      borderStyle="dotted"
-      borderColor="$borderColor"
-    >
-      <XStack alignItems="baseline" gap="$sm">
-        <Text
-          flex={1}
-          fontFamily="$heading"
-          fontSize="$4"
-          color={current ? '$colorMutedBlue' : '$color'}
-          accessibilityLabel={current ? `${name}, ${t('home.normsOfAlways.now')}` : name}
-        >
-          {name}
-        </Text>
-        {current && (
-          <Text
-            fontFamily="$heading"
-            fontSize="$1"
-            letterSpacing={2}
-            color="$colorMutedBlue"
-            textTransform="uppercase"
-          >
-            {t('home.normsOfAlways.now')}
-          </Text>
-        )}
-      </XStack>
-      <Text fontFamily="$body" fontSize="$3" color="$colorSecondary">
-        {t(`home.normsOfAlways.items.${norm}.note`)}
-      </Text>
-      {practiceId && (
-        <AnimatedPressable
-          onPress={() => {
-            sheet.close()
-            router.push({ pathname: '/pray/[practiceId]', params: { practiceId } })
-          }}
-          accessibilityRole="button"
-          hitSlop={12}
-        >
-          <Text fontFamily="$heading" fontSize="$2" color="$accent" paddingTop="$xs">
-            {t('home.normsOfAlways.pray')}
-          </Text>
-        </AnimatedPressable>
-      )}
-    </YStack>
   )
 }

@@ -1,0 +1,110 @@
+{
+	"id": "presence-of-god",
+	"form": "prayer",
+	"name": {
+		"en-US": "Presence of God",
+		"pt-BR": "Presença de Deus"
+	},
+	"icon": "prayer",
+	"categories": [
+		"devotion"
+	],
+	"tags": [
+		"opus-dei",
+		"norms-of-always"
+	],
+	"flowMode": "scroll",
+	"completion": "flow-end",
+	"flow": {
+		"sections": [
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "My Lord and my God, I firmly believe that you are here, that you see me and that you hear me.",
+					"pt-BR": "Meu Senhor e meu Deus: creio firmemente que estás aqui, que me vês, que me ouves."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "St. Josemaría · Opening prayer for mental prayer",
+					"pt-BR": "São Josemaria · Início da oração mental"
+				},
+				"href": "https://opusdei.org/pt-br/article/conhece-lo-e-conhecer-se-7-procurando-a-conexao/"
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Lord, you know me. You know when I sit down and when I rise.",
+					"pt-BR": "Senhor, vós me conheceis. Sabeis quando me sento e quando me levanto."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Ps 139:1–2 · adapted",
+					"pt-BR": "Sl 139,1–2 · adaptação"
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Even in the darkest valley I fear no evil, for you are with me.",
+					"pt-BR": "Mesmo no vale mais escuro, nada temo, porque estais comigo."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Ps 23:4 · adapted",
+					"pt-BR": "Sl 23,4 · adaptação"
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Give peace to my soul. Make it your heaven, your beloved dwelling and your resting place.",
+					"pt-BR": "Dai paz à minha alma. Fazei dela o vosso céu, a morada que amais, o lugar do vosso repouso."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "St. Elizabeth of the Trinity · Prayer to the Trinity, excerpt",
+					"pt-BR": "Santa Isabel da Trindade · Oração à Trindade, trecho"
+				},
+				"href": "https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html"
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "You were with me, but I was not with you.",
+					"pt-BR": "Tu estavas comigo, mas eu não estava contigo."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "St. Augustine · Confessions X, 27, 38",
+					"pt-BR": "Santo Agostinho · Confissões X, 27, 38"
+				},
+				"href": "https://www.vatican.va/content/francesco/pt/audiences/2022/documents/20221019-udienza-generale.html"
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Stay with us, for it is getting late and the day is almost over.",
+					"pt-BR": "Ficai conosco, pois já é tarde e o dia está terminando."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "The disciples at Emmaus · Lk 24:29",
+					"pt-BR": "Discípulos de Emaús · Lc 24,29 · tradução livre"
+				},
+				"href": "https://bible.usccb.org/bible/luke/24"
+			}
+		]
+	}
+}

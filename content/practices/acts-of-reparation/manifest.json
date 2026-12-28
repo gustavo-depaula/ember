@@ -1,0 +1,96 @@
+{
+	"id": "acts-of-reparation",
+	"form": "prayer",
+	"name": {
+		"en-US": "Acts of reparation",
+		"pt-BR": "Atos de desagravo"
+	},
+	"icon": "cross",
+	"categories": [
+		"devotion"
+	],
+	"tags": [
+		"opus-dei",
+		"norms-of-always"
+	],
+	"flowMode": "scroll",
+	"completion": "flow-end",
+	"flow": {
+		"sections": [
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "My God, I believe, I adore, I hope and I love you! I ask your pardon for those who do not believe, do not adore, do not hope and do not love you.",
+					"pt-BR": "Meu Deus, eu creio, adoro, espero e amo-Vos! Peço-Vos perdão pelos que não creem, não adoram, não esperam e não Vos amam."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Prayer of the Angel of Fatima",
+					"pt-BR": "Oração do Anjo de Fátima"
+				},
+				"href": "https://opusdei.org/pt-br/article/sou-do-ceu-o-relato-de-fatima/"
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "My God, I want to make as many acts of love and reparation as there are turns of each wheel of this vehicle.",
+					"pt-BR": "Meu Deus, quero oferecer-vos tantos atos de amor e de desagravo quantas voltas der cada roda deste carro."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "St. Josemaría · The Way, 897 · adapted",
+					"pt-BR": "São Josemaria · Caminho, 897 · adaptação"
+				},
+				"href": "https://opusdei.org/pt-br/article/presenca-de-deus/"
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Sacred Heart of Jesus, have mercy on us. Amen.",
+					"pt-BR": "Sagrado Coração de Jesus, tende piedade de nós. Amém."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Act of Reparation to the Sacred Heart · conclusion",
+					"pt-BR": "Ato de Desagravo ao Sagrado Coração · conclusão"
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "For the sake of his sorrowful Passion, have mercy on us and on the whole world.",
+					"pt-BR": "Pela sua dolorosa Paixão, tende misericórdia de nós e do mundo inteiro."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Chaplet of Divine Mercy · Diary of St. Faustina, 476",
+					"pt-BR": "Terço da Divina Misericórdia · Diário de Santa Faustina, 476"
+				},
+				"href": "https://www.saint-faustina.org/chaplet-of-the-divine-mercy/"
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Father, forgive them, for they do not know what they are doing.",
+					"pt-BR": "Pai, perdoai-lhes, pois não sabem o que fazem."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Jesus on the cross · Lk 23:34",
+					"pt-BR": "Jesus na cruz · Lc 23,34 · tradução livre"
+				},
+				"href": "https://bible.usccb.org/bible/luke/23"
+			}
+		]
+	}
+}

@@ -85,6 +85,9 @@ async function preprocessSection(
       }
 
     case 'rubric':
+      if (section.href?.startsWith('https://')) {
+        return { type: 'link', text: section.label, href: section.href }
+      }
       return { type: 'rubric', text: section.label }
 
     case 'divider':

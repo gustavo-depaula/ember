@@ -15,9 +15,13 @@ export const normsOfAlways = [
 
 export type NormOfAlways = (typeof normsOfAlways)[number]
 
-/** The prayer a norm can be said with, where the corpus holds one. */
-export const normPractice: Partial<Record<NormOfAlways, string>> = {
-  spiritualCommunions: 'spiritual-communion-opus-dei',
+export const normPractice: Record<NormOfAlways, { practiceId: string; icon: string }> = {
+  presence: { practiceId: 'presence-of-god', icon: 'prayer' },
+  love: { practiceId: 'acts-of-love', icon: 'sacred-heart' },
+  aspirations: { practiceId: 'aspirations', icon: 'candle' },
+  spiritualCommunions: { practiceId: 'spiritual-communions', icon: 'eucharist' },
+  thanksgiving: { practiceId: 'acts-of-thanksgiving', icon: 'hand-heart' },
+  reparation: { practiceId: 'acts-of-reparation', icon: 'cross' },
 }
 
 const turnMinutes = 120

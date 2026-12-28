@@ -1,0 +1,95 @@
+{
+	"id": "acts-of-love",
+	"form": "prayer",
+	"name": {
+		"en-US": "Acts of love",
+		"pt-BR": "Atos de amor"
+	},
+	"icon": "sacred-heart",
+	"categories": [
+		"devotion"
+	],
+	"tags": [
+		"opus-dei",
+		"norms-of-always"
+	],
+	"flowMode": "scroll",
+	"completion": "flow-end",
+	"flow": {
+		"sections": [
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Lord, you know everything. You know that I love you!",
+					"pt-BR": "Senhor, Tu sabes tudo, Tu sabes que eu te amo!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "St. Peter · Jn 21:17",
+					"pt-BR": "São Pedro · Jo 21,17"
+				},
+				"href": "https://opusdei.org/pt-br/article/jaculatorias/"
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "I love you, Lord, my strength!",
+					"pt-BR": "Eu vos amo, Senhor, minha força!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Ps 18:2",
+					"pt-BR": "Sl 18,2 · tradução livre"
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Whom have I in heaven but you? With you, I desire nothing else on earth.",
+					"pt-BR": "A quem tenho no céu além de vós? Convosco, nada mais desejo na terra."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Ps 73:25",
+					"pt-BR": "Sl 73,25 · tradução livre"
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "I love you, my God, and my only desire is to love you until my last breath.",
+					"pt-BR": "Meu Deus, eu vos amo. Meu único desejo é amar-vos até o último suspiro de minha vida."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "St. John Vianney · Prayer, excerpt",
+					"pt-BR": "São João Maria Vianney · Oração, trecho"
+				},
+				"href": "https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap2_2650-2696_po.html"
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Give me only your love and your grace.",
+					"pt-BR": "Dai-me somente o vosso amor e a vossa graça."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "St. Ignatius of Loyola · Suscipe, excerpt",
+					"pt-BR": "Santo Inácio de Loyola · Suscipe, trecho"
+				},
+				"href": "https://www.vatican.va/content/benedict-xvi/pt/speeches/2008/february/documents/hf_ben-xvi_spe_20080221_gesuiti.html"
+			}
+		]
+	}
+}

@@ -128,9 +128,6 @@ export default {
     normsOfAlways: {
       title: 'Norms of always',
       caption: 'Throughout the day',
-      intro: 'They have no set hour: they go with the whole day, at work and at rest.',
-      now: 'now',
-      pray: 'Pray →',
       items: {
         presence: {
           name: 'Presence of God',

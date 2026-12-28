@@ -1,0 +1,563 @@
+{
+	"id": "aspirations",
+	"form": "prayer",
+	"name": {
+		"en-US": "Aspirations",
+		"pt-BR": "Jaculatórias"
+	},
+	"icon": "candle",
+	"categories": [
+		"devotion"
+	],
+	"tags": [
+		"opus-dei",
+		"norms-of-always"
+	],
+	"flowMode": "scroll",
+	"completion": "flow-end",
+	"flow": {
+		"sections": [
+			{
+				"type": "subheading",
+				"text": {
+					"en-US": "For discernment",
+					"pt-BR": "Para discernir"
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Lord, let me see!",
+					"pt-BR": "Senhor, que eu veja!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Domine, ut videam!",
+					"pt-BR": "Domine, ut videam!"
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Lord, let it be!",
+					"pt-BR": "Senhor, que seja!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Domine, ut sit!",
+					"pt-BR": "Domine, ut sit!"
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Lord, what would you have me do?",
+					"pt-BR": "Senhor, que queres que eu faça?"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Domine, quid me vis facere?",
+					"pt-BR": "Domine, quid me vis facere?"
+				}
+			},
+			{
+				"type": "subheading",
+				"text": {
+					"en-US": "To begin",
+					"pt-BR": "Para começar"
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Come, Holy Spirit!",
+					"pt-BR": "Vinde, Espírito Santo!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Veni, Sancte Spiritus.",
+					"pt-BR": "Veni, Sancte Spiritus."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "All for Jesus!",
+					"pt-BR": "Tudo por Jesus!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Omnia pro Iesu.",
+					"pt-BR": "Omnia pro Iesu."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "For the greater glory of God!",
+					"pt-BR": "Para a maior glória de Deus!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Ad majorem Dei gloriam.",
+					"pt-BR": "Ad majorem Dei gloriam."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Thy will be done.",
+					"pt-BR": "Seja feita a vossa vontade."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Fiat voluntas tua.",
+					"pt-BR": "Fiat voluntas tua."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "The Lord is my light.",
+					"pt-BR": "O Senhor é minha luz."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Dominus illuminatio mea.",
+					"pt-BR": "Dominus illuminatio mea."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Into your hands, Lord.",
+					"pt-BR": "Em vossas mãos, Senhor."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "In manus tuas, Domine.",
+					"pt-BR": "In manus tuas, Domine."
+				}
+			},
+			{
+				"type": "subheading",
+				"text": {
+					"en-US": "With Jesus",
+					"pt-BR": "Com Jesus"
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Jesus, Jesus, Jesus!",
+					"pt-BR": "Jesus, Jesus, Jesus!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Jesu, Jesu, Jesu.",
+					"pt-BR": "Jesu, Jesu, Jesu."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "My Lord and my God!",
+					"pt-BR": "Meu Senhor e meu Deus!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Dominus meus et Deus meus.",
+					"pt-BR": "Dominus meus et Deus meus."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "My God and my all!",
+					"pt-BR": "Meu Deus e meu tudo!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Deus meus et omnia.",
+					"pt-BR": "Deus meus et omnia."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Heart of Jesus, I trust in you!",
+					"pt-BR": "Coração de Jesus, confio em vós!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Cor Jesu, confido in te.",
+					"pt-BR": "Cor Jesu, confido in te."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Jesus, meek and humble of heart!",
+					"pt-BR": "Jesus, manso e humilde de coração!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Jesu, mitis et humilis corde.",
+					"pt-BR": "Jesu, mitis et humilis corde."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Jesus, my hope!",
+					"pt-BR": "Jesus, minha esperança!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Jesu, spes mea.",
+					"pt-BR": "Jesu, spes mea."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "The peace of Christ!",
+					"pt-BR": "A paz de Cristo!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Pax Christi.",
+					"pt-BR": "Pax Christi."
+				}
+			},
+			{
+				"type": "subheading",
+				"text": {
+					"en-US": "For mercy",
+					"pt-BR": "Para pedir misericórdia"
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Lord Jesus, have mercy on me!",
+					"pt-BR": "Senhor Jesus, tende piedade de mim!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Domine Iesu, miserere mei.",
+					"pt-BR": "Domine Iesu, miserere mei."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Lamb of God, have mercy on us!",
+					"pt-BR": "Cordeiro de Deus, tende piedade de nós!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Agnus Dei, miserere nobis.",
+					"pt-BR": "Agnus Dei, miserere nobis."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Heart of Jesus, have mercy on us!",
+					"pt-BR": "Coração de Jesus, tende piedade de nós!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Cor Iesu, miserere nobis.",
+					"pt-BR": "Cor Iesu, miserere nobis."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Hail, O Cross, our only hope!",
+					"pt-BR": "Salve, ó Cruz, única esperança!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Ave crux, spes unica.",
+					"pt-BR": "Ave crux, spes unica."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "I thirst.",
+					"pt-BR": "Tenho sede."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Sitio.",
+					"pt-BR": "Sitio."
+				}
+			},
+			{
+				"type": "subheading",
+				"text": {
+					"en-US": "With Our Lady and the saints",
+					"pt-BR": "Com Nossa Senhora e os santos"
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Holy Mary, Mother of God!",
+					"pt-BR": "Santa Maria, Mãe de Deus!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Sancta Maria, Mater Dei.",
+					"pt-BR": "Sancta Maria, Mater Dei."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Mary, refuge of sinners!",
+					"pt-BR": "Maria, refúgio dos pecadores!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Maria, refugium peccatorum.",
+					"pt-BR": "Maria, refugium peccatorum."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Immaculate Heart of Mary, pray for us!",
+					"pt-BR": "Coração Imaculado de Maria, rogai por nós!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Cor Mariae Immaculatum, ora pro nobis.",
+					"pt-BR": "Cor Mariae Immaculatum, ora pro nobis."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "You are all beautiful, O Mary!",
+					"pt-BR": "Toda bela sois, Maria!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Tota pulchra es, Maria.",
+					"pt-BR": "Tota pulchra es, Maria."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Jesus, Mary and Joseph!",
+					"pt-BR": "Jesus, Maria e José!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Jesu, Maria, Ioseph.",
+					"pt-BR": "Jesu, Maria, Ioseph."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "St. Michael, defend us!",
+					"pt-BR": "São Miguel, defendei-nos!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Sancte Michael, defende nos.",
+					"pt-BR": "Sancte Michael, defende nos."
+				}
+			},
+			{
+				"type": "subheading",
+				"text": {
+					"en-US": "In praise and hope",
+					"pt-BR": "Para louvar e esperar"
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "May God be praised forever!",
+					"pt-BR": "Seja Deus sempre louvado!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Laus Deo semper.",
+					"pt-BR": "Laus Deo semper."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "I will sing of the mercies of the Lord forever.",
+					"pt-BR": "Cantarei para sempre as misericórdias do Senhor."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Misericordias Domini in aeternum cantabo.",
+					"pt-BR": "Misericordias Domini in aeternum cantabo."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "My soul magnifies the Lord.",
+					"pt-BR": "Minha alma engrandece o Senhor."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Magnificat anima mea Dominum.",
+					"pt-BR": "Magnificat anima mea Dominum."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Holy, holy, holy!",
+					"pt-BR": "Santo, Santo, Santo!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Sanctus, Sanctus, Sanctus.",
+					"pt-BR": "Sanctus, Sanctus, Sanctus."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Blessed be God forever!",
+					"pt-BR": "Bendito seja Deus para sempre!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Benedictus Deus in saecula.",
+					"pt-BR": "Benedictus Deus in saecula."
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Come, Lord!",
+					"pt-BR": "Vinde, Senhor!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Maranatha.",
+					"pt-BR": "Maranatha."
+				}
+			},
+			{
+				"type": "subheading",
+				"text": {
+					"en-US": "For faith",
+					"pt-BR": "Para pedir fé"
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "I believe! Help my unbelief!",
+					"pt-BR": "Eu creio! Socorrei a minha falta de fé!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Mk 9:24",
+					"pt-BR": "Mc 9,24 · tradução livre"
+				},
+				"href": "https://bible.usccb.org/bible/mark/9"
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Increase our faith!",
+					"pt-BR": "Aumentai a nossa fé!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Lk 17:5",
+					"pt-BR": "Lc 17,5 · tradução livre"
+				},
+				"href": "https://bible.usccb.org/bible/luke/17"
+			}
+		]
+	}
+}

@@ -1,0 +1,79 @@
+{
+	"id": "spiritual-communions",
+	"form": "prayer",
+	"name": {
+		"en-US": "Spiritual communions",
+		"pt-BR": "Comunhões espirituais"
+	},
+	"icon": "eucharist",
+	"categories": [
+		"devotion"
+	],
+	"tags": [
+		"opus-dei",
+		"norms-of-always"
+	],
+	"flowMode": "scroll",
+	"completion": "flow-end",
+	"flow": {
+		"sections": [
+			{
+				"type": "prayer",
+				"ref": "spiritual-communion-opus-dei",
+				"bare": true
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Prayer used by St. Josemaría",
+					"pt-BR": "Fórmula que São Josemaria rezava"
+				},
+				"href": "https://opusdei.org/pt-br/article/comunhao-espiritual-sao-josemaria/"
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "My Jesus, I believe that you are present in the Blessed Sacrament. I love you above all things, and I desire you in my soul. Since I cannot receive you sacramentally now, come at least spiritually into my heart. I embrace you as if you had already come and unite myself wholly to you. Never let me be separated from you.",
+					"pt-BR": "Meu Jesus, creio que estais no Santíssimo Sacramento. Amo-vos sobre todas as coisas e vos desejo na minha alma. Já que agora não posso receber-vos sacramentalmente, vinde ao menos espiritualmente ao meu coração. Como se já tivésseis vindo, eu vos abraço e todo me uno a vós. Não permitais que eu jamais me separe de vós."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "St. Alphonsus Liguori · Visit to the Blessed Sacrament",
+					"pt-BR": "Santo Afonso de Ligório · Visita ao Santíssimo"
+				}
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Remain in me as in the tabernacle. Never leave your little host.",
+					"pt-BR": "Permanecei em mim como no sacrário. Nunca vos afasteis da vossa pequena hóstia."
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "St. Thérèse of Lisieux · Offering to Merciful Love, excerpt",
+					"pt-BR": "Santa Teresinha · Ato de Oferecimento ao Amor Misericordioso, trecho em tradução livre"
+				},
+				"href": "https://www.carmel.asso.fr/Acte-d-Offrande-a-l-Amour,83.html"
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Lord, give us this bread always!",
+					"pt-BR": "Senhor, dai-nos sempre desse pão!"
+				}
+			},
+			{
+				"type": "rubric",
+				"text": {
+					"en-US": "Jn 6:34",
+					"pt-BR": "Jo 6,34 · tradução livre"
+				},
+				"href": "https://bible.usccb.org/bible/john/6"
+			}
+		]
+	}
+}

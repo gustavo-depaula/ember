@@ -3,6 +3,7 @@ import {
   BookOpen,
   Clock,
   Flame,
+  HandHeart,
   HeartHandshake,
   type LucideIcon,
   Moon,
@@ -19,6 +20,7 @@ import { type IconName, WatercolorIcon } from './ornaments/WatercolorIcon'
 const lucideIcons: Record<string, LucideIcon> = {
   sunrise: Sunrise,
   prayer: HeartHandshake,
+  'hand-heart': HandHeart,
   bell: Bell,
   candle: Flame,
   moon: Moon,
