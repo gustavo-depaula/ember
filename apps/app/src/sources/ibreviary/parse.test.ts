@@ -7,6 +7,7 @@ import type {
   TextPrimitive,
   VersesPrimitive,
 } from '@/content/primitives'
+import { isUnpublished } from '../unpublished'
 import { parseHour, splitDaytime } from './parse'
 
 const load = (f: string) => readFileSync(join(__dirname, '__fixtures__', f), 'utf-8')
@@ -51,6 +52,33 @@ describe('parseHour — all fixtures', () => {
 
   it('throws when the content container is missing', () => {
     expect(() => parseHour('<html><body><div>nothing</div></body></html>')).toThrow(/#contenuto/)
+  })
+})
+
+describe('parseHour — a page with no prayer text', () => {
+  const page = (body: string) =>
+    `<div id="contenuto"><div class="inner"><h1>Breviário</h1>
+<p><span class="sezione">Ofício de Leitura</span></p>
+${body}
+<p><a href="#menu">- Menu -</a></p>
+</div></div>`
+  const errorOf = (html: string) => {
+    try {
+      parseHour(html)
+    } catch (error) {
+      return error
+    }
+  }
+
+  // What iBreviary serves for 28 December, in every language.
+  it('tells a day iBreviary left blank', () => {
+    expect(isUnpublished(errorOf(page('')))).toBe(true)
+  })
+
+  it('does not call a page blank when it has text the parser cannot read', () => {
+    const error = errorOf(page('<div>Deus, vinde em nosso auxílio.</div>'))
+    expect(error).toBeInstanceOf(Error)
+    expect(isUnpublished(error)).toBe(false)
   })
 })
 

@@ -176,6 +176,21 @@ export async function officesOf(
   }
 }
 
+async function besideLatin(
+  forms: FormSlots<Form>[],
+  latin?: LatinSource,
+): Promise<FormSlots<Form>[]> {
+  if (!latin) return forms
+  return Promise.all(
+    forms.map(async (f) =>
+      oneLatinEach({
+        ...f,
+        slots: await Promise.all(f.slots.map((part) => withItsLatin(part, latin))),
+      }),
+    ),
+  )
+}
+
 /**
  * One hour for a date, from the corpus. With `latin`, each part that has a
  * Latin original is given it beside.
@@ -187,16 +202,7 @@ export async function lothHour(
   latin?: LatinSource,
 ): Promise<Primitive[]> {
   const { office, ctx, forms } = await officesOf(date, hour, source)
-  const paired = latin
-    ? await Promise.all(
-        forms.map(async (f) =>
-          oneLatinEach({
-            ...f,
-            slots: await Promise.all(f.slots.map((part) => withItsLatin(part, latin))),
-          }),
-        ),
-      )
-    : forms
+  const paired = await besideLatin(forms, latin)
   const options = await Promise.all(
     paired.map(async ({ form, slots }) => ({
       id: form,
@@ -207,7 +213,10 @@ export async function lothHour(
       ],
     })),
   )
-  const prayed = select('Ofício', 'loth.office', options)
+  return withDateNotice(date, select('Ofício', 'loth.office', options))
+}
+
+function withDateNotice(date: Date, prayed: Primitive[]): Primitive[] {
   if (isVerified(date)) return prayed
   return [
     {
@@ -219,4 +228,61 @@ export async function lothHour(
     },
     ...prayed,
   ]
+}
+
+const opens = (p: Primitive, title: RegExp) =>
+  (p.type === 'heading' || p.type === 'rubric') && title.test(p.text.primary)
+
+// The reading of the Fathers in one form of the Office of Readings, from under
+// its title to its responsory. Found by the titles and not the slots alone: a
+// few days are kept as one part, and a few readings carry their responsory. A
+// saint who may only be commemorated has his reading added after the weekday's.
+function secondReading(slots: SlotPrimitives[]): Primitive[] {
+  const commemorated = slots.find((s) => s.slot === 'commemoration-reading')
+  const from = commemorated ? commemorated.primitives : slots.flatMap((s) => s.primitives)
+  const title = from.findIndex((p) => opens(p, /^Segunda leitura$/))
+  if (title === -1 && !commemorated) return []
+  const reading = from.slice(title + 1)
+  const end = reading.findIndex((p) => p.type === 'heading' || opens(p, /^Responsório/))
+  return end === -1 ? reading : reading.slice(0, end)
+}
+
+// Easter's Office of Readings is the Vigil: its second reading is Ezekiel's or
+// another of Scripture, and the Fathers are not read.
+const isEaster = (office: Office) =>
+  office.day.season === 'easter' && office.day.week === 1 && office.day.date.getDay() === 0
+
+/**
+ * The second reading of the Office of Readings on its own, without its title
+ * and its responsory. A day that may be prayed in two offices offers the
+ * reading of each, where they differ.
+ */
+export async function patristicReading(
+  date: Date,
+  source: LothSource,
+  latin?: LatinSource,
+): Promise<Primitive[]> {
+  const { office, forms } = await officesOf(date, 'readings', source)
+  if (isEaster(office)) {
+    return [
+      {
+        type: 'rubric',
+        text: {
+          primary:
+            'No Domingo de Páscoa a Vigília pascal substitui o Ofício das Leituras: hoje não há leitura patrística.',
+        },
+      },
+    ]
+  }
+  const readings = forms.map(({ slots }) => JSON.stringify(secondReading(slots)))
+  const distinct = forms.filter((_, i) => readings.indexOf(readings[i]) === i)
+  const options = (await besideLatin(distinct, latin)).map(({ form, slots }) => ({
+    id: form,
+    label: { primary: formLabel(office, form) },
+    children: secondReading(slots),
+  }))
+  if (options.some((option) => option.children.length === 0)) {
+    throw new Error(`Liturgy of the Hours: no second reading for ${date.toDateString()}`)
+  }
+  return withDateNotice(date, select('Ofício', 'loth.office', options))
 }

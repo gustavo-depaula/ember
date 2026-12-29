@@ -7,10 +7,12 @@ import { loadPracticeData } from '@/content/resolver'
 import { useCatalogVersion } from '@/content/useCatalogVersion'
 import { useViewedDay } from '@/hooks/useToday'
 import i18n, { localizeContent } from '@/lib/i18n'
+import { corpusLoth } from '@/lib/loth/loaders'
 import { hourSections, ibLangFor } from '@/sources/ibreviary/config'
 import { extractSecondReading } from '@/sources/ibreviary/office-of-readings-reading'
 import { parseHourPage } from '@/sources/ibreviary/parse'
 import { fetchSectionHtml } from '@/sources/ibreviary/session'
+import { patristicReading } from '@/sources/loth/hour'
 import { fetchMeditationSummary } from '@/sources/opus-dei/meditation'
 import { dateSlug } from '@/sources/opus-dei/url'
 
@@ -64,6 +66,18 @@ async function bookMeditationTitle(
 // Today's Office of Readings second-reading source line ("From a treatise of
 // St Cyprian…").
 async function patristicSourceLine(appLang: string, date: Date): Promise<string | undefined> {
+  if (appLang === 'pt-BR') {
+    const reading = await patristicReading(date, corpusLoth)
+    // A day with two offices opens on the first one's reading.
+    const [first] = reading
+    const shown =
+      first?.type === 'container' && first.behavior.kind === 'select'
+        ? first.behavior.options[0].children
+        : reading
+    const attribution = shown.find((p) => p.type === 'text')
+    // The card is plain text: the emphasis of a title ("*Lumen gentium*") goes.
+    return primitiveFirstLine(attribution)?.replace(/\*|\/:|:\//g, '')
+  }
   const ibLang = ibLangFor(appLang)
   const html = await fetchSectionHtml(ibLang, date, hourSections['office-of-readings'])
   const reading = extractSecondReading(parseHourPage(html, 'office-of-readings', ibLang), appLang)

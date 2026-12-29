@@ -10,6 +10,7 @@ import {
   type SourceAccessor,
   type SourceFetchContext,
 } from '@/sources'
+import { isUnpublished } from '@/sources/unpublished'
 import type { ContainerOption, Primitive } from './primitives'
 
 export type PreprocessContext = {
@@ -36,6 +37,13 @@ function scopedParams(
 }
 
 function includeErrorPlaceholder(lang: string, error: unknown): Primitive {
+  if (isUnpublished(error)) {
+    const primary =
+      lang === 'pt-BR'
+        ? 'A fonte deste texto não publicou nada para este dia.'
+        : 'The publisher of this text has nothing for this day.'
+    return { type: 'text', text: { primary }, style: 'italic' }
+  }
   const message =
     lang === 'pt-BR'
       ? 'Não foi possível carregar esta seção. Reabra para tentar novamente.'

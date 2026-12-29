@@ -62,7 +62,7 @@ export function extractSecondReading(primitives: Primitive[], appLang: string): 
 // On web the breviary source yields a placeholder TextPrimitive (no CORS); it
 // passes straight through.
 export const officeOfReadingsReadingSource = {
-  id: 'producer/office-of-readings-reading',
+  id: 'producer/ibreviary-second-reading',
   version: '1',
   prefsDeps: ['lang' as const],
   dateScoped: true,

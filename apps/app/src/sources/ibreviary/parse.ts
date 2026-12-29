@@ -2,6 +2,7 @@ import type { ChildNode, Element } from 'domhandler'
 import { parseDocument } from 'htmlparser2'
 import type { Primitive, RubricPrimitive, VersesPrimitive } from '@/content/primitives'
 import { findElement, findElementInList, hasClass, isTag } from '../dom'
+import { unpublishedError } from '../unpublished'
 import {
   type DaytimeHour,
   daytimeHours,
@@ -228,6 +229,18 @@ const blockText = (block: Block) => block.map(lineText).join('\n')
 // dropped (the office proper is complete before it).
 const isJunkBoundary = (block: Block) => /^\*{3,}$/.test(blockText(block).trim())
 
+// iBreviary has days it never filled in (28 December, every year and in every
+// language): the page comes with its title and menu link and nothing between.
+// Any other text means the page is there and the parser failed to read it.
+function isBlank(node: Element): boolean {
+  return node.children.every((child) => {
+    if (child.type === 'text') return child.data.trim() === ''
+    if (!isTag(child)) return true
+    if (child.name === 'h1' || child.name === 'a' || hasClass(child, 'sezione')) return true
+    return isBlank(child)
+  })
+}
+
 export function parseHour(html: string): Primitive[] {
   const doc = parseDocument(html, { decodeEntities: true })
   const contenuto = findElementInList(doc.children, (el) => el.attribs.id === 'contenuto')
@@ -238,6 +251,9 @@ export function parseHour(html: string): Primitive[] {
   for (const block of collectBlocks(inner)) {
     if (isJunkBoundary(block)) break
     primitives.push(...itemsToPrimitives(blockToItems(block)))
+  }
+  if (primitives.length === 0 && isBlank(inner)) {
+    throw unpublishedError('ibreviary: the page for this day is blank')
   }
   if (primitives.length === 0) throw new Error('ibreviary: page parsed to no content')
   return primitives

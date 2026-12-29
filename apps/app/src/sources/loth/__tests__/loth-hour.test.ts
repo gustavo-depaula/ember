@@ -42,7 +42,7 @@ vi.mock('@/features/chant/chants', async () => {
   }
 })
 
-const { lothHourSource } = await import('../source')
+const { lothHourSource, patristicReadingSource } = await import('../source')
 
 const elsewhere: ContentSource = {
   id: 'elsewhere',
@@ -51,8 +51,16 @@ const elsewhere: ContentSource = {
   fetch: async () => ({ type: 'text', text: { primary: 'from elsewhere' } }),
 }
 const source = lothHourSource(elsewhere)
+const patristic = patristicReadingSource(elsewhere)
 
-async function hourOn(iso: string, hour: string, lang = 'pt-BR'): Promise<Primitive[]> {
+const patristicOn = (iso: string, lang?: string) => hourOn(iso, '', lang, patristic)
+
+async function hourOn(
+  iso: string,
+  hour: string,
+  lang = 'pt-BR',
+  from: ContentSource<Primitive | Primitive[]> = source,
+): Promise<Primitive[]> {
   const [y, m, d] = iso.split('-').map(Number)
   const ctx = {
     date: new Date(y, m - 1, d, 12),
@@ -62,7 +70,7 @@ async function hourOn(iso: string, hour: string, lang = 'pt-BR'): Promise<Primit
       fetch: (s: ContentSource, params: Record<string, unknown>) => s.fetch({ params } as never),
     },
   }
-  const out = await source.fetch(ctx as unknown as SourceFetchContext)
+  const out = await from.fetch(ctx as unknown as SourceFetchContext)
   return Array.isArray(out) ? out : [out]
 }
 
@@ -392,5 +400,50 @@ describe('in any other language', () => {
     expect(await hourOn('2026-10-08', 'lauds', 'en-US')).toEqual([
       { type: 'text', text: { primary: 'from elsewhere' } },
     ])
+  })
+})
+
+describe('the patristic reading on its own', () => {
+  it('has the reading of the Holy Innocents, a day iBreviary leaves blank', async () => {
+    const text = shown(await patristicOn('2026-12-28'))
+    expect(text).toMatch(/^Dos Sermões de São Quodvultdeus, bispo/)
+    expect(text).toContain('Ainda não falam e já proclamam Cristo')
+    expect(text).not.toContain('Êxodo')
+    expect(text).not.toContain('Segunda leitura')
+    expect(text).not.toContain('Responsório')
+  })
+
+  it('offers the saint’s reading beside the weekday’s, also where he is only commemorated', async () => {
+    // 29 December 2026: the octave of Christmas, Saint Thomas Becket commemorated.
+    const select = officeSelect(await patristicOn('2026-12-29'))
+    const [weekday, saint] = (select?.options ?? []).map((o) => shown(o.children))
+    expect(weekday).toContain('São Bernardo')
+    expect(saint).toContain('Só é coroado quem luta conforme as regras')
+    expect(saint).not.toContain('São Bernardo')
+  })
+
+  it('says there is none on Easter Sunday, when the Vigil takes the place of the hour', async () => {
+    expect(shown(await patristicOn('2026-04-05'))).toContain('não há leitura patrística')
+  })
+
+  it('has one reading and nothing more every day of three years', async () => {
+    const faults: string[] = []
+    for (let i = 0; i < 3 * 365; i++) {
+      const date = new Date(2026, 0, 1 + i, 12)
+      const iso = `${date.getFullYear()}-${date.getMonth() + 1}-${date.getDate()}`
+      const primitives = await patristicOn(iso)
+      const options = officeSelect(primitives)?.options.map((o) => o.children) ?? [primitives]
+      for (const option of options) {
+        const text = shown(option)
+        if (text.includes('não há leitura patrística')) continue
+        if (text.length < 800 || /^(Primeira leitura|Segunda leitura|Responsório)/m.test(text))
+          faults.push(`${iso}: ${text.slice(0, 80)}`)
+      }
+    }
+    expect(faults).toEqual([])
+  })
+
+  it('is handed to the other source in any other language', async () => {
+    expect(shown(await patristicOn('2026-12-29', 'en-US'))).toBe('from elsewhere')
   })
 })

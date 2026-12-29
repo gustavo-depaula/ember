@@ -4,7 +4,7 @@ import type { Primitive } from '@/content/primitives'
 import { corpusLoth, lothChantPairs } from '@/lib/loth/loaders'
 import type { ContentSource, SourceFetchContext } from '../types'
 import { withChant } from './chant'
-import { type LatinSource, lothHour } from './hour'
+import { type LatinSource, lothHour, patristicReading } from './hour'
 
 // The practice's hour ids, which are also the ones its other source takes.
 const hourOf: Record<string, Hour> = {
@@ -61,6 +61,30 @@ export function lothHourSource(
           await lothChantPairs(),
         )
       return ctx.sources.fetch(elsewhere, { hour: id })
+    },
+  }
+}
+
+/**
+ * The Office of Readings' second reading on its own (the patristic reading).
+ * Brazilian Portuguese reads it from the corpus, as it does the hours; every
+ * other language is handed to `elsewhere`.
+ */
+export function patristicReadingSource(
+  elsewhere: ContentSource<Primitive | Primitive[]>,
+  latin?: LatinSource,
+) {
+  return {
+    id: 'producer/office-of-readings-reading',
+    get version() {
+      return `2:${getCatalog().generated}`
+    },
+    prefsDeps: ['lang' as const, 'secondaryLang' as const],
+    dateScoped: true,
+    async fetch(ctx: SourceFetchContext): Promise<Primitive | Primitive[]> {
+      const { lang, secondaryLang } = ctx.prefs
+      if (lang !== 'pt-BR') return ctx.sources.fetch(elsewhere)
+      return patristicReading(ctx.date, corpusLoth, secondaryLang === 'la' ? latin : undefined)
     },
   }
 }

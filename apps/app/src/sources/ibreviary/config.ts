@@ -53,8 +53,7 @@ export function narrowHour(raw: unknown): HourId {
 
 // iBreviary's `pt` is the European Portuguese LOTH edition. The hours of a
 // pt-BR reader come from the corpus instead, which has Brazil's
-// (`sources/loth`); this still serves them the Office of Readings' reading
-// on its own. `la` is the Liturgia Horarum editio typica.
+// (`sources/loth`), and so does the patristic reading. `la` is the Liturgia Horarum editio typica.
 export function ibLangFor(appLang: string): IbLang {
   if (appLang === 'pt-BR') return 'pt'
   if (appLang === 'la') return 'la'
