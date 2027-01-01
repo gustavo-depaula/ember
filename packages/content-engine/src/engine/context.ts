@@ -196,6 +196,12 @@ export function resolveEntryVars(entry: Record<string, unknown>): Record<string,
 
 export const bilingualEmpty: BilingualText = { primary: '' }
 
+// A line one language lacks is written as an empty string in the data: the
+// reader of that language never sees it, and a companion that has it still does.
+export function isAbsent(text: BilingualText): boolean {
+  return !text.primary && !text.secondary
+}
+
 export function bilingualOf(text: string): BilingualText {
   return { primary: text }
 }

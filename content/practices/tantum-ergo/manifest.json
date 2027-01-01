@@ -23,9 +23,34 @@
 			{
 				"type": "prayer",
 				"inline": {
-					"en-US": "Down in adoration falling,\nThis great Sacrament we hail;\nOver ancient forms of worship\nNewer rites of grace prevail;\nFaith will tell us Christ is present,\nWhen our human senses fail.\n\nTo the everlasting Father,\nAnd the Son who reigns on high,\nWith the Holy Ghost proceeding\nForth from Each eternally,\nBe salvation, honour, blessing,\nMight and endless majesty. Amen.\n\nV. Thou hast given them bread from heaven.\nR. Having within it all sweetness.\n\nLet us pray.\nO God, who in this wonderful Sacrament left us a memorial of thy Passion, grant, we beseech thee, that we may so venerate the sacred mysteries of thy Body and Blood, that we may ever feel within ourselves the fruit of thy Redemption. Thou who livest and reignest for ever and ever. Amen.",
-					"pt-BR": "Tão sublime sacramento\nadoremos neste altar,\npois o Antigo Testamento\ndeu ao Novo seu lugar.\nVenha a fé, por suplemento\nos sentidos completar.\n\nAo Eterno Pai cantemos\ne a Jesus, o Salvador.\nAo Espírito exaltemos,\nna Trindade, eterno amor.\nAo Deus Uno e Trino demos\na alegria do louvor. Amém.\n\nV. Do céu lhes destes o Pão.\nR. Que contém todo sabor!\n\nOremos.\nSenhor Jesus Cristo, que neste admirável sacramento nos deixastes o memorial da vossa paixão, concedei-nos a graça de venerar de tal modo os mistérios do vosso Corpo e Sangue que sintamos continuamente os frutos da vossa redenção. Vós que sois Deus com o Pai, na unidade do Espírito Santo. Amém.",
-					"la": "Tantum ergo Sacramentum\nveneremur cernui:\net antiquum documentum\nnovo cedat ritui:\npraestet fides supplementum\nsensuum defectui.\n\nGenitori, Genitoque\nlaus et iubilatio,\nsalus, honor, virtus quoque\nsit et benedictio:\nprocedenti ab utroque\ncompar sit laudatio. Amen.\n\nV. Panem de caelo praestitisti eis.\nR. Omne delectamentum in se habentem.\n\nOremus.\nDeus, qui nobis sub sacramento mirabili passionis tuae memoriam reliquisti: tribue, quaesumus, ita nos corporis et sanguinis tui sacra mysteria venerari, ut redemptionis tuae fructum in nobis iugiter sentiamus. Qui vivis et regnas in saecula saeculorum. Amen."
+					"en-US": "Down in adoration falling,\nThis great Sacrament we hail;\nOver ancient forms of worship\nNewer rites of grace prevail;\nFaith will tell us Christ is present,\nWhen our human senses fail.\n\nTo the everlasting Father,\nAnd the Son who reigns on high,\nWith the Holy Ghost proceeding\nForth from Each eternally,\nBe salvation, honour, blessing,\nMight and endless majesty. Amen.",
+					"pt-BR": "Tão sublime sacramento\nadoremos neste altar,\npois o Antigo Testamento\ndeu ao Novo seu lugar.\nVenha a fé, por suplemento\nos sentidos completar.\n\nAo Eterno Pai cantemos\ne a Jesus, o Salvador.\nAo Espírito exaltemos,\nna Trindade, eterno amor.\nAo Deus Uno e Trino demos\na alegria do louvor. Amém.",
+					"la": "Tantum ergo Sacramentum\nveneremur cernui:\net antiquum documentum\nnovo cedat ritui:\npraestet fides supplementum\nsensuum defectui.\n\nGenitori, Genitoque\nlaus et iubilatio,\nsalus, honor, virtus quoque\nsit et benedictio:\nprocedenti ab utroque\ncompar sit laudatio. Amen."
+				}
+			},
+			{
+				"type": "response",
+				"verses": [
+					{
+						"v": {
+							"en-US": "Thou hast given them bread from heaven.",
+							"pt-BR": "Do céu lhes destes o Pão.",
+							"la": "Panem de caelo praestitisti eis."
+						},
+						"r": {
+							"en-US": "Having within it all sweetness.",
+							"pt-BR": "Que contém todo sabor!",
+							"la": "Omne delectamentum in se habentem."
+						}
+					}
+				]
+			},
+			{
+				"type": "prayer",
+				"inline": {
+					"en-US": "Let us pray.\nO God, who in this wonderful Sacrament left us a memorial of thy Passion, grant, we beseech thee, that we may so venerate the sacred mysteries of thy Body and Blood, that we may ever feel within ourselves the fruit of thy Redemption. Thou who livest and reignest for ever and ever. Amen.",
+					"pt-BR": "Oremos.\nSenhor Jesus Cristo, que neste admirável sacramento nos deixastes o memorial da vossa paixão, concedei-nos a graça de venerar de tal modo os mistérios do vosso Corpo e Sangue que sintamos continuamente os frutos da vossa redenção. Vós que sois Deus com o Pai, na unidade do Espírito Santo. Amém.",
+					"la": "Oremus.\nDeus, qui nobis sub sacramento mirabili passionis tuae memoriam reliquisti: tribue, quaesumus, ita nos corporis et sanguinis tui sacra mysteria venerari, ut redemptionis tuae fructum in nobis iugiter sentiamus. Qui vivis et regnas in saecula saeculorum. Amen."
 				}
 			}
 		]

@@ -167,7 +167,7 @@ export function VersesBlock({
               gap={4}
               alignItems="baseline"
               accessibilityLabel={t(isResponse ? 'a11y.response' : 'a11y.versicle', {
-                text: spoken(item.text.primary),
+                text: spoken(item.text.primary || (item.text.secondary ?? '')),
               })}
             >
               <ResponseMark value={isResponse ? '℟' : '℣'} width={18} />

@@ -112,8 +112,9 @@ export type FlowSection = { lang?: string } & (
   // than sharing its weight.
   | { type: 'psalm'; verses: { ref?: LocalizedText; text: LocalizedContent }[] }
   // A line may stand alone: a lone ℟. Amen., or a Kyrie whose third ℣ follows
-  // the ℟ with no answer of its own.
-  | { type: 'response'; verses: { v?: LocalizedText; r?: LocalizedText }[] }
+  // the ℟ with no answer of its own. A line that one language's text lacks is
+  // written '' there (here and in an inline prayer), and its reader skips it.
+  | { type: 'response'; verses: { v?: LocalizedContent; r?: LocalizedContent }[] }
   // An antiphon framing a psalm or canticle, set with the breviary's red "Ant."
   | { type: 'antiphon'; text: LocalizedText }
   | { type: 'subheading'; text: LocalizedText }

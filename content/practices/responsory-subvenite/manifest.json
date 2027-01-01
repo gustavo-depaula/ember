@@ -1,6 +1,7 @@
 {
 	"id": "responsory-subvenite",
 	"form": "prayer",
+	"languages": ["pt-BR", "la"],
 	"icon": "candle",
 	"name": {
 		"ca": "Respons I",

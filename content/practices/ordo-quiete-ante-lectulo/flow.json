@@ -15,11 +15,49 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Esto nobis domine in deum protectorem.\n℟. Esto nobis domine in deum protectorem.\n℣. Esto nobis domine in deum protectorem.\n℟. Gloria, et honor Patri, et Filio, et Spiritui Sancto.\n℣. Esto nobis domine in deum protectorem.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.\n℣. Saluos nos fac ut confiteamur.\n℟. Benedictus dominus deus.",
-        "pt-BR": "℣. Sede para nós, Senhor, um Deus protetor.\n℟. Sede para nós, Senhor, um Deus protetor.\n℣. Sede para nós, Senhor, um Deus protetor.\n℟. Glória e honra ao Pai, e ao Filho, e ao Espírito Santo.\n℣. Sede para nós, Senhor, um Deus protetor.\n℟. Assim como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém.\n℣. Salvai-nos, para que vos louvemos.\n℟. Bendito seja o Senhor Deus."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Esto nobis domine in deum protectorem.",
+            "pt-BR": "Sede para nós, Senhor, um Deus protetor."
+          },
+          "r": {
+            "la": "Esto nobis domine in deum protectorem.",
+            "pt-BR": "Sede para nós, Senhor, um Deus protetor."
+          }
+        },
+        {
+          "v": {
+            "la": "Esto nobis domine in deum protectorem.",
+            "pt-BR": "Sede para nós, Senhor, um Deus protetor."
+          },
+          "r": {
+            "la": "Gloria, et honor Patri, et Filio, et Spiritui Sancto.",
+            "pt-BR": "Glória e honra ao Pai, e ao Filho, e ao Espírito Santo."
+          }
+        },
+        {
+          "v": {
+            "la": "Esto nobis domine in deum protectorem.",
+            "pt-BR": "Sede para nós, Senhor, um Deus protetor."
+          },
+          "r": {
+            "la": "Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
+            "pt-BR": "Assim como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Saluos nos fac ut confiteamur.",
+            "pt-BR": "Salvai-nos, para que vos louvemos."
+          },
+          "r": {
+            "la": "Benedictus dominus deus.",
+            "pt-BR": "Bendito seja o Senhor Deus."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -29,18 +67,47 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Dominus sit semper vobiscum.\n℟. Et cum spiritu tuo.",
-        "pt-BR": "℣. O Senhor esteja sempre convosco.\n℟. E com o vosso espírito."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus sit semper vobiscum.",
+            "pt-BR": "O Senhor esteja sempre convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        }
+      ]
     },
     {
       "type": "prayer",
       "inline": {
-        "la": "Alleluia. Dignare domine noctem istam sine tribulatione et a peccato nos custodire.\n℣. Alleluia.\n℟. Fiat domine misericordia tua super nos sicut sperabimus in te.\n℣. Alleluia.",
-        "pt-BR": "Aleluia. Dignai-vos, Senhor, guardar-nos esta noite sem tribulação e sem pecado.\n℣. Aleluia.\n℟. Venha sobre nós, Senhor, a vossa misericórdia, como em vós esperamos.\n℣. Aleluia."
+        "la": "Alleluia. Dignare domine noctem istam sine tribulatione et a peccato nos custodire.",
+        "pt-BR": "Aleluia. Dignai-vos, Senhor, guardar-nos esta noite sem tribulação e sem pecado."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Alleluia.",
+            "pt-BR": "Aleluia."
+          },
+          "r": {
+            "la": "Fiat domine misericordia tua super nos sicut sperabimus in te.",
+            "pt-BR": "Venha sobre nós, Senhor, a vossa misericórdia, como em vós esperamos."
+          }
+        },
+        {
+          "v": {
+            "la": "Alleluia.",
+            "pt-BR": "Aleluia."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -120,25 +187,111 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Custodi nos domine ut pupillam oculi sub umbra alarum tuarum protege nos.",
-        "pt-BR": "℣. Guardai-nos, Senhor, como a pupila dos olhos; protegei-nos à sombra das vossas asas."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Custodi nos domine ut pupillam oculi sub umbra alarum tuarum protege nos.",
+            "pt-BR": "Guardai-nos, Senhor, como a pupila dos olhos; protegei-nos à sombra das vossas asas."
+          }
+        }
+      ]
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Kyrie eleison\n℟. Kyrie eleison.\n℣. Kyrie eleison.",
-        "pt-BR": "℣. Senhor, tende piedade.\n℟. Senhor, tende piedade.\n℣. Senhor, tende piedade."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Kyrie eleison",
+            "pt-BR": "Senhor, tende piedade."
+          },
+          "r": {
+            "la": "Kyrie eleison.",
+            "pt-BR": "Senhor, tende piedade."
+          }
+        },
+        {
+          "v": {
+            "la": "Kyrie eleison.",
+            "pt-BR": "Senhor, tende piedade."
+          }
+        }
+      ]
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Pater noster, qui es in caelis.\n℟. Amen.\n℣. Sanctificetur nomen tuum.\n℟. Amen.\n℣. Adveniat regnum tuum.\n℟. Amen.\n℣. Fiat voluntas tua, sicut in caelo, et in terra.\n℟. Amen.\n℣. Panem nostrum quotidianum da nobis hodie.\n℟. Quia Deus es.\n℣. Et dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris.\n℟. Amen.\n℣. Et ne nos inducas in tentationem.\n℟. Sed libera nos a malo.",
-        "pt-BR": "℣. Pai nosso, que estais nos céus.\n℟. Amém.\n℣. Santificado seja o vosso nome.\n℟. Amém.\n℣. Venha a nós o vosso reino.\n℟. Amém.\n℣. Seja feita a vossa vontade, assim na terra como no céu.\n℟. Amém.\n℣. O pão nosso de cada dia nos dai hoje.\n℟. Porque sois Deus.\n℣. Perdoai as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido.\n℟. Amém.\n℣. E não nos deixeis cair em tentação.\n℟. Mas livrai-nos do mal."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Pater noster, qui es in caelis.",
+            "pt-BR": "Pai nosso, que estais nos céus."
+          },
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Sanctificetur nomen tuum.",
+            "pt-BR": "Santificado seja o vosso nome."
+          },
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Adveniat regnum tuum.",
+            "pt-BR": "Venha a nós o vosso reino."
+          },
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Fiat voluntas tua, sicut in caelo, et in terra.",
+            "pt-BR": "Seja feita a vossa vontade, assim na terra como no céu."
+          },
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Panem nostrum quotidianum da nobis hodie.",
+            "pt-BR": "O pão nosso de cada dia nos dai hoje."
+          },
+          "r": {
+            "la": "Quia Deus es.",
+            "pt-BR": "Porque sois Deus."
+          }
+        },
+        {
+          "v": {
+            "la": "Et dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris.",
+            "pt-BR": "Perdoai as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido."
+          },
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Et ne nos inducas in tentationem.",
+            "pt-BR": "E não nos deixeis cair em tentação."
+          },
+          "r": {
+            "la": "Sed libera nos a malo.",
+            "pt-BR": "Mas livrai-nos do mal."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -162,18 +315,62 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Dominus sit semper vobiscum.\n℟. Et cum spiritu tuo.\nMiserere nobis domine miserere nobis et kariatis dulcedine corde nostra perfunde. Quo pacis tue semper conexione firmati. antiqui hostis in cordibus nostris aditus non pateat introeundi. sed sic semper protectionis tuae uelamine tueamur. ut ubique angelorum tuorum excubiis muniarum. Ut si fessa membra quieberint. spiritus tibi uigilet semper. Vigilate tua custodia deus noster qui uiuis.\n℟. Amen.",
-        "pt-BR": "℣. O Senhor esteja sempre convosco.\n℟. E com o vosso espírito.\nTende piedade de nós, Senhor, tende piedade de nós, e inundai os nossos corações com a doçura da caridade; para que, firmados sempre no vínculo da vossa paz, não se abra em nossos corações entrada alguma ao antigo inimigo, mas de tal modo sejamos sempre resguardados pelo véu da vossa proteção, que em toda parte nos guarneça a vigília dos vossos anjos. De sorte que, se os membros cansados repousarem, o espírito vele sempre para vós. Velai sobre nós com a vossa guarda, ó nosso Deus, que viveis.\n℟. Amém."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus sit semper vobiscum.",
+            "pt-BR": "O Senhor esteja sempre convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        }
+      ]
     },
     {
       "type": "prayer",
       "inline": {
-        "la": "℣. Dominus sit semper vobiscum.\n℟. Et cum spiritu tuo.\n℣. In nomine Domini nostri Ihesu Christi eamus et requiescamus in pace.\n℟. Deo gratias.",
-        "pt-BR": "℣. O Senhor esteja sempre convosco.\n℟. E com o vosso espírito.\n℣. Em nome de nosso Senhor Jesus Cristo, vamo-nos e repousemos em paz.\n℟. Graças a Deus."
+        "la": "Miserere nobis domine miserere nobis et kariatis dulcedine corde nostra perfunde. Quo pacis tue semper conexione firmati. antiqui hostis in cordibus nostris aditus non pateat introeundi. sed sic semper protectionis tuae uelamine tueamur. ut ubique angelorum tuorum excubiis muniarum. Ut si fessa membra quieberint. spiritus tibi uigilet semper. Vigilate tua custodia deus noster qui uiuis.",
+        "pt-BR": "Tende piedade de nós, Senhor, tende piedade de nós, e inundai os nossos corações com a doçura da caridade; para que, firmados sempre no vínculo da vossa paz, não se abra em nossos corações entrada alguma ao antigo inimigo, mas de tal modo sejamos sempre resguardados pelo véu da vossa proteção, que em toda parte nos guarneça a vigília dos vossos anjos. De sorte que, se os membros cansados repousarem, o espírito vele sempre para vós. Velai sobre nós com a vossa guarda, ó nosso Deus, que viveis."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        }
+      ]
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus sit semper vobiscum.",
+            "pt-BR": "O Senhor esteja sempre convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        },
+        {
+          "v": {
+            "la": "In nomine Domini nostri Ihesu Christi eamus et requiescamus in pace.",
+            "pt-BR": "Em nome de nosso Senhor Jesus Cristo, vamo-nos e repousemos em paz."
+          },
+          "r": {
+            "la": "Deo gratias.",
+            "pt-BR": "Graças a Deus."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",

@@ -14,6 +14,7 @@ import {
   type EngineContext,
   type FlowContext,
   getContextValue,
+  isAbsent,
   resolveEntryVars,
   resolvePath,
 } from './context'
@@ -126,7 +127,10 @@ export function resolveSection(
         )
         return section.bare ? resolved.flatMap(unwrapPrayer) : resolved
       }
-      if ('inline' in section) return [resolveInlinePrayer(section.inline, ec, section.speaker)]
+      if ('inline' in section) {
+        const prayer = resolveInlinePrayer(section.inline, ec, section.speaker)
+        return prayer.type === 'prayer' && isAbsent(prayer.text) ? [] : [prayer]
+      }
       if ('title' in section && 'sections' in section) {
         const resolved = section.sections.flatMap((s) => resolveSection(s, context, ec))
         return [
@@ -193,16 +197,19 @@ export function resolveSection(
     case 'meditation':
       return [{ type: 'meditation', text: ec.localize(section.text) }]
 
-    case 'response':
-      return [
-        {
-          type: 'response',
-          verses: section.verses.map((v) => ({
-            ...(v.v ? { v: ec.localize(v.v) } : {}),
-            ...(v.r ? { r: ec.localize(v.r) } : {}),
-          })),
-        },
-      ]
+    case 'response': {
+      const verses = section.verses
+        .map(({ v, r }) => {
+          const versicle = v && ec.localize(v)
+          const response = r && ec.localize(r)
+          return {
+            ...(versicle && !isAbsent(versicle) ? { v: versicle } : {}),
+            ...(response && !isAbsent(response) ? { r: response } : {}),
+          }
+        })
+        .filter((verse) => verse.v || verse.r)
+      return verses.length ? [{ type: 'response', verses }] : []
+    }
 
     case 'antiphon':
       return [{ type: 'antiphon', text: ec.localize(section.text) }]

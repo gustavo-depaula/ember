@@ -15,11 +15,29 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Deus in adjutorium meum intende.\n℟. Domine ad adjuvandum me festina.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-        "pt-BR": "℣. Ó Deus, vinde em meu auxílio.\n℟. Senhor, apressai-vos em socorrer-me.\n℣. Glória ao Pai, e ao Filho, e ao Espírito Santo.\n℟. Assim como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Deus in adjutorium meum intende.",
+            "pt-BR": "Ó Deus, vinde em meu auxílio."
+          },
+          "r": {
+            "la": "Domine ad adjuvandum me festina.",
+            "pt-BR": "Senhor, apressai-vos em socorrer-me."
+          }
+        },
+        {
+          "v": {
+            "la": "Gloria Patri, et Filio, et Spiritui Sancto.",
+            "pt-BR": "Glória ao Pai, e ao Filho, e ao Espírito Santo."
+          },
+          "r": {
+            "la": "Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
+            "pt-BR": "Assim como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -29,11 +47,19 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Dominus sit semper vobiscum.\n℟. Et cum spiritu tuo.",
-        "pt-BR": "℣. O Senhor esteja sempre convosco.\n℟. E com o vosso espírito."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus sit semper vobiscum.",
+            "pt-BR": "O Senhor esteja sempre convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -92,18 +118,55 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Dominus sit semper vobiscum.\n℟. Et cum spiritu tuo.",
-        "pt-BR": "℣. O Senhor esteja sempre convosco.\n℟. E com o vosso espírito."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus sit semper vobiscum.",
+            "pt-BR": "O Senhor esteja sempre convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        }
+      ]
     },
     {
       "type": "prayer",
       "inline": {
-        "la": "Alleluia, alleluia. Media nocte clamor factus est: Ecce sponsus venit, exite obviam ei.\n℣. Alleluia.\nOleo recondite in vasis vestris ut lampades vestrae semper accensae sint.\n℟. Alleluia, alleluia.",
-        "pt-BR": "Aleluia, aleluia. À meia-noite ouviu-se um clamor: Eis que vem o esposo, saí ao seu encontro.\n℣. Aleluia.\nGuardai o óleo em vossas vasilhas, para que as vossas lâmpadas estejam sempre acesas.\n℟. Aleluia, aleluia."
+        "la": "Alleluia, alleluia. Media nocte clamor factus est: Ecce sponsus venit, exite obviam ei.",
+        "pt-BR": "Aleluia, aleluia. À meia-noite ouviu-se um clamor: Eis que vem o esposo, saí ao seu encontro."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Alleluia.",
+            "pt-BR": "Aleluia."
+          }
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "inline": {
+        "la": "Oleo recondite in vasis vestris ut lampades vestrae semper accensae sint.",
+        "pt-BR": "Guardai o óleo em vossas vasilhas, para que as vossas lâmpadas estejam sempre acesas."
+      }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Alleluia, alleluia.",
+            "pt-BR": "Aleluia, aleluia."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -157,30 +220,129 @@
     {
       "type": "prayer",
       "inline": {
-        "la": "Credo in Deum Patrem omnipotentem. Et in Iesum Christum filium eius, unicum Deum et Dominum nostrum.\nQui natus est de Spiritu Sancto et Maria Virgine. Passus sub Pontio Pilato, crucifixus et sepultus.\nDescendit ad inferna. Tertia die resurrexit vivus a mortuis. Ascendit ad caelos, sedet ad dexteram Dei Patris omnipotentis.\nInde venturus iudicare vivos et mortuos. Credo in Sanctum Spiritum. Sanctam Ecclesiam Catholicam.\nRemissionem omnium peccatorum. Carnis huius resurrectionem et vitam aeternam.\n℟. Amen.",
-        "pt-BR": "Creio em Deus Pai todo-poderoso. E em Jesus Cristo, seu Filho único, nosso Deus e Senhor.\nQue nasceu do Espírito Santo e da Virgem Maria. Padeceu sob Pôncio Pilatos, foi crucificado e sepultado.\nDesceu aos infernos. Ao terceiro dia ressuscitou vivo dentre os mortos. Subiu aos céus, está sentado à direita de Deus Pai todo-poderoso.\nDonde há de vir julgar os vivos e os mortos. Creio no Espírito Santo. Na santa Igreja Católica.\nNa remissão de todos os pecados. Na ressurreição desta carne e na vida eterna.\n℟. Amém."
+        "la": "Credo in Deum Patrem omnipotentem. Et in Iesum Christum filium eius, unicum Deum et Dominum nostrum.\nQui natus est de Spiritu Sancto et Maria Virgine. Passus sub Pontio Pilato, crucifixus et sepultus.\nDescendit ad inferna. Tertia die resurrexit vivus a mortuis. Ascendit ad caelos, sedet ad dexteram Dei Patris omnipotentis.\nInde venturus iudicare vivos et mortuos. Credo in Sanctum Spiritum. Sanctam Ecclesiam Catholicam.\nRemissionem omnium peccatorum. Carnis huius resurrectionem et vitam aeternam.",
+        "pt-BR": "Creio em Deus Pai todo-poderoso. E em Jesus Cristo, seu Filho único, nosso Deus e Senhor.\nQue nasceu do Espírito Santo e da Virgem Maria. Padeceu sob Pôncio Pilatos, foi crucificado e sepultado.\nDesceu aos infernos. Ao terceiro dia ressuscitou vivo dentre os mortos. Subiu aos céus, está sentado à direita de Deus Pai todo-poderoso.\nDonde há de vir julgar os vivos e os mortos. Creio no Espírito Santo. Na santa Igreja Católica.\nNa remissão de todos os pecados. Na ressurreição desta carne e na vida eterna."
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Fiat Domine misericordia tua super nos: sicut speravimus in te.",
-        "pt-BR": "℣. Venha sobre nós, Senhor, a vossa misericórdia, como em vós esperamos."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        }
+      ]
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℟. Kyrie eleison.\n℟. Kyrie eleison.\n℟. Kyrie eleison.",
-        "pt-BR": "℟. Senhor, tende piedade.\n℟. Senhor, tende piedade.\n℟. Senhor, tende piedade."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Fiat Domine misericordia tua super nos: sicut speravimus in te.",
+            "pt-BR": "Venha sobre nós, Senhor, a vossa misericórdia, como em vós esperamos."
+          }
+        }
+      ]
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Pater noster, qui es in caelis.\n℟. Amen.\n℣. Sanctificetur nomen tuum.\n℟. Amen.\n℣. Adveniat regnum tuum.\n℟. Amen.\n℣. Fiat voluntas tua, sicut in caelo, et in terra.\n℟. Amen.\n℣. Panem nostrum quotidianum da nobis hodie.\n℟. Quia Deus es.\n℣. Et dimitte nobis debita nostra, sicut nos dimittimus debitoribus nostris.\n℟. Amen.\n℣. Et ne nos inducas in tentationem.\n℟. Sed libera nos a malo.",
-        "pt-BR": "℣. Pai nosso, que estais nos céus.\n℟. Amém.\n℣. Santificado seja o vosso nome.\n℟. Amém.\n℣. Venha a nós o vosso reino.\n℟. Amém.\n℣. Seja feita a vossa vontade, assim na terra como no céu.\n℟. Amém.\n℣. O pão nosso de cada dia nos dai hoje.\n℟. Porque sois Deus.\n℣. Perdoai as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido.\n℟. Amém.\n℣. E não nos deixeis cair em tentação.\n℟. Mas livrai-nos do mal."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Kyrie eleison.",
+            "pt-BR": "Senhor, tende piedade."
+          }
+        },
+        {
+          "r": {
+            "la": "Kyrie eleison.",
+            "pt-BR": "Senhor, tende piedade."
+          }
+        },
+        {
+          "r": {
+            "la": "Kyrie eleison.",
+            "pt-BR": "Senhor, tende piedade."
+          }
+        }
+      ]
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Pater noster, qui es in caelis.",
+            "pt-BR": "Pai nosso, que estais nos céus."
+          },
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Sanctificetur nomen tuum.",
+            "pt-BR": "Santificado seja o vosso nome."
+          },
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Adveniat regnum tuum.",
+            "pt-BR": "Venha a nós o vosso reino."
+          },
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Fiat voluntas tua, sicut in caelo, et in terra.",
+            "pt-BR": "Seja feita a vossa vontade, assim na terra como no céu."
+          },
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Panem nostrum quotidianum da nobis hodie.",
+            "pt-BR": "O pão nosso de cada dia nos dai hoje."
+          },
+          "r": {
+            "la": "Quia Deus es.",
+            "pt-BR": "Porque sois Deus."
+          }
+        },
+        {
+          "v": {
+            "la": "Et dimitte nobis debita nostra, sicut nos dimittimus debitoribus nostris.",
+            "pt-BR": "Perdoai as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido."
+          },
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Et ne nos inducas in tentationem.",
+            "pt-BR": "E não nos deixeis cair em tentação."
+          },
+          "r": {
+            "la": "Sed libera nos a malo.",
+            "pt-BR": "Mas livrai-nos do mal."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -199,9 +361,24 @@
     {
       "type": "prayer",
       "inline": {
-        "la": "Deus miserere, Deus miserere, Deus miserere, Deus miserere, Deus miserere.\n℣. Tu sana infirmos, ruccos caitiuos, colligo dispersos, subueni oppressis, succurre defunctis.\n℟. Deus miserere, Deus miserere, Deus miserere, Deus miserere, Deus miserere.",
-        "pt-BR": "Deus, tende piedade; Deus, tende piedade; Deus, tende piedade; Deus, tende piedade; Deus, tende piedade.\n℣. Curai vós os enfermos, resgatai os cativos, reuni os dispersos, socorrei os oprimidos, valei aos defuntos.\n℟. Deus, tende piedade; Deus, tende piedade; Deus, tende piedade; Deus, tende piedade; Deus, tende piedade."
+        "la": "Deus miserere, Deus miserere, Deus miserere, Deus miserere, Deus miserere.",
+        "pt-BR": "Deus, tende piedade; Deus, tende piedade; Deus, tende piedade; Deus, tende piedade; Deus, tende piedade."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Tu sana infirmos, ruccos caitiuos, colligo dispersos, subueni oppressis, succurre defunctis.",
+            "pt-BR": "Curai vós os enfermos, resgatai os cativos, reuni os dispersos, socorrei os oprimidos, valei aos defuntos."
+          },
+          "r": {
+            "la": "Deus miserere, Deus miserere, Deus miserere, Deus miserere, Deus miserere.",
+            "pt-BR": "Deus, tende piedade; Deus, tende piedade; Deus, tende piedade; Deus, tende piedade; Deus, tende piedade."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -211,11 +388,15 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Tu dele peccata, ignosce delicta, cole penam et extingue flammam, Deus miserere.",
-        "pt-BR": "℣. Apagai vós os pecados, perdoai os delitos, afastai a pena e extingui a chama: Deus, tende piedade."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Tu dele peccata, ignosce delicta, cole penam et extingue flammam, Deus miserere.",
+            "pt-BR": "Apagai vós os pecados, perdoai os delitos, afastai a pena e extingui a chama: Deus, tende piedade."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -225,60 +406,124 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Tu passus pro nobis tu uictor perhennius tu uia salutis clemens parce nobis.\n℟. Deus miserere, Deus miserere, Deus miserere, Deus miserere, Deus miserere.",
-        "pt-BR": "℣. Vós que padecestes por nós, vós, vencedor perpétuo, vós, caminho da salvação: clemente, poupai-nos.\n℟. Deus, tende piedade; Deus, tende piedade; Deus, tende piedade; Deus, tende piedade; Deus, tende piedade."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Tu passus pro nobis tu uictor perhennius tu uia salutis clemens parce nobis.",
+            "pt-BR": "Vós que padecestes por nós, vós, vencedor perpétuo, vós, caminho da salvação: clemente, poupai-nos."
+          },
+          "r": {
+            "la": "Deus miserere, Deus miserere, Deus miserere, Deus miserere, Deus miserere.",
+            "pt-BR": "Deus, tende piedade; Deus, tende piedade; Deus, tende piedade; Deus, tende piedade; Deus, tende piedade."
+          }
+        }
+      ]
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Consolare ingentes letifica mentes, gratiam da pupillis itinerantium peregrinis requiem defunctis.\n℟. Deus miserere, Deus miserere, Deus miserere, Deus miserere, Deus miserere.",
-        "pt-BR": "℣. Consolai os aflitos, alegrai as mentes, dai graça aos órfãos, aos peregrinos em caminho, e o repouso aos defuntos.\n℟. Deus, tende piedade; Deus, tende piedade; Deus, tende piedade; Deus, tende piedade; Deus, tende piedade."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Consolare ingentes letifica mentes, gratiam da pupillis itinerantium peregrinis requiem defunctis.",
+            "pt-BR": "Consolai os aflitos, alegrai as mentes, dai graça aos órfãos, aos peregrinos em caminho, e o repouso aos defuntos."
+          },
+          "r": {
+            "la": "Deus miserere, Deus miserere, Deus miserere, Deus miserere, Deus miserere.",
+            "pt-BR": "Deus, tende piedade; Deus, tende piedade; Deus, tende piedade; Deus, tende piedade; Deus, tende piedade."
+          }
+        }
+      ]
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Plasmasti me miserere mei.\n℟. Consolare ingentes letifica mentes, gratiam da pupillis itinerantium peregrinis requiem defunctis.",
-        "pt-BR": "℣. Vós que me formastes, tende piedade de mim.\n℟. Consolai os aflitos, alegrai as mentes, dai graça aos órfãos, aos peregrinos em caminho, e o repouso aos defuntos."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Plasmasti me miserere mei.",
+            "pt-BR": "Vós que me formastes, tende piedade de mim."
+          },
+          "r": {
+            "la": "Consolare ingentes letifica mentes, gratiam da pupillis itinerantium peregrinis requiem defunctis.",
+            "pt-BR": "Consolai os aflitos, alegrai as mentes, dai graça aos órfãos, aos peregrinos em caminho, e o repouso aos defuntos."
+          }
+        }
+      ]
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Manus tue domine ipse fecerunt me miserere mei.\n℟. Consolare ingentes letifica mentes, gratiam da pupillis itinerantium peregrinis requiem defunctis.",
-        "pt-BR": "℣. As vossas mãos, Senhor, me fizeram: tende piedade de mim.\n℟. Consolai os aflitos, alegrai as mentes, dai graça aos órfãos, aos peregrinos em caminho, e o repouso aos defuntos."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Manus tue domine ipse fecerunt me miserere mei.",
+            "pt-BR": "As vossas mãos, Senhor, me fizeram: tende piedade de mim."
+          },
+          "r": {
+            "la": "Consolare ingentes letifica mentes, gratiam da pupillis itinerantium peregrinis requiem defunctis.",
+            "pt-BR": "Consolai os aflitos, alegrai as mentes, dai graça aos órfãos, aos peregrinos em caminho, e o repouso aos defuntos."
+          }
+        }
+      ]
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Dole domine iniquitates meas.\n℟. Qui plasmasti me miserere mei.",
-        "pt-BR": "℣. Apagai, Senhor, as minhas iniquidades.\n℟. Vós que me formastes, tende piedade de mim."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dole domine iniquitates meas.",
+            "pt-BR": "Apagai, Senhor, as minhas iniquidades."
+          },
+          "r": {
+            "la": "Qui plasmasti me miserere mei.",
+            "pt-BR": "Vós que me formastes, tende piedade de mim."
+          }
+        }
+      ]
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Tibi soli peccaui deus miserere mei.\n℟. Qui plasmasti me miserere mei.",
-        "pt-BR": "℣. Só contra vós pequei: ó Deus, tende piedade de mim.\n℟. Vós que me formastes, tende piedade de mim."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Tibi soli peccaui deus miserere mei.",
+            "pt-BR": "Só contra vós pequei: ó Deus, tende piedade de mim."
+          },
+          "r": {
+            "la": "Qui plasmasti me miserere mei.",
+            "pt-BR": "Vós que me formastes, tende piedade de mim."
+          }
+        }
+      ]
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Auerte domine faciem tuam a peccatis meis et miserere mei.\n℟. Qui plasmasti me miserere mei.",
-        "pt-BR": "℣. Desviai, Senhor, o vosso rosto dos meus pecados, e tende piedade de mim.\n℟. Vós que me formastes, tende piedade de mim."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Auerte domine faciem tuam a peccatis meis et miserere mei.",
+            "pt-BR": "Desviai, Senhor, o vosso rosto dos meus pecados, e tende piedade de mim."
+          },
+          "r": {
+            "la": "Qui plasmasti me miserere mei.",
+            "pt-BR": "Vós que me formastes, tende piedade de mim."
+          }
+        }
+      ]
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Tu scis domine quia peccaui tibi te precor domine miserere mei.\n℟. Consolare ingentes letifica mentes, gratiam da pupillis itinerantium peregrinis requiem defunctis.",
-        "pt-BR": "℣. Vós sabeis, Senhor, que pequei contra vós; a vós rogo, Senhor: tende piedade de mim.\n℟. Consolai os aflitos, alegrai as mentes, dai graça aos órfãos, aos peregrinos em caminho, e o repouso aos defuntos."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Tu scis domine quia peccaui tibi te precor domine miserere mei.",
+            "pt-BR": "Vós sabeis, Senhor, que pequei contra vós; a vós rogo, Senhor: tende piedade de mim."
+          },
+          "r": {
+            "la": "Consolare ingentes letifica mentes, gratiam da pupillis itinerantium peregrinis requiem defunctis.",
+            "pt-BR": "Consolai os aflitos, alegrai as mentes, dai graça aos órfãos, aos peregrinos em caminho, e o repouso aos defuntos."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -288,11 +533,19 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Dominus vobiscum.\n℟. Et cum spiritu tuo.",
-        "pt-BR": "℣. O Senhor esteja convosco.\n℟. E com o vosso espírito."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus vobiscum.",
+            "pt-BR": "O Senhor esteja convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -304,9 +557,40 @@
     {
       "type": "prayer",
       "inline": {
-        "la": "Misericordiam tuarum domine imbrem super nos famulos tuos miseratus infunde et nostrarum imprecatiorum clamorem intendens omnia de decora facinora dele statque eterne omnipotens deus munus hoc acceptabile in conspectibus glorie tue quod pro ualitudine cunctorum fidelium pro reditu ad propria captiuorum pro collatione omnium dispersorum pro ereptione etiam oppressorum pro requiem omnium fidelium defunctorum antea tibi intento deferri conspicimus ut, quod aduentum glorie tue sollicite abstinentibus huius noctis iam medio tempore sanctissimi psalmo die ministerii seruientis exurgentes, nostrarum tibi facimus exorationum clamores. Tu pius exaudi, Tu clemens exaudi, Tu propicius fave, qui solus intenti nostri desiderii uales considerare facilime sentiamus loca que a latiaque ob hoc misericordie tue largissimum cuncium tutelam nos protectius esse ab nissu pestifero demonum varie in huius mundi tenebrosarum uiarum spacium quandoque illuc pertingere doci perfuere mereamur lumen eternum.\n℟. Amen.\n℣. Precede nos, lumen diuitatis tue, Deus noster, qui vivis et omnia regis in saecula saeculorum.\n℟. Amen.\n℣. Sufficientia cum pace.\n℟. Deo gratias.",
-        "pt-BR": "Derramai compadecido, Senhor, sobre nós, vossos servos, a chuva das vossas misericórdias, e, atendendo ao clamor das nossas súplicas, apagai todos os nossos feitos indignos; e seja, ó eterno Deus onipotente, aceitável à vista da vossa glória esta oferta que vemos ser-vos apresentada pela saúde de todos os fiéis, pelo regresso dos cativos aos seus, pela reunião de todos os dispersos, pela libertação também dos oprimidos, e pelo descanso de todos os fiéis defuntos; para que, erguendo-nos já no meio desta noite ao ministério do santíssimo salmodiar, nós que solícitos nos abstemos aguardando a vinda da vossa glória, elevemos a vós o clamor das nossas orações. Vós, piedoso, ouvi-nos; vós, clemente, ouvi-nos; vós, propício, favorecei-nos, vós que sois o único que pode conhecer com toda a facilidade o intento do nosso desejo; para que, por esta larguíssima proteção da vossa misericórdia, nos sintamos guardados do ímpeto pestífero dos demônios em meio às trevas dos caminhos deste mundo, e mereçamos alcançar enfim a luz eterna.\n℟. Amém.\n℣. Precedei-nos, ó luz da vossa divindade, ó nosso Deus, que viveis e tudo governais pelos séculos dos séculos.\n℟. Amém.\n℣. Basta; em paz.\n℟. Graças a Deus."
+        "la": "Misericordiam tuarum domine imbrem super nos famulos tuos miseratus infunde et nostrarum imprecatiorum clamorem intendens omnia de decora facinora dele statque eterne omnipotens deus munus hoc acceptabile in conspectibus glorie tue quod pro ualitudine cunctorum fidelium pro reditu ad propria captiuorum pro collatione omnium dispersorum pro ereptione etiam oppressorum pro requiem omnium fidelium defunctorum antea tibi intento deferri conspicimus ut, quod aduentum glorie tue sollicite abstinentibus huius noctis iam medio tempore sanctissimi psalmo die ministerii seruientis exurgentes, nostrarum tibi facimus exorationum clamores. Tu pius exaudi, Tu clemens exaudi, Tu propicius fave, qui solus intenti nostri desiderii uales considerare facilime sentiamus loca que a latiaque ob hoc misericordie tue largissimum cuncium tutelam nos protectius esse ab nissu pestifero demonum varie in huius mundi tenebrosarum uiarum spacium quandoque illuc pertingere doci perfuere mereamur lumen eternum.",
+        "pt-BR": "Derramai compadecido, Senhor, sobre nós, vossos servos, a chuva das vossas misericórdias, e, atendendo ao clamor das nossas súplicas, apagai todos os nossos feitos indignos; e seja, ó eterno Deus onipotente, aceitável à vista da vossa glória esta oferta que vemos ser-vos apresentada pela saúde de todos os fiéis, pelo regresso dos cativos aos seus, pela reunião de todos os dispersos, pela libertação também dos oprimidos, e pelo descanso de todos os fiéis defuntos; para que, erguendo-nos já no meio desta noite ao ministério do santíssimo salmodiar, nós que solícitos nos abstemos aguardando a vinda da vossa glória, elevemos a vós o clamor das nossas orações. Vós, piedoso, ouvi-nos; vós, clemente, ouvi-nos; vós, propício, favorecei-nos, vós que sois o único que pode conhecer com toda a facilidade o intento do nosso desejo; para que, por esta larguíssima proteção da vossa misericórdia, nos sintamos guardados do ímpeto pestífero dos demônios em meio às trevas dos caminhos deste mundo, e mereçamos alcançar enfim a luz eterna."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Precede nos, lumen diuitatis tue, Deus noster, qui vivis et omnia regis in saecula saeculorum.",
+            "pt-BR": "Precedei-nos, ó luz da vossa divindade, ó nosso Deus, que viveis e tudo governais pelos séculos dos séculos."
+          },
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Sufficientia cum pace.",
+            "pt-BR": "Basta; em paz."
+          },
+          "r": {
+            "la": "Deo gratias.",
+            "pt-BR": "Graças a Deus."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -318,9 +602,40 @@
     {
       "type": "prayer",
       "inline": {
-        "la": "Miserere nobis domine miserere nobis et mittantes quas gessimus de metipsos accipiamus indulgentie digneris, que tanta est misericordia pietatis tue ut tandiu nos speriens errantes donec lapsos erigas ad salutem, et confitentes et perducis ad requiem.\n℟. Amen.\n℣. Precedete nos, lumen divinitatis tue, Deus noster, qui vivis et omnia regis in saecula saeculorum.\n℟. Amen.\n℣. Sufficientiam cum pace.\n℟. Deo gratias.",
-        "pt-BR": "Tende piedade de nós, Senhor, tende piedade de nós; e dignai-vos conceder-nos que recebamos a indulgência daquilo que por nós mesmos cometemos, pois tão grande é a misericórdia da vossa bondade que nos suportais errantes até que ergais os caídos para a salvação e conduzais ao repouso os que se confessam.\n℟. Amém.\n℣. Precedei-nos, ó luz da vossa divindade, ó nosso Deus, que viveis e tudo governais pelos séculos dos séculos.\n℟. Amém.\n℣. Basta; em paz.\n℟. Graças a Deus."
+        "la": "Miserere nobis domine miserere nobis et mittantes quas gessimus de metipsos accipiamus indulgentie digneris, que tanta est misericordia pietatis tue ut tandiu nos speriens errantes donec lapsos erigas ad salutem, et confitentes et perducis ad requiem.",
+        "pt-BR": "Tende piedade de nós, Senhor, tende piedade de nós; e dignai-vos conceder-nos que recebamos a indulgência daquilo que por nós mesmos cometemos, pois tão grande é a misericórdia da vossa bondade que nos suportais errantes até que ergais os caídos para a salvação e conduzais ao repouso os que se confessam."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Precedete nos, lumen divinitatis tue, Deus noster, qui vivis et omnia regis in saecula saeculorum.",
+            "pt-BR": "Precedei-nos, ó luz da vossa divindade, ó nosso Deus, que viveis e tudo governais pelos séculos dos séculos."
+          },
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Sufficientiam cum pace.",
+            "pt-BR": "Basta; em paz."
+          },
+          "r": {
+            "la": "Deo gratias.",
+            "pt-BR": "Graças a Deus."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -351,11 +666,19 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Dominus sit semper vobiscum.\n℟. Et cum spiritu tuo.",
-        "pt-BR": "℣. O Senhor esteja sempre convosco.\n℟. E com o vosso espírito."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus sit semper vobiscum.",
+            "pt-BR": "O Senhor esteja sempre convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -407,11 +730,57 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus sit semper vobiscum.",
+            "pt-BR": "O Senhor esteja sempre convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℣. Dominus sit semper vobiscum.\n℟. Et cum spiritu tuo.\nRex noster et deus noster verbi supplicum tuorum propitiatus intende et in principio uigiliarum tuarum ad te cum deuotione currentes dignanter exaudi. Ut pro multitudine misericordiae tuae domum sanctam tuam introye, ibique laudes tuas mereamur frequentius in tuo cantare timore.\n℟. Amen.\n℣. Procedete nos, lumen divinitatis tuae, Deus noster, qui vivis et omnia regis in saecula saeculorum.\n℟. Amen.\n℣. Perficiamus cum pace.\n℟. Deo gratias.",
-        "pt-BR": "℣. O Senhor esteja sempre convosco.\n℟. E com o vosso espírito.\nÓ nosso Rei e nosso Deus, atendei propício à palavra dos vossos suplicantes e ouvi benignamente os que no princípio das vossas vigílias correm a vós com devoção; para que, pela multidão da vossa misericórdia, entremos na vossa santa casa e ali mereçamos cantar mais amiúde os vossos louvores no vosso temor.\n℟. Amém.\n℣. Precedei-nos, ó luz da vossa divindade, ó nosso Deus, que viveis e tudo governais pelos séculos dos séculos.\n℟. Amém.\n℣. Terminemos em paz.\n℟. Graças a Deus."
+        "la": "Rex noster et deus noster verbi supplicum tuorum propitiatus intende et in principio uigiliarum tuarum ad te cum deuotione currentes dignanter exaudi. Ut pro multitudine misericordiae tuae domum sanctam tuam introye, ibique laudes tuas mereamur frequentius in tuo cantare timore.",
+        "pt-BR": "Ó nosso Rei e nosso Deus, atendei propício à palavra dos vossos suplicantes e ouvi benignamente os que no princípio das vossas vigílias correm a vós com devoção; para que, pela multidão da vossa misericórdia, entremos na vossa santa casa e ali mereçamos cantar mais amiúde os vossos louvores no vosso temor."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Procedete nos, lumen divinitatis tuae, Deus noster, qui vivis et omnia regis in saecula saeculorum.",
+            "pt-BR": "Precedei-nos, ó luz da vossa divindade, ó nosso Deus, que viveis e tudo governais pelos séculos dos séculos."
+          },
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        },
+        {
+          "v": {
+            "la": "Perficiamus cum pace.",
+            "pt-BR": "Terminemos em paz."
+          },
+          "r": {
+            "la": "Deo gratias.",
+            "pt-BR": "Graças a Deus."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -428,11 +797,19 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Dominus sit semper vobiscum.\n℟. Et cum spiritu tuo.",
-        "pt-BR": "℣. O Senhor esteja sempre convosco.\n℟. E com o vosso espírito."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus sit semper vobiscum.",
+            "pt-BR": "O Senhor esteja sempre convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -442,11 +819,43 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Per diem clamavi et nocte coram te Domine intret in conspectu tuo oratio mea alleluia alleluia.",
+            "pt-BR": "De dia clamei, e de noite, diante de vós, Senhor: chegue à vossa presença a minha oração, aleluia, aleluia."
+          }
+        },
+        {
+          "v": {
+            "la": "Media nocte surgebam ad confitendum tibi super iudicia iustitiae tuae.",
+            "pt-BR": "À meia-noite levantava-me para vos louvar pelos juízos da vossa justiça."
+          },
+          "r": {
+            "la": "Intret in conspectu tuo oratio mea alleluia alleluia.",
+            "pt-BR": "Chegue à vossa presença a minha oração, aleluia, aleluia."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℟. Per diem clamavi et nocte coram te Domine intret in conspectu tuo oratio mea alleluia alleluia.\n℣. Media nocte surgebam ad confitendum tibi super iudicia iustitiae tuae.\n℟. Intret in conspectu tuo oratio mea alleluia alleluia.\nGloria Patri.\n℟. Intret in conspectu tuo oratio mea alleluia alleluia.",
-        "pt-BR": "℟. De dia clamei, e de noite, diante de vós, Senhor: chegue à vossa presença a minha oração, aleluia, aleluia.\n℣. À meia-noite levantava-me para vos louvar pelos juízos da vossa justiça.\n℟. Chegue à vossa presença a minha oração, aleluia, aleluia.\nGlória ao Pai.\n℟. Chegue à vossa presença a minha oração, aleluia, aleluia."
+        "la": "Gloria Patri.",
+        "pt-BR": "Glória ao Pai."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Intret in conspectu tuo oratio mea alleluia alleluia.",
+            "pt-BR": "Chegue à vossa presença a minha oração, aleluia, aleluia."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -456,11 +865,43 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Vigilate et orate dicit Dominus nescitis qua hora Dominus domum veniat: sero, an media nocte, an galli cantum, an mane, et dum venerit repente inveniat vos dormientes.",
+            "pt-BR": "Vigiai e orai, diz o Senhor, pois não sabeis a que hora o Senhor virá à casa: se à tarde, se à meia-noite, se ao cantar do galo, se pela manhã; para que, vindo de repente, não vos encontre dormindo."
+          }
+        },
+        {
+          "v": {
+            "la": "Dominus Iesus Christus locutus est discipulis suis dicens: vigilate et orate ne intretis in tentationem.",
+            "pt-BR": "O Senhor Jesus Cristo falou a seus discípulos, dizendo: Vigiai e orai, para não entrardes em tentação."
+          },
+          "r": {
+            "la": "Qua oportet semper orare et numquam deficere.",
+            "pt-BR": "Porque é preciso orar sempre e nunca desfalecer."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℟. Vigilate et orate dicit Dominus nescitis qua hora Dominus domum veniat: sero, an media nocte, an galli cantum, an mane, et dum venerit repente inveniat vos dormientes.\n℣. Dominus Iesus Christus locutus est discipulis suis dicens: vigilate et orate ne intretis in tentationem.\n℟. Qua oportet semper orare et numquam deficere.\nGloria Patri.\n℟. Qua oportet semper orare et numquam deficere.",
-        "pt-BR": "℟. Vigiai e orai, diz o Senhor, pois não sabeis a que hora o Senhor virá à casa: se à tarde, se à meia-noite, se ao cantar do galo, se pela manhã; para que, vindo de repente, não vos encontre dormindo.\n℣. O Senhor Jesus Cristo falou a seus discípulos, dizendo: Vigiai e orai, para não entrardes em tentação.\n℟. Porque é preciso orar sempre e nunca desfalecer.\nGlória ao Pai.\n℟. Porque é preciso orar sempre e nunca desfalecer."
+        "la": "Gloria Patri.",
+        "pt-BR": "Glória ao Pai."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Qua oportet semper orare et numquam deficere.",
+            "pt-BR": "Porque é preciso orar sempre e nunca desfalecer."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -470,11 +911,43 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Acceperunt prudentes oleum in vasis suis cum lampadibus: media autem nocte clamor factus est, ecce sponsus venit, exite obviam ei.",
+            "pt-BR": "As prudentes levaram azeite em suas vasilhas com as lâmpadas; e à meia-noite ouviu-se um clamor: eis que vem o esposo, saí ao seu encontro."
+          }
+        },
+        {
+          "v": {
+            "la": "Oleum recondite in vasis vestris ut lampades vestrae sint semper accensae.",
+            "pt-BR": "Guardai o óleo em vossas vasilhas, para que as vossas lâmpadas estejam sempre acesas."
+          },
+          "r": {
+            "la": "Ecce sponsus venit exite obviam ei.",
+            "pt-BR": "Eis que vem o esposo, saí ao seu encontro."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℟. Acceperunt prudentes oleum in vasis suis cum lampadibus: media autem nocte clamor factus est, ecce sponsus venit, exite obviam ei.\n℣. Oleum recondite in vasis vestris ut lampades vestrae sint semper accensae.\n℟. Ecce sponsus venit exite obviam ei.\nGloria Patri.\n℟. Ecce sponsus venit exite obviam ei.",
-        "pt-BR": "℟. As prudentes levaram azeite em suas vasilhas com as lâmpadas; e à meia-noite ouviu-se um clamor: eis que vem o esposo, saí ao seu encontro.\n℣. Guardai o óleo em vossas vasilhas, para que as vossas lâmpadas estejam sempre acesas.\n℟. Eis que vem o esposo, saí ao seu encontro.\nGlória ao Pai.\n℟. Eis que vem o esposo, saí ao seu encontro."
+        "la": "Gloria Patri.",
+        "pt-BR": "Glória ao Pai."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Ecce sponsus venit exite obviam ei.",
+            "pt-BR": "Eis que vem o esposo, saí ao seu encontro."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -484,11 +957,43 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Clamor factus est, ecce sponsus venit exite obviam ei.",
+            "pt-BR": "Ouviu-se um clamor: eis que vem o esposo, saí ao seu encontro."
+          }
+        },
+        {
+          "v": {
+            "la": "Oleum recondite in vasis vestris ut lampades vestrae sint semper accensae.",
+            "pt-BR": "Guardai o óleo em vossas vasilhas, para que as vossas lâmpadas estejam sempre acesas."
+          },
+          "r": {
+            "la": "Exite obviam ei.",
+            "pt-BR": "Saí ao seu encontro."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℟. Clamor factus est, ecce sponsus venit exite obviam ei.\n℣. Oleum recondite in vasis vestris ut lampades vestrae sint semper accensae.\n℟. Exite obviam ei.\nGloria Patri.\n℟. Exite obviam ei.",
-        "pt-BR": "℟. Ouviu-se um clamor: eis que vem o esposo, saí ao seu encontro.\n℣. Guardai o óleo em vossas vasilhas, para que as vossas lâmpadas estejam sempre acesas.\n℟. Saí ao seu encontro.\nGlória ao Pai.\n℟. Saí ao seu encontro."
+        "la": "Gloria Patri.",
+        "pt-BR": "Glória ao Pai."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Exite obviam ei.",
+            "pt-BR": "Saí ao seu encontro."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -498,11 +1003,43 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Meditatus sum nocte cum corde meo: anxiatus est spiritus meus et dixi: numquid in aeternum repelle Deus?",
+            "pt-BR": "Meditei de noite no meu coração; angustiou-se o meu espírito, e eu disse: porventura rejeitará Deus para sempre?"
+          }
+        },
+        {
+          "v": {
+            "la": "Timor et tremor venerunt super me et contexerunt me tenebrae.",
+            "pt-BR": "Temor e tremor vieram sobre mim, e as trevas me cobriram."
+          },
+          "r": {
+            "la": "Numquid in aeternum repelle Deus?",
+            "pt-BR": "Porventura rejeitará Deus para sempre?"
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℟. Meditatus sum nocte cum corde meo: anxiatus est spiritus meus et dixi: numquid in aeternum repelle Deus?\n℣. Timor et tremor venerunt super me et contexerunt me tenebrae.\n℟. Numquid in aeternum repelle Deus?\nGloria Patri.\n℟. Numquid in aeternum repelle Deus?",
-        "pt-BR": "℟. Meditei de noite no meu coração; angustiou-se o meu espírito, e eu disse: porventura rejeitará Deus para sempre?\n℣. Temor e tremor vieram sobre mim, e as trevas me cobriram.\n℟. Porventura rejeitará Deus para sempre?\nGlória ao Pai.\n℟. Porventura rejeitará Deus para sempre?"
+        "la": "Gloria Patri.",
+        "pt-BR": "Glória ao Pai."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Numquid in aeternum repelle Deus?",
+            "pt-BR": "Porventura rejeitará Deus para sempre?"
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -512,11 +1049,43 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Vigila Domine super gressus meos ne fur nocturnus veniat et furetur et perdat nos.",
+            "pt-BR": "Vigiai, Senhor, sobre os meus passos, para que não venha o ladrão noturno e nos roube e nos perca."
+          }
+        },
+        {
+          "v": {
+            "la": "Ne fur nocturnus veniat et furetur et perdat nos.",
+            "pt-BR": "Para que não venha o ladrão noturno e nos roube e nos perca."
+          },
+          "r": {
+            "la": "Clama et dic Deus meus miserere mei.",
+            "pt-BR": "Clama e dize: Meu Deus, tende piedade de mim."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℟. Vigila Domine super gressus meos ne fur nocturnus veniat et furetur et perdat nos.\n℣. Ne fur nocturnus veniat et furetur et perdat nos.\n℟. Clama et dic Deus meus miserere mei.\nGloria Patri.\n℟. Ne fur nocturnus veniat et furetur et perdat nos.",
-        "pt-BR": "℟. Vigiai, Senhor, sobre os meus passos, para que não venha o ladrão noturno e nos roube e nos perca.\n℣. Para que não venha o ladrão noturno e nos roube e nos perca.\n℟. Clama e dize: Meu Deus, tende piedade de mim.\nGlória ao Pai.\n℟. Para que não venha o ladrão noturno e nos roube e nos perca."
+        "la": "Gloria Patri.",
+        "pt-BR": "Glória ao Pai."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Ne fur nocturnus veniat et furetur et perdat nos.",
+            "pt-BR": "Para que não venha o ladrão noturno e nos roube e nos perca."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -526,11 +1095,43 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Vigilate et orate ne intretis in tentationem.",
+            "pt-BR": "Vigiai e orai, para não entrardes em tentação."
+          }
+        },
+        {
+          "v": {
+            "la": "Videte ne quando aggraventur corda vestra in crapula et ebrietate et in curis huius mundi.",
+            "pt-BR": "Vede que os vossos corações não se carreguem na glutonaria, na embriaguez e nos cuidados deste mundo."
+          },
+          "r": {
+            "la": "Ne intretis in tentationem.",
+            "pt-BR": "Para não entrardes em tentação."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℟. Vigilate et orate ne intretis in tentationem.\n℣. Videte ne quando aggraventur corda vestra in crapula et ebrietate et in curis huius mundi.\n℟. Ne intretis in tentationem.\nGloria Patri.\n℟. Ne intretis in tentationem.",
-        "pt-BR": "℟. Vigiai e orai, para não entrardes em tentação.\n℣. Vede que os vossos corações não se carreguem na glutonaria, na embriaguez e nos cuidados deste mundo.\n℟. Para não entrardes em tentação.\nGlória ao Pai.\n℟. Para não entrardes em tentação."
+        "la": "Gloria Patri.",
+        "pt-BR": "Glória ao Pai."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Ne intretis in tentationem.",
+            "pt-BR": "Para não entrardes em tentação."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -540,11 +1141,43 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Anima mea desideravit te Deus in nocte: de mane vigilabo ad te.",
+            "pt-BR": "A minha alma vos desejou de noite, ó Deus: desde a aurora vos procuro."
+          }
+        },
+        {
+          "v": {
+            "la": "Sicut cervus desiderat ad fontes aquarum ita desiderat anima mea ad te Deus.",
+            "pt-BR": "Como a corça suspira pelas fontes das águas, assim suspira por vós, ó Deus, a minha alma."
+          },
+          "r": {
+            "la": "De mane vigilabo ad te.",
+            "pt-BR": "Desde a aurora vos procuro."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℟. Anima mea desideravit te Deus in nocte: de mane vigilabo ad te.\n℣. Sicut cervus desiderat ad fontes aquarum ita desiderat anima mea ad te Deus.\n℟. De mane vigilabo ad te.\nGloria Patri.\n℟. De mane vigilabo ad te.",
-        "pt-BR": "℟. A minha alma vos desejou de noite, ó Deus: desde a aurora vos procuro.\n℣. Como a corça suspira pelas fontes das águas, assim suspira por vós, ó Deus, a minha alma.\n℟. Desde a aurora vos procuro.\nGlória ao Pai.\n℟. Desde a aurora vos procuro."
+        "la": "Gloria Patri.",
+        "pt-BR": "Glória ao Pai."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "De mane vigilabo ad te.",
+            "pt-BR": "Desde a aurora vos procuro."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -554,11 +1187,43 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Simile est regnum caelorum decem virginibus quae accipientes lampadas suas exierunt sponso obviam, et quae paratae erant intraverunt cum eo ad nuptias, et clausa est ianua.",
+            "pt-BR": "O reino dos céus é semelhante a dez virgens que, tomando as suas lâmpadas, saíram ao encontro do esposo; e as que estavam preparadas entraram com ele para as núpcias, e fechou-se a porta."
+          }
+        },
+        {
+          "v": {
+            "la": "Media nocte clamor factus est, ecce sponsus venit, exite obviam ei.",
+            "pt-BR": "À meia-noite ouviu-se um clamor: eis que vem o esposo, saí ao seu encontro."
+          },
+          "r": {
+            "la": "Et quae paratae erant intraverunt cum eo ad nuptias, et clausa est ianua.",
+            "pt-BR": "E as que estavam preparadas entraram com ele para as núpcias, e fechou-se a porta."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℟. Simile est regnum caelorum decem virginibus quae accipientes lampadas suas exierunt sponso obviam, et quae paratae erant intraverunt cum eo ad nuptias, et clausa est ianua.\n℣. Media nocte clamor factus est, ecce sponsus venit, exite obviam ei.\n℟. Et quae paratae erant intraverunt cum eo ad nuptias, et clausa est ianua.\nGloria Patri.\n℟. Et quae paratae erant intraverunt cum eo ad nuptias, et clausa est ianua.",
-        "pt-BR": "℟. O reino dos céus é semelhante a dez virgens que, tomando as suas lâmpadas, saíram ao encontro do esposo; e as que estavam preparadas entraram com ele para as núpcias, e fechou-se a porta.\n℣. À meia-noite ouviu-se um clamor: eis que vem o esposo, saí ao seu encontro.\n℟. E as que estavam preparadas entraram com ele para as núpcias, e fechou-se a porta.\nGlória ao Pai.\n℟. E as que estavam preparadas entraram com ele para as núpcias, e fechou-se a porta."
+        "la": "Gloria Patri.",
+        "pt-BR": "Glória ao Pai."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Et quae paratae erant intraverunt cum eo ad nuptias, et clausa est ianua.",
+            "pt-BR": "E as que estavam preparadas entraram com ele para as núpcias, e fechou-se a porta."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -568,11 +1233,43 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Ora Dominum ante lucem, et oranti tibi miserebitur: et omnia quae petieris dabo tibi Dominus.",
+            "pt-BR": "Roga ao Senhor antes do amanhecer, e, orando tu, ele terá misericórdia de ti; e tudo o que pedires, o Senhor te dará."
+          }
+        },
+        {
+          "v": {
+            "la": "Si simplex fueris et timueris Deum eris excidens a malo.",
+            "pt-BR": "Se fores simples e temeres a Deus, apartar-te-ás do mal."
+          },
+          "r": {
+            "la": "Et omnia quae petieris dabo tibi Dominus.",
+            "pt-BR": "E tudo o que pedires, o Senhor te dará."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℟. Ora Dominum ante lucem, et oranti tibi miserebitur: et omnia quae petieris dabo tibi Dominus.\n℣. Si simplex fueris et timueris Deum eris excidens a malo.\n℟. Et omnia quae petieris dabo tibi Dominus.\nGloria Patri.\n℟. Et omnia quae petieris dabo tibi Dominus.",
-        "pt-BR": "℟. Roga ao Senhor antes do amanhecer, e, orando tu, ele terá misericórdia de ti; e tudo o que pedires, o Senhor te dará.\n℣. Se fores simples e temeres a Deus, apartar-te-ás do mal.\n℟. E tudo o que pedires, o Senhor te dará.\nGlória ao Pai.\n℟. E tudo o que pedires, o Senhor te dará."
+        "la": "Gloria Patri.",
+        "pt-BR": "Glória ao Pai."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Et omnia quae petieris dabo tibi Dominus.",
+            "pt-BR": "E tudo o que pedires, o Senhor te dará."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -582,11 +1279,43 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Domine Deus, ad te levavi oculos meos: de in tribulationibus meis exaudi me.",
+            "pt-BR": "Senhor Deus, a vós levantei os meus olhos: nas minhas tribulações ouvi-me."
+          }
+        },
+        {
+          "v": {
+            "la": "De profundis clamavi ad te Domine: exaudi vocem meam.",
+            "pt-BR": "Das profundezas clamei a vós, Senhor: ouvi a minha voz."
+          },
+          "r": {
+            "la": "De in tribulationibus meis exaudi me.",
+            "pt-BR": "Nas minhas tribulações ouvi-me."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℟. Domine Deus, ad te levavi oculos meos: de in tribulationibus meis exaudi me.\n℣. De profundis clamavi ad te Domine: exaudi vocem meam.\n℟. De in tribulationibus meis exaudi me.\nGloria Patri.\n℟. De in tribulationibus meis exaudi me.",
-        "pt-BR": "℟. Senhor Deus, a vós levantei os meus olhos: nas minhas tribulações ouvi-me.\n℣. Das profundezas clamei a vós, Senhor: ouvi a minha voz.\n℟. Nas minhas tribulações ouvi-me.\nGlória ao Pai.\n℟. Nas minhas tribulações ouvi-me."
+        "la": "Gloria Patri.",
+        "pt-BR": "Glória ao Pai."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "De in tribulationibus meis exaudi me.",
+            "pt-BR": "Nas minhas tribulações ouvi-me."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -596,11 +1325,43 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Anima mea cessat iam peccare, cogitat de subitanea transpositione et de aeterna tormenta: ibi enim non queritur paenitentia, nec lucrum faciunt lacrimae. Dum tempus habes, clama et dic: Deus meus, miserere mei.",
+            "pt-BR": "Cesse já a minha alma de pecar; pense na súbita passagem e nos tormentos eternos, pois ali não se busca penitência, nem as lágrimas aproveitam. Enquanto tens tempo, clama e dize: Meu Deus, tende piedade de mim."
+          }
+        },
+        {
+          "v": {
+            "la": "Quare tristis es, anima mea, et quare conturbas me? Spera in Domino.",
+            "pt-BR": "Por que estás triste, minha alma, e por que me perturbas? Espera no Senhor."
+          },
+          "r": {
+            "la": "Clama et dic: Deus meus, miserere mei.",
+            "pt-BR": "Clama e dize: Meu Deus, tende piedade de mim."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℟. Anima mea cessat iam peccare, cogitat de subitanea transpositione et de aeterna tormenta: ibi enim non queritur paenitentia, nec lucrum faciunt lacrimae. Dum tempus habes, clama et dic: Deus meus, miserere mei.\n℣. Quare tristis es, anima mea, et quare conturbas me? Spera in Domino.\n℟. Clama et dic: Deus meus, miserere mei.\nGloria Patri.\n℟. Clama et dic: Deus meus, miserere mei.",
-        "pt-BR": "℟. Cesse já a minha alma de pecar; pense na súbita passagem e nos tormentos eternos, pois ali não se busca penitência, nem as lágrimas aproveitam. Enquanto tens tempo, clama e dize: Meu Deus, tende piedade de mim.\n℣. Por que estás triste, minha alma, e por que me perturbas? Espera no Senhor.\n℟. Clama e dize: Meu Deus, tende piedade de mim.\nGlória ao Pai.\n℟. Clama e dize: Meu Deus, tende piedade de mim."
+        "la": "Gloria Patri.",
+        "pt-BR": "Glória ao Pai."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Clama et dic: Deus meus, miserere mei.",
+            "pt-BR": "Clama e dize: Meu Deus, tende piedade de mim."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -610,11 +1371,19 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Dominus sit semper vobiscum.\n℟. Et cum spíritu tuo.",
-        "pt-BR": "℣. O Senhor esteja sempre convosco.\n℟. E com o vosso espírito."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus sit semper vobiscum.",
+            "pt-BR": "O Senhor esteja sempre convosco."
+          },
+          "r": {
+            "la": "Et cum spíritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -624,18 +1393,33 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℟. Deo gratias.",
-        "pt-BR": "℟. Graças a Deus."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Deo gratias.",
+            "pt-BR": "Graças a Deus."
+          }
+        }
+      ]
     },
     {
       "type": "prayer",
       "inline": {
-        "la": "Haec dicit dominus deus sanctus srl Israel. Si reuertimini ad me et quiescatis in silentio et in spe erit fortitudo uestra. Propterea expectat dominus ut misereatur uestri et ideo exaltabitur parcens uobis, quia deus iudicii dominus, beati omnes qui expectant eum.\n℟. Amen.",
-        "pt-BR": "Isto diz o Senhor Deus, o Santo de Israel: Se voltardes a mim e repousardes, na quietude e na esperança estará a vossa fortaleza. Por isso o Senhor espera para se compadecer de vós, e por isso será exaltado poupando-vos, porque o Senhor é Deus de justiça: bem-aventurados todos os que nele esperam.\n℟. Amém."
+        "la": "Haec dicit dominus deus sanctus srl Israel. Si reuertimini ad me et quiescatis in silentio et in spe erit fortitudo uestra. Propterea expectat dominus ut misereatur uestri et ideo exaltabitur parcens uobis, quia deus iudicii dominus, beati omnes qui expectant eum.",
+        "pt-BR": "Isto diz o Senhor Deus, o Santo de Israel: Se voltardes a mim e repousardes, na quietude e na esperança estará a vossa fortaleza. Por isso o Senhor espera para se compadecer de vós, e por isso será exaltado poupando-vos, porque o Senhor é Deus de justiça: bem-aventurados todos os que nele esperam."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -647,16 +1431,38 @@
     {
       "type": "prayer",
       "inline": {
-        "la": "Epistola Iacobi Apostoli ad duodecim tribus. Cap. 4.\n℟. Deo grátias.",
-        "pt-BR": "Epístola do apóstolo Tiago às doze tribos. Cap. 4.\n℟. Graças a Deus."
+        "la": "Epistola Iacobi Apostoli ad duodecim tribus. Cap. 4.",
+        "pt-BR": "Epístola do apóstolo Tiago às doze tribos. Cap. 4."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Deo grátias.",
+            "pt-BR": "Graças a Deus."
+          }
+        }
+      ]
     },
     {
       "type": "prayer",
       "inline": {
-        "la": "Carissimi: Subditi estote deo, Resistite autem diabolo et fugiet a uobis. Adpropinquate deo et adpropinquabit uobis. Et mundate manus peccatorum et sanctificate corda duplices animo. Miseri estote, lugete et plorate, Risus uester in luctum conuertatur et gaudium in merorem. Humiliamini in conspectu domini, et exaltabit uos.\n℟. Amen.",
-        "pt-BR": "Caríssimos: Sujeitai-vos a Deus. Resisti ao diabo, e ele fugirá de vós. Aproximai-vos de Deus, e ele se aproximará de vós. Lavai as mãos, pecadores, e purificai os corações, ó homens de ânimo dobre. Senti a vossa miséria, chorai e lamentai. Converta-se o vosso riso em pranto e a vossa alegria em tristeza. Humilhai-vos diante do Senhor, e ele vos exaltará.\n℟. Amém."
+        "la": "Carissimi: Subditi estote deo, Resistite autem diabolo et fugiet a uobis. Adpropinquate deo et adpropinquabit uobis. Et mundate manus peccatorum et sanctificate corda duplices animo. Miseri estote, lugete et plorate, Risus uester in luctum conuertatur et gaudium in merorem. Humiliamini in conspectu domini, et exaltabit uos.",
+        "pt-BR": "Caríssimos: Sujeitai-vos a Deus. Resisti ao diabo, e ele fugirá de vós. Aproximai-vos de Deus, e ele se aproximará de vós. Lavai as mãos, pecadores, e purificai os corações, ó homens de ânimo dobre. Senti a vossa miséria, chorai e lamentai. Converta-se o vosso riso em pranto e a vossa alegria em tristeza. Humilhai-vos diante do Senhor, e ele vos exaltará."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -666,18 +1472,61 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Dominus sit semper vobiscum.\n℟. Et cum spiritu tuo.",
-        "pt-BR": "℣. O Senhor esteja sempre convosco.\n℟. E com o vosso espírito."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus sit semper vobiscum.",
+            "pt-BR": "O Senhor esteja sempre convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        }
+      ]
     },
     {
       "type": "prayer",
       "inline": {
-        "la": "Alleluia, alleluia, alleluia, alleluia, alleluia.\n℣. De profundis clamavi ad te domine.\n℟. Alleluia, alleluia, alleluia, alleluia, alleluia.\n℣. Domine exaudi vocem meam.\n℟. Alleluia, alleluia, alleluia, alleluia, alleluia.\n℣. Fiant aures tuae intendentes orationem servi tui.\n℟. Alleluia, alleluia, alleluia, alleluia, alleluia.",
-        "pt-BR": "Aleluia, aleluia, aleluia, aleluia, aleluia.\n℣. Das profundezas clamei a vós, Senhor.\n℟. Aleluia, aleluia, aleluia, aleluia, aleluia.\n℣. Senhor, ouvi a minha voz.\n℟. Aleluia, aleluia, aleluia, aleluia, aleluia.\n℣. Estejam os vossos ouvidos atentos à oração do vosso servo.\n℟. Aleluia, aleluia, aleluia, aleluia, aleluia."
+        "la": "Alleluia, alleluia, alleluia, alleluia, alleluia.",
+        "pt-BR": "Aleluia, aleluia, aleluia, aleluia, aleluia."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "De profundis clamavi ad te domine.",
+            "pt-BR": "Das profundezas clamei a vós, Senhor."
+          },
+          "r": {
+            "la": "Alleluia, alleluia, alleluia, alleluia, alleluia.",
+            "pt-BR": "Aleluia, aleluia, aleluia, aleluia, aleluia."
+          }
+        },
+        {
+          "v": {
+            "la": "Domine exaudi vocem meam.",
+            "pt-BR": "Senhor, ouvi a minha voz."
+          },
+          "r": {
+            "la": "Alleluia, alleluia, alleluia, alleluia, alleluia.",
+            "pt-BR": "Aleluia, aleluia, aleluia, aleluia, aleluia."
+          }
+        },
+        {
+          "v": {
+            "la": "Fiant aures tuae intendentes orationem servi tui.",
+            "pt-BR": "Estejam os vossos ouvidos atentos à oração do vosso servo."
+          },
+          "r": {
+            "la": "Alleluia, alleluia, alleluia, alleluia, alleluia.",
+            "pt-BR": "Aleluia, aleluia, aleluia, aleluia, aleluia."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -689,9 +1538,34 @@
     {
       "type": "prayer",
       "inline": {
-        "la": "Alleluia, alleluia, alleluia, alleluia, alleluia.\n℣. Beati servi illi quos cum venerit dominus inuenerit vigilantes.\n℟. Alleluia, alleluia, alleluia, alleluia, alleluia.\n℣. Amen dico uobis quoniam precinget se et ministrabit illis.\n℟. Alleluia, alleluia, alleluia, alleluia, alleluia.",
-        "pt-BR": "Aleluia, aleluia, aleluia, aleluia, aleluia.\n℣. Bem-aventurados aqueles servos a quem o senhor, ao vir, encontrar vigiando.\n℟. Aleluia, aleluia, aleluia, aleluia, aleluia.\n℣. Em verdade vos digo que ele se cingirá e os servirá.\n℟. Aleluia, aleluia, aleluia, aleluia, aleluia."
+        "la": "Alleluia, alleluia, alleluia, alleluia, alleluia.",
+        "pt-BR": "Aleluia, aleluia, aleluia, aleluia, aleluia."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Beati servi illi quos cum venerit dominus inuenerit vigilantes.",
+            "pt-BR": "Bem-aventurados aqueles servos a quem o senhor, ao vir, encontrar vigiando."
+          },
+          "r": {
+            "la": "Alleluia, alleluia, alleluia, alleluia, alleluia.",
+            "pt-BR": "Aleluia, aleluia, aleluia, aleluia, aleluia."
+          }
+        },
+        {
+          "v": {
+            "la": "Amen dico uobis quoniam precinget se et ministrabit illis.",
+            "pt-BR": "Em verdade vos digo que ele se cingirá e os servirá."
+          },
+          "r": {
+            "la": "Alleluia, alleluia, alleluia, alleluia, alleluia.",
+            "pt-BR": "Aleluia, aleluia, aleluia, aleluia, aleluia."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -710,9 +1584,34 @@
     {
       "type": "prayer",
       "inline": {
-        "la": "Laus tibi, laus tibi, laus tibi domine, Rex eterne glorie.\n℣. Beati servi illi quos cum venerit dominus inuenerit vigilantes.\n℟. Rex eterne glorie.\n℣. Amen dico uobis quoniam precinget se et ministrabit illis.\n℟. Rex eterne glorie.",
-        "pt-BR": "Louvor a vós, louvor a vós, louvor a vós, Senhor, Rei da glória eterna.\n℣. Bem-aventurados aqueles servos a quem o senhor, ao vir, encontrar vigiando.\n℟. Rei da glória eterna.\n℣. Em verdade vos digo que ele se cingirá e os servirá.\n℟. Rei da glória eterna."
+        "la": "Laus tibi, laus tibi, laus tibi domine, Rex eterne glorie.",
+        "pt-BR": "Louvor a vós, louvor a vós, louvor a vós, Senhor, Rei da glória eterna."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Beati servi illi quos cum venerit dominus inuenerit vigilantes.",
+            "pt-BR": "Bem-aventurados aqueles servos a quem o senhor, ao vir, encontrar vigiando."
+          },
+          "r": {
+            "la": "Rex eterne glorie.",
+            "pt-BR": "Rei da glória eterna."
+          }
+        },
+        {
+          "v": {
+            "la": "Amen dico uobis quoniam precinget se et ministrabit illis.",
+            "pt-BR": "Em verdade vos digo que ele se cingirá e os servirá."
+          },
+          "r": {
+            "la": "Rex eterne glorie.",
+            "pt-BR": "Rei da glória eterna."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -946,11 +1845,15 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℟. Amen.",
-        "pt-BR": "℟. Amém."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -960,10 +1863,25 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus sit semper vobiscum.",
+            "pt-BR": "O Senhor esteja sempre convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℣. Dominus sit semper vobiscum.\n℟. Et cum spiritu tuo.\nMedia nocte surgebam ad confitendum tibi super iudicia iustitiae tuae.\nFunes peccatorum circumplexi sunt me et legem tuam non sum oblitus.\nDeprecatus sum faciem tuam de toto corde meo, miserere mei Deus.\nDelicta iuventutis meae et ignorantias meas ne memineris.\nQui cognoscis omnia occulta peccata mea, munda me.\nTempus misericordiae veniat, ut repentinae peccavi, miserere mei Deus.\nSecundum magnam misericordiam tuam, et secundum multitudinem miserationum tuarum, dele iniquitates meas, miserere mei Deus.\nCor mundum crea in me Deus, et spiritum rectum innova in visceribus meis.\nRedde mihi laetitiam salutaris tui et spiritu principali confirma me.\nGloria et honor Patri, et Filio, et Spiritui Sancto. Miserere mei Deus.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. Miserere mei Deus.\nQui cognoscis omnia occulta peccata mea, munda me.\nTempus misericordiae venit et repentinae peccavi, miserere mei Deus.",
-        "pt-BR": "℣. O Senhor esteja sempre convosco.\n℟. E com o vosso espírito.\nÀ meia-noite levantava-me para vos louvar pelos juízos da vossa justiça.\nAs cordas dos pecadores me envolveram, mas não me esqueci da vossa lei.\nSupliquei à vossa face de todo o meu coração: tende piedade de mim, ó Deus.\nNão vos lembreis dos delitos da minha juventude nem das minhas ignorâncias.\nVós que conheceis todos os meus pecados ocultos, purificai-me.\nVenha o tempo da misericórdia, pois pequei de repente: tende piedade de mim, ó Deus.\nSegundo a vossa grande misericórdia, e segundo a multidão das vossas compaixões, apagai as minhas iniquidades: tende piedade de mim, ó Deus.\nCriai em mim, ó Deus, um coração puro, e renovai nas minhas entranhas um espírito reto.\nDevolvei-me a alegria da vossa salvação, e confirmai-me com um espírito generoso.\nGlória e honra ao Pai, e ao Filho, e ao Espírito Santo. Tende piedade de mim, ó Deus.\nAssim como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém. Tende piedade de mim, ó Deus.\nVós que conheceis todos os meus pecados ocultos, purificai-me.\nVem o tempo da misericórdia, e pequei de repente: tende piedade de mim, ó Deus."
+        "la": "Media nocte surgebam ad confitendum tibi super iudicia iustitiae tuae.\nFunes peccatorum circumplexi sunt me et legem tuam non sum oblitus.\nDeprecatus sum faciem tuam de toto corde meo, miserere mei Deus.\nDelicta iuventutis meae et ignorantias meas ne memineris.\nQui cognoscis omnia occulta peccata mea, munda me.\nTempus misericordiae veniat, ut repentinae peccavi, miserere mei Deus.\nSecundum magnam misericordiam tuam, et secundum multitudinem miserationum tuarum, dele iniquitates meas, miserere mei Deus.\nCor mundum crea in me Deus, et spiritum rectum innova in visceribus meis.\nRedde mihi laetitiam salutaris tui et spiritu principali confirma me.\nGloria et honor Patri, et Filio, et Spiritui Sancto. Miserere mei Deus.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. Miserere mei Deus.\nQui cognoscis omnia occulta peccata mea, munda me.\nTempus misericordiae venit et repentinae peccavi, miserere mei Deus.",
+        "pt-BR": "À meia-noite levantava-me para vos louvar pelos juízos da vossa justiça.\nAs cordas dos pecadores me envolveram, mas não me esqueci da vossa lei.\nSupliquei à vossa face de todo o meu coração: tende piedade de mim, ó Deus.\nNão vos lembreis dos delitos da minha juventude nem das minhas ignorâncias.\nVós que conheceis todos os meus pecados ocultos, purificai-me.\nVenha o tempo da misericórdia, pois pequei de repente: tende piedade de mim, ó Deus.\nSegundo a vossa grande misericórdia, e segundo a multidão das vossas compaixões, apagai as minhas iniquidades: tende piedade de mim, ó Deus.\nCriai em mim, ó Deus, um coração puro, e renovai nas minhas entranhas um espírito reto.\nDevolvei-me a alegria da vossa salvação, e confirmai-me com um espírito generoso.\nGlória e honra ao Pai, e ao Filho, e ao Espírito Santo. Tende piedade de mim, ó Deus.\nAssim como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém. Tende piedade de mim, ó Deus.\nVós que conheceis todos os meus pecados ocultos, purificai-me.\nVem o tempo da misericórdia, e pequei de repente: tende piedade de mim, ó Deus."
       }
     },
     {
@@ -974,18 +1892,154 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Dominus sit semper vobiscum.\n℟. Et cum spiritu tuo.\n℣. Miserere Domine, miserere nobis tibi soli peccavimus, indulge nobis rogamus.\n℟. Kyrie eleison.\n℣. Lapsi sumus graviter in peccatis magnis veniam precamur Christe parce nostris delictis.\n℟. Kyrie eleison.\n℣. Scelus admissus non reddas ut mereamur Pater pie dele noxa et errata relaxa.\n℟. Kyrie eleison.\n℣. Penitentibus reis conlueris religiosis cor contritis et elisis iam succurre Rex caelestis.\n℟. Kyrie eleison.\n℣. Pauperibus egenis iterantibus naufragis lapsis viduis pupillis iam succurre Rex caelestis.\n℟. Kyrie eleison.\n℣. Peregrinis oppressis dispersis et captis unictis egri et defunctis iam succurre Rex caelestis.\n℟. Kyrie eleison.\n℣. Quis est homo domine et ut indigneris aut genus corruptibile ut ita amariceris de ipso.\n℟. Kyrie eleison.\n℣. Nemo dignus est qui non impie gessit nec de confitentibus qui tibi non deliquit.\n℟. Kyrie eleison.\n℣. In hoc nuntiatibur bonitas tua Deus quum misertus fueris iniquitatibus nostris.\n℟. Kyrie eleison.\n℣. Si peccavimus in te tu sumus Christe expectantes domine misericordiam tuam.\n℟. Kyrie eleison.\n℣. Miserere Domine, miserere nobis tibi soli peccavimus, indulge nobis rogamus.\n℟. Kyrie eleison.",
-        "pt-BR": "℣. O Senhor esteja sempre convosco.\n℟. E com o vosso espírito.\n℣. Tende piedade, Senhor, tende piedade de nós; só contra vós pecamos: perdoai-nos, nós vos rogamos.\n℟. Senhor, tende piedade.\n℣. Caímos gravemente em grandes pecados; imploramos o perdão: ó Cristo, poupai os nossos delitos.\n℟. Senhor, tende piedade.\n℣. Não nos retribuais o crime cometido como merecemos; ó Pai piedoso, apagai a culpa e perdoai os erros.\n℟. Senhor, tende piedade.\n℣. Aos réus penitentes, aos religiosos, aos de coração contrito e abatido, socorrei já, ó Rei celeste.\n℟. Senhor, tende piedade.\n℣. Aos pobres, aos necessitados, aos que caminham, aos náufragos, aos caídos, às viúvas, aos órfãos, socorrei já, ó Rei celeste.\n℟. Senhor, tende piedade.\n℣. Aos peregrinos, aos oprimidos, aos dispersos e cativos, aos enfermos e aos defuntos, socorrei já, ó Rei celeste.\n℟. Senhor, tende piedade.\n℣. Que é o homem, Senhor, para que vos indigneis, ou a raça corruptível, para que assim vos irriteis com ela?\n℟. Senhor, tende piedade.\n℣. Ninguém é digno, pois não há quem não tenha agido impiamente, nem entre os que se confessam, quem contra vós não tenha faltado.\n℟. Senhor, tende piedade.\n℣. Nisto se anunciará a vossa bondade, ó Deus: quando vos compadecerdes das nossas iniquidades.\n℟. Senhor, tende piedade.\n℣. Se pecamos contra vós, vossos somos, ó Cristo, esperando, Senhor, a vossa misericórdia.\n℟. Senhor, tende piedade.\n℣. Tende piedade, Senhor, tende piedade de nós; só contra vós pecamos: perdoai-nos, nós vos rogamos.\n℟. Senhor, tende piedade."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus sit semper vobiscum.",
+            "pt-BR": "O Senhor esteja sempre convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        },
+        {
+          "v": {
+            "la": "Miserere Domine, miserere nobis tibi soli peccavimus, indulge nobis rogamus.",
+            "pt-BR": "Tende piedade, Senhor, tende piedade de nós; só contra vós pecamos: perdoai-nos, nós vos rogamos."
+          },
+          "r": {
+            "la": "Kyrie eleison.",
+            "pt-BR": "Senhor, tende piedade."
+          }
+        },
+        {
+          "v": {
+            "la": "Lapsi sumus graviter in peccatis magnis veniam precamur Christe parce nostris delictis.",
+            "pt-BR": "Caímos gravemente em grandes pecados; imploramos o perdão: ó Cristo, poupai os nossos delitos."
+          },
+          "r": {
+            "la": "Kyrie eleison.",
+            "pt-BR": "Senhor, tende piedade."
+          }
+        },
+        {
+          "v": {
+            "la": "Scelus admissus non reddas ut mereamur Pater pie dele noxa et errata relaxa.",
+            "pt-BR": "Não nos retribuais o crime cometido como merecemos; ó Pai piedoso, apagai a culpa e perdoai os erros."
+          },
+          "r": {
+            "la": "Kyrie eleison.",
+            "pt-BR": "Senhor, tende piedade."
+          }
+        },
+        {
+          "v": {
+            "la": "Penitentibus reis conlueris religiosis cor contritis et elisis iam succurre Rex caelestis.",
+            "pt-BR": "Aos réus penitentes, aos religiosos, aos de coração contrito e abatido, socorrei já, ó Rei celeste."
+          },
+          "r": {
+            "la": "Kyrie eleison.",
+            "pt-BR": "Senhor, tende piedade."
+          }
+        },
+        {
+          "v": {
+            "la": "Pauperibus egenis iterantibus naufragis lapsis viduis pupillis iam succurre Rex caelestis.",
+            "pt-BR": "Aos pobres, aos necessitados, aos que caminham, aos náufragos, aos caídos, às viúvas, aos órfãos, socorrei já, ó Rei celeste."
+          },
+          "r": {
+            "la": "Kyrie eleison.",
+            "pt-BR": "Senhor, tende piedade."
+          }
+        },
+        {
+          "v": {
+            "la": "Peregrinis oppressis dispersis et captis unictis egri et defunctis iam succurre Rex caelestis.",
+            "pt-BR": "Aos peregrinos, aos oprimidos, aos dispersos e cativos, aos enfermos e aos defuntos, socorrei já, ó Rei celeste."
+          },
+          "r": {
+            "la": "Kyrie eleison.",
+            "pt-BR": "Senhor, tende piedade."
+          }
+        },
+        {
+          "v": {
+            "la": "Quis est homo domine et ut indigneris aut genus corruptibile ut ita amariceris de ipso.",
+            "pt-BR": "Que é o homem, Senhor, para que vos indigneis, ou a raça corruptível, para que assim vos irriteis com ela?"
+          },
+          "r": {
+            "la": "Kyrie eleison.",
+            "pt-BR": "Senhor, tende piedade."
+          }
+        },
+        {
+          "v": {
+            "la": "Nemo dignus est qui non impie gessit nec de confitentibus qui tibi non deliquit.",
+            "pt-BR": "Ninguém é digno, pois não há quem não tenha agido impiamente, nem entre os que se confessam, quem contra vós não tenha faltado."
+          },
+          "r": {
+            "la": "Kyrie eleison.",
+            "pt-BR": "Senhor, tende piedade."
+          }
+        },
+        {
+          "v": {
+            "la": "In hoc nuntiatibur bonitas tua Deus quum misertus fueris iniquitatibus nostris.",
+            "pt-BR": "Nisto se anunciará a vossa bondade, ó Deus: quando vos compadecerdes das nossas iniquidades."
+          },
+          "r": {
+            "la": "Kyrie eleison.",
+            "pt-BR": "Senhor, tende piedade."
+          }
+        },
+        {
+          "v": {
+            "la": "Si peccavimus in te tu sumus Christe expectantes domine misericordiam tuam.",
+            "pt-BR": "Se pecamos contra vós, vossos somos, ó Cristo, esperando, Senhor, a vossa misericórdia."
+          },
+          "r": {
+            "la": "Kyrie eleison.",
+            "pt-BR": "Senhor, tende piedade."
+          }
+        },
+        {
+          "v": {
+            "la": "Miserere Domine, miserere nobis tibi soli peccavimus, indulge nobis rogamus.",
+            "pt-BR": "Tende piedade, Senhor, tende piedade de nós; só contra vós pecamos: perdoai-nos, nós vos rogamos."
+          },
+          "r": {
+            "la": "Kyrie eleison.",
+            "pt-BR": "Senhor, tende piedade."
+          }
+        }
+      ]
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Dominus sit semper vobiscum.\n℟. Et cum spiritu tuo.\n℣. In nomine Domini nostri Jesu Christi perficiamus cum pace.\n℟. Deo gratias.",
-        "pt-BR": "℣. O Senhor esteja sempre convosco.\n℟. E com o vosso espírito.\n℣. Em nome de nosso Senhor Jesus Cristo, terminemos em paz.\n℟. Graças a Deus."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus sit semper vobiscum.",
+            "pt-BR": "O Senhor esteja sempre convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        },
+        {
+          "v": {
+            "la": "In nomine Domini nostri Jesu Christi perficiamus cum pace.",
+            "pt-BR": "Em nome de nosso Senhor Jesus Cristo, terminemos em paz."
+          },
+          "r": {
+            "la": "Deo gratias.",
+            "pt-BR": "Graças a Deus."
+          }
+        }
+      ]
     }
   ]
 }

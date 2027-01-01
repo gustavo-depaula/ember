@@ -1932,8 +1932,18 @@
             {
               "type": "prayer",
               "inline": {
-                "la": "Sicut cinnamonum, et balsamum aromatizans odorem dedi: quasi myrrha electa dedi suavitatem odoris.\nR. Deo gratias."
+                "la": "Sicut cinnamonum, et balsamum aromatizans odorem dedi: quasi myrrha electa dedi suavitatem odoris."
               }
+            },
+            {
+              "type": "response",
+              "verses": [
+                {
+                  "r": {
+                    "la": "Deo gratias."
+                  }
+                }
+              ]
             },
             {
               "type": "subheading",
@@ -3394,8 +3404,18 @@
             {
               "type": "prayer",
               "inline": {
-                "la": "Gratiam tuam, quaesumus, Domine, mentibus nostris infunde: ut qui, Angelo nunciante, Christi Filii tui incarnationem cognovimus, per passionem ejus et crucem ad resurrectionis gloriam perducamur. Per eundem Christum Dominum nostrum. R. Amen."
+                "la": "Gratiam tuam, quaesumus, Domine, mentibus nostris infunde: ut qui, Angelo nunciante, Christi Filii tui incarnationem cognovimus, per passionem ejus et crucem ad resurrectionis gloriam perducamur. Per eundem Christum Dominum nostrum."
               }
+            },
+            {
+              "type": "response",
+              "verses": [
+                {
+                  "r": {
+                    "la": "Amen."
+                  }
+                }
+              ]
             },
             {
               "type": "response",

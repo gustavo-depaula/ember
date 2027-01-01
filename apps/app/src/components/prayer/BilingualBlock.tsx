@@ -46,7 +46,9 @@ export function BilingualBlock({
     <ReadingLanguage language={part.language}>{renderText(part.text, part.side)}</ReadingLanguage>
   )
 
-  if (!companion || page.layout === 'single') return <YStack>{render(main)}</YStack>
+  // A line only the companion's text has (written '' in the other) stands alone.
+  if (companion && !main.text) return <YStack>{render(companion)}</YStack>
+  if (!companion?.text || page.layout === 'single') return <YStack>{render(main)}</YStack>
 
   if (page.layout === 'tap')
     return <TapToSwitch main={main} companion={companion} render={render} />

@@ -43,10 +43,25 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Deus in adjutorium meum intende.",
+            "pt-BR": "Ó Deus, vinde em meu auxílio."
+          },
+          "r": {
+            "la": "Domine, ad adjuvandum me festina.",
+            "pt-BR": "Senhor, apressai-vos em socorrer-me."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℣. Deus in adjutorium meum intende.\n℟. Domine, ad adjuvandum me festina.\nGloria Patri, etc. Alleluia.",
-        "pt-BR": "℣. Ó Deus, vinde em meu auxílio.\n℟. Senhor, apressai-vos em socorrer-me.\nGlória ao Pai, etc. Aleluia."
+        "la": "Gloria Patri, etc. Alleluia.",
+        "pt-BR": "Glória ao Pai, etc. Aleluia."
       }
     },
     {
@@ -143,9 +158,20 @@
     {
       "type": "prayer",
       "inline": {
-        "la": "Haec dies, quam fecit Dominus: exsultemus, et laetemur in ea.\n℣. Confitemini Domino, quoniam bonus: quoniam in saeculum misericodira ejus.",
-        "pt-BR": "Este é o dia que o Senhor fez: exultemos e alegremo-nos nele.\n℣. Louvai o Senhor, porque é bom: porque eterna é a sua misericórdia."
+        "la": "Haec dies, quam fecit Dominus: exsultemus, et laetemur in ea.",
+        "pt-BR": "Este é o dia que o Senhor fez: exultemos e alegremo-nos nele."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Confitemini Domino, quoniam bonus: quoniam in saeculum misericodira ejus.",
+            "pt-BR": "Louvai o Senhor, porque é bom: porque eterna é a sua misericórdia."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -157,9 +183,26 @@
     {
       "type": "prayer",
       "inline": {
-        "la": "Alleluia. Alleluia.\n℣. Pascha nostrum immolatus est Christus.\n℣. Epulemur in azymis sinceritatis et veritatis.",
-        "pt-BR": "Aleluia. Aleluia.\n℣. Cristo, nossa Páscoa, foi imolado.\n℣. Celebremos a festa com os ázimos da sinceridade e da verdade."
+        "la": "Alleluia. Alleluia.",
+        "pt-BR": "Aleluia. Aleluia."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Pascha nostrum immolatus est Christus.",
+            "pt-BR": "Cristo, nossa Páscoa, foi imolado."
+          }
+        },
+        {
+          "v": {
+            "la": "Epulemur in azymis sinceritatis et veritatis.",
+            "pt-BR": "Celebremos a festa com os ázimos da sinceridade e da verdade."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -218,11 +261,37 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus Vobiscum.",
+            "pt-BR": "O Senhor esteja convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℣. Dominus Vobiscum.\n℟. Et cum spiritu tuo.\nOremus,\nConcede quaesumus omnipotens Deus: ut qui resurrectionis Dominicae solemnia colimus, innovatione tui Spiritus a morte animae resurgamus. Per eumdem Dominum nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate eodem Spiritus sancti Deus: per omnia saecula saeculorum.\n℟. Amen.",
-        "pt-BR": "℣. O Senhor esteja convosco.\n℟. E com o vosso espírito.\nOremos.\nConcedei, nós vos pedimos, ó Deus todo-poderoso, que nós, que celebramos as solenidades da ressurreição do Senhor, ressuscitemos da morte da alma pela renovação do vosso Espírito. Pelo mesmo Jesus Cristo, vosso Filho, Senhor nosso, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.\n℟. Amém."
+        "la": "Oremus,\nConcede quaesumus omnipotens Deus: ut qui resurrectionis Dominicae solemnia colimus, innovatione tui Spiritus a morte animae resurgamus. Per eumdem Dominum nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate eodem Spiritus sancti Deus: per omnia saecula saeculorum.",
+        "pt-BR": "Oremos.\nConcedei, nós vos pedimos, ó Deus todo-poderoso, que nós, que celebramos as solenidades da ressurreição do Senhor, ressuscitemos da morte da alma pela renovação do vosso Espírito. Pelo mesmo Jesus Cristo, vosso Filho, Senhor nosso, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -232,11 +301,29 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Dominus Vobiscum.\n℟. Et cum spiritu tuo.\n℣. Benedicamus Domino, alleluia, alleluia.\n℟. Deo Gratias, alleluia, alleluia.",
-        "pt-BR": "℣. O Senhor esteja convosco.\n℟. E com o vosso espírito.\n℣. Bendigamos ao Senhor, aleluia, aleluia.\n℟. Graças a Deus, aleluia, aleluia."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus Vobiscum.",
+            "pt-BR": "O Senhor esteja convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        },
+        {
+          "v": {
+            "la": "Benedicamus Domino, alleluia, alleluia.",
+            "pt-BR": "Bendigamos ao Senhor, aleluia, aleluia."
+          },
+          "r": {
+            "la": "Deo Gratias, alleluia, alleluia.",
+            "pt-BR": "Graças a Deus, aleluia, aleluia."
+          }
+        }
+      ]
     },
     {
       "type": "subheading",
@@ -379,11 +466,37 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus Vobiscum.",
+            "pt-BR": "O Senhor esteja convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℣. Dominus Vobiscum.\n℟. Et cum spiritu tuo.\nOremus,\nPraesta quaesumus omnipotens Deus: ut qui resurrectionis Dominicae solemnia colimus, ereptionis nostrae suscipere laetitiam mereamur. Per eumdem Dominum nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate eodem Spiritus sancti Deus: per omnia saecula saeculorum.\n℟. Amen.",
-        "pt-BR": "℣. O Senhor esteja convosco.\n℟. E com o vosso espírito.\nOremos.\nConcedei, nós vos pedimos, ó Deus todo-poderoso, que nós, que celebramos as solenidades da ressurreição do Senhor, mereçamos receber a alegria da nossa libertação. Pelo mesmo Jesus Cristo, vosso Filho, Senhor nosso, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.\n℟. Amém."
+        "la": "Oremus,\nPraesta quaesumus omnipotens Deus: ut qui resurrectionis Dominicae solemnia colimus, ereptionis nostrae suscipere laetitiam mereamur. Per eumdem Dominum nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate eodem Spiritus sancti Deus: per omnia saecula saeculorum.",
+        "pt-BR": "Oremos.\nConcedei, nós vos pedimos, ó Deus todo-poderoso, que nós, que celebramos as solenidades da ressurreição do Senhor, mereçamos receber a alegria da nossa libertação. Pelo mesmo Jesus Cristo, vosso Filho, Senhor nosso, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -393,11 +506,29 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Dominus Vobiscum.\n℟. Et cum spiritu tuo.\n℣. Benedicamus Domino, alleluia, alleluia.\n℟. Deo Gratias, alleluia, alleluia.",
-        "pt-BR": "℣. O Senhor esteja convosco.\n℟. E com o vosso espírito.\n℣. Bendigamos ao Senhor, aleluia, aleluia.\n℟. Graças a Deus, aleluia, aleluia."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus Vobiscum.",
+            "pt-BR": "O Senhor esteja convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        },
+        {
+          "v": {
+            "la": "Benedicamus Domino, alleluia, alleluia.",
+            "pt-BR": "Bendigamos ao Senhor, aleluia, aleluia."
+          },
+          "r": {
+            "la": "Deo Gratias, alleluia, alleluia.",
+            "pt-BR": "Graças a Deus, aleluia, aleluia."
+          }
+        }
+      ]
     },
     {
       "type": "subheading",
@@ -505,11 +636,15 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Crucifixum in carne laudate, et sepultum propter vos glorificate resurgentemque de morte adorate. Alleluia",
-        "pt-BR": "℣. Louvai aquele que foi crucificado na carne, glorificai o que por vós foi sepultado, e adorai o que ressurgiu da morte. Aleluia."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Crucifixum in carne laudate, et sepultum propter vos glorificate resurgentemque de morte adorate. Alleluia",
+            "pt-BR": "Louvai aquele que foi crucificado na carne, glorificai o que por vós foi sepultado, e adorai o que ressurgiu da morte. Aleluia."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -521,9 +656,20 @@
     {
       "type": "prayer",
       "inline": {
-        "la": "Alleluia. Alleluia. ℣. Surrexit Dominus, et occurrens mulieribus, ait: Avete. Tunc accesserunt, et tunerunt pedes ejus.",
-        "pt-BR": "Aleluia. Aleluia. ℣. Ressuscitou o Senhor e, indo ao encontro das mulheres, disse: Salve. Então elas se aproximaram e abraçaram os seus pés."
+        "la": "Alleluia. Alleluia.",
+        "pt-BR": "Aleluia. Aleluia."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Surrexit Dominus, et occurrens mulieribus, ait: Avete. Tunc accesserunt, et tunerunt pedes ejus.",
+            "pt-BR": "Ressuscitou o Senhor e, indo ao encontro das mulheres, disse: Salve. Então elas se aproximaram e abraçaram os seus pés."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -568,11 +714,37 @@
       }
     },
     {
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus Vobiscum.",
+            "pt-BR": "O Senhor esteja convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        }
+      ]
+    },
+    {
       "type": "prayer",
       "inline": {
-        "la": "℣. Dominus Vobiscum.\n℟. Et cum spiritu tuo.\nOremus,\nPraesta quaesumus omnipotens Deus: ut qui gratiam Dominicae resurrectionis agnovimus, ipsi per amorem Spíritus a morte animae resurgamus. Per eumdem Dominum nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate eodem Spiritus sancti Deus: per omnia saecula saeculorum.\n℟. Amen.",
-        "pt-BR": "℣. O Senhor esteja convosco.\n℟. E com o vosso espírito.\nOremos.\nConcedei, nós vos pedimos, ó Deus todo-poderoso, que nós, que reconhecemos a graça da ressurreição do Senhor, ressuscitemos da morte da alma pelo amor do vosso Espírito. Pelo mesmo Jesus Cristo, vosso Filho, Senhor nosso, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.\n℟. Amém."
+        "la": "Oremus,\nPraesta quaesumus omnipotens Deus: ut qui gratiam Dominicae resurrectionis agnovimus, ipsi per amorem Spíritus a morte animae resurgamus. Per eumdem Dominum nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate eodem Spiritus sancti Deus: per omnia saecula saeculorum.",
+        "pt-BR": "Oremos.\nConcedei, nós vos pedimos, ó Deus todo-poderoso, que nós, que reconhecemos a graça da ressurreição do Senhor, ressuscitemos da morte da alma pelo amor do vosso Espírito. Pelo mesmo Jesus Cristo, vosso Filho, Senhor nosso, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos."
       }
+    },
+    {
+      "type": "response",
+      "verses": [
+        {
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -582,11 +754,29 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Dominus Vobiscum.\n℟. Et cum spiritu tuo.\n℣. Benedicamus Domino, alleluia, alleluia.\n℟. Deo Gratias, alleluia, alleluia.",
-        "pt-BR": "℣. O Senhor esteja convosco.\n℟. E com o vosso espírito.\n℣. Bendigamos ao Senhor, aleluia, aleluia.\n℟. Graças a Deus, aleluia, aleluia."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Dominus Vobiscum.",
+            "pt-BR": "O Senhor esteja convosco."
+          },
+          "r": {
+            "la": "Et cum spiritu tuo.",
+            "pt-BR": "E com o vosso espírito."
+          }
+        },
+        {
+          "v": {
+            "la": "Benedicamus Domino, alleluia, alleluia.",
+            "pt-BR": "Bendigamos ao Senhor, aleluia, aleluia."
+          },
+          "r": {
+            "la": "Deo Gratias, alleluia, alleluia.",
+            "pt-BR": "Graças a Deus, aleluia, aleluia."
+          }
+        }
+      ]
     },
     {
       "type": "rubric",
@@ -596,11 +786,19 @@
       }
     },
     {
-      "type": "prayer",
-      "inline": {
-        "la": "℣. Fidelium animae per misericordiam Dei requiescant in pace.\n℟. Amen.",
-        "pt-BR": "℣. As almas dos fiéis, pela misericórdia de Deus, descansem em paz.\n℟. Amém."
-      }
+      "type": "response",
+      "verses": [
+        {
+          "v": {
+            "la": "Fidelium animae per misericordiam Dei requiescant in pace.",
+            "pt-BR": "As almas dos fiéis, pela misericórdia de Deus, descansem em paz."
+          },
+          "r": {
+            "la": "Amen.",
+            "pt-BR": "Amém."
+          }
+        }
+      ]
     }
   ]
 }
